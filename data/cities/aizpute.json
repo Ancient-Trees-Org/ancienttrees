@@ -1,0 +1,145 @@
+{
+  "city": "Aizpute",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Aizpute is a small old town in Courland. The largest copper beech in Latvia grows here, in a courtyard beside a playground. In the country around it stand Charlotte's Oak at Vecpils and the ash of Bakūze manor. Each tells a different story, of a town, a farm and a manor. The hills around Aizpute are quiet farmland with small roads.",
+  "meta_description": "Latvia's largest copper beech, in a courtyard in Aizpute, and two giants nearby.",
+  "question_meta": "Latvia's largest copper beech, in a courtyard in Aizpute, and two giants nearby.",
+  "question_answer": "The copper beech at Jāņa iela 4 is the largest in Latvia, more than five metres round.",
+  "question_context": "The beech is in the town itself. Vecpils lies towards Durbe and Bakūze lies in the hills of Embūte, so you need a car for the other two. In figures, the Copper Beech of Aizpute measures 5.13 metres round and 17 metres tall. Charlotte's Oak of Vecpils measures 4.74 metres round and 25 metres tall. The Ash of Bakūze Manor measures 5.20 metres round and 28 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+    {
+      "q": "Where is Latvia's largest copper beech?",
+      "a": "In the courtyard at Jāņa iela 4 in Aizpute."
+    }
+  ],
+  "hero_tree_id": "azp_001",
+  "trees": [
+    {
+      "id": "azp_001",
+      "name": "The Copper Beech of Aizpute",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "age_estimate": "not documented",
+      "girth_cm": 513,
+      "height_m": 17,
+      "location": {
+        "address": "Jāņa iela 4, Aizpute, Latvia",
+        "latitude": 56.72006,
+        "longitude": 21.60453,
+        "neighbourhood": "Jāņa iela 4"
+      },
+      "story": "Latvia's largest copper beech grows in the courtyard of a block of flats, next to the children's playground. It is more than five metres round and 17 metres tall, with dark purple leaves.",
+      "how_to_recognise": "You can recognise it by its purple leaves and smooth grey trunk. It stands in the courtyard at Jāņa iela 4.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 202688)",
+        "https://lv.wikipedia.org/wiki/Aizputes_di%C5%BEsk%C4%81bardis"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 202688",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Reached by the footpaths through the open courtyard. People live around it, so keep it quiet.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 202688, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "azp_002",
+      "name": "Charlotte's Oak of Vecpils",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 300 years, by estimate",
+      "age_basis": "Sources: https://www.dienvidkurzeme.travel/visainfo/item/grobinas-apkartne/apskates-objekti-durbe/sarlotes-ozols/",
+      "girth_cm": 474,
+      "height_m": 25,
+      "location": {
+        "address": "Vecpils parish, Durbe, Latvia",
+        "latitude": 56.655269,
+        "longitude": 21.563887,
+        "neighbourhood": "Vecpils parish"
+      },
+      "story": "In 2021 this oak came second in the vote for Latvia's Tree of the Year. It hides behind a grain field, so from the road you see only its crown. It is thought to be about 300 years old and stands 25 metres tall.",
+      "how_to_recognise": "You can recognise it by the round crown rising behind the field. It stands about 150 metres from the road.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 145656)",
+        "https://www.dienvidkurzeme.travel/visainfo/item/grobinas-apkartne/apskates-objekti-durbe/sarlotes-ozols/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 145656",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "The crown is seen from the road. The tree itself stands behind a grain field, so do not walk through the crop.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 145656, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "azp_003",
+      "name": "The Ash of Bakūze Manor",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 520,
+      "height_m": 28,
+      "location": {
+        "address": "Vībiņi, Embūte parish, Latvia",
+        "latitude": 56.49186,
+        "longitude": 21.896039,
+        "neighbourhood": "Vībiņi"
+      },
+      "story": "This ash belonged to the manor of Bakūze, in the hills of Embūte. It is more than five metres round and 28 metres tall.",
+      "how_to_recognise": "You can recognise it by its tall trunk with a net of deep ridges. It stands close to the road in the village of Vībiņi.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 116115)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 116115",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, about 12 metres from the village road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 116115, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-21. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "vsg_001",
+  "oldest_tree_id": "vsg_001",
+  "city": "Visingsö",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak stands at the heritage farm of Kumlaby, on the island of Visingsö in lake Vättern. It is 5.45 metres round. At the heritage farm (hembygdsgård) of Kumlaby, beside the road. You reach the island by ferry from Gränna. You can recognise it by the trunk, 5.45 metres round, and the widest crown on the site. It stands at the heritage farm in Kumlaby.",
+  "meta_description": "The Oak of Kumlaby: This oak stands at the heritage farm of Kumlaby, on the island of Visingsö in lake.",
+  "question_meta": "The remarkable tree we map in Visingsö: The Oak of Kumlaby.",
+  "question_answer": "In Visingsö we map The Oak of Kumlaby. hembygdsgården, Kumlaby, Visingsö, 5.45 metres round.",
+  "question_context": "The Oak of Kumlaby was 5.45 metres round when it was measured in 2012. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. At the heritage farm (hembygdsgård) of Kumlaby, beside the road. You reach the island by ferry from Gränna. The nearest other trees on our map are The Great Alder of Hjo in Hjo, about 28 km away in a straight line, and The Churchyard Oak of Huskvarna (Kyrkogårdseken) in Huskvarna, about 30 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it.",
+  "faq": [
+    {
+      "q": "Can you visit The Oak of Kumlaby?",
+      "a": "At the heritage farm (hembygdsgård) of Kumlaby, beside the road. You reach the island by ferry from Gränna."
+    },
+    {
+      "q": "How do you recognise The Oak of Kumlaby?",
+      "a": "You can recognise it by the trunk, 5.45 metres round, and the widest crown on the site. It stands at the heritage farm in Kumlaby."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Oak of Kumlaby was 5.45 metres round when it was measured in 2012."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vsg_001",
+      "name": "The Oak of Kumlaby",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 545,
+      "location": {
+        "address": "hembygdsgården, Kumlaby, Visingsö",
+        "latitude": 58.054645,
+        "longitude": 14.347527,
+        "neighbourhood": "Kumlaby"
+      },
+      "story": "This oak stands at the heritage farm of Kumlaby, on the island of Visingsö in lake Vättern. It is 5.45 metres round.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.45 metres round, and the widest crown on the site. It stands at the heritage farm in Kumlaby.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Jönköping tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f"
+      },
+      "access": "At the heritage farm (hembygdsgård) of Kumlaby, beside the road. You reach the island by ferry from Gränna.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstF.45473, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstF.45473, 545 cm, last visit 2012-06-12. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A wide green crown lies on the point. Healthy in 2012, no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

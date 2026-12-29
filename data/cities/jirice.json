@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "dmi_001",
+  "oldest_tree_id": "dmi_001",
+  "city": "Jiřice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Jiřice is a village near Humpolec, halfway between Prague and Brno. Its lime stands beside the street, next to a guesthouse. Jan Želivský was the priest here before he went to Prague and led the poor of the city in the Hussite revolt. He is said to have talked with the villagers under this tree. The trunk is more than eight metres round, and ten people fit inside.",
+  "meta_description": "The Lime of Jiřice, near Humpolec: Jan Želivský is said to have preached under it before the Hussite revolt.",
+  "question_meta": "The remarkable tree of Jiřice is the Lime of Jiřice, 8.28 metres round and 20 metres tall.",
+  "question_answer": "The remarkable tree of Jiřice is the Lime of Jiřice, a large-leaved lime, 8.28 metres round and 20 metres tall. Free, beside the street, next to a guesthouse car park.",
+  "question_context": "The lime had a bad time when carts drove over its roots. The villagers built a wall around it when the new road came, and filled it up with soil, and the tree recovered. It has been hit by lightning several times. The trunk was 7.85 metres round in 1978 and 8.28 in 1996. Another legend says a countess had it planted where she once got lost in the forest. The crown shows on the state's aerial photograph of April 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Lime of Jiřice?",
+      "a": "600 to 800 years by estimate. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.28 metres round and 20 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the street, next to a guesthouse car park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dmi_001",
+      "name": "The Lime of Jiřice",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "600 to 800 years by estimate",
+      "age_min": 600,
+      "age_max": 800,
+      "girth_cm": 828,
+      "height_m": 20,
+      "location": {
+        "address": "By the village street, Jiřice, near Humpolec",
+        "latitude": 49.553385,
+        "longitude": 15.316552,
+        "neighbourhood": "Jiřice"
+      },
+      "story": "When men came to fell this lime, it is said to have bled at the first touch of the axe, and they left it alone. Jan Želivský was the priest here before he led the Hussites in Prague, and talked with the villagers under the tree until it turned into sermons. The hollow holds ten people. The village paper is named after the lime.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, more than eight metres round, on a raised bank by the street. It stands next to the guesthouse car park.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102903&outFields=*&f=html"
+      },
+      "access": "Free, beside the street, next to a guesthouse car park.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102903), checked on the state aerial photograph of 2024-04-27 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-27. Girth 785 cm (1978), 828 (1996).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Ji%C5%99ick%C3%A1_l%C3%ADpa",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102903&outFields=*&f=html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "bsk_001",
+  "oldest_tree_id": "bsk_001",
+  "city": "Břestek",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Břestek is a village on the edge of the Chřiby hills, north-west of Uherské Hradiště. In Chabaně, the woods above it, a giant sequoia stands at a bus stop. It is the thickest in the country, 6.12 metres round. Count Berchtold of nearby Buchlov Castle probably planted it in the early 1870s. Frost took its top and lightning split it, and it now has four new ones.",
+  "meta_description": "The Giant Sequoia of Chabaně: the thickest in the Czech Republic, split by lightning and still growing, at a bus stop.",
+  "question_meta": "The remarkable tree of Břestek is the Giant Sequoia of Chabaně, 6.12 metres round and 32 metres tall.",
+  "question_answer": "The remarkable tree of Břestek is the Giant Sequoia of Chabaně, a giant sequoia, 6.12 metres round and 32 metres tall. Free, beside the road at the bus stop, with an information board.",
+  "question_context": "The top froze in the winter of 1929, one of the coldest ever measured in this country. In 1972 lightning split the trunk from top to bottom, and part of the crack was filled with bricks. The trunk was 6.12 metres round in 2001. Photographs of October 2017 show the four tops. In its own home, in California, a sequoia of 150 years is still a youngster. The crown shows on the state's aerial photograph of May 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Giant Sequoia of Chabaně?",
+      "a": "About 150 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.12 metres round and 32 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the road at the bus stop, with an information board."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bsk_001",
+      "name": "The Giant Sequoia of Chabaně",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 150 years",
+      "age_min": 150,
+      "age_max": 155,
+      "girth_cm": 612,
+      "height_m": 32,
+      "location": {
+        "address": "Chabaně, Břestek",
+        "latitude": 49.111096,
+        "longitude": 17.347774,
+        "neighbourhood": "Chabaně"
+      },
+      "story": "This sequoia froze at the top in the winter of 1929 and was split from top to bottom by lightning in 1972. The crack was partly bricked up, and the tree answered with four new tops. It is the thickest giant sequoia in the Czech Republic, 6.12 metres round. Count Berchtold probably planted it with two others in the early 1870s, and those two are gone.",
+      "how_to_recognise": "You can recognise it by the soft red bark and the broad dark cone behind a wooden fence. It stands on the grass beside the road.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100676&outFields=*&f=html"
+      },
+      "access": "Free, beside the road at the bus stop, with an information board.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100676), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Girth 612 cm (2001). Photographs of October 2017.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Chaban%C4%9B%2C_sekvojovec_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Palickap",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chaban%C4%9B,_sekvojovec_(1).jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 10
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Sekvojovec_v_Chaban%C3%ADch",
+        "https://commons.wikimedia.org/wiki/File:Chaban%C4%9B,_sekvojovec_(1).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100676&outFields=*&f=html"
+      ]
+    }
+  ]
+}

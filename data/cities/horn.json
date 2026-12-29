@@ -1,0 +1,60 @@
+{
+  "city": "Horn",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "From a distance you would take it for a bush. This hornbeam has two trunks and lies on its side as if it has gone to sleep, and nobody knows how that happened. It is nearly 200 years old, and several of its limbs now rest on props. It lies in the park of Kasteel Horn, a ring-shaped castle from the thirteenth century that has belonged to the same family since 1798.",
+  "meta_description": "The Sleeping Hornbeam in Horn: a hornbeam, roughly 180 years old.",
+  "question_meta": "The Sleeping Hornbeam in Horn: a hornbeam, roughly 180 years old.",
+  "question_answer": "The oldest tree on our map in Horn is the Sleeping Hornbeam. It is a hornbeam, roughly 180 years old.",
+  "question_context": "The Sleeping Hornbeam stands at this address: Park of Kasteel Horn, Kasteelstraat 15, Horn. Free. The castle is private, but its park is open to walkers from sunrise to sunset. The hornbeam looks a little like a beech, but its trunk is ridged like a muscle and its leaves have a finely toothed edge. It is best known as a hedge. The wood is very hard and was used for tools and mill gears. An inspector last visited the Sleeping Hornbeam in June 2021. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "hnx_001",
+  "faq": [
+    {
+      "q": "Can you visit the Sleeping Hornbeam?",
+      "a": "Free. The castle is private, but its park is open to walkers from sunrise to sunset."
+    },
+    {
+      "q": "How do you recognise the Sleeping Hornbeam?",
+      "a": "You can recognise it by its two trunks lying almost flat, with props under the limbs. From a distance it looks like a large bush."
+    }
+  ],
+  "hero_tree_id": "hnx_001",
+  "trees": [
+    {
+      "id": "hnx_001",
+      "name": "The Sleeping Hornbeam",
+      "species": "Hornbeam (Carpinus betulus)",
+      "age_estimate": "roughly 180 years",
+      "age_min": 176,
+      "age_max": 186,
+      "age_basis": "source",
+      "location": {
+        "address": "Park of Kasteel Horn, Kasteelstraat 15, Horn",
+        "latitude": 51.208019,
+        "longitude": 5.953706,
+        "neighbourhood": "Leudal, Limburg"
+      },
+      "story": "From a distance you would take it for a bush. This hornbeam has two trunks and lies on its side as if it has gone to sleep, and nobody knows how that happened. It is nearly 200 years old, and several of its limbs now rest on props.\n\nIt lies in the park of Kasteel Horn, a ring-shaped castle from the thirteenth century that has belonged to the same family since 1798.",
+      "how_to_recognise": "You can recognise it by its two trunks lying almost flat, with props under the limbs. From a distance it looks like a large bush.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694274&outFields=*&f=json",
+        "https://vvvmiddenlimburg.nl/en/locatie/kasteel-horn"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694274&outFields=*&f=json"
+      },
+      "access": "Free. The castle is private, but its park is open to walkers from sunrise to sunset.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1694274, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1694274, status 3 (monumental, not dead). Last inspected 2021-06-21, condition: Goed. Planted band 1840-1850. Visitable: ja, owner category onbekend.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

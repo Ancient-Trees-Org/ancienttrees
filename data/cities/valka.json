@@ -1,0 +1,60 @@
+{
+  "city": "Valka",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Valka shares its streets with the Estonian town of Valga. On the road west to Rūjiena stands a white willow almost ten metres round, one of the thickest trees in Latvia. White willows grow fast and fall apart young, so a trunk like this is a rare sight. The crown above it is only 15 metres high, which makes the trunk look even wider.",
+  "meta_description": "A white willow almost ten metres round beside the road from Valka.",
+  "question_meta": "A white willow almost ten metres round beside the road from Valka.",
+  "question_answer": "The Naglas Willow, on the road to Rūjiena, is almost ten metres round.",
+  "question_context": "You see the willow from the road, near the farm of Jaunnaglas in the parish of Kārķi. The farm is private. In figures, the Naglas Willow measures 9.82 metres round and 15 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Where is the Naglas Willow?",
+      "a": "Beside the road from Valka to Rūjiena, in the parish of Kārķi."
+    }
+  ],
+  "hero_tree_id": "vka_001",
+  "trees": [
+    {
+      "id": "vka_001",
+      "name": "The Naglas Willow",
+      "species": "White Willow (Salix alba)",
+      "age_estimate": "not documented",
+      "girth_cm": 982,
+      "height_m": 15,
+      "location": {
+        "address": "Naglas, Kārķi parish, Valka, Latvia",
+        "latitude": 57.779454,
+        "longitude": 25.659377,
+        "neighbourhood": "Naglas"
+      },
+      "story": "The main road from Valka to Rūjiena passes 13 metres from this white willow. The trunk is almost ten metres round, one of the thickest of any tree in Latvia.",
+      "how_to_recognise": "You can recognise it by its enormous, wide trunk under a crown only 15 metres high. It stands near the Jaunnaglas farm in the parish of Kārķi.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32607)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32607",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the main road, 13 metres away. The farm beside it is private.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 32607, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

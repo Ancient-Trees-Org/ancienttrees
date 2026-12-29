@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "ksa_001",
+  "oldest_tree_id": "ksa_001",
+  "city": "Kisa",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Domareken means the judge's oak. We have not found which judge. It stands beside the road at Bjärkeryd, was protected in 1958 and was 6.99 metres round when the county measured it in 2003. It stands on open ground beside a public road, so you can always see it. You can recognise it by the trunk, 6.99 metres round. It stands on the wooded side of road 539, across from the houses.",
+  "meta_description": "Domareken, Bjärkeryd: Domareken means the judge's.",
+  "question_meta": "The remarkable tree we map in Kisa: Domareken, Bjärkeryd.",
+  "question_answer": "In Kisa we map Domareken, Bjärkeryd. road 539, Bjärkeryd, Kisa, 6.99 metres round.",
+  "question_context": "Domareken was 6.99 metres round when it was measured in 2003. It has been a protected natural monument since 1958, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. It stands on open ground beside a public road, so you can always see it. The nearest other trees on our map are Rumskullaeken (the Kvill Oak) in Rumskulla, about 27 km away in a straight line, and The Eksjö Oak in Eksjö, about 52 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit Domareken?",
+      "a": "It stands on open ground beside a public road, so you can always see it."
+    },
+    {
+      "q": "How do you recognise Domareken?",
+      "a": "You can recognise it by the trunk, 6.99 metres round. It stands on the wooded side of road 539, across from the houses."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "Domareken was 6.99 metres round when it was measured in 2003."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ksa_001",
+      "name": "Domareken, Bjärkeryd",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 699,
+      "location": {
+        "address": "road 539, Bjärkeryd, Kisa",
+        "latitude": 57.97386,
+        "longitude": 15.638459,
+        "neighbourhood": "Bjärkeryd"
+      },
+      "story": "Domareken means the judge's oak. We have not found which judge. It stands beside the road at Bjärkeryd, was protected in 1958 and was 6.99 metres round when the county measured it in 2003.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.99 metres round. It stands on the wooded side of road 539, across from the houses.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2011306",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands on open ground beside a public road, so you can always see it.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstE.755861t4, Länsstyrelsen Östergötland tree inventory",
+      "verify_notes": "Register LstE.755861t4, 699 cm, last visit 27-mar-03. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Closed green canopy, the trunk cannot be singled out from the air. Healthy in 2003, no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

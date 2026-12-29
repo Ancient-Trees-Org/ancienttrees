@@ -1583,7 +1583,7 @@ def check_a_sign_in_ends_where_the_tap_was_going():
         out.append("visitors-row-js.ts: a visitor's name asks for a sign-in without keeping whose profile it opens (2026-11-12)")
     # The tile is 180 to 200 px wide; a bigger number in `sizes` makes every
     # laptop fetch the 800 px file for it (489 KB for a 191 px tile, 2026-12-20).
-    if '400w' in vr and 'sizes="(max-width: 800px) 180px, 200px"' not in vr:
+    if "nfvImg(u, '(max-width: 800px) 180px, 200px'" not in vr:
         out.append("visitors-row-js.ts: feedImg's sizes are not the tile's own width (180 px, 200 px from 800), so the browser fetches a file too big for it")
     home = root / "ios" / "AncientTrees" / "AncientTrees" / "Screens" / "Home.swift"
     if home.exists():
@@ -1924,6 +1924,31 @@ def check_no_address_in_a_public_log():
                        capture_output=True, text=True, cwd=root, timeout=120)
     if r.returncode:
         out.append("scripts/test_log_safe.py fails: %s" % (r.stdout + r.stderr).strip()[-400:])
+    return out
+
+
+def check_nobody_reaches_the_public_repo():
+    """The two nets of 2026-12-29 (Hidde: "Ja, bouw ze") stay up: every push is
+    read by scripts/publiccheck.py, called from here because a worktree runs
+    the hook of the main folder, which can be days old; and outsider.yml looks from outside every
+    week, watched by health.py. Runs both tests. Removing one needs Hidde."""
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for f, want, why in (
+            ("scripts/hooks/pre-push", "scripts/qa.py --source-only", "no longer reads a push for people's addresses"),
+            (".github/workflows/outsider.yml", "python3 scripts/outsider.py", "no longer looks from outside"),
+            (".github/workflows/outsider.yml", "cron:", "no longer runs every week"),
+            ("scripts/health.py", '"outsider.yml"', "no longer watches the look from outside")):
+        p = root / f
+        if not p.is_file() or want not in p.read_text(encoding="utf-8"):
+            out.append("%s %s" % (f, why))
+    r = subprocess.run([sys.executable, str(root / "scripts" / "publiccheck.py")], capture_output=True, text=True, cwd=root, timeout=60)
+    if r.returncode:
+        out.append((r.stdout + r.stderr).strip()[-900:])
+    for t in ("test_publiccheck.py", "test_outsider.py"):
+        r = subprocess.run([sys.executable, str(root / "scripts" / t)], capture_output=True, text=True, cwd=root, timeout=120)
+        if r.returncode:
+            out.append("scripts/%s fails: %s" % (t, (r.stdout + r.stderr).strip()[-400:]))
     return out
 
 
@@ -6225,9 +6250,14 @@ def check_no_reader_traces_in_the_repo():
                        "keep the day at most, the sighting id finds the rest")
         # A reader's account as a code (scripts/people.py, 2026-10-19), never
         # the id: the fields that name a reader, and a photo path's first part.
-        if f.startswith("data/") and f.endswith(".json") and f != "data/ambassadors.json":
+        if f.startswith("data/") and f.endswith(".json"):
             raw = re.findall(r'"(?:contributor_user_id|user_id)":\s*"([0-9a-f]{8}-[0-9a-f-]{27})"', text)
             raw += re.findall(r'"photo":\s*"([0-9a-f]{8}-[0-9a-f-]{27})/', text)
+            if f == "data/ambassadors.json":
+                # The website links a public profile by its id; only those may stand.
+                doc = json.loads(text)
+                shown = {a["user_id"] for a in doc.get("ambassadors", []) if a.get("profile_public")}
+                raw = [u for u in re.findall(r'"\w*user_id":\s*"([0-9a-f]{8}-[0-9a-f-]{27})"', text) if u not in shown]
             if raw:
                 out.append(f"{f}: {len(raw)} reader account id(s) where a code belongs; "
                            "write people.ref(uid) (scripts/people.py)")
@@ -7028,6 +7058,7 @@ def main():
         check_one_mail_route_rule,
         check_no_script_mails_through_google,
         check_no_address_in_a_public_log,
+        check_nobody_reaches_the_public_repo,
         check_google_is_touched_through_one_door,
         check_one_email_domain_list,
         check_a_readers_words_go_public_only_after_the_field_said_so,

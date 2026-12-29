@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "byu_001",
+  "oldest_tree_id": "byu_001",
+  "city": "Byhult",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak was protected in 1951, and the county found it healthy when it came by in February 2014. The trunk is 7.2 metres round. It stands in a leafy wood at Karlsnäs. In Sweden you may walk through the woods freely. Leave the car at the public road. You can recognise it by the trunk, 7.20 metres round, far thicker than the trees around it. It stands in the wood at Karlsnäs, about 90 metres from the path.",
+  "meta_description": "The Great Oak of Byhult, 7.20 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Byhult: The Great Oak of Byhult.",
+  "question_answer": "In Byhult we map The Great Oak of Byhult, 7.20 metres round. It stands here: Karlsnäs, Byhult, Värnamo.",
+  "question_context": "The Great Oak of Byhult was 7.20 metres round when the county measured it in February 2014. It has been a protected natural monument since 1951, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In Sweden you may walk through the woods freely. Leave the car at the public road. The nearest other trees on our map are Hjälmseryds lind in Nässjö, about 26 km away in a straight line, and The Ash of Fröderyd in Fröderyd, about 33 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+    {
+      "q": "Can you visit it?",
+      "a": "In Sweden you may walk through the woods freely. Leave the car at the public road."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Byhult?",
+      "a": "You can recognise it by the trunk, 7.20 metres round, far thicker than the trees around it. It stands in the wood at Karlsnäs, about 90 metres from the path."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "7.20 metres round, measured by the county in February 2014."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "byu_001",
+      "name": "The Great Oak of Byhult",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 720,
+      "location": {
+        "address": "Karlsnäs, Byhult, Värnamo",
+        "latitude": 57.298067,
+        "longitude": 14.326212,
+        "neighbourhood": "Byhult"
+      },
+      "story": "This oak was protected in 1951, and the county found it healthy when it came by in February 2014. The trunk is 7.2 metres round. It stands in a leafy wood at Karlsnäs.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.20 metres round, far thicker than the trees around it. It stands in the wood at Karlsnäs, about 90 metres from the path.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2003536",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "In Sweden you may walk through the woods freely. Leave the car at the public road.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstF.107828, Länsstyrelsen Jönköping tree inventory; the natural monument's own position agrees within 35 m",
+      "verify_notes": "Register LstF.107828, 720 cm, February 2014. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

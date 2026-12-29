@@ -1,0 +1,71 @@
+{
+  "hero_tree_id": "pvz_001",
+  "oldest_tree_id": "pvz_001",
+  "city": "Pravets",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Pravets is a town about 47 kilometres south-east of Vratsa. It lies in a green valley north of the Balkan range, an hour from Sofia. Its old tree is the Oak of Draganska, a sessile oak 3.6 metres round and 15 metres tall. It is about 550 years old, by the state register. It is number 868 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Oak of Draganska: 3.6 metres round and 15 metres tall, about 550 years old by the state register. In Pravets, Bulgaria.",
+  "question_meta": "The old tree of Pravets is the Oak of Draganska, 3.6 metres round and 15 metres tall.",
+  "question_answer": "The old tree of Pravets is the Oak of Draganska, a sessile oak 3.6 metres round and 15 metres tall. Free, beside the lane in the Draganska neighbourhood.",
+  "question_context": "The Oak of Draganska is number 868 on the state register of ancient trees. It was put at 500 years old when it was protected, and the register has added the years since, which makes about 550 now. Its size on that register is 3.6 metres round and 15 metres tall. On the aerial photograph of June 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Draganska?",
+      "a": "About 550 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3.6 metres round and 15 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the lane in the Draganska neighbourhood."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pvz_001",
+      "name": "The Oak of Draganska",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 550 years, by the state register",
+      "age_min": 550,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 360,
+      "height_m": 15,
+      "location": {
+        "address": "Pravets, Bulgaria",
+        "latitude": 42.886333,
+        "longitude": 23.929361,
+        "neighbourhood": "Pravets"
+      },
+      "story": "Somebody gave this oak a roof. The broken stump of one stem wears a small wooden roof against the rain, while the rest of the tree goes on growing. The oak is 3.6 metres round and put at about 550 years. It stands in Draganska, a neighbourhood of Pravets.",
+      "how_to_recognise": "You can recognise it by the wooden roof on the broken stem.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=868"
+      },
+      "access": "Free, beside the lane in the Draganska neighbourhood.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 868, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 868: put at 500 years when protected, 550 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Quercus_petraea_in_Pravets.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "DragiMi",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Quercus_petraea_in_Pravets.jpg",
+        "status": "approved",
+        "width": 600,
+        "height": 800,
+        "taken_month": 6
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=868",
+        "https://www.wikidata.org/wiki/Q106523624",
+        "https://commons.wikimedia.org/wiki/File:Quercus_petraea_in_Pravets.jpg"
+      ]
+    }
+  ]
+}

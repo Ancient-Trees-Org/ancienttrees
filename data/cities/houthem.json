@@ -1,0 +1,61 @@
+{
+  "city": "Houthem",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A mapmaker working for Napoleon used this oak as his main point of reference when he drew the first land registry map of the area. A farmer had planted it as a landmark along the Elsenweg, a footpath that is centuries old. Lightning has struck it many times, blackened it and taken away part of the trunk, and it has been hollow for decades.",
+  "meta_description": "The Hollow Oak of the Elsenweg in Houthem: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_meta": "The Hollow Oak of the Elsenweg in Houthem: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_answer": "The oldest tree on our map in Houthem is the Hollow Oak of the Elsenweg. It is a pedunculate oak, roughly 275 to 325 years old.",
+  "question_context": "The Hollow Oak of the Elsenweg stands at this address: Elsenweg, footpath through the fields north of the Kloosterbos, Houthem. Free, beside a public footpath through the fields. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Hollow Oak of the Elsenweg in May 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "htm_001",
+  "faq": [
+    {
+      "q": "Can you visit the Hollow Oak of the Elsenweg?",
+      "a": "Free, beside a public footpath through the fields."
+    },
+    {
+      "q": "How do you recognise the Hollow Oak of the Elsenweg?",
+      "a": "You can recognise it by its hollow trunk, blackened by lightning. It stands alone on the field edge beside the Elsenweg footpath."
+    }
+  ],
+  "hero_tree_id": "htm_001",
+  "trees": [
+    {
+      "id": "htm_001",
+      "name": "The Hollow Oak of the Elsenweg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 275 to 325 years",
+      "age_min": 276,
+      "age_max": 326,
+      "age_basis": "source",
+      "girth_cm": 455,
+      "height_m": 16,
+      "location": {
+        "address": "Elsenweg, footpath through the fields north of the Kloosterbos, Houthem",
+        "latitude": 50.882936,
+        "longitude": 5.805839,
+        "neighbourhood": "Valkenburg aan de Geul, Limburg"
+      },
+      "story": "A mapmaker working for Napoleon used this oak as his main point of reference when he drew the first land registry map of the area. A farmer had planted it as a landmark along the Elsenweg, a footpath that is centuries old.\n\nLightning has struck it many times, blackened it and taken away part of the trunk, and it has been hollow for decades. Local tradition makes it a descendant of the hollow oak in which Saint Gerlach is said to have spent his last years. In May 2025 it was back in leaf.",
+      "how_to_recognise": "You can recognise it by its hollow trunk, blackened by lightning. It stands alone on the field edge beside the Elsenweg footpath.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695291&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695291&outFields=*&f=json"
+      },
+      "access": "Free, beside a public footpath through the fields.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1695291, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1695291, status 3 (monumental, not dead). Last inspected 2025-05-30, condition: Matig. Planted band 1700-1750. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

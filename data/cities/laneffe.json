@@ -1,0 +1,58 @@
+{
+  "city": "Laneffe",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Laneffe is a village in the commune of Walcourt, between the Sambre and the Meuse. Two limes stand there with a chapel of 1861, built for Our Lady of La Salette. Somebody took a photograph of them in 1900. The thicker of the two is 4.65 metres round, and the other is hollow. Both are small-leaved limes, about 27 metres tall.",
+  "meta_description": "The Two Limes of La Salette, near Laneffe in Wallonia, Belgium: 4.65 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Two Limes of La Salette, near Laneffe in Wallonia, Belgium: 4.65 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Laneffe is the Two Limes of La Salette, a trunk 4.65 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "Both trees were already well over three metres round in 1900, so they may be older than the chapel. La Salette is a place in the French Alps where two children said they saw Mary in 1846. Walcourt itself is known for its basilica and its yearly procession. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Two Limes of La Salette?",
+      "a": "Free. On Rue Saint-Marcoux in Laneffe, by the road."
+    },
+    {
+      "q": "How thick is the Two Limes of La Salette?",
+      "a": "It was 4.65 metres round when Wallonia's register last measured it, in 2007."
+    }
+  ],
+  "hero_tree_id": "lnf_001",
+  "oldest_tree_id": "lnf_001",
+  "trees": [
+    {
+      "id": "lnf_001",
+      "name": "The Two Limes of La Salette",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "girth_cm": 465,
+      "height_m": 27,
+      "location": {
+        "address": "Rue Saint-Marcoux, Laneffe",
+        "latitude": 50.274584,
+        "longitude": 4.489163,
+        "neighbourhood": "Laneffe"
+      },
+      "story": "Two limes stand with the chapel of Our Lady of La Salette, built in 1861. They were photographed in 1900, when they were 3.40 and 3.22 metres round. By 2007 the thicker one had reached 4.65 metres. The other is hollow.",
+      "how_to_recognise": "You can recognise them by the chapel of 1861 beside them. The hollow one is the thinner of the two.",
+      "access": "Free. On Rue Saint-Marcoux in Laneffe, by the road.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10778&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10778&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 48, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

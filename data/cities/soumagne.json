@@ -1,0 +1,92 @@
+{
+  "city": "Soumagne",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Soumagne lies in the hills between Liège and Verviers. Two neighbouring villages of the commune, Évegnée and Tignée, each kept an old lime. One is set into the churchyard wall and has been protected since 1936. The other is known as the Tree of Justice and stands between the houses. Both were last measured in 2001, and both are green.",
+  "meta_description": "The Churchyard Lime of Évegnée, near Soumagne in Wallonia, Belgium: 5.00 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Churchyard Lime of Évegnée, near Soumagne in Wallonia, Belgium: 5.00 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Soumagne is the Churchyard Lime of Évegnée, a trunk 5.00 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The two limes are about a kilometre apart, so one walk takes in both. In a village without a courthouse, a large tree was a natural place to meet and to settle a quarrel, and quite a few limes in Wallonia have the name. For Tignée we have the name only, and no written story. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Churchyard Lime of Évegnée?",
+      "a": "Free. By the road, at the church of Notre-Dame in Évegnée."
+    },
+    {
+      "q": "How thick is the Churchyard Lime of Évegnée?",
+      "a": "It was 5.00 metres round when Wallonia's register last measured it, in 2001."
+    }
+  ],
+  "hero_tree_id": "smg_001",
+  "oldest_tree_id": "smg_001",
+  "trees": [
+    {
+      "id": "smg_001",
+      "name": "The Churchyard Lime of Évegnée",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "girth_cm": 500,
+      "height_m": 17,
+      "location": {
+        "address": "Rue du Thier, Évegnée, Soumagne",
+        "latitude": 50.641909,
+        "longitude": 5.707541,
+        "neighbourhood": "Soumagne"
+      },
+      "story": "This lime is built into the churchyard wall. It has been protected since 1936, and an old book about the historic trees of the Liège region already had it. It was about five metres round in 2001, by an estimate. The trunk is hollow, and in 2006 it had to be cut back.",
+      "how_to_recognise": "You can recognise it by the wall: the trunk is set into the churchyard wall of Notre-Dame, on the side of the road.",
+      "access": "Free. By the road, at the church of Notre-Dame in Évegnée.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14425&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14425&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 73, tree 1, last measured 2001. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "smg_002",
+      "name": "The Justice Lime of Tignée",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "girth_cm": 324,
+      "height_m": 20,
+      "location": {
+        "address": "Rue Champs de Tignée, Tignée, Soumagne",
+        "latitude": 50.651271,
+        "longitude": 5.701558,
+        "neighbourhood": "Soumagne"
+      },
+      "story": "In Tignée this lime is known as the Tree of Justice. It was 3.24 metres round in 2001 and 20 metres tall, and the register calls it very beautiful.",
+      "how_to_recognise": "You can recognise it by the full, round crown between the houses. It is the largest tree at the bend on Rue Champs de Tignée.",
+      "access": "Free, from the street. It stands between houses, so stay on the road.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15280&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15280&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 75, tree 1, last measured 2001. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

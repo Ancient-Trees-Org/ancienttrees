@@ -15165,6 +15165,96 @@
   "5126ec15-4f8a-45ad-9fa1-996fe64483bc": {
    "outcome": "published",
    "date": "2026-12-29"
+  },
+  "9afe30a5-f521-4d85-8842-61c2aad8f8fe": {
+   "outcome": "added",
+   "date": "2026-12-29",
+   "tree_id": "rom_003",
+   "city_slug": "rome",
+   "file": "rom_003-the-twin-planes-of-the-eleven-fountains-9afe30a5.jpg",
+   "reason": "Both planes of the eleven-fountain staircase in the Orto Botanico, bare in winter, seen from the foot of the steps: the left one forking behind the left pavilion and leaning over the stairs, the right one rising behind the right pavilion and leaning left. It shows the two trees better than the stock",
+   "lat": 41.8916349312316,
+   "lon": 12.4632239215653,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
+  },
+  "30ce5c18-ae40-49ed-bc8b-d537d297ecae": {
+   "outcome": "added",
+   "date": "2026-12-29",
+   "tree_id": "lew_001",
+   "city_slug": "lewes",
+   "file": "lew_001-the-southover-grange-mulberry-30ce5c18.jpg",
+   "reason": "The whole railed mulberry in Southover Grange Gardens, bare in winter, the ring of black railings round it and the stone garden building behind. A good photograph of the tree from the other side; the reader's rainbow photograph already on the page shows it better in warm light, so this goes in the g",
+   "lat": 50.8708792,
+   "lon": 0.0074858,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
+  },
+  "ec41caf3-b2bb-4163-8412-9fbdadb960c7": {
+   "outcome": "added",
+   "date": "2026-12-29",
+   "tree_id": "lew_001",
+   "city_slug": "lewes",
+   "file": "lew_001-the-southover-grange-mulberry-ec41caf3.jpg",
+   "reason": "A closer view of the mulberry's twisted orange trunk and the heavy limb arching out low, inside the railings, bare in winter, a small do-not-climb sign at its foot. Same reader, same visit and same position as the whole-tree photograph just added. A view of the trunk for the gallery, behind the whol",
+   "lat": 50.8708792,
+   "lon": 0.0074858,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
+  },
+  "8908e08e-e5a9-4b95-a087-8b08dc9c207c": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "published_as": "molvizar/mol_001",
+   "judged": "2026-12-29"
+  },
+  "580f9c29-b43a-4003-b07d-455ed3165ef5": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "hkg_016",
+   "city_slug": "hong-kong",
+   "file": "hkg_016-the-roadside-banyan-of-garden-road.jpg",
+   "reason": "The whole banyan on the pavement of Garden Road, taken through a vehicle window (a small orange reflection in the upper middle): a thick trunk wrapped in aerial roots behind the roadside railing, traffic cones at its foot, a big spreading crown over the road, a tall office block behind, daylight, co",
+   "lat": 22.27757,
+   "lon": 114.158822166667,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
+  },
+  "3bd8ca1b-a104-4c74-89c8-42ad73ff13eb": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "rom_004",
+   "city_slug": "rome",
+   "file": "rom_004-the-cork-oak-of-the-orangery.jpg",
+   "reason": "Looking up at a tall cork oak in the botanical garden: a thick dark trunk with deeply fissured corky bark rising from a leaf-strewn path, splitting into a tall open crown of small grey-green leaves against a blue sky, a magnolia on the right and a redbud in autumn colour on the left, daylight, colou",
+   "lat": 41.8923406912289,
+   "lon": 12.4641084196866,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
+  },
+  "22467d6a-0dbe-4a13-bd06-d8a38b6f605f": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: another Demo upload from our own UI-test account, sent from the test phone's Amsterdam point 358 km from the tree; it shows the same Japanese shrine camphor picture as the earlier Demo sends, not the Totteridge Yew"
+  },
+  "2c21f106-70a1-4c1f-b98a-8fac3f0afed1": {
+   "outcome": "held",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: test data from our own UI-test account (mine, named Demo, coordinate the test phone's default point in Amsterdam, 358 km from the pin). The photograph shows a great camphor on a grassy mound behind a wooden fence with a small shrine hut, not the hollow propped yew in St Andrew's churchya"
+  },
+  "787999bc-4e48-4287-b438-709b888cab1e": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "pns_001",
+   "city_slug": "painswick",
+   "file": "pns_001-the-clipped-yews-of-st-mary-s-painswick.jpg",
+   "reason": "Photograph viewed: a flagstone path between two rows of dense, clipped dark-green yews, rounded and egg-shaped on bare stems, a stone church wall at the left edge and Cotswold-stone houses at the end, overcast daylight, the mid-ground sharp. This is the Painswick churchyard avenue of clipped yews an",
+   "lat": 51.7851,
+   "lon": -2.1937,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "ptd_001",
+  "oldest_tree_id": "ptd_001",
+  "city": "Petrohrad",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Petrohrad is a village in the north-west of Bohemia, among low hills with granite boulders. At the edge of a grove outside it stands an oak nine metres round. In 1680 the peasants of this region rose against their lords, and the headmen of nineteen villages are said to have met under it. The trunk is hollow now, and the tree still comes into leaf every spring.",
+  "meta_description": "The Peasants' Oak of Petrohrad: nine metres round, where the headmen of nineteen villages are said to have met in 1680.",
+  "question_meta": "The remarkable tree of Petrohrad is the Peasants' Oak of Petrohrad, 9 metres round and 28 metres tall.",
+  "question_answer": "The remarkable tree of Petrohrad is the Peasants' Oak of Petrohrad, a pedunculate oak, 9 metres round and 28 metres tall. Free, at the edge of a small nature reserve beside a minor road and a path.",
+  "question_context": "The oak is still putting on wood. It was 8.5 metres round in 1987, 8.84 in 1994 and 9 metres in 2001. The trunk goes up eight metres before it divides, which is unusual for an oak this thick. The grove behind it is a small nature reserve. The age of 900 years is a local tradition. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Peasants' Oak of Petrohrad?",
+      "a": "Said to be 900 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 9 metres round and 28 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the edge of a small nature reserve beside a minor road and a path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ptd_001",
+      "name": "The Peasants' Oak of Petrohrad",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "said to be 900 years",
+      "girth_cm": 900,
+      "height_m": 28,
+      "location": {
+        "address": "Edge of the Petr Bezruč grove, Petrohrad",
+        "latitude": 50.121812,
+        "longitude": 13.435157,
+        "neighbourhood": "Petrohrad"
+      },
+      "story": "The headmen of nineteen villages are said to have met under this oak during the peasant revolt of 1680. After they lost, they foretold that injustice would last as long as the oak stayed green. It still does. The trunk is nine metres round and hollow, and the tree stands at the edge of a grove named after the poet Petr Bezruč.",
+      "how_to_recognise": "You can recognise it by the trunk, nine metres round, which only divides eight metres up. It stands at the edge of the wood, facing the open field.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101853&outFields=*&f=html"
+      },
+      "access": "Free, at the edge of a small nature reserve beside a minor road and a path.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 101853), checked on the state aerial photograph of 2025-06-21 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-21. Girth 850 cm (1987), 884 (1994), 900 (2001).",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/H%C3%A1j_Petra_Bezru%C4%8De_15.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jirka Dl",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:H%C3%A1j_Petra_Bezru%C4%8De_15.jpg",
+        "status": "approved",
+        "width": 4016,
+        "height": 6016,
+        "taken_month": 11
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Petrohradsk%C3%BD_dub",
+        "https://commons.wikimedia.org/wiki/File:H%C3%A1j_Petra_Bezru%C4%8De_15.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101853&outFields=*&f=html"
+      ]
+    }
+  ]
+}

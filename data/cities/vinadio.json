@@ -1,0 +1,62 @@
+{
+  "city": "Vinadio",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "In the Vallone di Rio Freddo above Vinadio a broken old larch stands beside the path from Rifugio Malinvern. It is 5.63 metres round and grows at about 2,000 metres. Snow has taken its top and snapped its branches, and the trunk has several holes. From under it you look out at Monte Malinvern. The walk from the hut takes about 20 minutes.",
+  "meta_description": "The larch of Rio Freddo above Vinadio, 5.63 metres round and broken by centuries of snow.",
+  "question_meta": "The larch of Rio Freddo above Vinadio, 5.63 metres round and broken by centuries of snow.",
+  "question_answer": "The tree to see near Vinadio is the larch of Rio Freddo, 5.63 metres round, about 20 minutes on foot above Rifugio Malinvern.",
+  "question_context": "The path climbs from the hut towards the Orgials lakes and passes the larch on the left. From under its branches you look out at Monte Malinvern. The tree has no top left and its trunk has several holes.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "How far is the walk?",
+      "a": "About 20 minutes from Rifugio Malinvern."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Over 200 years by the register, and perhaps far older."
+    }
+  ],
+  "hero_tree_id": "vnd_001",
+  "oldest_tree_id": "vnd_001",
+  "trees": [
+    {
+      "id": "vnd_001",
+      "name": "The Larch of Rio Freddo",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "over 200 years",
+      "age_min": 200,
+      "age_basis": "source",
+      "girth_cm": 563,
+      "height_m": 22,
+      "location": {
+        "address": "Vallone di Rio Freddo, 12010 Vinadio (CN), Italy",
+        "latitude": 44.21811,
+        "longitude": 7.18013,
+        "neighbourhood": "Rifugio Malinvern"
+      },
+      "story": "Snow has broken this larch for centuries. The top is gone, the trunk is full of holes and the branches have snapped off short, but it is still alive at about 2,000 metres. It is 5.63 metres round, and thought to be about as old as the giant larch of Pietraporzio, in the same mountains.",
+      "how_to_recognise": "You can recognise it by the missing top, the holes in the trunk and the sparse, broken branches. Coming up from Rifugio Malinvern it stands on the left of the path after about 20 minutes.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://piemonteitalia.eu/it/natura/alberi-monumentali/larice-del-vallone-di-rio-freddo-vinadio"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/M055/CN/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free. On the path from Rifugio Malinvern to the Orgials lakes, about 20 minutes on foot from the hut. Snow in winter.",
+      "location_precision": "approximate",
+      "pin_source": "Register point. Cloud covers part of the aerial photograph here, so the crown could not be checked.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Description, route and the comparison with Pietraporzio from Piemonte Italia. Owner: the municipality.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

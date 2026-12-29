@@ -1,0 +1,99 @@
+{
+  "city": "Avignon",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Avignon is known for its palace and its broken bridge, and the two great trees on this page are outside the walls. Across the Rhône, on the island of Barthelasse, a hollow white poplar of six metres round stands beside the riverside path. At Montfavet, on the east side of the city, a cedar of Lebanon got a roundabout to itself when houses were built around it.",
+  "meta_description": "Two great trees outside the walls of Avignon: a cedar of Lebanon in its own roundabout at Montfavet and a hollow white poplar by the Rhône.",
+  "question_meta": "Nobody has dated the great trees of Avignon. The cedar of Montfavet, 8.8 metres round, is the largest we know there.",
+  "question_answer": "We have found no dates for the great trees of Avignon. The largest we know is the cedar of Lebanon at Montfavet, 8.8 metres round, which is on the city's own list of protected trees.",
+  "question_context": "The cedar is in the planning document that the city drew up in 2023, and that protection matters, because the ground around it is worth building on. It stands in a residential street, so look from the road and keep the visit short. Why it was planted there we do not know. A cedar of that size in Provence usually belonged to a country house, and the houses you see now came much later. The white poplar is the nicer walk. Take the small free ferry or the road bridge to the Barthelasse and follow the path along the water, with the old bridge and the palace on the other side. The survey found the trunk hollow and fungus on it, and poplars break easily, so do not sit under it on a windy day, and this is the city of the mistral. The pin is approximate, a few metres either way. We left out an old plane at Saint-Lazare that is still on several lists, because it is gone on the aerial photograph.",
+  "faq": [
+    {
+      "q": "Where is the cedar in the roundabout?",
+      "a": "At Montfavet, on the east side of Avignon, in the middle of a housing estate that was built around it."
+    },
+    {
+      "q": "Is there an old tree within walking distance of the centre?",
+      "a": "Yes. The white poplar on the island of Barthelasse, across the Rhône from the old bridge."
+    },
+    {
+      "q": "Can I walk up to the white poplar?",
+      "a": "Yes, it stands beside the public riverside path. The trunk is hollow, so keep away from it in strong wind."
+    }
+  ],
+  "hero_tree_id": "avg_001",
+  "trees": [
+    {
+      "id": "avg_001",
+      "name": "The Roundabout Cedar of Montfavet",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "story": "The builders of this housing estate drew their roundabout around the cedar that was already there. It is a cedar of Lebanon, 8.8 metres round and 22 metres high, and it now has a circle of lawn and a ring of houses to itself.",
+      "how_to_recognise": "You can recognise it as the only tree on the grass circle in the middle of the estate.",
+      "access": "On a round lawn in a residential street, seen from the road around it. Please respect the people who live there.",
+      "location": {
+        "address": "Avignon, France",
+        "latitude": 43.940607,
+        "longitude": 4.880803,
+        "neighbourhood": "Avignon"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a",
+        "https://avignon.fr/fileadmin/actualites/Documents/2023/06_Juin/PLU/4.3.3_Arbres_Remarquables.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 880,
+      "height_m": 22.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-007-11",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "avg_002",
+      "name": "The White Poplar of the Barthelasse",
+      "species": "White Poplar (Populus alba)",
+      "story": "Across the Rhône from the broken bridge of Avignon stands a white poplar of six metres round and 27 metres high. The trunk was already hollow when it was surveyed. White poplars are river trees and seldom grow this thick.",
+      "how_to_recognise": "You can recognise it by its leaves, white underneath, and the hollow trunk. It stands beside the riverside walk on the Barthelasse.",
+      "access": "Free, beside the riverside path.",
+      "location": {
+        "address": "Avignon, France",
+        "latitude": 43.954011,
+        "longitude": 4.801521,
+        "neighbourhood": "Avignon"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a",
+        "https://fr.wikipedia.org/wiki/Arbres_remarquables_de_France"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 600,
+      "height_m": 27.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-007-23",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

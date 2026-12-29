@@ -1733,7 +1733,7 @@
    }
   },
   "325df70b-f50c-4b6c-9db6-52f70390d362": {
-   "seen_at": "2026-12-23T15:42:18",
+   "seen_at": "2026-12-29T13:34:04",
    "tree": "volta-reno/vre_002",
    "values": {
     "age": "75",
@@ -1747,7 +1747,7 @@
      12
     ],
     "name": "Pedunculate Oak",
-    "note": "b7ac2da1d9bd1697",
+    "note": "e5cc9f0913c6bb5c",
     "species": "Pedunculate Oak"
    }
   },
@@ -4827,6 +4827,24 @@
     "name": "Snow Gum",
     "note": "990c5a2ceca6ead1",
     "species": "Snow Gum (Eucalyptus pauciflora)"
+   }
+  },
+  "8908e08e-e5a9-4b95-a087-8b08dc9c207c": {
+   "seen_at": "2026-12-29T14:48:11",
+   "tree": "molvizar/mol_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 36.775856,
+    "lng": -3.592185,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Ceratonia siliqua",
+    "note": "938264f600767bb2",
+    "species": "Ceratonia siliqua"
    }
   },
   "892f8835-dd62-4bdf-8707-7a87cd59bfde": {

@@ -1,0 +1,220 @@
+{
+  "city": "Sceaux",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Sceaux has one of the great parks beside Paris, and in April it turns pink. The northern grove of the Domaine de Sceaux holds 144 Kanzan cherries, and people come from all over the city to sit under them. The rest of the year the park has a black walnut alone on a lawn, a Greek fir 30 metres tall by the château and a cork oak that has put up with northern winters. In the town itself, two plane trees 39 metres high stand by a pond off the main street.",
+  "meta_description": "The cherry grove of Sceaux near Paris, with 144 Kanzan cherries, and a black walnut, a Greek fir, a cork oak and two very tall planes.",
+  "question_meta": "The cherry grove of Sceaux near Paris, with 144 Kanzan cherries, and a black walnut, a Greek fir, a cork oak and two very tall planes.",
+  "question_answer": "The trees to see in Sceaux are the 144 Kanzan cherries in the northern grove of the Domaine de Sceaux, in flower in April. The oldest with a known date is the black walnut, planted around 1900.",
+  "question_context": "The register lists 67 entries in Sceaux, most of them in the park. The cherry grove counts as one entry of 144 trees. In 2026 a visit to the northern lawn in blossom time needed a free booking. The two planes by the pond stand outside the park, in the Jardin de la Ménagerie on the Rue Houdan.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "When do the cherries of Sceaux flower?",
+      "a": "In April. The exact days change every year."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes. In blossom time in 2026 the northern lawn needed a free booking."
+    },
+    {
+      "q": "Where are the two tall planes?",
+      "a": "In the Jardin de la Ménagerie, a small public garden on the Rue Houdan in the town."
+    }
+  ],
+  "hero_tree_id": "sce_001",
+  "oldest_tree_id": "sce_003",
+  "trees": [
+    {
+      "id": "sce_001",
+      "name": "The Cherry Grove of Sceaux",
+      "species": "Japanese Cherry (Prunus serrulata 'Kanzan')",
+      "age_estimate": "not documented",
+      "height_m": 10,
+      "location": {
+        "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+        "latitude": 48.76968,
+        "longitude": 2.29634,
+        "neighbourhood": "Bosquet Nord, Domaine de Sceaux"
+      },
+      "story": "For about two weeks in April, Paris comes here to picnic under pink blossom, the way people do in Japan. The northern grove holds 144 Kanzan cherries. The thickest is 2.70 metres round, a lot for a cherry. In 2026 the grove became an Arbre remarquable de France.",
+      "how_to_recognise": "You can recognise it by the low trees planted close together on the grass, with heavy double pink flowers in April. It stands in the northern grove of the Domaine de Sceaux.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+        "https://tourisme.sceaux.fr/sites/default/files/publications/depliant-arbres-remarquables-web_0.pdf"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 67",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public Domaine départemental de Sceaux. In blossom time in 2026 the grove needed a free booking and parts were fenced to protect the roots, so check before you go.",
+      "best_time": {
+        "months": [
+          4
+        ],
+        "kind": "flowers",
+        "label": "April, when the double pink flowers are out"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. A group of 144 trees; the thickest measured 270 cm.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sce_002",
+      "name": "The Planes of the Ménagerie",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 416,
+      "height_m": 39,
+      "location": {
+        "address": "Jardin de la Ménagerie, 70 Rue Houdan, 92330 Sceaux, France",
+        "latitude": 48.77689,
+        "longitude": 2.29682,
+        "neighbourhood": "Jardin de la Ménagerie"
+      },
+      "story": "Two plane trees 39 metres tall stand beside the pond of a small town garden. The duchess of Maine kept her animals here, which is why it is called the Ménagerie. Later the garden held the Bal de Sceaux, the dance that Balzac named a novella after. The thicker of the two is 4.16 metres round.",
+      "how_to_recognise": "You can recognise them by their height, 39 metres, with pale flaking bark. They stand by the pond in the Jardin de la Ménagerie, just off the Rue Houdan.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://tourisme.sceaux.fr/sites/default/files/publications/depliant-arbres-remarquables-web_0.pdf",
+        "https://fr.wikipedia.org/wiki/Sceaux_(Hauts-de-Seine)"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 177",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town garden, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on the joined crowns of the two trees by the pond on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register entry for two trees.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sce_003",
+      "name": "The Black Walnut of Sceaux",
+      "species": "Black Walnut (Juglans nigra)",
+      "age_estimate": "planted around 1900, about 126 years old",
+      "age_min": 121,
+      "age_max": 131,
+      "age_basis": "source",
+      "girth_cm": 365,
+      "height_m": 23,
+      "location": {
+        "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+        "latitude": 48.77283,
+        "longitude": 2.30186,
+        "neighbourhood": "Domaine de Sceaux"
+      },
+      "story": "This walnut from North America was planted around 1900 and has a lawn to itself. It is 23 metres tall and exactly as wide.",
+      "how_to_recognise": "You can recognise it by the round crown, as wide as it is tall, and the long leaves with many leaflets. It stands alone on the grass in the Domaine de Sceaux.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 422",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public Domaine départemental de Sceaux, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sce_004",
+      "name": "The Greek Fir of the Château",
+      "species": "Greek Fir (Abies cephalonica)",
+      "age_estimate": "not documented",
+      "girth_cm": 370,
+      "height_m": 30,
+      "location": {
+        "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+        "latitude": 48.77583,
+        "longitude": 2.30072,
+        "neighbourhood": "Domaine de Sceaux, by the château"
+      },
+      "story": "This fir comes from the mountains of Greece, and is named after the island of Cephalonia. The one at Sceaux is 30 metres tall and 3.70 metres round. The department listed it for its rarity.",
+      "how_to_recognise": "You can recognise it by the dark evergreen crown with stiff, sharp needles all round the twigs. It stands between the paths by the round basin near the château.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 460",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public Domaine départemental de Sceaux, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sce_005",
+      "name": "The Cork Oak of Sceaux",
+      "species": "Cork Oak (Quercus suber)",
+      "age_estimate": "not documented",
+      "girth_cm": 320,
+      "height_m": 14,
+      "location": {
+        "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+        "latitude": 48.7773,
+        "longitude": 2.30333,
+        "neighbourhood": "Domaine de Sceaux"
+      },
+      "story": "The bark of this tree is what wine corks are made of. Cork oaks belong around the Mediterranean and dislike frost, yet this one near Paris is 14 metres tall and 3.20 metres round.",
+      "how_to_recognise": "You can recognise it by the thick, spongy, deeply cracked bark and the small leaves that stay green in winter. It stands near the edge of the Domaine de Sceaux.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://tourisme.sceaux.fr/sites/default/files/publications/depliant-arbres-remarquables-web_0.pdf"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 60",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public Domaine départemental de Sceaux, open in daytime.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. Several crowns stand around the point on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

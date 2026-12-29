@@ -1,0 +1,62 @@
+{
+  "city": "Utsunomiya",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "About half of central Utsunomiya burned in July 1945. A ginkgo on the old castle wall burned with it and came back into leaf the next spring. It stands on a raised bank at the corner of a busy crossing in the centre, about 33 metres high. The bank is the last piece of the castle's earth wall in this spot.",
+  "meta_description": "About half of central Utsunomiya burned in July 1945. The Great Ginkgo of Asahimachi, 6.2 metres round.",
+  "question_meta": "In Utsunomiya it is the Great Ginkgo of Asahimachi, 6.2 metres round. The age given for it is roughly 400 years.",
+  "question_answer": "In Utsunomiya it is the Great Ginkgo of Asahimachi, 6.2 metres round. The age given for it is roughly 400 years.",
+  "question_context": "The air raid was in the night of 12 July 1945. The ginkgo was black afterwards. When green leaves came out the next spring, it became the sign that the city would recover too. It turns yellow in the first half of November, and you can come at any hour, because it stands on a street corner. Ginkgos came to Japan from China, and temples and shrines planted them. The species has separate male and female trees. In autumn the whole crown turns one clear yellow, and most of the leaves come down within a short time. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2023 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Great Ginkgo of Asahimachi?",
+      "a": "You can recognise it by the raised bank it stands on, the last piece of the castle's earth wall here. It is at the northwest corner of the crossing on Icho-dori. Free, always open, on a street corner in the city centre."
+    }
+  ],
+  "oldest_tree_id": "uts_001",
+  "hero_tree_id": "uts_001",
+  "trees": [
+    {
+      "id": "uts_001",
+      "name": "The Great Ginkgo of Asahimachi",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Roughly 400 years",
+      "age_basis": "source",
+      "girth_cm": 620,
+      "height_m": 33.0,
+      "location": {
+        "address": "Chuo 1-chome, Utsunomiya, Tochigi, Japan",
+        "latitude": 36.55756,
+        "longitude": 139.88298,
+        "neighbourhood": "Chuo"
+      },
+      "story": "This ginkgo was burned black in the air raid of 12 July 1945, which destroyed about half of central Utsunomiya. The next spring it put out green leaves, and it became the city's sign of recovery. It stands on what is left of the castle's earth wall, about 33 metres high, above a busy crossing.",
+      "how_to_recognise": "You can recognise it by the raised bank it stands on, the last piece of the castle's earth wall here. It is at the northwest corner of the crossing on Icho-dori.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/asahimachi-ichou.html",
+        "https://ja.wikipedia.org/wiki/旭町の大いちょう",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open, on a street corner in the city centre.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early to mid November, when it turns yellow"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 13 m onto the crown seen on Esri World Imagery, image of 2023-11-25.",
+      "verify_notes": "Alive: Commons photographs near the pin up to February 2025; yellow crown on imagery of 25 November 2023. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

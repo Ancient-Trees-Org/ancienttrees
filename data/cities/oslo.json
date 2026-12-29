@@ -488,6 +488,138 @@
         "taken_month": 12,
         "taken_month_basis": "file date 2023-12-28"
       }
+    },
+    {
+      "id": "osl_011",
+      "name": "The Oak of John Colletts plass",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "John Colletts plass, Oslo",
+        "latitude": 59.940855,
+        "longitude": 10.73018,
+        "neighbourhood": "Ullevål Hageby"
+      },
+      "story": "This oak has a whole lawn to itself beside a tram stop, and it uses the room. Its lowest branches spread out close to the grass. It was protected on 2 July 1965.",
+      "how_to_recognise": "You can recognise it by the wide crown on a sloping lawn, behind a low black fence. It stands on the east side of John Colletts plass, close to the tram stop.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002162",
+        "https://no.wikipedia.org/wiki/John_Colletts_all%C3%A9_(Oslo)"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002162"
+      },
+      "access": "Free to see from the pavement at John Colletts plass.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002162, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 2 July 1965 (Naturbase; no.wikipedia, John Colletts allé). Photographed in full leaf on 16 August 2023. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+      "location_site": "John Colletts plass",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/John_Collets_alle_6_naturminne_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Far min, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:John_Collets_alle_6_naturminne_01.jpg",
+        "status": "approved",
+        "width": 3234,
+        "height": 2252,
+        "taken_month": 8,
+        "taken_month_basis": "file date 2023-08-16"
+      }
+    },
+    {
+      "id": "osl_012",
+      "name": "The Oaks of Solvang",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Sognsveien 94, Oslo",
+        "latitude": 59.955095,
+        "longitude": 10.730493,
+        "neighbourhood": "Sogn"
+      },
+      "story": "Two protected oaks stand at the edge of the Solvang allotment gardens, among painted garden cabins. The register once listed them as Sognsveien 92. That is the name you will still find on older lists.",
+      "how_to_recognise": "You can recognise it by the two oaks beside the road, with small red and yellow cabins behind them. They stand at Sognsveien 94, by the allotments.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002164"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002164"
+      },
+      "access": "Free to see from Sognsveien.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002164, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Two oaks, formerly named Sognsveien 92 naturminne. Photographed 10 May 2016 and 29 December 2023. The point is the middle of the protected area with both trees. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+      "location_site": "Solvang kolonihager",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sognsveien_92.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jan-Tore Egge, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Sognsveien_92.jpg",
+        "status": "approved",
+        "width": 1887,
+        "height": 1686,
+        "taken_month": 5,
+        "taken_month_basis": "file date 2016-05-10"
+      }
+    },
+    {
+      "id": "osl_013",
+      "name": "The Oak of Risalléen",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 280 to 330 years",
+      "age_min": 284,
+      "age_max": 334,
+      "age_basis": "source",
+      "location": {
+        "address": "Risalléen 6, Oslo",
+        "latitude": 59.944839,
+        "longitude": 10.703637,
+        "neighbourhood": "Ris"
+      },
+      "story": "The register moved this oak to another garden. It was protected in 1953 as the oak of Risalléen 8B, but it actually grows on the plot of number 6. In 1992 it was put at 250 to 300 years old. It has a few hollows, which suits the insects, and it was found to be in very good condition.",
+      "how_to_recognise": "You can recognise it by the tall crown over the narrow lane, taller than the houses on either side. It stands on the plot of Risalléen 6.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002172",
+        "https://no.wikipedia.org/wiki/Risall%C3%A9en_8B_naturminne"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002172"
+      },
+      "access": "In a private garden. Look from the lane and do not enter.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002172, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 26 June 1953; 250 to 300 years in 1992 (no.wikipedia). Photographed 28 December 2023 from the lane. Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Risall%C3%A9en_8B_naturminne_02.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Far min, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Risall%C3%A9en_8B_naturminne_02.jpg",
+        "status": "approved",
+        "width": 2252,
+        "height": 4000,
+        "taken_month": 12,
+        "taken_month_basis": "file date 2023-12-28"
+      }
     }
   ]
 }

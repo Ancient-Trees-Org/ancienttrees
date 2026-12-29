@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "plz_001",
+  "oldest_tree_id": "plz_001",
+  "city": "Plzeň",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Plzeň is known for its beer, and it has an oak worth a detour. The tree stands high in the zoo and botanical garden, looking out over the valley of the Mže. It was a big old oak long before there was a garden here. In 2004 a Japanese architect, Eishim Harada, built a stone garden around it, so a Czech oak of over 400 years now belongs to a Japanese landscape.",
+  "meta_description": "Körner's Oak in Plzeň Zoo: over 400 years old and 7.65 metres round, with a Japanese garden built around it.",
+  "question_meta": "The remarkable tree of Plzeň is Körner's Oak in Plzeň Zoo, 7.65 metres round and 30 metres tall.",
+  "question_answer": "The remarkable tree of Plzeň is Körner's Oak in Plzeň Zoo, a pedunculate oak, 7.65 metres round and 30 metres tall. Paid entry, inside the zoo and botanical garden.",
+  "question_context": "This oak has been part of a garden twice. In the 1920s the garden architect Josef Kumpán designed a private garden here and worked the lone oak into his plan. In 2004 Harada did the same with his stone garden, called Shōwa-en. The oak was treated in 1996 and protected in 1997. You need a ticket for the zoo to reach it. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and can be a few metres off. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Körner's Oak in Plzeň Zoo?",
+      "a": "Over 400 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.65 metres round and 30 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Paid entry, inside the zoo and botanical garden."
+    }
+  ],
+  "trees": [
+    {
+      "id": "plz_001",
+      "name": "Körner's Oak in Plzeň Zoo",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 400 years",
+      "age_min": 400,
+      "age_max": 450,
+      "girth_cm": 765,
+      "height_m": 30,
+      "paid_entry": true,
+      "location": {
+        "address": "Zoological and Botanical Garden, Plzeň",
+        "latitude": 49.759557,
+        "longitude": 13.359328,
+        "neighbourhood": "Lochotín"
+      },
+      "story": "The Japanese garden of Plzeň Zoo was designed around this oak. In 2004 the architect Eishim Harada made it part of his stone garden. The oak is over 400 years old and 7.65 metres round, and it looks out over the valley of the Mže.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.65 metres round. It stands above the zoo, at the stone garden of the Japanese garden.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102363&outFields=*&f=html"
+      },
+      "access": "Paid entry, inside the zoo and botanical garden.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 102363), checked on the state aerial photograph of 2025-06-14 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-14. Girth 765 cm and height about 30 m (1998).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/K%C3%B6rner%C5%AFv_dub_(Plze%C5%88)",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102363&outFields=*&f=html"
+      ]
+    }
+  ]
+}

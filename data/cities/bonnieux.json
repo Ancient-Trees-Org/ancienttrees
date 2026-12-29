@@ -1,0 +1,210 @@
+{
+  "city": "Bonnieux",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Cedars belong to Bonnieux. Three of them stand on the terrace of the old church at the very top of the village, and on the ridge behind it a whole forest was sown with seed brought from the Atlas mountains of Algeria. Around it, the villages of the Luberon keep trees of their own: hackberries on the square in Goult, a horse chestnut of the Revolution below its château, and a rare pear by the Régalon gorge.",
+  "meta_description": "The cedars of Bonnieux at the old church and in the Luberon's cedar forest, with the hackberries and the liberty chestnut of Goult.",
+  "question_meta": "The oldest is probably the horse chestnut of Goult, by tradition a liberty tree of the French Revolution, about 230 years ago.",
+  "question_answer": "The oldest tree here with a story to date it is the horse chestnut below the château of Goult, by local tradition a liberty tree from the French Revolution.",
+  "question_context": "Cedars grow fast in the Luberon, and people tend to guess them too old. A core drilled from one at Buoux, more than four metres round, had only 114 rings. So for the trees at the church of Bonnieux and in the cedar forest we give a girth and no age. The forest itself was sown in the 1860s, which sets a limit for the tree with four trunks. You walk to it from the car park at the top of the road. In summer the forest paths of the Vaucluse can be closed on days with high fire risk, so look at the daily map before you go. The cedar at Buoux is not on this page, because it stands in the courtyard of a centre for school groups. The hackberries of Goult are simply part of the village, and you can sit under them with a coffee. The wild-looking pear near the Régalon gorge is the smallest tree of the group and the rarest at that size.",
+  "faq": [
+    {
+      "q": "Where is the cedar forest of Bonnieux?",
+      "a": "On the ridge of the Petit Luberon, south of the village. A road leads up to a car park, and the paths from there are nearly flat."
+    },
+    {
+      "q": "Can I walk up to the cedars at the old church?",
+      "a": "Yes. A flight of steps leads from the village to the terrace, which is open to everyone."
+    },
+    {
+      "q": "Is the forest open in summer?",
+      "a": "Not always. On days with a high risk of fire the paths can be closed. The Vaucluse prefecture publishes a map each day in summer."
+    }
+  ],
+  "hero_tree_id": "bnx_001",
+  "trees": [
+    {
+      "id": "bnx_001",
+      "name": "The Cedars of Bonnieux",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "story": "Three Atlas cedars tower over the old church at the top of Bonnieux, and people climb the steps for the view from under them. The largest is 5.35 metres round.",
+      "how_to_recognise": "You can recognise them as the three spreading, blue-green cedars on the terrace beside the old church, the highest point of the village.",
+      "access": "Free, at the top of the steps to the old church.",
+      "location": {
+        "address": "Bonnieux, France",
+        "latitude": 43.823383,
+        "longitude": 5.309093,
+        "neighbourhood": "Bonnieux"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 535,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-020-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "bnx_002",
+      "name": "The Four-Trunked Cedar of Bonnieux",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "story": "Four trunks rise straight up from a single stump and make this Atlas cedar a candlestick 21 metres high. It is 6.95 metres round, in the cedar forest on the ridge of the Petit Luberon.",
+      "how_to_recognise": "You can recognise it by the four straight trunks on one base, each about 1.85 metres round. No other cedar in the forest has that shape.",
+      "access": "Free, on foot, in the cedar forest above Bonnieux. Forest paths can close in summer when fire risk is high.",
+      "location": {
+        "address": "Bonnieux, France",
+        "latitude": 43.801567,
+        "longitude": 5.271089,
+        "neighbourhood": "Bonnieux"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 695,
+      "height_m": 21.5,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-020-08",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "bnx_004",
+      "name": "The Hackberries of Goult",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "Seventeen Mediterranean hackberries shade the Place de la Libération in Goult, and the thickest is 3.85 metres round. The village planted hackberries on its squares and streets one generation after another, so there are trees here of every age.",
+      "how_to_recognise": "You can recognise them by the smooth grey bark, like an elephant's leg. They stand around the square in front of the church.",
+      "access": "Free, on the village square.",
+      "location": {
+        "address": "Goult, France",
+        "latitude": 43.863099,
+        "longitude": 5.243555,
+        "neighbourhood": "Goult"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 385,
+      "height_m": 12.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-051-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "bnx_005",
+      "name": "The Liberty Chestnut of Goult",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "story": "By local tradition this horse chestnut is a tree of liberty, planted at the time of the French Revolution. It stands below the château of Goult and is 3.2 metres round and 16 metres high.",
+      "how_to_recognise": "You can recognise it by the large leaves with seven fingers. It stands beside the car park below the château.",
+      "access": "Free, below the château in the village.",
+      "location": {
+        "address": "Goult, France",
+        "latitude": 43.862516,
+        "longitude": 5.244672,
+        "neighbourhood": "Goult"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 320,
+      "height_m": 16.0,
+      "best_time": {
+        "months": [
+          4,
+          5
+        ],
+        "kind": "flowers",
+        "label": "late April and May, when the white candles open"
+      },
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-051-09",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "bnx_006",
+      "name": "The Pear of the Régalon Gorge",
+      "species": "Almond-leaved Pear (Pyrus spinosa)",
+      "story": "Almond-leaved pears are usually shrubs. This one, at the entrance to the Régalon gorge, is 2.95 metres round and 17 metres high. Goats and sheep once browsed its kind all over the Luberon.",
+      "how_to_recognise": "You can recognise it by its narrow, greyish leaves, more like an almond's than a pear's. It stands by the open area where the path to the gorge begins.",
+      "access": "Free, near the car park of the Gorges de Régalon, Cheval-Blanc. The gorge closes when fire risk or rain makes it unsafe.",
+      "location": {
+        "address": "Cheval-Blanc, France",
+        "latitude": 43.764166,
+        "longitude": 5.157105,
+        "neighbourhood": "Cheval-Blanc"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 295,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-038-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ],
+  "oldest_tree_id": "bnx_005"
+}

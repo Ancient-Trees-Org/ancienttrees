@@ -282,7 +282,7 @@
    "host": "www.up.pt",
    "noted": "2026-08-09",
    "symptom": "hangs: no response at all, burns the full 20s timeout on /jardimbotanico/ (other up.pt subdomains are fine)",
-   "workaround": "mhnc.up.pt serves the Jardim Botanico do Porto pages and its /pt/contactos/ page carries the addresses (jardimbotanico@mhnc.up.pt); jardimbotanico.up.pt itself fails fast with a TLS/DNS error, which is cheap rather than harmful"
+   "workaround": "mhnc.up.pt serves the Jardim Botanico do Porto pages and its /pt/contactos/ page carries the addresses (an address at mhnc.up.pt); jardimbotanico.up.pt itself fails fast with a TLS/DNS error, which is cheap rather than harmful"
   },
   "www.cagliaritoday.it": {
    "host": "www.cagliaritoday.it",
@@ -668,6 +668,24 @@
    "host": "file.localdata.go.kr",
    "what": "South Korea's nationwide protected-tree list: 403 to a script and to a browser (2026-12-29).",
    "workaround": "The city and district lists on data.go.kr and data.seoul.go.kr, named in data/register-scouting.json.",
+   "date": "2026-12-29"
+  },
+  "dados.recife.pe.gov.br": {
+   "behaviour": "The city's open data portal times out on every page and file (curl -m 20, exit 28), four tries.",
+   "seen": "2026-12-29",
+   "cost": "2 minutes",
+   "workaround": "web.archive.org holds the dataset pages and the CSV and GeoJSON files of 2024 and 2025."
+  },
+  "repositorio.ufpe.br": {
+   "behaviour": "Times out on item pages and PDFs.",
+   "seen": "2026-12-29",
+   "cost": "1 minute",
+   "workaround": "web.archive.org holds the PDFs; download in the background with a long timeout, they are 10 MB and more."
+  },
+  "catalogo.idpc.gov.co": {
+   "host": "catalogo.idpc.gov.co",
+   "what": "hangs; curl gets no PDF even at 540 s",
+   "workaround": "Bogotá's heritage-tree book. Use the botanical garden's register on geoportal.jbb.gov.co and its documents on jbb.gov.co.",
    "date": "2026-12-29"
   }
  }

@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "bdn_001",
+  "oldest_tree_id": "bdn_001",
+  "city": "Baldersnäs",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Big elms have become rare because of elm disease. This one, 5.8 metres round, was still healthy when the county measured it in 2012. It stands in the park of the manor of Baldersnäs, which is now a hotel. In the park of the manor hotel, a nature reserve with footpaths. You can recognise it by the trunk, 5.8 metres round. It stands on the open lawn of the manor park, about 30 metres from the path.",
+  "meta_description": "The Great Elm of Baldersnäs: Big elms have become rare because of elm.",
+  "question_meta": "The remarkable tree we map in Baldersnäs: The Great Elm of Baldersnäs.",
+  "question_answer": "In Baldersnäs we map The Great Elm of Baldersnäs. park of Baldersnäs Herrgård, Dals Långed, 5.80 metres round.",
+  "question_context": "The Great Elm of Baldersnäs was 5.80 metres round when it was measured in 2012. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. In the park of the manor hotel, a nature reserve with footpaths. The nearest other trees on our map are The Great Oak of Läckö in Läckö, about 63 km away in a straight line, and The Great Oak of Tunhem in Västra Tunhem, about 73 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
+  "faq": [
+    {
+      "q": "Can you visit The Great Elm of Baldersnäs?",
+      "a": "In the park of the manor hotel, a nature reserve with footpaths."
+    },
+    {
+      "q": "How do you recognise The Great Elm of Baldersnäs?",
+      "a": "You can recognise it by the trunk, 5.8 metres round. It stands on the open lawn of the manor park, about 30 metres from the path."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Great Elm of Baldersnäs was 5.80 metres round when it was measured in 2012."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bdn_001",
+      "name": "The Great Elm of Baldersnäs",
+      "species": "Wych Elm (Ulmus glabra)",
+      "age_estimate": "not documented",
+      "girth_cm": 580,
+      "location": {
+        "address": "park of Baldersnäs Herrgård, Dals Långed",
+        "latitude": 58.962859,
+        "longitude": 12.278452,
+        "neighbourhood": "park of Baldersnäs Herrgård"
+      },
+      "story": "Big elms have become rare because of elm disease. This one, 5.8 metres round, was still healthy when the county measured it in 2012. It stands in the park of the manor of Baldersnäs, which is now a hotel.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.8 metres round. It stands on the open lawn of the manor park, about 30 metres from the path.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Västra Götaland tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34"
+      },
+      "access": "In the park of the manor hotel, a nature reserve with footpaths.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstO.404, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstO.404, 580 cm, last visit 2012-01-14. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A full, pale crown on the lawn at the point, with the look of an elm in spring. Healthy in 2012; elm disease is the risk.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

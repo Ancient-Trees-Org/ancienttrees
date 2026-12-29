@@ -338,7 +338,7 @@
       "profile_public": true
     },
     {
-      "user_id": "032767ea-3b0b-45c3-8bea-48d74fe01551",
+      "user_id": "p_d00d72ab54e49aca19cb8386",
       "place_slug": "dresden",
       "place_name": "Dresden",
       "public": false,
@@ -363,7 +363,7 @@
       "profile_public": true
     },
     {
-      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
+      "user_id": "p_0ddef0e98eb66d46e84f8d2c",
       "place_slug": "glasgow",
       "place_name": "Glasgow",
       "public": false,
@@ -742,7 +742,7 @@
         "7ea8d1fadf5ba64fec89846ed3c3fd45f7aba5a4bb014d95d401746757b532e0",
         "af89cba69db03b1b3fd8a466e3c9d6e9b19de15cde35d4ae5ec6ea18dfbfd1d7"
       ],
-      "linked_user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b"
+      "linked_user_id": "p_742e4f4b38d1bead996f5a7d"
     },
     {
       "user_id": null,
@@ -793,7 +793,7 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     },
     {
       "user_id": null,
@@ -807,7 +807,7 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     },
     {
       "user_id": null,
@@ -821,7 +821,7 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     },
     {
       "user_id": null,
@@ -835,12 +835,12 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     }
   ],
   "invited": [
     {
-      "user_id": "daa8cd52-0000-0000-0000-000000000000",
+      "user_id": "p_95a544dc0149d2691022c232",
       "place_slug": "*",
       "place_name": "*",
       "date": "2026-10-02",
@@ -5319,6 +5319,36 @@
         "The Weeping Tree of Umm Suqeim"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_582b5f9fd57bec439d07e6e1",
+      "place_slug": "petaluma",
+      "place_name": "Petaluma",
+      "date": "2026-12-29",
+      "trees": [
+        "The Pepper Tree of Eighth Street"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_1914fcf0f90ea6968f3cfe0c",
+      "place_slug": "karystos",
+      "place_name": "Karystos",
+      "date": "2026-12-29",
+      "trees": [
+        "The Dead Chestnut of Mount Ochi"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_df00ba826f2865861ce97d61",
+      "place_slug": "molvizar",
+      "place_name": "Molvízar",
+      "date": "2026-12-29",
+      "trees": [
+        "The Carob of Camino del Arco"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
@@ -6255,7 +6285,8 @@
         "sto_016",
         "sto_017",
         "sto_018",
-        "sto_019"
+        "sto_019",
+        "sto_020"
       ],
       "since": "2026-10-06",
       "mailed": [
@@ -6276,7 +6307,11 @@
           "to": "mail:Daniel Daggfeldt"
         }
       ],
-      "owed": {}
+      "owed": {
+        "mail:Daniel Daggfeldt": [
+          "sto_020"
+        ]
+      }
     },
     "brighton": {
       "trees": [
@@ -6773,7 +6808,14 @@
         "akl_004",
         "akl_005",
         "akl_006",
-        "akl_007"
+        "akl_007",
+        "akl_008",
+        "akl_009",
+        "akl_010",
+        "akl_011",
+        "akl_012",
+        "akl_013",
+        "akl_014"
       ],
       "since": "2026-11-15",
       "mailed": [
@@ -6786,7 +6828,17 @@
           "to": "p_4a3e8be0cafb822ba00b39d3"
         }
       ],
-      "owed": {}
+      "owed": {
+        "p_4a3e8be0cafb822ba00b39d3": [
+          "akl_008",
+          "akl_009",
+          "akl_010",
+          "akl_011",
+          "akl_012",
+          "akl_013",
+          "akl_014"
+        ]
+      }
     },
     "melbourne": {
       "trees": [
@@ -7426,14 +7478,18 @@
         "mex_010",
         "mex_011",
         "mex_012",
-        "mex_013"
+        "mex_013",
+        "mex_014",
+        "mex_015"
       ],
       "since": "2026-11-24",
       "mailed": [],
       "owed": {
         "p_b21b1a471219a6cf05cfddd3": [
           "mex_012",
-          "mex_013"
+          "mex_013",
+          "mex_014",
+          "mex_015"
         ]
       }
     },
@@ -8308,7 +8364,8 @@
         "per_011",
         "per_012",
         "per_013",
-        "per_014"
+        "per_014",
+        "per_015"
       ],
       "since": "2026-12-14",
       "mailed": [
@@ -8321,7 +8378,11 @@
           "to": "p_3d179648f52a09618fc8b912"
         }
       ],
-      "owed": {}
+      "owed": {
+        "p_3d179648f52a09618fc8b912": [
+          "per_015"
+        ]
+      }
     },
     "franklin-tennessee": {
       "trees": [
@@ -8361,11 +8422,32 @@
         "seo_007",
         "seo_008",
         "seo_009",
-        "seo_010"
+        "seo_010",
+        "seo_011",
+        "seo_012",
+        "seo_013",
+        "seo_014",
+        "seo_015",
+        "seo_016",
+        "seo_017",
+        "seo_018",
+        "seo_019"
       ],
       "since": "2026-12-20",
       "mailed": [],
-      "owed": {}
+      "owed": {
+        "p_db04c8fdd8186832a156a36a": [
+          "seo_011",
+          "seo_012",
+          "seo_013",
+          "seo_014",
+          "seo_015",
+          "seo_016",
+          "seo_017",
+          "seo_018",
+          "seo_019"
+        ]
+      }
     },
     "split": {
       "trees": [
@@ -8381,10 +8463,28 @@
     },
     "cape-town": {
       "trees": [
-        "cpt_001"
+        "cpt_001",
+        "cpt_002",
+        "cpt_003",
+        "cpt_004",
+        "cpt_005",
+        "cpt_006",
+        "cpt_007",
+        "cpt_008"
       ],
       "since": "2026-12-25",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_845315f9bf7e4da0fb9568e9": [
+          "cpt_002",
+          "cpt_003",
+          "cpt_004",
+          "cpt_005",
+          "cpt_006",
+          "cpt_007",
+          "cpt_008"
+        ]
+      }
     },
     "boulder": {
       "trees": [

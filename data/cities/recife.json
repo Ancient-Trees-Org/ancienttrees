@@ -1,0 +1,438 @@
+{
+  "city": "Recife",
+  "country": "Brazil",
+  "status": "needs_curation",
+  "intro": "In the 1970s Recife moved the channel of its river to save a baobab. The tree still stands on the bank, with a trunk 17 metres round and a small park of its own. The city protects 71 trees by decree, and 14 of them are baobabs. One grows on a roundabout behind a market, another across from the governor's palace. In Fundão the neighbours sweep around theirs every other day.",
+  "meta_description": "The great baobabs of Recife and other old trees: the one that moved a river, the Barriguda of Fundão and a jackfruit planted at the end of slavery.",
+  "question_meta": "The oldest tree in Recife may be the Barriguda, a baobab in Fundão that residents put at more than 200 years.",
+  "question_answer": "The oldest tree in Recife may be the Barriguda, a baobab in Fundão. Residents say it was planted by enslaved people more than 200 years ago, but others in the street say about 100, and the city gives no age.",
+  "question_context": "The baobab comes from Africa, and Recife has at least 150 of them by the city's own count. Some of the seeds have a known story. A doctor brought them from Senegal in 1872, a professor from Guinea-Bissau in the early 1990s, and a dentist in Encruzilhada raised seedlings in his garden that now stand in squares around the city. The university campus alone has about twenty. Recife has protected single trees by decree since the 1970s, and most of the trees here are on that list. Being on it does not always help. In October 2026 two trees in Casa Amarela lost their protection and were felled. The easiest baobab to visit is the one in the Jardim do Baobá, beside the river in Graças. The one in Praça da República is in the old centre. The baobab of Encruzilhada goes well with a visit to the market, which is right beside it.",
+  "faq": [
+    {
+      "q": "Where is the biggest baobab in Recife?",
+      "a": "In the Jardim do Baobá in Graças, a small park on the Capibaribe. Its trunk is 17 metres round."
+    },
+    {
+      "q": "Why are there so many baobabs in Recife?",
+      "a": "People kept bringing seeds from Africa. Tradition says enslaved Africans planted some of the trees, and later a doctor, a dentist and a professor grew others."
+    },
+    {
+      "q": "Are they free to visit?",
+      "a": "Yes. They stand in streets, squares and parks. Praça da República has a railing that can be locked, but you can see the baobab from the pavement."
+    }
+  ],
+  "hero_tree_id": "rec_001",
+  "oldest_tree_id": "rec_003",
+  "trees": [
+    {
+      "id": "rec_001",
+      "name": "The Baobab of the Jardim do Baobá",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "about 100 years, by estimate",
+      "age_min": 90,
+      "age_max": 130,
+      "age_basis": "source",
+      "girth_cm": 1700,
+      "height_m": 17.5,
+      "location": {
+        "address": "Jardim do Baobá, Rua Madre Loyola, Graças, Recife",
+        "latitude": -8.041405,
+        "longitude": -34.90453,
+        "neighbourhood": "Graças"
+      },
+      "story": "The bend in the river here is this baobab's doing. In the 1970s the Capibaribe was to be dug out against the floods, and the tree was in the way. People protested, led by a professor, and the government moved the channel around it. In the flood of 1975 the water took the mango trees beside it, but the baobab did not move. After that it stood for decades on waste ground behind a restaurant, where hardly anybody saw it.\n\nIn 2016 the city made a small park around it, with a floating pier on the river. The trunk is 17 metres round, about as much as the tree is high.",
+      "how_to_recognise": "You can recognise it by its enormous grey trunk, 17 metres round, on the river bank. It stands in the middle of the Jardim do Baobá, close to the floating pier.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://www.osbaobas.com.br/raízes",
+        "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/24002-a-capital-dos-baobas.pdf",
+        "https://oxerecife.com.br/jardim-do-baoba-esta-detonado/",
+        "https://oxerecife.com.br/no-caminho-dos-baobas/",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html"
+      ],
+      "access": "Free, in an open public park on the river.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap, with the GPS of a photograph taken at the tree 14 metres away (iNaturalist)",
+      "verify_notes": "City list no. 13, decree 14.288/88. Girth 17 m in both the UFPE study of 2016 and the baobab survey of 2019 to 2025, which gives 17.5 m high and about 100 years.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_002",
+      "name": "The Baobab of Praça da República",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "100 to 150 years, accounts differ",
+      "age_min": 100,
+      "age_max": 154,
+      "age_basis": "source",
+      "girth_cm": 1400,
+      "height_m": 12,
+      "location": {
+        "address": "Praça da República, Santo Antônio, Recife",
+        "latitude": -8.060513,
+        "longitude": -34.877314,
+        "neighbourhood": "Santo Antônio"
+      },
+      "story": "The poet João Cabral de Melo Neto wrote a poem about this baobab. In parts of Africa poets were buried inside the trunk of a baobab, and he had that in mind here. The photographer Pierre Verger took its picture in 1947. When the city started a campaign for its baobabs in 1980, the governor, the mayor and the National Ballet of Senegal all came to this tree.\n\nOne account says it grew from seeds that a doctor brought from Senegal in 1872. Others think it was planted early in the last century. The trunk is about 14 metres round.",
+      "how_to_recognise": "You can recognise it by its huge swollen trunk, much wider than any other in the square. It stands in Praça da República, opposite the governor's palace.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://www.osbaobas.com.br/raízes",
+        "https://journals.ufrpe.br/index.php/apca/article/download/42/40/175",
+        "https://oxerecife.com.br/em-frente-ao-campo-das-princesas-praca-da-republica-impede-acesso-de-mortais-comuns/",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html"
+      ],
+      "access": "Free. The square has a railing, and the gates have been found locked. You can see the tree well from the pavement.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap, with the GPS of a photograph taken at the tree on 31 October 2026 (iNaturalist)",
+      "verify_notes": "City list no. 20. Photographed alive on 31 October 2026. Girth 11 m at 1.30 m in 2004 (UFRPE), 14 m in the survey of 2019 to 2025, which gives 12 m high and about 100 years. Gates locked in 2023 (OxeRecife).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_003",
+      "name": "The Barriguda of Fundão",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "100 to more than 200 years, by local accounts",
+      "age_min": 100,
+      "age_max": 220,
+      "age_basis": "source",
+      "height_m": 22,
+      "location": {
+        "address": "Rua Coronel Urbano Ribeiro de Sena, Fundão, Recife",
+        "latitude": -8.016696,
+        "longitude": -34.886168,
+        "neighbourhood": "Fundão"
+      },
+      "story": "In Fundão a pharmacy, a market and a football team are all named after this baobab. People here call it the Barriguda, the one with the big belly. They say enslaved people planted it more than 200 years ago. Others in the street say it is about 100, and the city gives no age at all.\n\nThe foot of the tree was once a place to dump rubbish. Now there is a garden with a railing, and neighbours sweep in and around the trunk every other day. On Sundays there is music under it.",
+      "how_to_recognise": "You can recognise it by its fat trunk and its height, about 22 metres, far above the houses. It stands in the street itself, inside a railing with a small garden.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf"
+      ],
+      "access": "Free, in a public street. The trunk is behind a low railing.",
+      "location_precision": "confirmed",
+      "pin_source": "The city's own point, on a single large crown on aerial imagery",
+      "verify_notes": "City list no. 7, decree 14.288/88. Alive in October 2026 (Diario de Pernambuco): 22 m high, more than 200 years by residents. Residents told the UFPE study of 2016 about 100 years. A crown stands at the pin on aerial imagery.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_004",
+      "name": "The Baobab of Casa Forte",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Rua Marquês de Tamandaré, Casa Forte, Recife",
+        "latitude": -8.032664,
+        "longitude": -34.924881,
+        "neighbourhood": "Casa Forte"
+      },
+      "story": "In 1874 a doctor put a notice in a Recife newspaper. He had given away baobab seeds from Dakar, and they were to be planted in Casa Forte. More than a hundred years later an engineer showed a historian this tree in Casa Forte. The engineer turned out to be a descendant of that same doctor, and he had never heard of the seeds. Whether this baobab grew from one of them, nobody can say.",
+      "how_to_recognise": "You can recognise it by its thick smooth grey trunk beside the street. It stands along Rua Marquês de Tamandaré, across from number 160.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html"
+      ],
+      "access": "Free, along a public street.",
+      "location_precision": "confirmed",
+      "pin_source": "The city's own point, on a large street crown on aerial imagery",
+      "verify_notes": "City list no. 1, decree 14.288/88. The baobab of Casa Forte is on the city's current list as reported in October 2026. The story is told by the UFPE study of 2016, after a historian's article of 1986. A crown stands at the pin on aerial imagery.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_005",
+      "name": "The Baobab of Encruzilhada",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Praça do Baobá da Encruzilhada, Encruzilhada, Recife",
+        "latitude": -8.036207,
+        "longitude": -34.892397,
+        "neighbourhood": "Encruzilhada"
+      },
+      "story": "This baobab started out in a dentist's garden. He had a summer house in Porto de Galinhas, brought home some fruits from a baobab there, and grew the seeds behind his house in Encruzilhada. His seedlings ended up in squares all over Recife. This one has the roundabout behind the market to itself, and the place is now called after it, Praça do Baobá. Fairs are held around the trunk.",
+      "how_to_recognise": "You can recognise it by its thick grey trunk in the middle of a roundabout. It stands behind the Mercado da Encruzilhada.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html",
+        "https://oxerecife.com.br/brasilidades-feira-criativa-tem-mais-uma-edicao-dessa-vez-no-baoba-da-encruzilhada/"
+      ],
+      "access": "Free, on a public roundabout behind the market. Mind the traffic.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap, on a large crown on the roundabout on aerial imagery",
+      "verify_notes": "City list no. 37, decree 18.862/01. On the city's current list as reported in October 2026. Origin told by the UFPE study of 2016. A crown stands at the pin on aerial imagery.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_006",
+      "name": "The Baobab of the Law Faculty",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "about 40 years",
+      "age_min": 38,
+      "age_max": 46,
+      "age_basis": "source",
+      "girth_cm": 800,
+      "height_m": 19,
+      "location_site": {
+        "name": "Praça Adolfo Cirne",
+        "radius_m": 50
+      },
+      "location": {
+        "address": "Praça Adolfo Cirne, Boa Vista, Recife",
+        "latitude": -8.057983,
+        "longitude": -34.882757,
+        "neighbourhood": "Boa Vista"
+      },
+      "story": "This trunk is already eight metres round, and the tree was only planted in the 1980s. It came as a seedling from a dentist in the city who grew baobabs in his garden. A plaque gives its name in Yoruba, Igi Oxè. There are two more baobabs in the square, both smaller. We could not tell for certain which crown is which from above, so look for the thickest one.",
+      "how_to_recognise": "You can recognise it as the largest of the three baobabs in the square, about 19 metres high, with a plaque. It stands in front of the old law faculty.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://www.osbaobas.com.br/raízes",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html"
+      ],
+      "access": "Free, in the square in front of the law faculty.",
+      "location_precision": "approximate",
+      "pin_source": "The city's own point; there are three baobabs in the square",
+      "verify_notes": "City list no. 43, decree 20.041/03. Survey of 2019 to 2025: 19 m high, 8 m round, planted between 1986 and 1988. The baobab of Boa Vista is on the city's list as reported in October 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_007",
+      "name": "The Baobab of the University Campus",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "about 35 years",
+      "age_min": 30,
+      "age_max": 37,
+      "age_basis": "source",
+      "location_site": {
+        "name": "UFPE campus",
+        "radius_m": 50
+      },
+      "location": {
+        "address": "Centro de Ciências Sociais Aplicadas, UFPE campus, Cidade Universitária, Recife",
+        "latitude": -8.048706,
+        "longitude": -34.950907,
+        "neighbourhood": "Cidade Universitária"
+      },
+      "story": "A professor came home from Guinea-Bissau in the early 1990s with baobab seeds, and this tree grew from one of them. It has company. About twenty baobabs stand on this campus, and the university has laid out a walk that takes you past them. This is the one at the entrance of the social sciences building. The pin is close, but not exactly on the trunk.",
+      "how_to_recognise": "You can recognise it by its smooth grey trunk, thick at the foot. It stands by the entrance of the Centro de Ciências Sociais Aplicadas.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://oxerecife.com.br/ufpe-tera-trilha-ecologica-pela-maior-concentracao-de-baobas-do-brasil/",
+        "https://oxerecife.com.br/circuito-dos-baobas-mobiliza-o-campus-da-ufpe-inscreva-se-para-o-passeio/",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html"
+      ],
+      "access": "Free, on the open grounds of the university.",
+      "location_precision": "approximate",
+      "pin_source": "The city's own point, near the entrance of the building",
+      "verify_notes": "City list no. 36, decree 18.862/01. The baobab of Cidade Universitária is on the city's list as reported in October 2026. Seeds brought by a professor in the early 1990s (UFPE study of 2016). Another baobab on the campus is given as 60 years old; that is not this one.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_008",
+      "name": "The Jackfruit of Várzea",
+      "species": "Jackfruit (Artocarpus heterophyllus)",
+      "age_estimate": "about 138 years, by local account",
+      "age_min": 138,
+      "age_max": 139,
+      "age_basis": "source",
+      "location_site": {
+        "name": "Conjunto Morada Verde",
+        "radius_m": 50
+      },
+      "location": {
+        "address": "Rua Mário Campelo, Várzea, Recife",
+        "latitude": -8.05104,
+        "longitude": -34.9596,
+        "neighbourhood": "Várzea"
+      },
+      "story": "Feliciana was sitting in front of her house eating a jackfruit when a neighbour rode up with the news. It was May 1888, and slavery had been abolished in Brazil. She had been enslaved herself, and was freed when she married a French engineer. She planted one of the seeds on the spot, for everyone who had lived and died in captivity. That is how Várzea tells it, and this is the tree.\n\nHer house is gone. When flats were built here, a teacher and her pupils made a ring around the tree so that it would not be cut down. In August 2022 it was cut back to the trunk and two thick limbs. The people in the flats stopped the work and asked the city to protect it. We only know the street, so the pin is not exact.",
+      "how_to_recognise": "You can recognise it by its thick old trunk with two heavy limbs in the shape of a V, squeezed between a wall and a block of flats. It stands along Rua Mário Campelo.",
+      "verified_sources": [
+        "https://oxerecife.com.br/parem-de-derrubar-arvores-365-jaqueira-historica-degolada-movimenta-a-varzea-por-tombamento/",
+        "https://oxerecife.com.br/arvores-guardam-historias-memorias-afetos-mulungu-iroko-mangueira/"
+      ],
+      "access": "You can see it from the street. It stands beside a block of flats, so please stay on the pavement.",
+      "location_precision": "approximate",
+      "pin_source": "Placed by the street and the flats named in the reports",
+      "verify_notes": "Cut back in August 2022, still standing by a report of April 2026. The planting in May 1888 is local memory, also told in a book of memories of Várzea. Not on the city's list we have.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged"
+    },
+    {
+      "id": "rec_009",
+      "name": "The Mango of Rua Neil Armstrong",
+      "species": "Mango (Mangifera indica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location_site": {
+        "name": "Rua Astronauta Neil Armstrong",
+        "radius_m": 50
+      },
+      "location": {
+        "address": "Rua Astronauta Neil Armstrong, Casa Amarela, Recife",
+        "latitude": -8.030003,
+        "longitude": -34.910039,
+        "neighbourhood": "Casa Amarela"
+      },
+      "story": "This little street, named after the first man on the moon, had ten protected trees, more for its size than any other street in Recife. A jackfruit was felled in 2014. In October 2026 a mango and a sapodilla followed, after the city had taken them off its list. This mango has been protected since 1979 and is one of those that are left. The pin is the city's own, and it can be a few metres off.",
+      "how_to_recognise": "You can recognise it by its broad dark green crown of long narrow leaves, the largest kind of tree in the street. It stands close to the corner of Estrada do Arraial.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://oxerecife.com.br/parem-de-derrubar-arvores-546-tombadas-destombadas-esquartejadas/",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11726537-prefeitura-do-recife-derruba-arvores-na-rua-astronauta-neil-armstrong-apos-destombamento.html",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html"
+      ],
+      "access": "Free, along a public street.",
+      "location_precision": "approximate",
+      "pin_source": "The city's own point; several protected mangoes stand close together",
+      "verify_notes": "City list no. 31, decree 11.379/79. The city's list still has seven mangoes in Casa Amarela by a report of October 2026, the month in which one mango and one sapodilla in this street were felled.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    },
+    {
+      "id": "rec_010",
+      "name": "The Gameleira of Espinheiro",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location_site": {
+        "name": "Matriz do Espinheiro",
+        "radius_m": 50
+      },
+      "location": {
+        "address": "Rua Conselheiro Portela, beside the Matriz do Espinheiro, Espinheiro, Recife",
+        "latitude": -8.042669,
+        "longitude": -34.89446,
+        "neighbourhood": "Espinheiro"
+      },
+      "story": "A journalist once came out into this street with a revolver, ready for whoever would cut down the gameleira. It worked. The tree was left alone, and many years later it fell by itself. The gameleira you see now is a child of that one. It is not as big as its parent was, but the city protects it too.",
+      "how_to_recognise": "You can recognise it by its wide shady crown and the roots that show at the foot of the trunk. It stands beside the parish church of Espinheiro.",
+      "verified_sources": [
+        "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+        "https://oxerecife.com.br/a-gameleira-e-sua-sombra-generosa/",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11724947-plantado-por-pessoas-escravizadas-baoba-revela-raizes-do-bairro-do-fundao-no-recife.html"
+      ],
+      "access": "Free, along a public street beside the church.",
+      "location_precision": "approximate",
+      "pin_source": "The city's own point, near a large crown on aerial imagery",
+      "verify_notes": "City list no. 19. The gameleira of Espinheiro is on the city's list as reported in October 2026. The original tree fell; this is its offspring (OxeRecife 2022).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Árvores tombadas, Prefeitura do Recife",
+        "url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas"
+      }
+    }
+  ]
+}

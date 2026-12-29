@@ -15203,6 +15203,22 @@
         "tokens": 340000,
         "trees": 23,
         "note": "One session, no agents. Over the 250k it was given: finding pins and licences took most. 13 trees got KHS photographs, 3 of them older trees of ours. The session's own estimate, about 15k a tree."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "verify+write",
+        "target": "hauts-de-seine register",
+        "tokens": 380000,
+        "trees": 37,
+        "note": "One session, one small web agent. An estimate by the session, about 10k a tree. Checking pins on aerial photographs and reading sources cost most."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "colombia (bogota 14, cali 4, medellin 3, seven towns)",
+        "tokens": 450000,
+        "trees": 28,
+        "note": "One session, no agents. A rough estimate, no meter; a little over the 400k it was given. One photograph with an open licence."
       }
     ]
   },
@@ -17910,11 +17926,27 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "iberia-registers",
+      "tokens": 390000,
+      "trees": 31,
+      "note": "An estimate by the session, no agents, about 12,600 per tree. Search answers about nothing (small village trees) and retries of the Portuguese aerial server cost most."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "photo",
       "target": "singapore",
       "tokens": 250000,
       "trees": 8,
       "note": "One session, no agents, estimate. 8 of 29 missing photographs found. Commons species categories and one uploader's timed walk did it; position searches gave one."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "fribourg-register",
+      "tokens": 300000,
+      "trees": 30,
+      "note": "An estimate by the session, no agents. About 10,000 a tree. One script put the aerial and the map of each tree side by side; the national path map gave the distance to a footpath for all 60 at once. The rulebooks and 18 place texts cost most."
     },
     {
       "date": "2026-12-29",
@@ -17926,11 +17958,139 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "norway (national register)",
+      "tokens": 350000,
+      "trees": 25,
+      "note": "An estimate by the session, no agents, over the 300k budget; includes parsing the national list (20,808 records). 7 of 25 with a photograph."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "scout",
       "target": "overlooked registers, whole world",
       "tokens": 390000,
       "trees": 0,
       "note": "An estimate by the session, no agents. Search only. Twelve usable registers found. Broad catalogue queries gave nearly every hit; combined web searches for several countries at once cost most and gave little."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "murcia register",
+      "tokens": 380000,
+      "trees": 51,
+      "note": "Estimate; the session was summarised halfway, so there is no exact count. No agents. About 7,500 a tree. No photographs. Looking at about 105 aerial images and the 13 new place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "wallonia",
+      "tokens": 420000,
+      "trees": 42,
+      "note": "The session's own estimate, no agents. About 10k a tree. Reading 20,000 remarks and judging the aerial photographs cost most; a second look at the pins in summer 2023 moved six and dropped one."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "buenos-aires+argentina",
+      "tokens": 450000,
+      "trees": 40,
+      "note": "An estimate by the session, no agents. 36 in the city, 4 elsewhere. Reading the scanned books and matching the list to the park census cost most; long page dumps came second."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "piedmont+geneva",
+      "tokens": 300000,
+      "trees": 22,
+      "note": "The session's own count (297k in the window at the end), no agents. About 13,600 a tree. Five of 22 with a photograph. Long search answers and the 14 place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "scout",
+      "target": "permission check, nine registers",
+      "tokens": 230000,
+      "trees": 0,
+      "note": "An estimate by the session, no agents. Four free, five need permission, mails drafted and not sent. Long page dumps cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "ballarat, learmonth",
+      "tokens": 330000,
+      "trees": 21,
+      "note": "An estimate by the session, no agents. About 16,000 a tree. One of 21 with a photograph. Reading the whole register and the heritage records cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "christchurch, lyttelton, akaroa, hong kong",
+      "tokens": 230000,
+      "trees": 27,
+      "note": "An estimate by the session, no agents. The council's live tree layer and the national tree register, joined by coordinate, gave life, spot and story in a few calls; aerial contact sheets of 20 trees at a time did the pins."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "sweden-register",
+      "tokens": 300000,
+      "trees": 33,
+      "note": "Trial, one session, no agents, tokens read from the session's own counter. Published 2026-12-29; the last nine and the merge are an estimate on top of 231k. 73 candidates looked at. The join of natural monuments and county girths did the choosing; web searches (12, about 3k each) and place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "Ille-et-Vilaine (Mce register)",
+      "tokens": 400000,
+      "trees": 28,
+      "note": "session: 207 rows, 28 trees in 6 places, aerial photograph of May 2026 for every one, 16 leads. Token figure is an estimate."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "provence-alpes-cote-d-azur",
+      "tokens": 400000,
+      "trees": 66,
+      "note": "An estimate by the session, no agents. About 6,000 a tree. Two of 66 with a photograph. The aerial check of about 150 points and the 20 place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "south-korea-register",
+      "tokens": 350000,
+      "trees": 28,
+      "note": "An estimate, over the 300k asked for: one session, no agents. 27 of 28 with a photograph. The register gives pin, size, age, legend and free photographs in one place; contact sheets and 17 new place texts cost most, and its server blocks parallel calls."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "latvia register",
+      "tokens": 500000,
+      "trees": 80,
+      "note": "Estimate, over the budget of 400k; the session was summarised halfway, so there is no exact count. No agents. About 6,300 a tree. 80 trees in 32 places, eight with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "czech-republic",
+      "tokens": 520000,
+      "trees": 53,
+      "note": "Staged, then published on Hidde's yes. Estimate by the session, no agents, about 8 to 9k a tree. The national register sorted by species, then Czech Wikipedia in one batch and the state aerial photographs for all 130 on the shortlist."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "bulgaria register",
+      "tokens": 450000,
+      "trees": 94,
+      "note": "An estimate by the session, no agents. About 4,800 a tree. The place texts and titles come from a script; the stories were written by hand. Over the 400k asked for."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "recife register",
+      "tokens": 400000,
+      "trees": 14,
+      "note": "An estimate: the session was summarised halfway, no agents. High per tree, because the city portal hangs and the list has no sign of life, so press, a dissertation and aerial images had to prove each tree."
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "bgs_001",
+  "oldest_tree_id": "bgs_001",
+  "city": "Bogoslov",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Bogoslov is a village about 4 kilometres south-west of Kyustendil. It lies on the slopes above Kyustendil. In the woods above it stand three giant sequoias, grown from seeds that came from California at the end of the 19th century. They stand so close together that they look like one tree, with a whole wood of younger sequoias around them. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Sequoias of Yuchbunar: three giant sequoias from Californian seed, the oldest and tallest in Bulgaria.",
+  "question_meta": "The old trees of Bogoslov are the sequoias of Yuchbunar, grown from Californian seed.",
+  "question_answer": "The old trees of Bogoslov are the sequoias of Yuchbunar, grown from Californian seed. Free, in the woods above Bogoslov near Kyustendil.",
+  "question_context": "The Sequoias of Yuchbunar are not on the part of the state register we could read, so what we know comes from other sources, named with the tree. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order. Plane trees and oaks lead the list of the thickest. Anybody can propose a tree, a town as well as a single person. A protected tree may not be cut, and its branches and bark may not be damaged.",
+  "faq": [
+    {
+      "q": "How old are the Sequoias of Yuchbunar?",
+      "a": "They grew from seeds that the forester Yordan Mitrev brought from California at the end of the 19th century."
+    },
+    {
+      "q": "Why do they look like one tree?",
+      "a": "The three trunks stand foot to foot, so the crowns have grown into one."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Free, in the woods above Bogoslov near Kyustendil."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bgs_001",
+      "name": "The Sequoias of Yuchbunar",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "planted at the end of the 19th century",
+      "location": {
+        "address": "Bogoslov, Bulgaria",
+        "latitude": 42.25165,
+        "longitude": 22.66375,
+        "neighbourhood": "Bogoslov"
+      },
+      "story": "The seeds came from California at the end of the 19th century, brought by the forester Yordan Mitrev. Three of his giant sequoias are now the oldest and tallest in Bulgaria, and they stand so close together that they look like one tree. Around them has grown a whole wood of younger sequoias. In 2018 they stood for Bulgaria in the European Tree of the Year.",
+      "how_to_recognise": "You can recognise them by the three red trunks standing foot to foot, at the centre of the sequoia wood.",
+      "access": "Free, in the woods above Bogoslov near Kyustendil.",
+      "location_precision": "approximate",
+      "pin_source": "Coordinates on the photograph of the group on Wikimedia Commons.",
+      "curation_status": "flagged",
+      "verify_notes": "",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yuchbunar_6.jpg",
+        "license": "CC0",
+        "attribution": "Angel Angel 2",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Yuchbunar_6.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 10
+      },
+      "verified_sources": [
+        "https://www.treeoftheyear.org/Previous-Years/2018/Sekvojovce-z-Juchbunaru",
+        "https://commons.wikimedia.org/wiki/File:Yuchbunar_6.jpg"
+      ]
+    }
+  ]
+}

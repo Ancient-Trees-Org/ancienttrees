@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "yrb_001",
+  "oldest_tree_id": "yrb_001",
+  "city": "Yarebichna",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Yarebichna is a village about 10 kilometres north of Varna. It lies in wooded hills, not far from the Black Sea. Its old tree is the Big Oak of Yarebichna, an oak 6.1 metres round and 18 metres tall. It is about 561 years old, by the state register. It is number 63 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of June 2025.",
+  "meta_description": "The Big Oak of Yarebichna: 6.1 metres round and 18 metres tall, about 561 years old by the state register. In Yarebichna, Bulgaria.",
+  "question_meta": "The old tree of Yarebichna is the Big Oak of Yarebichna, 6.1 metres round and 18 metres tall.",
+  "question_answer": "The old tree of Yarebichna is the Big Oak of Yarebichna, an oak 6.1 metres round and 18 metres tall. At the edge of a field, about thirty metres from the last village street.",
+  "question_context": "The Big Oak of Yarebichna is number 63 on the state register of ancient trees. It was put at 500 years old when it was protected, and the register has added the years since, which makes about 561 now. Its size on that register is 6.1 metres round and 18 metres tall. On the aerial photograph of June 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Big Oak of Yarebichna?",
+      "a": "About 561 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.1 metres round and 18 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "At the edge of a field, about thirty metres from the last village street."
+    }
+  ],
+  "trees": [
+    {
+      "id": "yrb_001",
+      "name": "The Big Oak of Yarebichna",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 561 years, by the state register",
+      "age_min": 561,
+      "age_max": 561,
+      "age_basis": "source",
+      "girth_cm": 610,
+      "height_m": 18,
+      "location": {
+        "address": "Yarebichna, Bulgaria",
+        "latitude": 43.295937,
+        "longitude": 27.875548,
+        "neighbourhood": "Yarebichna"
+      },
+      "story": "The village calls it Golyamoto meshe, the big oak. It is 6.1 metres round and was put at 500 years old when it was protected. It stands where the last houses end and the fields begin.",
+      "how_to_recognise": "You can recognise it by the crown at the edge of the field, right behind the last houses. The trunk is 6.1 metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=63"
+      },
+      "access": "At the edge of a field, about thirty metres from the last village street.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 63, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 63: put at 500 years when protected, 561 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=63",
+        "https://www.wikidata.org/wiki/Q106523345"
+      ]
+    }
+  ]
+}

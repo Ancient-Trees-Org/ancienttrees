@@ -53,6 +53,46 @@
         "sighting_id": "2af51c4d-954d-4ebf-ac1f-82dcd5ef4a7f",
         "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-11-16: Whole low many-limbed oak filling the frame, daylight, colour, GPS fix at the tree.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
+    },
+    {
+      "id": "kvm_002",
+      "name": "The Berge Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 1060,
+      "location": {
+        "address": "Berge, Tørvikbygd",
+        "latitude": 60.312847,
+        "longitude": 6.165091,
+        "neighbourhood": "Tørvikbygd"
+      },
+      "story": "A fair-sized rowan grows out of the trunk of this oak. The trunk itself is 10.6 metres around, hollow and open on one side, and it competes for the title of thickest tree in Norway. It stayed low because farmers kept cutting its branches back. It stands just outside the protected landscape of Berge, where 106 big old oaks were counted, most of them pollarded in the same way.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, open on one side, with a rowan growing in it. It stands in open pasture at the edge of a field.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002178",
+        "https://no.wikipedia.org/wiki/Berge_landskapsvernomr%C3%A5de"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002178"
+      },
+      "access": "In grazing land at Berge. Close any gate behind you and keep dogs on a lead.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002178, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 1930. 10.6 m measured in 2014; an older figure is 9.3 m. An arborist follows it up regularly. 106 old oaks: management plan for Berge landskapsvernområde, 2013. Aerial imagery (Esri World Imagery) of June 2023 shows a green crown at the point.",
+      "location_site": "Berge",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ],
   "question_meta": "The old oak at Tolo in Kvam, on the Hardangerfjord: a visitor's photograph, where it stands and what is known about it.",

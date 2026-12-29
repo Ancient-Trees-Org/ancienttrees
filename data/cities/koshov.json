@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "ksv_001",
+  "oldest_tree_id": "ksv_001",
+  "city": "Koshov",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Koshov is a village about 21 kilometres south of Ruse. It lies near the gorge with the rock churches of Ivanovo. The tree to walk to is the Oak of Koshov, a pedunculate oak 5.97 metres round and 30 metres tall. On the state register it is about 246 years old. It is number 1171 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Oak of Koshov: 5.97 metres round and 30 metres tall, about 246 years old by the state register. In Koshov, Bulgaria.",
+  "question_meta": "The old tree of Koshov is the Oak of Koshov, 5.97 metres round and 30 metres tall.",
+  "question_answer": "The old tree of Koshov is the Oak of Koshov, a pedunculate oak 5.97 metres round and 30 metres tall. On farmland outside the village, with no path to it. See it from the field edge.",
+  "question_context": "The Oak of Koshov is number 1171 on the state register of ancient trees. It was put at 200 years old when it was protected, and the register has added the years since, which makes about 246 now. Its size on that register is 5.97 metres round and 30 metres tall. On the aerial photograph of September 2019 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Koshov?",
+      "a": "About 246 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.97 metres round and 30 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On farmland outside the village, with no path to it. See it from the field edge."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ksv_001",
+      "name": "The Oak of Koshov",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 246 years, by the state register",
+      "age_min": 246,
+      "age_max": 246,
+      "age_basis": "source",
+      "girth_cm": 597,
+      "height_m": 30,
+      "location": {
+        "address": "Koshov, Bulgaria",
+        "latitude": 43.658772,
+        "longitude": 25.955023,
+        "neighbourhood": "Koshov"
+      },
+      "story": "This oak stands on the line between two fields, with crops up to its feet on both sides. It is almost six metres round and 30 metres tall, and the state register puts it at about 246 years. The rock churches of Ivanovo are in the next village.",
+      "how_to_recognise": "You can recognise it because it stands alone on the boundary between two fields, 30 metres tall.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1171"
+      },
+      "access": "On farmland outside the village, with no path to it. See it from the field edge.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1171, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2019 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of September 2019. Not struck off the state register when read on 2026-12-29. Register no. 1171: put at 200 years when protected, 246 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1171",
+        "https://www.wikidata.org/wiki/Q106633633"
+      ]
+    }
+  ]
+}

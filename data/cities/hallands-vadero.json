@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "hva_001",
+  "oldest_tree_id": "hva_001",
+  "city": "Hallands Väderö",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "You need a boat for this oak. It grows on Hallands Väderö, an island three kilometres long off Torekov, and it is 7.9 metres round. Animals have grazed the island since ancient times, and its old trees are home to rare beetles and lichens. Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas.",
+  "meta_description": "The Great Oak of Hallands Väderö, 7.90 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Hallands Väderö: The Great Oak of Hallands Väderö.",
+  "question_answer": "In Hallands Väderö we map The Great Oak of Hallands Väderö, 7.90 metres round. It stands here: Hallands Väderö nature reserve, Båstad.",
+  "question_context": "The Great Oak of Hallands Väderö was 7.90 metres round when the county measured it in 2005 or 2006. The nature reserve protects the whole area, this tree included. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas. The nearest other trees on our map are The Great Oak of Herrevadskloster in Herrevadskloster, about 58 km away in a straight line, and Sparreken, Jeppatorp in Hässleholm, about 76 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+    {
+      "q": "Can you visit it?",
+      "a": "Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Hallands Väderö?",
+      "a": "You can recognise it by the trunk, 7.90 metres round, far thicker than the trees around it. It stands in the wood, about 100 metres from the marked paths."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "7.90 metres round, measured by the county in 2005 or 2006."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hva_001",
+      "name": "The Great Oak of Hallands Väderö",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 790,
+      "location": {
+        "address": "Hallands Väderö nature reserve, Båstad",
+        "latitude": 56.446517,
+        "longitude": 12.557184,
+        "neighbourhood": "Hallands Väderö"
+      },
+      "story": "You need a boat for this oak. It grows on Hallands Väderö, an island three kilometres long off Torekov, and it is 7.9 metres round. Animals have grazed the island since ancient times, and its old trees are home to rare beetles and lichens.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.90 metres round, far thicker than the trees around it. It stands in the wood, about 100 metres from the marked paths.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+        "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/bastad/hallands-vadero.html"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Skåne tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+      },
+      "access": "Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstM.26551, Länsstyrelsen Skåne tree inventory",
+      "verify_notes": "Register LstM.26551, 790 cm, 2005 or 2006. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

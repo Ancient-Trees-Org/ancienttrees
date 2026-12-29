@@ -3649,6 +3649,33 @@
    },
    "tree": "varese/var_003"
   },
+  "8908e08e-e5a9-4b95-a087-8b08dc9c207c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "mol_001-the-carob-of-camino-del-arco-8908e08e-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-29",
+     "file": "mol_001-the-carob-of-camino-del-arco-8908e08e-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the twisted trunk pressed against the whitewashed building",
+     "in_new": "lower left, the trunk curving up in front of the building wall",
+     "in_old": "centre, the dark twisted trunk against the building"
+    },
+    "2": {
+     "feature": "the twisted trunk pressed against the whitewashed building",
+     "in_new": "centre left, the trunk rising in front of the building's corner",
+     "in_old": "centre, the dark twisted trunk against the building"
+    }
+   },
+   "tree": "molvizar/mol_001"
+  },
   "892f8835-dd62-4bdf-8707-7a87cd59bfde": {
    "extras": {
     "1": {

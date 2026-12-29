@@ -20,6 +20,274 @@
 - **The empty card still flashed on a far search**: Santa Rosa from England read "No trees mapped in Santa Rosa yet" for two seconds and then landed on two trees, because the list counts inside the box asked for and the screen shows more. Until the map has landed nothing is called empty now, on both phones (`EmptyPlace.onTheWay`, tested on each). Found by watching three searches on the emulator. The "Nearest" row there printed an English tree name on Android; fixed.
 - **"Signed out after a restart" was our own test account**, not the app: every online check that starts gives it a new password, which ends its other sessions. A second session that only watched fell away at the same moment, and the app stayed in through nine restarts between checks.
 
+## 2026-12-29 session: our first trees in Colombia, 28 of them
+
+- **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.
+- **The best three**: the ceiba of Palmar, which the town was built around and made natural heritage in November 2026; the Guacarí of San Marcos, a banyan 75 metres wide that a man planted for his wife; and El Nogal in Bogotá, a walnut of more than 200 years that gave a neighbourhood its name.
+- **Bogotá comes from the botanical garden's own register** (214 trees, CC BY 4.0, saved in data/registers/bogota-arbolado-patrimonial.json, no dots shown). It has heights and exact points, no girth and no age. More than half are palms, so we chose for height, story and place.
+- **One photograph**, the walking fig in Cali. Two more have an open licence and were too poor to use: the redwood of Sonsón (against the light) and the Guacarí (heavily filtered).
+- **Least certain**: the Tamarindo Histórico in Villa del Rosario (no recent sign of life beyond newspapers), the Caracolí (pin on the stream it stands by, not on the tree) and which cedar at the Quinta de Bolívar is the one Bolívar is said to have planted. All three are marked for checking.
+- **Left out, kept as leads**: the Palo del Ahorcado, the best story in Bogotá, burnt in February 2026 with no sign of life since April; trees inside ministries, clubs and housing blocks; the 420-year-old ceiba of San Fernando in Cali, whose exact place we could not find.
+
+## 2026-12-29 session: Recife and its baobabs, 14 new trees in the north-east of Brazil
+
+- **In the app after the next deploy, no web pages**: ten trees in Recife, two in Ipojuca (near Porto de Galinhas), one in Olinda and one in Cabo de Santo Agostinho. Ten are baobabs.
+- **The best**: the baobab for which Recife moved the channel of its river, the Barriguda of Fundão that gave its name to a pharmacy and a football team, and the baobab of Nossa Senhora do Ó, 17 metres round. That last one is the only one with a photograph (CC BY 4.0, looked at).
+- **The source**: the city's list of protected trees, free under the ODbL and credited. The portal times out, so this is the file archived in 2024: 49 trees, not 54. The city's list of 2026 has 71 and could not be reached. The points are not shown as dots on the map.
+- **Sign of life**: the list still names trees that are gone, among them the sacred gameleira of Pai Adão and the twin kapoks of Parnamirim. So each tree also needed a recent report, a dated photograph or a crown on aerial imagery.
+- **Weak spots**: six pins are approximate. The ages come from local accounts and a survey that estimates them. The mango of Rua Neil Armstrong is certain as a tree in that street, less certain as the exact trunk.
+- Left out, with the reason: data/leads/recife.json and _famous-brazil.json. The thickest of all, three baobabs grown together at 23 metres round, stands in the yard of a private college.
+
+## 2026-12-29 session: Bulgaria, 94 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Bulgaria goes from 11 to 105 trees, in 78 new places and Sofia. They come from the state register of ancient trees: 28 kinds, among them planes, oaks, ashes, elms, poplars, pines, two walnuts, a date-plum in a monastery and the three sequoias of Yuchbunar.
+- **The best three:** the plane on the square of Dzhigurovo (14.5 metres round on the register), the Tsar's Oak of Tulovo (8.6 metres), and the plane of Zlatolist, with a limb that rests on the ground.
+- **Sign of life:** read on the register (trees struck off are left out) and looked up on aerial photographs. The register alone is no proof: two oaks at Nasalevtsi burnt in July 2025 and Wikidata still has them as standing.
+- **Weak spots:** where trees stand close together the pin is approximate, and says so. Ages are the register's estimates. 78 of the 94 have no photograph. Nobody of ours has stood at any of them.
+- **The famous plane of Belashtitsa (13.7 metres) is not in.** The state struck it off on 30 September 2026 and we found no reason. Its neighbour is in.
+- Left lying, with the reason: data/leads/_bulgaria-register.json (124, of which about 80 are ready to look at for a second run).
+
+## 2026-12-29 reader judge: the Painswick yews have their first photograph
+
+- **Live**: a reader's photograph of the path between the clipped yews of St Mary's, Painswick (pns_001), now the page's lead; the page had none. The photo check called it blurred (13 against 14), but at full size the yews, roof tiles and window are sharp and only the near yew is soft, on purpose, so it passed with `--allow blurry`. The reader was mailed yesterday about another photo, so this one waits in their weekly bundle. No pin moved: the coordinate was our own pin.
+- **Held**: one more "Demo" upload from our own UI-test account for the Totteridge Yew (a Japanese camphor, sent from Amsterdam), `wrong_tree`, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, new notes, edits, feedback, tips or mailed photos. The 12 open leads in _sightings.json are all our own account's (`mine`) and stay leads. `reader_backlog.py --unjudged` empty at start and end.
+
+## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
+
+- **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
+- **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
+- **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
+- Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+
+## 2026-12-29 session: Rennes and around, 28 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 28 trees in 6 places in Ille-et-Vilaine, Brittany, all new on the map: Rennes and its ring (16), Liffré (4), Les Iffs (3), Paimpont (2), Pléchâtel (2) and Amanlis (1). Twenty species, from oaks and yews to a cork oak and a Turkish hazel.
+- **The three best:** the oak of Rocmignon at Amanlis, 7.4 metres round and saved from felling in 1970; the red cedar in Saint-Grégoire with the metal rungs of a lookout post of 1944; the hollow churchyard yew of Saint-Brieuc-des-Iffs, about 7 metres round.
+- **Sign of life:** each was looked at on the French aerial photograph, flown here in May 2026, after storm Ciarán. The survey itself is undated and runs from 1993 to about 2020.
+- **Not certain:** six pins say approximate. The ages are estimates by the surveyors, not counts. The holly of Milon, 7 metres round, may be several stems. The rungs at Saint-Grégoire and the rescue at Amanlis rest on the survey alone. The Japanese and Korean names were not read by native speakers.
+- **One photograph**, the Chêne des Hindrés (CC BY-SA 4.0, looked at). Free photographs of the others were only partly searched, because Wikimedia Commons refused further requests.
+- **Three are seen from the road or path only**, and their pins stand on the viewing place: the redwood of Saint-Aubin-d'Aubigné, the pear of La Tréhonais, the holm oak by the Parc des Tanneurs.
+- **Left out:** 16 with reasons in data/leads/_ille-et-vilaine-register.json. Among them the oak grown against the chapel of Tertre Alix (no known public path) and the yew with an oak and a holly in its trunk at La Chapelle-Bouëxic (not checked since 1993).
+- **The register:** 207 trees, 26 used. Most of the rest are in private gardens or of ordinary size. It is ODbL, so we take facts only, show no dots and credit it on the sources page.
+- No press work, no mails. About 400k tokens, an estimate.
+
+## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
+
+- **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
+- **The best**: Joséphine's Cedar of Marengo at Malmaison, the plane of Villeneuve-l'Étang with a crown 45 metres wide, and the Chêne des Missions in its ring of fake standing stones.
+- **Sign of life**: a crown at the point on the government's aerial photograph of August 2024. The register itself was measured in 2013 and 2014. Trees with no crown there were left out.
+- **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
+- **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
+- Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+## 2026-12-29 session: the Reykjavik whitebeam is the city's oldest tree, not the country's
+
+- **Corrected on the page and in the app:** we called the whitebeam of 1884 (rey_001) the oldest planted tree in Iceland, in nine places. The rowans in the farm garden of Skriða in Hörgárdalur were planted around 1825 and still stand (Bændablaðið, on Iceland's old gardens). The whitebeam keeps "the oldest tree in Reykjavik". Found by the Iceland run this morning.
+
+## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
+
+- Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
+- The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
+
+## 2026-12-29 session: the region of Murcia in Spain, 51 old trees
+
+- **In the app after the next deploy, no web pages.** 51 trees: 49 in 13 new places (Moratalla, Caravaca de la Cruz, Murcia, the Ricote Valley, Lorca, Sierra Espuña, Cieza, Mula, Calasparra, Cartagena, Cehegín, Jumilla, Abanilla) and two more in Águilas. 50 come from the list of monumental trees in the region's own tree law (Ley 14/2016), one from other sources, the fig of Plaza Santo Domingo.
+- **The best**: the Olivera Gorda in Ricote, where the donkeys could not move Saint Sebastian; the Fat Plane of Avilés, 33 metres tall in a dry streambed; the Pine of the Eagles near Mula, the thickest Aleppo pine in the law, alone among the almonds.
+- **Sign of life**: about 105 trees were looked at on aerial photographs. For the 50 law trees that went in, those photographs are from June or July 2025. At least a dozen others turned out to be dead or gone and were left out.
+- **Weak spots**: the update of the list from June 2020 was not read, because the official site asks for a bot check and we do not pass those. A tree the region removed then can still be among ours. Nobody has been on the spot. The law has no access field, so access was read from maps and aerial photographs. The fig of Santo Domingo has no news after 2017. Ten pins are approximate. No tree has a photograph. The girths are the law's and at least ten years old.
+- Left out, with the reason: data/leads/_murcia-register.json. The best of them is the wild olive of Ríos in Abarán, which has no exact pin. About 220 rows of the law were never judged; all 324 are in data/registers/murcia-ley-14-2016.json.
+
+## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
+
+- Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
+- The reader of the Petaluma pepper tree wrote back to say thank you (feedback 3277). Filed `needs_hidde` for him to read; it asks nothing, so no reply was drafted.
+- The 12 leads in data/leads/_sightings.json still at `lead` are all our own account's photographs (`mine`), which are never auto-published, so no reader is waiting on them.
+
+## 2026-12-29 session: Buenos Aires from 5 to 41 trees, and four famous trees elsewhere in Argentina
+
+- **In the app after the next deploy, no web pages**: 36 new trees in Buenos Aires, plus the Algarrobo Abuelo in Merlo, the algarrobos of Ischilín and Purmamarca and the Alerce Abuelo in Los Alerces. Four have a photograph (the figs of San Martín de Tours and of the National Library, the ombú of Plaza Roma, the Algarrobo Abuelo).
+- The city's list names only the square. The exact place came from its count of park trees. Seven of the 40 are marked approximate, and each story says so.
+- **The Esterculia of Plaza Lavalle** had its pin 255 m off and an outdated species. Both are corrected.
+- Not published because they are gone: the Collectors' ombú (felled in 2018, still on the city's list), the second fig of Plaza Dante and the 400-year-old olive of Aimogasta.
+- Left out, with the reason per tree: data/leads/buenosaires.json and _famous-argentina.json. The large photograph copies still have to be made by photos.yml.
+
+## 2026-12-29 session: Latvia, 80 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Latvia goes from 9 trees to 89: 77 in 31 new places and 3 more in Riga. From the national register of protected trees (CC0). The best: the Senči Oak of Kaive (10.5 metres round, the thickest tree in the Baltic states), Rieteklis's Juniper near Valmiera and Glück's Oaks in Alūksne (1685 and 1689).
+- **Sign of life**: the live register marks dead, fallen and cancelled trees, and none of the 80 is one of those. For all 80 the crown was looked at on an aerial photograph. Seven of those are from 2017 to 2019, two carry no date here (the Staiši Oak and the Fairytale Oak of Blome), the rest are from 2020 to 2025.
+- **Eight have a photograph**, all CC BY-SA 4.0 and looked at. The rest have none.
+- **Weak spots**: nobody has been on the spot. The register has no owner field, so access was read from roads, paths and tourist sites. 23 say in `access` that you see them from the road. Many have little story beyond their size.
+- **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
+- Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
+
+## 2026-12-29 session: 53 trees from the Czech national register go to the app
+
+- **New in the app: 53 trees in 47 Czech places**, 45 of the places new, Czechia from 71 to 124 trees. Hidde was told of the list and said "en publiceer ze". Names in eight languages. App first: no web page until a reader adds something.
+- **Chosen from** the 4,279 usable rows of the register: the thickest of each species, 130 looked at. 10 oaks, 18 limes and 25 others, among them the thickest oak, maple, plane, spruce, alder and giant sequoia of the country.
+- **The three best:** Žižka's Oak in Náměšť, 10.3 metres round under a shingled roof; the lime of Praskolesy with a bell inside; the Snake Queen of Dolní Moravice.
+- **Alive:** every one shows a crown at its point on the state aerial photographs of 2024 or 2025. Weakest: the Třebovice ash, the Pacov hornbeam, the second oak of Nové Hrady, the sycamore of Babí, the beech of Děčín and the Kroměříž tulip tree. Their pages say so.
+- **Not checked:** opening hours at Děčín Castle, Kroměříž, Teplá abbey and Mendel's abbey; each says so under access. 16 pins are approximate. The titles were not read by native speakers.
+- **Photographs:** 34 of the 53, from Wikimedia, all looked at.
+- **Fell off:** 77 of the 130, of which 28 have their reason in data/leads/_famous-czech-republic.json. The famous yew of Vilémovice is one: private land.
+- The Jáchymov and Brno texts changed, because trees joined there. About 520k tokens by estimate, inside the 600k.
+
+## 2026-12-29 reader judge: one more Demo test upload turned away, nothing from readers
+
+- **No product change.** The only queued photograph (22467d6a, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It came from the test phone's Amsterdam point, 358 km from the tree, and showed the same Japanese shrine camphor picture as before. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
+- **For Hidde:** our app tests still send uploads to the live database, also after the iPhone fix. data/code-audit.json still has no BUG row for it.
+- No copyright notices, reports, note checks, readers' edits, new notes, feedback, tips or readers' words were waiting. The 12 leads in _sightings.json with no hold are all our own (`mine`), so this run did not judge them. reader_backlog --unjudged was empty at the start and at the end.
+
+## 2026-12-29 session: 28 more old trees in South Korea, picked from the national register
+
+- **What changed in the product:** South Korea goes from 67 to 95 mapped trees, and from 28 to 45 places. New on the map: Sejong, Cheongju, Cheonan, Goesan, Buyeo, Dangjin, Gimje, Jinan, Gurye, Hwasun, Yecheon, Uiryeong, Namhae, Hapcheon, Geochang, Gangneung, Seongju. A second or third tree in Geumsan, Gangjin, Gochang, Hamyang, Yeongwol and Cheongdo. App and map first, no web pages.
+- **The three best:** the pine Seoksongnyeong in Yecheon, which owns land and pays tax; the ginkgo of Yogwang-ri in Geumsan, 13.2 metres round; the ginkgo of Byeongyeong that Hendrick Hamel probably knew.
+- **Photographs:** 27 of the 28, all from the Korea Heritage Service (KOGL Type 1, code A), each one looked at. The Apgaksu ginkgo in Cheongju has none: the only free picture was taken at night.
+- **The thin big cities did not grow.** The register holds no usable trees left inside Daegu, Daejeon, Gwangju, Ulsan or Suwon. New ones stand near them: Sejong and Cheongju by Daejeon, Hwasun by Gwangju, Seongju and Cheongdo by Daegu.
+- **Left out:** ten trees, with the reason in data/leads/_famous-south-korea.json. Among them the 800-year nutmeg-yew of Bijarim on Jeju (no exact pin), the Haje hackberry in Gunsan (no pin, beside an air base) and the Haksaru zelkova in Hamyang (school yard).
+- **Not certain:** the Hapcheon pine was last in the news in February 2023, the Hamel ginkgo in August 2024. Five pins are approximate. Many of the heritage service's photographs carry no date and look old. The Japanese and Korean titles were not read by native speakers.
+- **The register:** about 190 tree entries are left, some 105 of them single trees or small groups. Our guess is that 60 to 80 would suit.
+- My first push of the claim dropped Norway's claim from data/in-flight.json for a minute or so; put back in the next commit.
+- South Korea is closed again in findable.py. No press work, no mails. It cost about 350k tokens, over the 300k planned.
+
+## 2026-12-29 session: Provence and the southern Alps, 66 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 66 trees in 20 places, all new on the map: 29 in the Hautes-Alpes (Gap, Guillestre, Briançon, Veynes, Orpierre, Saint-Firmin, La Grave), 18 in the Vaucluse, 12 in the Alpes-de-Haute-Provence, 5 in the Alpes-Maritimes and 2 in the Bouches-du-Rhône. Every kind Hidde's list asked for: planes, oaks, larches, chestnuts, one olive.
+- **Sign of life**: each was looked at on the French aerial photograph, some on a street photograph as well. 31 pins say approximate, mostly in mountain woods where one crown cannot be told from the next. The register itself is from 2003 to 2012.
+- **The register covers half the region.** It has the departments 04, 05 and 84 and little else, so the famous ones on the coast (the olive of Roquebrune, the elm of Gorbio, the ash of Vence, the plane of Lamanon, the pine of Miramas) come from their own sources. Nothing in the Var could be verified.
+- **Two have a photograph** (Roquebrune, Lamanon), both public domain and looked at.
+- **Held back**: the magnolia of 1780 at Brantes (visits by appointment only) and the cedar in the courtyard at Buoux (one has to ask), with 31 others and their reasons in data/leads/_provence-register.json.
+- **Weak spots**: the juniper of Saint-Crépin broke in 2017 and what stands is a hiker's report; whether the black locust still lives in the plane of Cadenet is not checked.
+## 2026-12-29 reader judge: a carob above Lobres, and first photographs for a Hong Kong banyan and a Rome cork oak
+
+- **New tree and place**: the Carob of Camino del Arco (molvizar/mol_001), a big old carob whose twisted trunk grows against a small whitewashed building above Lobres, Molvízar, on Granada's Costa Tropical. Pinned on the photograph's GPS fix, all three of the reader's photographs on the page, access "seen from the track". No register or article found for it.
+- **First photographs**: the Roadside Banyan of Garden Road (hkg_016, taken through a vehicle window, sharp enough) and the Cork Oak of the Orangery (rom_004). Both trees had none.
+- No copyright notices, reports, note checks, readers' edits, new notes or feedback were waiting. reader_backlog --unjudged empty at start and end.
+
+## 2026-12-29 session: 30 trees from the canton of Fribourg are in the app
+
+- **In the app after the next deploy, no web pages.** 30 trees in 18 places, all new places, out of the canton's list of 60 spectacular trees. Among them a silver fir 7.5 metres round that lost its tops to the storm Lothar, a lone yew with a bench under it, a tree that is half beech and half rowan, and an ash that once carried a goods lift.
+- **The canton's fact sheets are good**: every tree has a name, a size and usually a story, and all 60 were read. The texts and photographs are the canton's own and are not used.
+- **Five were left out because they look dead or doubtful** on the 2023 aerial photograph, the 44 metre oak of the Galm forest first of all.
+- **Pins**: 19 stand on the tree's own crown, 11 say approximate, mostly in dense wood. The elm at Treyvaux stands in a private farmyard, so its pin is on the public lane.
+- **Weak spots**: the newest sign of life is the aerial of 2023, and for the trees in dense wood that shows living forest, not the one tree. None has a photograph.
+- Left over, with reasons: 32 leads in data/leads/_fribourg-register.json.
+
+## 2026-12-29 session: 33 Swedish trees in the app, out of the county registers
+
+- **33 new trees in Sweden, 51 to 84**, app first (Hidde, on the list: "Zet ze live"). None has a photograph yet, so none has a web page. Built with scripts/build_sweden_register_2026_12_29.py.
+- **Funnel**: 207,130 measured trees over two metres round in seven counties, 1,889 healthy and in the thickest 1% of their species, 73 looked at from the air and on the map, 24 kept at first, the rest to data/leads/sweden-register-dec29.json with the reason.
+- **What made it cheap**: Sweden's list of natural monuments joined to the county measurements. 18 of the 24 come from it. OPEN_DATA_SURVEY.md, "Sweden, second route".
+- **Nine more after Hidde's question**: big trees in dense wood, first dropped because no aerial shows the trunk. A good location is enough is now a rule with a check (DECISIONS.md), so 33 went in and 40 stay leads.
+- **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
+- About 300k tokens, some 9k per tree.
+
+## 2026-12-29 session: Ballarat and Learmonth in Australia, 21 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Two new places: Ballarat with 17 trees (Buninyong and Mount Helen included) and Learmonth with 4. Out of the city's register of 150 rows. The best: the Corroboree Tree that a street in Buninyong goes around, the elm W. G. Grace is said to have planted in 1874, and the oak in Buninyong that was saved with bark grafts after somebody cut it all the way around.
+- **Sign of life**: an aerial photograph of December 2024 for nearly all. The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
+- **One has a photograph** (the blue gum of Scott Parade, public domain, looked at).
+- **Weak spots**: two pins are approximate (the royal firs, the split carob). Nine trees rest on the register alone. The firs have no sign of life after the 2021 storm except dark crowns from the air.
+- **Held back** with the reason: 16 leads in data/leads/ballarat.json, first the Exeter elm, which looks grey from the air.
+
+## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
+
+- **In the app after the next deploy, no web pages**: Christchurch 12 to 22 trees, Lyttelton new with 6, Akaroa 2 to 7, Hong Kong 23 to 29. Hidde saw the list first and said all 27. Among them the oak from Gallipoli, the 52 metre mountain ash of Orton Bradley Park, the rātā that came in a matchbox and the hollow tree of Lai Chi Wo.
+- Four have a photograph. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
+- Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
+
+## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
+
+- Hidde: "de reprompted hook aan het einde is volgens mij een dikke error". It was, twice over. The check (scripts/hooks/verdict_stop.py) took a search through a script for having shown him the trees, and took the summary of a long conversation for a message of his, so it asked about three trees again.
+- Now only a script that really ran counts, and only what he typed himself. Tests in scripts/hooks/test_verdict_stop.py; 2 of the last 25 sessions would have been held for nothing.
+
+## 2026-12-29 reader judge: three photographs up, the Rome planes' pin was 270 m off
+
+- **The Twin Planes of the Eleven Fountains (Rome)**: a reader's winter photograph of both planes on the staircase now leads; the Commons view of the steps moved to the gallery. Its position put it 238 m from our "confirmed" pin. OpenStreetMap's node for the Fontana degli Undici Zampilli showed our pin was the wrong one: it stood near the garden entrance. The pin is now on the staircase between the two trees.
+- **The Southover Grange Mulberry (Lewes)**: two photographs from one reader (the whole tree, turned upright first, and its trunk close up) are in the gallery. The reader's rainbow photograph stays the lead. The pin moved 34 m to the photographs' position and stays approximate, because the sighting does not say what kind of fix it is. Pin report 1000253, a hand move of 15 m, got the standard thank-you.
+- The blind look could not match the trunks in any of the three, and nothing about their place speaks against them, so they went up. Both readers' photo mails wait in the weekly bundle: each got one yesterday or today.
+- Nothing else waited: no copyright notices, note checks, reader edits, new notes or feedback. The twelve waiting leads in _sightings.json are our own account's (`mine`) and are left alone. The unjudged list was empty at the start and at the end.
+
+## 2026-12-29 session with Hidde: two more nets so nobody's details become public
+
+- **Nothing changed for a visitor.** Before every push `scripts/publiccheck.py` refuses a person's address or raw account id in any added line or commit message. Every Monday `scripts/outsider.py` (outsider.yml) asks what a stranger can read in the database, the storage, the photographs, the logs and the workflow files; health.py goes red when something is open.
+- **First look from outside: clean.** 38 tables, 7 buckets, 148 photographs, 62 logs, 12 workflow files.
+- An ambassador without a public profile now stands in data/ambassadors.json as a code. Three old mail scripts with addresses in them are gone; their batches are in the private store.
+- **Not certain**: `git pull` in the reader judge's step "Readers' words become their note" sometimes fails on a missing password. It did so before this work and was not looked into.
+## 2026-12-29 session: 31 trees from the Spanish and Portuguese registers are in the app
+
+- **New in the app: 16 trees in Castile and León and 15 in Portugal**, on Hidde's "Publish all 31". App first: no web page until a reader adds something. None has a photograph.
+- Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
+- Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
+- Spain and Portugal stay closed for new searching; placing these did not need them open.
+
+## 2026-12-29 session: 37 Japanese trees go to the app
+
+- **New in the app: 37 trees in 35 Japanese places**, 34 of the places new, with names in eight languages. Miyagi and Tochigi had no tree at all. Hidde saw the list: "Alle 37 erin". No web pages, app first.
+- 23 pins fall on the crown in an aerial photograph, 14 are approximate. None has a photograph of ours yet.
+- For 7 the proof that the tree still stands is thin, and their pages say so: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji.
+- 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
+- The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
+
+## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
+
+- Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.
+- Checked with the sender's own gate: each list goes on its day, no address was mailed before, no dead link.
+- Taiwan was to have five to eight: the other English titles publish no editorial address, or refused our fetch.
+
+## 2026-12-29 session: 25 trees picked from Norway's national register
+
+- **New in the app: 25 trees in 16 places**, Norway from 47 to 72. Oslo 3 (now 13), Horten 3, Moss 3, Drammen 3, Skien 2, and one each in Kvam, Leikanger, Stavern, Kristiansand, Risør, Sandefjord, Bjørnafjorden, Gran, Vardø, Ringerike and Holmsbu.
+- **The best three**: the Berge Oak in Hardanger, 10.6 metres round with a rowan growing in it; the gallows pine near Hønefoss, which lost its iron collar in the winter of 2026; and the oak of Holmsbu that a colony of painters put on canvas and the village saved.
+- **Seven have a photograph** (Oslo 3, Drammen, Stavern, Vardø, Hønefoss). The register's own photographs state no licence. Nothing usable was found for this morning's 17; the search failed for four of them (the Jutul Pine and three in Stavanger).
+- **Life checks**: nearly all rest on aerial photographs of 2023 to 2025. Weakest: the Holdhus Alder (last seen 2015, closed wood from above) and the Huvik Oak (bare crown in April 2025). Nobody checked whether the Gannestad park is always open.
+- **Left out, 18 kept as leads**: on farms without a view shown (Nes on Jeløy 7.14 m, Rød 7.2 m), probably gone (Slagen church, Arenfeldts vei), or too ordinary. The Veholt oak is dead.
+- The register holds 20,571 old trees; about 190 more or less fit what we look for (four metres round, top grade, near a church, park, school or path). Kept in data/research/norway-register-shortlist.json.
+- **Live on Hidde's yes** ("Zet ze live"), after he saw the list. The national list (20,808 records, no dots shown) is saved in data/registers/norway-naturbase-large-trees.json.
+- App first, no web page. Norway is closed again for our own research.
+
+## 2026-12-29 session: which tree registers really need permission
+
+- **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
+- **Four are free after all**, so nobody is asked: Murcia (about 330 trees, printed in the law itself), Haut-Rhin (137, French law lets anyone use what a public body publishes; facts only, never its photographs), Recife (54) and Istria (64).
+- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **One short mail each went out the same afternoon**, signed Ancient Trees, on Hidde's word ("stuur die vijf toestemmingsmails maar"). No register is used before its owner says yes.
+- Not read: Quito's own sites and Peru's open data portal, which refuse us.
+- Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
+
+## 2026-12-29 session with Hidde: the rights of every photograph checked at its source
+
+- **Two photographs came off, both in Munich** (the Twin Elms, the Fern-leaved Beech's second one). We had written CC BY-SA 4.0 and "Peterf"; Wikimedia says CC BY-SA 3.0, which we do not use, by Rufus46. They had stood there since the first Munich batch in July. The elms have no photograph now, the beech keeps its reader's.
+- **What was compared:** every photograph on a tree from Wikimedia, iNaturalist and the Korea Heritage Service, not only the new ones, against the licence its source gives today. Everything added since 15 December agrees. One held photograph that is not shown (nol_001) could not be found again.
+- **How it slipped through:** qa reads the licence we wrote down, never the source's own.
+
+## 2026-12-29 session: 33 trees from the Dutch national register are live, app first
+
+- **New: 33 Dutch trees**, 28 of the places new, chosen for a story to tell: the oak through the roof in Breklenkamp, the beech that swallowed a grave in Oude Pekela, the buried oak of Appelscha. No photographs yet. Hidde saw the list first: "ja zet de 33 bomen live".
+- **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
+- **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
+- **The register marks its dead trees** in a status number our file never explained. It does now.
+## 2026-12-29 session: Wallonia, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in 39 places in the Walloon part of Belgium, new on the map, from the region's own register of remarkable trees (CC BY 4.0). Among them the oak of almost eight metres round in the park of Enghien, the Arbre des Quatre Frères in Sivry-Rance, the Tchabotte de Saint-Nicolas in Furnaux and the oak that took over as nail tree in Stambruges.
+- **Sign of life:** each site was looked at on the region's aerial photographs of summer 2023 and spring 2026. Nobody has been there for us, and no tree has a photograph yet.
+- **Weak spots:** nine pins are approximate (Le Mesnil, Tournai, Warsage, Walk, Oizy, Haut-le-Wastia, Fenffe, Hastière, Stambruges). Many girths are from the 1990s; the text gives the year.
+- **Held back at the last look:** the lime of Durbuy, because the only crown at its point is purple. The Oak of the Youth in Sautin has the best story of all but no pin.
+- The register's letter P means public ownership, not open to the public: schools and prisons are among them. Its field dictionary could not be fetched.
+- Left lying, with the reason: data/leads/_wallonia-register.json (42). Register: data/registers/wallonia-ahrem.json.
+
+## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
+
+- **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
+- **Sign of life**: Piedmont approved its list again on 23 July 2026 and marks dying trees on it. All 15 are on it. In Geneva each crown stands on the swisstopo aerial photograph.
+- **Five have a photograph** (Santena, Isola Madre, Carcoforo, Cimamulera, Meinier), all CC BY-SA 4.0 and looked at.
+- **Weak spots**: six pins in Piedmont are approximate (Monteu Roero, Mergozzo, Bergemolo, Rio Freddo, Crodo, Rima). At Bergemolo two crowns stand 25 m apart and which is the elm is not settled.
+- Left lying, with the reason: data/leads/_piedmont-register.json and geneva.json.
+
+## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
+
+- **The Oak Avenue of Via Lame (Volta Reno) follows its reader's edited text.** Their note on the page now shows the new words. The story now says the avenue is more than two kilometres long and that a provision of 27 January 1943 first described it as an avenue of centuries-old oaks. It also says today's oaks were planted more than fifty years ago. The heritage line they no longer give is gone, and the age reads "more than 50 years, by a reader's estimate". Their Pending clears after the deploy.
+- Nothing else was waiting: no photographs in the queue, no reports, no note checks, no new notes, no feedback, no copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
+- The 12 leads in data/leads/_sightings.json that still read `lead` are all from Hidde's own account (`mine`). Those are never published by a run, so they were left as they are.
+
 ## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
 
 - **Nothing changed on the product.** Search only; no tree chosen, imported or published.
@@ -190,7 +458,6 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
-
 
 ## 2026-12-29 session: no address in what the workflows print
 

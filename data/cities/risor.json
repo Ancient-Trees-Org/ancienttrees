@@ -1,0 +1,59 @@
+{
+  "city": "Risør",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Risør is a white wooden town on the south coast of Norway. In its cemetery, close to the centre, stands a wych elm 4.60 metres around. Part of the trunk is bare dead wood, and the people who look after the cemetery have pruned the tree to keep it standing. You can walk up to it for free. It lost some bark, but not its crown.",
+  "meta_description": "The old elm in Risør's cemetery is 4.60 metres around. Part of its trunk is bare wood, and the keepers look after it.",
+  "hero_tree_id": "rsr_001",
+  "oldest_tree_id": "rsr_001",
+  "question_meta": "The churchyard elm, 4.60 metres around, is the remarkable old tree of Risør.",
+  "question_answer": "The most remarkable old tree we know in Risør is the wych elm in the town cemetery. It measured 4.60 metres around in 2014. Nobody has published its age.",
+  "question_context": "The elm was measured in September 2014, during a survey of nature in the municipality. The surveyor noted the bark coming off, dead wood showing, and a trunk that is probably hollow. He also noted who was taking care of it, the caretakers of the cemetery, who had pruned it in the years before.\n\nAerial photographs from July 2025 still show a green crown in the same place.\n\nAn elm of this size is worth a second look for another reason. The famous elm of Løve near Larvik, once 5.10 metres around, was reported dead in August 2025, most likely of elm disease.\n\nThe municipality has another group of old elms at Løebakken, a farm inland from the town. The thickest of them was measured at 5.70 metres, but those trees stand on farmland, while anyone can walk into the cemetery and stand under this one, right in the town.",
+  "faq": [
+    {
+      "q": "Where does the elm stand?",
+      "a": "In the cemetery at Krags gate, near the centre of Risør."
+    },
+    {
+      "q": "Is it alive?",
+      "a": "It had a green crown on aerial photographs from July 2025."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rsr_001",
+      "name": "The Churchyard Elm of Risør",
+      "species": "Wych Elm (Ulmus glabra)",
+      "girth_cm": 460,
+      "location": {
+        "address": "Risør kirkegård, Krags gate, Risør",
+        "latitude": 58.718641,
+        "longitude": 9.225444,
+        "neighbourhood": "Risør"
+      },
+      "story": "Part of this elm is already dead wood, and the caretakers of the cemetery keep it standing. It is 4.60 metres around. The bark has come off in places and the trunk is probably hollow, but it still had a green crown in the summer of 2025.",
+      "how_to_recognise": "You can recognise it by the bare patches on the trunk where the bark has gone. It stands among the graves in the cemetery near the centre of Risør.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00104649"
+      ],
+      "access": "Free. In the cemetery.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00104649, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 11 September 2014: 460 cm, dead wood showing, probably hollow, pruned by the cemetery keepers. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+      "location_site": "Risør Cemetery",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

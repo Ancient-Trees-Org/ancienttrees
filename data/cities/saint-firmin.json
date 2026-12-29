@@ -1,0 +1,135 @@
+{
+  "city": "Saint-Firmin",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The Valgaudemar is a narrow valley that climbs from Saint-Firmin into the Écrins mountains. Its best-known tree stands halfway up, in front of the old church of Saint-Maurice: a lime that is said to go back to the minister Sully and the reign of Henry IV. At the mouth of the valley, above the wash house of Saint-Firmin, two enormous chestnuts are falling apart and growing again in the same wood.",
+  "meta_description": "The Sully lime of Saint-Maurice-en-Valgodemard, said to date from 1597, and two huge chestnuts above the wash house of Saint-Firmin.",
+  "question_meta": "The oldest with a date is the Sully lime of Saint-Maurice-en-Valgodemard, which tradition says was planted around 1597.",
+  "question_answer": "The oldest tree here with a date is the lime in front of the church of Saint-Maurice-en-Valgodemard. Tradition says it was planted around 1597 on the orders of Sully, minister of King Henry IV. That makes it about 430 years old.",
+  "question_context": "Many French villages have a lime or an elm that is called a Sully. The minister asked for trees to be planted along roads and in front of churches, and later generations gave his name to any old tree that fitted. So the date of 1597 is a tradition, and we have seen no document from the time. The size does fit a great age, at 7.64 metres round and about 33 metres high. The chestnuts of Saint-Firmin have no date at all. They stand on private land, and you see them from a small footpath that starts beyond the wash house in the upper part of the village. The path fades after the first tree, and the second is about 150 metres further on. Both pins are approximate, but trunks of that size are hard to mistake. Chestnuts are not common in this part of the Alps, so these two were almost certainly planted for their fruit. Please leave the fallen nuts, which belong to the owner of the wood.",
+  "faq": [
+    {
+      "q": "Where is the Sully lime?",
+      "a": "In front of the church of Saint-Maurice-en-Valgodemard, in the valley of the Valgaudemar. You can walk right up to it."
+    },
+    {
+      "q": "Did Sully really plant the lime?",
+      "a": "Nobody knows. He asked for trees in front of churches, and tradition links this one to him and to the year 1597. We have seen no document that proves it."
+    },
+    {
+      "q": "Can I visit the great chestnuts?",
+      "a": "You can see them from the footpath above the wash house of Saint-Firmin. The land itself is private."
+    }
+  ],
+  "hero_tree_id": "sfm_001",
+  "trees": [
+    {
+      "id": "sfm_001",
+      "name": "The Sully Lime of Saint-Maurice-en-Valgodemard",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "The minister Sully is said to have had this lime planted around 1597, in the reign of Henry IV. It stands in front of one of the oldest churches of the Hautes-Alpes. It has grown to 7.64 metres round and about 33 metres high, with several trunks above one base.",
+      "how_to_recognise": "You can recognise it by its great height and its several trunks. It stands in front of the church, next to the small walled cemetery.",
+      "access": "Free, in front of the village church.",
+      "location": {
+        "address": "Saint-Maurice-en-Valgodemard, France",
+        "latitude": 44.804254,
+        "longitude": 6.096411,
+        "neighbourhood": "Saint-Maurice-en-Valgodemard"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a",
+        "https://www.provence7.com/portails/nature-en-provence/forets-de-provence/arbres-remarquables-en-provence/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 400,
+      "age_max": 430,
+      "age_estimate": "about 430 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 764,
+      "height_m": 33.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-152-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "sfm_002",
+      "name": "The Great Chestnut of Saint-Firmin",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "story": "This chestnut has a head and two arms. The main trunk is dead, twisted and hollow at the top. One of the long low branches rested on the ground, took root and rose again. It is 8.74 metres round, in a department where chestnuts are rare.",
+      "how_to_recognise": "You can recognise it by its twisted dead top and the long branch that comes down to the ground and climbs again. It stands by the small path above the wash house of Saint-Firmin.",
+      "access": "The land is private and the tree is seen from the small footpath past the village wash house.",
+      "location": {
+        "address": "Saint-Firmin, France",
+        "latitude": 44.782397,
+        "longitude": 6.026295,
+        "neighbourhood": "Saint-Firmin"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 874,
+      "height_m": 9.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-142-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "sfm_003",
+      "name": "The Upper Chestnut of Saint-Firmin",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "story": "The base of this chestnut looks more like a rock than a tree. It is 13 metres round and split in two. Its old trunks are dying and young stems are taking over from the same root.",
+      "how_to_recognise": "You can recognise it by the enormous split base with old and young stems. It is on the left, some 20 metres above the faint path that starts under the other great chestnut, 150 metres further on.",
+      "access": "The land is private and the tree is seen from the footpath above Saint-Firmin.",
+      "location": {
+        "address": "Saint-Firmin, France",
+        "latitude": 44.782797,
+        "longitude": 6.027295,
+        "neighbourhood": "Saint-Firmin"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 13.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-142-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ],
+  "oldest_tree_id": "sfm_001"
+}

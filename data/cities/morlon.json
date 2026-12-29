@@ -1,0 +1,61 @@
+{
+  "city": "Morlon",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Morlon is a small village above the Lac de la Gruyère, a few minutes from Bulle. Down at the water, at Les Laviaux, a footpath runs along the shore under a row of trees. One of them is a European white elm, among the rarest trees in Switzerland. It is 22 metres high. Only a handful are known around the lake, which is why the foresters call this one the gold nugget.",
+  "meta_description": "La Pépite des Laviaux, a rare European white elm on the shore of the Lac de la Gruyère at Morlon.",
+  "question_meta": "La Pépite des Laviaux, a rare European white elm on the shore of the Lac de la Gruyère at Morlon.",
+  "question_answer": "The tree to see in Morlon is La Pépite des Laviaux, a European white elm 22 metres high beside the lake path. The species is very rare in Switzerland.",
+  "question_context": "European white elm and wych elm look alike at first. The leaves of the white elm are more lopsided at the base, and its flowers and seeds hang on long stalks. The tree likes wet ground along rivers and lakes.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "Why is this elm special?",
+      "a": "For its species. The European white elm is one of the rarest trees in Switzerland."
+    },
+    {
+      "q": "Is it easy to reach?",
+      "a": "Yes, it stands right beside the footpath along the lake."
+    }
+  ],
+  "hero_tree_id": "mlo_001",
+  "oldest_tree_id": "mlo_001",
+  "trees": [
+    {
+      "id": "mlo_001",
+      "name": "La Pépite, the White Elm of Les Laviaux",
+      "species": "European White Elm (Ulmus laevis)",
+      "age_estimate": "not documented",
+      "girth_cm": 250,
+      "height_m": 22,
+      "location": {
+        "address": "Les Laviaux, 1638 Morlon, Switzerland",
+        "latitude": 46.625824,
+        "longitude": 7.093736,
+        "neighbourhood": "Les Laviaux, Lac de la Gruyère"
+      },
+      "story": "You could probably count the known white elms around the Lac de la Gruyère on one hand. This is one of them. The species is among the rarest trees in Switzerland and in danger of disappearing, which is why the canton of Fribourg calls this one La Pépite, the gold nugget. It is 22 metres high and stands by the lakeside path at Les Laviaux.",
+      "how_to_recognise": "You can recognise it by the leaves, clearly lopsided at the base and soft underneath. It stands in the row of trees right beside the path, next to the vegetable garden.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_pepite_des_laviaux_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_pepite_des_laviaux_FICHE_FR.pdf"
+      },
+      "access": "Free. Right beside the marked footpath along the lake, near the Buvette Les Laviaux.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 58. Diameter 80 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Chosen for the rarity, not the size. The register point falls in a closed row of crowns.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

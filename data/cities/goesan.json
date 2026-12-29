@@ -1,0 +1,83 @@
+{
+  "city": "Goesan",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Goesan is a county of hills and farmland in the middle of South Korea. In the village of Oga-ri stand two zelkovas of about 800 years, some 60 metres apart. People call them the upper tree and the lower tree. The lower one is 9.6 metres round, and the village holds its rite beneath it at the first full moon of the lunar year. They stand among the fields and are free to see at any time.",
+  "meta_description": "The two zelkovas of Oga-ri in Goesan, South Korea, about 800 years old, the thicker one 9.6 metres round.",
+  "hero_tree_id": "gsn_001",
+  "oldest_tree_id": "gsn_001",
+  "question_meta": "The oldest mapped trees in Goesan, South Korea, are the two zelkovas of Oga-ri, estimated at about 800 years.",
+  "question_answer": "The oldest trees we have mapped in Goesan are the two zelkovas of Oga-ri, estimated at about 800 years when they were protected in 1996. They are free to visit.",
+  "question_context": "A zelkova is the usual village tree in Korea. It gives deep shade, it grows wide, and people sit under it in summer. Oga-ri has two, and together they became a natural monument in 1996. The lower tree is the thicker, 9.6 metres round and 22 metres tall. A big limb on its east side broke and died long ago, and there is a hollow in the trunk. The upper tree stands on slightly higher ground. It is 8 metres round and 20 metres tall, and it is in better health than its neighbour. The two crowns are easy to tell from the rest of the village, even on a photograph from the air. Every year at the first full moon of the lunar calendar people come together under the lower tree to ask for a good year. You can walk from one to the other in a minute or two. There is no ticket and no gate.",
+  "faq": [
+    {
+      "q": "How old are the zelkovas of Oga-ri?",
+      "a": "About 800 years, an estimate from when they were protected in 1996."
+    },
+    {
+      "q": "How big are they?",
+      "a": "The lower tree is 9.6 metres round and 22 metres tall. The upper tree is 8 metres round and 20 metres tall."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Yes, for free. They stand in the open beside the fields."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gsn_001",
+      "name": "The Ogari Zelkovas",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 800 years",
+      "age_min": 800,
+      "age_max": 850,
+      "age_basis": "source",
+      "girth_cm": 960,
+      "height_m": 22,
+      "location": {
+        "address": "321 Oga-ri, Jangyeon-myeon, Goesan, North Chungcheong",
+        "latitude": 36.826572,
+        "longitude": 127.956591,
+        "neighbourhood": "Oga-ri"
+      },
+      "story": "The two zelkovas of Oga-ri have names, the upper tree and the lower tree. At the first full moon of the lunar year the village holds its rite under the lower one.\n\nThat is the thicker of the two, 9.6 metres round and 22 metres tall. A big limb on its east side broke long ago and it has a hollow inside. The upper tree stands about 60 metres away on higher ground, 8 metres round and in better health. Both were estimated at about 800 years when they were protected in 1996.",
+      "how_to_recognise": "You can recognise them as two wide round crowns about 60 metres apart at the edge of the village. The lower tree has the thicker trunk, 9.6 metres round, with a hollow in it.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303820000",
+        "https://ko.wikipedia.org/wiki/괴산_오가리_느티나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 382 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303820000"
+      },
+      "access": "Free, always open. In the village, beside the fields.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Monthly San 2026-11-25. The pin is the register's and lies between the two trees, both visible on aerial imagery. Upper tree 20 m tall, 8.0 m round.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gsn_001-the-ogari-zelkovas.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303820000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630450.jpg",
+        "status": "approved",
+        "width": 750,
+        "height": 495,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gsn_001-the-ogari-zelkovas-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303820000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630455.jpg",
+          "status": "approved",
+          "width": 750,
+          "height": 536,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

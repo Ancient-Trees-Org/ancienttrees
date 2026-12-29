@@ -1,0 +1,56 @@
+{
+  "city": "Katori",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In Fuma, in the south of Katori, a great bay tree is a national monument under the name of another tree, the camphor. One main limb runs level with the ground and rests on props of stone and wood. The tree is about 8.5 metres round, and a smaller one next to it is called its child. The shrine grounds are free to enter.",
+  "meta_description": "In Fuma, in the south of Katori, a great bay tree is a national monument under the name of another tree, the camphor.",
+  "question_meta": "In Katori it is the Great Bay Tree of Fuma, 8.5 metres round. The age given for it is 1300 to 1500 years, by one estimate.",
+  "question_answer": "In Katori it is the Great Bay Tree of Fuma, 8.5 metres round. The age given for it is 1300 to 1500 years, by one estimate.",
+  "question_context": "Everybody here called it the great camphor, and under that name it was protected. A survey in 1969 showed that it is a Japanese bay tree. The official name was never changed. Look at the roots as well, which are full of knots and spread out over the ground in front of the shrine building. The Japanese bay tree, tabunoki, is an evergreen of the coast and belongs to the same family as the camphor, which helps to explain the mistake. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2024 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+    {
+      "q": "How do I find the Great Bay Tree of Fuma?",
+      "a": "You can recognise it by the long limb that runs level with the ground on props, and by the knotted roots. It stands to the front right of the shrine building. Free, open shrine grounds."
+    }
+  ],
+  "oldest_tree_id": "ktr_001",
+  "hero_tree_id": "ktr_001",
+  "trees": [
+    {
+      "id": "ktr_001",
+      "name": "The Great Bay Tree of Fuma",
+      "species": "Japanese Bay Tree (Machilus thunbergii)",
+      "age_estimate": "1300 to 1500 years, by one estimate",
+      "age_basis": "source",
+      "girth_cm": 850,
+      "height_m": 16.0,
+      "location": {
+        "address": "Uga Shrine, Fuma 2395, Katori, Chiba, Japan",
+        "latitude": 35.80406,
+        "longitude": 140.60831,
+        "neighbourhood": "Fuma"
+      },
+      "story": "It is a national monument under the wrong name. Everybody called it the great camphor, and only in 1969 did a survey show that it is another tree, a Japanese bay. It is about 8.5 metres round. One main limb runs level with the ground and rests on stone and wooden props. A smaller bay tree beside it is called the child.",
+      "how_to_recognise": "You can recognise it by the long limb that runs level with the ground on props, and by the knotted roots. It stands to the front right of the shrine building.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/fuma-kusu.htm",
+        "https://maruchiba.jp/spot/detail_10180.html",
+        "https://ja.wikipedia.org/wiki/府馬の大クス",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open shrine grounds.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2024-08-03.",
+      "verify_notes": "Alive: listed as open to visitors by the Chiba tourist board; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2024-08-03. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

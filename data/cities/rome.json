@@ -179,9 +179,14 @@
       "age_max": 400,
       "location": {
         "address": "Orto Botanico di Roma, Largo Cristina di Svezia 24, 00165 Roma",
-        "latitude": 41.8922,
-        "longitude": 12.466,
+        "latitude": 41.89159,
+        "longitude": 12.46295,
         "neighbourhood": "Trastevere, at the foot of the Gianicolo"
+      },
+      "pin_source": {
+        "kind": "moved onto the staircase the planes flank",
+        "date": "2026-12-29",
+        "note": "The old pin stood about 270 m off, near the garden entrance. OpenStreetMap places the Fontana degli Undici Zampilli at 41.8915667, 12.4628155, and a reader's photograph of both planes on the staircase (sighting 9afe30a5) carries GPS 41.89163, 12.46322 at its foot; the pin is between the two, on the staircase."
       },
       "story": "These two oriental planes were already here when Ferdinando Fuga built the fountain with eleven jets between them in 1742. Foresters put them at over 300 years old, which makes them some of the oldest trees in Rome, after the planes of Villa Borghese.\n\nAt that time this was the private garden of the Corsini family. It became the state botanical garden in 1883. There are now 345 trees in it that count as centuries old, of 130 species.",
       "verified_sources": [
@@ -192,19 +197,35 @@
       "access": "Paid entry, 13 euro full price and 10 reduced, free for children to 5 years (garden's own page); open every day, 9:00 to 18:30 April to October and 9:00 to 16:30 November to March; free guided tours on Sundays with an ordinary ticket",
       "transport": "10 min walk from Trastevere (Piazza Trilussa), or tram 8 to Piazza Sonnino",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Scalone_Monumentale%2C_below_the_Fontana_degli_Undici_Zampilli_-_Orto_botanico_-_Rome%2C_Italy_-_DSC00275.jpg",
-        "license": "CC0 1.0",
-        "attribution": "Daderot, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/rom_003-the-twin-planes-of-the-eleven-fountains-9afe30a5.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 5472,
-        "height": 3648,
-        "taken_month": 4
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_fd723f9a40ded6eebff4ee0b",
+        "sighting_id": "9afe30a5-f521-4d85-8842-61c2aad8f8fe",
+        "note": "Photographed by a reader and sent through the app (2026-12-29); a viewing pass approved it on 2026-12-29: Both planes of the eleven-fountain staircase in the Orto Botanico, bare in winter, seen from the foot of the steps: the left one forking behind the left pavilion and leaning over the stairs, the right one rising behind the right pavilion and leaning left. It shows the two trees better than the stock view of the steps, so it leads; ours goes to the gallery. Its GPS put it 238 m from our old pin, which OpenStreetMap's fountain node showed to be wrong; the pin is now on the staircase. Species seen: two big bare planes, mottled flaking bark on the right trunk, plane crown habit with spreading crooked limbs. Fits the description: two old planes flanking the white marble staircase and cascade with its two pavilions, one to each side, as the recognition line says. Beside the photographs on the page: The same staircase, cascade and pair of pavilions, seen from lower down and in winter. In both the left-hand tree rises behind the left pavilion and forks, leaning right over the steps; in ours it is in leaf and taken from higher up the steps. Habit and size fit.. The same trunk by: the forked trunk of the left plane leaning right over the steps. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Two trees described as one entry, matching how the garden itself presents them (a pair flanking the staircase). Age range is a general foresters' estimate; no source gives an exact planting year for either specimen. Photo viewed directly: shows the monumental staircase at the Fontana degli Undici Zampilli flanked by two large trees with gnarled branches and mottled bark, an unambiguous match to the story's own description.",
       "location_precision": "confirmed",
       "paid_entry": true,
-      "how_to_recognise": "Two oriental planes flanking the eleven-fountain staircase, one to each side of the cascade, both older than the garden that owns them."
+      "how_to_recognise": "Two oriental planes flanking the eleven-fountain staircase, one to each side of the cascade, both older than the garden that owns them.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Scalone_Monumentale%2C_below_the_Fontana_degli_Undici_Zampilli_-_Orto_botanico_-_Rome%2C_Italy_-_DSC00275.jpg",
+          "license": "CC0 1.0",
+          "attribution": "Daderot, via Wikimedia Commons",
+          "status": "approved",
+          "width": 5472,
+          "height": 3648,
+          "taken_month": 4
+        }
+      ]
     },
     {
       "id": "rom_004",
@@ -228,10 +249,17 @@
       "access": "Paid entry to the Orto Botanico di Roma; open every day including Sundays and holidays, 9:00 to 18:30 April to October and 9:00 to 16:30 November to March; dogs not allowed except guide dogs.",
       "transport": "10 min walk from Trastevere (Piazza Trilussa), or tram 8 to Piazza Sonnino",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/rom_004-the-cork-oak-of-the-orangery.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_fd723f9a40ded6eebff4ee0b",
+        "sighting_id": "3bd8ca1b-a104-4c74-89c8-42ad73ff13eb",
+        "note": "Photographed by a reader and sent through the app (2026-12-29); a viewing pass approved it on 2026-12-29: Looking up at a tall cork oak in the botanical garden: a thick dark trunk with deeply fissured corky bark rising from a leaf-strewn path, splitting into a tall open crown of small grey-green leaves against a blue sky, a magnolia on the right and a redbud in autumn colour on the left, daylight, colour. The tree has no photograph yet. Species seen: thick, spongy, deeply fissured cork bark on the trunk, small evergreen grey-green oak leaves: Quercus suber. Fits the description: a big cork oak with a deeply fissured corky trunk among garden plantings beside a building, matching 'near the Orangery, a spongy deeply fissured cork trunk'.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",

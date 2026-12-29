@@ -5854,7 +5854,26 @@
   },
   "p_118bbdcc945959a2a7172801": {
    "last": "2026-12-28",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "ec41caf3-b2bb-4163-8412-9fbdadb960c7",
+     "tree_id": "lew_001",
+     "tree_name": "The Southover Grange Mulberry",
+     "city": "Lewes",
+     "city_slug": "lewes",
+     "display_name": null,
+     "live": "2026-12-29"
+    },
+    {
+     "sighting_id": "30ce5c18-ae40-49ed-bc8b-d537d297ecae",
+     "tree_id": "lew_001",
+     "tree_name": "The Southover Grange Mulberry",
+     "city": "Lewes",
+     "city_slug": "lewes",
+     "display_name": null,
+     "live": "2026-12-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "82056610-9587-435f-a266-946cb5396908",
@@ -5920,7 +5939,17 @@
   },
   "p_5115be720cafafdb3001a27b": {
    "last": "2026-12-28",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "787999bc-4e48-4287-b438-709b888cab1e",
+     "tree_id": "pns_001",
+     "tree_name": "The clipped yews of St Mary's, Painswick",
+     "city": "Painswick",
+     "city_slug": "painswick",
+     "display_name": null,
+     "live": "2026-12-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a",
@@ -5930,19 +5959,25 @@
    ]
   },
   "p_fd723f9a40ded6eebff4ee0b": {
-   "last": null,
+   "last": "2026-12-29",
    "pending": [
     {
-     "sighting_id": "9486abfb-922d-4a4f-a7d4-a6aa03cf06a3",
-     "tree_id": "rom_017",
-     "tree_name": "The Magnolia of Via Corsini",
+     "sighting_id": "9afe30a5-f521-4d85-8842-61c2aad8f8fe",
+     "tree_id": "rom_003",
+     "tree_name": "The Twin Planes of the Eleven Fountains",
      "city": "Rome",
      "city_slug": "rome",
      "display_name": null,
      "live": "2026-12-29"
     }
    ],
-   "sent": []
+   "sent": [
+    {
+     "sighting_id": "9486abfb-922d-4a4f-a7d4-a6aa03cf06a3",
+     "tree_id": "rom_017",
+     "mailed": "2026-12-29"
+    }
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

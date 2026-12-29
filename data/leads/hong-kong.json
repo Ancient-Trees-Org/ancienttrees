@@ -12,7 +12,9 @@
       "latitude": 22.27306,
       "longitude": 114.17405,
       "location_precision": "approximate",
-      "found_by_reader": {"tip": "submission 2200"},
+      "found_by_reader": {
+        "tip": "submission 2200"
+      },
       "reason": "2026-12-06 reader judge: a reader sent this banyan by the Pak Tai Temple (1862-63) in Wan Chai through the app, saying it carries a tag 'T01', with the coordinate of their photograph. By the time it was judged the app sighting behind it had been deleted and the submission holds no photograph, so nobody here has seen the tree. The nearest register entry is HYD WCH/2, a Ficus virens on Kennedy Street (dbh 1005 mm, Alive), 34 m from the photo's position; the reader's species was a guess ('likely Ficus microcarpa'), so it may be that trunk or another. Nothing of ours within 400 m. Lead until a photograph (or a check that HYD WCH/2 is the temple's tree) settles which trunk it is."
     },
     {
@@ -93,6 +95,26 @@
       "latitude": 22.27812,
       "longitude": 114.159428,
       "reason": "dbh 1240 and 1250 mm, both Alive 2026. Two roadside banyans 30 m apart, surplus to hkg_016."
+    },
+    {
+      "ovt_no": "HD WTS/1",
+      "species": "Ficus altissima, Choi Hung Estate",
+      "reason": "2026-12-29 register run: trunk 3 m across, Alive 9 April 2026, but in fair health and the estate is to be redeveloped."
+    },
+    {
+      "ovt_no": "LCSD ST/14",
+      "species": "Ficus microcarpa, Che Kung Miu Road Playground",
+      "reason": "2026-12-29 register run: trunk 2.83 m across, Alive 2 October 2026, public; one banyan among many, no story found."
+    },
+    {
+      "ovt_no": "LCSD YL/1",
+      "species": "Ficus microcarpa, Fui Sha Wai Playground",
+      "reason": "2026-12-29 register run: trunk 2.3 m across, Alive 13 July 2026; surplus banyan."
+    },
+    {
+      "ovt_no": "LCSD S/4",
+      "species": "Ficus microcarpa, Aberdeen Boulder's Corner Rest Garden",
+      "reason": "2026-12-29 register run: trunk 2.3 m across, Alive 3 June 2026; surplus banyan."
     }
   ],
   "blocked": [

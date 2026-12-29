@@ -1,0 +1,101 @@
+{
+  "city": "Saint-Cloud",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The park of Saint-Cloud looks out over Paris, and two of its trees are worth crossing it for. In the Jardin du Trocadéro stands a cedar planted around 1850 that is wider than it is tall. Further in, beside the meadow of the Jardin du Piqueur, stands an oak with a crown 27 metres across on a trunk 4.90 metres round. The park is free on foot and opens at 7:30 every day of the year, with later closing times in summer.",
+  "meta_description": "A cedar from around 1850 and a broad meadow oak in the Domaine national de Saint-Cloud, the park above Paris. Free on foot.",
+  "question_meta": "A cedar from around 1850 and a broad meadow oak in the Domaine national de Saint-Cloud, the park above Paris. Free on foot.",
+  "question_answer": "The oldest tree we map in Saint-Cloud is the Cedar of the Trocadéro Garden, planted around 1850. It is 4.90 metres round and 24 metres wide.",
+  "question_context": "Both trees stand in the Domaine national de Saint-Cloud. The cedar is in the Jardin du Trocadéro and the oak is beside the Allée de Marnes, near the meadow of the Jardin du Piqueur. The gates open at 7:30 all year. They close at 19:50 in winter and at 21:50 from May to August.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "Is the park free?",
+      "a": "Yes, on foot."
+    },
+    {
+      "q": "When does it open?",
+      "a": "At 7:30 every day."
+    },
+    {
+      "q": "How old is the cedar?",
+      "a": "It was planted around 1850, so it is about 176 years old."
+    }
+  ],
+  "hero_tree_id": "scl_001",
+  "oldest_tree_id": "scl_001",
+  "trees": [
+    {
+      "id": "scl_001",
+      "name": "The Cedar of the Trocadéro Garden",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "age_estimate": "planted around 1850, about 176 years old",
+      "age_min": 171,
+      "age_max": 181,
+      "age_basis": "source",
+      "girth_cm": 490,
+      "height_m": 23,
+      "location": {
+        "address": "Jardin du Trocadéro, Domaine national de Saint-Cloud, 92210 Saint-Cloud, France",
+        "latitude": 48.83918,
+        "longitude": 2.21485,
+        "neighbourhood": "Jardin du Trocadéro"
+      },
+      "story": "This cedar is a metre wider than it is tall: 24 metres across and 23 metres high. It was planted around 1850 and the trunk is 4.90 metres round.",
+      "how_to_recognise": "You can recognise it by the blue-grey crown, as wide as it is tall. It stands on the lawn of the Jardin du Trocadéro, with a second blue-grey cedar beside it.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 607",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free on foot, in the public Domaine national de Saint-Cloud. On foot from 7:30 every day; the gates close at 19:50 from November to February, 20:50 in March, April, September and October, and 21:50 from May to August.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. OpenStreetMap calls it a cedar of Lebanon; the register's species is used.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "scl_002",
+      "name": "The Oak of the Jardin du Piqueur",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "not documented",
+      "girth_cm": 490,
+      "height_m": 25.5,
+      "location": {
+        "address": "Allée de Marnes, Domaine national de Saint-Cloud, 92210 Saint-Cloud, France",
+        "latitude": 48.83518,
+        "longitude": 2.18684,
+        "neighbourhood": "Jardin du Piqueur"
+      },
+      "story": "This oak stands beside a meadow in the old royal park of Saint-Cloud. Its crown is 27 metres across, wider than the tree is tall, on a trunk 4.90 metres round.",
+      "how_to_recognise": "You can recognise it by the broad crown, wider than the tree is tall, on a trunk 4.90 metres round. It stands by the meadow of the Jardin du Piqueur, beside the Allée de Marnes.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 832",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free on foot, in the public Domaine national de Saint-Cloud. On foot from 7:30 every day; the gates close at 19:50 from November to February, 20:50 in March, April, September and October, and 21:50 from May to August.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. Two crowns stand close to the point on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register gives the genus only.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
