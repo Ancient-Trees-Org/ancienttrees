@@ -1,0 +1,107 @@
+{
+  "city": "Jumilla",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Jumilla is wine country, a high dry plain in the north of Murcia where monastrell grapes grow without much rain. Trees stand far apart here and can be seen from a long way off. Two of them are on the region's list of monumental trees and both stand alone in the fields. One is an Aleppo pine as tall as an eight-storey house. The other is a strawberry tree in an almond field.",
+  "meta_description": "The Pine of Casa de los Pozos in Jumilla, Spain: 5.47 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Pine of Casa de los Pozos in Jumilla, Spain: 5.47 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Jumilla is the Pine of Casa de los Pozos, 5.47 metres round.",
+  "question_context": "You need a car for both trees. The pine of Casa de los Pozos stands on a field boundary in the north-west of the municipality. Farm tracks cross the plain there, and you see the crown long before you reach it. The Aleppo pine is the native pine of these dry hills. It lives on very little rain, but it rarely grows as thick as this. The strawberry tree of Juan Marcos stands at Fuente del Pino, not far from the N-344. Strawberry trees flower late in the year, while the fruit of the year before is turning red, so November and December are the time to come. The fruit can be eaten and tastes of little. Both trees are on private farmland. Look from the track and keep off the soil and the crops. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Pine of Casa de los Pozos?",
+      "a": "Free to see. On a field boundary at Casa de los Pozos, north-west of Jumilla. It stands on farmland. Look at it from the track and keep off the crops."
+    },
+    {
+      "q": "How big is the Pine of Casa de los Pozos?",
+      "a": "The region's tree law of 2016 lists it at 5.47 metres round and 24 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "jml_001",
+  "trees": [
+    {
+      "id": "jml_001",
+      "name": "The Pine of Casa de los Pozos",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "One pine in a sea of ploughed land. It is an Aleppo pine 5.47 metres round and 24 metres tall, on the strip between two fields north of Jumilla.",
+      "how_to_recognise": "You can recognise it from far off as the only tall tree on the field boundary. The trunk is 5.47 metres round.",
+      "access": "Free to see. On a field boundary at Casa de los Pozos, north-west of Jumilla. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Jumilla, Murcia, Spain",
+        "latitude": 38.604294,
+        "longitude": -1.371328,
+        "neighbourhood": "Jumilla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 547,
+      "height_m": 24.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 154, \"Pino de la Casa de los Pozos I\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "jml_002",
+      "name": "The Strawberry Tree of Juan Marcos",
+      "species": "Strawberry Tree (Arbutus unedo)",
+      "story": "Strawberry trees usually grow in woods. This one stands alone in an almond field at Fuente del Pino. Its trunk is 3.55 metres round, on a tree only four and a half metres high.",
+      "how_to_recognise": "You can recognise it as the one dark evergreen among rows of almonds, with a trunk 3.55 metres round.",
+      "access": "Free to see. In an almond field near Fuente del Pino, close to the N-344. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Jumilla, Murcia, Spain",
+        "latitude": 38.557611,
+        "longitude": -1.271655,
+        "neighbourhood": "Jumilla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 355,
+      "height_m": 4.5,
+      "best_time": {
+        "months": [
+          11,
+          12
+        ],
+        "kind": "fruit",
+        "label": "November and December, when flowers and red fruit hang together"
+      },
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 7, \"Madroño de Juan Marcos\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 # LOG
 
-## 2026-12-29 session: the Haut-Rhin in Alsace, 42 new trees in the app
+## 2026-12-29 session: Recife and its baobabs, 14 new trees in the north-east of Brazil
 
-- **In the app after the next deploy, no web pages.** 42 trees in nine places, all new on the map: Colmar, Ribeauvillé, Kaysersberg, Munster, Guebwiller, Thann, Mulhouse, Altkirch and Ferrette. 40 come from the department's own survey of 137 remarkable trees, two (the tall sequoia of Ribeauvillé and the poplar of Thann) from other sources.
-- **The three best:** the lime of Bergheim, which the town says it planted in 1313; the sequoia in the forest of Ribeauvillé, planted for the birth of Napoleon III's son and 58.1 metres high in 2013; the Tafelbaum of Stetten, the oak the villagers came to fell and left standing.
-- **Sign of life**: about 100 register points were looked at on the French aerial photograph, which carries no date here. 21 pins say approximate, mostly in closed forest where one crown cannot be told from the next. For those the photograph shows forest, not the tree itself, and the survey is from 2006 to 2011.
-- **None has a photograph.** The two free ones we found carry an older licence we do not use.
-- **Weak spots**: nobody has been on the spot. The department's fact sheets are offline, so sizes are missing for a few trees. The age of 1313 at Bergheim is the town's word. The survey's 200 years for the sequoia of Orbey cannot be right and is left out.
-- Left lying, with the reason: data/leads/_haut-rhin-register.json.
+- **In the app after the next deploy, no web pages**: ten trees in Recife, two in Ipojuca (near Porto de Galinhas), one in Olinda and one in Cabo de Santo Agostinho. Ten are baobabs.
+- **The best**: the baobab for which Recife moved the channel of its river, the Barriguda of Fundão that gave its name to a pharmacy and a football team, and the baobab of Nossa Senhora do Ó, 17 metres round. That last one is the only one with a photograph (CC BY 4.0, looked at).
+- **The source**: the city's list of protected trees, free under the ODbL and credited. The portal times out, so this is the file archived in 2024: 49 trees, not 54. The city's list of 2026 has 71 and could not be reached. The points are not shown as dots on the map.
+- **Sign of life**: the list still names trees that are gone, among them the sacred gameleira of Pai Adão and the twin kapoks of Parnamirim. So each tree also needed a recent report, a dated photograph or a crown on aerial imagery.
+- **Weak spots**: six pins are approximate. The ages come from local accounts and a survey that estimates them. The mango of Rua Neil Armstrong is certain as a tree in that street, less certain as the exact trunk.
+- Left out, with the reason: data/leads/recife.json and _famous-brazil.json. The thickest of all, three baobabs grown together at 23 metres round, stands in the yard of a private college.
 
 ## 2026-12-29 session: Bulgaria, 94 new trees in the app
 
@@ -23,6 +23,15 @@
 - **Live**: a reader's photograph of the path between the clipped yews of St Mary's, Painswick (pns_001), now the page's lead; the page had none. The photo check called it blurred (13 against 14), but at full size the yews, roof tiles and window are sharp and only the near yew is soft, on purpose, so it passed with `--allow blurry`. The reader was mailed yesterday about another photo, so this one waits in their weekly bundle. No pin moved: the coordinate was our own pin.
 - **Held**: one more "Demo" upload from our own UI-test account for the Totteridge Yew (a Japanese camphor, sent from Amsterdam), `wrong_tree`, no mail.
 - Nothing else waited: no copyright notices, reports, note checks, new notes, edits, feedback, tips or mailed photos. The 12 open leads in _sightings.json are all our own account's (`mine`) and stay leads. `reader_backlog.py --unjudged` empty at start and end.
+
+## 2026-12-29 session: the Haut-Rhin in Alsace, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in nine places, all new on the map: Colmar, Ribeauvillé, Kaysersberg, Munster, Guebwiller, Thann, Mulhouse, Altkirch and Ferrette. 40 come from the department's own survey of 137 remarkable trees, two (the tall sequoia of Ribeauvillé and the poplar of Thann) from other sources.
+- **The three best:** the lime of Bergheim, which the town says it planted in 1313; the sequoia in the forest of Ribeauvillé, planted for the birth of Napoleon III's son and 58.1 metres high in 2013; the Tafelbaum of Stetten, the oak the villagers came to fell and left standing.
+- **Sign of life**: about 100 register points were looked at on the French aerial photograph, which carries no date here. 21 pins say approximate, mostly in closed forest where one crown cannot be told from the next. For those the photograph shows forest, not the tree itself, and the survey is from 2006 to 2011.
+- **None has a photograph.** The two free ones we found carry an older licence we do not use.
+- **Weak spots**: nobody has been on the spot. The department's fact sheets are offline, so sizes are missing for a few trees. The age of 1313 at Bergheim is the town's word. The survey's 200 years for the sequoia of Orbey cannot be right and is left out.
+- Left lying, with the reason: data/leads/_haut-rhin-register.json.
 
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
@@ -59,6 +68,14 @@
 
 - Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
 - The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
+
+## 2026-12-29 session: the region of Murcia in Spain, 51 old trees
+
+- **In the app after the next deploy, no web pages.** 51 trees: 49 in 13 new places (Moratalla, Caravaca de la Cruz, Murcia, the Ricote Valley, Lorca, Sierra Espuña, Cieza, Mula, Calasparra, Cartagena, Cehegín, Jumilla, Abanilla) and two more in Águilas. 50 come from the list of monumental trees in the region's own tree law (Ley 14/2016), one from other sources, the fig of Plaza Santo Domingo.
+- **The best**: the Olivera Gorda in Ricote, where the donkeys could not move Saint Sebastian; the Fat Plane of Avilés, 33 metres tall in a dry streambed; the Pine of the Eagles near Mula, the thickest Aleppo pine in the law, alone among the almonds.
+- **Sign of life**: about 105 trees were looked at on aerial photographs. For the 50 law trees that went in, those photographs are from June or July 2025. At least a dozen others turned out to be dead or gone and were left out.
+- **Weak spots**: the update of the list from June 2020 was not read, because the official site asks for a bot check and we do not pass those. A tree the region removed then can still be among ours. Nobody has been on the spot. The law has no access field, so access was read from maps and aerial photographs. The fig of Santo Domingo has no news after 2017. Ten pins are approximate. No tree has a photograph. The girths are the law's and at least ten years old.
+- Left out, with the reason: data/leads/_murcia-register.json. The best of them is the wild olive of Ríos in Abarán, which has no exact pin. About 220 rows of the law were never judged; all 324 are in data/registers/murcia-ley-14-2016.json.
 
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
