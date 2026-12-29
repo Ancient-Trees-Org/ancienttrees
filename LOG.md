@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-29 reader judge: a three-stemmed oak in Stockholm
+
+- **What changed in the product:** a reader's oak in Vinsta, Hässelby, is live as stockholm/sto_020, "The Three-Stemmed Oak of Vinsta", pin from the phone's own fix. The county's inventory of valuable trees has an oak of 546 cm 7 m from that spot (LstAB.60009412, healthy, 2010), so the girth is on the page. Both photographs are up; the reader's whole-tree view leads, their trunk view is in the gallery. Titles in eight languages. The congratulation mail goes by itself after the deploy.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no new notes, and `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-29 session: photographs for the Polish trees, 36 new ones
 
 - **What changed in the product:** 35 Polish trees got their first photograph, and the held one of the oak of Palac Szustra was settled and is up. Warsaw 13 to 21 of 38, Krakow 12 to 20 of 41, Poznan 0 to 3 of 10, Wroclaw 2 to 5 of 12, Gdansk still 6 of 11. Outside the cities 14, among them Lech and Rus at Rogalin, the Bolko oak at Hniszow, the lime of Czarny Potok, the Maryna poplar, the Stubborn Mazur and the Zarzecze plane.

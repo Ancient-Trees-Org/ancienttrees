@@ -367,6 +367,46 @@
    "agreed": null
   },
   {
+   "id": "lead:b6abde74-c2b1-43a5-be88-04235ca3ba3a",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Oak in Hässelby",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_cad28a9a8b45022635f49d3c/B6ABDE74-C2B1-43A5-BE88-04235CA3BA3A.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (sweden-stockholm-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 59.363663,
+      "lng": 17.850259,
+      "source": "sweden-stockholm-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, Lansstyrelsen Stockholm inventory",
+      "name": "",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 546,
+      "height_m": null,
+      "distance_m": 6.6
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "A big three-stemmed pedunculate oak on open parkland at Vinsta, Hasselby, photographed at the tree with the phone's own fix. The county's register oak LstAB.60009412 (546 cm, healthy, 2010) stands 7 m off and is this tree. Live as stockholm/sto_020, the reader's whole view leading and their trunk view in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
