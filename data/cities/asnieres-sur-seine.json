@@ -1,0 +1,65 @@
+{
+  "city": "Asnières-sur-Seine",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Six plane trees stand together in the Square Voyer d'Argenson, close to the Seine in Asnières. The thickest is 5.35 metres round and was planted around 1850, and the highest reaches 38 metres. Together their crowns make one roof over the square. The square is named after the Voyer d'Argenson family, who had their château in the town. It is public and free, and the river is on the other side of the road.",
+  "meta_description": "Six plane trees up to 38 metres tall in the Square Voyer d'Argenson in Asnières-sur-Seine, planted around 1850.",
+  "question_meta": "Six plane trees up to 38 metres tall in the Square Voyer d'Argenson in Asnières-sur-Seine, planted around 1850.",
+  "question_answer": "The trees to see in Asnières-sur-Seine are the six planes in the Square Voyer d'Argenson. The thickest is 5.35 metres round and was planted around 1850.",
+  "question_context": "The six planes have their own entries in the register. The two thickest are 5.35 and 5.30 metres round, the other four between 4.05 and 4.40 metres. They are 34 to 38 metres tall. The department measured them in April 2014. The crowns have grown into each other, so count the trunks.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How tall are the planes?",
+      "a": "Between 34 and 38 metres in the department's survey of 2014."
+    },
+    {
+      "q": "How old are they?",
+      "a": "The thickest was planted around 1850, so it is about 176 years old."
+    },
+    {
+      "q": "Is the square free?",
+      "a": "Yes, it is public."
+    }
+  ],
+  "hero_tree_id": "asn_001",
+  "oldest_tree_id": "asn_001",
+  "trees": [
+    {
+      "id": "asn_001",
+      "name": "The Six Planes of Asnières",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "planted around 1850, about 176 years old",
+      "age_min": 171,
+      "age_max": 181,
+      "age_basis": "source",
+      "girth_cm": 535,
+      "height_m": 36,
+      "location": {
+        "address": "Square Voyer d'Argenson, 92600 Asnières-sur-Seine, France",
+        "latitude": 48.91026,
+        "longitude": 2.29527,
+        "neighbourhood": "Square Voyer d'Argenson"
+      },
+      "story": "Six tall planes stand together in this square by the Seine. The thickest is 5.35 metres round and 36 metres tall, and was planted around 1850. The highest of the six reaches 38 metres.",
+      "how_to_recognise": "You can recognise them as a group of six high planes with pale flaking bark. They stand together in the Square Voyer d'Argenson.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 115",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town square.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. The six crowns form one canopy on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register nos. 115, 116, 2220, 2221, 2222 and 2223.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
