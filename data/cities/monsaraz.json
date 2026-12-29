@@ -1,0 +1,59 @@
+{
+  "city": "Monsaraz",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Monsaraz is a small walled village on a hilltop in the Alentejo, close to the Spanish border and the great lake of the Alqueva dam. Olive trees have been grown around it for a very long time, and several of the ones at its foot are ancient. The municipality puts the age of one of them at more than 3,000 years. It lost much of its crown in the cyclone of 1941 and it is still standing.",
+  "meta_description": "The ancient olive of Monsaraz, Portugal: more than 3,000 years old by the municipality's account, and still standing after the cyclone of 1941.",
+  "question_meta": "The ancient olive of Monsaraz, Portugal: more than 3,000 years old by the municipality's account, and still standing after the cyclone of 1941.",
+  "question_answer": "The Ancient Olive of Monsaraz is an olive tree (Olea europaea) at the foot of the hilltop village of Monsaraz in the Alentejo. The municipality puts its age at more than 3,000 years.",
+  "question_context": "The municipality of Reguengos de Monsaraz put this olive forward for Portugal's Tree of the Year 2027 and gives its age as more than 3,000 years. That is the municipality's own figure, and we have not seen a dating of this tree. Another olive nearby, in the grounds of the Horta da Moura hotel, was dated by the University of Trás-os-Montes e Alto Douro in 2013, at 2,450 years, so trees of that kind of age do grow around Monsaraz. This one had an imposing crown until the cyclone of 1941, the storm that brought down many thousands of trees all over Portugal. Later it was at risk of being removed, and a benefactor stepped in to save it. Its trunk has split into separate parts at the base, as happens with very old olives. It stands at the foot of the village, in an area with several other ancient olive trees, about 270 metres from the EM 514 road. The contest has ten candidates, and the winner is announced on 12 February 2027.",
+  "hero_tree_id": "msz_001",
+  "oldest_tree_id": "msz_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "At the foot of Monsaraz, about 270 metres from the EM 514, in the municipality of Reguengos de Monsaraz."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In open country at the foot of Monsaraz, about 270 metres from the EM 514. We don't know whose land it is, so respect any gate or sign."
+    }
+  ],
+  "trees": [
+    {
+      "id": "msz_001",
+      "name": "The Ancient Olive of Monsaraz",
+      "species": "Olive (Olea europaea)",
+      "location": {
+        "address": "At the foot of Monsaraz, off the EM 514, Reguengos de Monsaraz, Évora",
+        "latitude": 38.451158,
+        "longitude": -7.409297,
+        "neighbourhood": "Monsaraz, Reguengos de Monsaraz"
+      },
+      "story": "The great cyclone of 1941 tore into the crown of this olive, and it is still standing. The storm brought down many thousands of trees across Portugal. The municipality puts the olive's age at more than 3,000 years. It grows at the foot of the walled hilltop village of Monsaraz, among other very old olives. It was at risk of being removed until a benefactor stepped in, and it is now a candidate for Portugal's Tree of the Year 2027.",
+      "how_to_recognise": "You can recognise it by its huge trunk, split open into separate parts at the base. It stands at the edge of a line of trees below Monsaraz.",
+      "verified_sources": [
+        "https://arvoredoanoportugal.pt/detalhe-da-arvore?year=2027&treeId=87&showRestricted=false",
+        "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/"
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-28"
+      },
+      "verify_notes": "2026-12-29 session: tipped by mail (2026-12-28, a link to the ten candidates for Portuguese Tree of the Year 2027). Read: the contest's own page for this tree, with its GPS position and 2026 photographs (looked at, alive, not used: all rights with their makers), and florestas.pt of 2026-12-23. Age 3,000 is the municipality's own figure, no dating seen; written as theirs. UTAD dated another olive, in the grounds of Horta da Moura 2.5 km away, at 2,450 years (2013): not this tree. Cyclone of 1941: the municipality. Risk of removal and the benefactor: florestas.pt. The split trunk is seen in the contest's photographs. Access: nearest mapped road EM 514 at 269 m (OpenStreetMap), tracks up to the tree in Esri imagery, ownership unknown.",
+      "access": "In open country at the foot of Monsaraz, about 270 metres from the EM 514. We don't know whose land it is, so respect any gate or sign.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "GPS published by the municipality on arvoredoanoportugal.pt",
+      "age_estimate": "more than 3,000 years, by the municipality's account",
+      "age_min": 3000,
+      "age_max": 3000,
+      "age_basis": "source"
+    }
+  ]
+}

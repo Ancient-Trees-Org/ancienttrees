@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: own research opens in Taiwan, Israel, Iceland and Poland
+
+Hidde, choosing new countries with money to spend: "Lets start 3 saperate searches on taiwan isreal iceland", then on Poland "interesting to do another run on poland since we have a good register", and "i mean that you will look for trees in these countries not press", except Hong Kong and Singapore, "where we already have trees". The map was thin: Taiwan 9 trees, Iceland 4, Israel none; Poland had 142, of which Wroclaw 5, and 25 approved press mails for 1 to 5 February. So the four join `RESEARCH_OPEN_COUNTRIES` (findable.py), app first: no web page until a reader adds something. Taiwan, Israel and Iceland have no press date yet; they are open on his word, and come out when their run is done.
+
 ## 2026-12-28: the apps print a place under the name its reader uses
 
 Hidde walked through the Dutch Android app, saw every city label in English while the map under it said the Dutch name, and asked whether the others translate them. Airbnb and AllTrails do. "Ja, bouwen", for the two apps. This lifts the rule of 2026-12-14 that city and place names are never translated. Only what is printed changes: the English name stays the key that is stored, sent and grouped by, and the website stays as it is. The country beside a city went along, or a Dutch phone would read "Kopenhagen, Denmark". What a phone already stored for a tree of your own ("A tree in Copenhagen") keeps its words.

@@ -24,5 +24,5 @@
     <string name="board_country">Tu país</string>
     <string name="stats_not_yet">Aún no coleccionado</string>
     <string name="stats_nearest">Aún no coleccionado. Este es el más cercano a ti.</string>
-    <string name="stats_oldest_near">El árbol más viejo cerca de ti</string>
+    <string name="stats_oldest_near">El árbol más antiguo cerca de ti</string>
 </resources>

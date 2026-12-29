@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-29 session: every tree title proofread in eight languages (Hidde: "Ja, doe maar")
+
+- **What changed in the product:** about 13,000 of the 45,900 translated tree titles are corrected: Dutch 803, German 444, French 432, Spanish 425, Italian 645, Portuguese 775, Japanese 4,728, Korean 4,737. Both apps read them from the feed, so no new build is needed.
+- **What was wrong:** another tree than the Latin says (a sweet chestnut for a horse chestnut, a common fig for a Moreton Bay fig, cedar for Cryptomeria and Thuja), literal lines ("De kampioens-Mexicaanse plataan", "(nummer twee)"), English place names left in, lost accents (Güell, Náměstí), and Japanese and Korean titles with names in Latin letters. The same place is now spelled one way per language.
+- **Species names the apps print:** about 50 corrected through data/species-names-hand.json, which now wins over our pages and Wikipedia: Kokosnoot for a coconut palm, Appel for an apple tree, German plurals, "Olijfwilg, waarschijnlijk smalbladige olijfwilg".
+- **App strings, with the next build:** the last "Bewaar" is "Opslaan", Portuguese "você" is "tu", Spanish "viejo" is "antiguo".
+- **Not certain:** proofread by AI, no native speaker has read them. Small Dutch, Polish, Baltic and Scandinavian names in Japanese and Korean are transliterated from knowledge, not looked up. Shrine characters that a search did not confirm (hir_022, hir_033) went back to katakana. War_001's notification line waits because its story changed; that was so before.
+
 ## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1
 
 - **Version 1.1.1 stands as a draft in App Store Connect**, with Korean as its tenth language (name, subtitle, keywords, description) and What's new in all ten. Read back from Apple: every field equals drafts/app-store-metadata-1.1.1.md. No build attached, nothing submitted.
@@ -20,6 +28,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session: seven Portuguese trees live from a tip by mail
+
+- **New on the map**: the King's Cork Oak in Mafra (maf_001), the Silver Lime of Trancoso (tco_001), the Giant Cedar of Casa de Mateus (vlr_001, with a CC0 photograph), the Carvalho do Padre Zé near Batalha (rdf_001), the Ancient Olive of Monsaraz (msz_001), the Pine of Penedo João Pires in Mesquitela (mqt_001) and the Tulip Tree of Casa de Lamas in Vieira do Minho (vdm_001).
+- A reader sent the ten candidates for Portuguese Tree of the Year 2027; three were already ours. The contest's own pages give a GPS position per tree, by its owner or municipality, and recent photographs. Six still need a photograph of their own: the contest's are not free to use.
+- The Batalha oak was held up by a slip in the article ("half a century"); the parish says 467 years. The olive's 3,000 years is the municipality's figure and is written that way.
+
 ## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
 
 - **Live**: bangkok/bkk_007, The Cloth-Wrapped Fig of Talat Noi, a big fig whose trunk is bound in coloured cloth, beside the So Heng Tai mansion on a public lane. The reader's photograph leads and the pin is the photograph's own GPS fix. Species given as the genus. The reader's text with it was one line of their own followed by a bulleted explainer that reads as copied from a chatbot, so it stays off as a note (`left` in data/reader-text-notes.json).

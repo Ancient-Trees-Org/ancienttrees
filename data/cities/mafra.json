@@ -1,0 +1,68 @@
+{
+  "city": "Mafra",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Mafra lies north-west of Lisbon and is known for its enormous royal palace, built in the 18th century. Behind the palace is the Tapada, a walled forest where the royal family hunted and where deer and wild boar still live. The King's Cork Oak grows there. It is about 387 years old, which makes it older than the palace, the wall and the hunting park itself, and it came second in Portugal's Tree of the Year contest of 2024.",
+  "meta_description": "The King's Cork Oak in the Tapada Nacional de Mafra, Portugal: about 387 years old, 5 metres round and older than the palace itself.",
+  "question_meta": "The King's Cork Oak in the Tapada Nacional de Mafra, Portugal: about 387 years old, 5 metres round and older than the palace itself.",
+  "question_answer": "The King's Cork Oak, or Sobreiro do Rei, is a cork oak (Quercus suber) about 387 years old in the Tapada Nacional de Mafra, the walled forest behind the palace of Mafra, north-west of Lisbon.",
+  "question_context": "The Tapada Nacional de Mafra measured its cork oak in 2018: 5 metres round at chest height, 7.5 metres at the base, more than 25 metres tall, with a crown about as wide as the tree is high. It has been a protected tree of public interest since 2000. The Tapada puts its age at about 387 years, so it was already growing here before the land was walled in for the king. Between July and October 1810 more than 50,000 trees were cut in the forest to build the Lines of Torres Vedras, the forts that defended Lisbon against the French army, and this one was spared. In 2003 a forest fire passed it by. A cork oak is normally stripped of its bark every nine years or so, but here that stopped in the 1940s, after the forest service had taken over the park. The bark has grown thick since then, and insects, mosses and lichens live in it. The tree came second in the national Tree of the Year contest of 2024 and is a candidate again for 2027, with the result due on 12 February 2027.",
+  "hero_tree_id": "maf_001",
+  "oldest_tree_id": "maf_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "In the Tapada Nacional de Mafra, the walled forest near Mafra, north-west of Lisbon."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Inside the Tapada Nacional de Mafra, a walled forest you visit with a ticket. It is open from 9:00 to 17:30, and the last entry for the walking trails is at 15:30."
+    }
+  ],
+  "trees": [
+    {
+      "id": "maf_001",
+      "name": "The King's Cork Oak",
+      "species": "Cork Oak (Quercus suber)",
+      "location": {
+        "address": "Tapada Nacional de Mafra, Portão do Codeçal, Mafra, Lisbon district",
+        "latitude": 38.95474,
+        "longitude": -9.29425,
+        "neighbourhood": "Tapada Nacional de Mafra"
+      },
+      "story": "In 1810 more than 50,000 trees were cut in this forest for the forts that kept Napoleon's army out of Lisbon, and this cork oak was left standing. It is about 387 years old, older than the palace of Mafra and the royal hunting park around it. In 2003 a forest fire passed it by. Nobody has harvested its cork since the 1940s, so the bark has grown thick and full of moss, lichen and insects. It came second in Portugal's Tree of the Year 2024.",
+      "how_to_recognise": "You can recognise it by its size: 5 metres round at chest height and more than 25 metres tall, with a crown just as wide.",
+      "verified_sources": [
+        "https://arvoredoanoportugal.pt/detalhe-da-arvore?year=2027&treeId=89&showRestricted=false",
+        "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
+        "https://tapadademafra.pt/sobreiro-do-rei/",
+        "https://tapadademafra.pt/horarios-programa-atual/",
+        "data/registers/portugal-icnf.json (processo KNJ1/354)"
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-28"
+      },
+      "verify_notes": "2026-12-29 session: tipped by mail (2026-12-28, a link to the ten candidates for Portuguese Tree of the Year 2027). Read: the contest's own page for this tree, with its GPS position and 2026 photographs (looked at, alive, not used: all rights with their makers), and florestas.pt of 2026-12-23. Age 387: the Tapada, the nominator (385 on its own page of 2023; the register's 280 dates from its own estimate, measured 2000). Girth 5 m at chest height, 7.5 m at the base, over 25 m tall, crown 25.5 m, measured 2018: tapadademafra.pt. More than 50,000 trees felled July to October 1810 for the Lines of Torres Vedras: the same page. The Tapada's half-joking 'largest in Portugal' is left out. ICNF KNJ1/354's coordinate lies 8 m away and both fall on one large crown in Esri imagery.",
+      "access": "Inside the Tapada Nacional de Mafra, a walled forest you visit with a ticket. It is open from 9:00 to 17:30, and the last entry for the walking trails is at 15:30.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "GPS published by the Tapada on arvoredoanoportugal.pt, 8 m from the ICNF register's point, on one large crown in Esri World Imagery",
+      "age_estimate": "about 387 years",
+      "age_min": 380,
+      "age_max": 390,
+      "age_basis": "source",
+      "girth_cm": 500,
+      "height_m": 25,
+      "official_register": {
+        "name": "Arvoredo de Interesse Público (ICNF), KNJ1/354",
+        "url": "https://www.icnf.pt/"
+      }
+    }
+  ]
+}

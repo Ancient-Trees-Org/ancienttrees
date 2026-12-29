@@ -22,7 +22,7 @@
     <string name="board_body">Vê em que lugar estás.</string>
     <string name="board_world">No mundo</string>
     <string name="board_country">O teu país</string>
-    <string name="stats_not_yet">Ainda não coletada</string>
-    <string name="stats_nearest">Ainda não coletada. Esta é a mais próxima de você.</string>
-    <string name="stats_oldest_near">A árvore mais antiga perto de você</string>
+    <string name="stats_not_yet">Ainda não colecionada</string>
+    <string name="stats_nearest">Ainda não colecionada. Esta é a mais próxima de ti.</string>
+    <string name="stats_oldest_near">A árvore mais antiga perto de ti</string>
 </resources>

@@ -3,7 +3,7 @@
 <resources>
     <string name="back_to_map">Terug naar de kaart</string>
     <string name="mt_your_trees">Jouw bomen</string>
-    <string name="mt_signin_prompt">Registreer en log in om bomen toe te voegen en te bewaren.</string>
+    <string name="mt_signin_prompt">Registreer en log in om bomen toe te voegen en op te slaan.</string>
     <string name="mt_collected">Verzameld</string>
     <string name="mt_signin_collect">Log in om bomen toe te voegen met je camera of uit je foto\'s.</string>
     <string name="mt_all_countries">Alle landen</string>
@@ -32,7 +32,7 @@
     <string name="ot_prompt_story">Wat maakt deze boom bijzonder?</string>
     <string name="ot_girth_hint">In meters, op borsthoogte. Eén knuffel is ongeveer 1,5 m.</string>
     <string name="ot_story_hint">Komt op de pagina van de boom, met je profielnaam.</string>
-    <string name="ot_save">Bewaar</string>
+    <string name="ot_save">Opslaan</string>
     <string name="ot_more">Meer</string>
     <string name="ot_change_name">Naam wijzigen</string>
     <string name="ot_change_species">Soort wijzigen</string>
@@ -67,7 +67,7 @@
     <string name="mt_collect_body">Je kunt een boom verzamelen met een foto die je daar maakt, of een die je al hebt.</string>
     <string name="mt_camera">Camera</string>
     <string name="mt_your_photos">Je foto\'s</string>
-    <string name="mt_want_title">Bewaar de bomen die je wilt bezoeken</string>
+    <string name="mt_want_title">Sla de bomen op die je wilt bezoeken</string>
     <string name="mt_want_body">Tik op de bladwijzer bij een boom en je vindt hem hier terug.</string>
     <string name="ot_looking">In je bomen. We kijken of hij op de kaart komt.</string>
 </resources>
