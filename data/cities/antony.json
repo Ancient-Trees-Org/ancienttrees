@@ -1,0 +1,66 @@
+{
+  "city": "Antony",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Antony's big cedar comes from the Himalayas and stands in the park where the surgeon Velpeau spent the last seven years of his life. He is the man of the elastic bandage. The tree was already there when he came: it was planted around 1850. It is now 27 metres tall and 4.08 metres round, with the drooping branch tips that set this cedar apart from the others. The Parc Raymond Sibille is small, public and free.",
+  "meta_description": "A Himalayan cedar from around 1850 in the Parc Raymond Sibille in Antony, where the surgeon Velpeau spent his last years.",
+  "question_meta": "A Himalayan cedar from around 1850 in the Parc Raymond Sibille in Antony, where the surgeon Velpeau spent his last years.",
+  "question_answer": "The oldest tree we map in Antony is the Himalayan cedar in the Parc Raymond Sibille, planted around 1850. It is 4.08 metres round.",
+  "question_context": "The register lists 38 entries in Antony, of many different species. The Himalayan cedar is listed for its size. The Parc Raymond Sibille covers a hectare and a half and is open from 7:45 to 19:45. The department measured the tree in March 2014.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How old is the cedar?",
+      "a": "It was planted around 1850, so it is about 176 years old."
+    },
+    {
+      "q": "When is the park open?",
+      "a": "From 7:45 to 19:45."
+    },
+    {
+      "q": "Who was Velpeau?",
+      "a": "A French surgeon of the 19th century. The elastic bandage is named after him."
+    }
+  ],
+  "hero_tree_id": "aty_001",
+  "oldest_tree_id": "aty_001",
+  "trees": [
+    {
+      "id": "aty_001",
+      "name": "The Himalayan Cedar of Antony",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "age_estimate": "planted around 1850, about 176 years old",
+      "age_min": 171,
+      "age_max": 181,
+      "age_basis": "source",
+      "girth_cm": 408,
+      "height_m": 27,
+      "location": {
+        "address": "Parc Raymond Sibille, 92160 Antony, France",
+        "latitude": 48.75547,
+        "longitude": 2.29797,
+        "neighbourhood": "Parc Raymond Sibille"
+      },
+      "story": "The surgeon Velpeau, the man of the elastic bandage, spent the last seven years of his life here. The cedar was already standing: it was planted around 1850. It is now 27 metres tall and 4.08 metres round.",
+      "how_to_recognise": "You can recognise it by the drooping tips of its branches and the soft grey-green needles. It stands beside the path in the Parc Raymond Sibille.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://fr.wikipedia.org/wiki/Parc_Raymond-Sibille"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 106",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open from 7:45 to 19:45.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

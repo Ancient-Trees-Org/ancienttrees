@@ -1,0 +1,361 @@
+{
+ "country": "France",
+ "city": "_hauts-de-seine-register",
+ "note": "The register of Hauts-de-Seine (data/registers/hauts-de-seine-arbres-remarquables.json), what the pick of 2026-12-29 left lying. 37 were published; about 170 more have a girth of 4 m or more and were only sorted on paper.",
+ "leads": [
+  {
+   "name": "Hêtre commun, Rueil Malmaison",
+   "species": "Fagus sylvatica L.",
+   "register_id": "549",
+   "register_girth_cm": 670,
+   "height_m": 36.0,
+   "place": "Rueil Malmaison",
+   "latitude": 48.85275,
+   "longitude": 2.16205,
+   "reason": "Planted 1780, 36 m tall; OpenStreetMap tree node of August 2025. No path to it, hidden in undergrowth. Best lead left. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cèdre de l'Atlas, Marnes La Coquette",
+   "species": "Cedrus atlantica (Endl.) Manetti ex Carrière",
+   "register_id": "594",
+   "register_girth_cm": 490,
+   "height_m": 30.0,
+   "place": "Marnes La Coquette",
+   "latitude": 48.83419,
+   "longitude": 2.17487,
+   "reason": "Large cedar in the same park as mrn_001, held back for spread. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilleul de Hollande, Marnes La Coquette",
+   "species": "Tilia platyphyllos Scop.",
+   "register_id": "3248",
+   "register_girth_cm": 500,
+   "height_m": 30.5,
+   "place": "Marnes La Coquette",
+   "latitude": 48.83331,
+   "longitude": 2.17124,
+   "reason": "Lime in the same park as mrn_001, held back for spread. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chêne pédonculé, Chaville",
+   "species": "Quercus robur L.",
+   "register_id": "455",
+   "register_girth_cm": 470,
+   "height_m": 35.0,
+   "place": "Chaville",
+   "latitude": 48.81298,
+   "longitude": 2.1842,
+   "reason": "Oak in the forest at Chaville, a town we do not have yet. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane d'Orient, Puteaux",
+   "species": "Platanus orientalis L.",
+   "register_id": "168",
+   "register_girth_cm": 450,
+   "height_m": 38.0,
+   "place": "Puteaux",
+   "latitude": 48.88258,
+   "longitude": 2.25145,
+   "reason": "Oriental plane, 38 m, Puteaux; no page found on it, held back for spread. Looked at 2026-12-29."
+  },
+  {
+   "name": "Marronnier commun, Rueil Malmaison",
+   "species": "Aesculus hippocastanum L.",
+   "register_id": "516",
+   "register_girth_cm": 480,
+   "height_m": 32.0,
+   "place": "Rueil Malmaison",
+   "latitude": 48.86951,
+   "longitude": 2.18392,
+   "reason": "Chestnut, register only. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane d'Orient, Boulogne Billancourt",
+   "species": "Platanus orientalis L.",
+   "register_id": "748",
+   "register_girth_cm": 405,
+   "height_m": 30.0,
+   "place": "Boulogne Billancourt",
+   "latitude": 48.84296,
+   "longitude": 2.22691,
+   "reason": "Plane by the Albert-Kahn garden, access not settled. Looked at 2026-12-29."
+  },
+  {
+   "name": "Charme fastigié, Chatenay Malabry",
+   "species": "Carpinus betulus L. 'Fastigiata'",
+   "register_id": "791",
+   "register_girth_cm": 330,
+   "height_m": 22.0,
+   "place": "Chatenay Malabry",
+   "latitude": 48.77158,
+   "longitude": 2.27178,
+   "reason": "Fastigiate hornbeam with the 2026 national label, Chatenay-Malabry already has eleven. Looked at 2026-12-29."
+  },
+  {
+   "name": "Séquoïa toujours vert, Chatenay Malabry",
+   "species": "Sequoia sempervirens (D.Don) Endl.",
+   "register_id": "30",
+   "register_girth_cm": 450,
+   "height_m": 34.0,
+   "place": "Chatenay Malabry",
+   "latitude": 48.7712,
+   "longitude": 2.27149,
+   "reason": "Coast redwood with the 2026 national label, Chatenay-Malabry already has eleven. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cèdre bleu, Sceaux",
+   "species": "Cedrus atlantica (Endl.) Manetti ex Carriere 'Glauca'",
+   "register_id": "426",
+   "register_girth_cm": 440,
+   "height_m": 26.0,
+   "place": "Sceaux",
+   "latitude": 48.77163,
+   "longitude": 2.2933,
+   "reason": "Row of 104 blue cedars at Sceaux with the 2026 national label; an avenue, not one tree. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane d'Orient, Issy Les Moulineaux",
+   "species": "Platanus orientalis L.",
+   "register_id": "990",
+   "register_girth_cm": 380,
+   "height_m": 24.0,
+   "place": "Issy Les Moulineaux",
+   "latitude": 48.82241,
+   "longitude": 2.26864,
+   "reason": "Plane at Issy, register only. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane d'Orient, Neuilly Sur Seine",
+   "species": "Platanus orientalis L.",
+   "register_id": "3281",
+   "register_girth_cm": 34500,
+   "height_m": 29.5,
+   "place": "Neuilly Sur Seine",
+   "latitude": 48.88999,
+   "longitude": 2.26129,
+   "reason": "Girth in the register is impossible (345 m, probably 3.45). Looked at 2026-12-29."
+  },
+  {
+   "name": "Mûrier à papier, Boulogne Billancourt",
+   "species": "Broussonetia papyrifera (L.) L'Hérit.",
+   "register_id": "192",
+   "register_girth_cm": 260,
+   "height_m": 9.0,
+   "place": "Boulogne Billancourt",
+   "latitude": 48.84712,
+   "longitude": 2.22783,
+   "reason": "Held back for spread. Looked at 2026-12-29."
+  },
+  {
+   "name": "Prunier de Pissard, Boulogne Billancourt",
+   "species": "Prunus cerasifera Ehrh. 'Pissardii'",
+   "register_id": "469",
+   "register_girth_cm": 648,
+   "height_m": 7.5,
+   "place": "Boulogne Billancourt",
+   "latitude": 48.85159,
+   "longitude": 2.22851,
+   "reason": "Purple plum listed at 6.48 m round, needs a look: the figure is odd for the species. Looked at 2026-12-29."
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Chêne sessile, Meudon",
+   "species": "Quercus petraea (Mattuschka) Liebl.",
+   "register_id": "1893",
+   "register_girth_cm": 923,
+   "height_m": 30.0,
+   "place": "Meudon",
+   "latitude": 48.80485,
+   "longitude": 2.22753,
+   "reason": "No tree at the point on the IGN aerial photograph of August 2024, it is a car park. Looked at 2026-12-29."
+  },
+  {
+   "name": "Amandier, Boulogne Billancourt",
+   "species": "Prunus amygdalus Batsch",
+   "register_id": "37",
+   "register_girth_cm": 280,
+   "height_m": 12.5,
+   "place": "Boulogne Billancourt",
+   "latitude": 48.84902,
+   "longitude": 2.23184,
+   "reason": "Almond, no crown at the point on the aerial photograph of August 2024. Looked at 2026-12-29."
+  },
+  {
+   "name": "Faux orme de Sibérie, Colombes",
+   "species": "Zelkova carpinifolia (Pall.) K. Koch",
+   "register_id": "130",
+   "register_girth_cm": 230,
+   "height_m": 12.0,
+   "place": "Colombes",
+   "latitude": 48.92374,
+   "longitude": 2.25389,
+   "reason": "Zelkova, no crown at the point on the aerial photograph of August 2024. Looked at 2026-12-29."
+  },
+  {
+   "name": "Peuplier noir, Issy Les Moulineaux",
+   "species": "Populus nigra L.",
+   "register_id": "1",
+   "register_girth_cm": 650,
+   "height_m": 28.0,
+   "place": "Issy Les Moulineaux",
+   "latitude": 48.82512,
+   "longitude": 2.25198,
+   "reason": "Black poplar 6.5 m round, no dominant crown at the point on the aerial photograph of August 2024. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chêne pédonculé, Ville D'Avray",
+   "species": "Quercus robur L.",
+   "register_id": "2251",
+   "register_girth_cm": 495,
+   "height_m": 22.5,
+   "place": "Ville D'Avray",
+   "latitude": 48.81986,
+   "longitude": 2.18061,
+   "reason": "Oak at the Corot ponds; the point is on the rebuilt dam, not certain that it stands. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cèdre du Liban, Meudon",
+   "species": "Cedrus libani A.Rich.",
+   "register_id": "48",
+   "register_girth_cm": 587,
+   "height_m": 28.0,
+   "place": "Meudon",
+   "latitude": 48.79554,
+   "longitude": 2.21807,
+   "reason": "Between the lanes of the N118, not reachable on foot. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane d'Orient, Chatenay Malabry",
+   "species": "Platanus orientalis L.",
+   "register_id": "14",
+   "register_girth_cm": 900,
+   "height_m": 40.0,
+   "place": "Chatenay Malabry",
+   "latitude": 48.76442,
+   "longitude": 2.27475,
+   "reason": "Oriental plane 9.0 m round and 40 m tall inside the CREPS sports centre, not public. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cèdre de l'Atlas, Rueil Malmaison",
+   "species": "Cedrus atlantica (Endl.) Manetti ex Carrière",
+   "register_id": "643",
+   "register_girth_cm": 495,
+   "height_m": 26.0,
+   "place": "Rueil Malmaison",
+   "latitude": 48.86959,
+   "longitude": 2.16685,
+   "reason": "Private garden. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cèdre du Liban, Chatillon",
+   "species": "Cedrus libani A.Rich.",
+   "register_id": "1493",
+   "register_girth_cm": 455,
+   "height_m": 20.0,
+   "place": "Chatillon",
+   "latitude": 48.79899,
+   "longitude": 2.28542,
+   "reason": "Water company reservoir, not public. Looked at 2026-12-29."
+  },
+  {
+   "name": "Séquoia géant de Californie, Sceaux",
+   "species": "Sequoiadendron giganteum (Lindl.) Buchholz",
+   "register_id": "88",
+   "register_girth_cm": 484,
+   "height_m": 36.0,
+   "place": "Sceaux",
+   "latitude": 48.77674,
+   "longitude": 2.30801,
+   "reason": "Inside the Lycee Lakanal, not public. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sophora du Japon, Rueil Malmaison",
+   "species": "Styphnolobium japonicum (L.) Schott",
+   "register_id": "501",
+   "register_girth_cm": 450,
+   "height_m": 19.0,
+   "place": "Rueil Malmaison",
+   "latitude": 48.87597,
+   "longitude": 2.18698,
+   "reason": "Hospital grounds, not settled as open. Looked at 2026-12-29."
+  },
+  {
+   "name": "Châtaignier, Meudon",
+   "species": "Castanea sativa Mill.",
+   "register_id": "1840",
+   "register_girth_cm": 464,
+   "height_m": 18.0,
+   "place": "Meudon",
+   "latitude": 48.81112,
+   "longitude": 2.2285,
+   "reason": "Chestnut from 1700 on a private track. Looked at 2026-12-29."
+  },
+  {
+   "name": "Marronnier commun, Meudon",
+   "species": "Aesculus hippocastanum L.",
+   "register_id": "1961",
+   "register_girth_cm": 527,
+   "height_m": 28.0,
+   "place": "Meudon",
+   "latitude": 48.79754,
+   "longitude": 2.23611,
+   "reason": "On a private track. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane commun, Neuilly Sur Seine",
+   "species": "Platanus × hispanica Mill. ex Münchh.",
+   "register_id": "3401",
+   "register_girth_cm": 640,
+   "height_m": 26.0,
+   "place": "Neuilly Sur Seine",
+   "latitude": 48.88734,
+   "longitude": 2.27189,
+   "reason": "Residence, not public. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane d'Orient, Neuilly Sur Seine",
+   "species": "Platanus orientalis L.",
+   "register_id": "3376",
+   "register_girth_cm": 960,
+   "height_m": 31.0,
+   "place": "Neuilly Sur Seine",
+   "latitude": 48.8917,
+   "longitude": 2.26264,
+   "reason": "Multi-stemmed plane 9.6 m on the Ile de la Jatte, access not clear. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane commun, Marnes La Coquette",
+   "species": "Platanus × hispanica Mill. ex Münchh.",
+   "register_id": "2154",
+   "register_girth_cm": 590,
+   "height_m": 24.0,
+   "place": "Marnes La Coquette",
+   "latitude": 48.83742,
+   "longitude": 2.18141,
+   "reason": "Access not clear. Looked at 2026-12-29."
+  },
+  {
+   "name": "Hêtre pourpre, Marnes La Coquette",
+   "species": "Fagus sylvatica L. 'Purpurea'",
+   "register_id": "2153",
+   "register_girth_cm": 365,
+   "height_m": 28.0,
+   "place": "Marnes La Coquette",
+   "latitude": 48.8373,
+   "longitude": 2.18181,
+   "reason": "Access not clear. Looked at 2026-12-29."
+  },
+  {
+   "name": "Séquoia géant de Californie, Clamart",
+   "species": "Sequoiadendron giganteum (Lindl.) Buchholz",
+   "register_id": "228",
+   "register_girth_cm": 614,
+   "height_m": 28.0,
+   "place": "Clamart",
+   "latitude": 48.80628,
+   "longitude": 2.25054,
+   "reason": "Access not clear. Looked at 2026-12-29."
+  }
+ ]
+}

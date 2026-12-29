@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
+
+- **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
+- **The best**: Joséphine's Cedar of Marengo at Malmaison, the plane of Villeneuve-l'Étang with a crown 45 metres wide, and the Chêne des Missions in its ring of fake standing stones.
+- **Sign of life**: a crown at the point on the government's aerial photograph of August 2024. The register itself was measured in 2013 and 2014. Trees with no crown there were left out.
+- **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
+- **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
+- Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+
 ## 2026-12-29 session with Hidde: two more nets so nobody's details become public
 
 - **Nothing changed for a visitor.** Before every push `scripts/publiccheck.py` refuses a person's address or raw account id in any added line or commit message. Every Monday `scripts/outsider.py` (outsider.yml) asks what a stranger can read in the database, the storage, the photographs, the logs and the workflow files; health.py goes red when something is open.

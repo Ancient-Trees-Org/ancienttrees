@@ -27,13 +27,6 @@
       "by": "session-8bd202d3",
       "claimed_at": "2026-12-29T14:02:22+00:00",
       "trees_at_claim": null
-    },
-    {
-      "target": "Hauts-de-Seine",
-      "kind": "write",
-      "by": "session-7d05e8c1",
-      "claimed_at": "2026-12-29T14:13:12+00:00",
-      "trees_at_claim": null
     }
   ]
 }

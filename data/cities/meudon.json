@@ -1,0 +1,67 @@
+{
+  "city": "Meudon",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "In the forest of Meudon, just south-west of Paris, an old oak stands in a ring of standing stones. The stones are fake: missionaries put them up in 1895, in the style of Brittany. The oak is called the Chêne des Missions, was planted around 1750 and is 4.96 metres round, which makes it one of the oldest trees of the forest. A wooden walkway leads around it. It stands beside the Route des Treize Ponts, and the forest is always open.",
+  "meta_description": "The Chêne des Missions in the forest of Meudon near Paris, an oak from around 1750 in a ring of fake standing stones.",
+  "question_meta": "The Chêne des Missions in the forest of Meudon near Paris, an oak from around 1750 in a ring of fake standing stones.",
+  "question_answer": "The oldest tree we map in Meudon is the Chêne des Missions, an oak planted around 1750 in the forest of Meudon. It is 4.96 metres round.",
+  "question_context": "The register lists 87 entries in Meudon, many of them oaks and beeches in the state forest. The Chêne des Missions is there for its history. The stones around it date from 1895 and were set up by missionaries, which is how the oak got its name. The Route des Treize Ponts passes it.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How old is the Chêne des Missions?",
+      "a": "The department's register gives 1750 as the planting year, which makes it about 276 years old."
+    },
+    {
+      "q": "Are the standing stones real?",
+      "a": "No. Missionaries set them up in 1895."
+    },
+    {
+      "q": "Is the forest free?",
+      "a": "Yes, it is a public forest and always open."
+    }
+  ],
+  "hero_tree_id": "mdn_001",
+  "oldest_tree_id": "mdn_001",
+  "trees": [
+    {
+      "id": "mdn_001",
+      "name": "The Chêne des Missions",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted around 1750, about 276 years old",
+      "age_min": 271,
+      "age_max": 281,
+      "age_basis": "source",
+      "girth_cm": 496,
+      "height_m": 30,
+      "location": {
+        "address": "Route des Treize Ponts, Forêt domaniale de Meudon, 92190 Meudon, France",
+        "latitude": 48.79451,
+        "longitude": 2.20868,
+        "neighbourhood": "Forêt de Meudon"
+      },
+      "story": "The standing stones around this oak are fake. Missionaries put them up in 1895, in the style of Brittany. The oak is real enough: planted around 1750, 4.96 metres round, and one of the oldest trees in the forest. A wooden walkway keeps visitors off its roots.",
+      "how_to_recognise": "You can recognise it by the ring of standing stones and the wooden walkway around it. It stands beside the Route des Treize Ponts in the forest of Meudon.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://fr.wikipedia.org/wiki/For%C3%AAt_de_Meudon",
+        "https://www.openstreetmap.org/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 7",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public forest, open at all hours.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point and an OpenStreetMap tree node stand 12 metres apart. The aerial photograph shows closed woodland.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register calls it historic.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,1191 @@
+[
+ {
+  "id": "cma_004",
+  "slug": "chatenay-malabry",
+  "name": "The Four-Trunked Plane of the Roseraie",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 940,
+  "height_m": 30,
+  "location": {
+   "address": "Parc départemental de la Roseraie, 92290 Châtenay-Malabry, France",
+   "latitude": 48.76597,
+   "longitude": 2.27826,
+   "neighbourhood": "Parc de la Roseraie"
+  },
+  "story": "This plane has four trunks and measures 9.40 metres round. The park around it was laid out as an English garden in the 1850s by Louis-Sulpice Varé, who also worked on the Bois de Boulogne, and only opened to the public in August 2025. A year later the tree got the national label Arbre remarquable de France.",
+  "how_to_recognise": "You can recognise it by the four trunks that rise from one foot, 9.40 metres round together. It stands a few steps from the path in the Parc de la Roseraie.",
+  "access": "Free, in the public Parc départemental de la Roseraie, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+   "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/331547-parc-de-la-roseraie-chatenay-malabry-hauts-de-seine-92-8-hectares-historic-monument",
+   "https://www.pariszigzag.fr/sortir-paris/balade-paris/parc-chatenay-malabry/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. A wide crown stands at the point on the IGN aerial photograph of August 2024, touching its neighbours.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 2215",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The four trunks come from a press article on the park; the register gives one girth."
+ },
+ {
+  "id": "cma_005",
+  "slug": "chatenay-malabry",
+  "name": "The Pine of the Roseraie",
+  "species": "Austrian Pine (Pinus nigra)",
+  "age_estimate": "planted around 1857, about 169 years old",
+  "age_min": 164,
+  "age_max": 174,
+  "age_basis": "source",
+  "girth_cm": 450,
+  "height_m": 28,
+  "location": {
+   "address": "Parc départemental de la Roseraie, 92290 Châtenay-Malabry, France",
+   "latitude": 48.76621,
+   "longitude": 2.27582,
+   "neighbourhood": "Parc de la Roseraie"
+  },
+  "story": "This pine was planted in 1857, when the landscape gardener Louis-Sulpice Varé was laying out the grounds. It is now 4.50 metres round and 28 metres tall, with a crown almost as wide as the tree is high. In 2026 it was named an Arbre remarquable de France.",
+  "how_to_recognise": "You can recognise it by the thick trunk, 4.50 metres round, under a dark crown 26 metres wide. It stands at the edge of an open lawn in the Parc de la Roseraie.",
+  "access": "Free, in the public Parc départemental de la Roseraie, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+   "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/331547-parc-de-la-roseraie-chatenay-malabry-hauts-de-seine-92-8-hectares-historic-monument",
+   "https://www.pariszigzag.fr/sortir-paris/balade-paris/parc-chatenay-malabry/",
+   "https://www.openstreetmap.org/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point and an OpenStreetMap tree node stand 12 metres apart at the same crown, which is clear on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 15",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The press calls it a Corsican pine; the register says Pinus nigra."
+ },
+ {
+  "id": "cma_006",
+  "slug": "chatenay-malabry",
+  "name": "The Bamboo-Leaved Oak of the Arboretum",
+  "species": "Bamboo-leaved Oak (Quercus myrsinifolia)",
+  "age_estimate": "planted around 1895, about 131 years old",
+  "age_min": 126,
+  "age_max": 136,
+  "age_basis": "source",
+  "girth_cm": 405,
+  "height_m": 19,
+  "location": {
+   "address": "Arboretum de la Vallée-aux-Loups, 102 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+   "latitude": 48.77223,
+   "longitude": 2.2715,
+   "neighbourhood": "Arboretum de la Vallée-aux-Loups"
+  },
+  "story": "This is an oak that keeps its leaves in winter, and they look nothing like oak leaves: narrow, pointed and glossy. The species comes from East Asia and is rare in Europe. This one was planted in 1895 and has grown to 19 metres, on several stems that measure 4.05 metres round together. It got the national label Arbre remarquable de France in 2026.",
+  "how_to_recognise": "You can recognise it by the narrow glossy leaves, green all year, on a round crown with several stems. It stands alone between two paths in the arboretum.",
+  "access": "Free, in the public arboretum of the Domaine départemental de la Vallée-aux-Loups, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+   "https://fr.wikipedia.org/wiki/Arboretum_de_la_Vall%C3%A9e-aux-Loups"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 4",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Photographed alive on 4 April 2026 (Wikimedia Commons). Girth is of the whole multi-stemmed stool.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ch%C3%AAne_%C3%A0_feuilles_de_myrsine_%40_Arboretum_de_la_Vall%C3%A9e-aux-Loups_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Rémih, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%AAne_%C3%A0_feuilles_de_myrsine_@_Arboretum_de_la_Vall%C3%A9e-aux-Loups_01.jpg",
+   "status": "approved",
+   "approved_by": "viewing pass",
+   "approved_on": "2026-12-29",
+   "width": 5184,
+   "height": 3888,
+   "taken_month": 4
+  }
+ },
+ {
+  "id": "cma_007",
+  "slug": "chatenay-malabry",
+  "name": "The Bald Cypress by the Water",
+  "species": "Bald Cypress (Taxodium distichum)",
+  "age_estimate": "planted around 1895, about 131 years old",
+  "age_min": 126,
+  "age_max": 136,
+  "age_basis": "source",
+  "girth_cm": 530,
+  "height_m": 36,
+  "location": {
+   "address": "Arboretum de la Vallée-aux-Loups, 102 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+   "latitude": 48.77177,
+   "longitude": 2.27039,
+   "neighbourhood": "Arboretum de la Vallée-aux-Loups"
+  },
+  "story": "Bald cypresses come from the swamps of the American South, and this one stands with its feet by the pond. It was planted in 1895 and is 36 metres tall and 5.30 metres round. It drops its needles in autumn, which is where the bald comes from. In 2026 it was named an Arbre remarquable de France.",
+  "how_to_recognise": "You can recognise it by the tall narrow crown of fine soft needles, bare in winter, at 36 metres. It stands on the bank of the water in the arboretum.",
+  "access": "Free, in the public arboretum of the Domaine départemental de la Vallée-aux-Loups, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. The crowns along the bank touch on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 50",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "cma_008",
+  "slug": "chatenay-malabry",
+  "name": "The Catalpa of the Maison de Chateaubriand",
+  "species": "Southern Catalpa (Catalpa bignonioides)",
+  "age_estimate": "planted around 1810, about 216 years old",
+  "age_min": 211,
+  "age_max": 221,
+  "age_basis": "source",
+  "girth_cm": 260,
+  "height_m": 9,
+  "location": {
+   "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+   "latitude": 48.77151,
+   "longitude": 2.26378,
+   "neighbourhood": "Parc de la Maison de Chateaubriand"
+  },
+  "story": "This catalpa is only 9 metres tall, but its crown is 33 metres wide. The department dates it to around 1810, the years when the writer Chateaubriand lived here and planted the park himself. It was named an Arbre remarquable de France in 2026.",
+  "how_to_recognise": "You can recognise it by its shape, far wider than it is tall, with large heart-shaped leaves in summer. It stands in the park of the Maison de Chateaubriand.",
+  "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+   "https://fr.wikipedia.org/wiki/Maison_de_Chateaubriand"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. Closed canopy on the IGN aerial photograph of August 2024, so the single crown cannot be told apart.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 411",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "cma_009",
+  "slug": "chatenay-malabry",
+  "name": "Chateaubriand's Bald Cypress",
+  "species": "Bald Cypress (Taxodium distichum)",
+  "age_estimate": "planted around 1810, about 216 years old",
+  "age_min": 211,
+  "age_max": 221,
+  "age_basis": "source",
+  "girth_cm": 472,
+  "height_m": 36,
+  "location": {
+   "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+   "latitude": 48.77069,
+   "longitude": 2.26268,
+   "neighbourhood": "Parc de la Maison de Chateaubriand"
+  },
+  "story": "The writer Chateaubriand planted this tree with his own park around it, around 1810. It is a bald cypress, a swamp tree from the American South, where part of his novel Atala is set. It now stands 36 metres tall and 4.72 metres round.",
+  "how_to_recognise": "You can recognise it by the fine soft needles, light green in summer and gone in winter, on a tree 36 metres tall. It stands in the park of the Maison de Chateaubriand.",
+  "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.hauts-de-seine.fr/fileadmin/user_upload/Mon_departement/01_Missions_et_actions/01.5_Gestion_environnementale/PG_VL_Printw.pdf",
+   "https://fr.wikipedia.org/wiki/Maison_de_Chateaubriand"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 44",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Planted by Chateaubriand according to the department's management plan; the register calls it historic."
+ },
+ {
+  "id": "cma_010",
+  "slug": "chatenay-malabry",
+  "name": "Chateaubriand's Cedar",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "age_estimate": "planted around 1810, about 216 years old",
+  "age_min": 211,
+  "age_max": 221,
+  "age_basis": "source",
+  "girth_cm": 469,
+  "height_m": 28,
+  "location": {
+   "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+   "latitude": 48.77226,
+   "longitude": 2.26322,
+   "neighbourhood": "Parc de la Maison de Chateaubriand"
+  },
+  "story": "Chateaubriand planted this cedar of Lebanon around 1810, a few years after his journey to Jerusalem. He filled his park with trees that reminded him of his travels. The cedar is now 28 metres tall, 4.69 metres round and 31 metres wide.",
+  "how_to_recognise": "You can recognise it by the wide flat layers of blue-green needles, 31 metres across. It stands at the edge of the lawn in the park of the Maison de Chateaubriand.",
+  "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.euromanticism.org/tag/cedar/",
+   "https://fr.wikipedia.org/wiki/Maison_de_Chateaubriand",
+   "https://www.openstreetmap.org/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point and an OpenStreetMap tree node stand 8 metres apart on one clear crown on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 43",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register calls it an Atlas cedar; the museum's own account and OpenStreetMap say cedar of Lebanon, planted by Chateaubriand."
+ },
+ {
+  "id": "cma_011",
+  "slug": "chatenay-malabry",
+  "name": "Chateaubriand's Horse Chestnut",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "age_estimate": "planted around 1810, about 216 years old",
+  "age_min": 211,
+  "age_max": 221,
+  "age_basis": "source",
+  "girth_cm": 589,
+  "height_m": 31,
+  "location": {
+   "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+   "latitude": 48.77262,
+   "longitude": 2.26352,
+   "neighbourhood": "Parc de la Maison de Chateaubriand"
+  },
+  "story": "Chateaubriand planted this horse chestnut around 1810, and it has outgrown his other trees in the department's register: 5.89 metres round. It is 31 metres tall, higher than the writer's cedar nearby.",
+  "how_to_recognise": "You can recognise it by the thick trunk, 5.89 metres round, and the large leaves in groups of leaflets like a hand. It stands beside the path in the park of the Maison de Chateaubriand.",
+  "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.hauts-de-seine.fr/fileadmin/user_upload/Mon_departement/01_Missions_et_actions/01.5_Gestion_environnementale/PG_VL_Printw.pdf",
+   "https://www.openstreetmap.org/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point and an OpenStreetMap tree node stand 9 metres apart on the same crown on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 402",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Planted by Chateaubriand according to the department's management plan."
+ },
+ {
+  "id": "sce_001",
+  "slug": "sceaux",
+  "name": "The Cherry Grove of Sceaux",
+  "species": "Japanese Cherry (Prunus serrulata 'Kanzan')",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "height_m": 10,
+  "location": {
+   "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+   "latitude": 48.76968,
+   "longitude": 2.29634,
+   "neighbourhood": "Bosquet Nord, Domaine de Sceaux"
+  },
+  "story": "For about two weeks in April, Paris comes here to picnic under pink blossom, the way people do in Japan. The northern grove holds 144 Kanzan cherries. The thickest is 2.70 metres round, a lot for a cherry. In 2026 the grove became an Arbre remarquable de France.",
+  "how_to_recognise": "You can recognise it by the low trees planted close together on the grass, with heavy double pink flowers in April. It stands in the northern grove of the Domaine de Sceaux.",
+  "access": "Free, in the public Domaine départemental de Sceaux. In blossom time in 2026 the grove needed a free booking and parts were fenced to protect the roots, so check before you go.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+   "https://tourisme.sceaux.fr/sites/default/files/publications/depliant-arbres-remarquables-web_0.pdf"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 67",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. A group of 144 trees; the thickest measured 270 cm.",
+  "best_time": {
+   "months": [
+    4
+   ],
+   "kind": "flowers",
+   "label": "April, when the double pink flowers are out"
+  }
+ },
+ {
+  "id": "sce_002",
+  "slug": "sceaux",
+  "name": "The Planes of the Ménagerie",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 416,
+  "height_m": 39,
+  "location": {
+   "address": "Jardin de la Ménagerie, 70 Rue Houdan, 92330 Sceaux, France",
+   "latitude": 48.77689,
+   "longitude": 2.29682,
+   "neighbourhood": "Jardin de la Ménagerie"
+  },
+  "story": "Two plane trees 39 metres tall stand beside the pond of a small town garden. The duchess of Maine kept her animals here, which is why it is called the Ménagerie. Later the garden held the Bal de Sceaux, the dance that Balzac named a novella after. The thicker of the two is 4.16 metres round.",
+  "how_to_recognise": "You can recognise them by their height, 39 metres, with pale flaking bark. They stand by the pond in the Jardin de la Ménagerie, just off the Rue Houdan.",
+  "access": "Free, in a public town garden, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://tourisme.sceaux.fr/sites/default/files/publications/depliant-arbres-remarquables-web_0.pdf",
+   "https://fr.wikipedia.org/wiki/Sceaux_(Hauts-de-Seine)"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on the joined crowns of the two trees by the pond on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 177",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register entry for two trees."
+ },
+ {
+  "id": "sce_003",
+  "slug": "sceaux",
+  "name": "The Black Walnut of Sceaux",
+  "species": "Black Walnut (Juglans nigra)",
+  "age_estimate": "planted around 1900, about 126 years old",
+  "age_min": 121,
+  "age_max": 131,
+  "age_basis": "source",
+  "girth_cm": 365,
+  "height_m": 23,
+  "location": {
+   "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+   "latitude": 48.77283,
+   "longitude": 2.30186,
+   "neighbourhood": "Domaine de Sceaux"
+  },
+  "story": "This walnut from North America was planted around 1900 and has a lawn to itself. It is 23 metres tall and exactly as wide.",
+  "how_to_recognise": "You can recognise it by the round crown, as wide as it is tall, and the long leaves with many leaflets. It stands alone on the grass in the Domaine de Sceaux.",
+  "access": "Free, in the public Domaine départemental de Sceaux, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 422",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "sce_004",
+  "slug": "sceaux",
+  "name": "The Greek Fir of the Château",
+  "species": "Greek Fir (Abies cephalonica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 370,
+  "height_m": 30,
+  "location": {
+   "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+   "latitude": 48.77583,
+   "longitude": 2.30072,
+   "neighbourhood": "Domaine de Sceaux, by the château"
+  },
+  "story": "This fir comes from the mountains of Greece, and is named after the island of Cephalonia. The one at Sceaux is 30 metres tall and 3.70 metres round. The department listed it for its rarity.",
+  "how_to_recognise": "You can recognise it by the dark evergreen crown with stiff, sharp needles all round the twigs. It stands between the paths by the round basin near the château.",
+  "access": "Free, in the public Domaine départemental de Sceaux, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 460",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "sce_005",
+  "slug": "sceaux",
+  "name": "The Cork Oak of Sceaux",
+  "species": "Cork Oak (Quercus suber)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 320,
+  "height_m": 14,
+  "location": {
+   "address": "Domaine départemental de Sceaux, 92330 Sceaux, France",
+   "latitude": 48.7773,
+   "longitude": 2.30333,
+   "neighbourhood": "Domaine de Sceaux"
+  },
+  "story": "The bark of this tree is what wine corks are made of. Cork oaks belong around the Mediterranean and dislike frost, yet this one near Paris is 14 metres tall and 3.20 metres round.",
+  "how_to_recognise": "You can recognise it by the thick, spongy, deeply cracked bark and the small leaves that stay green in winter. It stands near the edge of the Domaine de Sceaux.",
+  "access": "Free, in the public Domaine départemental de Sceaux, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://tourisme.sceaux.fr/sites/default/files/publications/depliant-arbres-remarquables-web_0.pdf"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. Several crowns stand around the point on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 60",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "mdn_001",
+  "slug": "meudon",
+  "name": "The Chêne des Missions",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "planted around 1750, about 276 years old",
+  "age_min": 271,
+  "age_max": 281,
+  "age_basis": "source",
+  "girth_cm": 496,
+  "height_m": 30,
+  "location": {
+   "address": "Route des Treize Ponts, Forêt domaniale de Meudon, 92190 Meudon, France",
+   "latitude": 48.79451,
+   "longitude": 2.20868,
+   "neighbourhood": "Forêt de Meudon"
+  },
+  "story": "The standing stones around this oak are fake. Missionaries put them up in 1895, in the style of Brittany. The oak is real enough: planted around 1750, 4.96 metres round, and one of the oldest trees in the forest. A wooden walkway keeps visitors off its roots.",
+  "how_to_recognise": "You can recognise it by the ring of standing stones and the wooden walkway around it. It stands beside the Route des Treize Ponts in the forest of Meudon.",
+  "access": "Free, in a public forest, open at all hours.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://fr.wikipedia.org/wiki/For%C3%AAt_de_Meudon",
+   "https://www.openstreetmap.org/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point and an OpenStreetMap tree node stand 12 metres apart. The aerial photograph shows closed woodland.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 7",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register calls it historic."
+ },
+ {
+  "id": "cmf_001",
+  "slug": "clamart",
+  "name": "The Sessile Oak of Bel-Ébat",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 630,
+  "height_m": 33,
+  "location": {
+   "address": "Route de Crouy, Forêt domaniale de Meudon, 92140 Clamart, France",
+   "latitude": 48.78988,
+   "longitude": 2.24029,
+   "neighbourhood": "Forêt de Meudon, Clamart side"
+  },
+  "story": "This oak is 6.30 metres round, thicker than the famous Chêne des Missions in the same forest. It is 33 metres tall and its crown is 34 metres wide. The department listed it for its age, without giving one.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.30 metres round, far thicker than the trees near it. It stands by the bridle path of the Fond de Bel-Ébat, near the Route de Crouy.",
+  "access": "Free, in a public forest, open at all hours.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. The aerial photograph shows closed woodland, so the single crown cannot be told apart.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 111",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "rml_001",
+  "slug": "rueil-malmaison",
+  "name": "The Cedar of Marengo",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "age_estimate": "planted around 1800, about 226 years old",
+  "age_min": 221,
+  "age_max": 231,
+  "age_basis": "source",
+  "girth_cm": 455,
+  "height_m": 22,
+  "location": {
+   "address": "Château de Malmaison, Avenue du Château de Malmaison, 92500 Rueil-Malmaison, France",
+   "latitude": 48.87105,
+   "longitude": 2.16605,
+   "neighbourhood": "Parc du château de Malmaison"
+  },
+  "story": "Joséphine planted this cedar in 1800 to celebrate a victory of her husband: Napoleon had beaten the Austrians at Marengo on 14 June. She had bought Malmaison the year before. The cedar outlived the marriage and the empire, and is now 4.55 metres round with a crown 27 metres wide.",
+  "how_to_recognise": "You can recognise it by the wide flat layers of blue-green needles, 27 metres across. It stands on the lawn beside the Château de Malmaison.",
+  "access": "In the park of the museum. A ticket for the park alone costs 1.50 euros. Open from 10:00, closed on Tuesdays, 25 December and 1 January.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Malmaison",
+   "https://parisjetaime.com/culture/musee-national-des-chateaux-de-malmaison-bois-preau-p972",
+   "https://www.openstreetmap.org/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point and an OpenStreetMap tree node stand 8 metres apart on one clear crown on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 17",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register: historic, planted 1800.",
+  "paid_entry": true
+ },
+ {
+  "id": "rml_002",
+  "slug": "rueil-malmaison",
+  "name": "The Straight Oak of Malmaison Forest",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 570,
+  "height_m": 34,
+  "location": {
+   "address": "Forêt domaniale de la Malmaison, 92500 Rueil-Malmaison, France",
+   "latitude": 48.85354,
+   "longitude": 2.16347,
+   "neighbourhood": "Forêt de la Malmaison"
+  },
+  "story": "This oak goes up as one clean, straight trunk. It is 5.70 metres round and 34 metres tall.",
+  "how_to_recognise": "You can recognise it by the long straight trunk without low branches, 5.70 metres round. It stands a few steps from a footpath in the forest of Malmaison.",
+  "access": "Free, in a public forest, open at all hours.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. The aerial photograph shows closed woodland, so the single crown cannot be told apart.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 3161",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register gives the genus only."
+ },
+ {
+  "id": "mrn_001",
+  "slug": "marnes-la-coquette",
+  "name": "The Great Plane of Villeneuve-l'Étang",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "planted around 1805, about 221 years old",
+  "age_min": 216,
+  "age_max": 226,
+  "age_basis": "source",
+  "girth_cm": 1420,
+  "height_m": 33,
+  "location": {
+   "address": "Parc de Villeneuve-l'Étang, Domaine national de Saint-Cloud, 92430 Marnes-la-Coquette, France",
+   "latitude": 48.83614,
+   "longitude": 2.17421,
+   "neighbourhood": "Parc de Villeneuve-l'Étang"
+  },
+  "story": "The crown of this plane is 45 metres wide, nearly the length of an Olympic pool. It grows on several stems that measure 14.20 metres round together, the largest figure in the department's register. It was planted around 1805. The estate later belonged to Louis-Napoléon, who became Napoleon III. A second plane from the same year, 6.95 metres round, stands close by.",
+  "how_to_recognise": "You can recognise it by the several huge stems rising from one foot, under a crown 45 metres wide. It stands at the edge of the lawn in the Parc de Villeneuve-l'Étang.",
+  "access": "Free on foot, in the public Domaine national de Saint-Cloud. On foot from 7:30 every day; the gates close at 19:50 from November to February, 20:50 in March, April, September and October, and 21:50 from May to August.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Villeneuve-l%27%C3%89tang"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on the edge of one very wide crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 591",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Multi-stemmed: the girth is of the whole stool. Neighbour is register no. 592, a London plane."
+ },
+ {
+  "id": "scl_001",
+  "slug": "saint-cloud",
+  "name": "The Cedar of the Trocadéro Garden",
+  "species": "Atlas Cedar (Cedrus atlantica)",
+  "age_estimate": "planted around 1850, about 176 years old",
+  "age_min": 171,
+  "age_max": 181,
+  "age_basis": "source",
+  "girth_cm": 490,
+  "height_m": 23,
+  "location": {
+   "address": "Jardin du Trocadéro, Domaine national de Saint-Cloud, 92210 Saint-Cloud, France",
+   "latitude": 48.83918,
+   "longitude": 2.21485,
+   "neighbourhood": "Jardin du Trocadéro"
+  },
+  "story": "This cedar is a metre wider than it is tall: 24 metres across and 23 metres high. It was planted around 1850 and the trunk is 4.90 metres round.",
+  "how_to_recognise": "You can recognise it by the blue-grey crown, as wide as it is tall. It stands on the lawn of the Jardin du Trocadéro, with a second blue-grey cedar beside it.",
+  "access": "Free on foot, in the public Domaine national de Saint-Cloud. On foot from 7:30 every day; the gates close at 19:50 from November to February, 20:50 in March, April, September and October, and 21:50 from May to August.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 607",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. OpenStreetMap calls it a cedar of Lebanon; the register's species is used."
+ },
+ {
+  "id": "scl_002",
+  "slug": "saint-cloud",
+  "name": "The Oak of the Jardin du Piqueur",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 490,
+  "height_m": 25.5,
+  "location": {
+   "address": "Allée de Marnes, Domaine national de Saint-Cloud, 92210 Saint-Cloud, France",
+   "latitude": 48.83518,
+   "longitude": 2.18684,
+   "neighbourhood": "Jardin du Piqueur"
+  },
+  "story": "This oak stands beside a meadow in the old royal park of Saint-Cloud. Its crown is 27 metres across, wider than the tree is tall, on a trunk 4.90 metres round.",
+  "how_to_recognise": "You can recognise it by the broad crown, wider than the tree is tall, on a trunk 4.90 metres round. It stands by the meadow of the Jardin du Piqueur, beside the Allée de Marnes.",
+  "access": "Free on foot, in the public Domaine national de Saint-Cloud. On foot from 7:30 every day; the gates close at 19:50 from November to February, 20:50 in March, April, September and October, and 21:50 from May to August.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. Two crowns stand close to the point on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 832",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register gives the genus only."
+ },
+ {
+  "id": "svr_001",
+  "slug": "sevres",
+  "name": "The Empress Tree of Sèvres",
+  "species": "Empress Tree (Paulownia tomentosa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 505,
+  "height_m": 14.5,
+  "location": {
+   "address": "Square Madame de Pompadour, Grande Rue, 92310 Sèvres, France",
+   "latitude": 48.82504,
+   "longitude": 2.21571,
+   "neighbourhood": "Square Madame de Pompadour"
+  },
+  "story": "Empress trees grow fast and rarely get old, so a trunk 5.05 metres round is out of the ordinary. The square is named after Madame de Pompadour, who had the royal porcelain works moved to Sèvres.",
+  "how_to_recognise": "You can recognise it by the very large soft heart-shaped leaves, with upright clusters of violet flowers in spring. It stands on the grass of the Square Madame de Pompadour, along the Grande Rue.",
+  "access": "Free, in a public town square.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. The nearest crown is about 8 metres west of the point on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 865",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Crown on the photograph looks smaller than the register's 19 m; the register survey is from 2013."
+ },
+ {
+  "id": "sns_001",
+  "slug": "suresnes",
+  "name": "The Planes of the American Cemetery",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 420,
+  "height_m": 37,
+  "location": {
+   "address": "Suresnes American Cemetery, 123 Boulevard Washington, 92150 Suresnes, France",
+   "latitude": 48.87248,
+   "longitude": 2.218,
+   "neighbourhood": "Suresnes American Cemetery"
+  },
+  "story": "Two oriental planes, 37 and 36 metres tall, shade the white crosses of American soldiers of the First World War. President Wilson opened the cemetery on 30 May 1919, while he was in Paris for the peace talks. The larger crown is 41 metres wide.",
+  "how_to_recognise": "You can recognise them by their joined crowns above the rows of white crosses. They stand at the edge of the graves in the Suresnes American Cemetery.",
+  "access": "Free. Open every day from 9:00 to 17:00, except 25 December and 1 January.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_am%C3%A9ricain_de_Suresnes"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on the joined crowns of the two trees at the edge of the graves on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1361",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register nos. 1361 and 1360, 4.20 and 4.15 m round."
+ },
+ {
+  "id": "sns_002",
+  "slug": "suresnes",
+  "name": "The Tall Plane of the Parc du Château",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "planted around 1860, about 166 years old",
+  "age_min": 161,
+  "age_max": 171,
+  "age_basis": "source",
+  "girth_cm": 460,
+  "height_m": 41,
+  "location": {
+   "address": "Parc du Château, 92150 Suresnes, France",
+   "latitude": 48.86428,
+   "longitude": 2.22518,
+   "neighbourhood": "Parc du Château"
+  },
+  "story": "At 41 metres this is the tallest tree in the department's register. It was planted around 1860 in the grounds of a château that was pulled down in 1986. Two years later the town opened what was left of the grounds as a park.",
+  "how_to_recognise": "You can recognise it by its height, 41 metres, on a pale flaking trunk 4.60 metres round. It stands among other tall trees in the Parc du Château.",
+  "access": "Free, in a public town park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://en.suresnes-tourisme.com/Local/suresnes/files/2493/FicheRando_Mont-Valerien.pdf"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. Closed canopy on the IGN aerial photograph of August 2024, so the single crown cannot be told apart.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1421",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "blb_001",
+  "slug": "boulogne-billancourt",
+  "name": "The Lime of the Grande Pelouse",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "planted around 1865, about 161 years old",
+  "age_min": 156,
+  "age_max": 166,
+  "age_basis": "source",
+  "girth_cm": 410,
+  "height_m": 22.5,
+  "location": {
+   "address": "Parc Edmond de Rothschild, 92100 Boulogne-Billancourt, France",
+   "latitude": 48.85012,
+   "longitude": 2.23162,
+   "neighbourhood": "Parc Edmond de Rothschild"
+  },
+  "story": "This lime has the great lawn of the Rothschild park to itself. It was planted around 1865 and its crown has spread to 34 metres, while the tree is only 22.5 metres tall.",
+  "how_to_recognise": "You can recognise it by the wide low crown, much wider than the tree is tall. It stands alone on the Grande Pelouse of the Parc Edmond de Rothschild.",
+  "access": "Free, in a public town park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.pariszigzag.fr/?p=146749"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 196",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "blb_002",
+  "slug": "boulogne-billancourt",
+  "name": "The Catalpa of the Rothschild Park",
+  "species": "Southern Catalpa (Catalpa bignonioides)",
+  "age_estimate": "planted around 1865, about 161 years old",
+  "age_min": 156,
+  "age_max": 166,
+  "age_basis": "source",
+  "girth_cm": 420,
+  "height_m": 15,
+  "location": {
+   "address": "Parc Edmond de Rothschild, 92100 Boulogne-Billancourt, France",
+   "latitude": 48.84897,
+   "longitude": 2.2322,
+   "neighbourhood": "Parc Edmond de Rothschild"
+  },
+  "story": "The department listed this catalpa for its age. It was planted around 1865 and the trunk is 4.20 metres round, on a tree 15 metres tall.",
+  "how_to_recognise": "You can recognise it by the large heart-shaped leaves and the long thin pods that hang on in winter. It stands right beside the path in the Parc Edmond de Rothschild.",
+  "access": "Free, in a public town park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 466",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "blb_003",
+  "slug": "boulogne-billancourt",
+  "name": "The Oriental Plane of the Rothschild Park",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "planted around 1865, about 161 years old",
+  "age_min": 156,
+  "age_max": 166,
+  "age_basis": "source",
+  "girth_cm": 420,
+  "height_m": 35,
+  "location": {
+   "address": "Parc Edmond de Rothschild, 92100 Boulogne-Billancourt, France",
+   "latitude": 48.84933,
+   "longitude": 2.2288,
+   "neighbourhood": "Parc Edmond de Rothschild"
+  },
+  "story": "This is the tallest tree the department lists in Boulogne-Billancourt: 35 metres. It was planted around 1865 in the Rothschild family's park, and the trunk is 4.20 metres round.",
+  "how_to_recognise": "You can recognise it by its height, 35 metres, and the deeply cut leaves. It stands in the wooded western part of the Parc Edmond de Rothschild.",
+  "access": "Free, in a public town park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. Closed canopy on the IGN aerial photograph of August 2024, so the single crown cannot be told apart.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 36",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "gch_001",
+  "slug": "garches",
+  "name": "The Bald Cypress of Garches",
+  "species": "Bald Cypress (Taxodium distichum)",
+  "age_estimate": "planted around 1840, about 186 years old",
+  "age_min": 181,
+  "age_max": 191,
+  "age_basis": "source",
+  "girth_cm": 475,
+  "height_m": 25,
+  "location": {
+   "address": "Parc Jacques Chirac, 92380 Garches, France",
+   "latitude": 48.84301,
+   "longitude": 2.18718,
+   "neighbourhood": "Beside the town hall"
+  },
+  "story": "This tree belongs in the swamps of Louisiana, and has stood in the park by the town hall of Garches since around 1840. It is 25 metres tall and 4.75 metres round. In winter it is bare, which is rare for a conifer.",
+  "how_to_recognise": "You can recognise it by the fine soft needles, light green in summer and gone in winter. It stands near the paths of the Parc Jacques Chirac, beside the town hall.",
+  "access": "Free, in a public town park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 587",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "ism_001",
+  "slug": "issy-les-moulineaux",
+  "name": "The Riverside Planes of the Île Saint-Germain",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 510,
+  "height_m": 30,
+  "location": {
+   "address": "Parc départemental de l'Île Saint-Germain, 92130 Issy-les-Moulineaux, France",
+   "latitude": 48.82578,
+   "longitude": 2.2531,
+   "neighbourhood": "Île Saint-Germain"
+  },
+  "story": "Two planes of nearly the same size stand side by side on an island in the Seine: 5.10 and 5.00 metres round. The taller one is 30 metres.",
+  "how_to_recognise": "You can recognise them by the two thick pale trunks close together. They stand near the river bank in the park on the Île Saint-Germain.",
+  "access": "Free, in a public departmental park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. Several plane crowns join at the point on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 950",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register nos. 950 and 949."
+ },
+ {
+  "id": "asn_001",
+  "slug": "asnieres-sur-seine",
+  "name": "The Six Planes of Asnières",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "planted around 1850, about 176 years old",
+  "age_min": 171,
+  "age_max": 181,
+  "age_basis": "source",
+  "girth_cm": 535,
+  "height_m": 36,
+  "location": {
+   "address": "Square Voyer d'Argenson, 92600 Asnières-sur-Seine, France",
+   "latitude": 48.91026,
+   "longitude": 2.29527,
+   "neighbourhood": "Square Voyer d'Argenson"
+  },
+  "story": "Six tall planes stand together in this square by the Seine. The thickest is 5.35 metres round and 36 metres tall, and was planted around 1850. The highest of the six reaches 38 metres.",
+  "how_to_recognise": "You can recognise them as a group of six high planes with pale flaking bark. They stand together in the Square Voyer d'Argenson.",
+  "access": "Free, in a public town square.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. The six crowns form one canopy on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 115",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register nos. 115, 116, 2220, 2221, 2222 and 2223."
+ },
+ {
+  "id": "ptx_001",
+  "slug": "puteaux",
+  "name": "The Black Poplar of the Île de Puteaux",
+  "species": "Black Poplar (Populus nigra)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 450,
+  "height_m": 28,
+  "location": {
+   "address": "Île de Puteaux, 92800 Puteaux, France",
+   "latitude": 48.88528,
+   "longitude": 2.25308,
+   "neighbourhood": "Île de Puteaux"
+  },
+  "story": "Black poplars once lined rivers like the Seine and have become rare, which is why the department listed this one. It stands on an island in the river, across the water from the towers of La Défense. It is 28 metres tall and 4.50 metres round.",
+  "how_to_recognise": "You can recognise it by the dark, deeply cracked trunk, 4.50 metres round. It stands between the open grass and the path on the Île de Puteaux.",
+  "access": "Free, on a public island in the Seine.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 3548",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "nnt_001",
+  "slug": "nanterre",
+  "name": "The California Nutmeg of Nanterre",
+  "species": "California Nutmeg (Torreya californica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 355,
+  "height_m": 9,
+  "location": {
+   "address": "Parc des Anciennes Mairies, 92000 Nanterre, France",
+   "latitude": 48.89136,
+   "longitude": 2.19774,
+   "neighbourhood": "Parc des Anciennes Mairies"
+  },
+  "story": "It is no nutmeg but a relative of the yew, and it grows wild only in California. The name comes from its seeds, which look like nutmegs. The one in Nanterre has several stems, 3.55 metres round together, and is 9 metres tall and 14 metres wide.",
+  "how_to_recognise": "You can recognise it by the flat, stiff, very sharp dark needles on a tree wider than it is tall. It stands by the paved entrance of the Parc des Anciennes Mairies.",
+  "access": "Free, in a public town park. Open 7:00 to 20:00 from mid-March to mid-October; in winter 7:00 to 19:00, and 8:00 to 18:00 on Sundays.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1650",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Multi-stemmed: the girth is of the whole stool."
+ },
+ {
+  "id": "fxr_001",
+  "slug": "fontenay-aux-roses",
+  "name": "The Phillyrea of Fontenay-aux-Roses",
+  "species": "Phillyrea (Phillyrea sp.)",
+  "age_estimate": "planted around 1900, about 126 years old",
+  "age_min": 121,
+  "age_max": 131,
+  "age_basis": "source",
+  "girth_cm": 263,
+  "height_m": 13.5,
+  "location": {
+   "address": "Rue Charles Péguy, 92260 Fontenay-aux-Roses, France",
+   "latitude": 48.78538,
+   "longitude": 2.3004,
+   "neighbourhood": "Rue Charles Péguy"
+  },
+  "story": "This tree stands between parked cars, a long way from home. Phillyrea is an evergreen from the Mediterranean, a cousin of the olive, that mostly stays a shrub. Here it is a tree 13.5 metres tall and 2.63 metres round, planted around 1900.",
+  "how_to_recognise": "You can recognise it by the small dark evergreen leaves, like those of an olive. It stands on the green between the parking spaces off the Rue Charles Péguy.",
+  "access": "Free, seen from the street and the parking area.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The department's register point, taken from an aerial map. The only matching crown stands a few metres north of the point on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 3651",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register gives the genus only."
+ },
+ {
+  "id": "chl_001",
+  "slug": "chatillon",
+  "name": "The Three Cedars of Châtillon",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "age_estimate": "planted around 1790, about 236 years old",
+  "age_min": 231,
+  "age_max": 241,
+  "age_basis": "source",
+  "girth_cm": 341,
+  "height_m": 26,
+  "location": {
+   "address": "Parc Henri Matisse, 92320 Châtillon, France",
+   "latitude": 48.80006,
+   "longitude": 2.29188,
+   "neighbourhood": "Parc Henri Matisse"
+  },
+  "story": "These three cedars were planted around 1790, in the first years of the French Revolution. The tallest is 26 metres, and the thickest trunk is 3.41 metres round.",
+  "how_to_recognise": "You can recognise them by the flat dark layers of needles, three trees close together. They stand by the street corner of the Parc Henri Matisse.",
+  "access": "Free, in a public town park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on the edge of the joined cedar crowns on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1502",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register entry for three trees, one girth given."
+ },
+ {
+  "id": "plr_001",
+  "slug": "le-plessis-robinson",
+  "name": "The Cedar of Place Henri Barbusse",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "age_estimate": "planted around 1800, about 226 years old",
+  "age_min": 221,
+  "age_max": 231,
+  "age_basis": "source",
+  "girth_cm": 438,
+  "height_m": 26,
+  "location": {
+   "address": "Place Henri Barbusse, 92350 Le Plessis-Robinson, France",
+   "latitude": 48.78247,
+   "longitude": 2.26016,
+   "neighbourhood": "Place Henri Barbusse"
+  },
+  "story": "The road runs under this cedar. It was planted around 1800, long before the traffic, and has kept its place on the square: 26 metres tall and 4.38 metres round.",
+  "how_to_recognise": "You can recognise it by the flat blue-green layers that reach out over the road. It stands on the Place Henri Barbusse.",
+  "access": "Free, on a public square, at all hours.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://www.openstreetmap.org/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point and an OpenStreetMap tree node stand 5 metres apart on one clear crown on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 120",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "plr_002",
+  "slug": "le-plessis-robinson",
+  "name": "The Giant Sequoia of the Parc Henri Sellier",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "planted around 1860, about 166 years old",
+  "age_min": 161,
+  "age_max": 171,
+  "age_basis": "source",
+  "girth_cm": 498,
+  "height_m": 28,
+  "location": {
+   "address": "Parc départemental Henri Sellier, 92350 Le Plessis-Robinson, France",
+   "latitude": 48.77876,
+   "longitude": 2.26997,
+   "neighbourhood": "Parc Henri Sellier"
+  },
+  "story": "Europe only got to know the giant sequoia in 1853, and this one was planted around 1860, from the first wave. It is 28 metres tall and almost 5 metres round. In California that would still be a young tree.",
+  "how_to_recognise": "You can recognise it by the pointed crown and the soft red-brown bark. It stands on the grass between two paths in the Parc Henri Sellier.",
+  "access": "Free, in a public departmental park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://fr.wikipedia.org/wiki/Parc_Henri-Sellier",
+   "https://www.openstreetmap.org/"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The register point and an OpenStreetMap tree node stand 5 metres apart; the crown lies about 10 metres north-west on the IGN aerial photograph of August 2024.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 34",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "vvs_001",
+  "slug": "vanves",
+  "name": "The Cedar of the Parc Frédéric Pic",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 446,
+  "height_m": 25,
+  "location": {
+   "address": "Parc Frédéric Pic, 92170 Vanves, France",
+   "latitude": 48.81832,
+   "longitude": 2.28335,
+   "neighbourhood": "Parc Frédéric Pic"
+  },
+  "story": "Vanves is a small, crowded town against the edge of Paris, and this cedar takes up 22 metres of it. It is 25 metres tall and 4.46 metres round.",
+  "how_to_recognise": "You can recognise it by the wide flat layers of blue-green needles. It stands beside the paved path in the Parc Frédéric Pic.",
+  "access": "Free, in a public town park, open in daytime.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 46",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ },
+ {
+  "id": "aty_001",
+  "slug": "antony",
+  "name": "The Himalayan Cedar of Antony",
+  "species": "Himalayan Cedar (Cedrus deodara)",
+  "age_estimate": "planted around 1850, about 176 years old",
+  "age_min": 171,
+  "age_max": 181,
+  "age_basis": "source",
+  "girth_cm": 408,
+  "height_m": 27,
+  "location": {
+   "address": "Parc Raymond Sibille, 92160 Antony, France",
+   "latitude": 48.75547,
+   "longitude": 2.29797,
+   "neighbourhood": "Parc Raymond Sibille"
+  },
+  "story": "The surgeon Velpeau, the man of the elastic bandage, spent the last seven years of his life here. The cedar was already standing: it was planted around 1850. It is now 27 metres tall and 4.08 metres round.",
+  "how_to_recognise": "You can recognise it by the drooping tips of its branches and the soft grey-green needles. It stands beside the path in the Parc Raymond Sibille.",
+  "access": "Free, in a public town park, open from 7:45 to 19:45.",
+  "verified_sources": [
+   "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+   "https://fr.wikipedia.org/wiki/Parc_Raymond-Sibille"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+  "official_register": {
+   "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 106",
+   "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+  },
+  "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29."
+ }
+]
