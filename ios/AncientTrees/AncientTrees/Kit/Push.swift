@@ -489,7 +489,7 @@ private struct PushSample: View {
             : String(localized: "Your tree is on the map", comment: "sample notification, as scripts/push_send.py writes it")
     }
     private var line: String {
-        if let a = about { return a.place.isEmpty ? a.tree : "\(a.tree), \(a.place)" }
+        if let a = about { return a.place.isEmpty ? a.tree : "\(a.tree), \(PlaceShown.name(a.place))" }
         return sample
     }
     private var sample: String {

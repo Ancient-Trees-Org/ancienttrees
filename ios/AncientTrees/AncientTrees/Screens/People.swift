@@ -171,7 +171,7 @@ struct PeopleView: View {
         var list = SuggestedPeople.build(
             ambassadors: SuggestedPeople.ambassadors(in: cat.facets.cities),
             photographers: shots, yourPlaces: places,
-            placeName: { names[$0] ?? cat.trees(inCity: $0).first?.city ?? $0 },
+            placeName: { PlaceShown.name(names[$0] ?? cat.trees(inCity: $0).first?.city ?? $0) },
             me: me, blocked: { moderation.hides($0) }, following: followingIds)
         // The name and picture as their owner set them today; the feed's name
         // stands when the profile cannot be read.

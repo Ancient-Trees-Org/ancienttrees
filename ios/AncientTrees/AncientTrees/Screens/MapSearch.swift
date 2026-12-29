@@ -254,15 +254,15 @@ struct MapSearch: View {
     }
 
     private static func cityPlace(_ c: CityRow) -> Place {
-        Place(id: "c:" + c.slug, name: c.name, sub: "\(c.country) · \(treesLabel(c.count))", icon: "building.2",
+        Place(id: "c:" + c.slug, name: PlaceShown.name(c.name), sub: "\(PlaceShown.country(c.country)) · \(treesLabel(c.count))", icon: "building.2",
               hit: .city(slug: c.slug, name: c.name, lat: c.lat, lng: c.lng))
     }
     private func countryPlace(_ c: (name: String, count: Int, cities: Int)) -> Place {
-        Place(id: "k:" + c.name, name: c.name, sub: countrySub(c), icon: "globe.europe.africa", hit: .country(c.name))
+        Place(id: "k:" + c.name, name: PlaceShown.country(c.name), sub: countrySub(c), icon: "globe.europe.africa", hit: .country(c.name))
     }
     private func statePlace(_ st: USState) -> Place {
         let n = st.cities.reduce(0) { $0 + catalogue.trees(inCity: $1).count }
-        return Place(id: "s:" + st.name, name: st.name, sub: "United States · \(treesLabel(n))",
+        return Place(id: "s:" + st.name, name: st.name, sub: "\(PlaceShown.country("United States")) · \(treesLabel(n))",
                      icon: "globe.americas", hit: .state(st.name))
     }
 
@@ -369,12 +369,12 @@ struct MapSearch: View {
         if !near.isEmpty {
             head("Near you")
             ForEach(near) { t in
-                row(t.shownName, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
+                row(t.shownName, "\(t.shownCommonName) · \(t.shownCity)", "tree") { pick(.tree(t)) }
             }
         }
         head("Places worth a trip")
         ForEach(biggestCities.prefix(6), id: \.slug) { c in
-            row(c.name, "\(c.country) · \(treesLabel(c.count))", "building.2") {
+            row(PlaceShown.name(c.name), "\(PlaceShown.country(c.country)) · \(treesLabel(c.count))", "building.2") {
                 pick(.city(slug: c.slug, name: c.name, lat: c.lat, lng: c.lng))
             }
         }
@@ -430,7 +430,7 @@ struct MapSearch: View {
         if showTrees && !r.trees.isEmpty {
             if lane == .top { head("Trees") }
             ForEach(r.trees) { t in
-                row(t.shownName, "\(t.shownCommonName) · \(t.city)", "tree") { pick(.tree(t)) }
+                row(t.shownName, "\(t.shownCommonName) · \(t.shownCity)", "tree") { pick(.tree(t)) }
                     .accessibilityIdentifier("search-result-tree")
             }
         }
@@ -500,7 +500,7 @@ struct MapSearch: View {
             head("Nearest tree")
             Button { pick(.tree(n.tree)) } label: {
                 EmptyPlaceRow(name: n.tree.shownName,
-                              sub: String(localized: "\(EmptyPlace.distance(n.km, units.unit)) from \(top.name) · \(n.tree.city)"),
+                              sub: String(localized: "\(EmptyPlace.distance(n.km, units.unit)) from \(top.name) · \(n.tree.shownCity)"),
                               icon: "tree")
             }
             .buttonStyle(.plain)
@@ -661,17 +661,17 @@ struct MapSearch: View {
             switch e.kind {
             case "city":
                 guard let c = index.cityBySlug[e.ref] else { return nil }
-                return RecentRow(entry: e, name: c.name, sub: Text("\(c.country) · \(treesLabel(c.count))"),
+                return RecentRow(entry: e, name: PlaceShown.name(c.name), sub: Text("\(PlaceShown.country(c.country)) · \(treesLabel(c.count))"),
                                  hit: .city(slug: c.slug, name: c.name, lat: c.lat, lng: c.lng))
             case "country":
                 guard let c = countries.first(where: { $0.name == e.ref }) else { return nil }
-                return RecentRow(entry: e, name: c.name, sub: Text(countrySub(c)), hit: .country(c.name))
+                return RecentRow(entry: e, name: PlaceShown.country(c.name), sub: Text(countrySub(c)), hit: .country(c.name))
             case "species":
                 guard allSpecies.contains(e.ref) else { return nil }
                 return RecentRow(entry: e, name: SpeciesShown.name(e.ref), sub: speciesSub(e.ref), hit: .species(e.ref))
             case "tree":
                 guard let t = catalogue.tree(e.ref) else { return nil }
-                return RecentRow(entry: e, name: t.shownName, sub: Text("\(t.shownCommonName) · \(t.city)"), hit: .tree(t))
+                return RecentRow(entry: e, name: t.shownName, sub: Text("\(t.shownCommonName) · \(t.shownCity)"), hit: .tree(t))
             case "place":
                 let p = e.ref.split(separator: ",").compactMap { Double($0) }
                 guard p.count == 2 else { return nil }

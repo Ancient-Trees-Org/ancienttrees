@@ -117,7 +117,45 @@ public enum SpeciesShown {
     }
 }
 
+/// A place in the app's language: Copenhagen in, Kopenhagen out on a Dutch phone
+/// (Hidde, 2026-12-28, "Ja, bouwen"; Airbnb and AllTrails, CONVENTIONS.md "A
+/// place's name in the reader's language"). The feed carries the names on its city
+/// facets (browse.json `names`, data/place-names.json). Printed only: the English
+/// name stays the key that is grouped by, stored and sent, so a row from the
+/// server (a post's place, an ambassador's) is looked up by it too. No name in the
+/// language, or a snapshot from before the field, prints the English one.
+public enum PlaceShown {
+    private static let lock = NSLock()
+    nonisolated(unsafe) private static var stored: [String: String] = [:]
+
+    /// Called once per catalogue.
+    static func load(_ cities: [BrowseFacet], language: String = SpeciesShown.language) {
+        var out: [String: String] = [:]
+        if language != "en" {
+            for c in cities { if let n = c.names?[language], !n.isEmpty { out[c.name] = n } }
+        }
+        lock.lock(); stored = out; lock.unlock()
+    }
+
+    /// Our English place name in, the printed name out.
+    public static func name(_ english: String) -> String {
+        lock.lock(); defer { lock.unlock() }
+        return stored[english] ?? english
+    }
+
+    /// "Denmark" in, "Denemarken" out: the phone's own list of countries.
+    static func country(_ english: String, in language: String = SpeciesShown.language) -> String {
+        guard language != "en", let code = PinStart.code(country: english) else { return english }
+        return Locale(identifier: language).localizedString(forRegionCode: code) ?? english
+    }
+}
+
 extension Tree {
+    /// The place as a screen prints it (PlaceShown). Never a key: group, store
+    /// and send `city`.
+    public var shownCity: String { PlaceShown.name(city) }
+    var shownCountry: String { PlaceShown.country(country) }
+
     /// The species as a screen prints it (SpeciesShown). Never a key: group,
     /// filter and save by `commonName`.
     public var shownCommonName: String { SpeciesShown.name(commonName) }

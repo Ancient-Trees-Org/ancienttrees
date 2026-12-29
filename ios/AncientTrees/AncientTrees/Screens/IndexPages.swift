@@ -43,11 +43,11 @@ struct IndexView: View {
         let all = catalogue.citiesWithTrees
             .map { (slug: $0.key, name: $0.value[0].city,
                     country: $0.value[0].country, count: $0.value.count) }
-            .filter { matches($0.name) || matches($0.country) }
+            .filter { matches($0.name) || matches($0.country) || matches(PlaceShown.name($0.name)) || matches(PlaceShown.country($0.country)) }
             .sorted { $0.count > $1.count }
         return ForEach(all, id: \.slug) { c in
             PlaceLink(route: .city(c.slug)) {
-                row(c.name, c.country, c.count)
+                row(PlaceShown.name(c.name), PlaceShown.country(c.country), c.count)
             }
             .buttonStyle(.plain)
         }
@@ -63,10 +63,10 @@ struct IndexView: View {
                 guard let t = byCity[slug], let first = t.first else { return nil }
                 return (slug: slug, name: first.city, country: first.country, count: t.count)
             }
-            .filter { matches($0.name) || matches($0.country) }
+            .filter { matches($0.name) || matches($0.country) || matches(PlaceShown.name($0.name)) || matches(PlaceShown.country($0.country)) }
         return ForEach(all, id: \.slug) { c in
             PlaceLink(route: .city(c.slug)) {
-                row(c.name, c.country, c.count)
+                row(PlaceShown.name(c.name), PlaceShown.country(c.country), c.count)
             }
             .buttonStyle(.plain)
         }
@@ -76,11 +76,11 @@ struct IndexView: View {
         let all = catalogue.countriesWithTrees
             .map { (name: $0.key, count: $0.value.count,
                     cities: Set($0.value.map(\.citySlug)).count) }
-            .filter { matches($0.name) }
+            .filter { matches($0.name) || matches(PlaceShown.country($0.name)) }
             .sorted { $0.count > $1.count }
         return ForEach(all, id: \.name) { c in
             PlaceLink(route: .country(c.name)) {
-                row(c.name, c.cities == 1 ? String(localized: "\(c.cities) place") : String(localized: "\(c.cities) places"), c.count)
+                row(PlaceShown.country(c.name), c.cities == 1 ? String(localized: "\(c.cities) place") : String(localized: "\(c.cities) places"), c.count)
             }
             .buttonStyle(.plain)
         }
@@ -119,7 +119,7 @@ struct IndexView: View {
 
     private var oldest: some View {
         let all = catalogue.trees
-            .filter { ($0.ageMin ?? 0) > 0 && (matches($0.name) || matches($0.city)) }
+            .filter { ($0.ageMin ?? 0) > 0 && (matches($0.name) || matches($0.city) || matches($0.shownCity)) }
             .sorted { ($0.ageMin ?? 0) > ($1.ageMin ?? 0) }
             .prefix(120)
         return ForEach(Array(all)) { t in

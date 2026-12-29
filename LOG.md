@@ -13,11 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+
 ## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
 
 - **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
 - **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
-- The iPhone names wait on branch place-names-apps for the version after 1.1.1.
+- **The iPhone gets the names in 1.1.1 too** (Hidde: rather everything in, then one release). Branch place-names-apps is merged, so the check of last night no longer covers what goes out; a new one is needed.
+- **The feed printed trees' English titles on both phones** while Discover had them translated: the server sends a post's English title. Both feeds now take the reader's own title from the catalogue (`postTitle`), with a test on each phone, and qa refuses the old line.
+
 ## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
 
 - **Live**: bangkok/bkk_007, The Cloth-Wrapped Fig of Talat Noi, a big fig whose trunk is bound in coloured cloth, beside the So Heng Tai mansion on a public lane. The reader's photograph leads and the pin is the photograph's own GPS fix. Species given as the genus. The reader's text with it was one line of their own followed by a bulleted explainer that reads as copied from a chatbot, so it stays off as a note (`left` in data/reader-text-notes.json).

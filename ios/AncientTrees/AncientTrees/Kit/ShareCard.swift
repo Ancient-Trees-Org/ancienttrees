@@ -135,8 +135,9 @@ enum ShareCard {
     /// "Heemstede, Netherlands", and only "Singapore" where city and country
     /// are one.
     static func place(_ city: String, _ country: String?) -> String {
-        guard let country, !country.isEmpty, country != city else { return city }
-        return city + ", " + country
+        let shown = PlaceShown.name(city)
+        guard let country, !country.isEmpty, country != city else { return shown }
+        return shown + ", " + PlaceShown.country(country)
     }
 
     private static func face(_ name: String, _ size: CGFloat) -> UIFont {

@@ -197,7 +197,7 @@ struct ProfileStatsPage: View {
             }],
             extra: {
                 Button { tap("find-tree"); toFind = nil; navigator.push = .tree(t.id) } label: {
-                    treeRow(t, [near.map { EmptyPlace.distance($0.km, units.unit) }, t.city])
+                    treeRow(t, [near.map { EmptyPlace.distance($0.km, units.unit) }, t.shownCity])
                         .statsBox()
                 }
                 .buttonStyle(.plain)
@@ -270,7 +270,7 @@ struct ProfileStatsPage: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(t.shownName).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
                             .lineLimit(2).multilineTextAlignment(.leading)
-                        Text(t.city).font(.footnote).foregroundStyle(Brand.inkSoft)
+                        Text(t.shownCity).font(.footnote).foregroundStyle(Brand.inkSoft)
                     }
                     Spacer(minLength: 0)
                     HStack(spacing: 4) {
@@ -312,7 +312,7 @@ struct ProfileStatsPage: View {
                 ForEach(Array(trees.enumerated()), id: \.element.id) { i, t in
                     if i > 0 { Rectangle().fill(Brand.hairline).frame(height: 1) }
                     SheetLink(route: .tree(t.id), tapped: { tap("oldest") }) {
-                        treeRow(t, [cardAge(t), t.city], place: trees.count > 1 ? i + 1 : nil)
+                        treeRow(t, [cardAge(t), t.shownCity], place: trees.count > 1 ? i + 1 : nil)
                     }
                     .accessibilityIdentifier(i == 0 ? "stats-oldest" : "stats-oldest-\(i + 1)")
                 }
@@ -425,7 +425,7 @@ struct ProfileStatsPage: View {
                         Image(systemName: "checkmark.seal.fill").font(.system(size: 28)).foregroundStyle(Brand.moss)
                             .accessibilityHidden(true)
                         VStack(alignment: .leading, spacing: 2) {
-                            Text(p.place).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                            Text(PlaceShown.name(p.place)).font(.brand(15, .bold)).foregroundStyle(Brand.ink)
                             if let m = p.month {
                                 Text("Since \(m.formatted(.dateTime.month(.wide).year()))").font(.footnote).foregroundStyle(Brand.inkSoft)
                             }

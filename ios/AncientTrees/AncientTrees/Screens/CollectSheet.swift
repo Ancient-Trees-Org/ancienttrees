@@ -1571,7 +1571,7 @@ struct CollectSheet: View {
             // sharing the note (CONVENTIONS.md "Where the payoff share sits":
             // AllTrails and Strava share after saving, never inside the form).
             if let url = Shared.page(t.url, from: "collect") {
-                ShareLink(item: url, subject: Text(t.shownName), message: Text("\(t.shownName), \(t.city).")) {
+                ShareLink(item: url, subject: Text(t.shownName), message: Text("\(t.shownName), \(t.shownCity).")) {
                     Label("Share this tree", systemImage: "square.and.arrow.up")
                 }
                 .buttonStyle(SheetButtonStyle(kind: .secondary))
