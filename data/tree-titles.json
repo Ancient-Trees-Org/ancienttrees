@@ -714,6 +714,39 @@
 "ja": "ヒネワイの大きなトタラ",
 "ko": "히네와이의 큰 토타라"
 },
+"aku_001": {
+"en": "The Weeping Birch of the Museum Garden",
+"nl": "De treurende berk van de museumtuin",
+"de": "Die hängende Birke im Museumsgarten",
+"fr": "Le bouleau pleureur du jardin du musée",
+"es": "El abedul llorón del jardín del museo",
+"it": "La betulla piangente del giardino del museo",
+"pt": "A bétula pendente do jardim do museu",
+"ja": "博物館の庭のしだれカバノキ",
+"ko": "박물관 정원의 늘어진 자작나무"
+},
+"aku_002": {
+"en": "The Larches of Aðalstræti 52",
+"nl": "De lariksen van Aðalstræti 52",
+"de": "Die Lärchen der Aðalstræti 52",
+"fr": "Les mélèzes d'Aðalstræti 52",
+"es": "Los alerces de Aðalstræti 52",
+"it": "I larici di Aðalstræti 52",
+"pt": "Os lariços de Aðalstræti 52",
+"ja": "アーザルストライティ52番地のカラマツ",
+"ko": "아달스트라이티 52번지의 잎갈나무"
+},
+"aku_003": {
+"en": "The Grey Poplar of Brekkugata",
+"nl": "De grauwe abeel van Brekkugata",
+"de": "Die Graupappel der Brekkugata",
+"fr": "Le peuplier grisard de Brekkugata",
+"es": "El álamo cano de Brekkugata",
+"it": "Il pioppo canescente di Brekkugata",
+"pt": "O choupo-cinzento de Brekkugata",
+"ja": "ブレックガタのポプラ",
+"ko": "브레쿠가타의 회색포플러"
+},
 "akw_001": {
 "en": "Ardkinglas Grand Fir",
 "nl": "De reuzenzilverspar van Ardkinglas",
@@ -16684,6 +16717,17 @@
 "ja": "ウォンバット・ヒルの枝を広げたセイヨウトチノキ",
 "ko": "웜뱃 힐의 가지를 넓게 펼친 가시칠엽수"
 },
+"dyr_001": {
+"en": "The Larch of Skrúður",
+"nl": "De lariks van Skrúður",
+"de": "Die Lärche von Skrúður",
+"fr": "Le mélèze de Skrúður",
+"es": "El alerce de Skrúður",
+"it": "Il larice di Skrúður",
+"pt": "O lariço de Skrúður",
+"ja": "スクルーズルのカラマツ",
+"ko": "스크루뒤르의 잎갈나무"
+},
 "ebe_001": {
 "en": "Olmos Centenarios de la Ermita de Belen",
 "nl": "Olmos Centenarios de la Ermita de Belen",
@@ -23064,6 +23108,17 @@
 "ja": "物乞いのオーク",
 "ko": "걸인의 참나무"
 },
+"hal_001": {
+"en": "The Siberian Pine of Mörkin",
+"nl": "De Siberische den van Mörkin",
+"de": "Die Sibirische Zirbelkiefer von Mörkin",
+"fr": "Le pin de Sibérie de Mörkin",
+"es": "El pino siberiano de Mörkin",
+"it": "Il pino siberiano di Mörkin",
+"pt": "O pinheiro-siberiano de Mörkin",
+"ja": "モルキンのシベリアマツ",
+"ko": "뫼르킨의 시베리아잣나무"
+},
 "has_001": {
 "en": "The Oak of Kiewit",
 "nl": "De eik van Kiewit",
@@ -23745,6 +23800,17 @@
 "pt": "O pinheiro nodoso de Tullisaari",
 "ja": "トゥッリサーリのこぶの松",
 "ko": "툴리사리의 혹이 난 소나무"
+},
+"hfj_001": {
+"en": "The Beech of Hellisgerði",
+"nl": "De beuk van Hellisgerði",
+"de": "Die Buche von Hellisgerði",
+"fr": "Le hêtre de Hellisgerði",
+"es": "El haya de Hellisgerði",
+"it": "Il faggio di Hellisgerði",
+"pt": "A faia de Hellisgerði",
+"ja": "ヘトリスゲルジのブナ",
+"ko": "헬리스게르디의 너도밤나무"
 },
 "hfx_001": {
 "en": "The Public Gardens Weeping Beech",
@@ -27848,6 +27914,17 @@
 "pt": "A árvore-da-chuva de Wat Thammawut Saranaram, Nuea Khlong",
 "ja": "ヌアクローン、ワット・タンマウット・サラナーラームのアメリカネム",
 "ko": "느아클롱 왓 탐마웃 사라나람 레인트리"
+},
+"kbk_001": {
+"en": "The Tallest Tree in Iceland",
+"nl": "De hoogste boom van IJsland",
+"de": "Der höchste Baum Islands",
+"fr": "Le plus grand arbre d'Islande",
+"es": "El árbol más alto de Islandia",
+"it": "L'albero più alto d'Islanda",
+"pt": "A árvore mais alta da Islândia",
+"ja": "アイスランドで最も高い木",
+"ko": "아이슬란드에서 가장 키 큰 나무"
 },
 "kbp_001": {
 "en": "Old Homer",
@@ -42180,6 +42257,17 @@
 "ja": "オールチャーの畑のバオバブ",
 "ko": "오르차 들판의 바오밥나무"
 },
+"orf_001": {
+"en": "The Rowan of Sandfell",
+"nl": "De lijsterbes van Sandfell",
+"de": "Die Eberesche von Sandfell",
+"fr": "Le sorbier de Sandfell",
+"es": "El serbal de Sandfell",
+"it": "Il sorbo di Sandfell",
+"pt": "A tramazeira de Sandfell",
+"ja": "サンドフェトルのナナカマド",
+"ko": "산드펠의 마가목"
+},
 "orl_001": {
 "en": "The Big Tree",
 "nl": "De grote boom",
@@ -48010,6 +48098,28 @@
 "ja": "エトリザアウルホウルミのトウヒ",
 "ko": "엘리다아우르홀미 가문비나무"
 },
+"rey_005": {
+"en": "The Poplar of Hákot",
+"nl": "De populier van Hákot",
+"de": "Die Pappel von Hákot",
+"fr": "Le peuplier de Hákot",
+"es": "El álamo de Hákot",
+"it": "Il pioppo di Hákot",
+"pt": "O choupo de Hákot",
+"ja": "ハウコットのポプラ",
+"ko": "하우코트의 포플러"
+},
+"rey_006": {
+"en": "The Crown Prince's Ash",
+"nl": "De es van de kroonprins",
+"de": "Die Esche des Kronprinzen",
+"fr": "Le frêne du prince héritier",
+"es": "El fresno del príncipe heredero",
+"it": "Il frassino del principe ereditario",
+"pt": "O freixo do príncipe herdeiro",
+"ja": "皇太子のトネリコ",
+"ko": "왕세자의 물푸레나무"
+},
 "rgb_001": {
 "en": "The Herzogspark Plane",
 "de": "Die Platane im Herzogspark",
@@ -51639,6 +51749,17 @@
 "ja": "バレンシア・ストリートのモートンベイイチジク",
 "ko": "발렌시아 스트리트 모턴베이무화과나무"
 },
+"sfs_001": {
+"en": "The Spruce of Jóruklettur",
+"nl": "De spar van Jóruklettur",
+"de": "Die Fichte von Jóruklettur",
+"fr": "L'épicéa de Jóruklettur",
+"es": "La pícea de Jóruklettur",
+"it": "L'abete di Jóruklettur",
+"pt": "A pícea de Jóruklettur",
+"ja": "ヨールクレットゥルのトウヒ",
+"ko": "요루클레투르의 가문비나무"
+},
 "sgd_001": {
 "en": "The Gerichtslinde of Schlagsdorf",
 "nl": "De Gerichtslinde van Schlagsdorf",
@@ -55114,6 +55235,28 @@
 "pt": "A figueira-da-austrália do Passeggio Aretusa",
 "ja": "アレトゥーザ遊歩道のモートンベイイチジク",
 "ko": "아레투사 산책로 모턴베이무화과나무"
+},
+"sys_001": {
+"en": "The Spruce That Survived the Landslide",
+"nl": "De spar die de aardverschuiving overleefde",
+"de": "Die Fichte, die den Erdrutsch überstand",
+"fr": "L'épicéa qui a survécu au glissement de terrain",
+"es": "La pícea que sobrevivió al deslizamiento",
+"it": "L'abete sopravvissuto alla frana",
+"pt": "A pícea que sobreviveu ao deslizamento de terra",
+"ja": "土砂崩れを生き延びたトウヒ",
+"ko": "산사태에서 살아남은 가문비나무"
+},
+"sys_002": {
+"en": "The Twisted Larch of Seyðisfjörður",
+"nl": "De gedraaide lariks van Seyðisfjörður",
+"de": "Die gedrehte Lärche von Seyðisfjörður",
+"fr": "Le mélèze tordu de Seyðisfjörður",
+"es": "El alerce retorcido de Seyðisfjörður",
+"it": "Il larice contorto di Seyðisfjörður",
+"pt": "O lariço retorcido de Seyðisfjörður",
+"ja": "セイジスフィヨルズルのねじれたカラマツ",
+"ko": "세이디스피외르뒤르의 뒤틀린 잎갈나무"
 },
 "szb_001": {
 "en": "The Poplar of Josef-Mayburger-Kai",

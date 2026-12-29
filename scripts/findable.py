@@ -173,11 +173,12 @@ OWN_RESEARCH_PAUSED = True
 # Zealand from 2026-12-10 to 2026-12-28. Add the country, e.g. {"Canada"}, and a
 # session runs the pass; take it out after the piece. App first as usual.
 # Finland: open and closed again on 2026-12-29, 20 trees (Hidde: "doe finland").
+# Iceland: open and closed again on 2026-12-29, 13 trees.
 # 2026-12-29, Hidde: Taiwan, Israel and Iceland, and Poland (its press mails go
 # 1 to 5 February): "look for trees in these countries".
 # Taiwan closed again the same day: 9 to 28 trees.
 # Mexico was open on 2026-12-29 for one run ("do a mexico run"): 18 to 42 trees.
-RESEARCH_OPEN_COUNTRIES = {"Israel", "Iceland", "Poland"}
+RESEARCH_OPEN_COUNTRIES = {"Israel", "Poland"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

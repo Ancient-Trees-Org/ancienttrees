@@ -27,13 +27,6 @@
       "by": "session-7e61be43",
       "claimed_at": "2026-12-29T09:14:04+00:00",
       "trees_at_claim": null
-    },
-    {
-      "target": "Iceland",
-      "kind": "verify",
-      "by": "session-fd0c3aaf",
-      "claimed_at": "2026-12-29T09:15:40+00:00",
-      "trees_at_claim": null
     }
   ]
 }

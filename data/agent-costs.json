@@ -17772,6 +17772,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify",
+      "target": "Iceland",
+      "tokens": 230000,
+      "trees": 13,
+      "note": "one session did the finding, verifying and writing; no agents. Estimate, not metered."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "taiwan",
       "tokens": 300000,
