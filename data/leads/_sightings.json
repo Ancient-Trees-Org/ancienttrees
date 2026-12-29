@@ -26346,6 +26346,74 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "north-walsham/nwa_001"
+  },
+  {
+   "sighting_id": "60542ea3-c5d1-4da5-9f5b-e8ddc57533ee",
+   "user_id": "p_2321c482caf037b1114cb7c2",
+   "mine": false,
+   "name": "Fig in Bangkok",
+   "unsure_among": null,
+   "species": "Fig",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Fig (?) in old Chinatown \n• Guardian Spirits (Ruk Kha Thewada): Ancient, large, or unusual trees are often thought to host nature spirits or deities. Wrapping fabric around the trunk marks the tree as sacred and invites protection or good fortune.\n• Three-Color Cloth (Pha Sam Si): Strips of colored fabric (often red, yellow/white, and green, though exact color rules vary locally) are used to bestow auspiciousness and honor spirits or shrines. Seven-color sets (Pha Chet Si) are sometimes tied for",
+   "latitude": 13.7338333333333,
+   "longitude": 100.511938888889,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_2321c482caf037b1114cb7c2/60542EA3-C5D1-4DA5-9F5B-E8DDC57533EE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/60542ea3-c5d1-4da5-9f5b-e8ddc57533ee-extra-1.jpg",
+    "out/sightings/60542ea3-c5d1-4da5-9f5b-e8ddc57533ee-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
+  },
+  {
+   "sighting_id": "7a17a89b-e521-4330-bae3-e02112f6c2c2",
+   "user_id": "p_d9734d6d647fc84c841996f6",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": 250,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 39.8165896,
+   "longitude": -7.4653737,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_d9734d6d647fc84c841996f6/7A17A89B-E521-4330-BAE3-E02112F6C2C2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
