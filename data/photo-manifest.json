@@ -8721,6 +8721,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0f/2019_Kneeling_tree_PL.jpg": {
+   "base": "krs_001-the-kneeling-tree-kl-cz-ce-drzewo",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/kmm_001-great-ginkgo-of-kumamoto-castle.jpg": {
    "base": "kmm_001-great-ginkgo-of-kumamoto-castle",
    "widths": [
@@ -11649,6 +11655,18 @@
   },
   "https://ancienttrees.app/photos/mir_001-magnolia-of-villa-belvedere.jpg": {
    "base": "mir_001-magnolia-of-villa-belvedere",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mrb_001-great-baobab-of-mirbat.jpg": {
+   "base": "mrb_001-great-baobab-of-mirbat",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mrb_001-the-great-baobab-of-mirbat-c0379208-x2.jpg": {
+   "base": "mrb_001-the-great-baobab-of-mirbat-c0379208-x2",
    "widths": [
     500
    ]
@@ -16650,6 +16668,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/16/2017_Russalka_oak_EE.jpg": {
    "base": "tln_005-the-russalka-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kinone-bashi_2020.jpg": {
+   "base": "tmb_001-kinone-bashi-the-kaibara-great-zelkova",
    "widths": [
     500
    ]
