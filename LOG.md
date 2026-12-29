@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 reader judge: one app tree waits for its photograph, one note read
+
+- No product change. An app tree came in at 16:08 UTC (row 3281, the point taken from the photograph, across the Potomac from Leesburg on the Maryland side), with a line that the sender was told it is the biggest tree in Maryland. Its sighting and photograph were still not on the server 25 minutes later, so it was not judged blind: filed as a lead in data/leads/leesburg.json (verdict `lead` on tip:3281) and judged from the photograph when the intake brings it in, as row 3151 was. If it has not arrived by tomorrow, the upload is a bug to look at.
+- One new note, under the Carob of Camino del Arco (Molvízar), about its local name and uses: nothing to hide or fix, marked read.
+- Nothing else waiting: no photographs in the queue, no reports, note checks, edits, copyright notices, mailed photos or feedback. reader_backlog.py --unjudged is empty at the start and the end.
+
 ## 2026-12-29 session: Android build 21 takes the place of 20
 
 - **Build 20 was fully green and is not sent.** Hidde asked whether to wait; three things of today were not in it: a tree refused for a long age goes again cut to size, Activity shows each new tree of yours, and adding a tree says it is saved. Build 21 is build 20 plus main of this afternoon. He puts Android before the iPhone tonight if it needs the night.
