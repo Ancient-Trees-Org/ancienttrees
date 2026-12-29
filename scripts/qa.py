@@ -2515,6 +2515,21 @@ def check_every_crash_names_its_catch():
     return out
 
 
+def check_the_release_check_grows_with_the_app():
+    """A new test, page or button of either app is in the release check, or says why not.
+
+    Hidde, 2026-12-29: "op een manier dat als de app zich uitbreidt, dat de tests
+    vanzelf meegaan". The release check named its walks by hand and had missed
+    five; Activity, Edit tree and a person's profile were in no button test.
+    scripts/release_coverage.py; what is left out stands in
+    data/release-coverage.json with its reason. Removing this check needs Hidde."""
+    import release_coverage
+    try:
+        return release_coverage.check()
+    except (OSError, ValueError, KeyError, IndexError, AttributeError) as e:
+        return ["release_coverage.py could not read the apps' tests: %s: %s" % (type(e).__name__, e)]
+
+
 def check_an_escaped_bug_has_a_test():
     """A bug a person found is closed only with the test that now catches it.
 
@@ -7160,6 +7175,7 @@ def main():
         check_one_map_script,
         check_readers_content_is_in_the_html,
         check_every_crash_names_its_catch,
+        check_the_release_check_grows_with_the_app,
         check_every_register_has_a_public_name,
     ]
     if args.source_only:
@@ -7385,6 +7401,7 @@ def main():
     failures += check_a_sign_in_ends_where_the_tap_was_going()
     failures += check_an_escaped_bug_has_a_test()
     failures += check_every_crash_names_its_catch()
+    failures += check_the_release_check_grows_with_the_app()
     failures += check_the_contribute_form_never_drops_a_photo_silently()
     failures += check_every_reader_photo_reaches_hidde()
     failures += check_everything_sent_reaches_hidde()

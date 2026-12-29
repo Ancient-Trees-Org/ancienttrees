@@ -42,6 +42,7 @@ import sys
 import time
 
 import heavy_lock
+import release_coverage
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "out" / "release-check"
@@ -98,12 +99,36 @@ def stage(name, what, run, limit, catches=(), required=True):
             "catches": list(catches), "required": required}
 
 
+# Where the walks nobody gave a stage of their own go. Which ones is read from the tests
+# themselves (release_coverage.py), so a new walk is in the check the day it is written
+# (Hidde, 2026-12-29); this was a list by hand and missed five on that day.
+OTHERS = "every walk without a stage of its own"
+
+
+def with_others(stages, make, platform):
+    named = set()
+    for s in stages:
+        if s != OTHERS:
+            for word in s["run"]["cmd"]:
+                w = word.removeprefix("-only-testing:AncientTreesUITests/").split("/")[0].split("#")[0]
+                named.add(w)
+    return [make(release_coverage.other_walks(platform, named)) if s == OTHERS else s for s in stages]
+
+
 def ios_stages():
     unit = "AncientTreesTests"
     ui = "AncientTreesUITests"
-    return [
+
+    def others(walks):
+        return stage("ios-other-walks", "the walks each bug report left behind",
+                     xcode("test-without-building", SMALL_OLD, only=[f"{ui}/{w}" for w in walks]), 60 * MIN,
+                     ["ios:walk:ReviewNotReallyWalk"])
+
+    return with_others([
         stage("ios-ledger", "every crash a person had names the check that catches it",
               py("scripts/crash_ledger.py", "--check"), 2 * MIN),
+        stage("ios-coverage", "the check knows every walk, page and control, and its own test holds",
+              py("scripts/test_release_coverage.py"), 2 * MIN),
         stage("ios-depth-list", "the screen-depth test builds every view of the app",
               py("scripts/screen_depth_list.py"), 2 * MIN),
         stage("ios-depth-source", "TreeDetail's sections stay type-erased (build 47)",
@@ -130,9 +155,17 @@ def ios_stages():
         stage("ios-flows", "every flow walked with a finger, always a way back",
               xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FlowWalk"]), 40 * MIN,
               ["ios:walk:FlowWalk"]),
-        stage("ios-buttons", "every button on the main screens answers, signed out and in",
-              dict(xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk"]),
+        # Two stages since 2026-12-29: more screens (Activity, a profile, your own tree), and
+        # one of 2 h for both halves would have run out.
+        stage("ios-buttons-signed-out", "every button on the main screens answers, signed out",
+              dict(xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk/testEveryButtonAnswersSignedOut"]),
                    location=(SMALL_OLD[1], "52.0907,5.1214")), 120 * MIN),
+        stage("ios-buttons-signed-in", "every button on the main screens answers, signed in",
+              dict(xcode("test-without-building", SMALL_OLD, only=[f"{ui}/ButtonWalk/testEveryButtonAnswersSignedIn"]),
+                   location=(SMALL_OLD[1], "52.0907,5.1214")), 120 * MIN),
+        # In no stage until 2026-12-29: only GitHub ran it.
+        stage("ios-map-and-tabs", "the map, its list and sheet, search, pins, the tabs and the way back",
+              xcode("test-without-building", SMALL_OLD, only=[f"{ui}/AncientTreesUITests"]), 40 * MIN),
         # Every other walk launches with -no-wall; this is the first screen every new
         # person meets (Hidde, 2026-12-09: "de harde inlogwall zit er bij beide in?").
         stage("ios-wall", "the sign-in wall: nothing behind it, email through to check-your-email, never signed in",
@@ -148,14 +181,7 @@ def ios_stages():
               # so it passed or failed on what the last run left behind (2026-12-24).
               dict(xcode("test-without-building", SMALL_OLD, only=[f"{ui}/FaultWalk", f"{ui}/RefusedWalk"]),
                    refuse_location=SMALL_OLD[1]), 25 * MIN),
-        stage("ios-other-walks", "the walks each bug report left behind",
-              xcode("test-without-building", SMALL_OLD, only=[
-                  f"{ui}/{w}" for w in ("FirstTreeWalk", "ListRisesWalk", "TreeBarStaysWalk", "BackKeepsPlaceWalk", "CardSwipeUpWalk", "SnackOnCardWalk", "CountryStaysWalk",
-                                        "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
-                                        "ShareProfileWalk", "ShareOwnPhotoWalk", "PinchPhotoWalk", "PhotoOpensItselfWalk", "TreeMenuWalk", "OwnPinWalk", "TreeCardDragWalk", "UndoWalk",
-                                        "WantRemoveWalk", "AddTileWalk", "AmbassadorAskWalk",
-                                        "ReviewNotReallyWalk", "PushWalk", "FarPlaceStaysWalk", "GreySpeciesWalk", "CountryFilterWalk", "PlaceOpensHalfwayWalk", "PullPageWalk")]), 40 * MIN,
-              ["ios:walk:ReviewNotReallyWalk"]),
+        OTHERS,
     ] + [
         # EVERY LANGUAGE (Hidde, 2026-12-10, after build 50 crashed in French and
         # Japanese): the random walk and every flow again with the app in that language.
@@ -177,11 +203,15 @@ def ios_stages():
               # cache was left and the app "did not build" with nothing wrong in it.
               dict(py("scripts/appfit.py", "--device", "iPhone SE (sweep)"),
                    env={"CLAUDE_SCRATCHPAD": str(FIT_SCRATCH)}), 40 * MIN),
-    ]
+    ], others, "ios")
 
 
 def android_stages():
-    return [
+    def others(walks):
+        return stage("android-other-walks", "the walks each bug report left behind, and a save on the real test account",
+                     py("scripts/android_walk.py", "--no-build", "--limit", "1500", "--only", *walks), 60 * MIN)
+
+    return with_others([
         stage("android-ledger", "every crash a person had names the check that catches it",
               py("scripts/crash_ledger.py", "--check"), 2 * MIN),
         stage("android-unit", "every unit test, and the app and its tests compile",
@@ -227,12 +257,9 @@ def android_stages():
         # Hidde, 2026-12-08: "is die meegenomen", the swipe up on a pin's card.
         stage("android-card-swipe", "a swipe up on a tapped pin's card opens the tree",
               py("scripts/android_walk.py", "--no-build", "--limit", "220", "--only", "CardSwipeWalk"), 10 * MIN),
-        # As ios-other-walks: until 2026-12-27 these ran on GitHub only, never in this check.
-        stage("android-other-walks", "the walks each bug report left behind, and a save on the real test account",
-              py("scripts/android_walk.py", "--no-build", "--limit", "1500", "--only", "SendWaitsWalk", "NoSignalWalk", "SaveFailsWalk",
-                 "PushWalk", "SnackOnCardWalk", "PinOverSheetWalk", "OwnPinWalk", "PinchPhotoWalk", "PhotoOpensItselfWalk", "PullToRefreshWalk", "TreeMenuWalk", "ShareOwnPhotoWalk", "SheetGoesWalk",
-                 "AddTileWalk", "BarIconsWalk", "LongWordsWalk", "UsedLinkWalk", "OneWindowWalk", "TagBreakTest", "SignedInRoundTrip"), 60 * MIN),
-    ]
+        # Until 2026-12-27 these ran on GitHub only, never in this check.
+        OTHERS,
+    ], others, "android")
 
 
 def _test_session_env():

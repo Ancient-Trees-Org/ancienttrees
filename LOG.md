@@ -9,6 +9,15 @@
 - Android read, not changed: it reads the saved copy before it asks, and skips the first return.
 - Goes out with iPhone 1.1.1 (Hidde: "Ja, erbij"); nothing was archived or uploaded.
 
+## 2026-12-29 session with Hidde: the night's release check grows with the app
+
+- Nothing changed for readers. Asked whether the test chain keeps up while the app changes, the answer was no: five iPhone tests and one Android test were in no check, and pages such as Activity, somebody's profile and Find people were in no button test.
+- **From now on** (scripts/release_coverage.py, both phones): a new test joins the check by itself, and a push that adds a page or a named button without a test, or without a written reason, is refused. What was untested stands on a list that may only shrink: 215 named controls on the iPhone, 171 on Android.
+- **New tests**: the banner for a tree nearby, cropping the profile photograph, people you may know (iPhone), following back in Activity (iPhone). ButtonWalk has six more pages on each phone.
+- **Found on the way**: the Follow back button in Activity had lost its own name to the row around it, so no test could find it. Fixed on the iPhone.
+- **Found in the Android walks**: a newer version, or a language somebody chose for the app, left on the emulator stopped or failed them. They now install over the one and reset the other.
+- **What it cannot see**: a button that keeps its name and does something new. The night lists the app changes since the last good check, those without a test first, and judges them by reading.
+
 ## 2026-12-29 reader judge: one app tree waits for its photograph, one note read
 
 - No product change. An app tree came in at 16:08 UTC (row 3281, the point taken from the photograph, across the Potomac from Leesburg on the Maryland side), with a line that the sender was told it is the biggest tree in Maryland. Its sighting and photograph were still not on the server 25 minutes later, so it was not judged blind: filed as a lead in data/leads/leesburg.json (verdict `lead` on tip:3281) and judged from the photograph when the intake brings it in, as row 3151 was. If it has not arrived by tomorrow, the upload is a bug to look at.

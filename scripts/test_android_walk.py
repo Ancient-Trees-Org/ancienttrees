@@ -178,6 +178,24 @@ def test_a_stand_in_app_never_stays_in_front_of_the_next_walk():
     assert "finish();" in (WALKS / "MailAppStandIn.java").read_text().split("onStop()")[-1]
 
 
+def test_a_newer_version_on_the_phone_does_not_stop_the_walk():
+    """2026-12-29: version 21 of another branch refused the 19 under test."""
+    import types
+    calls, real = [], w.adb
+
+    def adb(*args, **_):
+        calls.append(args)
+        ok = "-d" in args
+        return types.SimpleNamespace(stdout="Success" if ok else "Performing Streamed Install",
+                                     stderr="" if ok else "Failure [INSTALL_FAILED_VERSION_DOWNGRADE: ...]")
+    try:
+        w.adb = adb
+        w.install(pathlib.Path("app-debug.apk"))
+    finally:
+        w.adb = real
+    assert not [c for c in calls if c[0] == "uninstall"], "its data stays"
+
+
 if __name__ == "__main__":
     failed = 0
     for name, fn in list(globals().items()):
