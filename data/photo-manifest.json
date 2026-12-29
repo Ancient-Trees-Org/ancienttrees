@@ -9851,6 +9851,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/97/Eastham_Old_Yew.jpg": {
+   "base": "lvp_004-the-eastham-yew",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/lio_001-cedar-of-villa-fabbricotti.jpg": {
    "base": "lio_001-cedar-of-villa-fabbricotti",
    "widths": [
@@ -11308,6 +11314,12 @@
    "widths": [
     500,
     1000
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/50/At_Dunham_Massey_2024_101.jpg": {
+   "base": "mcr_007-the-old-oak-of-dunham-massey",
+   "widths": [
+    500
    ]
   },
   "https://ancienttrees.app/photos/mdm_001-the-big-banyan-of-mandrem.jpg": {

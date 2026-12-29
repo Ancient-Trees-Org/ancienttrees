@@ -74,17 +74,39 @@
       "species_basis": "genus read from the tree's own name; ask the reader which species"
     },
     {
-      "name": "Dunham Massey veteran oaks",
-      "location_hint": "Dunham Massey deer park, Altrincham (NT, tram to Altrincham plus bus/walk, day trip)",
-      "reason": "Widely described as an outstanding veteran-tree park but no named tree with a girth, age or position in any source found (a '500 years' oak is only a blog/Geograph caption; NT page blocked by bot check). No pin.",
-      "species": "Oak (Quercus sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
-    },
-    {
       "name": "Wythenshawe Park oaks and a beech said to be 450+ years",
       "species": "English Oak / beech",
       "location_hint": "Wythenshawe Park, M23",
       "reason": "Council history says the park holds the city's oldest trees (English Oaks); an aggregator listing mentions a 450-year beech. No named trunk, girth or coordinate in any usable source. 2026-11-09. No photo or exact pin in reach."
+    },
+    {
+      "name": "Seven Sisters beeches, Davyhulme",
+      "species": "European Beech (Fagus sylvatica)",
+      "city": "Manchester (Urmston)",
+      "reason": "About 1800 by OpenStreetMap only. (2026-12-29)",
+      "sources": [
+        "https://www.openstreetmap.org"
+      ],
+      "lat": 53.44535,
+      "lon": -2.38287
+    },
+    {
+      "name": "Philips Park yew, Whitefield",
+      "species": "European Yew (Taxus baccata)",
+      "city": "Manchester (Whitefield)",
+      "reason": "One observer, no second source. (2026-12-29)",
+      "sources": [],
+      "lat": 53.53225,
+      "lon": -2.30651
+    },
+    {
+      "name": "Warburton churchyard yew",
+      "species": "European Yew (Taxus baccata)",
+      "city": "Warburton",
+      "reason": "Ancient Yew Group tree 825 calls it a mere shell, and it is far from the city. (2026-12-29)",
+      "sources": [
+        "https://www.ancient-yew.org/"
+      ]
     }
   ],
   "blocked": [

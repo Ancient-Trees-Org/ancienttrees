@@ -17894,6 +17894,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "uk-cities",
+      "tokens": 420000,
+      "trees": 13,
+      "note": "Birmingham, Leeds, Liverpool and Manchester in one session, all steps; an estimate, over the 350k asked for: most trees had to be pinned one by one from maps and aerial photographs, and Wikimedia throttled. 1 of 13 with a photograph."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write",
       "target": "switzerland-cities",
       "tokens": 560000,

@@ -6256,6 +6256,61 @@
 "ja": "ノーレセーのブナ",
 "ko": "뇌레쇠의 너도밤나무"
 },
+"bhx_001": {
+"en": "The Elmdon Park Chestnut",
+"nl": "De kastanje van Elmdon Park",
+"de": "Die Kastanie im Elmdon Park",
+"fr": "Le châtaignier d'Elmdon Park",
+"es": "El castaño de Elmdon Park",
+"it": "Il castagno di Elmdon Park",
+"pt": "O castanheiro de Elmdon Park",
+"ja": "エルムドン・パークのクリの木",
+"ko": "엘름던 파크의 밤나무"
+},
+"bhx_002": {
+"en": "The Oak in Arden Road",
+"nl": "De eik in Arden Road",
+"de": "Die Eiche in der Arden Road",
+"fr": "Le chêne d'Arden Road",
+"es": "El roble de Arden Road",
+"it": "La quercia di Arden Road",
+"pt": "O carvalho de Arden Road",
+"ja": "アーデン・ロードのオーク",
+"ko": "아든 로드의 참나무"
+},
+"bhx_003": {
+"en": "The Cedar of Grove Park",
+"nl": "De ceder van Grove Park",
+"de": "Die Zeder im Grove Park",
+"fr": "Le cèdre de Grove Park",
+"es": "El cedro de Grove Park",
+"it": "Il cedro di Grove Park",
+"pt": "O cedro de Grove Park",
+"ja": "グローブ・パークのレバノンスギ",
+"ko": "그로브 파크의 레바논시다"
+},
+"bhx_004": {
+"en": "The Old Oak of Moseley Bog",
+"nl": "De oude eik van Moseley Bog",
+"de": "Die alte Eiche von Moseley Bog",
+"fr": "Le vieux chêne de Moseley Bog",
+"es": "El viejo roble de Moseley Bog",
+"it": "La vecchia quercia di Moseley Bog",
+"pt": "O velho carvalho de Moseley Bog",
+"ja": "モーズリー・ボグの古いオーク",
+"ko": "모즐리 보그의 오래된 참나무"
+},
+"bhx_005": {
+"en": "The Copper Beech of the Botanical Gardens",
+"nl": "De rode beuk van de botanische tuin",
+"de": "Die Blutbuche im Botanischen Garten",
+"fr": "Le hêtre pourpre du jardin botanique",
+"es": "El haya roja del jardín botánico",
+"it": "Il faggio rosso del giardino botanico",
+"pt": "A faia-vermelha do jardim botânico",
+"ja": "植物園のムラサキブナ",
+"ko": "식물원의 자주잎너도밤나무"
+},
 "bib_001": {
 "en": "The Oak of Bierbaum (die dicke Oachn)",
 "nl": "De eik van Bierbaum (die dicke Oachn)",
@@ -31259,6 +31314,28 @@
 "ja": "ビングリー・アームズのイチイ",
 "ko": "빙글리 암스 주목"
 },
+"lds_005": {
+"en": "The Mount Preston Street Sycamore",
+"nl": "De esdoorn van Mount Preston Street",
+"de": "Der Bergahorn in der Mount Preston Street",
+"fr": "L'érable sycomore de Mount Preston Street",
+"es": "El arce de Mount Preston Street",
+"it": "L'acero di Mount Preston Street",
+"pt": "O bordo de Mount Preston Street",
+"ja": "マウント・プレストン・ストリートのカエデ",
+"ko": "마운트 프레스턴 스트리트의 단풍나무"
+},
+"lds_006": {
+"en": "The Beech of St George's Field",
+"nl": "De beuk van St George's Field",
+"de": "Die Buche von St George's Field",
+"fr": "Le hêtre de St George's Field",
+"es": "El haya de St George's Field",
+"it": "Il faggio di St George's Field",
+"pt": "A faia de St George's Field",
+"ja": "セント・ジョージズ・フィールドのブナ",
+"ko": "세인트 조지스 필드의 너도밤나무"
+},
 "ldw_001": {
 "en": "The Queen Elizabeth Oak",
 "nl": "De Queen Elizabeth Oak",
@@ -35032,6 +35109,50 @@
 "ja": "イースタムのイチイ",
 "ko": "이스텀 주목"
 },
+"lvp_005": {
+"en": "The Old Plane of Prince's Park",
+"nl": "De oude plataan van Prince's Park",
+"de": "Die alte Platane im Prince's Park",
+"fr": "Le vieux platane de Prince's Park",
+"es": "El viejo plátano de Prince's Park",
+"it": "Il vecchio platano di Prince's Park",
+"pt": "O velho plátano de Prince's Park",
+"ja": "プリンセス・パークの古いプラタナス",
+"ko": "프린스 파크의 오래된 버즘나무"
+},
+"lvp_006": {
+"en": "The Field Oak of Birkenhead Park",
+"nl": "De veldeik van Birkenhead Park",
+"de": "Die Feldeiche im Birkenhead Park",
+"fr": "Le chêne des champs de Birkenhead Park",
+"es": "El roble campestre de Birkenhead Park",
+"it": "La quercia di campo di Birkenhead Park",
+"pt": "O carvalho do campo de Birkenhead Park",
+"ja": "バーケンヘッド・パークの野のオーク",
+"ko": "버컨헤드 파크의 들판 참나무"
+},
+"lvp_007": {
+"en": "The Himalayan Cedar of Birkenhead Park",
+"nl": "De himalayaceder van Birkenhead Park",
+"de": "Die Himalaya-Zeder im Birkenhead Park",
+"fr": "Le cèdre de l'Himalaya de Birkenhead Park",
+"es": "El cedro del Himalaya de Birkenhead Park",
+"it": "Il cedro dell'Himalaya di Birkenhead Park",
+"pt": "O cedro-do-himalaia de Birkenhead Park",
+"ja": "バーケンヘッド・パークのヒマラヤスギ",
+"ko": "버컨헤드 파크의 히말라야시다"
+},
+"lvp_008": {
+"en": "The Great Oak of Eastham",
+"nl": "De grote eik van Eastham",
+"de": "Die große Eiche von Eastham",
+"fr": "Le grand chêne d'Eastham",
+"es": "El gran roble de Eastham",
+"it": "La grande quercia di Eastham",
+"pt": "O grande carvalho de Eastham",
+"ja": "イーストハムの大オーク",
+"ko": "이스텀의 큰 참나무"
+},
 "lwr_001": {
 "en": "The Macedon Oak of Cruden Farm",
 "nl": "De Macedon-eik van Cruden Farm",
@@ -36284,6 +36405,28 @@
 "pt": "As tílias-da-crimeia do Fog Lane Park",
 "ja": "フォグ・レーン公園のクリミアボダイジュ",
 "ko": "포그 레인 공원 크림피나무"
+},
+"mcr_006": {
+"en": "The Red Oak of Longford Park",
+"nl": "De Amerikaanse eik van Longford Park",
+"de": "Die Roteiche im Longford Park",
+"fr": "Le chêne rouge de Longford Park",
+"es": "El roble rojo de Longford Park",
+"it": "La quercia rossa di Longford Park",
+"pt": "O carvalho-vermelho de Longford Park",
+"ja": "ロングフォード・パークのアカガシワ",
+"ko": "롱퍼드 파크의 루브라참나무"
+},
+"mcr_007": {
+"en": "The Old Oak of Dunham Massey",
+"nl": "De oude eik van Dunham Massey",
+"de": "Die alte Eiche von Dunham Massey",
+"fr": "Le vieux chêne de Dunham Massey",
+"es": "El viejo roble de Dunham Massey",
+"it": "La vecchia quercia di Dunham Massey",
+"pt": "O velho carvalho de Dunham Massey",
+"ja": "ダナム・マッシーの古いオーク",
+"ko": "던햄 매시의 오래된 참나무"
 },
 "mcy_001": {
 "en": "Meycauayan Tree",
