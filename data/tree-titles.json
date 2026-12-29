@@ -692,6 +692,17 @@
 "ja": "パーネルのポフツカワ",
 "ko": "파넬 포후투카와"
 },
+"akq_001": {
+"en": "The Lady of the Sycamore",
+"nl": "De Vrouwe van de Sycomoor",
+"de": "Die Herrin der Sykomore",
+"fr": "La Dame du sycomore",
+"es": "La Dama del Sicomoro",
+"it": "La Signora del Sicomoro",
+"pt": "A Senhora do Sicômoro",
+"ja": "エジプトイチジクの貴婦人",
+"ko": "돌무화과나무의 여인"
+},
 "akr_001": {
 "en": "The Giant Tōtara of Montgomery Park",
 "nl": "De reuzentōtara van Montgomery Park",
@@ -1230,6 +1241,17 @@
 "pt": "Ambrosius-egen",
 "ja": "アンブロシウスのオーク",
 "ko": "암브로시우스 참나무"
+},
+"amd_001": {
+"en": "The Oak of Sheikh Abdallah",
+"nl": "De eik van sjeik Abdallah",
+"de": "Die Eiche des Scheichs Abdallah",
+"fr": "Le chêne du cheikh Abdallah",
+"es": "El roble del jeque Abdallah",
+"it": "La quercia dello sceicco Abdallah",
+"pt": "O carvalho do xeique Abdallah",
+"ja": "シャイフ・アブダッラーのオーク",
+"ko": "셰이크 압달라의 참나무"
 },
 "ame_001": {
 "en": "The Catalpa on the City Wall",
@@ -6179,6 +6201,17 @@
 "ja": "バー城のニセアカシア",
 "ko": "버 성 아까시나무"
 },
+"bjm_001": {
+"en": "The Olive of Rabban Gamliel",
+"nl": "De olijfboom van Rabban Gamliël",
+"de": "Der Olivenbaum des Rabban Gamliel",
+"fr": "L'olivier de Rabban Gamliel",
+"es": "El olivo de Rabán Gamaliel",
+"it": "L'olivo di Rabban Gamaliele",
+"pt": "A oliveira de Rabban Gamaliel",
+"ja": "ラバン・ガムリエルのオリーブ",
+"ko": "라반 가믈리엘의 올리브나무"
+},
 "bjs_001": {
 "en": "The Nine Dragon Cypress",
 "nl": "De Negendrakenjeneverbes",
@@ -9324,6 +9357,17 @@
 "pt": "O castanheiro-da-índia vermelho do antigo adro de St. Alban",
 "ja": "聖アルバン旧教会墓地のベニバナトチノキ",
 "ko": "장크트알반 옛 교회 묘지 붉은꽃칠엽수"
+},
+"bsm_001": {
+"en": "The Old Jujube of Ben Shemen Forest",
+"nl": "De oude jujube van het Ben Shemen-bos",
+"de": "Der alte Christusdorn im Wald von Ben Shemen",
+"fr": "Le vieux jujubier de la forêt de Ben Shemen",
+"es": "El antiguo azufaifo del bosque de Ben Shemen",
+"it": "Il vecchio giuggiolo della foresta di Ben Shemen",
+"pt": "A velha jujubeira da floresta de Ben Shemen",
+"ja": "ベン・シェメンの森の古いナツメ",
+"ko": "벤 셰멘 숲의 오래된 대추나무"
 },
 "bsn_001": {
 "en": "The Busanjin Crape Myrtles (Yangjeong-dong)",
@@ -15452,6 +15496,17 @@
 "ja": "ダルヴァルのイチョウ、アダム",
 "ko": "다루바르 은행나무 아담"
 },
+"dhn_001": {
+"en": "The Ancient Olives of Deir Hanna",
+"nl": "De eeuwenoude olijfbomen van Deir Hanna",
+"de": "Die uralten Olivenbäume von Deir Hanna",
+"fr": "Les oliviers séculaires de Deir Hanna",
+"es": "Los olivos centenarios de Deir Hanna",
+"it": "Gli olivi secolari di Deir Hanna",
+"pt": "As oliveiras centenárias de Deir Hanna",
+"ja": "デイル・ハンナの古代オリーブ",
+"ko": "데이르 한나의 고대 올리브나무"
+},
 "dho_001": {
 "en": "The Heilige Eik (Holy Oak) of Den Hout",
 "nl": "De Heilige Eik van Den Hout",
@@ -17486,6 +17541,17 @@
 "pt": "O carvalho do Winnie the Pooh",
 "ja": "くまのプーさんのオーク",
 "ko": "곰돌이 푸 참나무"
+},
+"elt_001": {
+"en": "The Doum Palms of Evrona",
+"nl": "De doempalmen van Evrona",
+"de": "Die Dumpalmen von Evrona",
+"fr": "Les palmiers doum d'Evrona",
+"es": "Las palmeras dum de Evrona",
+"it": "Le palme dum di Evrona",
+"pt": "As palmeiras-dum de Evrona",
+"ja": "エヴロナのドームヤシ",
+"ko": "에브로나의 둠야자"
 },
 "ely_001": {
 "en": "The Airport Oak of Earlysville",
@@ -21237,6 +21303,17 @@
 "pt": "O tulipeiro Gennett",
 "ja": "ジェネット・ポプラ",
 "ko": "제넷 포플러"
+},
+"gnr_001": {
+"en": "The Abu Shusha Sycamore",
+"nl": "De sycomoor van Abu Shusha",
+"de": "Die Sykomore von Abu Shusha",
+"fr": "Le sycomore d'Abu Shusha",
+"es": "El sicomoro de Abu Shusha",
+"it": "Il sicomoro di Abu Shusha",
+"pt": "O sicômoro de Abu Shusha",
+"ja": "アブー・シューシャのエジプトイチジク",
+"ko": "아부 슈샤의 돌무화과나무"
 },
 "gnt_001": {
 "en": "The Weeping Silver Lime of Muinkpark",
@@ -26551,6 +26628,17 @@
 "ja": "木峴里の九松",
 "ko": "함양 목현리 구송"
 },
+"hzv_001": {
+"en": "The Ein Hatzeva Jujube",
+"nl": "De jujube van Ein Hatzeva",
+"de": "Der Christusdorn von Ein Hatzeva",
+"fr": "Le jujubier d'Ein Hatzeva",
+"es": "El azufaifo de Ein Hatzeva",
+"it": "Il giuggiolo di Ein Hatzeva",
+"pt": "A jujubeira de Ein Hatzeva",
+"ja": "エイン・ハツェヴァのナツメ",
+"ko": "에인 하체바의 대추나무"
+},
 "hzw_001": {
 "en": "The Hazelwood Strawberry Tree",
 "nl": "De aardbeiboom van Hazelwood",
@@ -27562,6 +27650,17 @@
 "pt": "O carvalho de Kaņepju",
 "ja": "カニェプユのオーク",
 "ko": "카녜퓨 참나무"
+},
+"jrs_001": {
+"en": "The Cypresses of the Monastery of the Cross",
+"nl": "De cipressen van het Kruisklooster",
+"de": "Die Zypressen des Kreuzklosters",
+"fr": "Les cyprès du monastère de la Croix",
+"es": "Los cipreses del monasterio de la Cruz",
+"it": "I cipressi del Monastero della Croce",
+"pt": "Os ciprestes do Mosteiro da Cruz",
+"ja": "十字架修道院のイトスギ",
+"ko": "십자가 수도원의 사이프러스"
 },
 "jyv_001": {
 "en": "The Cygnaeus Oak",
@@ -29157,6 +29256,17 @@
 "pt": "O velho mestre",
 "ja": "老大家",
 "ko": "늙은 거장"
+},
+"krk_001": {
+"en": "The Wishing Oak of Karkur",
+"nl": "De wenseik van Karkur",
+"de": "Die Wunscheiche von Karkur",
+"fr": "Le chêne aux vœux de Karkur",
+"es": "El roble de los deseos de Karkur",
+"it": "La quercia dei desideri di Karkur",
+"pt": "O carvalho dos desejos de Karkur",
+"ja": "カルクールの願いのオーク",
+"ko": "카르쿠르의 소원 참나무"
 },
 "krm_001": {
 "en": "The Walking Tree",
@@ -40717,6 +40827,17 @@
 "ja": "船通山のイチイ",
 "ko": "센쓰산 주목"
 },
+"nty_001": {
+"en": "The Umm Khalid Sycamore",
+"nl": "De sycomoor van Umm Khalid",
+"de": "Die Sykomore von Umm Khalid",
+"fr": "Le sycomore d'Umm Khalid",
+"es": "El sicomoro de Umm Khalid",
+"it": "Il sicomoro di Umm Khalid",
+"pt": "O sicômoro de Umm Khalid",
+"ja": "ウンム・ハーリドのエジプトイチジク",
+"ko": "움 칼리드의 돌무화과나무"
+},
 "nug_001": {
 "en": "The University of Galway Ginkgo",
 "nl": "De ginkgo van de Universiteit van Galway",
@@ -48582,6 +48703,17 @@
 "ja": "おばあさん、ロスリン・グレンのもう一本のヨーロッパグリ",
 "ko": "할머니, 로슬린 글렌의 또 다른 유럽밤나무"
 },
+"rmn_001": {
+"en": "The Big Cypress of Ramot Menashe",
+"nl": "De grote cipres van Ramot Menashe",
+"de": "Die große Zypresse von Ramot Menashe",
+"fr": "Le grand cyprès de Ramot Menashe",
+"es": "El gran ciprés de Ramot Menashe",
+"it": "Il grande cipresso di Ramot Menashe",
+"pt": "O grande cipreste de Ramot Menashe",
+"ja": "ラモット・メナシェの大イトスギ",
+"ko": "라모트 메나셰의 큰 사이프러스"
+},
 "rnd_001": {
 "en": "The Pinsapo of Las Escaleretas",
 "es": "El pinsapo de las Escaleretas",
@@ -50374,6 +50506,17 @@
 "pt": "A árvore de Fremont",
 "ja": "フレモントの木",
 "ko": "프리몬트 나무"
+},
+"sdb_001": {
+"en": "The Acacia of Nahal Etz",
+"nl": "De acacia van Nahal Etz",
+"de": "Die Akazie im Nahal Etz",
+"fr": "L'acacia du Nahal Etz",
+"es": "La acacia de Nahal Etz",
+"it": "L'acacia di Nahal Etz",
+"pt": "A acácia de Nahal Etz",
+"ja": "ナハル・エツのアカシア",
+"ko": "나할 에츠의 아카시아"
 },
 "sdc_001": {
 "en": "The Twin Redwood of Rúa de San Clemente",
@@ -58733,6 +58876,17 @@
 "ja": "ソノラの種から育ったポチョテ",
 "ko": "소노라 씨앗에서 자란 포초테"
 },
+"tva_001": {
+"en": "The Sycamores of Gan Yaakov",
+"nl": "De sycomoren van Gan Yaakov",
+"de": "Die Sykomoren im Gan Yaakov",
+"fr": "Les sycomores du Gan Yaakov",
+"es": "Los sicomoros de Gan Yaakov",
+"it": "I sicomori di Gan Yaakov",
+"pt": "Os sicômoros do Gan Yaakov",
+"ja": "ガン・ヤアコブのエジプトイチジク",
+"ko": "간 야아코브의 돌무화과나무들"
+},
 "txf_004": {
 "en": "Rio Frio Landmark Oak",
 "nl": "De markante eik van Rio Frio",
@@ -58765,6 +58919,28 @@
 "pt": "O gigante n.º 5 de Lalashan",
 "ja": "拉拉山の5号巨木",
 "ko": "라라산 5호 거목"
+},
+"tzb_001": {
+"en": "The Holy Oak of Tzuba",
+"nl": "De heilige eik van Tzuba",
+"de": "Die heilige Eiche von Tzuba",
+"fr": "Le chêne sacré de Tzuba",
+"es": "La encina sagrada de Tzuba",
+"it": "La quercia sacra di Tzuba",
+"pt": "O carvalho sagrado de Tzuba",
+"ja": "ツバの聖なるオーク",
+"ko": "추바의 성스러운 참나무"
+},
+"tzb_002": {
+"en": "The Hollow Olive of Tzuba",
+"nl": "De holle olijfboom van Tzuba",
+"de": "Der hohle Olivenbaum von Tzuba",
+"fr": "L'olivier creux de Tzuba",
+"es": "El olivo hueco de Tzuba",
+"it": "L'olivo cavo di Tzuba",
+"pt": "A oliveira oca de Tzuba",
+"ja": "ツバの空洞のオリーブ",
+"ko": "추바의 속 빈 올리브나무"
 },
 "tzi_001": {
 "en": "The Olive Trees of the Santa Ana Atrium",

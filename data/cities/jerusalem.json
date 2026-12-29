@@ -1,0 +1,62 @@
+{
+  "city": "Jerusalem",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "In a valley below the Israel Museum stands the Monastery of the Cross, built like a small fortress. Christian legend says that the tree from which the cross was made grew on this spot. Two tall cypresses rise from the inner courtyard, and their dark tops show above the walls beside the dome. A pilgrim is said to have brought them from Mount Athos in Greece in the middle of the 19th century. You can visit the courtyard, the church and a small museum for a small fee.",
+  "meta_description": "The cypresses in the courtyard of the Monastery of the Cross in Jerusalem, said to have come from Mount Athos in Greece.",
+  "question_meta": "The cypresses in the courtyard of the Monastery of the Cross in Jerusalem, said to have come from Mount Athos in Greece.",
+  "question_answer": "The remarkable trees here are the two old cypresses of the Monastery of the Cross, in the valley below the Israel Museum. A pilgrim is said to have brought them from Mount Athos.",
+  "question_context": "The legend behind the monastery is about a tree. Lot, it says, planted three staffs that Abraham had been given, and they grew together into one tree of cypress, pine and cedar. Paintings in the monastery tell the story, and a room beside the church has a mark in the floor where it is said to have grown. Some take the cypresses in the courtyard for a remnant of it. They have become the sign of the monastery and appear in the pictures that show it. The monastery was founded long before the Crusades and belonged to Georgian monks for centuries. The poet Shota Rustaveli is said to have spent his last years here, and the street outside has his name. Later it passed to the Greek Orthodox Church, which still owns it. You go in through a very low door in a thick wall, and then stand in a paved courtyard with stairs, pots of flowers and the bare trunk of an old cypress. The crowns are far above you, so step back on to the road outside to see them whole. Dress for a church, with shoulders and knees covered.",
+  "faq": [
+    {
+      "q": "Where is the Monastery of the Cross?",
+      "a": "In the valley between Rehavia and the Israel Museum in Jerusalem."
+    },
+    {
+      "q": "Can you visit?",
+      "a": "Yes, during the day for a small fee. It is closed on Sundays, and the hours change, so check them first."
+    },
+    {
+      "q": "How old are the cypresses?",
+      "a": "They are said to have been brought around 1860, which makes them about 165 years old."
+    }
+  ],
+  "hero_tree_id": "jrs_001",
+  "oldest_tree_id": "jrs_001",
+  "trees": [
+    {
+      "id": "jrs_001",
+      "name": "The Cypresses of the Monastery of the Cross",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "age_estimate": "about 165 years, from the year they are said to have been brought",
+      "age_min": 150,
+      "age_max": 170,
+      "age_basis": "derived",
+      "location": {
+        "address": "Monastery of the Cross, Rehavia Valley, Jerusalem",
+        "latitude": 31.7720641,
+        "longitude": 35.2082447,
+        "neighbourhood": "Rehavia Valley"
+      },
+      "story": "Christian legend says the wood of the cross came from a tree that grew on this spot, three staffs planted by Lot that joined into one tree of cypress, pine and cedar. Some take the old cypresses in the monastery courtyard for what is left of it. The other account is that a pilgrim brought the two trees from Mount Athos in Greece in the middle of the 19th century. They rise above the walls beside the dome.",
+      "how_to_recognise": "You can recognise them by two tall dark cypresses that rise above the walls near the dome. They stand in the inner courtyard, where the bare trunks go up past the stairs and balconies.",
+      "verified_sources": [
+        "https://www.jpost.com/local-israel/in-jerusalem/mammoth-oaks-centuries-old-carobs-and-biblical-legends-167129",
+        "https://he.wikipedia.org/wiki/מנזר_המצלבה",
+        "https://commons.wikimedia.org/wiki/File:2019_Monastery_of_the_Cross_Jerusalem_(9b).jpg"
+      ],
+      "access": "The courtyard is open to visitors during the day for a small fee, and closed on Sundays. The hours change, so check them before you go. The tops can be seen from the road outside.",
+      "best_time": "year-round",
+      "location_precision": "approximate",
+      "pin_source": "OpenStreetMap, the monastery; the trees stand in its courtyard",
+      "verify_notes": "Jerusalem Post, January 2010: twin cypresses brought by a pilgrim from Mount Athos some 150 years earlier. Trunk and crowns seen on photographs of 25 October 2019. West Jerusalem. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

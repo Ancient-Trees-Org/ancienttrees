@@ -1,0 +1,68 @@
+{
+  "city": "Ashkelon",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Ashkelon lies on the Mediterranean coast in the south of Israel, and old sycamore figs still stand between its streets and blocks of flats. The largest of them went unnoticed until December 2022. It grows in a grove at Margalit Street, near the mosaic floor of a Byzantine church, and its trunk is about 11 metres round. Four limbs come out of it, each as thick as a full-grown tree. Those who have studied it put it at 700 to 1,200 years or more.",
+  "meta_description": "The Lady of the Sycamore in Ashkelon, Israel, a sycamore fig with a trunk of 11 metres round that no survey knew until 2022.",
+  "question_meta": "The Lady of the Sycamore in Ashkelon, Israel, a sycamore fig with a trunk of 11 metres round that no survey knew until 2022.",
+  "question_answer": "The remarkable tree of Ashkelon is the Lady of the Sycamore, a sycamore fig with a trunk of about 11 metres round. It stands in a grove at Margalit and Tzvi Segal streets.",
+  "question_context": "Sycamore figs were planted in this land for their fruit and for roof beams, and the coast has the most of them. In Israel no insect pollinates the flowers, so the figs hold no seed and every old tree was once planted by hand. That makes a very old sycamore a trace of the people who lived there. Ashkelon has them in parks, on roundabouts and beside roads, so you can see several in one walk. The largest stands in the Margalit grove by the Yekutiel Adam promenade. The people who found it speak of the Lady of the Sycamore. The article that made it known appeared in the forestry journal of the Jewish National Fund in December 2025, which also noted that the plot had been marked for housing. The city has since put a promenade beside it and announced benches, lights and a sign. Look at the limbs one by one when you are there, because each would already make a thick tree by itself. The bark is pale and smooth to the eye, and the figs grow in bunches straight from the wood. Ashkelon lies close to Gaza, so read the travel advice first.",
+  "faq": [
+    {
+      "q": "Where is the Lady of the Sycamore?",
+      "a": "In the sycamore grove at Margalit and Tzvi Segal streets in Ashkelon, by the Yekutiel Adam promenade."
+    },
+    {
+      "q": "How big is it?",
+      "a": "The trunk is about 11 metres round and divides into four limbs of 3 metres round each. The crown covers some 500 square metres."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It is estimated at 700 to 1,200 years or more."
+    }
+  ],
+  "hero_tree_id": "akq_001",
+  "oldest_tree_id": "akq_001",
+  "trees": [
+    {
+      "id": "akq_001",
+      "name": "The Lady of the Sycamore",
+      "species": "Sycamore Fig (Ficus sycomorus)",
+      "age_estimate": "700 to 1,200 years or more, by estimate",
+      "age_min": 700,
+      "age_max": 1200,
+      "age_basis": "source",
+      "girth_cm": 1100,
+      "location": {
+        "address": "Sycamore grove at Margalit and Tzvi Segal streets, by the Yekutiel Adam promenade, Ashkelon",
+        "latitude": 31.68957,
+        "longitude": 34.5677,
+        "neighbourhood": "Margalit"
+      },
+      "story": "No survey of Israel's old trees had this sycamore in it until December 2022, when a resident pointed it out. The trunk is about 11 metres round. It parts into four limbs, each 3 metres round by itself, and the crown covers some 500 square metres. Israel Galon, who has spent years recording the country's old trees, put it at 700 to 1,200 years or more. It stands among houses, close to the mosaic floor of a Byzantine church.",
+      "how_to_recognise": "You can recognise it by the huge low trunk that parts into four limbs, each as thick as a large tree. It stands in a grove of sycamores between houses, behind a low stone edge.",
+      "verified_sources": [
+        "https://www.kkl.org.il/files/forest_and_environment/yaar29/yaar29_article10.pdf",
+        "https://he.wikipedia.org/wiki/עצי_שקמה_באשקלון",
+        "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Ashkelon,_19_January_2026_41.jpg"
+      ],
+      "access": "Free, in a public grove among houses. The city has announced seats and a sign. Ashkelon lies near Gaza, so read the latest travel advice before you go.",
+      "best_time": "year-round",
+      "location_precision": "confirmed",
+      "pin_source": "GPS position in the photograph of 19 January 2026 on Wikimedia Commons, matching Hebrew Wikipedia's coordinate",
+      "verify_notes": "KKL journal Yaar 29 (December 2025), pages 66 to 68: girth, limbs, crown, Galon's 2022 estimate. The plot is zoned for housing in that article. Alive in leaf 19 January 2026. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ficus_sycomorus_in_Ashkelon%2C_19_January_2026_41.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "מקף־עברי, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Ashkelon,_19_January_2026_41.jpg",
+        "status": "approved",
+        "width": 6240,
+        "height": 4160,
+        "taken_month": 1,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

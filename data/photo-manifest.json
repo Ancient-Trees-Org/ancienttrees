@@ -4537,6 +4537,14 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dhn_001-the-ancient-olives-of-deir-hanna.jpg": {
+   "base": "dhn_001-the-ancient-olives-of-deir-hanna",
+   "widths": [
+    500,
+    1000,
+    1280
+   ]
+  },
   "https://ancienttrees.app/photos/dlh_001-peepal-on-the-plinth.jpg": {
    "base": "dlh_001-peepal-on-the-plinth",
    "widths": [

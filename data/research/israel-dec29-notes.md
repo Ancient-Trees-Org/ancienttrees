@@ -1,0 +1,10 @@
+# Israel, 2026-12-29: notes of the run
+
+- **Published 16 trees in 15 places**, app first. Trees: israel-dec29-written.json. Places: israel-dec29-places.json. Left out, with reasons: data/leads/_famous-israel.json.
+- **Borders.** The run covered Israel within the 1949 line. Leaving out the West Bank, East Jerusalem and the Golan was the choice of the session that started the run, not a word of Hidde's. The build script refuses anything north of 33.0 or east of 35.57.
+- **Safety.** UK Foreign Office page (updated 2026-12-01, read 2026-12-29): against all travel to Gaza and 500 m around it, north of Route 89, and parts of the West Bank and Golan. Every published pin lies outside those areas. The access lines of Ashkelon and Amiad tell people to read the advice first.
+- **Registers.** The Ministry of Agriculture's heritage trees survey (2020) and KKL-JNF's list of about 200 old trees exist, but no open licence was found for either, so they were used as sources per tree and nothing was copied over. data.gov.il has only Beersheba's street trees.
+- **Good sources for a next run**: KKL's forestry journal Yaar (sections Magnificent Trees and Trees Worth Knowing, with grid positions), the Israel Oak Registry (Israeli Oak Association, tree cards with GPS, not open), Hebrew Wikipedia's article on ancient trees in the Land of Israel, and the photographs of the Israel Hiking Map on Wikimedia Commons (geotagged, CC BY-SA 4.0 or public domain).
+- **Refused our requests, not read**: tiuli.com, the parks authority, shimur.org, goarava.co.il, Makor Rishon, Israel Hayom, Maariv, Mako, Hamichlol, the city of Tel Aviv's documents.
+- **Weakest source**: the Big Cypress of Ramot Menashe has no written source, only three photographers at one point and the map. Its text claims nothing else.
+- **Photographs**: 11 of 16 trees have one. The Deir Hanna picture is cropped to lose a date stamp. Missing: the holy oak of Tzuba, the Ein Hatzeva jujube (Commons has only CC BY 3.0), the Wishing Oak of Karkur (people fill the frame), the cypresses of the Monastery of the Cross, the Oak of Sheikh Abdallah.

@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: the first 16 trees in Israel, app first
+
+- **What changed in the product:** Israel is on the map in both apps, with 16 trees in 15 places, titles in eight languages and no web pages. Ashkelon, Netanya, Tel Aviv, Jerusalem, Tzuba (2), Beit Shemesh, Ben Shemen, Hatzeva, Sde Boker, Eilat, Ginosar, Karkur, Ramot Menashe, Amiad and Deir Hanna. Eleven have a photograph.
+- **The three best:** the Lady of the Sycamore in Ashkelon (11 metres round, in no survey until December 2022), the Umm Khalid sycamore in Netanya (over 12 metres, drawn in 1881), the olives of Deir Hanna (one of them 10.5 metres round).
+- **Left out on purpose:** the West Bank, East Jerusalem (so also the olives of Gethsemane) and the Golan. That was the choice of the session that started this run, not Hidde's. Nothing north of Route 89, where the British government advises against travel.
+- **Caught by looking:** the giant oak of Kiryat Tiv'on is a bare trunk on photographs of November 2025. The oak at Rabbi Halafta's grave is held, because a photograph of July 2025 does not show it.
+- **Weakest of the 16:** the Big Cypress of Ramot Menashe has no written source, only three photographers and the map. The oak of Sheikh Abdallah rests on one source, the forestry journal.
+- 30 leads with reasons in data/leads/_famous-israel.json, sources in data/research/israel-dec29-notes.md. Israel still stands open in findable.py.
+
 ## 2026-12-29 session: 25 old trees in Poland are live in the app
 
 - **New in the app**: seven more in Wroclaw (it had five), a second one in Łódź, and 17 famous single trees in 17 new places. Among them Bartek near Zagnańsk, the Giant of Chojna (Poland's thickest plane), the Crooked Forest near Gryfino, the pine on Sokolica, the European Tree of the Year 2025 in Dalków and Poland's own winner of 2026 in Przeworsk. They are app first, so none has a web page.
