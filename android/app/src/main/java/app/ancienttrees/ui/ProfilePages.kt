@@ -19,6 +19,8 @@ import androidx.compose.runtime.setValue
 class ProfileRoutes(args: List<String>, private val nav: Nav) {
     var editProfile by mutableStateOf("-profile-edit" in args)
     var earlyAdopterSheet by mutableStateOf("-earlyadoptersheet" in args)
+    /** -avatar-crop: the editor opens on Move and Scale, over one of our own photographs (AvatarCropWalk). */
+    val avatarCrop = "-avatar-crop" in args
     /** -signoutask: Settings opens with its sign-out question up. */
     val askSignOut = "-signoutask" in args
 
@@ -98,7 +100,7 @@ fun ProfileSheets(
     settings: SettingsHost,
     onEarlyAdopterSeen: () -> Unit,
 ) {
-    if (routes.editProfile) ProfileEditorSheet(settings.account, settings.profiles) { routes.editProfile = false }
+    if (routes.editProfile) ProfileEditorSheet(settings.account, settings.profiles, cropDemo = routes.avatarCrop) { routes.editProfile = false }
     // Every way out counts as seen: Done, the cross, a swipe.
     if (routes.earlyAdopterSheet) EarlyAdopterSheet { routes.earlyAdopterSheet = false; onEarlyAdopterSeen() }
 }

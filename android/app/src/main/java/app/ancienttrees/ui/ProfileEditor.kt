@@ -76,7 +76,7 @@ import kotlinx.coroutines.withContext
 import java.util.Locale
 
 @Composable
-fun ProfileEditorSheet(account: Account, profiles: Profiles, onDismiss: () -> Unit) {
+fun ProfileEditorSheet(account: Account, profiles: Profiles, cropDemo: Boolean = false, onDismiss: () -> Unit) {
     val brand = Brand.colors
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -86,7 +86,9 @@ fun ProfileEditorSheet(account: Account, profiles: Profiles, onDismiss: () -> Un
     }
     var preview by remember { mutableStateOf<Bitmap?>(null) }
     /** A picked photo waiting in Move and Scale (AvatarCropper.kt). */
-    var cropping by remember { mutableStateOf<Bitmap?>(null) }
+    var cropping by remember {
+        mutableStateOf(if (cropDemo) BitmapFactory.decodeResource(context.resources, app.ancienttrees.R.drawable.hero_1) else null)
+    }
     var jpeg by remember { mutableStateOf<ByteArray?>(null) }
     var saving by remember { mutableStateOf(false) }
     var failed by remember { mutableStateOf<String?>(null) }

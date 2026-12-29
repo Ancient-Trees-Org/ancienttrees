@@ -137,6 +137,12 @@ struct ProfileEditor: View {
                 // the first Save. "Don't show" stays as chosen.
                 country = profiles.myCountry
                     ?? (profiles.myFlagHidden ? nil : Profiles.countryGuess())
+                // -avatar-crop: Move and Scale on one of our own photographs, since a
+                // test cannot pick one from the phone's library (AvatarCropWalk).
+                if ProcessInfo.processInfo.arguments.contains("-avatar-crop"),
+                   let url = Bundle.main.url(forResource: "hero-1", withExtension: "jpg") {
+                    cropping = UIImage(contentsOfFile: url.path)
+                }
             }
             .onChange(of: picked) { _, item in
                 guard let item else { return }

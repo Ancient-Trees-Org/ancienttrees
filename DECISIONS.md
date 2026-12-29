@@ -1,5 +1,11 @@
 # Decisions
 
+## 2026-12-29: the tests grow with the app
+
+Hidde, before a night's check of the iPhone: "het product verandert de hele tijd door. En ik vraag me af of die testketen automatisch wordt bijgewerkt", then "op een manier dat als de app zich uitbreidt, dat de tests vanzelf meegaan", and on the proposal: "Ja, bouw het". The check named its walks by hand: five were missing that day, the day after two others were added, and four iPhone pages were in no button test. Now the check finds its own walks, and a push that adds a page, a control or a test class outside it is refused unless data/release-coverage.json gives the reason. What was untested when this began stands there as `open` and may only shrink. Not solved by it: a control that keeps its name and does something new. The night reads those changes itself, which stays a judgement.
+
+Two quotes moved here from rules/qa.md to make room: the weekly compliance check (2026-11-10, "hoe zorgen we dat er om de zoveel tijd een compliancy check is") and the fixed set of test phones (2026-11-26, a full disk, "hoe zorgen we dat dit niet steeds gebeurt").
+
 ## 2026-12-29: Norway and South Korea once more, from their national registers
 
 Hidde: "ja start noorwegen en zuid-korea", on the proposal to pick the best trees out of the two registers that are national and open. Norway stood at 47 trees and South Korea at 67. About 300k tokens each, app first, and both close again after their run.

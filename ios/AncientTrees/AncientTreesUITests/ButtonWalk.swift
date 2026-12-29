@@ -64,7 +64,18 @@ final class ButtonWalk: XCTestCase {
         ("visitors",      ["-tab=1", "-open=visitors:all"]),
         // The numbers behind a profile's row (2026-12-22).
         ("stats",         ["-tab=2", "-people-demo", "-open=stats:00000000-0000-0000-0000-0000000000a1"]),
+        // Four pages no button test opened until 2026-12-29 (Hidde: the tests grow with
+        // the app). release_coverage.py refuses a new page that is not here.
+        ("person",        ["-tab=1", "-people-demo", "-open=person:00000000-0000-0000-0000-0000000000a1"]),
+        ("country",       ["-tab=0", "-open=country:Netherlands"]),
+        ("activity",      ["-tab=1", "-activity-demo", "-open=activity:me"]),
+        ("people",        ["-tab=1", "-people-demo", "-open=people:all"]),
+        ("mine",          ["-tab=2", "-mine-demo", "-open=mine:00000000-0000-0000-0000-0000000000a1"]),
+        ("mine-edit",     ["-tab=2", "-mine-demo", "-edittree", "-open=mine:00000000-0000-0000-0000-0000000000a1"]),
     ]
+
+    /// Pages that are only yours: signed out there is nothing on them to tap.
+    private static let signedInOnly: Set<String> = ["activity", "people", "mine", "mine-edit"]
 
     /// Words in a button's identifier or label that mean it must not be
     /// tapped by a machine, even with the fake session.
@@ -339,7 +350,7 @@ final class ButtonWalk: XCTestCase {
     }
 
     func testEveryButtonAnswersSignedOut() {
-        for (name, args) in Self.chosen { walk(name + " (signed out)", name, args) }
+        for (name, args) in Self.chosen where !Self.signedInOnly.contains(name) { walk(name + " (signed out)", name, args) }
     }
 
     func testEveryButtonAnswersSignedIn() {
