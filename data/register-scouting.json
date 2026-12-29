@@ -1360,8 +1360,8 @@
   {
    "place": "Murcia",
    "country": "Spain",
-   "status": "found",
-   "note": "CHECKED TWICE 2026-12-29. Free: the catalogue is printed in the law (Ley 14/2016 annex I, BOE-A-2016-11095) with species, point, girth and height, updated in BORM 141 of 2020-06-20; laws and official acts carry no copyright (LPI art. 13). Not the ArcGIS layer. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "status": "imported",
+   "note": "CHECKED TWICE 2026-12-29. Free: the catalogue is printed in the law (Ley 14/2016 annex I, BOE-A-2016-11095) with species, point, girth and height, updated in BORM 141 of 2020-06-20; laws and official acts carry no copyright (LPI art. 13). Not the ArcGIS layer. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\". RUN 2026-12-29: 50 of its trees and the fig of Plaza Santo Domingo published app first in 14 places; murcia-ley-14-2016.json holds all 324 rows. About 105 rows looked at on the 2025 aerials, at least a dozen of them dead or gone. The 2020 update sits behind a bot check and was not read. Leads: data/leads/_murcia-register.json."
   },
   {
    "place": "Haut-Rhin",
@@ -1384,8 +1384,8 @@
   {
    "place": "Recife",
    "country": "Brazil",
-   "status": "found",
-   "note": "CHECKED TWICE 2026-12-29. Free: ODbL, read on the portal page archived 2026-02-10. 54 trees with points. The portal itself times out, files not opened. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "status": "imported",
+   "note": "Free: ODbL, read on the portal page archived 2026-02-10. DONE 2026-12-29: the archived file has 49 trees, not 54. Nine of them published in Recife, with five more trees in and around the city from other sources. The rest is in data/leads/recife.json with reasons. The city's current list has 71 trees (updated 2026-03-02); the portal times out, so try that file again."
   },
   {
    "place": "Quito",

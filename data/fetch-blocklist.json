@@ -669,6 +669,18 @@
    "what": "South Korea's nationwide protected-tree list: 403 to a script and to a browser (2026-12-29).",
    "workaround": "The city and district lists on data.go.kr and data.seoul.go.kr, named in data/register-scouting.json.",
    "date": "2026-12-29"
+  },
+  "dados.recife.pe.gov.br": {
+   "behaviour": "The city's open data portal times out on every page and file (curl -m 20, exit 28), four tries.",
+   "seen": "2026-12-29",
+   "cost": "2 minutes",
+   "workaround": "web.archive.org holds the dataset pages and the CSV and GeoJSON files of 2024 and 2025."
+  },
+  "repositorio.ufpe.br": {
+   "behaviour": "Times out on item pages and PDFs.",
+   "seen": "2026-12-29",
+   "cost": "1 minute",
+   "workaround": "web.archive.org holds the PDFs; download in the background with a long timeout, they are 10 MB and more."
   }
  }
 }

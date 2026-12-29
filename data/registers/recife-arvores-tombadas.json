@@ -1,0 +1,469 @@
+{
+ "source": "Prefeitura do Recife: Árvores Tombadas",
+ "endpoint": "https://web.archive.org/web/20240715110039/http://dados.recife.pe.gov.br/dataset/54b30ac0-197b-4ad9-824c-854a220ad46c/resource/0c1935f4-1a7f-4c76-b3ba-b344951d6820/download/arvores-tombadas.csv",
+ "metadata_url": "https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas",
+ "licence": "ODbL 1.0",
+ "licence_proof": "The dataset page, archived on 2026-02-10, states: Licença Aberta para Bases de Dados (ODbL) do Open Data Commons.",
+ "country": "Brazil",
+ "attribution": "Prefeitura do Recife",
+ "fetched": "2026-12-29",
+ "publish_dots": false,
+ "scope": "The 49 trees in the city's file as archived on 2024-07-15. The city's current list has 71 trees (Diario de Pernambuco, October 2026) and could not be downloaded.",
+ "caveat": "The file still carries trees that are gone (nos. 4, 5, 8, 11, 12 and at least two in Rua Astronauta Neil Armstrong), and some points are wrong. Share-alike: this file stays under the ODbL.",
+ "entries": [
+  {
+   "register_id": "1",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Rua Marques de Tamandaré, 160 - Casa Forte - na frente do poste 9/389",
+   "decree": "14.288/88",
+   "latitude": -8.032664,
+   "longitude": -34.924881,
+   "mapped_as": "rec_004"
+  },
+  {
+   "register_id": "3",
+   "name": "Palmeira Imperial",
+   "species": "Roystonea oleracea Cook",
+   "address": "Av. Dom Manoel Medeiros - Dois Irmãos - Praça - na frente do poste 73/95",
+   "decree": "14.288/88",
+   "latitude": -8.015821,
+   "longitude": -34.94412
+  },
+  {
+   "register_id": "4",
+   "name": "Jaqueira",
+   "species": "Artocarpus heterophylla Lam.",
+   "address": "Rua Major Nereu Guerra / Rua Dr. Carlos Mavignier - Casa Amarela - ao lado do n°166",
+   "decree": "14.288/88",
+   "latitude": -8.025705,
+   "longitude": -34.91469,
+   "remark": "Erradicação e substituição pela resolução 04/09 de 11 de maio de 2009."
+  },
+  {
+   "register_id": "5",
+   "name": "Carolina",
+   "species": "Pachira aquatica Aubl.",
+   "address": "Rua José Alexandre Caçador - Rosarinho - em frente ao ferro velho",
+   "decree": "14.288/88",
+   "latitude": -8.031077,
+   "longitude": -34.89486,
+   "remark": "Erradicação e substituição pela resolução 04/03 de 5 de maio de 2003"
+  },
+  {
+   "register_id": "6",
+   "name": "Carolina",
+   "species": "Pachira aquatica Aubl",
+   "address": "Av. Santos Dumont - Rosarinho - na frente dos postes 69/289 e 71/289 n° 1376",
+   "decree": "14.288/88",
+   "latitude": -8.030145,
+   "longitude": -34.895046
+  },
+  {
+   "register_id": "7",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Coronel Urbano, 517 - Fundão de Dentro",
+   "decree": "14.288/88",
+   "latitude": -8.016696,
+   "longitude": -34.886168,
+   "mapped_as": "rec_003"
+  },
+  {
+   "register_id": "8",
+   "name": "Gameleira",
+   "species": "Ficus sp.",
+   "address": "Sitio Pai Adão, 1644 - Estrada Velha de Água Fria - Água Fria",
+   "decree": "14.288/88",
+   "latitude": null,
+   "longitude": null,
+   "remark": "The list repeats the point of no. 7 here, so it is left out."
+  },
+  {
+   "register_id": "9",
+   "name": "Barriguda",
+   "species": "Ceiba pentandra (L.) Gaertn",
+   "address": "Rua Julio Lima - Água Fria - ao lado do imóvel 32",
+   "decree": "14.288/88",
+   "latitude": -8.020376,
+   "longitude": -34.901903
+  },
+  {
+   "register_id": "10",
+   "name": "Barriguda",
+   "species": "Ceiba pentandra (L.) Gaertn",
+   "address": "Rua Julio Lima - Água Fria - ao lado do imóvel 256",
+   "decree": "14.288/88",
+   "latitude": -8.019418,
+   "longitude": -34.901908
+  },
+  {
+   "register_id": "11",
+   "name": "Cajueiro",
+   "species": "Anacardium occidentale L.",
+   "address": "Rua Padre Roma, 375 - Ed. Via Mariana - Parnamirim",
+   "decree": "14.288/88",
+   "latitude": -8.033488,
+   "longitude": -34.907107,
+   "remark": "Erradicação e substituição pela resolução 04/03 de 5 de maio de 2003. Recém plantada - inform. GIM - 2010."
+  },
+  {
+   "register_id": "12",
+   "name": "Barriguda",
+   "species": "Ceiba pentandra (L.) Gaertn",
+   "address": "Rua Sebastião Alves, 220 - Ed. Príncipe de Orange - Parnamirim - na frente do poste 12/295",
+   "decree": "14.288/88",
+   "latitude": -8.032485,
+   "longitude": -34.906993
+  },
+  {
+   "register_id": "13",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Rua Madre Loyola - Jaqueira - à margem do rio Capibaribe",
+   "decree": "14.288/88",
+   "latitude": -8.04123,
+   "longitude": -34.904395,
+   "mapped_as": "rec_001"
+  },
+  {
+   "register_id": "14",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Estrada Velha do Bongi, 425 - AT Bongi",
+   "decree": "14.288/88",
+   "latitude": -8.067814,
+   "longitude": -34.913227
+  },
+  {
+   "register_id": "15",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Estrada Velha do Bongi, 425 - AT Bongi",
+   "decree": "14.288/88",
+   "latitude": -8.067869,
+   "longitude": -34.913146
+  },
+  {
+   "register_id": "16",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Estrada Velha do Bongi, 425 - AT Bongi",
+   "decree": "14.288/88",
+   "latitude": -8.067905,
+   "longitude": -34.913237
+  },
+  {
+   "register_id": "19",
+   "name": "Gameleira",
+   "species": "Ficus sp.",
+   "address": "Rua Conselheiro Portela / Barão de Itamaracá - Espinheiro - ao lado da Matriz do Espinheiro",
+   "decree": "14.288/88",
+   "latitude": -8.042669,
+   "longitude": -34.89446,
+   "mapped_as": "rec_010"
+  },
+  {
+   "register_id": "20",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Rua das Princesas, Praça Republica - Santo Antônio - em frente ao Palácio do Governo",
+   "decree": "14.288/88",
+   "latitude": -8.060504,
+   "longitude": -34.877308,
+   "mapped_as": "rec_002"
+  },
+  {
+   "register_id": "21",
+   "name": "Barriguda",
+   "species": "Ceiba pentandra (L.) Gaertn",
+   "address": "Rua Desembargador João Paes - Boa Viagem",
+   "decree": "Lei 4771 de 15 de setembro de 1965",
+   "latitude": -8.125923,
+   "longitude": -34.904629
+  },
+  {
+   "register_id": "22",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.028911,
+   "longitude": -34.909571
+  },
+  {
+   "register_id": "23",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029019,
+   "longitude": -34.909608
+  },
+  {
+   "register_id": "24",
+   "name": "Sapotizeiro",
+   "species": "Achas sapota L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029019,
+   "longitude": -34.909626
+  },
+  {
+   "register_id": "25",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029019,
+   "longitude": -34.909617
+  },
+  {
+   "register_id": "26",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029182,
+   "longitude": -34.909699
+  },
+  {
+   "register_id": "27",
+   "name": "Jaqueira",
+   "species": "Artocarpus heterophylla Lam.",
+   "address": "Rua Astronauta Neil Armstrong - Casa Amarela",
+   "decree": "11.379/79",
+   "latitude": -8.029281,
+   "longitude": -34.909636
+  },
+  {
+   "register_id": "28",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029281,
+   "longitude": -34.909754
+  },
+  {
+   "register_id": "29",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029498,
+   "longitude": -34.909828
+  },
+  {
+   "register_id": "30",
+   "name": "Jaqueira",
+   "species": "Artocarpus heterophylla Lam.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029615,
+   "longitude": -34.909864
+  },
+  {
+   "register_id": "31",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong - Casa Amarela",
+   "decree": "11.379/79",
+   "latitude": -8.030003,
+   "longitude": -34.910039,
+   "mapped_as": "rec_009"
+  },
+  {
+   "register_id": "32",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Astronauta Neil Armstrong, 42 - Tamarineira",
+   "decree": "11.379/79",
+   "latitude": -8.029813,
+   "longitude": -34.909974
+  },
+  {
+   "register_id": "34",
+   "name": "Barriguda",
+   "species": "Ceiba pentandra (L.) Gaertn",
+   "address": "Av. 17 de agosto, 2388 - Casa Forte",
+   "decree": "18021/98",
+   "latitude": -8.028549,
+   "longitude": -34.925252
+  },
+  {
+   "register_id": "35",
+   "name": "Barriguda",
+   "species": "Ceiba pentandra (L.) Gaertn",
+   "address": "Av. Acadêmico Helio Ramos, s/n - Cidade Universitária - Jardim Interno do Centro de Tec. e Geo. da UFPE",
+   "decree": "18.189/99",
+   "latitude": -8.052992,
+   "longitude": -34.954493
+  },
+  {
+   "register_id": "36",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Centro de Ciências Aplicadas da UFPE - Cidade Universitária",
+   "decree": "18.862/01",
+   "latitude": -8.048706,
+   "longitude": -34.950907,
+   "mapped_as": "rec_007"
+  },
+  {
+   "register_id": "37",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Girador atrás do Mercado da Encruzilhada - Encruzilhada",
+   "decree": "18.862/01",
+   "latitude": -8.036232,
+   "longitude": -34.89238,
+   "mapped_as": "rec_005"
+  },
+  {
+   "register_id": "38",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Parque da Jaqueira - Jaqueira",
+   "decree": "18.862/01",
+   "latitude": -8.036981,
+   "longitude": -34.904411
+  },
+  {
+   "register_id": "39",
+   "name": "Sapotizeiro",
+   "species": "Achas sapota L.",
+   "address": "Rua Abdias de Carvalho, s/n - Ilha do Retiro - SPORT Club do Recife",
+   "decree": "19.028/01",
+   "latitude": -8.061905,
+   "longitude": -34.90284
+  },
+  {
+   "register_id": "40",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Joaquim Xavier de Andrade, 151 - Poço da Panela",
+   "decree": "19.237/02",
+   "latitude": -8.039522,
+   "longitude": -34.921902
+  },
+  {
+   "register_id": "41",
+   "name": "Mangueira",
+   "species": "Mangifera indica L.",
+   "address": "Rua Joaquim Xavier de Andrade, 117 - Poço da Panela",
+   "decree": "19.237/02",
+   "latitude": -8.039513,
+   "longitude": -34.921766
+  },
+  {
+   "register_id": "42",
+   "name": "Cajazeira",
+   "species": "Spondias mombin L.",
+   "address": "Rua Joaquim Xavier de Andrade, 136 - Poço da Panela",
+   "decree": "19.237/02",
+   "latitude": -8.039558,
+   "longitude": -34.921829
+  },
+  {
+   "register_id": "43",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Rua Princesa Isabel - Praça Adolfo Cirne - Boa Vista",
+   "decree": "20.041/03",
+   "latitude": -8.057983,
+   "longitude": -34.882757,
+   "mapped_as": "rec_006"
+  },
+  {
+   "register_id": "44",
+   "name": "Jaqueira",
+   "species": "Artocarpus heterophylla Lam.",
+   "address": "Parque da Jaqueira - Jaqueira",
+   "decree": "20.438/04",
+   "latitude": -8.037474,
+   "longitude": -34.905348
+  },
+  {
+   "register_id": "45",
+   "name": "Pau-de-jangada",
+   "species": "Apeiba tibourbou Aubl.",
+   "address": "Parque de Santana - Santana",
+   "decree": "20.438/04",
+   "latitude": -8.041615,
+   "longitude": -34.918946
+  },
+  {
+   "register_id": "46",
+   "name": "Gameleira",
+   "species": "Fícus sp.",
+   "address": "Rua Mamede Coelho, 231 - Dois Unidos - Terreiro Ilê Oba Okoloyiá",
+   "decree": "24.342/09",
+   "latitude": -8.003674,
+   "longitude": -34.902669
+  },
+  {
+   "register_id": "47",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Praça Dr. Arnaldo Assunção, próxima ao terminal - Engenho do Meio",
+   "decree": "24.612/09",
+   "latitude": -8.056926,
+   "longitude": -34.942783
+  },
+  {
+   "register_id": "48",
+   "name": "Pau-Brasil",
+   "species": "Caesalpinia echinata - Lam",
+   "address": "Av. Agamenon Magalhães, 2978 - Espinheiro - CREA-PE",
+   "decree": "24.757/09",
+   "latitude": -8.047965,
+   "longitude": -34.892897
+  },
+  {
+   "register_id": "49",
+   "name": "Baobá",
+   "species": "Adansonia digitata L.",
+   "address": "Av. Paulo Afonso, s/n - Barro - Escola Olindina Alves Semente",
+   "decree": "24.758/09",
+   "latitude": -8.088424,
+   "longitude": -34.942489
+  },
+  {
+   "register_id": "50",
+   "name": "Guapuruvu",
+   "species": "Shizolobium parahyba (Vell.) S.F.Blake",
+   "address": "Av. Dom Manoel de Medeiros, s/n - Dois Irmãos - Fundos do prédio de Tecnologia Rural da UFRPE",
+   "decree": "25.691/2011",
+   "latitude": -8.013458,
+   "longitude": -34.918015
+  },
+  {
+   "register_id": "51",
+   "name": "Pau Mulato",
+   "species": "Calicophyllum parahyba (Benth.) Hool. F. Ex K. Shum",
+   "address": "Av. Dom Manoel de Medeiros, s/n - Dois Irmãos - Fundos do prédio de Tecnologia Rural da UFRPE",
+   "decree": "25.691/2011",
+   "latitude": -8.016546,
+   "longitude": -34.945784
+  },
+  {
+   "register_id": "52",
+   "name": "Macaibeira",
+   "species": "Acroconomia intumescens Drude",
+   "address": "Confluência das ruas Henrique Machado com Ambrosina Carneiro, em frente a casa dos Humildes, s/n - Santana, Casa Forte",
+   "decree": "25.689/2011",
+   "latitude": -8.016926,
+   "longitude": -34.945722
+  },
+  {
+   "register_id": "53",
+   "name": "Cajueiro",
+   "species": "Anacardium occidentale L.",
+   "address": "Av. Dom Manoel de Medeiros, s/n - Dois Irmãos - Pátio interno do estacionamento do prédio de Veterinária da UFRPE",
+   "decree": "25.690/2011",
+   "latitude": -8.014254,
+   "longitude": -34.948566
+  }
+ ]
+}

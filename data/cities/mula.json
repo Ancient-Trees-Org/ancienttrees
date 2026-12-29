@@ -1,0 +1,135 @@
+{
+  "city": "Mula",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Mula lies in the middle of the region, under a castle on a bare rock, with orange groves along the river and dry almond land to the north. The dry side has the greater trees. On the Cajitán plain stands the Pine of the Eagles, the thickest Aleppo pine on the region's list of monumental trees. Closer to town are a giant eucalyptus at Las Tinajas and a tamarisk by the river.",
+  "meta_description": "The Pine of the Eagles in Mula, Spain: 6.15 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Pine of the Eagles in Mula, Spain: 6.15 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Mula is the Pine of the Eagles, 6.15 metres round.",
+  "question_context": "The Pine of the Eagles stands far from the town, off the road to Cieza. The plain around it is planted with almonds in straight rows, and the pine has an island of its own in the middle. A track leads to it through the field. The other two trees are near La Puebla de Mula, a village just east of the town. The old railway from Murcia to Caravaca passes close by. It is now the Vía Verde del Noroeste, a path for walkers and cyclists, and the easiest way to come without a car. The tamarisk grows on the bank of the river Mula. Tamarisks can live with salt and drought, and most stay bushes. Mula also had a famous hackberry at El Niño, but it is gone. The aerial photograph of 2025 shows bare ground there. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Pine of the Eagles?",
+      "a": "Free to see. In an almond field off the RM-532 between Mula and Cieza, at the end of a farm track. It stands on farmland. Look at it from the track and keep off the crops."
+    },
+    {
+      "q": "How big is the Pine of the Eagles?",
+      "a": "The region's tree law of 2016 lists it at 6.15 metres round and 14.75 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "mla_001",
+  "trees": [
+    {
+      "id": "mla_001",
+      "name": "The Pine of the Eagles",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "The thickest Aleppo pine in Murcia's tree law, 6.15 metres round. The almond growers of the Cajitán plain left it its own round island among their rows, and nothing near it is half as large.",
+      "how_to_recognise": "You can recognise it as the single great pine on an island of grass in the almond rows, with a trunk 6.15 metres round and a crown wider than it is tall.",
+      "access": "Free to see. In an almond field off the RM-532 between Mula and Cieza, at the end of a farm track. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Mula, Murcia, Spain",
+        "latitude": 38.155291,
+        "longitude": -1.525638,
+        "neighbourhood": "Mula"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 615,
+      "height_m": 14.75,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 151, \"Pino de las Águilas\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mla_002",
+      "name": "The Eucalyptus of La Cueva",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "story": "A river red gum 28 metres tall, beside the track through Las Tinajas, north of Mula. The trunk is 6.35 metres round. In Murcia's tree law only two others of its species are thicker.",
+      "how_to_recognise": "You can recognise it by the pale, peeling bark and a trunk 6.35 metres round. It stands on the inside of the bend in the track.",
+      "access": "Free. About 15 metres from the dirt track at Las Tinajas, near La Puebla de Mula.",
+      "location": {
+        "address": "Mula, Murcia, Spain",
+        "latitude": 38.081928,
+        "longitude": -1.477151,
+        "neighbourhood": "Mula"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 635,
+      "height_m": 28.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 75, \"La Cueva\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mla_003",
+      "name": "The Tamarisk of the River Mula",
+      "species": "Canary Tamarisk (Tamarix canariensis)",
+      "story": "Tamarisks are usually bushes on a riverbank. This one is a tree, nine metres tall with a trunk 4.95 metres round, on the bank of the river Mula below La Puebla de Mula.",
+      "how_to_recognise": "You can recognise it by the feathery grey-green foliage and a trunk 4.95 metres round. It stands between the river and the orchards.",
+      "access": "Free. On the river side of the orchards at La Puebla de Mula, about 70 metres from a track and near the Vía Verde del Noroeste.",
+      "location": {
+        "address": "Mula, Murcia, Spain",
+        "latitude": 38.039121,
+        "longitude": -1.458541,
+        "neighbourhood": "Mula"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. Several crowns stand together on the bank at the point.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 495,
+      "height_m": 9.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 288, \"Taray del río Mula\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}

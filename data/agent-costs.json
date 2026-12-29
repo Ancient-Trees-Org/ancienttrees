@@ -17967,6 +17967,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write",
+      "target": "murcia register",
+      "tokens": 380000,
+      "trees": 51,
+      "note": "Estimate; the session was summarised halfway, so there is no exact count. No agents. About 7,500 a tree. No photographs. Looking at about 105 aerial images and the 13 new place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
       "target": "wallonia",
       "tokens": 420000,
       "trees": 42,
@@ -18059,6 +18067,14 @@
       "tokens": 450000,
       "trees": 94,
       "note": "An estimate by the session, no agents. About 4,800 a tree. The place texts and titles come from a script; the stories were written by hand. Over the 400k asked for."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "recife register",
+      "tokens": 400000,
+      "trees": 14,
+      "note": "An estimate: the session was summarised halfway, no agents. High per tree, because the city portal hangs and the list has no sign of life, so press, a dissertation and aerial images had to prove each tree."
     },
     {
       "kind": "verify+write",
