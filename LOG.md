@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session with Hidde: the night's release check grows with the app
+
+- Nothing changed for readers. Asked whether the test chain keeps up while the app changes, the answer was no: five iPhone tests and one Android test were in no check, and pages such as Activity, somebody's profile and Find people were in no button test.
+- **From now on** (scripts/release_coverage.py, both phones): a new test joins the check by itself, and a push that adds a page or a named button without a test, or without a written reason, is refused. What was untested stands on a list that may only shrink: 215 named controls on the iPhone, 171 on Android.
+- **New tests**: the banner for a tree nearby, cropping the profile photograph, people you may know (iPhone), following back in Activity (iPhone). ButtonWalk has six more pages on each phone.
+- **Found on the way**: the Follow back button in Activity had lost its own name to the row around it, so no test could find it. Fixed on the iPhone.
+- **Found in the Android walks**: a newer version, or a language somebody chose for the app, left on the emulator stopped or failed them. They now install over the one and reset the other.
+- **What it cannot see**: a button that keeps its name and does something new. The night lists the app changes since the last good check, those without a test first, and judges them by reading.
+
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
 - **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.

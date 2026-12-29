@@ -127,6 +127,8 @@ def ios_stages():
     return with_others([
         stage("ios-ledger", "every crash a person had names the check that catches it",
               py("scripts/crash_ledger.py", "--check"), 2 * MIN),
+        stage("ios-coverage", "the check knows every walk, page and control, and its own test holds",
+              py("scripts/test_release_coverage.py"), 2 * MIN),
         stage("ios-depth-list", "the screen-depth test builds every view of the app",
               py("scripts/screen_depth_list.py"), 2 * MIN),
         stage("ios-depth-source", "TreeDetail's sections stay type-erased (build 47)",

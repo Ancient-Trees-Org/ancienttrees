@@ -71,6 +71,7 @@ import app.ancienttrees.account.Collector
 import java.io.ByteArrayOutputStream
 import app.ancienttrees.account.Profiles
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.util.Locale
@@ -86,8 +87,11 @@ fun ProfileEditorSheet(account: Account, profiles: Profiles, cropDemo: Boolean =
     }
     var preview by remember { mutableStateOf<Bitmap?>(null) }
     /** A picked photo waiting in Move and Scale (AvatarCropper.kt). */
-    var cropping by remember {
-        mutableStateOf(if (cropDemo) BitmapFactory.decodeResource(context.resources, app.ancienttrees.R.drawable.hero_1) else null)
+    var cropping by remember { mutableStateOf<Bitmap?>(null) }
+    // After the editor is up, as a picked photo comes.
+    if (cropDemo) LaunchedEffect(Unit) {
+        delay(1_500)
+        cropping = BitmapFactory.decodeResource(context.resources, app.ancienttrees.R.drawable.hero_1)
     }
     var jpeg by remember { mutableStateOf<ByteArray?>(null) }
     var saving by remember { mutableStateOf(false) }

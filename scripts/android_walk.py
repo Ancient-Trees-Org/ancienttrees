@@ -166,6 +166,12 @@ def install(apk):
         sys.exit(f"adb install {apk.name} failed:\n{r.stdout[-800:]}{r.stderr[-800:]}")
 
 
+def own_language():
+    """The walks look for English words, and a language chosen for this app outlives an install
+    (2026-12-29: French, left by a look at the French texts, failed three walks)."""
+    adb("shell", "cmd", "locale", "set-app-locales", PACKAGE, "--user", "0", "--locales", "''")
+
+
 PER_SCREEN = 1200       # seconds: a ButtonWalk screen takes 1 to 12 minutes
 OTHERS = 2400           # seconds: every other walk together takes about 15
 
@@ -439,6 +445,7 @@ def main():
             sys.exit("the emulator does not draw its screen and did not come back; no walk was run")
         install(APKS / "debug" / "app-debug.apk")
         install(APKS / "androidTest" / "debug" / "app-debug-androidTest.apk")
+        own_language()
         for perm in () if a.no_location else ("ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"):
             adb("shell", "pm", "grant", PACKAGE, "android.permission." + perm)
         adb("shell", "rm", "-rf", "/data/local/tmp/walk")
