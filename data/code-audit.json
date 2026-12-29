@@ -2558,9 +2558,22 @@
    "file": "",
    "summary": "A tree saved in the app never reached us with its photograph: an age longer than 60 characters made the database refuse the whole tree on every retry, and leaving the app while it was sending stopped it",
    "first_seen": "2026-12-29",
-   "status": "open",
-   "found_by": "reader",
-   "test": "AncientTreesTests/FailureTests aTreeWithALongAgeStillReachesTheAccount + android CollectorTest aLongAgeIsCutToWhatTheTableTakes"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "AncientTreesTests/FailureTests aTreeWithALongAgeStillReachesTheAccount + android CollectorTest aLongAgeIsCutToWhatTheTableTakes",
+   "fixed_in": "8583a73fd"
+  },
+  {
+   "id": "ESC-2026-12-29-a-notification-about-two-new-trees-opene",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/Activity.swift",
+   "summary": "A notification about two new trees opened Activity, which had no row for either tree; tapped with Activity open it looked like nothing happened",
+   "first_seen": "2026-12-29",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "ActivityWalk.testANewTreeHasItsRowAndOpens (iOS), PushWalk.several_new_trees_open_the_list_of_them (Android), test_push_send test_two_trees_open_the_list_of_them",
+   "fixed_in": "59f2fd7a1"
   }
  ]
 }

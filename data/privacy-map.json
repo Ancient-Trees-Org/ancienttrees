@@ -49,6 +49,9 @@
     "heart-per-photo.sql": {
       "exempt": "stores nothing; my_photo_activity and trending_trees again, now reading a heart on the second or later photograph of one sending (photo_likes, already mapped) back to that sending"
     },
+    "activity-trees.sql": {
+      "exempt": "stores nothing; a read-only function that shows you my_activity plus your own trees that are on the map, from tables already mapped (feed.sql, sightings.sql)"
+    },
     "follow-activity.sql": {
       "exempt": "stores nothing; a read-only function that shows you your own hearts and who follows you, from tables already mapped (profiles.sql, photo-hearts-who.sql)"
     },
@@ -107,13 +110,13 @@
       "phrase": "new photographs from visitors"
     },
     "photo-likes.sql": {
-      "phrase": "give a visitor's photograph a heart"
+      "phrase": "like a visitor's photograph"
     },
     "photo-hearts-who.sql": {
       "phrase": "who gave them"
     },
     "note-hearts-answers.sql": {
-      "phrase": "give a note a heart"
+      "phrase": "like a note"
     },
     "own-data.sql": {
       "phrase": "Suggestions, corrections and votes"

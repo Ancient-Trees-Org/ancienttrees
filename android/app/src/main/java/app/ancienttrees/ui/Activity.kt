@@ -69,9 +69,14 @@ object ActivityStore {
         val kind: String = "heart",
         val userId: String? = null,
         val following: Boolean = false,
+        /** kind "tree": a tree they added that went live (Activity.swift, supabase/activity-trees.sql). */
+        val treeName: String? = null,
+        val treeUrl: String? = null,
+        val treePhoto: String? = null,
     ) {
+        val isTree: Boolean get() = kind == "tree"
         val isFollow: Boolean get() = kind == "follow"
-        val key: String get() = if (isFollow) "f" + (userId ?: latestAt) else photoId
+        val key: String get() = if (isTree) "t" + (treeId ?: latestAt) else if (isFollow) "f" + (userId ?: latestAt) else photoId
     }
 
     /** Follow back, or take it back: the pill moves at once (Activity.swift setFollowing). */
@@ -90,7 +95,10 @@ object ActivityStore {
 
     suspend fun load(token: String?, n: Int = 60) {
         if (token == null) { rows.clear(); unread = 0; return }
-        val r = Supa.send("/rest/v1/rpc/my_activity", token = token, body = JSONObject().put("n", n).toString())
+        // my_activity until the server has the one with trees (activity-trees.sql).
+        val body = JSONObject().put("n", n).toString()
+        val r = Supa.send("/rest/v1/rpc/my_activity_all", token = token, body = body).takeIf { it.ok }
+            ?: Supa.send("/rest/v1/rpc/my_activity", token = token, body = body)
         if (!r.ok) return
         runCatching {
             val a = JSONArray(r.body)
@@ -100,13 +108,17 @@ object ActivityStore {
                 fun str(k: String): String? = if (o.isNull(k)) null else o.optString(k).ifEmpty { null }
                 Row(str("photo_id") ?: "", str("tree_id"), o.optInt("hearts"),
                     o.optString("latest_at"), list("names"), list("avatars"), o.optBoolean("is_new"),
-                    kind = str("kind") ?: "heart", userId = str("user_id"), following = o.optBoolean("following"))
+                    kind = str("kind") ?: "heart", userId = str("user_id"), following = o.optBoolean("following"),
+                    treeName = str("tree_name"), treeUrl = str("tree_url"), treePhoto = str("tree_photo"))
             }
             rows.clear(); rows.addAll(got)
             loaded = true
             unread = got.count { it.isNew }
         }
     }
+
+    /** The page is on screen: what is new, and the bell's count goes. */
+    suspend fun show(token: suspend () -> String?) { val t = token(); load(t); seen(t) }
 
     suspend fun seen(token: String?) {
         if (token == null) return
@@ -186,15 +198,14 @@ fun NewCount(count: Int, modifier: Modifier = Modifier) {
 @Composable
 fun ActivityPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> Unit) {
     val brand = Brand.colors
-    LaunchedEffect(Unit) {
-        val t = act.token()
-        ActivityStore.load(t)
-        ActivityStore.seen(t)
-    }
+    // At opening, and back in the app with this page still open (Activity.swift).
+    var visit by androidx.compose.runtime.remember { mutableStateOf(0) }
+    androidx.lifecycle.compose.LifecycleEventEffect(androidx.lifecycle.Lifecycle.Event.ON_START) { visit++ }
+    LaunchedEffect(visit) { if (visit > 0) ActivityStore.show(act.token) }
     Column(Modifier.fillMaxSize().background(brand.ground)) {
         PushedBar(stringResource(R.string.activity_title), onBack)
         // Pull to refresh, as Instagram's Activity (Hidde, 2026-11-22, "5 ja"; Activity.swift).
-        PullRefresh({ val t = act.token(); ActivityStore.load(t); ActivityStore.seen(t) }) {
+        PullRefresh({ ActivityStore.show(act.token) }) {
         LazyColumn(Modifier.fillMaxSize()) {
             // No line saying what lands here (Activity.swift; Hidde, 2026-11-30).
             val fresh = ActivityStore.rows.filter { it.isNew }
@@ -266,7 +277,7 @@ private fun FollowRow(r: ActivityStore.Row, act: DiscoverActions) {
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Box(Modifier.size(44.dp, 40.dp), contentAlignment = Alignment.Center) {
+            Box(Modifier.size(44.dp, 40.dp), contentAlignment = Alignment.CenterStart) {
                 Face(name, r.avatars.firstOrNull()?.ifEmpty { null })
             }
             Text(words, fontSize = 14.sp, color = brand.ink, modifier = Modifier.weight(1f))
@@ -284,9 +295,45 @@ private fun FollowRow(r: ActivityStore.Row, act: DiscoverActions) {
     }
 }
 
+/** A TREE YOU ADDED IS ON THE MAP, a row per tree (Activity.swift treeRow). */
+@Composable
+private fun TreeLiveRow(r: ActivityStore.Row, catalogue: Catalogue, act: DiscoverActions) {
+    val brand = Brand.colors
+    val tree = r.treeId?.let { catalogue.tree(it) }
+    val said = boldArgs(stringResource(R.string.activity_tree_live), SpanStyle(fontWeight = FontWeight.Bold),
+        tree?.name ?: r.treeName ?: stringResource(R.string.activity_a_tree))
+    val words = buildAnnotatedString {
+        append(said)
+        append("  ")
+        withStyle(SpanStyle(color = brand.inkSoft)) { append(SentAgo.short(r.latestAt) ?: "") }
+    }
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .background(if (r.isNew) brand.moss.copy(alpha = 0.08f) else Color.Transparent)
+            // A tree this phone has not heard of yet: the notification's own way in fetches it first.
+            .clickable { if (tree != null) act.openTree(tree) else r.treeUrl?.let { app.ancienttrees.account.Push.tapped = it } }
+            .padding(horizontal = 16.dp, vertical = 10.dp)
+            .testTag("activity-tree"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Box(Modifier.size(44.dp, 40.dp), contentAlignment = Alignment.CenterStart) {
+            Box(Modifier.size(30.dp).background(brand.moss.copy(alpha = 0.15f), CircleShape), contentAlignment = Alignment.Center) {
+                Icon(Sym.MapPin, null, tint = brand.moss, modifier = Modifier.size(16.dp))
+            }
+        }
+        Text(words, fontSize = 14.sp, color = brand.ink, modifier = Modifier.weight(1f))
+        (tree?.photo?.card ?: r.treePhoto)?.let {
+            RemoteImage(it, null, Modifier.size(48.dp).clip(RoundedCornerShape(8.dp)))
+        }
+    }
+}
+
 @Composable
 private fun ActivityRow(r: ActivityStore.Row, catalogue: Catalogue, act: DiscoverActions) {
     if (r.isFollow) { FollowRow(r, act); return }
+    if (r.isTree) { TreeLiveRow(r, catalogue, act); return }
     val brand = Brand.colors
     val tree = r.treeId?.let { catalogue.tree(it) }
     // The very picture the heart is on (Activity.swift heartRow).
