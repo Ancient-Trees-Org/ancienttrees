@@ -196,13 +196,13 @@ t("vdc_003", "val-de-charmey", "l_ambassadeur", 57, "ce", 46.56130303, 7.2479210
   "Free. Beside a marked mountain path at about 1,650 metres. A proper mountain hike, for the snow-free months.",
   "Closed forest on the aerial; the point is 5 m from the path.")
 
-t("jnn_001", "jaun", "saule", 11, "as", 46.60170558, 7.23941192, (0, 0), 160, 25, "confirmed", "Säule, the Ash of the Stützli",
+t("jqu_001", "jaun", "saule", 11, "as", 46.60170558, 7.23941192, (0, 0), 160, 25, "confirmed", "Säule, the Ash of the Stützli",
   "Stutzli, Im Fang, 1656 Jaun, Switzerland", "Im Fang",
   "Before there was a road, this ash held up the goods lift that hauled supplies from the valley to the alp of Stützli. The canton of Fribourg calls it Säule, the pillar. It is about five metres round, stands beside the alp building above Im Fang and can be seen from far down the valley. A little spruce grows between two of its mossy limbs.",
   "You can recognise it by the small spruce growing in a fork between two mossy limbs. It stands alone beside the alp building, high on the slope.",
   "Free. The marked footpath from Im Fang passes about 25 metres below it. The village bus stop is about 240 metres off in a straight line, with a steep climb between.",
   "Full crown on the 2023 aerial.")
-t("jnn_002", "jaun", "drehling", 10, "sy", 46.62204079, 7.30389915, (4, 2), 140, 21, "confirmed", "Drehling, the Twisted Sycamore",
+t("jqu_002", "jaun", "drehling", 10, "sy", 46.62204079, 7.30389915, (4, 2), 140, 21, "confirmed", "Drehling, the Twisted Sycamore",
   "Unter Münchenberg, 1656 Jaun, Switzerland", "Unter Münchenberg",
   "The trunk of this sycamore is twisted like a wrung cloth. Moss, lichen and grass have filled its many hollows. It stands beside a chalet above Jaun at 1,361 metres, the only maple there, with small woods of spruce all around. It is about 4.4 metres round, and the canton of Fribourg calls it Drehling, the twisted one.",
   "You can recognise it by the spiral in the trunk. It stands right beside the chalet of Unter Münchenberg and is the only maple there.",

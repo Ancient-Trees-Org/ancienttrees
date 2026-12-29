@@ -17,11 +17,11 @@
       "a": "Drehling, the sycamore at Unter Münchenberg."
     }
   ],
-  "hero_tree_id": "jnn_001",
-  "oldest_tree_id": "jnn_001",
+  "hero_tree_id": "jqu_001",
+  "oldest_tree_id": "jqu_001",
   "trees": [
     {
-      "id": "jnn_001",
+      "id": "jqu_001",
       "name": "Säule, the Ash of the Stützli",
       "species": "European Ash (Fraxinus excelsior)",
       "age_estimate": "not documented",
@@ -58,7 +58,7 @@
       "curation_status": "flagged"
     },
     {
-      "id": "jnn_002",
+      "id": "jqu_002",
       "name": "Drehling, the Twisted Sycamore",
       "species": "Sycamore (Acer pseudoplatanus)",
       "age_estimate": "not documented",

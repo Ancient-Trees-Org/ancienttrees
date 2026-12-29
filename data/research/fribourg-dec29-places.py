@@ -90,7 +90,7 @@ p("jaun", "Jaun", "Jaun is the only German-speaking village in the Gruyère dist
   "An ash that once held up a goods lift and a sycamore with a twisted trunk, both in the mountains of Jaun.",
   "The trees to see in Jaun are Säule, an ash about five metres round above Im Fang that once carried a goods lift, and Drehling, a sycamore with a twisted trunk.",
   "Säule can be reached on the marked path that climbs from Im Fang. Drehling stands higher and further east, at the end of the track to Unter Münchenberg. The two are about 5 kilometres apart in a straight line.",
-  ("What was the ash used for?", "It was the support of a goods lift between the valley and the alp, before there was a road."), ("Which tree is twisted?", "Drehling, the sycamore at Unter Münchenberg."), hero="jnn_001")
+  ("What was the ash used for?", "It was the support of a goods lift between the valley and the alp, before there was a road."), ("Which tree is twisted?", "Drehling, the sycamore at Unter Münchenberg."), hero="jqu_001")
 p("la-brillaz", "La Brillaz", "La Brillaz is a municipality west of Fribourg, made up of the villages of Lentigny, Lovens and Onnens. In the fields called Le Rosy, by the small road at La Malaterra, stands a sessile oak about 4.5 metres round with a very wide crown. It is the last of two. Lightning killed the other, and the barbed wire hidden inside it wrecked a sawyer's blade.",
   "Le Roi des Rosys, a wide old oak near Lentigny whose fallen neighbour broke a saw with barbed wire inside it.",
   "The tree to see in La Brillaz is Le Roi des Rosys, a sessile oak about 4.5 metres round in the fields by La Malaterra near Lentigny.",
@@ -128,8 +128,8 @@ TT = {
 "vdc_001": ["Grossvater, de grootvader-zilverspar", "Grossvater, die Grossvatertanne", "Grossvater, le sapin grand-père", "Grossvater, el abeto abuelo", "Grossvater, l'abete nonno", "Grossvater, o abeto avô", "おじいさんのモミ「グロースファーター」", "할아버지 전나무 '그로스파터'"],
 "vdc_002": ["Moosiger, de bemoste esdoorn", "Moosiger, der bemooste Bergahorn", "Moosiger, l'érable moussu", "Moosiger, el arce musgoso", "Moosiger, l'acero muschioso", "Moosiger, o bordo musgoso", "苔むしたカエデ「モージガー」", "이끼 낀 단풍나무 '모지거'"],
 "vdc_003": ["L'Ambassadeur, de alpenden van Fréjima", "L'Ambassadeur, die Arve von Fréjima", "L'Ambassadeur, l'arolle de Fréjima", "L'Ambassadeur, el pino cembro de Fréjima", "L'Ambassadeur, il cirmolo di Fréjima", "L'Ambassadeur, o pinheiro-cembro de Fréjima", "フレジマのスイスマツ「大使」", "프레지마의 스위스잣나무 '대사'"],
-"jnn_001": ["Säule, de es van de Stützli", "Säule, die Esche vom Stützli", "Säule, le frêne du Stützli", "Säule, el fresno del Stützli", "Säule, il frassino dello Stützli", "Säule, o freixo do Stützli", "シュテュッツリのトネリコ「柱」", "슈튀츨리의 물푸레나무 '기둥'"],
-"jnn_002": ["Drehling, de gedraaide esdoorn", "Drehling, der gedrehte Bergahorn", "Drehling, l'érable torsadé", "Drehling, el arce retorcido", "Drehling, l'acero ritorto", "Drehling, o bordo retorcido", "ねじれたカエデ「ドレーリング」", "뒤틀린 단풍나무 '드렐링'"],
+"jqu_001": ["Säule, de es van de Stützli", "Säule, die Esche vom Stützli", "Säule, le frêne du Stützli", "Säule, el fresno del Stützli", "Säule, il frassino dello Stützli", "Säule, o freixo do Stützli", "シュテュッツリのトネリコ「柱」", "슈튀츨리의 물푸레나무 '기둥'"],
+"jqu_002": ["Drehling, de gedraaide esdoorn", "Drehling, der gedrehte Bergahorn", "Drehling, l'érable torsadé", "Drehling, el arce retorcido", "Drehling, l'acero ritorto", "Drehling, o bordo retorcido", "ねじれたカエデ「ドレーリング」", "뒤틀린 단풍나무 '드렐링'"],
 "lbq_001": ["Le Roi des Rosys, de eik die ijzer eet", "Le Roi des Rosys, die Eiche, die Eisen frisst", "Le Roi des Rosys, le chêne mangeur de fer", "Le Roi des Rosys, el roble que come hierro", "Le Roi des Rosys, la quercia che mangia il ferro", "Le Roi des Rosys, o carvalho que come ferro", "鉄を食べるオーク「ロジの王」", "쇠를 먹는 참나무 '로지의 왕'"],
 }
 assert all(len(v) == 8 for v in TT.values()) and len(TT) == 30

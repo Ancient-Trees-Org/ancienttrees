@@ -17934,6 +17934,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "fribourg-register",
+      "tokens": 300000,
+      "trees": 30,
+      "note": "An estimate by the session, no agents. About 10,000 a tree. One script put the aerial and the map of each tree side by side; the national path map gave the distance to a footpath for all 60 at once. The rulebooks and 18 place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "slovenia",
       "tokens": 330000,
@@ -18027,14 +18035,6 @@
       "tokens": 520000,
       "trees": 53,
       "note": "Staged, then published on Hidde's yes. Estimate by the session, no agents, about 8 to 9k a tree. The national register sorted by species, then Czech Wikipedia in one batch and the state aerial photographs for all 130 on the shortlist."
-    },
-    {
-      "date": "2026-12-29",
-      "kind": "verify+write",
-      "target": "fribourg-register",
-      "tokens": 300000,
-      "trees": 30,
-      "note": "An estimate by the session, no agents. About 10,000 a tree. One script put the aerial and the map of each tree side by side; the national path map gave the distance to a footpath for all 60 at once. The rulebooks and 18 place texts cost most."
     }
   ]
 }

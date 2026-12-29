@@ -31227,26 +31227,15 @@
 "ko": "종쿠아 피나무"
 },
 "jnn_001": {
-"en": "Säule, the Ash of the Stützli",
-"nl": "Säule, de es van de Stützli",
-"de": "Säule, die Esche vom Stützli",
-"fr": "Säule, le frêne du Stützli",
-"es": "Säule, el fresno del Stützli",
-"it": "Säule, il frassino dello Stützli",
-"pt": "Säule, o freixo do Stützli",
-"ja": "シュテュッツリのトネリコ「柱」",
-"ko": "슈튀츨리의 물푸레나무 '기둥'"
-},
-"jnn_002": {
-"en": "Drehling, the Twisted Sycamore",
-"nl": "Drehling, de gedraaide esdoorn",
-"de": "Drehling, der gedrehte Bergahorn",
-"fr": "Drehling, l'érable torsadé",
-"es": "Drehling, el arce retorcido",
-"it": "Drehling, l'acero ritorto",
-"pt": "Drehling, o bordo retorcido",
-"ja": "ねじれたカエデ「ドレーリング」",
-"ko": "뒤틀린 단풍나무 '드렐링'"
+"en": "The Sycamore of Babí",
+"nl": "De esdoorn van Babí",
+"de": "Der Ahorn von Babí",
+"fr": "L'érable de Babí",
+"es": "El arce de Babí",
+"it": "L'acero di Babí",
+"pt": "O bordo de Babí",
+"ja": "バビーのカエデ",
+"ko": "바비의 단풍나무"
 },
 "jnv_001": {
 "en": "The Lime of Janov",
@@ -31269,6 +31258,28 @@
 "pt": "O carvalho cristão (Dąb Chrześcijanin)",
 "ja": "キリスト教徒のオーク",
 "ko": "그리스도인 참나무"
+},
+"jqu_001": {
+"en": "Säule, the Ash of the Stützli",
+"nl": "Säule, de es van de Stützli",
+"de": "Säule, die Esche vom Stützli",
+"fr": "Säule, le frêne du Stützli",
+"es": "Säule, el fresno del Stützli",
+"it": "Säule, il frassino dello Stützli",
+"pt": "Säule, o freixo do Stützli",
+"ja": "シュテュッツリのトネリコ「柱」",
+"ko": "슈튀츨리의 물푸레나무 '기둥'"
+},
+"jqu_002": {
+"en": "Drehling, the Twisted Sycamore",
+"nl": "Drehling, de gedraaide esdoorn",
+"de": "Drehling, der gedrehte Bergahorn",
+"fr": "Drehling, l'érable torsadé",
+"es": "Drehling, el arce retorcido",
+"it": "Drehling, l'acero ritorto",
+"pt": "Drehling, o bordo retorcido",
+"ja": "ねじれたカエデ「ドレーリング」",
+"ko": "뒤틀린 단풍나무 '드렐링'"
 },
 "jrc_001": {
 "en": "The Kaņepju Oak",

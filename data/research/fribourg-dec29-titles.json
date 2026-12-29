@@ -27,8 +27,8 @@
   "vdc_001": "Grossvater, de grootvader-zilverspar",
   "vdc_002": "Moosiger, de bemoste esdoorn",
   "vdc_003": "L'Ambassadeur, de alpenden van Fréjima",
-  "jnn_001": "Säule, de es van de Stützli",
-  "jnn_002": "Drehling, de gedraaide esdoorn",
+  "jqu_001": "Säule, de es van de Stützli",
+  "jqu_002": "Drehling, de gedraaide esdoorn",
   "lbq_001": "Le Roi des Rosys, de eik die ijzer eet"
  },
  "de": {
@@ -59,8 +59,8 @@
   "vdc_001": "Grossvater, die Grossvatertanne",
   "vdc_002": "Moosiger, der bemooste Bergahorn",
   "vdc_003": "L'Ambassadeur, die Arve von Fréjima",
-  "jnn_001": "Säule, die Esche vom Stützli",
-  "jnn_002": "Drehling, der gedrehte Bergahorn",
+  "jqu_001": "Säule, die Esche vom Stützli",
+  "jqu_002": "Drehling, der gedrehte Bergahorn",
   "lbq_001": "Le Roi des Rosys, die Eiche, die Eisen frisst"
  },
  "fr": {
@@ -91,8 +91,8 @@
   "vdc_001": "Grossvater, le sapin grand-père",
   "vdc_002": "Moosiger, l'érable moussu",
   "vdc_003": "L'Ambassadeur, l'arolle de Fréjima",
-  "jnn_001": "Säule, le frêne du Stützli",
-  "jnn_002": "Drehling, l'érable torsadé",
+  "jqu_001": "Säule, le frêne du Stützli",
+  "jqu_002": "Drehling, l'érable torsadé",
   "lbq_001": "Le Roi des Rosys, le chêne mangeur de fer"
  },
  "es": {
@@ -123,8 +123,8 @@
   "vdc_001": "Grossvater, el abeto abuelo",
   "vdc_002": "Moosiger, el arce musgoso",
   "vdc_003": "L'Ambassadeur, el pino cembro de Fréjima",
-  "jnn_001": "Säule, el fresno del Stützli",
-  "jnn_002": "Drehling, el arce retorcido",
+  "jqu_001": "Säule, el fresno del Stützli",
+  "jqu_002": "Drehling, el arce retorcido",
   "lbq_001": "Le Roi des Rosys, el roble que come hierro"
  },
  "it": {
@@ -155,8 +155,8 @@
   "vdc_001": "Grossvater, l'abete nonno",
   "vdc_002": "Moosiger, l'acero muschioso",
   "vdc_003": "L'Ambassadeur, il cirmolo di Fréjima",
-  "jnn_001": "Säule, il frassino dello Stützli",
-  "jnn_002": "Drehling, l'acero ritorto",
+  "jqu_001": "Säule, il frassino dello Stützli",
+  "jqu_002": "Drehling, l'acero ritorto",
   "lbq_001": "Le Roi des Rosys, la quercia che mangia il ferro"
  },
  "pt": {
@@ -187,8 +187,8 @@
   "vdc_001": "Grossvater, o abeto avô",
   "vdc_002": "Moosiger, o bordo musgoso",
   "vdc_003": "L'Ambassadeur, o pinheiro-cembro de Fréjima",
-  "jnn_001": "Säule, o freixo do Stützli",
-  "jnn_002": "Drehling, o bordo retorcido",
+  "jqu_001": "Säule, o freixo do Stützli",
+  "jqu_002": "Drehling, o bordo retorcido",
   "lbq_001": "Le Roi des Rosys, o carvalho que come ferro"
  },
  "ja": {
@@ -219,8 +219,8 @@
   "vdc_001": "おじいさんのモミ「グロースファーター」",
   "vdc_002": "苔むしたカエデ「モージガー」",
   "vdc_003": "フレジマのスイスマツ「大使」",
-  "jnn_001": "シュテュッツリのトネリコ「柱」",
-  "jnn_002": "ねじれたカエデ「ドレーリング」",
+  "jqu_001": "シュテュッツリのトネリコ「柱」",
+  "jqu_002": "ねじれたカエデ「ドレーリング」",
   "lbq_001": "鉄を食べるオーク「ロジの王」"
  },
  "ko": {
@@ -251,8 +251,8 @@
   "vdc_001": "할아버지 전나무 '그로스파터'",
   "vdc_002": "이끼 낀 단풍나무 '모지거'",
   "vdc_003": "프레지마의 스위스잣나무 '대사'",
-  "jnn_001": "슈튀츨리의 물푸레나무 '기둥'",
-  "jnn_002": "뒤틀린 단풍나무 '드렐링'",
+  "jqu_001": "슈튀츨리의 물푸레나무 '기둥'",
+  "jqu_002": "뒤틀린 단풍나무 '드렐링'",
   "lbq_001": "쇠를 먹는 참나무 '로지의 왕'"
  }
 }
