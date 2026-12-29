@@ -1,13 +1,18 @@
 # LOG
 
-## 2026-12-29 session: Wallonia, 42 new trees in the app
+## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
 
-- **In the app after the next deploy, no web pages.** 42 trees in 39 places in the Walloon part of Belgium, new on the map, from the region's own register of remarkable trees (CC BY 4.0). Among them the oak of almost eight metres round in the park of Enghien, the Arbre des Quatre Frères in Sivry-Rance, the Tchabotte de Saint-Nicolas in Furnaux and the oak that took over as nail tree in Stambruges.
-- **Sign of life:** each site was looked at on the region's aerial photographs of summer 2023 and spring 2026. Nobody has been there for us, and no tree has a photograph yet.
-- **Weak spots:** nine pins are approximate (Le Mesnil, Tournai, Warsage, Walk, Oizy, Haut-le-Wastia, Fenffe, Hastière, Stambruges). Many girths are from the 1990s; the text gives the year.
-- **Held back at the last look:** the lime of Durbuy, because the only crown at its point is purple. The Oak of the Youth in Sautin has the best story of all but no pin.
-- The register's letter P means public ownership, not open to the public: schools and prisons are among them. Its field dictionary could not be fetched.
-- Left lying, with the reason: data/leads/_wallonia-register.json (42). Register: data/registers/wallonia-ahrem.json.
+- **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
+- **The best**: Joséphine's Cedar of Marengo at Malmaison, the plane of Villeneuve-l'Étang with a crown 45 metres wide, and the Chêne des Missions in its ring of fake standing stones.
+- **Sign of life**: a crown at the point on the government's aerial photograph of August 2024. The register itself was measured in 2013 and 2014. Trees with no crown there were left out.
+- **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
+- **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
+- Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+
+## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
+
+- Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
+- The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
 
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
@@ -141,6 +146,15 @@
 - **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
 - **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
 - **The register marks its dead trees** in a status number our file never explained. It does now.
+## 2026-12-29 session: Wallonia, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in 39 places in the Walloon part of Belgium, new on the map, from the region's own register of remarkable trees (CC BY 4.0). Among them the oak of almost eight metres round in the park of Enghien, the Arbre des Quatre Frères in Sivry-Rance, the Tchabotte de Saint-Nicolas in Furnaux and the oak that took over as nail tree in Stambruges.
+- **Sign of life:** each site was looked at on the region's aerial photographs of summer 2023 and spring 2026. Nobody has been there for us, and no tree has a photograph yet.
+- **Weak spots:** nine pins are approximate (Le Mesnil, Tournai, Warsage, Walk, Oizy, Haut-le-Wastia, Fenffe, Hastière, Stambruges). Many girths are from the 1990s; the text gives the year.
+- **Held back at the last look:** the lime of Durbuy, because the only crown at its point is purple. The Oak of the Youth in Sautin has the best story of all but no pin.
+- The register's letter P means public ownership, not open to the public: schools and prisons are among them. Its field dictionary could not be fetched.
+- Left lying, with the reason: data/leads/_wallonia-register.json (42). Register: data/registers/wallonia-ahrem.json.
+
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
@@ -325,7 +339,6 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
-
 
 ## 2026-12-29 session: no address in what the workflows print
 

@@ -1,0 +1,64 @@
+{
+  "city": "Sèvres",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Sèvres is known for its porcelain, and its tree to see stands in a square named after the woman who brought the porcelain works here. In the Square Madame de Pompadour, along the Grande Rue, grows an empress tree with a trunk 5.05 metres round. That is a great deal for a species that grows fast and rarely gets old. In spring it carries violet flowers, and in summer some of the largest leaves of any tree in town. The square is always free to enter.",
+  "meta_description": "An empress tree 5.05 metres round in the Square Madame de Pompadour in Sèvres, between Paris and Versailles.",
+  "question_meta": "An empress tree 5.05 metres round in the Square Madame de Pompadour in Sèvres, between Paris and Versailles.",
+  "question_answer": "The tree to see in Sèvres is the empress tree in the Square Madame de Pompadour, 5.05 metres round. Its age is not known.",
+  "question_context": "Empress trees come from China and are planted for their violet flowers, which open in spring before the leaves. The one in Sèvres was measured in December 2013, at 5.05 metres round, 14.5 metres tall and 19 metres wide. The square lies along the Grande Rue, the main street of the town.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "When does the empress tree flower?",
+      "a": "In spring, before the leaves come out."
+    },
+    {
+      "q": "Where is the square?",
+      "a": "Along the Grande Rue in Sèvres."
+    },
+    {
+      "q": "How old is the tree?",
+      "a": "The register gives no planting year."
+    }
+  ],
+  "hero_tree_id": "svr_001",
+  "oldest_tree_id": "svr_001",
+  "trees": [
+    {
+      "id": "svr_001",
+      "name": "The Empress Tree of Sèvres",
+      "species": "Empress Tree (Paulownia tomentosa)",
+      "age_estimate": "not documented",
+      "girth_cm": 505,
+      "height_m": 14.5,
+      "location": {
+        "address": "Square Madame de Pompadour, Grande Rue, 92310 Sèvres, France",
+        "latitude": 48.82504,
+        "longitude": 2.21571,
+        "neighbourhood": "Square Madame de Pompadour"
+      },
+      "story": "Empress trees grow fast and rarely get old, so a trunk 5.05 metres round is out of the ordinary. The square is named after Madame de Pompadour, who had the royal porcelain works moved to Sèvres.",
+      "how_to_recognise": "You can recognise it by the very large soft heart-shaped leaves, with upright clusters of violet flowers in spring. It stands on the grass of the Square Madame de Pompadour, along the Grande Rue.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 865",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town square.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. The nearest crown is about 8 metres west of the point on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Crown on the photograph looks smaller than the register's 19 m; the register survey is from 2013.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
