@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session: sixteen registers done, 655 new trees, and the build that held them back
+
+- **On the product after the next deploy: 655 new trees from the sixteen registers we had overlooked**, app first. Latvia 80, Bulgaria 94, Wallonia 42, Provence 66, Hauts-de-Seine 37, Ille-et-Vilaine 28, Haut-Rhin 42, Fribourg 30, Murcia 51, Istria and Croatia 42, Plymouth 15, Ballarat 21, Buenos Aires and Argentina 40, Bogota and Colombia 28, Recife 14, Noumea 25. Each has its own entry below.
+- **The site did not build after Buenos Aires landed**, so no deploy could carry them: one pepper tree used Schinus areira where all others use Schinus molle. Put right, with the same slip in Ballarat's gum. Preflight had said 0 problems because it skipped app-only trees; it now counts them as the build does.
+- **All those countries are closed again** in findable.py; only Poland stays open.
+- **Weak in all sixteen**: nobody has been on the spot, life rests mostly on aerial photographs, and few have a photograph.
+
 ## 2026-12-29 session: Istria, 36 old trees, and six more elsewhere in Croatia
 
 - **In the app after the next deploy, no web pages.** 42 new trees: 36 in Istria (34 in nine new places, two more in Pula) and one each in Slatina, Visoko, Nedelišće, Drežnica, Stubičke Toplice and Vrbovsko.
