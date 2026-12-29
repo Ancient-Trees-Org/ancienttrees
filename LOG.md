@@ -1,13 +1,56 @@
 # LOG
 
-## 2026-12-29 session: register trial Sweden, 33 trees staged, nothing published
+## 2026-12-29 session: 33 Swedish trees in the app, out of the county registers
 
-- **Nothing changed in the product.** 33 Swedish trees wait for Hidde's look on branch claude/vigilant-faraday-6e8aa1: scripts/build_sweden_register_2026_12_29.py puts them in, preflight was at 0 problems with them in place, and they were taken out again.
+- **33 new trees in Sweden, 51 to 84**, app first (Hidde, on the list: "Zet ze live"). None has a photograph yet, so none has a web page. Built with scripts/build_sweden_register_2026_12_29.py.
 - **Funnel**: 207,130 measured trees over two metres round in seven counties, 1,889 healthy and in the thickest 1% of their species, 73 looked at from the air and on the map, 24 kept at first, the rest to data/leads/sweden-register-dec29.json with the reason.
 - **What made it cheap**: Sweden's list of natural monuments joined to the county measurements. 18 of the 24 come from it. OPEN_DATA_SURVEY.md, "Sweden, second route".
-- **Nine more after Hidde's question**: big trees in dense wood, first dropped because no aerial shows the trunk. A good location is enough is now a rule with a check (DECISIONS.md), so 33 are staged and 40 stay leads.
+- **Nine more after Hidde's question**: big trees in dense wood, first dropped because no aerial shows the trunk. A good location is enough is now a rule with a check (DECISIONS.md), so 33 went in and 40 stay leads.
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
-- About 230k tokens, 9.6k per tree.
+- About 300k tokens, some 9k per tree.
+
+## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
+
+- **Nothing changed on the product.** Search only; no tree chosen, imported or published.
+- **Twelve usable lists we did not have.** The best: Latvia (26,323 trees, free of any condition, 684 of six metres round or more), Bulgaria (2,143 ancient trees, 131 of five metres or more alive with a point), Wallonia (blocked in July, now open: 182 public trees of five metres or more), Provence (2,058, with stories and who owns the ground) and Hauts-de-Seine beside Paris (1,127).
+- **One permission away**: Turkey (about 900 trees with age and girth), Peru (228), Murcia (162), Haut-Rhin (137) and others, each with whom to ask. Nobody was written to.
+- **Not complete**: 29 countries shared a search with their neighbours, and for about a hundred only the world catalogues were searched. They are named in data/register-scouting.json, row "World search 2026-12-29".
+- Detail: OPEN_DATA_SURVEY.md, "The overlooked registers".
+
+## 2026-12-29 session: why some trees from the app never reached us
+
+- **What went wrong, twice, both on the iPhone.** (1) Somebody who writes more than 60 characters at "How old is it?" had the whole tree refused by our database, photographs and all, on every try, and the app said nothing. Reproduced on our test account. (2) The app stopped sending when it was put away right after Save, and went on only when it was next opened.
+- **How often:** of 672 trees sent from the app, 41 have no row with us; most of those were deleted by their sender or sent again. Two (submissions 2200 and 2946) are almost certainly refused ones: the phone sent the photographs again this week and the tree still did not land. For the ones whose photograph never came either, the data does not say whether it was the second fault or a deletion.
+- **Repaired:** a refused tree goes again with the words cut to size, on iPhone and Android, and the iPhone asks for time to finish sending. Reaches people with the next app release.
+- **Pasted by Hidde the same day:** supabase/sighting-longer-words.sql (checked on the test account). It raises the limits, so the phones already out there deliver what they still hold when the app is opened, without an update and with every word kept.
+- For the judge: "no sighting for this submission" does not mean the sender deleted it.
+
+## 2026-12-29 session: three trees that had been stuck are live
+
+- **New on the map:** the Banyan of Pak Tai Temple in Hong Kong (hkg_023), the Cypresses of Vipolže in Slovenia (vpz_001, the two thickest of the country by the national register) and the Dead Chestnut of Mount Ochi in Greece (kys_001, a standing dead tree). Their photographs lay in our storage while the tree itself was refused.
+- **How it was searched:** every sighting (1,767), every submission (1,364) and every file (3,015) laid beside the verdicts. 101 sets of photographs had no tree; 27 had been judged and later deleted by their sender, and most of the others that came with a place are live from a second send.
+- **Not published, because their sender may have deleted them:** a giant gum in Tasmania (submission 885) and an old yew in Nichinan, Japan (1364). For Hidde to say.
+- The Makata cedar's photographs (1140, 1183) are the same picture from Google Maps, with another person's name on one, so that page stays without.
+- The pin of the Greek tree is the reader's own and lies 2 km from the chestnut forest they write about; the page says approximate.
+
+## 2026-12-29 session: Activity shows your new trees, and "like" instead of "give a heart"
+
+- **Found by a reader**: "2 trees you added are on the map" opened Activity, and Activity had no trees in it. With Activity already open the tap looked like it did nothing.
+- **In the next app builds and on the website**: Activity has a row per tree, "Your tree X is on the map", with its photograph; a tap opens the tree. Activity refreshes when the app comes back with it open, and a tap no longer puts a second Activity over the first.
+- **For apps already installed**: a notification about several trees now opens the first of them instead of a list without trees.
+- **"Like" everywhere** (Hidde): "Sanne liked your photo of X", "2 likes", "See who liked it", in every language, on web, iPhone, Android and in the weekly mail. The heart stays as the icon.
+- One face in Activity now stands at the same left edge in every row.
+- supabase/activity-trees.sql is pasted (Hidde, 2026-12-29: "Success"). Not yet seen with a real account: the tree rows on the website after the deploy.
+
+## 2026-12-29 reader judge: first photographs for the Canterbury baobab plane and the Rome magnolia
+
+- **Two trees that had no photograph now have one, from readers in the app.** The Cathedral Precincts Baobab Plane in Canterbury (cbt_003): the swollen trunk in winter, with the Cathedral's "The Plane Tree" board at its foot. Its approximate pin moved 70 m to the photograph's GPS and is now confirmed. The Magnolia of Via Corsini in Rome (rom_017): the whole evergreen crown over the street. Its confirmed pin stays.
+- The Cathedral's board is copied into cbt_003's `verify_notes` and named as a source. It says at least three of the city's seven baobab planes were planted in the early 1800s by William Masters, but not which three, so the story is unchanged.
+- **Mails not sent yet**: this session had no mail credentials. The photo-live mail for both readers waits in data/photo-live-mailed.json (the Canterbury reader is also inside the 7-day gap). The next run with credentials sends them. The apps' status was written back to Supabase.
+- One new note, on the Petaluma pepper tree ("Heritage Tree"), was read and marked seen. It is the claim the session above already checked against the city's register, so nothing changed.
+- The 12 leads in data/leads/_sightings.json marked `lead` with no hold are all `mine` (our own account's photographs), which a run never publishes. They were left as they are.
+- The Petaluma tree's titles are now in the app's eight languages.
+- Empty: copyright notices, reports, note checks, readers' edits, feedback. reader_backlog `--unjudged` showed 0 at the start and the end.
 
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 

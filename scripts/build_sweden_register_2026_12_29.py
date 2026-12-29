@@ -1,8 +1,8 @@
-"""STAGED, NOT RUN: 33 Swedish trees out of the county registers, for data/cities/.
+"""Merge 33 Swedish trees out of the county registers into data/cities/.
 
     python3 scripts/build_sweden_register_2026_12_29.py [--check]
 
-Hidde sees the list first (2026-12-29). Reads data/research/sweden-register-dec29-written.json and
+Hidde saw the list first (2026-12-29: "Zet ze live"). Reads data/research/sweden-register-dec29-written.json and
 -places.json; the titles go in with tree_titles.py --apply data/research/sweden-register-dec29-titles.json.
 APP FIRST (findable.py). Re-runnable: a tree already in its place is left alone.
 """

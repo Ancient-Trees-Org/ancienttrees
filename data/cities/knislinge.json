@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "knl_001",
+  "oldest_tree_id": "knl_001",
+  "city": "Knislinge",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "There are more than 1,100 big old trees in the Wanås reserve, and this oak has a name. Snapphaneeken is nearly 7.5 metres round, which the county calls the fifth stoutest oak in Skåne. The snapphanar were the men who fought a guerrilla war against the Swedes here in the seventeenth century. On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from.",
+  "meta_description": "Snapphaneeken, Wanås: There are more than 1,100 big old trees in the Wanås reserve, and this oak has a.",
+  "question_meta": "The remarkable tree we map in Knislinge: Snapphaneeken, Wanås.",
+  "question_answer": "In Knislinge we map Snapphaneeken, Wanås. Wanås nature reserve, Knislinge, 7.53 metres round.",
+  "question_context": "Snapphaneeken was 7.53 metres round when it was measured in 2007. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from. The nearest other trees on our map are Sparreken, Jeppatorp in Hässleholm, about 21 km away in a straight line, and Vesslarpsboken in Vesslarp, about 22 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
+  "faq": [
+    {
+      "q": "Can you visit Snapphaneeken?",
+      "a": "On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from."
+    },
+    {
+      "q": "How do you recognise Snapphaneeken?",
+      "a": "You can recognise it by the trunk, nearly 7.5 metres round. It stands beside a footpath in the woods of Wanås."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "Snapphaneeken was 7.53 metres round when it was measured in 2007."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "knl_001",
+      "name": "Snapphaneeken, Wanås",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 753,
+      "location": {
+        "address": "Wanås nature reserve, Knislinge",
+        "latitude": 56.181272,
+        "longitude": 14.047195,
+        "neighbourhood": "Wanås nature reserve"
+      },
+      "story": "There are more than 1,100 big old trees in the Wanås reserve, and this oak has a name. Snapphaneeken is nearly 7.5 metres round, which the county calls the fifth stoutest oak in Skåne. The snapphanar were the men who fought a guerrilla war against the Swedes here in the seventeenth century.",
+      "how_to_recognise": "You can recognise it by the trunk, nearly 7.5 metres round. It stands beside a footpath in the woods of Wanås.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+        "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/ostra-goinge/wanas.html"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Skåne tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+      },
+      "access": "On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstM.12244, Länsstyrelsen Skåne tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstM.12244, 753 cm, last visit 2007-11-29. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: OpenStreetMap has a tree with this name 6 m from the county's point. The county's page on the reserve describes it as standing (read 2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

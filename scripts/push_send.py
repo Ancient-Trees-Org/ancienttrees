@@ -73,7 +73,7 @@ QUIET_FROM, QUIET_TO = 21, 9
 HOLDOUT = 10
 MILES = ("Europe/London", "America/New_York", "America/Detroit", "America/Chicago", "America/Denver", "America/Boise",
          "America/Phoenix", "America/Los_Angeles", "America/Anchorage", "America/Indiana", "America/Kentucky", "Pacific/Honolulu")
-EXTRA = ("link", "kind", "image", "what", "tree", "lang", "form")  # what travels beside the words
+EXTRA = ("link", "list", "kind", "image", "what", "tree", "lang", "form")  # what travels beside the words
 BODY_MAX = 140  # of a note, as Mastodon sends it
 UTC = datetime.timezone.utc
 
@@ -339,7 +339,7 @@ def plan(s, tz, now, trees, likes, notes, followers, posts, told_today=(), saved
         if len(fresh) == 1:
             out.append(("tree", "tree", {}, fresh[0], fresh[0]["url"], claim))
         else:
-            out.append(("tree", "trees", {"n": len(fresh)}, fresh[:3], "/activity", claim))
+            out.append(("tree", "trees", {"n": len(fresh)}, fresh[:3], fresh[0]["url"], claim))
 
     if s.get("reactions", True) and "reactions" not in told_today:
         l, n = unseen(since(likes, s["reactions_at"], now, tz), s), since(notes, s["reactions_at"], now, tz)
@@ -472,7 +472,9 @@ def message(item, lang, names, miles=False, form=""):
     if key in COUNTED and width(title, tag["lang"]) > push_trees.TITLE_MAX.get(tag["lang"], 38) + (0 if tag["lang"] in ("ja", "ko") else 12):
         title = words(lang, COUNTED[key], n=args["n"] + 1).rstrip(".。")
     return {"title": title, "body": body,
-            "link": link or "/activity", "kind": kind, "image": None} | tag
+            # Several new trees: Activity lists them, in an app that knows "list" (2026-12-29).
+            # Older ones read "link" and open the first; their Activity has no trees.
+            "link": link or "/activity", "list": "/activity" if key == "trees" else None, "kind": kind, "image": None} | tag
 
 
 # --- the database -----------------------------------------------------------

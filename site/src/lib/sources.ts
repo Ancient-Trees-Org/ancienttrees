@@ -101,6 +101,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "navarra-parflu": { name: "Árboles singulares, Parque Fluvial de la Comarca de Pamplona", attribution: "Información geográfica propiedad del Gobierno de Navarra", licence: "CC BY 4.0" },
   "navarra-sitna": { name: "Monumentos Naturales de Navarra", attribution: "Información geográfica propiedad del Gobierno de Navarra", licence: "CC BY 4.0" },
   "netherlands-lrmb": { name: "Landelijk Register Monumentale Bomen", attribution: "© Bomenstichting", licence: "Free to use with attribution" },
+  "norway-naturbase-large-trees": { name: "Naturbase, Norway's large old trees and natural monuments", attribution: "Miljødirektoratet", licence: "NLOD 2.0" },
   "ooe-naturdenkmaeler": { name: "Naturdenkmäler in Oberösterreich", attribution: "Land Oberösterreich, data.ooe.gv.at", licence: "CC BY 4.0" },
   "paris-arbres-remarquables": { name: "Arbres remarquables de Paris", licence: "ODbL" },
   "piemonte-alberi-monumentali": { name: "Alberi monumentali del Piemonte", licence: "CC BY 4.0" },

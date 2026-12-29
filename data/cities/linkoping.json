@@ -1,0 +1,99 @@
+{
+  "hero_tree_id": "lkg_001",
+  "oldest_tree_id": "lkg_001",
+  "city": "Linköping",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak was protected in 1931 and the road still runs right past it. The trunk was 7.72 metres round when the county measured it in 2000 and checked again in 2007. A trunk of 6.94 metres round is rare for an ash. Out of some 24,000 ashes in the lists of seven Swedish counties, only a handful are thicker. It stands at the local heritage farm of Västerlösa.",
+  "meta_description": "The Roadside Oak of Stjärnorp and The Great Ash of Västerlösa: This oak was protected in 1931 and the road still runs right past.",
+  "question_meta": "The remarkable trees we map in Linköping: The Roadside Oak of Stjärnorp and The Great Ash of Västerlösa.",
+  "question_answer": "In Linköping we map The Roadside Oak of Stjärnorp and The Great Ash of Västerlösa. road 1136, Stjärnorp, Linköping, 7.72 metres round. hembygdsgården, Hölja, Västerlösa, Linköping, 6.94 metres round.",
+  "question_context": "The Roadside Oak of Stjärnorp was 7.72 metres round when it was measured in 2000. It has been a protected natural monument since 1931, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. It stands on open ground beside a public road, so you can always see it. The Great Ash of Västerlösa was 6.94 metres round when it was measured in 2007. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. Seen from the road beside the heritage farm (hembygdsgård). The nearest other trees on our map are The Three Oaks of Finspång in Finspång, about 23 km away in a straight line, and Domareken, Bjärkeryd in Kisa, about 62 km.",
+  "faq": [
+    {
+      "q": "Can you visit The Roadside Oak of Stjärnorp?",
+      "a": "It stands on open ground beside a public road, so you can always see it."
+    },
+    {
+      "q": "How do you recognise The Roadside Oak of Stjärnorp?",
+      "a": "You can recognise it by the trunk, 7.72 metres round. It stands on the north side of road 1136, between the road and the field."
+    },
+    {
+      "q": "Can you visit The Great Ash of Västerlösa?",
+      "a": "Seen from the road beside the heritage farm (hembygdsgård)."
+    },
+    {
+      "q": "How do you recognise The Great Ash of Västerlösa?",
+      "a": "You can recognise it by the trunk, 6.94 metres round. It stands at the fork in the road beside the heritage farm."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lkg_001",
+      "name": "The Roadside Oak of Stjärnorp",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 772,
+      "location": {
+        "address": "road 1136, Stjärnorp, Linköping",
+        "latitude": 58.53473,
+        "longitude": 15.585435,
+        "neighbourhood": "Stjärnorp"
+      },
+      "story": "This oak was protected in 1931 and the road still runs right past it. The trunk was 7.72 metres round when the county measured it in 2000 and checked again in 2007.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.72 metres round. It stands on the north side of road 1136, between the road and the field.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2011246",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands on open ground beside a public road, so you can always see it.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstE.858747t1, Länsstyrelsen Östergötland tree inventory",
+      "verify_notes": "Register LstE.858747t1, 772 cm, last visit 05-dec-00. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A large green crown stands about 8 m from the point, at the roadside. No dated sign of life after 2007 found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "lkg_002",
+      "name": "The Great Ash of Västerlösa",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 694,
+      "location": {
+        "address": "hembygdsgården, Hölja, Västerlösa, Linköping",
+        "latitude": 58.419741,
+        "longitude": 15.3502,
+        "neighbourhood": "Västerlösa"
+      },
+      "story": "A trunk of 6.94 metres round is rare for an ash. Out of some 24,000 ashes in the lists of seven Swedish counties, only a handful are thicker. It stands at the local heritage farm of Västerlösa.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.94 metres round. It stands at the fork in the road beside the heritage farm.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Östergötland tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+      },
+      "access": "Seen from the road beside the heritage farm (hembygdsgård).",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstE.855419t1, Länsstyrelsen Östergötland tree inventory",
+      "verify_notes": "Register LstE.855419t1, 694 cm, last visit 2007-01-22. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Green crowns at the point. The girth is from 2007 and we found no later sign of life; ash dieback has killed many ashes in Sweden since.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

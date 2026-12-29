@@ -9,8 +9,8 @@
     <string name="push_off">알림이 꺼져 있어요</string>
     <string name="push_turn_on">알림 켜기</string>
     <string name="push_ask_title">내 나무 소식</string>
-    <string name="push_ask_message">주변의 특별한 나무, 새 사진, 하트 소식을 받아 보세요.</string>
-    <string name="push_ask_plain">내 나무가 지도에 올라가거나 누군가 내 사진에 하트를 누르면 알려 드려요.</string>
+    <string name="push_ask_message">주변의 특별한 나무, 새 사진, 좋아요 소식을 받아 보세요.</string>
+    <string name="push_ask_plain">내 나무가 지도에 올라가거나 누군가 내 사진을 좋아하면 알려 드려요.</string>
     <string name="push_continue">계속</string>
     <string name="push_sample_title">내 주변: 창덕궁 향나무</string>
     <string name="push_sample_body">약 750년 된 나무로, 하늘로 오르는 용에 비유되곤 해요.</string>
@@ -19,8 +19,8 @@
     <string name="push_sample_now">지금</string>
     <string name="push_ask_saved_title">누군가 이 나무를 찍으면 알려 드려요</string>
     <string name="push_ask_added_title">내 나무가 지도에 올라가면 알려 드려요</string>
-    <string name="push_ask_also_trees">하트와 주변의 특별한 나무 소식도 받아 볼 수 있어요.</string>
-    <string name="push_ask_also_likes">누군가 내 사진에 하트를 누를 때도 알려 드려요.</string>
+    <string name="push_ask_also_trees">좋아요와 주변의 특별한 나무 소식도 받아 볼 수 있어요.</string>
+    <string name="push_ask_also_likes">누군가 내 사진을 좋아할 때도 알려 드려요.</string>
     <string name="push_notify_me">알림 받기</string>
     <string name="push_sample_saved_title">저장한 나무의 새 사진이 있어요</string>
     <string name="perm_push_title">설정에서 알림을 켜세요</string>

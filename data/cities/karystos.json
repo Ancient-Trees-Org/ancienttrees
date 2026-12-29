@@ -1,0 +1,76 @@
+{
+  "city": "Karystos",
+  "country": "Greece",
+  "intro": "Karystos is a harbour town at the southern tip of the Greek island of Evia, under Mount Ochi. The mountain is known for its old sweet chestnuts, which grow high up near the summit. One that died many years ago still stands on an open slope, bare and grey, with the sea far below. The living ones grow in a forest at 900 to 1,100 metres.",
+  "status": "needs_curation",
+  "meta_description": "A dead sweet chestnut that still stands on an open slope of Mount Ochi, above Karystos on the Greek island of Evia, and the old chestnuts around it.",
+  "question_meta": "A dead sweet chestnut that still stands on an open slope of Mount Ochi, above Karystos on the Greek island of Evia, and the old chestnuts around it.",
+  "question_answer": "The tree on our map is a dead sweet chestnut that still stands on an open slope of Mount Ochi, above Karystos. The mountain also has a forest of very old living chestnuts near its summit.",
+  "question_context": "Karystos lies at the southern end of Evia, with Mount Ochi rising behind the town to almost 1,400 metres. The chestnut on our map died many years ago and has stayed upright on an open, stony slope. Its position is approximate. The mountain's living chestnuts grow in the Kastanologgos, a forest of about 60 hectares near the summit, between 900 and 1,100 metres up. The people who run a replanting project there estimate its trees at 200 to 450 years old, and write that the forest has lost half its cover in sixty years, with many dead trees still standing. A path from the village of Myloi climbs through chestnut woods to the mountain refuge at the edge of the forest, and a forest road also comes close. The walk from Myloi takes about four hours one way, by a Greek hiking account. Bring water and check the weather, because cloud settles on the mountain fast.",
+  "faq": [
+    {
+      "q": "Is the chestnut on the map alive?",
+      "a": "No. It has been dead for many years and still stands."
+    },
+    {
+      "q": "Are there living old chestnuts on Mount Ochi?",
+      "a": "Yes. The Kastanologgos forest near the summit has sweet chestnuts estimated at 200 to 450 years old."
+    },
+    {
+      "q": "How do you get to the chestnut forest?",
+      "a": "On foot by the path from Myloi, about four hours one way, or along the forest road towards the mountain refuge."
+    }
+  ],
+  "hero_tree_id": "kys_001",
+  "oldest_tree_id": "kys_001",
+  "trees": [
+    {
+      "id": "kys_001",
+      "name": "The Dead Chestnut of Mount Ochi",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "Dead for many years, by a visitor's account, and still standing",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Open slope of Mount Ochi, above Karystos, southern Evia",
+        "latitude": 38.07135,
+        "longitude": 24.47136,
+        "neighbourhood": "Mount Ochi"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "5126ec15-4f8a-45ad-9fa1-996fe64483bc",
+        "date": "2026-12-29",
+        "note": "The reader placed this pin on the map in the app (submission 936); not a GPS fix. It lies about 2 km north of the Kastanologgos forest."
+      },
+      "story": "This sweet chestnut is dead, and has been for many years, but it has never fallen. It stands bare on an open slope of Mount Ochi, high above the sea at the southern end of Evia. In the Kastanologgos, a forest near the summit, the trees are estimated at 200 to 450 years old.",
+      "how_to_recognise": "A bare grey chestnut standing alone on open stony ground, its thick trunk leaning and its branches swept to one side.",
+      "access": "Open mountain. The pin is approximate, so allow time to look for the tree. Mountain weather changes quickly up here and there is little shelter.",
+      "verified_sources": [
+        "A reader's photograph of the tree standing, sent through the app 2026-11-16 (submission 936)",
+        "https://www.ochi.gr/index.php/en/ochi/nature/chestnut_forest (the chestnut forest near the summit of Ochi)",
+        "https://reforestaction.com/en/magazine/greece-karystos-safeguard-chestnut-grove (trees estimated at 200 to 450 years)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "5126ec15-4f8a-45ad-9fa1-996fe64483bc",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "age_basis": "source",
+      "verify_notes": "2026-12-29 session: sent by a reader through the app 2026-11-16 (submission 936). Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there. Photograph viewed: a whole standing dead chestnut, grey and bare, leaning with a thick fluted trunk and swept branches on an open stony slope, the sea far below, daylight, colour. A STANDING DEAD TREE under the exception in rules/research.md: the photograph shows it standing and striking and the page says it is dead. Two further photographs show dead chestnuts that may be other trunks, so they are not used. The lead photograph and the reader's words are the only evidence for this one trunk.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kys_001-the-dead-chestnut-of-mount-ochi-5126ec15.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1194,
+        "height": 1537,
+        "source": "contributor",
+        "contributor_user_id": "p_1914fcf0f90ea6968f3cfe0c",
+        "sighting_id": "5126ec15-4f8a-45ad-9fa1-996fe64483bc",
+        "note": "Sent through the app 2026-11-16; viewed and approved 2026-12-29: a whole standing dead chestnut, grey and bare, leaning with a thick fluted trunk and swept branches on an open stony slope, the sea far below, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}
