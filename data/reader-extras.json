@@ -5511,6 +5511,29 @@
    },
    "tree": "victoria/vic_013"
   },
+  "c0379208-7e47-4f36-b7f5-3ce24bb368fa": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "reason": "person",
+     "verdict": "left_out",
+     "what": "somebody posing face-on in front of the tree"
+    },
+    "2": {
+     "date": "2026-12-29",
+     "file": "mrb_001-the-great-baobab-of-mirbat-c0379208-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "2": {
+     "feature": "the dark rotted hollow low in the trunk, edged by white-painted bark",
+     "in_new": "lower right of the trunk, beside the person's left arm",
+     "in_old": "low centre-left of the trunk, just above the white paint"
+    }
+   },
+   "tree": "mirbat/mrb_001"
+  },
   "c07c7ae8-48d1-4406-9571-1d8e4a7ed0da": {
    "extras": {
     "1": {

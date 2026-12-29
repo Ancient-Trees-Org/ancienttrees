@@ -26590,9 +26590,50 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole tree from the sand of a building site: a thick, twisted, deeply furrowed trunk on flaring roots, a ribbon tied round it, a broad crown of fine leaves on long hanging branches, site hoardings and plastic barriers behind, low sun, daylight, colour. Live as dubai/dxb_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "dubai/dxb_001"
+  },
+  {
+   "sighting_id": "c0379208-7e47-4f36-b7f5-3ce24bb368fa",
+   "user_id": "p_84f03edc300cfd4dd24e38eb",
+   "mine": false,
+   "name": "A tree I found",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 17.0562695,
+   "longitude": 54.6080633333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 8,
+   "photo": "p_84f03edc300cfd4dd24e38eb/C0379208-7E47-4F36-B7F5-3CE24BB368FA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/c0379208-7e47-4f36-b7f5-3ce24bb368fa-extra-1.jpg",
+    "out/sightings/c0379208-7e47-4f36-b7f5-3ce24bb368fa-extra-2.jpg"
+   ],
+   "extra_months": [
+    8,
+    8
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: looking up the whole lower tree from the boulders at its foot: a vast grey trunk, painted white for its lowest metre, breaking into thick curving limbs under a wide crown of fresh green leaves, limestone boulders in front, overcast daylight, colour. Nobody in the frame. Live as mirbat/mrb_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "mirbat/mrb_001"
   }
  ]
 }
