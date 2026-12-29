@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "bhb_001",
+  "oldest_tree_id": "bhb_001",
+  "city": "Braheberg",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "At 9.75 metres round, this is the stoutest oak in the county of Stockholm's list that we have found still in good health. It has been protected since 1921 and stands beside a farm track at the edge of the wood. Beside a farm track at the edge of a wood. In Sweden you may walk there; leave the car at the public road.",
+  "meta_description": "The Great Oak of Braheberg: At 9.75 metres round, this is the stoutest oak in the county of Stockholm's list that we have found still in good.",
+  "question_meta": "The remarkable tree we map in Braheberg: The Great Oak of Braheberg.",
+  "question_answer": "In Braheberg we map The Great Oak of Braheberg. Braheberg, Norrtälje, 9.75 metres round.",
+  "question_context": "The Great Oak of Braheberg was 9.75 metres round when it was measured in 2007. It has been a protected natural monument since 1921, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. Beside a farm track at the edge of a wood. In Sweden you may walk there; leave the car at the public road. The nearest other trees on our map are Sparbankseken, the Savings Bank Oak in Uppsala, about 30 km away in a straight line, and Vretatallen, the Toothache Pine in Uppsala, about 33 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit The Great Oak of Braheberg?",
+      "a": "Beside a farm track at the edge of a wood. In Sweden you may walk there; leave the car at the public road."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Braheberg?",
+      "a": "You can recognise it by the enormous trunk, 9.75 metres round. It stands on the wooded side of the track, about eight metres from it."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Great Oak of Braheberg was 9.75 metres round when it was measured in 2007."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bhb_001",
+      "name": "The Great Oak of Braheberg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 975,
+      "location": {
+        "address": "Braheberg, Norrtälje",
+        "latitude": 59.68445,
+        "longitude": 18.163132,
+        "neighbourhood": "Braheberg"
+      },
+      "story": "At 9.75 metres round, this is the stoutest oak in the county of Stockholm's list that we have found still in good health. It has been protected since 1921 and stands beside a farm track at the edge of the wood.",
+      "how_to_recognise": "You can recognise it by the enormous trunk, 9.75 metres round. It stands on the wooded side of the track, about eight metres from it.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2003341",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Beside a farm track at the edge of a wood. In Sweden you may walk there; leave the car at the public road.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstAB.30002483, Länsstyrelsen Stockholm tree inventory",
+      "verify_notes": "Register LstAB.30002483, 975 cm, last visit 2007-10-18. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Green crowns beside the track at the point. Healthy in 2007, no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
