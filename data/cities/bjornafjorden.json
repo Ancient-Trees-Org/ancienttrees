@@ -1,0 +1,63 @@
+{
+  "city": "Bjørnafjorden",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Bjørnafjorden lies south-east of Bergen, around the fjord of the same name. In the birch woods between Holdhus and Rennesvik grows a black alder that has been cut down to a stump several times and came back with up to ten trunks. It is more than eight metres around and has been protected since 1934. A small path leads to it.",
+  "meta_description": "The Holdhus Alder in Bjørnafjorden is 8.28 metres around, with up to ten trunks on one mossy base. Protected since 1934.",
+  "hero_tree_id": "bjf_001",
+  "oldest_tree_id": "bjf_001",
+  "question_meta": "The Holdhus Alder, protected since 1934, is the remarkable old tree of Bjørnafjorden. It measured 8.28 metres around in 2015.",
+  "question_answer": "The most remarkable old tree we know in Bjørnafjorden is the alder of Holdhus. It measured 8.28 metres around at chest height in 2015, counted around all its trunks, and it has been protected since 1934.",
+  "question_context": "Between 1920 and 1954 Norway protected a series of single trees under its first nature law, and this alder is one of them. Most of the others in the region are oaks and yews. The wood around it was probably grazed in the past, and perhaps mown.\n\nCutting an alder to a stump does not kill it. It grows new stems from the base, and after a few rounds the base itself becomes the monument. This one is crooked, full of small holes and covered in moss.\n\nThe oldest sign on the tree shows how long people have cared about it. It was fixed to the trunk after 1934, and the alder has since grown over it until almost nothing can be seen. A new sign hangs on one of the younger stems.\n\nThe tape gave 8.28 metres in 2015, but that number needs a note. It was taken at chest height, around all the stems together, and the base below is narrower.",
+  "faq": [
+    {
+      "q": "How do you get to the alder?",
+      "a": "On foot. A simple path branches off the path between Holdhus and Rennesvik."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age. The register only says that it bears the marks of great age."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bjf_001",
+      "name": "The Holdhus Alder",
+      "species": "Black Alder (Alnus glutinosa)",
+      "girth_cm": 828,
+      "location": {
+        "address": "Path between Holdhus and Rennesvik, Fusa",
+        "latitude": 60.220339,
+        "longitude": 5.824457,
+        "neighbourhood": "Holdhus"
+      },
+      "story": "This alder has almost swallowed its own sign. The old protection plate has nearly disappeared into the wood, so a new one was fixed to another stem. The tree was cut back to a stump several times in the past and came up again each time. What stands there now is a mossy base a metre high with eight to ten trunks on it, 8.28 metres around at chest height. It has been protected since 1934.",
+      "how_to_recognise": "You can recognise it by the crooked, mossy base with eight to ten trunks rising from it, and the protection sign on one of them. It stands beside a small path in birch wood.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002146"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002146"
+      },
+      "access": "Free, on foot. A simple path to the tree branches off the path between Holdhus and Rennesvik.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002146, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 1934. 8.28 m measured in 2015 around the group of stems; the base is narrower. Old, with some dead branches. Closed green forest at the point on imagery of May 2025, which cannot show the single tree; newest evidence of life is 2015.",
+      "location_site": "Holdhus",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "city": "Sandefjord",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Sandefjord has an oak that children use as a playhouse. Huvikeika stands in a housing estate where three roads meet, on the way to the Vesterøya peninsula. It is hollow, 5.70 metres around, and has a low, broad crown. It is free to see from the road. Two smaller oaks stand nearby. Children know it from the inside, because the hollow is big enough to play in.",
+  "meta_description": "Huvikeika in Sandefjord is a hollow oak 5.70 metres around, standing where three roads meet in a housing estate.",
+  "hero_tree_id": "sdf_001",
+  "oldest_tree_id": "sdf_001",
+  "question_meta": "The Huvik Oak, or Huvikeika, is Sandefjord's most remarkable old tree on our map, 5.70 metres around.",
+  "question_answer": "The most remarkable old tree we know in Sandefjord is Huvikeika, a hollow oak at the start of the Vesterøya peninsula. It is 5.70 metres around. Nobody has published its age.",
+  "question_context": "The hollow of an old oak usually fills with loose, rotten wood, and rare beetles live in it. In this one the floor is packed hard, because children play in it. The surveyor who came in 2010 wrote that down without complaint, and noted some rubbish too.\n\nTwo smaller oaks grow within about fifty metres.\n\nThe surveyor measured the openings as well. They are more than thirty centimetres wide, and the hollow does not reach the ground. The bark has cracks deeper than three centimetres, which is where lichens like to settle. A birch was growing towards the crown at the time and threatened to push into it.\n\nThe oak was described as vital and very large. It stands at the northern end of Vesterøya, one of the two long peninsulas south of the town, so you pass close to it on the way to the coast on that side of the fjord.",
+  "faq": [
+    {
+      "q": "Where is Huvikeika?",
+      "a": "At the junction of Kirkeveien, Øvre Huvikveien and Ferjeveien."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sdf_001",
+      "name": "The Huvik Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 570,
+      "location": {
+        "address": "Ferjeveien and Kirkeveien, Sandefjord",
+        "latitude": 59.120217,
+        "longitude": 10.239283,
+        "neighbourhood": "Huvik"
+      },
+      "story": "Children have played inside this oak so much that the rotten wood on its floor is packed hard. It stands in the middle of a housing estate, in its own corner where three roads meet. It is 5.70 metres around with a low, broad crown.",
+      "how_to_recognise": "You can recognise it by the low, broad crown and the hollow in the trunk. It stands in the junction of Kirkeveien, Øvre Huvikveien and Ferjeveien.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00080031"
+      ],
+      "access": "Free, beside the road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00080031, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Known as Huvikeika. Surveyed 2010: 570 cm, vital, hollow, used for play. Imagery of April 2025, before the leaves, shows a bare crown at the point; newest evidence of leaves is 2010.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

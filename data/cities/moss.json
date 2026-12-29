@@ -1,0 +1,130 @@
+{
+  "city": "Moss",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Moss lies on the east side of the Oslofjord, and the island of Jeløy is part of the town. Its big old oaks stand where people pass every day: in a park, beside a church and right on the pavement. Three of them are about six metres around. All three are free to see, and two are on Jeløy, a few hundred metres apart.",
+  "meta_description": "Three old oaks about six metres around in Moss, Norway: in Melløsparken, by Jeløy church and on the pavement of Helgerødgata.",
+  "hero_tree_id": "mss_001",
+  "oldest_tree_id": "mss_002",
+  "question_meta": "The oak of Melløsparken is described as one of the oldest trees in Moss. It is 5.96 metres around.",
+  "question_answer": "The county's oak survey calls the oak in Melløsparken one of the oldest trees in Moss. It is 5.96 metres around. The thickest of the three we list stands by Jeløy church, at 6.08 metres. Nobody has published an age for any of them.",
+  "question_context": "The oaks were measured by students from the university at Ås, for the county and the local farming office. They walked from tree to tree with a tape and a form that asked for the girth, the bark, the lichen and the hollows. The oak on Helgerødgata came out hollow, painted on and marked by fire, and still healthy.\n\nThe two on Jeløy are easy to combine. From Jeløy church it is a few hundred metres south to Helgerødgata. Melløsparken is on the mainland side of the town.\n\nTwo of the three were still sound when they were measured, without a visible hole. The smaller oak by Jeløy church, 5.43 metres around, has cables in its crown to hold the branches. The oak in Melløsparken had been pruned long ago, the ones by the church more recently.\n\nThere is a fourth old oak in the centre of Moss with a different story. Minneeika, the memorial oak by the town tower, was planted on 17 May 1914 to mark a hundred years of the Norwegian constitution.",
+  "faq": [
+    {
+      "q": "Can you walk past the oaks of Jeløy?",
+      "a": "Yes. The church and Helgerødgata lie a few hundred metres apart."
+    },
+    {
+      "q": "How old are the oaks?",
+      "a": "Nobody has published an age for any of the three."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mss_001",
+      "name": "The Oaks of Jeløy Church",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 608,
+      "location": {
+        "address": "Per Sivles vei, Jeløy, Moss",
+        "latitude": 59.436127,
+        "longitude": 10.636308,
+        "neighbourhood": "Jeløy"
+      },
+      "story": "Two giants stand less than fifty metres apart by Jeløy church. The larger is 6.08 metres around, the other 5.43. Both were healthy when they were measured, and the smaller one has cables in its crown.",
+      "how_to_recognise": "You can recognise it by its size, 6.08 metres round at the trunk. It stands on the edge of a lawn near the church, with the second oak about thirty metres to the southwest.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00104548",
+        "https://faktaark.naturbase.no/?id=BN00104571"
+      ],
+      "access": "Free to see from the lawn near the church.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00104548, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured by students of the university NMBU for the county in 2014-15: 608 cm, healthy; its neighbour BN00104571 543 cm with cabling. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+      "location_site": "Jeløy Church",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "mss_002",
+      "name": "The Oak of Melløsparken",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 596,
+      "location": {
+        "address": "Melløsparken, Moss",
+        "latitude": 59.423949,
+        "longitude": 10.66817,
+        "neighbourhood": "Melløs"
+      },
+      "story": "The county's survey calls this one of the oldest trees in Moss. It is 5.96 metres around and its bark is covered in lichen, and it was healthy when it was measured. It grows in the open in the south-west corner of the park.",
+      "how_to_recognise": "You can recognise it by the rough, lichen-covered trunk, 5.96 metres round. It stands in the south-west corner of Melløsparken.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00104500"
+      ],
+      "access": "Free. In a public park.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00104500, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured by students of the university NMBU for the county in 2014-15: 596 cm, no visible hole, healthy, 'one of the oldest trees in Moss'. Aerial imagery of July 2025 shows several green crowns around the point.",
+      "location_site": "Melløsparken",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "mss_003",
+      "name": "The Oak of Helgerødgata",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 594,
+      "location": {
+        "address": "Helgerødgata, Jeløy, Moss",
+        "latitude": 59.4332,
+        "longitude": 10.637735,
+        "neighbourhood": "Jeløy"
+      },
+      "story": "This hollow oak has been tagged with paint and marked by fire, and it was still thriving at the last measurement. It is 5.94 metres around and hangs over the street in front of the Adventist church.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, 5.94 metres round, right beside the road. It stands in front of the Adventist church on Helgerødgata.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00104415"
+      ],
+      "access": "Free, from the pavement.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00104415, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured by students of the university NMBU for the county in 2014-15: 594 cm, hollow, healthy, tagged, litter and burn marks. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+      "location_site": "Adventist church",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

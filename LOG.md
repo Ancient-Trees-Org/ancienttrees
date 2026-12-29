@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-29 session: 25 trees picked from Norway's national register
+
+- **New in the app: 25 trees in 16 places**, Norway from 47 to 72. Oslo 3 (now 13), Horten 3, Moss 3, Drammen 3, Skien 2, and one each in Kvam, Leikanger, Stavern, Kristiansand, Risør, Sandefjord, Bjørnafjorden, Gran, Vardø, Ringerike and Holmsbu.
+- **The best three**: the Berge Oak in Hardanger, 10.6 metres round with a rowan growing in it; the gallows pine near Hønefoss, which lost its iron collar in the winter of 2026; and the oak of Holmsbu that a colony of painters put on canvas and the village saved.
+- **Seven have a photograph** (Oslo 3, Drammen, Stavern, Vardø, Hønefoss). The register's own photographs state no licence. Nothing usable was found for this morning's 17; the search failed for four of them (the Jutul Pine and three in Stavanger).
+- **Life checks**: nearly all rest on aerial photographs of 2023 to 2025. Weakest: the Holdhus Alder (last seen 2015, closed wood from above) and the Huvik Oak (bare crown in April 2025). Nobody checked whether the Gannestad park is always open.
+- **Left out, 18 kept as leads**: on farms without a view shown (Nes on Jeløy 7.14 m, Rød 7.2 m), probably gone (Slagen church, Arenfeldts vei), or too ordinary. The Veholt oak is dead.
+- The register holds 20,571 old trees; about 190 more or less fit what we look for (four metres round, top grade, near a church, park, school or path). Kept in data/research/norway-register-shortlist.json.
+- App first, no web page. Norway is closed again for our own research. Not checked: the deploy and the live app.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.

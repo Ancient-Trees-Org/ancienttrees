@@ -3031,6 +3031,15 @@ plain JSON with species, girth, health and setting. The list comes from
 with `naturtype='D12'` (large old trees): 309 in Bergen, 33 in Trondheim, 264 in
 Stavanger municipality. Same licence, NLOD. Works for all of Norway.
 
+**Used for the whole country on 2026-12-29 (25 trees).** 20,571 large old trees and
+237 natural monuments, fetched in under a minute with `returnGeometry=false`; the
+coordinate comes per tree from the same query with `returnGeometry=true&outSR=4326`.
+The shortlist of 903 records with a girth of 4 m or more is kept in
+data/research/norway-register-shortlist.json; 187 of them are top-graded and mention
+a church, park, school or path (49 of 5 m or more). Girths are read from free text, so
+open the fact sheet first. A quick sign of life: Esri World Imagery tiles (z18) with
+the date from its identify call, 2023 to 2025 for most of the south.
+
 ## Edmonton, Alberta: found, stalled on licence and reliability (2026-08-23)
 
 `scout_next.py --target` moved to Edmonton next (#67, not published, no

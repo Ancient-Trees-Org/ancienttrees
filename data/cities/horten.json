@@ -59,6 +59,111 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "htn_002",
+      "name": "The Vollen Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 990,
+      "location": {
+        "address": "Vollen, Karljohansvern, Horten",
+        "latitude": 59.426185,
+        "longitude": 10.493597,
+        "neighbourhood": "Karljohansvern"
+      },
+      "story": "Fire has burned inside this oak, and it still stands. The trunk is 9.90 metres around, which makes it one of the largest oaks in Norway. It splits into heavy limbs that are propped up and tied together so the tree does not tear itself apart. The hollows are big and open, and the scorch marks are on the inside.",
+      "how_to_recognise": "You can recognise it by the props and ties holding its heavy limbs, and by the open hollows. It stands on the overgrown southern edge of the Vollen green.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00122332"
+      ],
+      "access": "Free. On the edge of the Vollen green at Karljohansvern.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00122332, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2020: 990 cm, bark ridges to 80 mm, limbs propped and tied, traces of fire inside. Aerial imagery (Esri World Imagery) of August 2023 shows a green crown at the point.",
+      "location_site": "Vollen",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "htn_003",
+      "name": "The Gannestad Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 810,
+      "location": {
+        "address": "Gannestadveien 7, Borre",
+        "latitude": 59.381152,
+        "longitude": 10.450751,
+        "neighbourhood": "Borre"
+      },
+      "story": "Somebody once poured concrete into this oak to save it. It is 8.10 metres around, with large hollows, and the survey of 2020 still called it healthy. Three other big oaks share the park of the former nursing home, one of them 6.50 metres around.",
+      "how_to_recognise": "You can recognise it by the trunk, the thickest of the four oaks in the park at 8.10 metres round. It stands beside the old nursing home at Gannestad.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00122346"
+      ],
+      "access": "In the park of the former nursing home. Whether the grounds are always open was not checked.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00122346, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2020: 810 cm, healthy, supports fitted, concrete in some hollows. Second oak BN00122345: 650 cm. Aerial imagery of August 2023 shows several crowns, the nearest about ten metres north of the point, so the pin is approximate.",
+      "location_site": "Gannestad",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "htn_004",
+      "name": "The Rørestrand Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 560,
+      "location": {
+        "address": "Kyststien, Rørestrand, Horten",
+        "latitude": 59.399264,
+        "longitude": 10.480283,
+        "neighbourhood": "Rørestrand"
+      },
+      "story": "The branches of this oak reach all the way down to the ground. It stands in the open beside the coastal path and is a landmark in Horten. The trunk is 5.60 metres around. About two metres up, where a branch once broke off, a large hollow opens. It was filled with concrete at some point, and there has been a fire inside it too.",
+      "how_to_recognise": "You can recognise it by the wide, low crown with branches touching the ground, and the protection sign. It stands on the green beside the coastal path.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00122353"
+      ],
+      "access": "Free, beside the coastal path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00122353, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2020: 560 cm, known landmark, sign on the tree. Aerial imagery (Esri World Imagery) of August 2023 shows a green crown at the point.",
+      "location_site": "Kyststien",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

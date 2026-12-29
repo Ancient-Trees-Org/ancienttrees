@@ -4977,6 +4977,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e5/Skalstad_naturminne_i_Drammen.jpg": {
+   "base": "drm_001-the-skalstad-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/33/Naturdenkmal_Zerr-Eiche_%28Quercus_Cerris%29_Trinitatisplatz_1%2C_Dresden_im_Fr%C3%BChling.jpg": {
    "base": "dre_001-the-zerr-eiche-of-trinitatisplatz",
    "widths": [
@@ -9285,6 +9291,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fredriksvern-medium-eik-Birgit-Broso.jpg": {
+   "base": "lvk_002-the-commandant-s-oaks-of-stavern",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/lvg_001-heritage-oak-of-grant-hall.jpg": {
    "base": "lvg_001-heritage-oak-of-grant-hall",
    "widths": [
@@ -13438,6 +13450,24 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9f/John_Collets_alle_6_naturminne_01.jpg": {
+   "base": "osl_011-the-oak-of-john-colletts-plass",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sognsveien_92.jpg": {
+   "base": "osl_012-the-oaks-of-solvang",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/04/Risall%C3%A9en_8B_naturminne_02.jpg": {
+   "base": "osl_013-the-oak-of-risall-en",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/osw_001-aston-oak.jpg": {
    "base": "osw_001-aston-oak",
    "widths": [
@@ -14988,6 +15018,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/ff/Koks_Kan%C4%81lmalas_apst%C4%81d%C4%ABjumos.jpg": {
    "base": "rig_005-the-kan-lmalas-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b5/Galgefurua%2C_Ringerike.jpg": {
+   "base": "rgk_001-galgefurua-the-gallows-pine",
    "widths": [
     500
    ]
@@ -18455,6 +18491,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/285868299/large.jpg": {
    "base": "van_010-the-lovers-walk-redcedar",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/04/Commander%27s_residence_at_Vard%C3%B8hus_Fortress.jpg": {
+   "base": "vdo_001-rogna-the-rowan-of-vard-hus",
    "widths": [
     500
    ]

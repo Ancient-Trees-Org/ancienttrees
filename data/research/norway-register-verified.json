@@ -1,0 +1,795 @@
+[
+ {
+  "id": "osl_011",
+  "slug": "oslo",
+  "name": "The Oak of John Colletts plass",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "John Colletts plass, Oslo",
+   "latitude": 59.940855,
+   "longitude": 10.73018,
+   "neighbourhood": "Ullevål Hageby"
+  },
+  "story": "This oak has a whole lawn to itself beside a tram stop, and it uses the room. Its lowest branches spread out close to the grass. It was protected on 2 July 1965.",
+  "how_to_recognise": "You can recognise it by the wide crown on a sloping lawn, behind a low black fence. It stands on the east side of John Colletts plass, close to the tram stop.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002162",
+   "https://no.wikipedia.org/wiki/John_Colletts_all%C3%A9_(Oslo)"
+  ],
+  "access": "Free to see from the pavement at John Colletts plass.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002162, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 2 July 1965 (Naturbase; no.wikipedia, John Colletts allé). Photographed in full leaf on 16 August 2023. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "location_site": "John Colletts plass",
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002162"
+  }
+ },
+ {
+  "id": "osl_012",
+  "slug": "oslo",
+  "name": "The Oaks of Solvang",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Sognsveien 94, Oslo",
+   "latitude": 59.955095,
+   "longitude": 10.730493,
+   "neighbourhood": "Sogn"
+  },
+  "story": "Two protected oaks stand at the edge of the Solvang allotment gardens, among painted garden cabins. The register once listed them as Sognsveien 92. That is the name you will still find on older lists.",
+  "how_to_recognise": "You can recognise it by the two oaks beside the road, with small red and yellow cabins behind them. They stand at Sognsveien 94, by the allotments.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002164"
+  ],
+  "access": "Free to see from Sognsveien.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002164, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Two oaks, formerly named Sognsveien 92 naturminne. Photographed 10 May 2016 and 29 December 2023. The point is the middle of the protected area with both trees. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "location_site": "Solvang kolonihager",
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002164"
+  }
+ },
+ {
+  "id": "osl_013",
+  "slug": "oslo",
+  "name": "The Oak of Risalléen",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Risalléen 6, Oslo",
+   "latitude": 59.944839,
+   "longitude": 10.703637,
+   "neighbourhood": "Ris"
+  },
+  "story": "The register moved this oak to another garden. It was protected in 1953 as the oak of Risalléen 8B, but it actually grows on the plot of number 6. In 1992 it was put at 250 to 300 years old. It has a few hollows, which suits the insects, and it was found to be in very good condition.",
+  "how_to_recognise": "You can recognise it by the tall crown over the narrow lane, taller than the houses on either side. It stands on the plot of Risalléen 6.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002172",
+   "https://no.wikipedia.org/wiki/Risall%C3%A9en_8B_naturminne"
+  ],
+  "access": "In a private garden. Look from the lane and do not enter.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002172, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 26 June 1953; 250 to 300 years in 1992 (no.wikipedia). Photographed 28 December 2023 from the lane. Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+  "age_estimate": "about 280 to 330 years",
+  "age_min": 284,
+  "age_max": 334,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002172"
+  }
+ },
+ {
+  "id": "htn_002",
+  "slug": "horten",
+  "name": "The Vollen Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Vollen, Karljohansvern, Horten",
+   "latitude": 59.426185,
+   "longitude": 10.493597,
+   "neighbourhood": "Karljohansvern"
+  },
+  "story": "Fire has burned inside this oak, and it still stands. The trunk is 9.90 metres around, which makes it one of the largest oaks in Norway. It splits into heavy limbs that are propped up and tied together so the tree does not tear itself apart. The hollows are big and open, and the scorch marks are on the inside.",
+  "how_to_recognise": "You can recognise it by the props and ties holding its heavy limbs, and by the open hollows. It stands on the overgrown southern edge of the Vollen green.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00122332"
+  ],
+  "access": "Free. On the edge of the Vollen green at Karljohansvern.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00122332, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2020: 990 cm, bark ridges to 80 mm, limbs propped and tied, traces of fire inside. Aerial imagery (Esri World Imagery) of August 2023 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 990,
+  "location_site": "Vollen"
+ },
+ {
+  "id": "htn_003",
+  "slug": "horten",
+  "name": "The Gannestad Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Gannestadveien 7, Borre",
+   "latitude": 59.381152,
+   "longitude": 10.450751,
+   "neighbourhood": "Borre"
+  },
+  "story": "Somebody once poured concrete into this oak to save it. It is 8.10 metres around, with large hollows, and the survey of 2020 still called it healthy. Three other big oaks share the park of the former nursing home, one of them 6.50 metres around.",
+  "how_to_recognise": "You can recognise it by the trunk, the thickest of the four oaks in the park at 8.10 metres round. It stands beside the old nursing home at Gannestad.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00122346"
+  ],
+  "access": "In the park of the former nursing home. Whether the grounds are always open was not checked.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00122346, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2020: 810 cm, healthy, supports fitted, concrete in some hollows. Second oak BN00122345: 650 cm. Aerial imagery of August 2023 shows several crowns, the nearest about ten metres north of the point, so the pin is approximate.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 810,
+  "location_site": "Gannestad"
+ },
+ {
+  "id": "htn_004",
+  "slug": "horten",
+  "name": "The Rørestrand Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Kyststien, Rørestrand, Horten",
+   "latitude": 59.399264,
+   "longitude": 10.480283,
+   "neighbourhood": "Rørestrand"
+  },
+  "story": "The branches of this oak reach all the way down to the ground. It stands in the open beside the coastal path and is a landmark in Horten. The trunk is 5.60 metres around. About two metres up, where a branch once broke off, a large hollow opens. It was filled with concrete at some point, and there has been a fire inside it too.",
+  "how_to_recognise": "You can recognise it by the wide, low crown with branches touching the ground, and the protection sign. It stands on the green beside the coastal path.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00122353"
+  ],
+  "access": "Free, beside the coastal path.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00122353, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2020: 560 cm, known landmark, sign on the tree. Aerial imagery (Esri World Imagery) of August 2023 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 560,
+  "location_site": "Kyststien"
+ },
+ {
+  "id": "mss_001",
+  "slug": "moss",
+  "name": "The Oaks of Jeløy Church",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Per Sivles vei, Jeløy, Moss",
+   "latitude": 59.436127,
+   "longitude": 10.636308,
+   "neighbourhood": "Jeløy"
+  },
+  "story": "Two giants stand less than fifty metres apart by Jeløy church. The larger is 6.08 metres around, the other 5.43. Both were healthy when they were measured, and the smaller one has cables in its crown.",
+  "how_to_recognise": "You can recognise it by its size, 6.08 metres round at the trunk. It stands on the edge of a lawn near the church, with the second oak about thirty metres to the southwest.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00104548",
+   "https://faktaark.naturbase.no/?id=BN00104571"
+  ],
+  "access": "Free to see from the lawn near the church.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00104548, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured by students of the university NMBU for the county in 2014-15: 608 cm, healthy; its neighbour BN00104571 543 cm with cabling. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 608,
+  "location_site": "Jeløy Church"
+ },
+ {
+  "id": "mss_002",
+  "slug": "moss",
+  "name": "The Oak of Melløsparken",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Melløsparken, Moss",
+   "latitude": 59.423949,
+   "longitude": 10.66817,
+   "neighbourhood": "Melløs"
+  },
+  "story": "The county's survey calls this one of the oldest trees in Moss. It is 5.96 metres around and its bark is covered in lichen, and it was healthy when it was measured. It grows in the open in the south-west corner of the park.",
+  "how_to_recognise": "You can recognise it by the rough, lichen-covered trunk, 5.96 metres round. It stands in the south-west corner of Melløsparken.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00104500"
+  ],
+  "access": "Free. In a public park.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00104500, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured by students of the university NMBU for the county in 2014-15: 596 cm, no visible hole, healthy, 'one of the oldest trees in Moss'. Aerial imagery of July 2025 shows several green crowns around the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 596,
+  "location_site": "Melløsparken"
+ },
+ {
+  "id": "mss_003",
+  "slug": "moss",
+  "name": "The Oak of Helgerødgata",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Helgerødgata, Jeløy, Moss",
+   "latitude": 59.4332,
+   "longitude": 10.637735,
+   "neighbourhood": "Jeløy"
+  },
+  "story": "This hollow oak has been tagged with paint and marked by fire, and it was still thriving at the last measurement. It is 5.94 metres around and hangs over the street in front of the Adventist church.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, 5.94 metres round, right beside the road. It stands in front of the Adventist church on Helgerødgata.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00104415"
+  ],
+  "access": "Free, from the pavement.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00104415, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured by students of the university NMBU for the county in 2014-15: 594 cm, hollow, healthy, tagged, litter and burn marks. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 594,
+  "location_site": "Adventist church"
+ },
+ {
+  "id": "kvm_002",
+  "slug": "kvam",
+  "name": "The Berge Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Berge, Tørvikbygd",
+   "latitude": 60.312847,
+   "longitude": 6.165091,
+   "neighbourhood": "Tørvikbygd"
+  },
+  "story": "A fair-sized rowan grows out of the trunk of this oak. The trunk itself is 10.6 metres around, hollow and open on one side, and it competes for the title of thickest tree in Norway. It stayed low because farmers kept cutting its branches back. It stands just outside the protected landscape of Berge, where 106 big old oaks were counted, most of them pollarded in the same way.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, open on one side, with a rowan growing in it. It stands in open pasture at the edge of a field.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002178",
+   "https://no.wikipedia.org/wiki/Berge_landskapsvernomr%C3%A5de"
+  ],
+  "access": "In grazing land at Berge. Close any gate behind you and keep dogs on a lead.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002178, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 1930. 10.6 m measured in 2014; an older figure is 9.3 m. An arborist follows it up regularly. 106 old oaks: management plan for Berge landskapsvernområde, 2013. Aerial imagery (Esri World Imagery) of June 2023 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1060,
+  "location_site": "Berge",
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002178"
+  }
+ },
+ {
+  "id": "sog_002",
+  "slug": "sogndal",
+  "name": "The State Elm of Leikanger",
+  "species": "Wych Elm (Ulmus glabra)",
+  "location": {
+   "address": "Sognefjordvegen, Leikanger",
+   "latitude": 61.186021,
+   "longitude": 6.825347,
+   "neighbourhood": "Leikanger"
+  },
+  "story": "Locals call it Statsalmen, the State Elm, because it grows in front of the old government offices. When those were extended in 2013, the diggers had to work around it. It is 5.50 metres around, without a hollow, and it has never been pollarded.",
+  "how_to_recognise": "You can recognise it by the tall single trunk, 5.50 metres round. It stands alone in the strip of park between the old Statens Hus and the main road.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00099871"
+  ],
+  "access": "Free, from the pavement of the main road.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00099871, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2013: 550 cm, healthy, no hollow, never pollarded, care taken during the building work. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 550,
+  "location_site": "Statens Hus"
+ },
+ {
+  "id": "bjf_001",
+  "slug": "bjornafjorden",
+  "name": "The Holdhus Alder",
+  "species": "Black Alder (Alnus glutinosa)",
+  "location": {
+   "address": "Path between Holdhus and Rennesvik, Fusa",
+   "latitude": 60.220339,
+   "longitude": 5.824457,
+   "neighbourhood": "Holdhus"
+  },
+  "story": "This alder has almost swallowed its own sign. The old protection plate has nearly disappeared into the wood, so a new one was fixed to another stem. The tree was cut back to a stump several times in the past and came up again each time. What stands there now is a mossy base a metre high with eight to ten trunks on it, 8.28 metres around at chest height. It has been protected since 1934.",
+  "how_to_recognise": "You can recognise it by the crooked, mossy base with eight to ten trunks rising from it, and the protection sign on one of them. It stands beside a small path in birch wood.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002146"
+  ],
+  "access": "Free, on foot. A simple path to the tree branches off the path between Holdhus and Rennesvik.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002146, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 1934. 8.28 m measured in 2015 around the group of stems; the base is narrower. Old, with some dead branches. Closed green forest at the point on imagery of May 2025, which cannot show the single tree; newest evidence of life is 2015.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 828,
+  "location_site": "Holdhus",
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002146"
+  }
+ },
+ {
+  "id": "gkl_001",
+  "slug": "gran",
+  "name": "The Klæstad Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Klæstad, Grymyr",
+   "latitude": 60.335744,
+   "longitude": 10.423056,
+   "neighbourhood": "Grymyr"
+  },
+  "story": "One branch of this oak leaves the trunk a metre above the ground, and others reach twelve metres out to the side. It is 5.95 metres around where it could be measured, though the trunk is so lumpy that no two people will agree. It is hollow, and the survey calls it the second largest oak known in Innlandet. It was probably planted at the edge of the Klæstad farmyard, before the farm was moved around 1760.",
+  "how_to_recognise": "You can recognise it by the branch that leaves the trunk a metre above the ground. It stands above the field at Klæstad, beside a path with an information board about big trees.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00120030"
+  ],
+  "access": "Free. A walking path passes the tree.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00120030, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2019: 595 cm, hollow, second largest known in Innlandet, path with information board; planting before about 1760 is the survey's inference with Tron Klæstad. Imagery of September 2023 shows a large crown about ten metres north-east of the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 595,
+  "location_site": "Klæstad"
+ },
+ {
+  "id": "skn_001",
+  "slug": "skien",
+  "name": "The Dyrendal Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Nedre Frydenlund 32, Klyve, Skien",
+   "latitude": 59.14892,
+   "longitude": 9.625451,
+   "neighbourhood": "Klyve"
+  },
+  "story": "A car park was laid out around this oak, and it still has a crown spreading in every direction. The inspector who checked the protected trees of the region in 2022 called it a magnificent tree. It has been protected since 1968.",
+  "how_to_recognise": "You can recognise it by the broad, even crown between the road and the car park. It stands alone at Klyve.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002189"
+  ],
+  "access": "Free to see from the road and the car park.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002189, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 6 June 1968. 2022 inspection: magnificent tree with a wide crown in all directions. Aerial imagery (Esri World Imagery) of August 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002189"
+  }
+ },
+ {
+  "id": "skn_002",
+  "slug": "skien",
+  "name": "The Melfald Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Melfall, Skien",
+   "latitude": 59.18967,
+   "longitude": 9.478833,
+   "neighbourhood": "Melfall"
+  },
+  "story": "The big low branches of this oak begin only two and a half metres above the ground. It stands alone in farmland next to a riding arena, 4.90 metres around. In 2022 an inspector called it a magnificent tree. When it was protected, the local power company kept the right to trim it for the line running past.",
+  "how_to_recognise": "You can recognise it by the wide crown on its own in the open, with branches starting low. It stands beside a riding arena, north of road 36.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002052",
+   "https://faktaark.naturbase.no/?id=BN00070921"
+  ],
+  "access": "On farmland. Look from the edge of the riding arena and stay off the crops.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002052, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "490 cm at the 2010 survey (BN00070921). 2022 inspection: magnificent, crown wide in all directions, starting about 2.5 m up. Aerial imagery of September 2021 shows the crown.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 490,
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002052"
+  }
+ },
+ {
+  "id": "drm_001",
+  "slug": "drammen",
+  "name": "The Skalstad Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Stubberudveien, Skalstad, Konnerud",
+   "latitude": 59.725418,
+   "longitude": 10.127089,
+   "neighbourhood": "Konnerud"
+  },
+  "story": "Young wood has grown up around this oak, but the trunk gives it away. At its narrowest it is 5.50 metres around. It was protected on 26 June 1967 and grows a few metres from the road at the Skalstad junction.",
+  "how_to_recognise": "You can recognise it by the thick trunk among much thinner trees. It stands a few metres from Stubberudveien, at the Skalstad junction west of Konnerud.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00076882",
+   "https://commons.wikimedia.org/wiki/File:Skalstad_naturminne_i_Drammen.jpg"
+  ],
+  "access": "Free to see from the road.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00076882, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "550 cm at the narrowest point below chest height. Protected 26 June 1967 (caption of the Commons photograph of 2022). Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 550
+ },
+ {
+  "id": "drm_002",
+  "slug": "drammen",
+  "name": "The Elms of Bragernes Church",
+  "species": "Wych Elm (Ulmus glabra)",
+  "location": {
+   "address": "Bragernes kirke, Drammen",
+   "latitude": 59.746378,
+   "longitude": 10.205699,
+   "neighbourhood": "Bragernes"
+  },
+  "story": "Five old elms stand together on one lawn below Bragernes church, in the middle of Drammen. They are between 3.80 and 4.50 metres around and were pollarded many years ago. At least one is hollow.",
+  "how_to_recognise": "You can recognise it by the five thick, once pollarded elms on one lawn. They stand in the park south-west of Bragernes church.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00116524"
+  ],
+  "access": "Free. In the park beside the church.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00116524, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed about 2015: five elms, 380 to 450 cm, vital, at least one hollow. Imagery of May 2025 shows green crowns on the lawn, though the number still standing cannot be counted from above.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 450,
+  "location_site": "Bragernes Church"
+ },
+ {
+  "id": "drm_003",
+  "slug": "drammen",
+  "name": "The Svelvik Church Oak",
+  "species": "Oak (Quercus sp.)",
+  "location": {
+   "address": "Svelvik kirke, Svelvik",
+   "latitude": 59.613329,
+   "longitude": 10.405936,
+   "neighbourhood": "Svelvik"
+  },
+  "story": "You could lose a finger in the bark of this oak, with furrows up to ten centimetres deep. It grows in the middle of Svelvik's churchyard and is 4.30 metres around. The surveyor thought it was a sessile oak but did not call it certain.",
+  "how_to_recognise": "You can recognise it at once, the only big tree in the middle of the churchyard. The furrows in its bark are up to ten centimetres deep.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00117323"
+  ],
+  "access": "Free. In the churchyard.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00117323, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "430 cm, bark furrows 10 cm, vital, 'assumed' sessile oak. Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 430,
+  "location_site": "Svelvik Church"
+ },
+ {
+  "id": "lvk_002",
+  "slug": "larvik",
+  "name": "The Commandant's Oaks of Stavern",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Fredriksvern verft, Stavern",
+   "latitude": 58.996675,
+   "longitude": 10.037387,
+   "neighbourhood": "Stavern"
+  },
+  "story": "Two oaks were part of the commandant's garden at Fredriksvern, the old naval yard of Stavern. They were protected in 1930 together with a lime and two ash trees elsewhere in the yard. They were measured again in 2022, the northern oak at 3.24 metres around and the southern one at 3.51.",
+  "how_to_recognise": "You can recognise it by the two broad oaks side by side, seen between low red wooden buildings with tiled roofs. They stand in the garden of the commandant's house.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002111",
+   "https://no.wikipedia.org/wiki/Fredriksvern_verft_naturminne"
+  ],
+  "access": "The yard at Fredriksvern is open to walk through. The oaks stand in the garden of the commandant's house.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002111, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 1930. 2022: 3.24 and 3.51 m; 17 m high in 1991. The pin is the western of the register's three areas, which matches the two crowns on imagery of May 2025. Photograph of 19 May 2011.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 351,
+  "height_m": 17,
+  "location_site": "Fredriksvern verft",
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002111"
+  }
+ },
+ {
+  "id": "krd_001",
+  "slug": "kristiansand",
+  "name": "The Oaks of Egelunden",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Egelunden, Grim, Kristiansand",
+   "latitude": 58.151196,
+   "longitude": 7.971516,
+   "neighbourhood": "Grim"
+  },
+  "story": "Egelunden means the oak grove, and the name still fits. This corner of Kristiansand is a small park full of thick and hollow oaks, with a ball field in the middle. Two of the thickest are 4.60 metres around. One has two stems and the other three.",
+  "how_to_recognise": "You can recognise it by the double trunk, 4.60 metres round, with two small holes near the roots. It stands in Egelunden, between the railway and the houses.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00076744",
+   "https://faktaark.naturbase.no/?id=BN00076759"
+  ],
+  "access": "Free. In a public park.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00076744, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "460 cm, double-stemmed, healthy; second oak BN00076759 460 cm, triple-stemmed. Aerial imagery (Esri World Imagery) of August 2023 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 460,
+  "location_site": "Egelunden"
+ },
+ {
+  "id": "rsr_001",
+  "slug": "risor",
+  "name": "The Churchyard Elm of Risør",
+  "species": "Wych Elm (Ulmus glabra)",
+  "location": {
+   "address": "Risør kirkegård, Krags gate, Risør",
+   "latitude": 58.718641,
+   "longitude": 9.225444,
+   "neighbourhood": "Risør"
+  },
+  "story": "Part of this elm is already dead wood, and the caretakers of the cemetery keep it standing. It is 4.60 metres around. The bark has come off in places and the trunk is probably hollow, but it still had a green crown in the summer of 2025.",
+  "how_to_recognise": "You can recognise it by the bare patches on the trunk where the bark has gone. It stands among the graves in the cemetery near the centre of Risør.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00104649"
+  ],
+  "access": "Free. In the cemetery.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00104649, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 11 September 2014: 460 cm, dead wood showing, probably hollow, pruned by the cemetery keepers. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 460,
+  "location_site": "Risør Cemetery"
+ },
+ {
+  "id": "sdf_001",
+  "slug": "sandefjord",
+  "name": "The Huvik Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Ferjeveien and Kirkeveien, Sandefjord",
+   "latitude": 59.120217,
+   "longitude": 10.239283,
+   "neighbourhood": "Huvik"
+  },
+  "story": "Children have played inside this oak so much that the rotten wood on its floor is packed hard. It stands in the middle of a housing estate, in its own corner where three roads meet. It is 5.70 metres around with a low, broad crown.",
+  "how_to_recognise": "You can recognise it by the low, broad crown and the hollow in the trunk. It stands in the junction of Kirkeveien, Øvre Huvikveien and Ferjeveien.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00080031"
+  ],
+  "access": "Free, beside the road.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00080031, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Known as Huvikeika. Surveyed 2010: 570 cm, vital, hollow, used for play. Imagery of April 2025, before the leaves, shows a bare crown at the point; newest evidence of leaves is 2010.",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 570
+ },
+ {
+  "id": "vdo_001",
+  "slug": "vardo",
+  "name": "Rogna, the Rowan of Vardøhus",
+  "species": "Rowan (Sorbus aucuparia)",
+  "location": {
+   "address": "Vardøhus festning, Vardø",
+   "latitude": 70.37222,
+   "longitude": 31.09548,
+   "neighbourhood": "Vardøhus"
+  },
+  "story": "Every winter this rowan is wrapped up against the cold and the salt wind. In June children from the kindergarten unpack it at an official ceremony. No trees grow by themselves in Vardø, in the far north-east of Norway, and this one has a name of its own, Rogna, the rowan. In fact it is three small trees. The original was planted in the 1950s, beside the house of the fortress commander.",
+  "how_to_recognise": "You can recognise it by the yellow wooden house behind it. It stands beside the front steps of the commandant's house, inside the fortress. In winter, look for the wrapping.",
+  "verified_sources": [
+   "https://lokalhistoriewiki.no/wiki/Vard%C3%B8hus_festning_(kulturminnel%C3%B8ype)",
+   "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_at_Vard%C3%B8hus_Fortress,_Vard%C3%B8.jpg"
+  ],
+  "access": "Inside Vardøhus Fortress. Check the opening hours of the fortress before you go.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "aerial imagery",
+   "ref": "Front of the commandant's house on Esri World Imagery, August 2024",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Lokalhistoriewiki: wrapped each winter, unwrapped by kindergarten children in June, in practice three trees. The 1950s planting comes from a Commons caption (Hans Olav Lien, 2007). The tree in the photograph of 11 August 2020 is young. The pin is placed from aerial imagery of August 2024 beside the house.",
+  "age_min": null,
+  "age_max": null,
+  "location_site": "Vardøhus Fortress"
+ },
+ {
+  "id": "rgk_001",
+  "slug": "ringerike",
+  "name": "Galgefurua, the Gallows Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "location": {
+   "address": "Tandbergmoveien, Tanbergmoen, Hønefoss",
+   "latitude": 60.14529,
+   "longitude": 10.27567,
+   "neighbourhood": "Tanbergmoen"
+  },
+  "story": "Until the winter of 2026 a hand-forged iron collar hung in this pine. Then the branch snapped, and the Ringerike museum took it in to dry. The place of execution for the district was moved to this heath in 1710, and in 1805 a murderer was beheaded here while people climbed the trees to watch. Tradition says the pine was the gallows. In 1998 it was put at only about 190 years old, so the real one may have been another tree. It is seven metres high and thoroughly crooked.",
+  "how_to_recognise": "You can recognise it by the dense, crooked crown, only about seven metres high. It stands by the fence of a house on Tanbergmoen, beside the old drill ground.",
+  "verified_sources": [
+   "https://www.heftet-ringerike.com/images/heftene/2001_heftet.pdf",
+   "https://no.wikipedia.org/wiki/Galgefurua"
+  ],
+  "access": "Beside a private house. Look from the open ground and do not enter the garden.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "photo GPS",
+   "ref": "Geotag of File:Galgefurua, Ringerike.jpg, 27 November 2020",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Olav Skard in Heftet Ringerike 2001: 7 m high, trunk about 0.8 m across, collar in a branch 4 m up, executions, 1710. no.wikipedia: about 190 years in 1998 (Riksantikvaren); the branch with the collar was reported broken on 1 February 2026 (Ringerikes Blad) and taken to the museum. The tree itself was not reported fallen.",
+  "age_estimate": "about 220 years",
+  "age_min": 200,
+  "age_max": 240,
+  "age_basis": "source",
+  "height_m": 7
+ },
+ {
+  "id": "ask_001",
+  "slug": "asker",
+  "name": "The Painters' Oak of Holmsbu",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Støaveien, Holmsbu",
+   "latitude": 59.552291,
+   "longitude": 10.421031,
+   "neighbourhood": "Holmsbu"
+  },
+  "story": "A man came home from America and wanted to fell this oak for a better view. The village rose up, and the oak was protected in 1958. By then Henrik Sørensen and the other painters of the Holmsbu colony had painted it countless times. It stands by the car park of the museum that now shows their work. One source gives it more than 300 years, another 400 to 500.",
+  "how_to_recognise": "You can recognise it by the large, wide crown beside the car park of the Holmsbu art museum. It stands above the beach at Støa.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002048",
+   "https://www.visitnorway.no/listings/holmsbu-kunstmuseum/506082/",
+   "https://www.asker.kommune.no/holmsbukunstner-2024/"
+  ],
+  "access": "Free. Beside the museum car park; you need no museum ticket.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002048, centre of the registered tree; crown seen on aerial imagery",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Visit Norway: painted countless times, protected after a returned Norwegian-American wanted it felled, over 300 years. no.wikipedia (Holmsbu billedgalleri): 400 to 500 years, protected 1958. Sculptures were placed beside the oak for Holmsbukunstner 2024 (Asker municipality). Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+  "age_estimate": "300 to 500 years",
+  "age_min": 300,
+  "age_max": 500,
+  "age_basis": "source",
+  "location_site": "Holmsbu Kunstmuseum",
+  "official_register": {
+   "name": "Naturminne (Naturbase, Miljødirektoratet)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002048"
+  }
+ }
+]
