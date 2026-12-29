@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "ekj_001",
+  "oldest_tree_id": "ekj_001",
+  "city": "Eksjö",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Eksjö may have this oak on its coat of arms. An old text and picture call it Eksjö vapen, the arms of Eksjö, from before the I 12 barracks were built around it, and the town council took that as a sign that it was the model. In 2005 pupils of the local school asked for it to be protected, and the council agreed. The trunk was 5.7 metres round in 2006.",
+  "meta_description": "The Eksjö Oak: Eksjö may have this oak on its coat of.",
+  "question_meta": "The remarkable tree we map in Eksjö: The Eksjö Oak.",
+  "question_answer": "In Eksjö we map The Eksjö Oak. former I 12 barracks, Kaserngatan, Eksjö, 5.70 metres round.",
+  "question_context": "The Eksjö Oak was 5.70 metres round when it was measured in 2006. It has been a protected natural monument since 2005, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. On the lawn of the former barracks, now used by schools and businesses, with a cycle path close by. The nearest other trees on our map are Hjälmseryds lind in Nässjö, about 31 km away in a straight line, and The Ash of Fröderyd in Fröderyd, about 39 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit The Eksjö Oak?",
+      "a": "On the lawn of the former barracks, now used by schools and businesses, with a cycle path close by."
+    },
+    {
+      "q": "How do you recognise The Eksjö Oak?",
+      "a": "You can recognise it by its wide crown, alone on the lawn. It stands just south of the former canteen of the I 12 barracks."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Eksjö Oak was 5.70 metres round when it was measured in 2006."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ekj_001",
+      "name": "The Eksjö Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 570,
+      "location": {
+        "address": "former I 12 barracks, Kaserngatan, Eksjö",
+        "latitude": 57.671352,
+        "longitude": 14.975339,
+        "neighbourhood": "Kaserngatan"
+      },
+      "story": "Eksjö may have this oak on its coat of arms. An old text and picture call it Eksjö vapen, the arms of Eksjö, from before the I 12 barracks were built around it, and the town council took that as a sign that it was the model. In 2005 pupils of the local school asked for it to be protected, and the council agreed. The trunk was 5.7 metres round in 2006.",
+      "how_to_recognise": "You can recognise it by its wide crown, alone on the lawn. It stands just south of the former canteen of the I 12 barracks.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+        "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1035529"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2004538",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "On the lawn of the former barracks, now used by schools and businesses, with a cycle path close by.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstF.4767, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstF.4767, 570 cm, last visit 2006-01-01. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A single full crown lies on the point. Council decision of 2005 read in full. No dated sign of life after 2006 found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

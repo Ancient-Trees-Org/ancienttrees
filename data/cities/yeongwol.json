@@ -2,12 +2,12 @@
   "city": "Yeongwol",
   "country": "South Korea",
   "status": "needs_curation",
-  "intro": "Yeongwol is a county in the mountains of Gangwon, in the north-east of South Korea. A short ferry ride takes you to Cheongnyeongpo, where the deposed boy king Danjong was sent into exile in the 15th century. The pine he is said to have sat in is still there. It is called Gwaneum, 30 metres tall and thought to be about 600 years old. The site is closed on Mondays.",
-  "meta_description": "The Gwaneum Pine of Cheongnyeongpo in Yeongwol, South Korea, where the exiled boy king Danjong is said to have sat in the fork.",
+  "intro": "Yeongwol is a county in the mountains of Gangwon, in the north-east of South Korea. In the town stands a ginkgo of 1,000 to 1,200 years, 15 metres round, with a magic snake in it if you believe the neighbours. A short ferry ride takes you to Cheongnyeongpo, where the deposed boy king Danjong was sent into exile in the 15th century. The pine he is said to have sat in is still there, 30 metres tall. That site is closed on Mondays.",
+  "meta_description": "Old trees in Yeongwol, South Korea: the thousand-year ginkgo of Hasong-ri and the pine of the exiled boy king Danjong.",
   "hero_tree_id": "ygw_001",
-  "oldest_tree_id": "ygw_001",
-  "question_meta": "The oldest known tree in Yeongwol is the Gwaneum Pine at Cheongnyeongpo, thought to be about 600 years old and tied to the exiled King Danjong.",
-  "question_answer": "The famous old tree of Yeongwol is the Gwaneum Pine, a red pine of about 600 years inside the Cheongnyeongpo historic site. You reach it by a ferry that takes about a minute.",
+  "oldest_tree_id": "ygw_002",
+  "question_meta": "The oldest mapped tree in Yeongwol, South Korea, is the ginkgo of Hasong-ri, estimated at 1,000 to 1,200 years.",
+  "question_answer": "The oldest tree we have mapped in Yeongwol is the ginkgo of Hasong-ri, estimated at 1,000 to 1,200 years. The famous Gwaneum Pine at Cheongnyeongpo is about 600 years old.",
   "question_context": "Danjong was still a boy when he lost his throne, and Cheongnyeongpo is where he was held. The river did the work of a wall, and you still need a boat to get in. The pine is Natural Monument No. 349. Its trunk is 5.5 metres round and divides in two at a height of 1.6 metres, and that fork is the place where the young king is said to have passed his days. The name is made of two characters, one for watching and one for sound, because the tree saw him and heard him. In the village they say that the bark goes black when something bad is about to happen to the country. A film about Danjong came out in 2026, and it brought crowds to the site. The gate is open from 9:00 to 18:00, with last entry at 17:00. It is closed on Mondays, or on the next weekday when Monday is a holiday. A ticket costs 3,000 won for adults, 2,500 for young people, 2,000 for children and 1,000 for seniors.",
   "faq": [
     {
@@ -83,6 +83,67 @@
           "people_shown": false
         }
       ]
+    },
+    {
+      "id": "ygw_002",
+      "name": "The Hasong-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "1,000 to 1,200 years",
+      "age_min": 1000,
+      "age_max": 1200,
+      "age_basis": "source",
+      "girth_cm": 1500,
+      "height_m": 23,
+      "location": {
+        "address": "190-4 Hasong-ri, Yeongwol-eup, Yeongwol, Gangwon",
+        "latitude": 37.178316,
+        "longitude": 128.463821,
+        "neighbourhood": "Hasong-ri"
+      },
+      "story": "A magic snake is said to live inside this ginkgo, and because of it no animal or insect dares to come near. Children who fall out of the tree are not hurt, people say.\n\nIt stood in front of a temple once. The temple disappeared, houses came, and now the tree is in the middle of a neighbourhood. Its first trunk died long ago, and what you see grew from new shoots. Together they measure 15 metres round. The tree is 23 metres tall and was estimated at 1,000 to 1,200 years.",
+      "how_to_recognise": "You can recognise it by the ring of stems, together 15 metres round, that grew where the first trunk died. It stands on an open round in the middle of Hasong-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200760000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 76 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200760000"
+      },
+      "access": "Free, always open. In a residential part of the town.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: News and 2026-11-14. That piece gives 18 m round; the register has 15 m. Crown visible at the register point on aerial imagery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ygw_002-the-hasong-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200760000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2025021316281800.bmp",
+        "status": "approved",
+        "width": 1244,
+        "height": 905,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ygw_002-the-hasong-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200760000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629888.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 600,
+          "season_seen": "turning"
+        }
+      ],
+      "curation_status": "flagged"
     }
   ]
 }

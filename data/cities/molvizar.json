@@ -1,0 +1,106 @@
+{
+  "city": "Molvízar",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Molvízar is a hill village on the Costa Tropical of Granada, in southern Spain, above the sugar-cane plain between Salobreña and Motril. Below it lies the hamlet of Lobres, and on a track in the hills above, Camino del Arco, grows an old carob whose twisted trunk leans against a small whitewashed building. A visitor sent us its photographs in December 2026.",
+  "meta_description": "The old carob of Camino del Arco above Lobres, Molvízar, on the Costa Tropical of Granada: where it stands and how to recognise it.",
+  "hero_tree_id": "mol_001",
+  "oldest_tree_id": "mol_001",
+  "trees": [
+    {
+      "id": "mol_001",
+      "name": "The Carob of Camino del Arco",
+      "species": "Carob (Ceratonia siliqua)",
+      "location": {
+        "address": "Camino del Arco, near Lobres, Molvízar, Granada",
+        "latitude": 36.775856,
+        "longitude": -3.592185,
+        "neighbourhood": "Lobres"
+      },
+      "story": "This carob has grown its twisted trunk right up against the wall of a small whitewashed building, and its crown now spreads over the roof. It stands beside Camino del Arco, a track in the hills above Lobres on the Costa Tropical of Granada. In Andalusia the carob is called algarrobo, a name that turns up in village names. Its pods are eaten, and ground into a flour used in place of chocolate.",
+      "how_to_recognise": "On a bare dirt bank beside the track: a broad, low carob crown over a short, twisted, fluted trunk pressed against a small whitewashed building, its roots running over the ground.",
+      "access": "Beside Camino del Arco, a track above Lobres. We do not know who owns the ground around it; it is seen from the track.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-29, with three photographs of the tree taken in December 2026 (sighting 8908e08e-e5a9-4b95-a087-8b08dc9c207c)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "8908e08e-e5a9-4b95-a087-8b08dc9c207c",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8908e08e-e5a9-4b95-a087-8b08dc9c207c",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The pin is the photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (sighting 8908e08e-e5a9-4b95-a087-8b08dc9c207c, location_kind photo). Photograph viewed: the whole carob from the dirt bank, a broad dark-green evergreen crown over a short, twisted, deeply fluted trunk that grows against a small whitewashed building, roots over the bare ground, hills and greenhouses behind, clear daylight, colour. Two further photographs: the twisted trunk and the oval leaflets close up, and the trunk against the building. No register entry or article found within 300 m (corroborate.py; a web search found nothing). The reader named it Ceratonia siliqua and wrote that it is known locally as algarrobo, used in village names, and that its pods are food and a chocolate alternative. Visibly a big old carob: published under the closed list for a reader's tree. Access unknown; seen from the track.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mol_001-carob-of-camino-del-arco.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_df00ba826f2865861ce97d61",
+        "sighting_id": "8908e08e-e5a9-4b95-a087-8b08dc9c207c",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-29, through the app); viewed and approved on 2026-12-29: the whole carob from the dirt bank, a broad dark-green evergreen crown over a short, twisted, deeply fluted trunk that grows against a small whitewashed building, roots over the bare ground, hills and greenhouses behind, clear daylight, colour. Two further photographs: the twisted trunk and the oval leaflets close up, and the trunk against the building. Not an open licence: ask before reuse elsewhere. No name is printed beside it."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mol_001-the-carob-of-camino-del-arco-8908e08e-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_df00ba826f2865861ce97d61",
+          "sighting_id": "8908e08e-e5a9-4b95-a087-8b08dc9c207c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mol_001-the-carob-of-camino-del-arco-8908e08e-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1496,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_df00ba826f2865861ce97d61",
+          "sighting_id": "8908e08e-e5a9-4b95-a087-8b08dc9c207c-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Carob of Camino del Arco near Lobres, Molvízar, Granada: an old carob tree against a whitewashed building, where it stands and how to find it.",
+  "question_answer": "The Carob of Camino del Arco stands beside Camino del Arco, a track in the hills above Lobres, in the municipality of Molvízar on the Costa Tropical of Granada. It is seen from the track.",
+  "question_context": "The Costa Tropical is the short stretch of Granada's coast between the Sierra Nevada and the Mediterranean, warm enough for avocados, mangoes and custard apples, and its hills are covered with greenhouses. Lobres is a hamlet on the road between Salobreña and Molvízar, and Camino del Arco climbs from it into the dry hills. Beside the track grows this carob, Ceratonia siliqua, an evergreen of the Mediterranean that has been grown for its pods for thousands of years. In Andalusia it is called algarrobo, and the word survives in the names of villages. The pods are sweet and are eaten, fed to animals, and ground into a flour used in place of cocoa. This one has a short, twisted, deeply fluted trunk that grows against the wall of a small whitewashed building, and its crown spreads over the roof. We do not know its age or girth; a visitor sent us its photographs, and we would welcome a measurement of its trunk.",
+  "faq": [
+    {
+      "q": "Where is the Carob of Camino del Arco?",
+      "a": "Beside Camino del Arco, a track in the hills above Lobres, in the municipality of Molvízar on the Costa Tropical of Granada."
+    },
+    {
+      "q": "Can I visit the carob near Lobres?",
+      "a": "It is seen from the track. We do not know who owns the ground around it, so stay on the track."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "Look for a broad, low carob crown over a short, twisted trunk pressed against a small whitewashed building on a bare dirt bank."
+    }
+  ]
+}

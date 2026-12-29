@@ -1,0 +1,90 @@
+{
+  "city": "Sejong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Sejong is South Korea's new government city, laid out from 2007 on farmland south of Seoul. Two ginkgos were there long before the ministries. They stand on either side of the gate of a shrine to Im Nan-su, a general of the Goryeo kingdom, and a family book of 1674 has a drawing of them. They are about 600 years old and turn gold around 10 November. You can walk up to them at any time, for free.",
+  "meta_description": "The Im Nan-su ginkgos in Sejong, South Korea, a pair about 600 years old at a shrine gate, drawn in a family book of 1674.",
+  "hero_tree_id": "sjg_001",
+  "oldest_tree_id": "sjg_001",
+  "question_meta": "The oldest mapped trees in Sejong, South Korea, are the two Im Nan-su ginkgos, about 600 years old.",
+  "question_answer": "The oldest trees we have mapped in Sejong are the two Im Nan-su ginkgos, about 600 years old. They stand on either side of a shrine gate and are free to visit.",
+  "question_context": "Ginkgos were often planted in pairs at shrines and Confucian schools in Korea, and few pairs are as well recorded as this one. The family of Im Nan-su printed a book of its history in 1674, and one page shows the shrine with both trees in front of it. A local history of 1859 names them, and so does another of 1934. That paper trail is a large part of why they became a natural monument in May 2022. One tree is male and the other female. The thicker measures 6.9 metres round at the foot and is 20 metres tall. The other is 5.4 metres round and 19 metres tall. Every autumn people hold a rite for them, and in 2026 it was on 8 November. A few days later newspapers sent photographers, because both trees had turned gold. The city around them is young. The shrine and its two trees were here centuries before it.",
+  "faq": [
+    {
+      "q": "How old are the Im Nan-su ginkgos?",
+      "a": "About 600 years, according to the national heritage register."
+    },
+    {
+      "q": "When do they turn gold?",
+      "a": "Around 10 November. In 2026 they were photographed in full colour on 11 November."
+    },
+    {
+      "q": "Do I need a ticket?",
+      "a": "No. The trees stand outside the shrine gate and are free to visit."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sjg_001",
+      "name": "The Im Nan-su Ginkgos",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 650,
+      "age_basis": "source",
+      "girth_cm": 690,
+      "height_m": 20,
+      "location": {
+        "address": "88-5 Sejong-dong, Sejong",
+        "latitude": 36.50418,
+        "longitude": 127.2918,
+        "neighbourhood": "Sungmogak shrine"
+      },
+      "story": "A family book from 1674 already has a drawing of these two ginkgos. They stand on either side of the gate of a shrine to Im Nan-su, a general of the Goryeo kingdom, and other books from 1859 and 1934 mention them too.\n\nOne is male and the other female. They are about 600 years old and 20 and 19 metres tall. At the foot the thicker one measures 6.9 metres round, the other 5.4.",
+      "how_to_recognise": "You can recognise them as a pair, one on each side of the shrine gate, 20 and 19 metres tall. The one on the right as you face the gate is the thicker.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1364505700000",
+        "https://ko.wikipedia.org/wiki/세종_임난수_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 570 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1364505700000"
+      },
+      "access": "Free, always open. The trees stand outside the shrine gate.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "around 10 November, when both turn gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: The Fact photographs 2026-11-11, tree rite announced for 8 November 2026 (Sejong-ui Sori). Girths are at the root collar. Pin moved about 20 m north of the register point to the crowns on aerial imagery; Korean Wikipedia is 12 m from it.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sjg_001-the-im-nan-su-ginkgos.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1364505700000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2022051814540301.JPG",
+        "status": "approved",
+        "width": 1600,
+        "height": 1065,
+        "season_seen": "turning"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sjg_001-the-im-nan-su-ginkgos-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1364505700000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2022051814532300.JPG",
+          "status": "approved",
+          "width": 1600,
+          "height": 1065,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

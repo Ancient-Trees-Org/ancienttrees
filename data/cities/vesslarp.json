@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "gkr_001",
+  "oldest_tree_id": "gkr_001",
+  "city": "Vesslarp",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Three country roads meet at this beech, and it has its own name, Vesslarpsboken, the beech of Vesslarp. It was protected in 1944 and was 5.1 metres round in 2004. Free, at a road junction with room to stop. You can recognise it by the wide crown hanging over the junction. It stands where the three roads meet. The county board keeps it on its list of trees worth protecting.",
+  "meta_description": "Vesslarpsboken: Three country roads meet at this beech, and it has its own name, Vesslarpsboken, the beech of.",
+  "question_meta": "The remarkable tree we map in Vesslarp: Vesslarpsboken.",
+  "question_answer": "In Vesslarp we map Vesslarpsboken. road junction at Vesslarp, Östra Göinge, 5.10 metres round.",
+  "question_context": "Vesslarpsboken was 5.10 metres round when it was measured in 2004. It has been a protected natural monument since 1944, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. Free, at a road junction with room to stop. The nearest other trees on our map are Snapphaneeken, Wanås in Knislinge, about 22 km away in a straight line, and Elleholmseken (The Oak of Elleholm) in Elleholm, about 35 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it.",
+  "faq": [
+    {
+      "q": "Can you visit Vesslarpsboken?",
+      "a": "Free, at a road junction with room to stop."
+    },
+    {
+      "q": "How do you recognise Vesslarpsboken?",
+      "a": "You can recognise it by the wide crown hanging over the junction. It stands where the three roads meet."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "Vesslarpsboken was 5.10 metres round when it was measured in 2004."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gkr_001",
+      "name": "Vesslarpsboken",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "not documented",
+      "girth_cm": 510,
+      "location": {
+        "address": "road junction at Vesslarp, Östra Göinge",
+        "latitude": 56.337339,
+        "longitude": 14.275487,
+        "neighbourhood": "road junction at Vesslarp"
+      },
+      "story": "Three country roads meet at this beech, and it has its own name, Vesslarpsboken, the beech of Vesslarp. It was protected in 1944 and was 5.1 metres round in 2004.",
+      "how_to_recognise": "You can recognise it by the wide crown hanging over the junction. It stands where the three roads meet.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2012396",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Free, at a road junction with room to stop.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstM.52671, Länsstyrelsen Skåne tree inventory",
+      "verify_notes": "Register LstM.52671, 510 cm, last visit 2004. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A wide crown spreads over the junction, its trunk about 8 m from the point. Alive in 2004, no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

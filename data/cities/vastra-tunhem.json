@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "vtu_001",
+  "oldest_tree_id": "vtu_001",
+  "city": "Västra Tunhem",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The oak pastures of Tunhem look almost the same today as at the end of the eighteenth century, the county says. This is the biggest oak we found there, 7.41 metres round in 2019, with a hole at the foot of the trunk. The pastures lie at the foot of the Hunneberg. Free, in the Tunhems ekhagar nature reserve. A path passes about 30 metres away.",
+  "meta_description": "The Great Oak of Tunhem: The oak pastures of Tunhem look almost the same today as at the end of the eighteenth century, the county.",
+  "question_meta": "The remarkable tree we map in Västra Tunhem: The Great Oak of Tunhem.",
+  "question_answer": "In Västra Tunhem we map The Great Oak of Tunhem. Tunhems ekhagar nature reserve, Västra Tunhem, 7.41 metres round.",
+  "question_context": "The Great Oak of Tunhem was 7.41 metres round when it was measured in 2019. Free, in the Tunhems ekhagar nature reserve. A path passes about 30 metres away. The nearest other trees on our map are The Oak of Gustafsberg in Uddevalla, about 29 km away in a straight line, and The Great Oak of Läckö in Läckö, about 56 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops. We have no photograph yet, so if you go there, yours would be the first.",
+  "faq": [
+    {
+      "q": "Can you visit The Great Oak of Tunhem?",
+      "a": "Free, in the Tunhems ekhagar nature reserve. A path passes about 30 metres away."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Tunhem?",
+      "a": "You can recognise it by the trunk, 7.41 metres round, with a hole at the foot. It stands at the edge of the pasture, beside the field."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Great Oak of Tunhem was 7.41 metres round when it was measured in 2019."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vtu_001",
+      "name": "The Great Oak of Tunhem",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 741,
+      "location": {
+        "address": "Tunhems ekhagar nature reserve, Västra Tunhem",
+        "latitude": 58.305982,
+        "longitude": 12.407283,
+        "neighbourhood": "Tunhems ekhagar nature reserve"
+      },
+      "story": "The oak pastures of Tunhem look almost the same today as at the end of the eighteenth century, the county says. This is the biggest oak we found there, 7.41 metres round in 2019, with a hole at the foot of the trunk. The pastures lie at the foot of the Hunneberg.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.41 metres round, with a hole at the foot. It stands at the edge of the pasture, beside the field.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://www.lansstyrelsen.se/vastra-gotaland/besoksmal/naturreservat/tunhems-ekhagar.html"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Västra Götaland tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34"
+      },
+      "access": "Free, in the Tunhems ekhagar nature reserve. A path passes about 30 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstO.38, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstO.38, 741 cm, last visit 2019-04-30. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Healthy on 2019-04-30. One crown lies on the point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
