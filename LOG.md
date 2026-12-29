@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
+
+- **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
+- **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
+- The iPhone names wait on branch place-names-apps for the version after 1.1.1.
+
 ## 2026-12-29 session: the digest page takes in main before it is built
 
 - **Hidde got the page with rows on it that were wrong, and a list of them instead of a repair.** The page was built from a checkout seven commits behind, and `--check` called it up to date: the North Walsham oak stood under "Trees to inspect" while it was live. A build now takes in main first (`digest_state.sync()`, fast-forward only, his answers kept), and `--check` refuses a page when main has newer files it is made from.
