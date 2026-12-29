@@ -6265,7 +6265,8 @@
         "sto_016",
         "sto_017",
         "sto_018",
-        "sto_019"
+        "sto_019",
+        "sto_020"
       ],
       "since": "2026-10-06",
       "mailed": [
@@ -6286,7 +6287,11 @@
           "to": "mail:Daniel Daggfeldt"
         }
       ],
-      "owed": {}
+      "owed": {
+        "mail:Daniel Daggfeldt": [
+          "sto_020"
+        ]
+      }
     },
     "brighton": {
       "trees": [
@@ -6783,7 +6788,14 @@
         "akl_004",
         "akl_005",
         "akl_006",
-        "akl_007"
+        "akl_007",
+        "akl_008",
+        "akl_009",
+        "akl_010",
+        "akl_011",
+        "akl_012",
+        "akl_013",
+        "akl_014"
       ],
       "since": "2026-11-15",
       "mailed": [
@@ -6796,7 +6808,17 @@
           "to": "p_4a3e8be0cafb822ba00b39d3"
         }
       ],
-      "owed": {}
+      "owed": {
+        "p_4a3e8be0cafb822ba00b39d3": [
+          "akl_008",
+          "akl_009",
+          "akl_010",
+          "akl_011",
+          "akl_012",
+          "akl_013",
+          "akl_014"
+        ]
+      }
     },
     "melbourne": {
       "trees": [
@@ -7436,14 +7458,18 @@
         "mex_010",
         "mex_011",
         "mex_012",
-        "mex_013"
+        "mex_013",
+        "mex_014",
+        "mex_015"
       ],
       "since": "2026-11-24",
       "mailed": [],
       "owed": {
         "p_b21b1a471219a6cf05cfddd3": [
           "mex_012",
-          "mex_013"
+          "mex_013",
+          "mex_014",
+          "mex_015"
         ]
       }
     },
@@ -8318,7 +8344,8 @@
         "per_011",
         "per_012",
         "per_013",
-        "per_014"
+        "per_014",
+        "per_015"
       ],
       "since": "2026-12-14",
       "mailed": [
@@ -8331,7 +8358,11 @@
           "to": "p_3d179648f52a09618fc8b912"
         }
       ],
-      "owed": {}
+      "owed": {
+        "p_3d179648f52a09618fc8b912": [
+          "per_015"
+        ]
+      }
     },
     "franklin-tennessee": {
       "trees": [
@@ -8371,11 +8402,32 @@
         "seo_007",
         "seo_008",
         "seo_009",
-        "seo_010"
+        "seo_010",
+        "seo_011",
+        "seo_012",
+        "seo_013",
+        "seo_014",
+        "seo_015",
+        "seo_016",
+        "seo_017",
+        "seo_018",
+        "seo_019"
       ],
       "since": "2026-12-20",
       "mailed": [],
-      "owed": {}
+      "owed": {
+        "p_db04c8fdd8186832a156a36a": [
+          "seo_011",
+          "seo_012",
+          "seo_013",
+          "seo_014",
+          "seo_015",
+          "seo_016",
+          "seo_017",
+          "seo_018",
+          "seo_019"
+        ]
+      }
     },
     "split": {
       "trees": [
@@ -8391,10 +8443,28 @@
     },
     "cape-town": {
       "trees": [
-        "cpt_001"
+        "cpt_001",
+        "cpt_002",
+        "cpt_003",
+        "cpt_004",
+        "cpt_005",
+        "cpt_006",
+        "cpt_007",
+        "cpt_008"
       ],
       "since": "2026-12-25",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_845315f9bf7e4da0fb9568e9": [
+          "cpt_002",
+          "cpt_003",
+          "cpt_004",
+          "cpt_005",
+          "cpt_006",
+          "cpt_007",
+          "cpt_008"
+        ]
+      }
     },
     "boulder": {
       "trees": [
