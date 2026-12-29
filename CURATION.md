@@ -19,7 +19,6 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
-
 ## 2026-12-29 - Polish trees: photographs that exist but have no licence we may use
 
 Asked: the Commons natural-monument categories per city, Polish Wikipedia's lists, a Commons search within 120 m of every pin, iNaturalist within 80 m. Not worth repeating before mid 2027. Right tree, good to ask for, CC BY-SA 3.0 or older on Commons:
@@ -31,3 +30,4 @@ Asked: the Commons natural-monument categories per city, Polish Wikipedia's list
 - Others: King Sobieski's Lime (pzw_001), the Christian Oak (jnz_001), the Pagan Oak (wgl_001, a small file), Sosna Waligora (sul_001), the Kosynier oak in Lodz (lod_002).
 
 Nothing found: the four planes of Plac Wolnosci and the Chrzanowski plane in Poznan, the Cieletniki lime, Saint Otto's lime in Szczecin, the crooked elm of Szydlowiec, the beech of Dalkow. Commons "Luiza Hills oak" is the 342 cm oak on the hilltop, not our gda_003. The Wroclaw botanical garden has two protected planes and the three CC BY-SA 4.0 files do not say which (wro_009).
+
