@@ -3,42 +3,156 @@
  "note": "Famous trees Commons has a category for and we do not map. Found by scripts/famous_trees.py; each one already has photographs and usually coordinates, so the expensive half of a research pass is done. Not verified by us, not published.",
  "leads": [
   {
-   "name": "Javor nad mojsko drago",
-   "lat": 45.997459,
-   "lng": 13.837808,
-   "photos": [
-    "https://commons.wikimedia.org/wiki/File:Javor_nad_mojsko_drago.webm",
-    "https://commons.wikimedia.org/wiki/File:Javor_nad_mojsko_drago_1.jpg",
-    "https://commons.wikimedia.org/wiki/File:Javor_nad_mojsko_drago_2.jpg"
-   ],
+   "name": "Medlog - platane",
+   "species": "Plane (Platanus sp.)",
+   "lat": 46.23604,
+   "lng": 15.234464,
    "status": "lead",
-   "species": "Maple (Acer sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "register_no": "5907",
+   "register_text": "Platane v Medlogu",
+   "reason": "777 cm and about 45 m tall in a 2006 thesis, but the pin falls among farm buildings; access not settled"
   },
   {
-   "name": "Lime tree in Vrba",
-   "lat": null,
-   "lng": null,
-   "photos": [
-    "https://commons.wikimedia.org/wiki/File:Pod_Lipo.jpg",
-    "https://commons.wikimedia.org/wiki/File:Vrba_lipa.JPG",
-    "https://commons.wikimedia.org/wiki/File:Vrba_lipa.svg"
-   ],
-   "status": "lead",
+   "name": "Nova Štifta - lipi pri cerkvi sv. Marije",
    "species": "Lime (Tilia sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "lat": 45.745132,
+   "lng": 14.664293,
+   "status": "lead",
+   "register_no": "203",
+   "register_text": "Dve lipi med samostanom in cerkvijo sv. Marije v Novi Štifti",
+   "reason": "Wooden house in the crown since 1878 by a Commons caption; no written source or usable photograph found yet (Commons ones are CC BY-SA 3.0)"
   },
   {
-   "name": "Najevnik Linden Tree",
+   "name": "Rut - lipa",
+   "species": "Lime (Tilia sp.)",
+   "lat": 46.204817,
+   "lng": 13.891383,
+   "status": "lead",
+   "register_no": "265",
+   "register_text": "Lipa izjemnih dimenzij pred cerkvijo sv. Lamberta v Rutu",
+   "reason": "About 8 m round by OpenStreetMap only, in front of the church of St Lambert; needs a written source"
+  },
+  {
+   "name": "Komenda - Turška lipa",
+   "species": "Lime (Tilia sp.)",
+   "lat": 46.208783,
+   "lng": 14.538702,
+   "status": "lead",
+   "register_no": "139",
+   "register_text": "Lipa velikih dimenzij zahodno od cerkve v Komendi",
+   "reason": "523 cm and 13th-century legend by OpenStreetMap only; needs a written source"
+  },
+  {
+   "name": "Zgornja Radovna – Gogalov lipovec",
+   "species": "Small-leaved Lime (Tilia cordata)",
+   "lat": 46.431906,
+   "lng": 13.953223,
+   "status": "lead",
+   "register_no": "1370",
+   "register_text": "Lipovec v dolini Radovne",
+   "reason": "630 cm by OpenStreetMap only"
+  },
+  {
+   "name": "Bled - Lawsonova pacipresa",
+   "species": "Lawson Cypress (Chamaecyparis lawsoniana)",
+   "lat": 46.359271,
+   "lng": 14.096998,
+   "status": "lead",
+   "register_no": "80104",
+   "register_text": "Velika Lawsonova pacipresa pred vilo Adele na Bledu",
+   "reason": "In front of Villa Adele; not known whether visitors may walk up"
+  },
+  {
+   "name": "Radvanje - lipa",
+   "species": "Lime (Tilia sp.)",
+   "lat": 46.53863,
+   "lng": 15.612399,
+   "status": "lead",
+   "register_no": "6487",
+   "register_text": "Lipa v Radvanju, zahodno od Maribora",
+   "reason": "National importance, no size, age or access found"
+  },
+  {
+   "name": "Ljubljana Šiška - kavkaški krilati oreškar",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "lat": 46.072809,
+   "lng": 14.487035,
+   "status": "lead",
+   "register_no": "8862",
+   "register_text": "Kavkaški krilati oreškar pri spomeniku svobode na Celovški cesti v Ljubljani",
+   "reason": "By the monument on Celovška cesta, Ljubljana; nothing found beyond the register line"
+  },
+  {
+   "name": "Solčavska tisa",
+   "species": "European Yew (Taxus baccata)",
+   "lat": 46.422988,
+   "lng": 14.687826,
+   "status": "lead",
+   "register_no": "295",
+   "register_text": "Stara tisa na Hribu nad Solčavo",
+   "reason": "Solčava yew, 3.4 m round by OpenStreetMap; Commons photograph GFDL only"
+  },
+  {
+   "name": "Črmošnjiška jelka",
+   "species": "Silver Fir (Abies alba)",
+   "lat": 45.65136,
+   "lng": 15.02314,
+   "status": "lead",
+   "register_no": "35",
+   "register_text": "Jelka izrednih dimenzij južno od Žage Rog na Kočevskem Rogu",
+   "reason": "Tallest-fir class, 43 m and 580 cm; the Commons photograph (CC BY-SA 4.0) shows a trunk in dark wood"
+  },
+  {
+   "name": "Kraljica Roga",
+   "species": "Silver Fir (Abies alba)",
+   "lat": 45.650013,
+   "lng": 15.009655,
+   "status": "lead",
+   "register_no": "2705",
+   "register_text": "Jelka izjemnih dimenzij na Kočevskem Rogu",
+   "reason": "Queen of Rog, 49 m; age and access not checked"
+  },
+  {
+   "name": "Dolarjev pravi kostanj",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "lat": 46.494875,
+   "lng": 15.583636,
+   "status": "lead",
+   "register_no": "259",
+   "register_text": "Pravi kostanj na Hočkem Pohorju, jugozahodno od Maribora",
+   "reason": "Dolar chestnut, 8.5 m by OpenStreetMap, 874 cm by one article; access at a farm not checked"
+  },
+  {
+   "name": "Ginkgo of Valvasorjev park, Ljubljana",
+   "species": "Ginkgo (Ginkgo biloba)",
    "lat": null,
    "lng": null,
-   "photos": [
-    "https://commons.wikimedia.org/wiki/File:NajevskaLipa1.JPG",
-    "https://commons.wikimedia.org/wiki/File:NajevskaLipa2.JPG"
-   ],
    "status": "lead",
-   "species": "Lime (Tilia sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "reason": "City's Tree of the Year 2024; no coordinate, size or age found"
+  },
+  {
+   "name": "Oak between Barjanska cesta, Mali graben and Opekarska ulica, Ljubljana",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "lat": null,
+   "lng": null,
+   "status": "lead",
+   "reason": "City's Tree of the Year 2025; no coordinate or size found"
+  },
+  {
+   "name": "Persian ironwood at Šlajmerjeva ulica 6, Ljubljana",
+   "species": "Persian Ironwood (Parrotia persica)",
+   "lat": null,
+   "lng": null,
+   "status": "lead",
+   "reason": "City's Tree of the Year 2022; access and age not found"
+  },
+  {
+   "name": "Caucasian wingnut in Fabianijeva ulica, Ljubljana",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "lat": null,
+   "lng": null,
+   "status": "lead",
+   "reason": "City's Tree of the Year 2021; no coordinate, size or age found"
   }
  ]
 }

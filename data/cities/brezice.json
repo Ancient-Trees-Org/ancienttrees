@@ -1,0 +1,61 @@
+{
+  "city": "Brežice",
+  "country": "Slovenia",
+  "status": "needs_curation",
+  "intro": "Brežice lies near the Croatian border, where the Krka meets the Sava. The thickest oak in Slovenia stands in Cundrovec, a village just outside the town. It is called the Kastelič Oak and measures 795 centimetres round. Unlike many trees of that size it is a single trunk, and it is only about 20 metres tall. It stands among the houses of the village.",
+  "meta_description": "The Kastelič Oak in Cundrovec near Brežice: 795 centimetres round, the thickest oak in Slovenia.",
+  "question_meta": "The Kastelič Oak in Cundrovec near Brežice: 795 centimetres round, the thickest oak in Slovenia.",
+  "question_answer": "The tree to see near Brežice is the Kastelič Oak in Cundrovec, 795 centimetres round and the thickest oak known in Slovenia.",
+  "question_context": "Some of the thickest trees are several stems grown together. This oak is one single trunk. An even more famous oak nearby, at Gregovce, has died. The measurements come from the forester Robert Brus of the University of Ljubljana, who published them in 2018. The oak that used to hold the title, the Nujec Oak at Gregovce, dried out from old age and pests. This one is protected as a tree of national importance, and the register also lists it for the animals that live in it. It stands between houses, so please keep to the road. Slovenia keeps a national register of natural values, and single trees are part of it. A tree is chosen mostly for its size, and the trunk is measured 1.3 metres above the ground. More than 1,800 entries are trees, groups of trees or avenues, and about 390 of them count as nationally important.",
+  "faq": [
+    {
+      "q": "How thick is the Kastelič Oak?",
+      "a": "795 centimetres round, on a tree about 20 metres tall."
+    }
+  ],
+  "hero_tree_id": "bzc_001",
+  "trees": [
+    {
+      "id": "bzc_001",
+      "name": "The Kastelič Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 795,
+      "height_m": 20,
+      "location": {
+        "address": "Cundrovec, Brežice",
+        "latitude": 45.928421,
+        "longitude": 15.605099,
+        "neighbourhood": "Cundrovec"
+      },
+      "story": "The thickest oak known in Slovenia, 795 centimetres round. Many giants of that size are several stems that grew into one, but this is a single tree, says the forester Robert Brus. It is about 20 metres tall and stands in the village of Cundrovec, just outside Brežice.",
+      "how_to_recognise": "You can recognise it by the single trunk, almost eight metres round, on a tree only about 20 metres tall. It stands among the houses of Cundrovec.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 1200)",
+        "https://www.dlib.si/details/URN:NBN:SI:DOC-LVNVJNM2"
+      ],
+      "access": "Among houses in the village. See it from the road.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 1200: Kasteličev hrast, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 1200, coordinates per tree, converted from D48/GK",
+        "date": "2026-12-29",
+        "note": "Checked against 60 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measurements published in 2018. The access was not described anywhere; a village road passes within about 40 m."
+    }
+  ]
+}
