@@ -722,9 +722,11 @@ window.atPaintBell = function(inNow) {
   if (!inNow) return;
   try {
     var s = JSON.parse(localStorage.getItem('ancienttrees_session'));
-    fetch(faceSB + '/rest/v1/rpc/my_activity', { method: 'POST',
+    // my_activity until the server has the one with your own trees (supabase/activity-trees.sql).
+    var ask = function(name) { return fetch(faceSB + '/rest/v1/rpc/' + name, { method: 'POST',
           headers: { 'apikey': faceKey, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' },
-          body: '{"n":10}' })
+          body: '{"n":10}' }); };
+    ask('my_activity_all').then(function(r) { return r.ok ? r : ask('my_activity'); })
       .then(function(r) { return r.ok ? r.json() : []; })
       .then(function(rows) {
         var n = (rows || []).filter(function(r) { return r.is_new; }).length;

@@ -1,11 +1,29 @@
 # LOG
 
-## 2026-12-29 session: Christchurch and Hong Kong picked from their registers, 27 trees staged, nothing published
+## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
 
-- **Nothing changed on the product.** Hidde looks at the list first. Staged: Christchurch 10, Lyttelton 6 (a new place), Akaroa 5, Hong Kong 6. Four have a photograph.
-- To publish after his word: open the two countries in findable.py, `python3 scripts/build_christchurch_hongkong_2026_12_29.py` (`--only` for a part of the list), then the steps in its docstring. A trial run passed preflight with 0 problems and was undone.
-- Every tree is on a register as standing. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
+- **In the app after the next deploy, no web pages**: Christchurch 12 to 22 trees, Lyttelton new with 6, Akaroa 2 to 7, Hong Kong 22 to 28. Hidde saw the list first and said all 27. Among them the oak from Gallipoli, the 52 metre mountain ash of Orton Bradley Park, the rātā that came in a matchbox and the hollow tree of Lai Chi Wo.
+- Four have a photograph. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
 - Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
+
+## 2026-12-29 session: Activity shows your new trees, and "like" instead of "give a heart"
+
+- **Found by a reader**: "2 trees you added are on the map" opened Activity, and Activity had no trees in it. With Activity already open the tap looked like it did nothing.
+- **In the next app builds and on the website**: Activity has a row per tree, "Your tree X is on the map", with its photograph; a tap opens the tree. Activity refreshes when the app comes back with it open, and a tap no longer puts a second Activity over the first.
+- **For apps already installed**: a notification about several trees now opens the first of them instead of a list without trees.
+- **"Like" everywhere** (Hidde): "Sanne liked your photo of X", "2 likes", "See who liked it", in every language, on web, iPhone, Android and in the weekly mail. The heart stays as the icon.
+- One face in Activity now stands at the same left edge in every row.
+- **Waits for Hidde**: paste supabase/activity-trees.sql once. Until then Activity works as before, without the tree rows.
+
+## 2026-12-29 reader judge: first photographs for the Canterbury baobab plane and the Rome magnolia
+
+- **Two trees that had no photograph now have one, from readers in the app.** The Cathedral Precincts Baobab Plane in Canterbury (cbt_003): the swollen trunk in winter, with the Cathedral's "The Plane Tree" board at its foot. Its approximate pin moved 70 m to the photograph's GPS and is now confirmed. The Magnolia of Via Corsini in Rome (rom_017): the whole evergreen crown over the street. Its confirmed pin stays.
+- The Cathedral's board is copied into cbt_003's `verify_notes` and named as a source. It says at least three of the city's seven baobab planes were planted in the early 1800s by William Masters, but not which three, so the story is unchanged.
+- **Mails not sent yet**: this session had no mail credentials. The photo-live mail for both readers waits in data/photo-live-mailed.json (the Canterbury reader is also inside the 7-day gap). The next run with credentials sends them. The apps' status was written back to Supabase.
+- One new note, on the Petaluma pepper tree ("Heritage Tree"), was read and marked seen. It is the claim the session above already checked against the city's register, so nothing changed.
+- The 12 leads in data/leads/_sightings.json marked `lead` with no hold are all `mine` (our own account's photographs), which a run never publishes. They were left as they are.
+- The Petaluma tree's titles are now in the app's eight languages.
+- Empty: copyright notices, reports, note checks, readers' edits, feedback. reader_backlog `--unjudged` showed 0 at the start and the end.
 
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 

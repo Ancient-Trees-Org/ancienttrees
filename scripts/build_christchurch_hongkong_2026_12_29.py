@@ -1,13 +1,10 @@
-"""STAGED, NOT PUBLISHED: Christchurch, Lyttelton, Akaroa and Hong Kong, the register run of 2026-12-29.
+"""Christchurch, Lyttelton, Akaroa and Hong Kong, the register run of 2026-12-29.
 
-    python3 scripts/build_christchurch_hongkong_2026_12_29.py --check             checks the staged text only
-    python3 scripts/build_christchurch_hongkong_2026_12_29.py [--only id,id]      writes into data/cities/
+    python3 scripts/build_christchurch_hongkong_2026_12_29.py [--check] [--only id,id]
 
-Hidde looks at the list first and nothing goes live without his word. After it: open "New Zealand" and
-"China" for the run in RESEARCH_OPEN_COUNTRIES (findable.py), run this, then
-`python3 scripts/tree_titles.py --apply data/research/christchurch-hongkong-dec29-titles.json`,
-vendor the photographs, preflight, close the countries again. App first.
-Re-runnable: a tree already in its place is left alone; --only leaves out what he turned down.
+Hidde saw the list first and said all 27. Reads data/research/christchurch-hongkong-dec29-written.json
+and -places.json; the titles go in through tree_titles.py. APP FIRST (findable.py).
+Re-runnable: a tree already in its place is left alone.
 """
 import json
 import os
