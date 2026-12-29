@@ -26280,6 +26280,37 @@
    "seen": "2026-12-28",
    "judged": "2026-12-28",
    "published_as": "praesto/pst_001"
+  },
+  {
+   "sighting_id": "e2728e98-d6bb-40cf-b7d4-316a03a6a619",
+   "user_id": "p_da7486d66a737c7abfb73ca4",
+   "mine": false,
+   "name": "A Blue Spruce in Taos New Mexico",
+   "unsure_among": null,
+   "species": "Colorado Blue Spruce",
+   "age": "No idea",
+   "girth_cm": 100,
+   "girth_hugs": null,
+   "note": "This is the largest and near perfectly shaped Blue Spruce in Taos town.",
+   "latitude": 36.3937616666667,
+   "longitude": -105.581305,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_da7486d66a737c7abfb73ca4/E2728E98-D6BB-40CF-B7D4-316A03A6A619.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
