@@ -1,0 +1,66 @@
+{
+  "city": "Valledupar",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Valledupar is the home of vallenato, the accordion music of northern Colombia. Its best-known tree is the mango on the Plaza Alfonso López, the square where the festival began. A farmer and his friends planted it on 7 August 1937 and took turns to water it. For years the size of a crowd was told by whether it reached the mango. Musicians still come to play for the tree on its birthday.",
+  "meta_description": "The mango tree of the Plaza Alfonso López in Valledupar, planted on 7 August 1937, beside the stage of the vallenato festival.",
+  "question_meta": "The mango tree of the Plaza Alfonso López in Valledupar, planted on 7 August 1937, beside the stage of the vallenato festival.",
+  "question_answer": "The tree to see in Valledupar is the mango of the Plaza Alfonso López, planted on 7 August 1937.",
+  "question_context": "The planter was Eloy Quintero Baute, a cattle farmer from Valledupar. He and his friends put three mango trees on the square and fed them with goat dung, lime and wood shavings. By 2022 the one people call the palo de mango was about 20 metres high.\n\nThe Festival de la Leyenda Vallenata was held on this square from 1968 to 2003, on the stage named after Francisco el Hombre, the legendary accordion player. The mango gave the shade and became the place to meet. Politicians held their rallies here as well, and a rally was a success if the people stood as far back as the mango.\n\nThe tree comes up in songs, of which Ausencia Sentimental is the best known. Its composer wrote it because he could not be at the festival. Not long ago a tribute to three musicians was held under the tree, with an evening made to look like the old days on the square.\n\nMangoes come from South Asia and have been planted in the Americas for centuries. This one is known for the people who sat under it.",
+  "faq": [
+    {
+      "q": "When was the mango tree planted?",
+      "a": "On 7 August 1937, by Eloy Quintero Baute and his friends."
+    },
+    {
+      "q": "Where is it?",
+      "a": "On the Plaza Alfonso López, in the old centre of Valledupar."
+    },
+    {
+      "q": "What does it have to do with vallenato?",
+      "a": "The vallenato festival was held beside it from 1968 to 2003, and it is named in the song Ausencia Sentimental."
+    }
+  ],
+  "hero_tree_id": "vup_001",
+  "oldest_tree_id": "vup_001",
+  "trees": [
+    {
+      "id": "vup_001",
+      "name": "The Mango Tree of the Plaza Alfonso López",
+      "species": "Mango (Mangifera indica)",
+      "age_estimate": "planted in 1937",
+      "age_min": 89,
+      "age_max": 89,
+      "age_basis": "source",
+      "height_m": 20,
+      "location": {
+        "address": "Plaza Alfonso López, Valledupar, Cesar, Colombia",
+        "latitude": 10.47775,
+        "longitude": -73.24463,
+        "neighbourhood": "Centro"
+      },
+      "story": "On this square a crowd was measured by whether it reached the mango tree. A farmer, Eloy Quintero Baute, planted it with his friends on 7 August 1937, and they took turns to water it. The vallenato festival was held beside it from 1968 to 2003. The song Ausencia Sentimental names it, and musicians have come to serenade it on its birthday.",
+      "how_to_recognise": "You can recognise it by the dense, dark green crown on an otherwise open square. It stands on the Plaza Alfonso López, near the old festival stage.",
+      "verified_sources": [
+        "https://radionacional.co/cultura/tradiciones/historia-del-palo-de-mango-de-la-plaza-alfonso-lopez-valledupar",
+        "https://www.pulzo.com/entretenimiento/valledupar-palo-mango-plaza-alfonso-lopez-llego-85-anos-PP1726860A",
+        "https://www.radionacional.co/cultura/homenaje-vallenato-valledupar-2026"
+      ],
+      "access": "Free. On a public square.",
+      "location_precision": "approximate",
+      "pin_source": "The square, with its trees on the aerial photograph of January 2026. Which crown is the mango was not picked out.",
+      "verify_notes": "Radio Nacional announced a concert under it, April 2025 or 2026 (address says 2026, weekday fits 2025).",
+      "location_site": {
+        "name": "Plaza Alfonso López",
+        "radius_m": 50
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

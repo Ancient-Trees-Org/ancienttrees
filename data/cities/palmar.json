@@ -1,0 +1,62 @@
+{
+  "city": "Palmar",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Palmar is a small town in Santander, half an hour from El Socorro and 140 kilometres from Bucaramanga. It was built around the ceiba on its main square. Parish papers say the first settlement of 1754 was laid out around a tree, so the ceiba is put at more than 300 years old. Its shade reaches up to 50 metres. In November 2026 the town declared it natural heritage and wrote its protection into a local law.",
+  "meta_description": "The ceiba of Palmar in Santander, 31 metres tall and more than 300 years old by local reckoning, on the square the town was built around.",
+  "question_meta": "The ceiba of Palmar in Santander, 31 metres tall and more than 300 years old by local reckoning, on the square the town was built around.",
+  "question_answer": "The tree to see in Palmar is the ceiba on the main square, 31 metres tall and put at more than 300 years.",
+  "question_context": "The town council's agreement 019 of 2026 made the ceiba natural heritage of Palmar. It rests on a technical study by the Universidad Industrial de Santander in Bucaramanga. The agreement asks for a check of the tree's health and stability, protects its roots and forbids nails, wires, cables and notices on the trunk. It also forbids digging, paving or pressing down the soil above the roots. The town wants to have the ceiba recognised by the department of Santander next.\n\nThe tree is a garden of its own. About a dozen kinds of plants grow on its branches, and birds live in the crown. Its trunk stands on 13 large roots and measures 5.1 metres across at the base, roots included, so that figure cannot be compared with a trunk measured at chest height.\n\nThe age is an estimate from the town's history. Nobody has dated the wood. The papers say the settlement was built around a tree, and people in Palmar take that tree to be this one. Palmar lies half an hour by road from El Socorro.",
+  "faq": [
+    {
+      "q": "How old is the ceiba of Palmar?",
+      "a": "More than 300 years by local reckoning, from parish papers about the settlement of 1754."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 31 metres tall and 5.1 metres across at the base, buttress roots included."
+    },
+    {
+      "q": "Can I walk up to it?",
+      "a": "Yes. It stands on the main square. Stay off the roots."
+    }
+  ],
+  "hero_tree_id": "pmr_001",
+  "oldest_tree_id": "pmr_001",
+  "trees": [
+    {
+      "id": "pmr_001",
+      "name": "The Ceiba of Palmar",
+      "species": "Kapok (Ceiba pentandra)",
+      "age_estimate": "more than 300 years by local reckoning",
+      "age_min": 272,
+      "age_max": 350,
+      "age_basis": "source",
+      "height_m": 31,
+      "location": {
+        "address": "Parque principal, Palmar, Santander, Colombia",
+        "latitude": 6.53837,
+        "longitude": -73.29105,
+        "neighbourhood": "Santander"
+      },
+      "story": "The town of Palmar was built around this tree. Parish papers say the first settlement of 1754 was laid out around a ceiba, so people here put it at more than 300 years old. It is 31 metres tall and 5.1 metres across at the base, and its shade reaches up to 50 metres. In November 2026 the town declared it natural heritage and forbade painting it, nailing into it or paving over its roots.",
+      "how_to_recognise": "You can recognise it by the buttress roots, 13 of them, and a crown that shades much of the square. It stands on the main square of Palmar.",
+      "verified_sources": [
+        "https://www.vanguardia.com/santander/2026/12/09/ceiba-de-palmar-fue-declarada-patrimonio-natural-del-municipio/",
+        "https://www.vanguardia.com/santander/2026/06/18/el-palmar-busca-proteger-su-ceiba-de-mas-de-300-anos-como-patrimonio-natural/",
+        "https://www.infobae.com/colombia/2025/11/01/el-municipio-con-los-arboles-tropicales-mas-grandes-de-colombia-tambien-llama-la-atencion-por-los-pozos-y-cascadas/"
+      ],
+      "access": "Free. On the main square.",
+      "location_precision": "confirmed",
+      "pin_source": "A visitor's GPS position of July 2025 on the square.",
+      "verify_notes": "Vanguardia, 9 December 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

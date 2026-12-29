@@ -15211,6 +15211,14 @@
         "tokens": 380000,
         "trees": 37,
         "note": "One session, one small web agent. An estimate by the session, about 10k a tree. Checking pins on aerial photographs and reading sources cost most."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "colombia (bogota 14, cali 4, medellin 3, seven towns)",
+        "tokens": 450000,
+        "trees": 28,
+        "note": "One session, no agents. A rough estimate, no meter; a little over the 400k it was given. One photograph with an open licence."
       }
     ]
   },

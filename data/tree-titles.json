@@ -8610,6 +8610,160 @@
 "ja": "レガロン渓谷のナシ",
 "ko": "레갈롱 협곡의 배나무"
 },
+"bog_001": {
+"en": "El Nogal, the Walnut of Calle 77",
+"nl": "El Nogal, de walnoot van Calle 77",
+"de": "El Nogal, der Walnussbaum der Calle 77",
+"fr": "El Nogal, le noyer de la Calle 77",
+"es": "El Nogal, el nogal de la Calle 77",
+"it": "El Nogal, il noce di Calle 77",
+"pt": "El Nogal, a nogueira da Calle 77",
+"ja": "エル・ノガル、77番通りのクルミの木",
+"ko": "엘 노갈, 77번 거리의 호두나무"
+},
+"bog_002": {
+"en": "The Coast Redwood of Calle 77",
+"nl": "De kustmammoetboom van Calle 77",
+"de": "Der Küstenmammutbaum der Calle 77",
+"fr": "Le séquoia à feuilles d'if de la Calle 77",
+"es": "La secuoya de la Calle 77",
+"it": "La sequoia di Calle 77",
+"pt": "A sequoia da Calle 77",
+"ja": "77番通りのセコイア",
+"ko": "77번 거리의 세쿼이아"
+},
+"bog_003": {
+"en": "The Cypress of Carrera 7",
+"nl": "De cipres van Carrera 7",
+"de": "Die Zypresse der Carrera 7",
+"fr": "Le cyprès de la Carrera 7",
+"es": "El ciprés de la Carrera 7",
+"it": "Il cipresso di Carrera 7",
+"pt": "O cipreste da Carrera 7",
+"ja": "カレラ7のイトスギ",
+"ko": "카레라 7의 사이프러스"
+},
+"bog_004": {
+"en": "The Cypress of the Quinta de Bolívar",
+"nl": "De cipres van de Quinta de Bolívar",
+"de": "Die Zypresse der Quinta de Bolívar",
+"fr": "Le cyprès de la Quinta de Bolívar",
+"es": "El ciprés de la Quinta de Bolívar",
+"it": "Il cipresso della Quinta de Bolívar",
+"pt": "O cipreste da Quinta de Bolívar",
+"ja": "キンタ・デ・ボリバルのイトスギ",
+"ko": "킨타 데 볼리바르의 사이프러스"
+},
+"bog_005": {
+"en": "The Cedar of the Quinta de Bolívar",
+"nl": "De ceder van de Quinta de Bolívar",
+"de": "Die Zeder der Quinta de Bolívar",
+"fr": "Le cèdre de la Quinta de Bolívar",
+"es": "El cedro de la Quinta de Bolívar",
+"it": "Il cedro della Quinta de Bolívar",
+"pt": "O cedro da Quinta de Bolívar",
+"ja": "キンタ・デ・ボリバルのセドロ",
+"ko": "킨타 데 볼리바르의 세드로"
+},
+"bog_006": {
+"en": "The Caucho Sabanero of the Museo Nacional",
+"nl": "De caucho sabanero van het Museo Nacional",
+"de": "Der Caucho Sabanero des Museo Nacional",
+"fr": "Le caucho sabanero du Museo Nacional",
+"es": "El caucho sabanero del Museo Nacional",
+"it": "Il caucho sabanero del Museo Nacional",
+"pt": "O caucho sabanero do Museo Nacional",
+"ja": "国立博物館のカウチョ・サバネロ",
+"ko": "국립박물관의 카우초 사바네로"
+},
+"bog_007": {
+"en": "The Oak in the Museo Nacional Courtyard",
+"nl": "De eik in de binnentuin van het Museo Nacional",
+"de": "Die Eiche im Innenhof des Museo Nacional",
+"fr": "Le chêne de la cour du Museo Nacional",
+"es": "El roble del patio del Museo Nacional",
+"it": "La quercia nel cortile del Museo Nacional",
+"pt": "O carvalho no pátio do Museo Nacional",
+"ja": "国立博物館の中庭のオーク",
+"ko": "국립박물관 안뜰의 참나무"
+},
+"bog_008": {
+"en": "The Wax Palm of the Parque de la Independencia",
+"nl": "De waspalm van het Parque de la Independencia",
+"de": "Die Wachspalme im Parque de la Independencia",
+"fr": "Le palmier à cire du Parque de la Independencia",
+"es": "La palma de cera del Parque de la Independencia",
+"it": "La palma da cera del Parque de la Independencia",
+"pt": "A palmeira-de-cera do Parque de la Independencia",
+"ja": "独立公園のロウヤシ",
+"ko": "독립공원의 왁스야자"
+},
+"bog_009": {
+"en": "The Caucho Sabanero of the Parque de la Independencia",
+"nl": "De caucho sabanero van het Parque de la Independencia",
+"de": "Der Caucho Sabanero im Parque de la Independencia",
+"fr": "Le caucho sabanero du Parque de la Independencia",
+"es": "El caucho sabanero del Parque de la Independencia",
+"it": "Il caucho sabanero del Parque de la Independencia",
+"pt": "O caucho sabanero do Parque de la Independencia",
+"ja": "独立公園のカウチョ・サバネロ",
+"ko": "독립공원의 카우초 사바네로"
+},
+"bog_010": {
+"en": "The Tequendama Fig of the Parque de la Independencia",
+"nl": "De Tequendamavijg van het Parque de la Independencia",
+"de": "Die Tequendama-Feige im Parque de la Independencia",
+"fr": "Le figuier de Tequendama du Parque de la Independencia",
+"es": "El caucho Tequendama del Parque de la Independencia",
+"it": "Il fico di Tequendama del Parque de la Independencia",
+"pt": "A figueira de Tequendama do Parque de la Independencia",
+"ja": "独立公園のテケンダマ・イチジク",
+"ko": "독립공원의 테켄다마 무화과나무"
+},
+"bog_011": {
+"en": "The Urapán of the Parque Nacional",
+"nl": "De urapán van het Parque Nacional",
+"de": "Der Urapán im Parque Nacional",
+"fr": "L'urapán du Parque Nacional",
+"es": "El urapán del Parque Nacional",
+"it": "L'urapán del Parque Nacional",
+"pt": "O urapán do Parque Nacional",
+"ja": "パルケ・ナシオナルのウラパン",
+"ko": "파르케 나시오날의 우라판"
+},
+"bog_012": {
+"en": "The Pino Romerón of the Parque Nacional",
+"nl": "De pino romerón van het Parque Nacional",
+"de": "Der Pino Romerón im Parque Nacional",
+"fr": "Le pino romerón du Parque Nacional",
+"es": "El pino romerón del Parque Nacional",
+"it": "Il pino romerón del Parque Nacional",
+"pt": "O pino romerón do Parque Nacional",
+"ja": "パルケ・ナシオナルのピノ・ロメロン",
+"ko": "파르케 나시오날의 피노 로메론"
+},
+"bog_013": {
+"en": "The Cedar of Usaquén",
+"nl": "De ceder van Usaquén",
+"de": "Die Zeder von Usaquén",
+"fr": "Le cèdre d'Usaquén",
+"es": "El cedro de Usaquén",
+"it": "Il cedro di Usaquén",
+"pt": "O cedro de Usaquén",
+"ja": "ウサケンのセドロ",
+"ko": "우사켄의 세드로"
+},
+"bog_014": {
+"en": "The Palms of the Plazuela Rufino José Cuervo",
+"nl": "De palmen van de Plazuela Rufino José Cuervo",
+"de": "Die Palmen der Plazuela Rufino José Cuervo",
+"fr": "Les palmiers de la Plazuela Rufino José Cuervo",
+"es": "Las palmas de la Plazuela Rufino José Cuervo",
+"it": "Le palme della Plazuela Rufino José Cuervo",
+"pt": "As palmeiras da Plazuela Rufino José Cuervo",
+"ja": "ルフィーノ・ホセ・クエルボ小広場のヤシ",
+"ko": "루피노 호세 쿠에르보 광장의 야자나무"
+},
 "boh_001": {
 "en": "Hromuv Oak",
 "nl": "De Hromův-eik",
@@ -11932,6 +12086,50 @@
 "ja": "ザマレクのベンガルボダイジュ",
 "ko": "자말렉 벵골보리수"
 },
+"cal_001": {
+"en": "The Samán of La Tertulia",
+"nl": "De samán van La Tertulia",
+"de": "Der Samán von La Tertulia",
+"fr": "Le samán de La Tertulia",
+"es": "El samán de La Tertulia",
+"it": "Il samán di La Tertulia",
+"pt": "O samán de La Tertulia",
+"ja": "ラ・テルトゥリアのサマン",
+"ko": "라 테르툴리아의 사만"
+},
+"cal_002": {
+"en": "The Walking Fig of Cali",
+"nl": "De wandelende vijg van Cali",
+"de": "Der wandernde Feigenbaum von Cali",
+"fr": "Le figuier marcheur de Cali",
+"es": "El caucho caminante de Cali",
+"it": "Il fico che cammina di Cali",
+"pt": "A figueira andante de Cali",
+"ja": "カリの歩くイチジクの木",
+"ko": "칼리의 걷는 무화과나무"
+},
+"cal_003": {
+"en": "The Ceiba of La Flora",
+"nl": "De ceiba van La Flora",
+"de": "Die Ceiba von La Flora",
+"fr": "Le ceiba de La Flora",
+"es": "La ceiba de La Flora",
+"it": "La ceiba di La Flora",
+"pt": "A ceiba de La Flora",
+"ja": "ラ・フロラのセイバ",
+"ko": "라 플로라의 세이바"
+},
+"cal_004": {
+"en": "The Embracing Samán and Ceiba",
+"nl": "De samán en de ceiba die elkaar omhelzen",
+"de": "Samán und Ceiba in Umarmung",
+"fr": "Le samán et le ceiba enlacés",
+"es": "El samán y la ceiba abrazados",
+"it": "Il samán e la ceiba abbracciati",
+"pt": "O samán e a ceiba abraçados",
+"ja": "抱き合うサマンとセイバ",
+"ko": "서로 껴안은 사만과 세이바"
+},
 "cam_001": {
 "en": "Newton's Apple Tree",
 "nl": "De appelboom van Newton",
@@ -12701,6 +12899,17 @@
 "pt": "O teixo de Curraghchase",
 "ja": "カラチェイスのイチイ",
 "ko": "커러체이스 주목"
+},
+"cco_001": {
+"en": "The Caracolí of Caracolí",
+"nl": "De caracolí van Caracolí",
+"de": "Der Caracolí von Caracolí",
+"fr": "Le caracolí de Caracolí",
+"es": "El caracolí de Caracolí",
+"it": "Il caracolí di Caracolí",
+"pt": "O caracolí de Caracolí",
+"ja": "カラコリのカラコリの木",
+"ko": "카라콜리의 카라콜리나무"
 },
 "cda_001": {
 "en": "The Old Mulberry of Taranta",
@@ -41741,6 +41950,39 @@
 "ja": "ベントレーのアメリカスズカケノキ",
 "ko": "벤틀리 양버즘나무"
 },
+"med_001": {
+"en": "The Ceiba of Avenida La Playa",
+"nl": "De ceiba van Avenida La Playa",
+"de": "Die Ceiba der Avenida La Playa",
+"fr": "Le ceiba de l'Avenida La Playa",
+"es": "La ceiba de la Avenida La Playa",
+"it": "La ceiba di Avenida La Playa",
+"pt": "A ceiba da Avenida La Playa",
+"ja": "ラ・プラヤ通りのセイバ",
+"ko": "라 플라야 대로의 세이바"
+},
+"med_002": {
+"en": "The Ceiba of San Ignacio",
+"nl": "De ceiba van San Ignacio",
+"de": "Die Ceiba von San Ignacio",
+"fr": "Le ceiba de San Ignacio",
+"es": "La ceiba de San Ignacio",
+"it": "La ceiba di San Ignacio",
+"pt": "A ceiba de San Ignacio",
+"ja": "サン・イグナシオのセイバ",
+"ko": "산이그나시오의 세이바"
+},
+"med_003": {
+"en": "The Earpod Tree of Robledo",
+"nl": "De oorpeulboom van Robledo",
+"de": "Der Ohrenbaum von Robledo",
+"fr": "L'arbre à oreilles de Robledo",
+"es": "El piñón de oreja de Robledo",
+"it": "L'albero delle orecchie di Robledo",
+"pt": "O piñón de oreja de Robledo",
+"ja": "ロブレドのピニョン・デ・オレハ",
+"ko": "로블레도의 피뇬 데 오레하"
+},
 "mel_001": {
 "en": "The Finer Holm Oak of Edinburgh Gardens",
 "nl": "De mooiere steeneik van de Edinburgh Gardens",
@@ -53785,6 +54027,17 @@
 "ja": "レ・レオーネ",
 "ko": "레 레오네"
 },
+"pmr_001": {
+"en": "The Ceiba of Palmar",
+"nl": "De ceiba van Palmar",
+"de": "Die Ceiba von Palmar",
+"fr": "Le ceiba de Palmar",
+"es": "La ceiba de Palmar",
+"it": "La ceiba di Palmar",
+"pt": "A ceiba de Palmar",
+"ja": "パルマールのセイバ",
+"ko": "팔마르의 세이바"
+},
 "pnj_001": {
 "en": "The Mercer Oak (successor)",
 "nl": "De Mercer-eik (opvolger)",
@@ -62661,6 +62914,17 @@
 "ja": "サンベークのボダイジュ",
 "ko": "삼베이크 피나무"
 },
+"smc_001": {
+"en": "The Guacarí of San Marcos",
+"nl": "De Guacarí van San Marcos",
+"de": "Der Guacarí von San Marcos",
+"fr": "Le Guacarí de San Marcos",
+"es": "El Guacarí de San Marcos",
+"it": "Il Guacarí di San Marcos",
+"pt": "O Guacarí de San Marcos",
+"ja": "サン・マルコスのグアカリ",
+"ko": "산마르코스의 과카리"
+},
 "smg_001": {
 "en": "The Churchyard Lime of Évegnée",
 "nl": "De kerkhoflinde van Évegnée",
@@ -62715,6 +62979,17 @@
 "pt": "O Gros Tilleul de Samoëns",
 "ja": "サモエンの大ボダイジュ",
 "ko": "사모앵의 큰 피나무"
+},
+"smr_001": {
+"en": "The Tamarinds of San Pedro Alejandrino",
+"nl": "De tamarindes van San Pedro Alejandrino",
+"de": "Die Tamarinden von San Pedro Alejandrino",
+"fr": "Les tamariniers de San Pedro Alejandrino",
+"es": "Los tamarindos de San Pedro Alejandrino",
+"it": "I tamarindi di San Pedro Alejandrino",
+"pt": "Os tamarindos de San Pedro Alejandrino",
+"ja": "サン・ペドロ・アレハンドリーノのタマリンド",
+"ko": "산 페드로 알레한드리노의 타마린드"
 },
 "sms_001": {
 "en": "The Smokovec Beech (Tree of Lovers)",
@@ -63870,6 +64145,17 @@
 "pt": "A grande canforeira de Shishijima",
 "ko": "시시지마의 큰 녹나무",
 "ja": "志々島の大楠"
+},
+"ssn_001": {
+"en": "The Redwood of Sonsón",
+"nl": "De kustmammoetboom van Sonsón",
+"de": "Der Küstenmammutbaum von Sonsón",
+"fr": "Le séquoia à feuilles d'if de Sonsón",
+"es": "La secuoya de Sonsón",
+"it": "La sequoia di Sonsón",
+"pt": "A sequoia de Sonsón",
+"ja": "ソンソンのセコイア",
+"ko": "손손의 세쿼이아"
 },
 "sst_001": {
 "en": "The Ahuehuete of San Sebastián Tutla",
@@ -70437,6 +70723,17 @@
 "ja": "ログナ、ヴァルドフースのナナカマド",
 "ko": "바르되후스의 마가목 로그나"
 },
+"vdr_001": {
+"en": "The Tamarindo Histórico",
+"nl": "De Tamarindo Histórico",
+"de": "Der Tamarindo Histórico",
+"fr": "Le Tamarindo Histórico",
+"es": "El Tamarindo Histórico",
+"it": "Il Tamarindo Histórico",
+"pt": "O Tamarindo Histórico",
+"ja": "タマリンド・イストリコ",
+"ko": "타마린도 이스토리코"
+},
 "vds_001": {
 "en": "The Great Oak of Bosgård",
 "nl": "De grote eik van Bosgård",
@@ -72933,6 +73230,17 @@
 "pt": "O grande carvalho de Tunhem",
 "ja": "Tunhemの大オーク",
 "ko": "Tunhem의 큰 참나무"
+},
+"vup_001": {
+"en": "The Mango Tree of the Plaza Alfonso López",
+"nl": "De mangoboom van de Plaza Alfonso López",
+"de": "Der Mangobaum der Plaza Alfonso López",
+"fr": "Le manguier de la Plaza Alfonso López",
+"es": "El palo de mango de la Plaza Alfonso López",
+"it": "Il mango di Plaza Alfonso López",
+"pt": "A mangueira da Plaza Alfonso López",
+"ja": "アルフォンソ・ロペス広場のマンゴーの木",
+"ko": "알폰소 로페스 광장의 망고나무"
 },
 "vvs_001": {
 "en": "The Cedar of the Parc Frédéric Pic",

@@ -2998,6 +2998,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/445744721/original.jpeg": {
+   "base": "cal_002-the-walking-fig-of-cali",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cvq_001-caesar-of-calvert.jpg": {
    "base": "cvq_001-caesar-of-calvert",
    "widths": [
