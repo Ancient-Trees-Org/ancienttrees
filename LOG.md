@@ -6,6 +6,12 @@
 - **First look from outside: clean.** 38 tables, 7 buckets, 148 photographs, 62 logs, 12 workflow files.
 - An ambassador without a public profile now stands in data/ambassadors.json as a code. Three old mail scripts with addresses in them are gone; their batches are in the private store.
 - **Not certain**: `git pull` in the reader judge's step "Readers' words become their note" sometimes fails on a missing password. It did so before this work and was not looked into.
+## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
+
+- Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.
+- Checked with the sender's own gate: each list goes on its day, no address was mailed before, no dead link.
+- Taiwan was to have five to eight: the other English titles publish no editorial address, or refused our fetch.
+
 ## 2026-12-29 session: which tree registers really need permission
 
 - **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
