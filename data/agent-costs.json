@@ -15203,6 +15203,14 @@
         "tokens": 340000,
         "trees": 23,
         "note": "One session, no agents. Over the 250k it was given: finding pins and licences took most. 13 trees got KHS photographs, 3 of them older trees of ours. The session's own estimate, about 15k a tree."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "colombia (bogota 14, cali 4, medellin 3, seven towns)",
+        "tokens": 450000,
+        "trees": 28,
+        "note": "One session, no agents. A rough estimate, no meter; a little over the 400k it was given. One photograph with an open licence."
       }
     ]
   },

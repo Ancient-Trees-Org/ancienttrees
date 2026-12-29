@@ -669,6 +669,12 @@
    "what": "South Korea's nationwide protected-tree list: 403 to a script and to a browser (2026-12-29).",
    "workaround": "The city and district lists on data.go.kr and data.seoul.go.kr, named in data/register-scouting.json.",
    "date": "2026-12-29"
+  },
+  "catalogo.idpc.gov.co": {
+   "host": "catalogo.idpc.gov.co",
+   "what": "hangs; curl gets no PDF even at 540 s",
+   "workaround": "Bogotá's heritage-tree book. Use the botanical garden's register on geoportal.jbb.gov.co and its documents on jbb.gov.co.",
+   "date": "2026-12-29"
   }
  }
 }

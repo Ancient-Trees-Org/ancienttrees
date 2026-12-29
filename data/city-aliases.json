@@ -972,6 +972,20 @@
       "Bloomendaal",
       "Gemeente Bloemendaal"
     ],
+    "bogota": [
+      "ボゴタ",
+      "보고타",
+      "Bogoto",
+      "Bogotūn",
+      "Bohgohda",
+      "Boqota",
+      "Bugutà",
+      "Buoguota",
+      "IBogotaa",
+      "Pogotaa",
+      "Pokotā",
+      "Puketa"
+    ],
     "boise": [
       "ボイシ",
       "보이시",
@@ -1375,6 +1389,13 @@
       "Calgaria",
       "Kalgario",
       "Kalqari"
+    ],
+    "cali": [
+      "サンティアゴ・デ・カリ",
+      "칼리",
+      "Santiago de Cali",
+      "Kalis",
+      "Kali"
     ],
     "cambridge": [
       "ケンブリッジ",
@@ -4879,6 +4900,17 @@
     "meares-island": [
       "Isola Meares"
     ],
+    "medellin": [
+      "メデジン",
+      "메데인",
+      "Medeljinas",
+      "Medeljina",
+      "Medellium",
+      "Medel'jin",
+      "Medelin",
+      "Medelyin",
+      "Medeĝino"
+    ],
     "melbourne": [
       "メルボルン",
       "멜버른",
@@ -6687,6 +6719,12 @@
       "Municipio de Santa María del Tule",
       "Opština Santa María del Tule"
     ],
+    "santa-marta": [
+      "サンタ・マルタ",
+      "산타마르타",
+      "Santamarta",
+      "Sankta-Marta"
+    ],
     "santalfio": [
       "サンタルフィオ",
       "Fanum Sancti Alphii ad Varam",
@@ -7881,6 +7919,13 @@
       "ヴァルグリザンシュ",
       "Grysantia Vallis"
     ],
+    "valledupar": [
+      "バジェドゥパル",
+      "바예두파르",
+      "Valjeduparas",
+      "Valjedopars",
+      "Valyedupar"
+    ],
     "valley-forge": [
       "Vale Forge",
       "バレーフォージ",
@@ -8670,6 +8715,7 @@
     "bladel": "Bladel",
     "blair-atholl": "Blair Atholl",
     "bloemendaal": "Bloemendaal",
+    "bogota": "Bogotá",
     "boise": "Boise, Idaho",
     "bojnice": "Bojnice",
     "bologna": "Bologna",
@@ -8720,6 +8766,7 @@
     "cajvana": "Cajvana",
     "caldas-da-rainha": "Caldas da Rainha",
     "calgary": "Calgary",
+    "cali": "Cali",
     "calvert": "Calvert, Queensland",
     "calvos": "Calvos e Frades",
     "camaldoli": "Camaldoli",
@@ -9272,6 +9319,7 @@
     "mcminnville": "McMinnville, Tennessee",
     "meadville": "Meadville, Pennsylvania",
     "meares-island": "Meares Island",
+    "medellin": "Medellín",
     "meikleour": "Meikleour",
     "melbourne": "Melbourne",
     "melykut": "Mélykút",
@@ -9550,6 +9598,7 @@
     "santa-cruz-de-tenerife": "Santa Cruz de Tenerife",
     "santa-fe": "Santa Fe, New Mexico",
     "santa-maria-del-tule": "Santa María del Tule",
+    "santa-marta": "Santa Marta",
     "santalfio": "Sant'Alfio",
     "santiago-de-compostela": "Santiago de Compostela",
     "sao-bras-de-alportel": "São Brás de Alportel",
@@ -9734,6 +9783,7 @@
     "valentin-tineo": "Valentin",
     "vales": "Vales",
     "valgrisenche": "Valgrisenche",
+    "valledupar": "Valledupar",
     "valley-forge": "Valley Forge",
     "vallombrosa": "Vallombrosa",
     "valsavarenche": "Valsavarenche",
@@ -9764,6 +9814,7 @@
     "vila-real": "Vila Real",
     "vilafant": "Vilafant",
     "viljandi": "Viljandi",
+    "villa-del-rosario": "Villa del Rosario, Norte de Santander",
     "villafranca-del-bierzo": "Villafranca del Bierzo",
     "villeneuve": "Villeneuve, Fribourg",
     "vilnius": "Vilnius",
@@ -10058,6 +10109,7 @@
     "velke-opatovice": "Velké Opatovice",
     "vieira-do-minho": "Vieira do Minho",
     "vila-real": "Vila Real",
+    "villa-del-rosario": "Villa del Rosario, Norte de Santander",
     "vir": "Vír",
     "vojens": "Vojens",
     "walpole": "Walpole, Western Australia",
