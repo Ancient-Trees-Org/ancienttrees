@@ -17,11 +17,11 @@
       "a": "You can recognise it by the many trunks that all come out of one base. It fills the middle of the small temple yard, in front of the hall. Free, open temple grounds about 200 metres from the harbour of Futaomote."
     }
   ],
-  "oldest_tree_id": "sds_001",
-  "hero_tree_id": "sds_001",
+  "oldest_tree_id": "shz_001",
+  "hero_tree_id": "shz_001",
   "trees": [
     {
-      "id": "sds_001",
+      "id": "shz_001",
       "name": "The Juniper of Hosho-in",
       "species": "Chinese Juniper (Juniperus chinensis)",
       "age_estimate": "Over 1500 years, by tradition",
@@ -56,7 +56,7 @@
       "curation_status": "flagged"
     },
     {
-      "id": "sds_002",
+      "id": "shz_002",
       "name": "The Cycad of Seigan-ji",
       "species": "Sago Palm (Cycas revoluta)",
       "age_estimate": "Over 1000 years, by tradition",

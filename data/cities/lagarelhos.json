@@ -1,0 +1,60 @@
+{
+  "city": "Lagarelhos",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Lagarelhos is a village near Vinhais, in the chestnut country of Trás-os-Montes. The chestnut at its road junction is more than eleven metres round. The Chestnut of Lagarelhos is 11.3 metres round and about 14 metres tall. You can recognise it by the enormous, short trunk, over eleven metres round. It stands on the corner where the village lanes meet.",
+  "meta_description": "The tree to see in Lagarelhos is the Chestnut of Lagarelhos, a sweet chestnut 11.3 metres round.",
+  "question_meta": "The tree to see in Lagarelhos is the Chestnut of Lagarelhos, a sweet chestnut 11.3 metres round.",
+  "question_answer": "The tree to see in Lagarelhos is the Chestnut of Lagarelhos, a sweet chestnut 11.3 metres round.",
+  "question_context": "The register's age column says 4,590 years for this tree, which no chestnut has reached. We leave it out. The Chestnut of Lagarelhos is 11.3 metres round and about 14 metres tall. The register last measured the Chestnut of Lagarelhos in 1999, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the enormous, short trunk, over eleven metres round. It stands on the corner where the village lanes meet. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, beside the village road. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Chestnut of Lagarelhos?",
+      "a": "The trunk is 11.3 metres round and the tree is about 14 metres tall."
+    },
+    {
+      "q": "Can you visit the Chestnut of Lagarelhos?",
+      "a": "Free, beside the village road."
+    }
+  ],
+  "hero_tree_id": "lga_001",
+  "oldest_tree_id": "lga_001",
+  "trees": [
+    {
+      "id": "lga_001",
+      "name": "The Chestnut of Lagarelhos",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "not documented",
+      "girth_cm": 1127,
+      "height_m": 14,
+      "location": {
+        "address": "Lagarelhos, Vilar de Ossos, Vinhais, Bragança",
+        "latitude": 41.8605,
+        "longitude": -7.0261,
+        "neighbourhood": "Lagarelhos"
+      },
+      "story": "Portugal's tree register gives this chestnut an age of 4,590 years, which would make it older than Stonehenge's great stones. No chestnut is known to live that long. The trunk is real enough: more than eleven metres round, on the corner of a village lane in chestnut country.",
+      "how_to_recognise": "You can recognise it by the enormous, short trunk, over eleven metres round. It stands on the corner where the village lanes meet.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, beside the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, KNJ1/346. Last measured 1999, 11.27 m, 14 m. Alive: green crown on the spot in the 2021 national orthophoto. No dated photograph found; the thinnest life sign of the Portuguese list.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

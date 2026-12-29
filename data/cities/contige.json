@@ -1,0 +1,62 @@
+{
+  "city": "Contige",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Contige is a village near Sátão, in the Viseu district. A blue gum more than eleven metres round leans over the crossroads, and in 2023 it was Portugal's Tree of the Year. The Eucalyptus of Contige is 11.4 metres round and about 46 metres tall. You can recognise it by the trunk, over eleven metres round, and the crown that arches over the road. It stands at the crossroads on the N229.",
+  "meta_description": "The tree to see in Contige is the Eucalyptus of Contige, a Tasmanian blue gum 11.4 metres round.",
+  "question_meta": "The tree to see in Contige is the Eucalyptus of Contige, a Tasmanian blue gum 11.4 metres round.",
+  "question_answer": "The tree to see in Contige is the Eucalyptus of Contige, a Tasmanian blue gum 11.4 metres round.",
+  "question_context": "The tree stands where the N229 meets a local road. The Eucalyptus of Contige is 11.4 metres round and about 46 metres tall. The register last measured the Eucalyptus of Contige in 2015, so it may have grown since. It was planted in 1878.\n\nYou can recognise it by the trunk, over eleven metres round, and the crown that arches over the road. It stands at the crossroads on the N229. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, at a road junction. Mind the traffic. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Eucalyptus of Contige?",
+      "a": "The trunk is 11.4 metres round and the tree is about 46 metres tall."
+    },
+    {
+      "q": "Can you visit the Eucalyptus of Contige?",
+      "a": "Free, at a road junction. Mind the traffic."
+    }
+  ],
+  "hero_tree_id": "ctg_001",
+  "oldest_tree_id": "ctg_001",
+  "trees": [
+    {
+      "id": "ctg_001",
+      "name": "The Eucalyptus of Contige",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "planted in 1878",
+      "age_min": 148,
+      "age_max": 148,
+      "age_basis": "source",
+      "girth_cm": 1140,
+      "height_m": 46,
+      "location": {
+        "address": "N229 crossroads, Contige, Sátão, Viseu",
+        "latitude": 40.7367,
+        "longitude": -7.7523,
+        "neighbourhood": "Contige"
+      },
+      "story": "The road passes underneath it. This blue gum was planted in 1878, when the Donárias road was opened, and the road makes a bow to go round it. The trunk is more than eleven metres round. In 2023 it was Portugal's Tree of the Year and came fifth in Europe.",
+      "how_to_recognise": "You can recognise it by the trunk, over eleven metres round, and the crown that arches over the road. It stands at the crossroads on the N229.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.treeoftheyear.org/previous-years/2023/eucalyptus-of-contige"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, at a road junction. Mind the traffic.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, KNJ1/132. Alive: European Tree of the Year finalist 2023; crown over the crossroads in current imagery. The contest's GPS is about 75 m west; the register point is on the crown.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

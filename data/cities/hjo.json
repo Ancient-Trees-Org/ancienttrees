@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "hjo_001",
+  "oldest_tree_id": "hjo_001",
+  "city": "Hjo",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This is Sweden's largest alder according to Guinness, the town's tourist office says. It is 5.6 metres round and 21.7 metres tall, with a crown 21 metres across. It stands beside the river Hjoån and has been protected since 1966. Free, in the Hjoån valley nature reserve in the town, with footpaths beside the river. You can recognise it by the thickest trunk along the river, 5.6 metres round. It stands beside the Hjoån, opposite Gula Paviljongen.",
+  "meta_description": "The Great Alder of Hjo: This is Sweden's largest alder according to Guinness, the town's tourist office.",
+  "question_meta": "The remarkable tree we map in Hjo: The Great Alder of Hjo.",
+  "question_answer": "In Hjo we map The Great Alder of Hjo. Hjoån, opposite Gula Paviljongen, Hjo, 5.60 metres round.",
+  "question_context": "The Great Alder of Hjo is 5.60 metres round. It has been a protected natural monument since 1966, which in Sweden is a decision about this one tree and not about the ground around it. Free, in the Hjoån valley nature reserve in the town, with footpaths beside the river. The nearest other trees on our map are The Oak of Kumlaby in Visingsö, about 28 km away in a straight line, and The Churchyard Oak of Huskvarna (Kyrkogårdseken) in Huskvarna, about 57 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
+  "faq": [
+    {
+      "q": "Can you visit The Great Alder of Hjo?",
+      "a": "Free, in the Hjoån valley nature reserve in the town, with footpaths beside the river."
+    },
+    {
+      "q": "How do you recognise The Great Alder of Hjo?",
+      "a": "You can recognise it by the thickest trunk along the river, 5.6 metres round. It stands beside the Hjoån, opposite Gula Paviljongen."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Great Alder of Hjo is 5.60 metres round."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hjo_001",
+      "name": "The Great Alder of Hjo",
+      "species": "Black Alder (Alnus glutinosa)",
+      "age_estimate": "not documented",
+      "girth_cm": 560,
+      "height_m": 21.7,
+      "location": {
+        "address": "Hjoån, opposite Gula Paviljongen, Hjo",
+        "latitude": 58.302808,
+        "longitude": 14.290011,
+        "neighbourhood": "opposite Gula Paviljongen"
+      },
+      "story": "This is Sweden's largest alder according to Guinness, the town's tourist office says. It is 5.6 metres round and 21.7 metres tall, with a crown 21 metres across. It stands beside the river Hjoån and has been protected since 1966.",
+      "how_to_recognise": "You can recognise it by the thickest trunk along the river, 5.6 metres round. It stands beside the Hjoån, opposite Gula Paviljongen.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+        "https://www.vastsverige.com/hjo/artiklar/naturminnen/"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2040314",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Free, in the Hjoån valley nature reserve in the town, with footpaths beside the river.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstO.237, Länsstyrelsen Västra Götaland tree inventory",
+      "verify_notes": "Register LstO.237, 639 cm, last visit 2005-08-03. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Tourist office page updated 13 February 2025 describes it as growing. An alder photographed 14 m away on 2022-07-29 (iNaturalist 128504020). The county measured 639 cm in 2005, the tourist office gives 5.6 m; the lower figure is used.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

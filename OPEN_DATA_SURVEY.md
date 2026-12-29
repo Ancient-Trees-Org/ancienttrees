@@ -81,6 +81,16 @@ The endpoints above are shut, the file is not: https://geodata.naturvardsverket.
 
 **Imported:** data/registers/sweden-stockholm-skyddsvarda-trad.json (3,511 of 43,197 rows) and data/registers/sweden-vastra-gotaland-skyddsvarda-trad.json (1,501 of 48,343 rows): girth at least 400 cm within 30 km of Stockholm or Gothenburg, at least 500 cm elsewhere in the county.
 
+### Sweden, second route, five more counties and the join that works (2026-12-29)
+
+Imported the same way, `publish_dots: false`, licence lines read in each catalogue record: Östergötland (f3d5ad74, *"Creative commons Erkännande 4.0 Internationell"*), Jönköping (251f9f84, CC0), Kronoberg Jätteträd (e7b410db, CC0), Gävleborg (1c681c91, CC0), Skåne ädellövsträd (33a8add0, *"inga tillämpliga villkor"*); plus the 1,351 naturminnen (CC0). Blekinge's record offers no download, Halland still says *"Licens behövs"*.
+
+**The join is the instrument, not the girth.** 253 natural monuments have a measured tree of a county inventory within 45 m: legal protection, often a name, species, girth and an exact point in one row. Of the 24 trees staged that day 18 came from it. The original decisions sit at `https://geodata.naturvardsverket.se/handlingar/rest/dokument/<id>`; the ones from about 2005 on have text, the older ones are scans. No index by monument number was found, a web search on the name finds them.
+
+**For looking at a trunk**, Lantmäteriet's open aerial service `https://minkarta.lantmateriet.se/map/ortofoto/` (WMS, EPSG:3006, the registers' own grid) is sharp enough for one crown; Esri has nothing at that zoom for most of Sweden. It gives no date. Overpass was down all day; the plain OpenStreetMap API (`/api/0.6/map?bbox=`) answered for small boxes. Wikimedia's position search refused after some 40 calls (429), so photographs of these trees were NOT looked for.
+
+**Traps met:** Skåne's file has girths with a digit too many (90260 cm) and dates of 1899; Östergötland has rows without an id; "ek" is taken as pedunculate oak.
+
 ## Germany, second Wikipedia source class: "Liste markanter und alter Baumexemplare in <city>" (found on Hamburg, 2026-09-02)
 
 **A second, better German list class, and it is not the Naturdenkmal mirror already documented below.** A Hamburg pass went looking for the city's own Naturdenkmal register, as the Regensburg finding says to. Hamburg's official register holds **eleven entries and exactly one real tree candidate**: the rest is a boulder, four flood-breach ponds, two moors, a ditch, a clay pit and a garden meadow. The semantic filter ate the whole source.

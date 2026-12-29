@@ -1,0 +1,71 @@
+{
+  "hero_tree_id": "aek_001",
+  "oldest_tree_id": "aek_001",
+  "city": "Äskekärr",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "On the farm they call it the 600-year oak. That is not unreasonable, says the municipality of Mark, but nobody has proof. It protected the oak in April 2026, after measuring it at 6.2 metres round, the fourth stoutest it knows in Mark. Big branches have broken off and left holes in the trunk. It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. The farm track is private, so come on foot.",
+  "meta_description": "The 600-Year Oak of Äskekärr: On the farm they call it the 600-year.",
+  "question_meta": "The remarkable tree we map in Äskekärr: The 600-Year Oak of Äskekärr.",
+  "question_answer": "In Äskekärr we map The 600-Year Oak of Äskekärr. Äskekärr Säteri, by lake Lygnern, Mark, 6.20 metres round.",
+  "question_context": "The 600-Year Oak of Äskekärr was 6.20 metres round when it was measured in 2026. It has been a protected natural monument since 2026, which in Sweden is a decision about this one tree and not about the ground around it. It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. The farm track is private, so come on foot. The nearest other trees on our map are Skarseken in Gothenburg, about 33 km away in a straight line, and The Laboratoriegatan boundary oak in Gothenburg, about 33 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it.",
+  "faq": [
+    {
+      "q": "Can you visit The 600-Year Oak of Äskekärr?",
+      "a": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. The farm track is private, so come on foot."
+    },
+    {
+      "q": "How do you recognise The 600-Year Oak of Äskekärr?",
+      "a": "You can recognise it by the large holes in the trunk where branches broke off. It stands beside a brook near lake Lygnern, about 150 metres north-north-west of the manor house."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The 600-Year Oak of Äskekärr was 6.20 metres round when it was measured in 2026."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The sources say over 200 years, 600 by the farm's name for it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "aek_001",
+      "name": "The 600-Year Oak of Äskekärr",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 200 years, 600 by the farm's name for it",
+      "age_min": 200,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 620,
+      "location": {
+        "address": "Äskekärr Säteri, by lake Lygnern, Mark",
+        "latitude": 57.475942,
+        "longitude": 12.379077,
+        "neighbourhood": "by lake Lygnern"
+      },
+      "story": "On the farm they call it the 600-year oak. That is not unreasonable, says the municipality of Mark, but nobody has proof. It protected the oak in April 2026, after measuring it at 6.2 metres round, the fourth stoutest it knows in Mark. Big branches have broken off and left holes in the trunk.",
+      "how_to_recognise": "You can recognise it by the large holes in the trunk where branches broke off. It stands beside a brook near lake Lygnern, about 150 metres north-north-west of the manor house.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+        "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1046907",
+        "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1046908"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2066683",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. The farm track is private, so come on foot.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstO.409, Länsstyrelsen Västra Götaland tree inventory",
+      "verify_notes": "Register LstO.409, 579 cm, last visit 2007-10-19. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Decision of 16 April 2026 and its report read: 620 cm, seems healthy. It was 579 cm in 2007. Several crowns stand around the point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

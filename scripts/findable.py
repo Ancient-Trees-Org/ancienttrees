@@ -194,6 +194,7 @@ OWN_RESEARCH_PAUSED = True
 # The four British cities done and closed the same day: 13 trees.
 # Switzerland (Bern, Lucerne, Lugano) closed again the same day: 15 trees.
 # Slovenia done and closed the same day: 23 trees, 5 to 28.
+# Sweden once more the same day, from the county registers (Hidde: "Zet ze live"): 33 trees.
 # Norway and South Korea open once more on 2026-12-29, to pick the best trees out
 # of their national registers (Hidde: "ja start noorwegen en zuid-korea").
 # Japan from its giant-tree survey, done and closed the same day: 37 trees.
