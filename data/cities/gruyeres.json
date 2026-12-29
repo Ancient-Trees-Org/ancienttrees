@@ -1,0 +1,62 @@
+{
+  "city": "Gruyères",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Everybody knows Gruyères for its hilltop castle and its cheese. Below it, in the wood of Chésalles near Pringy, stands a silver fir 47 metres high. The foresters call it La Perche, the pole, because the trunk runs straight up without a branch until the crown. It is not marked on any map. You find it by following an old timber track into the wood from a cross.",
+  "meta_description": "La Perche, a silver fir 47 metres high and straight as a mast, in the wood below Gruyères.",
+  "question_meta": "La Perche, a silver fir 47 metres high and straight as a mast, in the wood below Gruyères.",
+  "question_answer": "The tree to see near Gruyères is La Perche, a silver fir 47 metres high in the wood of Chésalles. It is only about 2.8 metres round.",
+  "question_context": "The canton gives the way. Start at the cross in the middle of the wood and take the level path. Where it begins to climb to the left, go straight on along an old timber track. After about 200 metres the fir stands on the left.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How tall is La Perche?",
+      "a": "47 metres."
+    },
+    {
+      "q": "How do you find it?",
+      "a": "From the cross in the wood of Chésalles, along the level path and then 200 metres straight on down an old timber track."
+    }
+  ],
+  "hero_tree_id": "gye_001",
+  "oldest_tree_id": "gye_001",
+  "trees": [
+    {
+      "id": "gye_001",
+      "name": "La Perche, the Fir of Chésalles",
+      "species": "Silver Fir (Abies alba)",
+      "age_estimate": "about 150 years, by the canton's estimate",
+      "age_min": 150,
+      "age_max": 170,
+      "age_basis": "source",
+      "girth_cm": 280,
+      "height_m": 47,
+      "location": {
+        "address": "Bois de Chésalles, 1663 Pringy, Gruyères, Switzerland",
+        "latitude": 46.575547,
+        "longitude": 7.067889,
+        "neighbourhood": "Pringy"
+      },
+      "story": "La Perche means the pole. This silver fir goes up 47 metres, straight as a mast, without a branch until the crown. It is only about 2.8 metres round. The canton of Fribourg puts it at about 150 years. It stands in the wood of Chésalles below Gruyères, just off an old track once used to drag out timber.",
+      "how_to_recognise": "You can recognise it by the bare, straight trunk with no branches until high up. It stands on the left of the old timber track, about 200 metres in.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_perche_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_perche_FICHE_FR.pdf"
+      },
+      "access": "Free. In the forest. From the cross in the middle of the wood take the level path, go straight on where it climbs to the left, and follow the old timber track for about 200 metres. The track is not on the map.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 12. Diameter 89 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Directions are the canton's own, from the sheet (updated 2019).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

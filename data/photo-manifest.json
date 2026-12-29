@@ -2830,6 +2830,12 @@
     500
    ]
   },
+  "https://www.wondermondo.com/wp-content/uploads/2022/12/Dambji-Oak.jpg": {
+   "base": "btk_001-the-dambji-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bsn_001-the-busanjin-crape-myrtles-yangjeong-dong.jpg": {
    "base": "bsn_001-the-busanjin-crape-myrtles-yangjeong-dong",
    "widths": [
@@ -3679,6 +3685,12 @@
   },
   "https://ancienttrees.app/photos/cma_003-elephant-foot-tulip-tree-of-the-vall-e-aux-loups-label.jpg": {
    "base": "cma_003-elephant-foot-tulip-tree-of-the-vall-e-aux-loups-label",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ch%C3%AAne_%C3%A0_feuilles_de_myrsine_%40_Arboretum_de_la_Vall%C3%A9e-aux-Loups_01.jpg": {
+   "base": "cma_006-the-bamboo-leaved-oak-of-the-arboretum",
    "widths": [
     500
    ]
@@ -5305,6 +5317,12 @@
   },
   "https://ancienttrees.app/photos/djy_001-the-temple-ginkgo-of-dujiangyan-6bb3d492-x2.jpg": {
    "base": "djy_001-the-temple-ginkgo-of-dujiangyan-6bb3d492-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://www.wondermondo.com/wp-content/uploads/2022/12/Rigzemji-Oak2.jpg": {
+   "base": "dug_001-the-r-gzemji-oak",
    "widths": [
     500
    ]
@@ -9311,6 +9329,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/65/Cis_Bolko_%28tis_Bolko%29%2C_Ksi%C4%85%C5%BC%2C_Walbrzych%2C_okres_Walbrzych%2C_Dolnoslezsk%C3%A9_vojvodstv%C3%AD%2C_Polsko_02.jpg": {
    "base": "ksz_001-cis-bolko-the-bolko-yew",
+   "widths": [
+    500
+   ]
+  },
+  "https://www.wondermondo.com/wp-content/uploads/2023/05/Upati-Oak-may23.jpg": {
+   "base": "kld_001-the-upati-oak",
    "widths": [
     500
    ]
@@ -18751,6 +18775,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/23/Kaives_Sen%C4%8Du_ozols.JPG": {
+   "base": "tkm_001-the-sen-i-oak-of-kaive",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/tlm_001-king-oak.jpg": {
    "base": "tlm_001-king-oak",
    "widths": [
@@ -19073,6 +19103,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/34/Pino_di_Lambert_-_Vallombrosa_Reggello_1.jpg": {
    "base": "vlb_002-the-lambert-pine-of-the-vallombrosa-arboretum",
+   "widths": [
+    500
+   ]
+  },
+  "https://www.wondermondo.com/wp-content/uploads/2022/12/Rieteklis-Juniper-Trunk2.jpg": {
+   "base": "vlm_001-rieteklis-s-juniper",
+   "widths": [
+    500
+   ]
+  },
+  "https://www.wondermondo.com/wp-content/uploads/2023/05/StaisuOak2-27mai2023.jpg": {
+   "base": "vlm_002-the-stai-i-oak",
    "widths": [
     500
    ]
@@ -20747,6 +20789,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/03/Monumental_Platan_3.jpg": {
    "base": "zrz_001-the-zarzecze-plane-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://www.wondermondo.com/wp-content/uploads/2023/05/JaunpilsOak2-27mai2023.jpg": {
+   "base": "zbe_001-the-jaunpils-oak-of-zaube",
+   "widths": [
+    500
+   ]
+  },
+  "https://www.wondermondo.com/wp-content/uploads/2023/05/GrikuOak-27mai2023.jpg": {
+   "base": "zbe_002-the-gri-i-oak",
    "widths": [
     500
    ]

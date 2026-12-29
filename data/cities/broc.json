@@ -1,0 +1,63 @@
+{
+  "city": "Broc",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Broc is a village near Gruyères, best known for its chocolate factory. Just outside it stands the pilgrimage chapel of Notre-Dame des Marches. A lime about 5.7 metres round fills the square in front, and it was almost certainly planted when the chapel was built in 1705. On the wooded slope beyond the village, larches form a huge Swiss cross among the spruces, at its clearest in autumn.",
+  "meta_description": "The great lime of Notre-Dame des Marches at Broc, planted with the pilgrimage chapel in 1705.",
+  "question_meta": "The great lime of Notre-Dame des Marches at Broc, planted with the pilgrimage chapel in 1705.",
+  "question_answer": "The tree to see in Broc is Le Gardien, a lime about 5.7 metres round in front of the chapel of Notre-Dame des Marches. It probably dates from 1705.",
+  "question_context": "People have come to Les Marches as pilgrims for generations, and the lime stands where they arrive. Limes were the traditional tree for village squares and churches here. An even older one stands in Estavayer-le-Lac, said to date from the 1470s.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How old is the lime of Les Marches?",
+      "a": "About 320 years, if it was planted with the chapel in 1705."
+    },
+    {
+      "q": "Where is the cross of larches?",
+      "a": "On the wooded slope south-east of the village. It is easiest to see in autumn, when the larches turn yellow."
+    }
+  ],
+  "hero_tree_id": "bxc_001",
+  "oldest_tree_id": "bxc_001",
+  "trees": [
+    {
+      "id": "bxc_001",
+      "name": "Le Gardien, the Lime of Les Marches",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "about 320 years, if planted with the chapel in 1705",
+      "age_min": 310,
+      "age_max": 325,
+      "age_basis": "source",
+      "girth_cm": 565,
+      "height_m": 29,
+      "location": {
+        "address": "Chapelle Notre-Dame des Marches, 1636 Broc, Switzerland",
+        "latitude": 46.592653,
+        "longitude": 7.101321,
+        "neighbourhood": "Les Marches"
+      },
+      "story": "Everyone who comes to the pilgrimage chapel of Les Marches passes this lime. The canton of Fribourg says it was almost certainly planted when the chapel was built, in 1705. It is about 5.7 metres round and 29 metres high, and spreads over the square between the chapel and the inn. On the wooded slope beyond Broc, larches planted among the spruces in the 1940s form a Swiss cross, which shows best when they turn yellow in autumn.",
+      "how_to_recognise": "You can recognise it by its place, a single huge crown over the square between the chapel, the inn and the car park.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_gardien_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0",
+        "https://www.fr.ch/culture-et-tourisme/tradifri/pelerinage-a-notre-dame-des-marches"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_gardien_FICHE_FR.pdf"
+      },
+      "access": "Free. On the open square in front of the chapel of Notre-Dame des Marches.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 22. Diameter 180 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The cross: this sheet says just after the Second World War, the sheet of Le Patriote says during it; the story says the 1940s.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
