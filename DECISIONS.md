@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: Slovenia, and the empty big cities of six countries
+
+Hidde, on a table of thin cities and one of new countries: "ik zou slovenie doen en dan de lege steden die je net noemt". Slovenia had 5 trees. The cities: Birmingham, Leeds, Liverpool, Manchester; Calgary, Edmonton, Halifax, Winnipeg; Bern, Lugano, Lucerne; Malmo, Uppsala, Lund, Gothenburg; Bergen, Trondheim, Stavanger; Wellington, Auckland. The countries open for those cities only and close when their run is done. App first.
+
 ## 2026-12-29: a country is measured by its big cities, not by its total
 
 Hidde: "hoe kijk je naar bomen per land wanneer is het een acceptabele hoeveelheid", "je wil mss een boom per grote stad ofzo". The session's rule of thumb, not a measured limit: 15 to 20 trees in the largest city, at least 4 and rather 8 to 10 in the other big ones with a few within walking distance, the 10 to 20 most famous trees elsewhere, and a photograph on half. Measured that way Seoul (9), Taipei (5), Jerusalem and Tel Aviv (1 each) and Mexico's cities after the capital were thin, and Singapore (5 of 34), Hong Kong (7 of 22) and Poland (about a third) lacked photographs. On his "start ze allemaal apart" each got a run of its own: trees for the cities, photographs for the other three. South Korea, Taiwan and Mexico open again for it and close when their run is done.
