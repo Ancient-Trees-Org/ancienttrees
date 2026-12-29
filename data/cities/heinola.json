@@ -1,0 +1,62 @@
+{
+  "city": "Heinola",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Heinola is a small town on the Kymijoki river, between Lahti and Mikkeli. In the park along the water stands a poplar that the town calls the largest tree in Finland. It is 34.5 metres high and more than six metres round, and a path goes right past it. It is called the Tsar's Poplar, after the time when Finland belonged to the Russian Empire. The park is open all year and free.",
+  "meta_description": "The Tsar's Poplar in Heinola is called the largest tree in Finland: 34.5 metres high and over six metres round, in the riverside park.",
+  "hero_tree_id": "hnm_001",
+  "oldest_tree_id": "hnm_001",
+  "question_meta": "Heinola's most remarkable tree is the Tsar's Poplar in Rantapuisto, 34.5 metres high and called the largest tree in Finland.",
+  "question_answer": "The most remarkable tree in Heinola is the Tsar's Poplar in Rantapuisto, the riverside park in the centre. It is 34.5 metres high and 6.37 metres round, and free to visit.",
+  "question_context": "Tsar's poplar is a cross that was planted a lot in the days when Finland belonged to Russia. This one has a trunk with seven main limbs, each as big as an ordinary tree. The large poplars along the avenue in the same park were planted after the floods of around 1900.\n\nThe seven main limbs of this poplar are each as big as an ordinary tree. Together with the trunk they hold more than thirty cubic metres of wood, and Heinola calls it the largest tree in Finland. The town's own guide gives 6.37 metres round at chest height, 8.65 metres at the base and 34.5 metres in height.\n\nIt stands in Rantapuisto, the riverside park in the middle of town. Around 1900 the Kymijoki river flooded and most of the park had to be planted again, and this poplar came through.\n\nYou can recognise it by the size of the trunk, 6.37 metres round and spreading into wide roots at the bottom. It stands in the grass beside the path along the river.",
+  "faq": [
+    {
+      "q": "Where is the Tsar's Poplar?",
+      "a": "In Rantapuisto, the public park along the river, close to Torikatu in the centre of Heinola."
+    },
+    {
+      "q": "Is it really the largest tree in Finland?",
+      "a": "The town says so, counting the wood in the trunk and limbs together: more than thirty cubic metres."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hnm_001",
+      "name": "The Tsar's Poplar",
+      "species": "Tsar's Poplar (Populus × petrowskiana)",
+      "age_estimate": "not documented",
+      "girth_cm": 637,
+      "height_m": 34.5,
+      "location": {
+        "address": "Rantapuisto, near Torikatu, 18100 Heinola",
+        "latitude": 61.200789,
+        "longitude": 26.0309935,
+        "neighbourhood": "Rantapuisto"
+      },
+      "story": "The seven main limbs of this poplar are each as big as an ordinary tree. Together with the trunk they hold more than thirty cubic metres of wood, and Heinola calls it the largest tree in Finland. The town's own guide gives 6.37 metres round at chest height, 8.65 metres at the base and 34.5 metres in height.\n\nIt stands in Rantapuisto, the riverside park in the middle of town. Around 1900 the Kymijoki river flooded and most of the park had to be planted again, and this poplar came through.",
+      "how_to_recognise": "You can recognise it by the size of the trunk, 6.37 metres round and spreading into wide roots at the bottom. It stands in the grass beside the path along the river.",
+      "verified_sources": [
+        "https://www.heinola.fi/wp-content/uploads/2026/05/heinola-paketti-kesaoppaille-2026.pdf",
+        "https://fi.wikipedia.org/wiki/Tsaarinpoppeli_(Heinola)",
+        "https://www.heinola.fi/hyvinvointi-ja-vapaa-aika/museot/heinola-250-promenadi/rantapuisto/"
+      ],
+      "access": "Free, public riverside park in the town centre, open all year.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "Called Finland's largest tree (Heinola's 2026 summer guide; fi.wikipedia citing Ilta-Sanomat). Guide: 865 cm round at the base, 637 cm at 1.5 m, 34.5 m tall. Crown 23 m, trunk volume over 30 cubic metres counting the main trunk and seven giant limbs, each the size of an ordinary tree (wikipedia). Laser scan 2011 (outinthenature, a blog, not counted as source). Survived the 1901 Kymijoki flood (wikipedia); the city's park page says the park was largely replanted after the 1899-1900 floods, that old trees such as a large poplar still grow there, and that the large poplars on the main avenue date from the replanting: do not state an age. Alive: in the city's 2026 guide as a sight. Pin: OSM natural=tree node 2318283867 tagged Tsaarinpoppeli.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Heinolan_tsaarinpoppeli.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Petrias, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Heinolan_tsaarinpoppeli.jpg",
+        "status": "approved",
+        "width": 3024,
+        "height": 4032,
+        "taken_month": 8,
+        "taken_month_basis": "file date 2020-08-30"
+      }
+    }
+  ]
+}
