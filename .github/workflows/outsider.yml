@@ -1,0 +1,30 @@
+# What can a stranger read? scripts/outsider.py asks it every Monday, and by
+# hand after a change to the database or a workflow. Red here is red in
+# health.py. It prints doors and counts, never what it found.
+name: Seen from outside
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 5 * * 1"
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - name: Knock on every door
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/outsider.py
