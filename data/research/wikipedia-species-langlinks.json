@@ -3948,6 +3948,14 @@
   "fr": "Noyer cendré",
   "ko": "백호두나무"
  },
+ "Juglans mandshurica": {
+  "nl": "Mantsjoerijse walnoot",
+  "de": "Juglans mandshurica",
+  "es": "Juglans mandshurica",
+  "it": "Juglans mandshurica",
+  "fr": "Noyer de Mandchourie",
+  "ko": "가래나무"
+ },
  "Juglans nigra": {
   "nl": "Zwarte walnoot",
   "de": "Schwarznuss",
@@ -3997,6 +4005,16 @@
   "pt": "Juniperus chinensis",
   "ja": "イブキ",
   "ko": "향나무"
+ },
+ "Juniperus communis": {
+  "nl": "Jeneverbes",
+  "de": "Gemeiner Wacholder",
+  "es": "Juniperus communis",
+  "it": "Juniperus communis",
+  "fr": "Juniperus communis",
+  "pt": "Juniperus communis",
+  "ja": "セイヨウネズ",
+  "ko": "두송"
  },
  "Juniperus excelsa": {
   "nl": "Griekse jeneverbes",

@@ -4993,6 +4993,63 @@
    }
   },
   {
+   "common": "Common Juniper",
+   "latin": "Juniperus communis",
+   "names": {
+    "en": [
+     "ground juniper",
+     "juniper",
+     "mountain juniper"
+    ],
+    "nl": [
+     "Gewone jeneverbes",
+     "jeneverbes",
+     "jeneverboom",
+     "jeneverstruik"
+    ],
+    "de": [
+     "Gemeiner Wacholder",
+     "Gewöhnlicher Wacholder",
+     "Heide-Wacholder",
+     "Machandelbaum"
+    ],
+    "es": [
+     "Enebro",
+     "enebral",
+     "enebro comun",
+     "enebro enano"
+    ],
+    "it": [
+     "ginepro"
+    ],
+    "fr": [
+     "Genévrier",
+     "Genévrier commun",
+     "baie de genièvre",
+     "baie de génévrier"
+    ],
+    "pt": [
+     "Genebreiro",
+     "Junípero comum",
+     "Junípero-comum",
+     "Zimbro anão"
+    ],
+    "ja": [
+     "ジュニパー",
+     "セイヨウネズ"
+    ],
+    "ko": [
+     "두송"
+    ]
+   },
+   "shown": {
+    "nl": "Jeneverbes",
+    "de": "Gemeiner Wacholder",
+    "ja": "セイヨウネズ",
+    "ko": "두송"
+   }
+  },
+  {
    "common": "Common Lime",
    "latin": "Tilia x europaea",
    "names": {
@@ -8021,6 +8078,56 @@
    "shown": {
     "ja": "イチョウ",
     "ko": "은행나무"
+   }
+  },
+  {
+   "common": "Goat Willow",
+   "latin": "Salix caprea",
+   "names": {
+    "en": [
+     "great sallow",
+     "pussy willow"
+    ],
+    "nl": [
+     "Waterwilg",
+     "boswilg"
+    ],
+    "de": [
+     "Palm-Weide",
+     "Palmkätzchen",
+     "Saalweide",
+     "Sal-Weide"
+    ],
+    "es": [
+     "Salce cabruno",
+     "Salce pomal",
+     "Saliquera",
+     "Sargatillo,"
+    ],
+    "it": [
+     "Salcio di montagna",
+     "Salice delle capre",
+     "Salicone"
+    ],
+    "fr": [
+     "Saule marsault"
+    ],
+    "pt": [
+     "Salgueiro"
+    ],
+    "ja": [
+     "バッコヤナギ"
+    ],
+    "ko": [
+     "호랑버들"
+    ]
+   },
+   "shown": {
+    "nl": "Boswilg",
+    "de": "Sal-Weide",
+    "fr": "Saule marsault",
+    "ja": "バッコヤナギ",
+    "ko": "호랑버들"
    }
   },
   {
@@ -12238,6 +12345,33 @@
    "shown": {
     "de": "Mandschurische Linde",
     "ko": "찰피나무"
+   }
+  },
+  {
+   "common": "Manchurian Walnut",
+   "latin": "Juglans mandshurica",
+   "names": {
+    "nl": [
+     "Mantsjoerijse walnoot"
+    ],
+    "de": [
+     "Mandschurische Walnuss"
+    ],
+    "fr": [
+     "Noyer de Mandchourie"
+    ],
+    "ja": [
+     "マンシュウグルミ"
+    ],
+    "ko": [
+     "가래나무",
+     "추자나무"
+    ]
+   },
+   "shown": {
+    "nl": "Mantsjoerijse walnoot",
+    "fr": "Noyer de Mandchourie",
+    "ko": "가래나무"
    }
   },
   {
@@ -27304,57 +27438,6 @@
    "common": "Palm, Bay palmetto / Bayleaf palm / Cana rata",
    "latin": "Sabal yapa",
    "mapped": false
-  },
-  {
-   "common": "Goat Willow",
-   "latin": "Salix caprea",
-   "mapped": false,
-   "names": {
-    "en": [
-     "great sallow",
-     "pussy willow"
-    ],
-    "nl": [
-     "Waterwilg",
-     "boswilg"
-    ],
-    "de": [
-     "Palm-Weide",
-     "Palmkätzchen",
-     "Saalweide",
-     "Sal-Weide"
-    ],
-    "es": [
-     "Salce cabruno",
-     "Salce pomal",
-     "Saliquera",
-     "Sargatillo,"
-    ],
-    "it": [
-     "Salcio di montagna",
-     "Salice delle capre",
-     "Salicone"
-    ],
-    "fr": [
-     "Saule marsault"
-    ],
-    "pt": [
-     "Salgueiro"
-    ],
-    "ja": [
-     "バッコヤナギ"
-    ],
-    "ko": [
-     "호랑버들"
-    ]
-   },
-   "shown": {
-    "nl": "Boswilg",
-    "de": "Sal-Weide",
-    "fr": "Saule marsault",
-    "ja": "バッコヤナギ",
-    "ko": "호랑버들"
-   }
   },
   {
    "common": "WILLOW, Coastal Plains",

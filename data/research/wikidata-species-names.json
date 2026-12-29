@@ -21499,6 +21499,40 @@
    "백호두나무"
   ]
  },
+ "Juglans mandshurica": {
+  "en": [
+   "Juglans mandschurica",
+   "Juglans mandshurica",
+   "Manchurian Walnut",
+   "Manchurian walnut"
+  ],
+  "ko": [
+   "가래나무",
+   "추자나무"
+  ],
+  "de": [
+   "Juglans mandshurica",
+   "Mandschurische Walnuss"
+  ],
+  "es": [
+   "Juglans mandshurica"
+  ],
+  "fr": [
+   "Juglans mandshurica"
+  ],
+  "it": [
+   "Juglans mandshurica"
+  ],
+  "ja": [
+   "マンシュウグルミ"
+  ],
+  "nl": [
+   "Juglans mandshurica"
+  ],
+  "pt": [
+   "Juglans mandshurica"
+  ]
+ },
  "Juglans nigra": {
   "en": [
    "American black walnut",
@@ -21731,6 +21765,84 @@
   ],
   "ko": [
    "향나무"
+  ]
+ },
+ "Juniperus communis": {
+  "en": [
+   "Common Juniper",
+   "Juniperus communis",
+   "common juniper",
+   "ground juniper",
+   "juniper",
+   "mountain juniper"
+  ],
+  "it": [
+   "Juniperus communis",
+   "ginepro"
+  ],
+  "ko": [
+   "두송"
+  ],
+  "nl": [
+   "Gewone jeneverbes",
+   "Juniperus communis",
+   "jeneverbes",
+   "jeneverboom",
+   "jeneverstruik"
+  ],
+  "de": [
+   "Gemeiner Wacholder",
+   "Gewöhnlicher Wacholder",
+   "Heide-Wacholder",
+   "Juniperus communis",
+   "Machandelbaum",
+   "Wacholder"
+  ],
+  "es": [
+   "Enebro",
+   "Juniperus communis",
+   "enebral",
+   "enebro comun",
+   "enebro común",
+   "enebro enano",
+   "enebro rastrero",
+   "ginebro",
+   "nebro"
+  ],
+  "fr": [
+   "Genévrier",
+   "Genévrier commun",
+   "Juniperus communis",
+   "baie de genièvre",
+   "baie de génévrier",
+   "genevrier commun",
+   "genièvre",
+   "genévrier commun"
+  ],
+  "ja": [
+   "ジュニパー",
+   "セイヨウネズ"
+  ],
+  "pt": [
+   "Genebreiro",
+   "Juniperus alpina",
+   "Juniperus canadensis",
+   "Juniperus communis",
+   "Juniperus communis alpina",
+   "Juniperus communis nana",
+   "Juniperus nana",
+   "Juniperus sibirica",
+   "Junípero comum",
+   "Junípero-comum",
+   "Zimbro anão",
+   "Zimbro comum",
+   "Zimbro rasteiro",
+   "Zimbro vulgar",
+   "Zimbro-anão",
+   "Zimbro-comum",
+   "Zimbro-rasteiro",
+   "Zimbro-vulgar",
+   "Zimbrão"
   ]
  },
  "Juniperus excelsa": {
