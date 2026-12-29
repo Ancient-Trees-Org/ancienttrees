@@ -3118,6 +3118,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Carcoforo_Frasso_del_Vote.jpg?width=1280": {
+   "base": "ccf_001-the-frasso-del-vote-of-carcoforo",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crd_004-the-blackfriars-champion-plane.jpg": {
    "base": "crd_004-the-blackfriars-champion-plane",
    "widths": [
@@ -6619,6 +6625,12 @@
   },
   "https://ancienttrees.app/photos/gen_019-the-himalayan-cedar-of-parc-mon-repos.jpg": {
    "base": "gen_019-the-himalayan-cedar-of-parc-mon-repos",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Noyer_de_Meinier_2025.jpg?width=1280": {
+   "base": "gen_024-the-walnut-of-meinier",
    "widths": [
     500
    ]
@@ -14417,6 +14429,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Cimamulera_Aesculus_hippocastanum.jpg?width=1280": {
+   "base": "pdl_001-the-horse-chestnut-of-cimamulera",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b9/Widok_z_Sokolicy_w_Pieninach%2C_20231014_1134_2417.jpg": {
    "base": "pnn_001-the-pine-on-sokolica",
    "widths": [
@@ -15678,6 +15696,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Platano_di_Cavour_a_Santena.jpg?width=1280": {
+   "base": "snr_001-l-altare-the-plane-tree-of-cavour",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/sdc_001-twin-redwood-of-rua-de-san-clemente.jpg": {
    "base": "sdc_001-twin-redwood-of-rua-de-san-clemente",
    "widths": [
@@ -16668,6 +16692,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/228427600/medium.jpeg": {
    "base": "stg_005-the-old-plane-of-quai-de-la-bruche",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Cipresso_del_Cashmere_monumentale_(Stresa)_01.jpg?width=1280": {
+   "base": "stx_001-the-kashmir-cypress-of-isola-madre",
    "widths": [
     500
    ]

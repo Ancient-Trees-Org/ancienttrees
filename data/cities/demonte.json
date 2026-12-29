@@ -1,0 +1,62 @@
+{
+  "city": "Demonte",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Bergemolo is a hamlet on the slopes above Demonte, in the Valle Stura. Beside its small chapel grows a wych elm 6.25 metres round, said to have been planted with the chapel in 1620. It was once due to be felled, and one of the three families that owned it said no. It has lost a big limb and lives on.",
+  "meta_description": "The elm of Bergemolo above Demonte, said to be planted in 1620 and saved from the axe by one family.",
+  "question_meta": "The elm of Bergemolo above Demonte, said to be planted in 1620 and saved from the axe by one family.",
+  "question_answer": "The tree to see near Demonte is the elm of Bergemolo, 6.25 metres round, beside the chapel of San Michele.",
+  "question_context": "A narrow, steep road leads from Demonte up to the hamlet. The elm was once due to be felled, and one of the three families that owned it stopped that. It has lost a main limb since, and the wound was covered to keep the rain out. Old elms beside churches were once common in Piedmont and few are left.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "Did Napoleon plant it?",
+      "a": "A legend says so, but the tree is thought to be older, from 1620."
+    },
+    {
+      "q": "How big is it?",
+      "a": "6.25 metres round."
+    }
+  ],
+  "hero_tree_id": "dmn_001",
+  "oldest_tree_id": "dmn_001",
+  "trees": [
+    {
+      "id": "dmn_001",
+      "name": "The Elm of Bergemolo",
+      "species": "Wych Elm (Ulmus glabra)",
+      "age_estimate": "about 400 years, by tradition",
+      "age_min": 350,
+      "age_max": 410,
+      "age_basis": "source",
+      "girth_cm": 625,
+      "location": {
+        "address": "Chapel of San Michele, Bergemolo, 12014 Demonte (CN), Italy",
+        "latitude": 44.29547,
+        "longitude": 7.28551,
+        "neighbourhood": "Bergemolo"
+      },
+      "story": "This elm was going to be felled until one of the three families who owned it refused. It grows by the little chapel of San Michele in Bergemolo and is said to have been planted in 1620, the year the chapel was built. Local legend prefers Napoleon. The trunk is 6.25 metres round and has lost one of its three main limbs.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.25 metres round, with a cavity where one of the three main limbs broke away. It stands beside the chapel of San Michele.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://luoghi.italianbotanicalheritage.com/en/bergemolo-scotch-elm",
+        "https://piemonteitalia.eu/en/node/278440"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/D271/CN/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free, beside the chapel. A narrow, steep road leads up from Demonte.",
+      "location_precision": "approximate",
+      "pin_source": "Register point, the same as the OpenStreetMap node. The aerial photograph shows a crown there beside a building, and a larger one about 25 metres south, so the pin stays approximate.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Which of the two crowns is the elm is not settled. The register now has it as public property. Piemonte Italia calls it a white elm and prints an impossible girth of 26 metres; the register figure is used.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
