@@ -197,7 +197,15 @@ OWN_RESEARCH_PAUSED = True
 # Norway and South Korea open once more on 2026-12-29, to pick the best trees out
 # of their national registers (Hidde: "ja start noorwegen en zuid-korea").
 # Norway done and closed the same day: 25 trees from the national register.
-RESEARCH_OPEN_COUNTRIES = {"Poland", "South Korea"}
+# The registers the world search of 2026-12-29 found, one session each (Hidde the
+# same day: "ik denk dat we wel een hoop kunnen gaan toevoegen", up to about 100
+# good trees a country). Each closes when its session is done; France when its
+# three are.
+RESEARCH_OPEN_COUNTRIES = {
+    "Poland", "South Korea",
+    "Latvia", "Bulgaria", "Belgium", "France", "Colombia", "Argentina",
+    "Switzerland", "Australia", "New Caledonia", "United Kingdom",
+}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 
