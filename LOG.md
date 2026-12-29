@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 release check: iPhone 1.1.1 is ready, 27 of 27
+
+- **Ready to release: yes.** Every stage passed the first time, on commit b98c879d6, which already has "the first tree opens by itself". Nothing had to be fixed, and the app code on main is still exactly what was checked.
+- GitHub's iOS run on main is green too (52420241238), so release.py will not refuse on it. The earlier red runs had no free Mac for some jobs; no test failed in them.
+- Not covered: the feedback button's round trip and the share card on real photographs skipped themselves, as they do in every check.
+- **Bug in our own tests, for the version after 1.1.1:** they still send "Demo" photographs to the live database. The likely route, read in the code and not reproduced: ShareOwnPhotoWalk leaves them on the simulator, and the next walk on the real test account starts without -mine-demo, so the guard in SightingSync lets them through. No reader can trigger it. Left alone tonight so that the checked app is the one that goes out.
+- Waits for Hidde: archiving and uploading 1.1.1. Nothing was uploaded.
+
 ## 2026-12-29 night shift (Mac): one false age out of Google's text, iPhone tests green again
 
 - Changed on the website: the description Google shows no longer states an age when our two sources disagree. Perth's Old Jarrah Tree said "A 1500-year-old Jarrah" while the heritage register says 400 to 800; it now opens "A Jarrah 6 metres round in Armadale, Perth." The page still gives both ages. The rule covers 11 trees (`agesDisagree()` in site/src/lib/age-short.ts) and qa refuses a miss. Live and read back. f92029032, the weekly review's only open WARN.
