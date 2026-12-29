@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 night shift (Mac): one false age out of Google's text, iPhone tests green again
+
+- Changed on the website: the description Google shows no longer states an age when our two sources disagree. Perth's Old Jarrah Tree said "A 1500-year-old Jarrah" while the heritage register says 400 to 800; it now opens "A Jarrah 6 metres round in Armadale, Perth." The page still gives both ages. The rule covers 11 trees (`agesDisagree()` in site/src/lib/age-short.ts) and qa refuses a miss. Live and read back. f92029032, the weekly review's only open WARN.
+- iPhone tests on GitHub were red only because no Mac was free. The automatic retry ran them all on the current app: green, iOS 18 included. No app code changed.
+- Every button, signed out: passed on the Mac in 55 minutes. The signed-in half is next.
+- Android: green. The evening list was empty.
+
 ## 2026-12-29 reader judge: a blue spruce in Taos is live, a new place
 
 - **New on the map: Taos, New Mexico.** The Blue Spruce on La Posta Road (taos/tos_001) is a reader's tree. It is a big lone Colorado blue spruce with a near-perfect conical crown, beside a car park in plain view of the street. The pin is the photograph's own GPS fix, so it is confirmed. The facts about the species come from Wikipedia's Blue spruce article. The reader calls it the largest blue spruce in town, and the page says that is their claim. The reader's girth of 100 cm is left off the page: the trunk looks wider than a metre round, so the figure may be a diameter. Titles are in all eight languages, and the state is in us-states.json. The congratulation mail goes once the deploy is out (tree_approved.py waits for the live feed).
