@@ -15237,6 +15237,24 @@
    "date": "2026-12-29",
    "tree_id": "lon_001",
    "reason": "wrong_subject: another Demo upload from our own UI-test account, sent from the test phone's Amsterdam point 358 km from the tree; it shows the same Japanese shrine camphor picture as the earlier Demo sends, not the Totteridge Yew"
+  },
+  "2c21f106-70a1-4c1f-b98a-8fac3f0afed1": {
+   "outcome": "held",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: test data from our own UI-test account (mine, named Demo, coordinate the test phone's default point in Amsterdam, 358 km from the pin). The photograph shows a great camphor on a grassy mound behind a wooden fence with a small shrine hut, not the hollow propped yew in St Andrew's churchya"
+  },
+  "787999bc-4e48-4287-b438-709b888cab1e": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "pns_001",
+   "city_slug": "painswick",
+   "file": "pns_001-the-clipped-yews-of-st-mary-s-painswick.jpg",
+   "reason": "Photograph viewed: a flagstone path between two rows of dense, clipped dark-green yews, rounded and egg-shaped on bare stems, a stone church wall at the left edge and Cotswold-stone houses at the end, overcast daylight, the mid-ground sharp. This is the Painswick churchyard avenue of clipped yews an",
+   "lat": 51.7851,
+   "lon": -2.1937,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
