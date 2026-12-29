@@ -31,6 +31,7 @@
     <string name="ot_prompt_girth">¿Cuánto mide el tronco alrededor?</string>
     <string name="ot_prompt_story">¿Qué hace especial a este árbol?</string>
     <string name="ot_girth_hint">En metros, a la altura del pecho. Un abrazo son unos 1,5 m.</string>
+    <string name="ot_we_look">Rellena lo que sepas. Nosotros investigamos el resto cuando lo guardes.</string>
     <string name="ot_story_hint">Aparece en la página del árbol con tu nombre de perfil.</string>
     <string name="ot_save">Guardar</string>
     <string name="ot_more">Más</string>
@@ -47,7 +48,7 @@
     <string name="ot_approved_body">Pusiste este árbol en el mapa para que todos puedan encontrarlo.</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">Pendiente</string>
-    <string name="ot_added_next">Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso.</string>
+    <string name="ot_added_next">Investigaremos su especie, su edad y su historia. Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso.</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">Solo en tus árboles</string>
     <string name="ot_only_body">Aquí se queda para ti. Si otros también lo añaden, aún puede ir al mapa.</string>
@@ -69,5 +70,5 @@
     <string name="mt_your_photos">Tus fotos</string>
     <string name="mt_want_title">Guarda los árboles que quieres visitar</string>
     <string name="mt_want_body">Toca el marcador de un árbol y lo encontrarás aquí.</string>
-    <string name="ot_looking">En tus árboles. Estamos viendo si va al mapa.</string>
+    <string name="ot_looking">Guardado en tus árboles. Lo estamos investigando para el mapa.</string>
 </resources>

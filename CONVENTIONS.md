@@ -3504,6 +3504,8 @@ Breadcrumbs sit in one thin line under the site header, visible on a phone. Then
 
 **Changed 2026-12-23, both apps (Hidde: "je zou het veel verder open willen zodat je ziet wat je kan toevoegen", and on six equal "+ Add" lines "wel een heel oninspirerend lijstje ... het zijn allemaal andere waarden").** Every field stands on the page in its own shape and you type where it stands: the name with a pencil (the made-up one is its placeholder), Move the pin, Species as a choice with an arrow, Age and Girth as two small fields, "What makes it special" as a box with room and under it that it shows on the page with your name, photographs as four squares. What is still being typed counts on Save. No menu on a draft. Save lands on a sheet with the picture to share, "Share your tree" and Done, and says what happens next; the saved page shows what is missing as one line each with "+ Add", opening that one thing, and one grey line that we are taking a look. DraftFields.swift, DraftFields.kt.
 
+**Changed 2026-12-29, both apps (a reader through Hidde: why fill it in when you look it up anyway; "het is hem ook niet duidelijk of die nou opgeslagen is of niet, die deel knop lijkt er teveel op").** Under the name a draft says "Fill in what you know. We'll look into the rest after you save." The sheet after Save is titled "Your tree is saved", with Done in green and "Share your tree" grey under it, the order the payoff of collecting has. On the saved page the state is a moss tick, "Saved in your trees", and Share is grey: a green pill where Save tree had just stood read as a save still to do.
+
 ---
 
 ## More than one photograph when adding a tree (2026-09-26)
