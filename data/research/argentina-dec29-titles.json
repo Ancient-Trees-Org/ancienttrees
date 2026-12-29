@@ -39,7 +39,7 @@
   "mlo_001": "De Algarrobo Abuelo",
   "isc_001": "De algarrobo van Ischilín",
   "pmm_001": "De algarrobo van Purmamarca",
-  "alb_001": "De Alerce Abuelo"
+  "alj_001": "De Alerce Abuelo"
  },
  "de": {
   "bai_006": "Der Gomero der Plaza Lavalle",
@@ -81,7 +81,7 @@
   "mlo_001": "Der Algarrobo Abuelo",
   "isc_001": "Der Algarrobo von Ischilín",
   "pmm_001": "Der Algarrobo von Purmamarca",
-  "alb_001": "Der Alerce Abuelo"
+  "alj_001": "Der Alerce Abuelo"
  },
  "fr": {
   "bai_006": "Le gomero de la Plaza Lavalle",
@@ -123,7 +123,7 @@
   "mlo_001": "L'Algarrobo Abuelo",
   "isc_001": "L'algarrobo d'Ischilín",
   "pmm_001": "L'algarrobo de Purmamarca",
-  "alb_001": "L'Alerce Abuelo"
+  "alj_001": "L'Alerce Abuelo"
  },
  "es": {
   "bai_006": "El gomero de Plaza Lavalle",
@@ -165,7 +165,7 @@
   "mlo_001": "El Algarrobo Abuelo",
   "isc_001": "El algarrobo de Ischilín",
   "pmm_001": "El algarrobo de Purmamarca",
-  "alb_001": "El Alerce Abuelo"
+  "alj_001": "El Alerce Abuelo"
  },
  "it": {
   "bai_006": "Il gomero di Plaza Lavalle",
@@ -207,7 +207,7 @@
   "mlo_001": "L'Algarrobo Abuelo",
   "isc_001": "L'algarrobo di Ischilín",
   "pmm_001": "L'algarrobo di Purmamarca",
-  "alb_001": "L'Alerce Abuelo"
+  "alj_001": "L'Alerce Abuelo"
  },
  "pt": {
   "bai_006": "O gomero da Plaza Lavalle",
@@ -249,7 +249,7 @@
   "mlo_001": "O Algarrobo Abuelo",
   "isc_001": "O algarrobo de Ischilín",
   "pmm_001": "O algarrobo de Purmamarca",
-  "alb_001": "O Alerce Abuelo"
+  "alj_001": "O Alerce Abuelo"
  },
  "ja": {
   "bai_006": "ラバジェ広場のゴメロ",
@@ -291,7 +291,7 @@
   "mlo_001": "アルガロボ・アブエロ",
   "isc_001": "イスチリンのアルガロボ",
   "pmm_001": "プルママルカのアルガロボ",
-  "alb_001": "アレルセ・アブエロ"
+  "alj_001": "アレルセ・アブエロ"
  },
  "ko": {
   "bai_006": "라바예 광장의 고메로",
@@ -333,6 +333,6 @@
   "mlo_001": "알가로보 아부엘로",
   "isc_001": "이스칠린의 알가로보",
   "pmm_001": "푸르마마르카의 알가로보",
-  "alb_001": "알레르세 아부엘로"
+  "alj_001": "알레르세 아부엘로"
  }
 }

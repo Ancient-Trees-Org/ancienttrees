@@ -4,16 +4,17 @@
   "leads": [
     {
       "name": "Algarrobo Abuelo",
-      "lat": null,
-      "lng": null,
+      "lat": -32.319853,
+      "lng": -65.045366,
       "photos": [
         "https://commons.wikimedia.org/wiki/File:Algarrobo_Abuelo.jpg",
         "https://commons.wikimedia.org/wiki/File:Algarrobo_Abuelo_-_Merlo_(SL).JPG",
         "https://commons.wikimedia.org/wiki/File:Algarrobo_Abuelo_1.JPG"
       ],
-      "status": "lead",
+      "status": "published",
       "species": "Algarrobo (Prosopis sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
+      "species_basis": "genus read from the tree's own name; ask the reader which species",
+      "verify_note": "Published as mlo_001 in data/cities/merlo.json (2026-12-29)."
     },
     {
       "name": "Gomero de la Recoleta",
@@ -28,6 +29,46 @@
       "species": "Fig (Ficus sp.)",
       "species_basis": "genus read from the tree's own name; ask the reader which species",
       "verify_note": "Already published as bai_001 ('The Gomero de la Recoleta') in data/cities/buenos-aires.json, matched by coordinate/name while auditing this file after check_country_batch_leads_against_all_cities() surfaced it (2026-09-27)."
+    },
+    {
+      "name": "Olivo Cuatricentenario, Aimogasta (La Rioja)",
+      "species": "Olive (Olea europaea)",
+      "lat": -28.585741,
+      "lng": -66.790745,
+      "status": "lead",
+      "why": "2026-12-29 register run: DEAD: a local agronomist wrote in August 2026 (bichosdecampo.com) that it died of Xylella. Still a national monument."
+    },
+    {
+      "name": "Algarrobo histórico of Santo Tomé (Santa Fe)",
+      "species": "White Algarrobo (Neltuma alba)",
+      "lat": -31.661433,
+      "lng": -60.757265,
+      "status": "lead",
+      "why": "2026-12-29 register run: Belgrano is said to have rested here in October 1810. The point is an iNaturalist sighting of an algarrobo in the town, not proven to be this tree."
+    },
+    {
+      "name": "Algarrobo of León Pinelo 32, Córdoba",
+      "species": "White Algarrobo (Neltuma alba)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: said to be over 600 years old, in the courtyard of a former police house in Alto Alberdi. Not public."
+    },
+    {
+      "name": "Pino de San Lorenzo (Santa Fe)",
+      "species": "Stone Pine (Pinus pinea)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: DEAD, dried out at about 220 years. Its offspring is bai_015."
+    },
+    {
+      "name": "Nogal de Saldán (Córdoba)",
+      "species": "Walnut (Juglans regia)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: DEAD. Never publish."
     }
   ]
 }
