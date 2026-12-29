@@ -5753,11 +5753,11 @@
    "photo": null,
    "extra_files": [],
    "nearest_published_m": null,
-   "status": "held",
-   "hold": "dead",
-   "why": "App submission 936 (2026-11-16), text only, no photograph, pin placed by hand. The reader writes that this chestnut has been dead for many years but still sends shivers down their spine. Under the standing-dead rule (Hidde, 2026-11-17) it goes live once a photograph shows it standing and striking; held as `dead` only for want of that photo. The reply asks for one (drafts/reply-reader-936-2026-11-17.md, waiting for Hidde's yes). The living forest around it is a lead in data/leads/karystos.json.",
+   "status": "published",
+   "why": "Photographs found in storage and viewed 2026-12-29: a whole standing dead chestnut, grey and bare, leaning with a thick fluted trunk and swept branches on an open stony slope, the sea far below, daylight, colour. Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there.",
    "seen": "2026-11-17",
-   "judged": "2026-11-17"
+   "judged": "2026-12-29",
+   "published_as": "karystos/kys_001"
   },
   {
    "sighting_id": "7ff766ff-d1dd-4ce6-b8dd-c685fb053743",
@@ -26764,6 +26764,42 @@
    "judged": "2026-12-29",
    "why": "wrong_subject: both photographs (lead and extra-1) show the inside of a room (a loudspeaker, a bed, a metal trunk, a carpet); no tree in either frame, so nothing to publish. Looked at both files.",
    "seen": "2026-12-29"
+  },
+  {
+   "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+   "submission_id": 2200,
+   "user_id": "p_83b252f779cc6037a8bb01c4",
+   "mine": false,
+   "name": "The Banyan of Pak Tai Temple",
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "note": "",
+   "latitude": 22.27306,
+   "longitude": 114.17405,
+   "location_kind": "photo",
+   "photo": null,
+   "seen": "2026-12-29",
+   "status": "published",
+   "judged": "2026-12-29",
+   "published_as": "hong-kong/hkg_023",
+   "why": "Photographs found in storage and viewed 2026-12-29: the whole banyan above the temple forecourt, a thick bundle of aerial roots grown into a trunk, people walking past, daylight, colour. Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there."
+  },
+  {
+   "sighting_id": "51d34c55-5c1e-40f5-9362-0389de32d10a",
+   "submission_id": 2946,
+   "user_id": "p_295caeff712bf82da1299717",
+   "mine": false,
+   "name": "The Cypresses of Vipolže",
+   "species": "Mediterranean Cypress (Cupressus sempervirens)",
+   "note": "",
+   "latitude": 45.971894,
+   "longitude": 13.537369,
+   "location_kind": "placed",
+   "photo": null,
+   "seen": "2026-12-29",
+   "status": "published",
+   "judged": "2026-12-29",
+   "published_as": "vipolze/vpz_001",
+   "why": "Photographs found in storage and viewed 2026-12-29: a cypress with a huge fluted base dividing into many upright stems, green crowns, between slimmer cypresses on the grass before a railing, vineyards behind, daylight, colour. Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there."
   }
  ]
 }
