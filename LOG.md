@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 session: 33 trees from the Dutch national register are ready, none is live
+
+- **Nothing changed on the product.** 33 trees in 31 places wait for Hidde's look (data/research/netherlands-dec29-notes.md), app first, without photographs. Preflight passed with them in place, then they were taken out again.
+- **The register marks its dead trees** in a status number our file never explained. It does now.
+- **A mail to the national Bomenstichting** about the use of the register waits as a draft. They were asked once before, on 16 August, and no answer is on record.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.

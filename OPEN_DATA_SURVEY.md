@@ -453,6 +453,11 @@ exists and costs nothing: we are already corresponding with Bomenstichting
 Amsterdam, who wrote in this week to correct two of our own pages. Ask them.
 Until an answer arrives this stays a lead list, exactly as before.
 
+**2026-12-29:** the national Bomenstichting was asked on 2026-08-16 and no answer is on
+record. A new, shorter question waits for Hidde in drafts/bomenstichting-register-2026-12-29.md.
+The live layer also gives girth, height, species and `Laatste_waarneming` per tree, and
+its inspection layer the condition on that date, which is a life check for nearly every row.
+
 ## Spain: the regional registers, scouted 2026-08-04
 
 Spain has no national register; every autonomous community keeps its own, and they differ in quality, licence and whether the file even downloads. Scouted for the cities we publish and the ones we might.
