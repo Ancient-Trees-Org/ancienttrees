@@ -1,0 +1,2144 @@
+[
+ {
+  "place": "namest-nad-oslavou",
+  "id": "nno_001",
+  "name": "Žižka's Oak of Náměšť",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "800 to 1,000 years by local estimate",
+  "age_min": 800,
+  "age_max": 1000,
+  "girth_cm": 1031,
+  "height_m": 23,
+  "location": {
+   "address": "Castle grounds, Náměšť nad Oslavou",
+   "latitude": 49.209302,
+   "longitude": 16.166756,
+   "neighbourhood": "Castle"
+  },
+  "story": "The trunk of this oak wears a shingled roof, because the hollow inside is open in so many places. At 10.31 metres round in 2023 it is the thickest oak in the Czech Republic. Nobody planted it. It is left over from the oak woods that once covered the hills here. The Hussite general Jan Žižka is said to have tied his horse to it, a story told of no other Žižka oak.",
+  "how_to_recognise": "You can recognise it by the shingled roof built around the hollow trunk, which is more than ten metres round. It stands in the lower castle grounds, near the road.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100783&outFields=*&f=html"
+  },
+  "access": "In the lower part of the castle grounds, close to the road.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100783), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Girth 10.31 m and height 23 m measured 17 May 2023 (Živa 1/2025, which calls it the thickest oak in the country). Register 1021 cm. Second in Tree of the Year 2019.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%C5%BDi%C5%BEk%C5%AFv_dub_in_2013_in_N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou%2C_T%C5%99eb%C3%AD%C4%8D_District.JPG",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Jiří Sedláček",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEk%C5%AFv_dub_in_2013_in_N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou,_T%C5%99eb%C3%AD%C4%8D_District.JPG",
+   "status": "approved",
+   "width": 2592,
+   "height": 3888,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/%C5%BDi%C5%BEk%C5%AFv_dub_(N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou)",
+   "https://www.ziva.avcr.cz/files/ziva/pdf/lovci-stromovych-rekordu.pdf",
+   "https://www.kudyznudy.cz/aktivity/zizkuv-dub-v-namesti-nad-oslavou",
+   "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEk%C5%AFv_dub_in_2013_in_N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou,_T%C5%99eb%C3%AD%C4%8D_District.JPG",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100783&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "petrohrad",
+  "id": "ptd_001",
+  "name": "The Peasants' Oak of Petrohrad",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "said to be 900 years",
+  "girth_cm": 900,
+  "height_m": 28,
+  "location": {
+   "address": "Edge of the Petr Bezruč grove, Petrohrad",
+   "latitude": 50.121812,
+   "longitude": 13.435157,
+   "neighbourhood": "Petrohrad"
+  },
+  "story": "The headmen of nineteen villages are said to have met under this oak during the peasant revolt of 1680. After they lost, they foretold that injustice would last as long as the oak stayed green. It still does. The trunk is nine metres round and hollow, and the tree stands at the edge of a grove named after the poet Petr Bezruč.",
+  "how_to_recognise": "You can recognise it by the trunk, nine metres round, which only divides eight metres up. It stands at the edge of the wood, facing the open field.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101853&outFields=*&f=html"
+  },
+  "access": "Free, at the edge of a small nature reserve beside a minor road and a path.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 101853), checked on the state aerial photograph of 2025-06-21 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-21. Girth 850 cm (1987), 884 (1994), 900 (2001).",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/H%C3%A1j_Petra_Bezru%C4%8De_15.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Jirka Dl",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:H%C3%A1j_Petra_Bezru%C4%8De_15.jpg",
+   "status": "approved",
+   "width": 4016,
+   "height": 6016,
+   "taken_month": 11
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Petrohradsk%C3%BD_dub",
+   "https://commons.wikimedia.org/wiki/File:H%C3%A1j_Petra_Bezru%C4%8De_15.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101853&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "tremosnice",
+  "id": "tms_001",
+  "name": "Žižka's Oak at Lichnice Castle",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "600 to 800 years",
+  "age_min": 600,
+  "age_max": 800,
+  "girth_cm": 890,
+  "location": {
+   "address": "Podhradí, below Lichnice Castle, Třemošnice",
+   "latitude": 49.876896,
+   "longitude": 15.589145,
+   "neighbourhood": "Podhradí"
+  },
+  "story": "This oak stood through the fire that burned Lichnice Castle in 1610 and the demolition of the castle in 1649. In 1969 its own hollow caught fire, and firemen came from Chrudim to put it out. Legend says a lady of the castle met a young knight under it to say goodbye. Her husband found them, had her walled up in the castle and had him beheaded.",
+  "how_to_recognise": "You can recognise it by the tall open hollow with a small roof at the top. It stands behind a wooden fence beside a long house in Podhradí.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101606&outFields=*&f=html"
+  },
+  "access": "Beside a house in the hamlet of Podhradí. See it from the lane and stay outside the fence.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 101606), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Girth 890 to 922 cm, 900 in 1996. The Hussites besieged Lichnice twice, Žižka himself was not there.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%C5%BDi%C5%BEk%C5%AFv_dub_Podhrad%C3%AD_u_T%C5%99emo%C5%A1nice_srpen_2015_%282%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEk%C5%AFv_dub_Podhrad%C3%AD_u_T%C5%99emo%C5%A1nice_srpen_2015_(2).jpg",
+   "status": "approved",
+   "width": 3264,
+   "height": 4928,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/%C5%BDi%C5%BEk%C5%AFv_dub_(T%C5%99emo%C5%A1nice)",
+   "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEk%C5%AFv_dub_Podhrad%C3%AD_u_T%C5%99emo%C5%A1nice_srpen_2015_(2).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101606&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "karlovy-vary",
+  "id": "kvy_001",
+  "name": "Körner's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 700 years by estimate",
+  "age_min": 600,
+  "age_max": 700,
+  "girth_cm": 887,
+  "height_m": 18,
+  "location": {
+   "address": "Castle park, Dalovice, beside Karlovy Vary",
+   "latitude": 50.246733,
+   "longitude": 12.894311,
+   "neighbourhood": "Dalovice"
+  },
+  "story": "Theodor Körner took the waters at Karlovy Vary in 1811 and wrote a poem about the five giant oaks of Dalovice. This is the last of them. One of the others was lost when a gamekeeper tried to smoke out martens and set it alight. A bronze statue of the poet has faced the survivor since 1914. The hollow trunk is 8.87 metres round and carries two main branches.",
+  "how_to_recognise": "You can recognise it by the bronze statue of the poet in front of it and by the two heavy branches left on the trunk. It stands alone in the middle of the park.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102543&outFields=*&f=html"
+  },
+  "access": "Free, in the open park between the two castles of Dalovice.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102543), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 887 cm (2004). Fires in the hollow in 1985 and 1994. Photographs of February 2024 show it standing.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/K%C3%B6rner%C5%AFv_dub_listopad_2020_%281b%29.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6rner%C5%AFv_dub_listopad_2020_(1b).jpg",
+   "status": "approved",
+   "width": 2889,
+   "height": 4361,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/K%C3%B6rner%C5%AFv_dub_(Dalovice)",
+   "https://www.kudyznudy.cz/aktivity/novy-zamek-dalovice-a-zamecky-park",
+   "https://commons.wikimedia.org/wiki/File:K%C3%B6rner%C5%AFv_dub_listopad_2020_(1b).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102543&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "stochov",
+  "id": "svc_001",
+  "name": "St Wenceslas's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "700 to 900 years by estimate",
+  "age_min": 700,
+  "age_max": 900,
+  "girth_cm": 782,
+  "height_m": 15,
+  "location": {
+   "address": "The old village square, Stochov",
+   "latitude": 50.149231,
+   "longitude": 13.962933,
+   "neighbourhood": "Old Stochov"
+  },
+  "story": "Legend says Princess Ludmila planted this oak in 903, when her grandson Wenceslas was born, and that his nurses watered it with the water from his bath. He became the patron saint of the country. The oak is probably younger, between 700 and 900 years. The hollow trunk is held together with hoops and carries its last living branch.",
+  "how_to_recognise": "You can recognise it by the bleached, broken trunk with green on one side only and the statue of St Wenceslas in front. It stands on the square by the church.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D104144&outFields=*&f=html"
+  },
+  "access": "Free, on the square in front of the church, behind a low fence.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 104144), checked on the state aerial photograph of 2025-06-15 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-15. Girth 782 cm (2003), 880 earlier; register 850. Photograph of 28 September 2023 shows it in leaf.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Stochov_2023-09-28_Svatov%C3%A1clavsk%C3%BD_dub.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Petr Kinšt",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Stochov_2023-09-28_Svatov%C3%A1clavsk%C3%BD_dub.jpg",
+   "status": "approved",
+   "width": 3072,
+   "height": 4608,
+   "taken_month": 9
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Svatov%C3%A1clavsk%C3%BD_dub",
+   "https://en.wikipedia.org/wiki/Stochov",
+   "https://commons.wikimedia.org/wiki/File:Stochov_2023-09-28_Svatov%C3%A1clavsk%C3%BD_dub.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D104144&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "nove-hrady",
+  "id": "nhy_001",
+  "name": "The Second Oak of Nové Hrady",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "girth_cm": 792,
+  "location": {
+   "address": "Beside the nature trail in the woods, Nové Hrady",
+   "latitude": 48.787723,
+   "longitude": 14.778594,
+   "neighbourhood": "Nové Hrady"
+  },
+  "story": "An oak nearly eight metres round, standing in the woods outside Nové Hrady beside a nature trail. The Czech list of memorial trees knows it plainly as Nové Hrady Oak II.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.92 metres round, far thicker than the trees around it. It stands just off the path, near stop 15 of the nature trail.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103183&outFields=*&f=html"
+  },
+  "access": "Free, beside a path in the woods, near stop 15 of the nature trail.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 103183), checked on the state aerial photograph of 2025-06-11 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-11. Register only for the girth. Photographs of 2016 and 2020 on Wikimedia Commons.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Dub_nov%C3%A9_hrady.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Peter Doležal",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Dub_nov%C3%A9_hrady.jpg",
+   "status": "approved",
+   "width": 2981,
+   "height": 3981,
+   "taken_month": 6
+  },
+  "verified_sources": [
+   "https://commons.wikimedia.org/wiki/File:Dub_nov%C3%A9_hrady.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103183&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "popovice-u-tresovic",
+  "id": "ppv_001",
+  "name": "The Mill Oak of Popovice",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "over 600 years",
+  "age_min": 600,
+  "age_max": 900,
+  "girth_cm": 823,
+  "height_m": 16,
+  "location": {
+   "address": "By the mill, Popovice, Třesovice",
+   "latitude": 50.255707,
+   "longitude": 15.680901,
+   "neighbourhood": "Popovice"
+  },
+  "story": "In the summer of 1866 soldiers put a field kitchen inside this hollow oak, so that the crown would spread the smoke and hide it. After the battle against Prussia was lost, a group of them is said to have hidden in the trunk. The oak was here before the mill beside it, which dates from 1804. Its last big branch is now anchored from outside, because the trunk can no longer hold it.",
+  "how_to_recognise": "You can recognise it by the hollow, twisted trunk with a single leafy crown above it. It stands on the grass beside the wooden buildings of the old mill.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101665&outFields=*&f=html"
+  },
+  "access": "Free to see, on the grass beside the old mill in the village.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 101665), checked on the state aerial photograph of 2024-07-15 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-15. Girth 640 cm (1907), 780 (1983), 823 (1997). Photograph of 2017.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Popovick%C3%BD_dub.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Jiří Nedas",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Popovick%C3%BD_dub.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Popovick%C3%BD_dub",
+   "https://commons.wikimedia.org/wiki/File:Popovick%C3%BD_dub.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101665&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "plzen",
+  "id": "plz_001",
+  "name": "Körner's Oak in Plzeň Zoo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "over 400 years",
+  "age_min": 400,
+  "age_max": 450,
+  "girth_cm": 765,
+  "height_m": 30,
+  "paid_entry": true,
+  "location": {
+   "address": "Zoological and Botanical Garden, Plzeň",
+   "latitude": 49.759557,
+   "longitude": 13.359328,
+   "neighbourhood": "Lochotín"
+  },
+  "story": "The Japanese garden of Plzeň Zoo was designed around this oak. In 2004 the architect Eishim Harada made it part of his stone garden. The oak is over 400 years old and 7.65 metres round, and it looks out over the valley of the Mže.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.65 metres round. It stands above the zoo, at the stone garden of the Japanese garden.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102363&outFields=*&f=html"
+  },
+  "access": "Paid entry, inside the zoo and botanical garden.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 102363), checked on the state aerial photograph of 2025-06-14 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-14. Girth 765 cm and height about 30 m (1998).",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/K%C3%B6rner%C5%AFv_dub_(Plze%C5%88)",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102363&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "jemcina",
+  "id": "jmc_001",
+  "name": "The Great Oak of Jemčina",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 400 years",
+  "age_min": 400,
+  "age_max": 450,
+  "girth_cm": 867,
+  "height_m": 25,
+  "location": {
+   "address": "Meadow by the Nežárka river, Jemčina, Hatín",
+   "latitude": 49.095904,
+   "longitude": 14.835911,
+   "neighbourhood": "Jemčina"
+  },
+  "story": "The Czechs call this one Veledub, the great oak, and it is the thickest in the Třeboň region at 8.67 metres round. It stands alone in a meadow by the Nežárka. Around the year 2000 a ring of posts went up around it, to keep tractor wheels off the roots. The trunk is still whole and splits into two big limbs three metres up.",
+  "how_to_recognise": "You can recognise it by the wide crown alone in the meadow and the ring of posts around it. The trunk divides in two three metres above the ground.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102989&outFields=*&f=html"
+  },
+  "access": "Free, in an open meadow. A ring of posts keeps vehicles off the roots.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102989), checked on the state aerial photograph of 2025-06-15 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-15. Girth 820 cm (1982), 848 (2005), 867 (2014); the 720 in the register is an odd one out.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Veledub",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102989&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "mnichovice",
+  "id": "mnv_001",
+  "name": "Žižka's Oak in Myšlín",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 650 years by estimate",
+  "age_min": 600,
+  "age_max": 700,
+  "girth_cm": 683,
+  "height_m": 17,
+  "location": {
+   "address": "Myšlín, Mnichovice",
+   "latitude": 49.936131,
+   "longitude": 14.741444,
+   "neighbourhood": "Myšlín"
+  },
+  "story": "A priest is said to have been hanged from this oak in 1421. Petr of Cimburk had come to ask the Hussite general Jan Žižka to spare Mnichovice, and was taken for a spy. According to the legend the real spy was the soldier who accused him. The town was spared all the same. The trunk is almost seven metres round, with a grille over the hollow.",
+  "how_to_recognise": "You can recognise it by the grille over the hollow at the foot of the trunk and the wide, low crown. It stands behind the hamlet of Myšlín, by an information board.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106119&outFields=*&f=html"
+  },
+  "access": "Free, a short way off a track behind the hamlet, with an information board.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 106119), checked on the state aerial photograph of 2025-06-21 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-21. Girth 680 to 692 cm; register 700.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/My%C5%A1l%C3%ADn_u_Mnichovic_-_%C5%BDi%C5%BEk%C5%AFv_dub_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "MartinVeselka",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:My%C5%A1l%C3%ADn_u_Mnichovic_-_%C5%BDi%C5%BEk%C5%AFv_dub_(1).jpg",
+   "status": "approved",
+   "width": 2592,
+   "height": 1944,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/%C5%BDi%C5%BEk%C5%AFv_dub_(My%C5%A1l%C3%ADn)",
+   "https://commons.wikimedia.org/wiki/File:My%C5%A1l%C3%ADn_u_Mnichovic_-_%C5%BDi%C5%BEk%C5%AFv_dub_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106119&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "tatrovice",
+  "id": "ttv_001",
+  "name": "The Lime of Tatrovice",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "about 300 years",
+  "age_min": 300,
+  "age_max": 350,
+  "girth_cm": 1122,
+  "height_m": 23,
+  "location": {
+   "address": "Below the road north of the village, Tatrovice",
+   "latitude": 50.278472,
+   "longitude": 12.700794,
+   "neighbourhood": "Tatrovice"
+  },
+  "story": "This was once the thickest tree in the country, 16.5 metres round in 1983. It was really ten stems, all sprouted from the stump of one older lime and grown together. A storm in 1997 tore out the main stem and damaged three more, and the measurement fell to 11.22 metres. The rest of it is still in leaf.",
+  "how_to_recognise": "You can recognise it by the cluster of stems rising from one base, together more than eleven metres round. It stands just below the road, past the bend north of the village.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102296&outFields=*&f=html"
+  },
+  "access": "Free, just below the road at the edge of the village.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102296), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. The register still says 1650 cm, the 1983 figure. 1122 cm in 1998. Photographs of May 2022 and November 2023.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Tatrovick%C3%A1_l%C3%ADpa_kv%C4%9Bten_2022_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatrovick%C3%A1_l%C3%ADpa_kv%C4%9Bten_2022_(1).jpg",
+   "status": "approved",
+   "width": 4000,
+   "height": 6000,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Tatrovick%C3%A1_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Tatrovick%C3%A1_l%C3%ADpa_kv%C4%9Bten_2022_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102296&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "sudslavice",
+  "id": "sud_001",
+  "name": "The Lime of Sudslavice",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "about 600 years",
+  "age_min": 600,
+  "age_max": 650,
+  "girth_cm": 1180,
+  "height_m": 30,
+  "location": {
+   "address": "By the mill, Sudslavice, Vimperk",
+   "latitude": 49.087173,
+   "longitude": 13.794809,
+   "neighbourhood": "Sudslavice"
+  },
+  "story": "The hollow of this lime is said to have housed goats. A new trunk has since grown down through the middle of it. At almost twelve metres round it is the mightiest lime in South Bohemia. People call it Hus's Lime, after the preacher Jan Hus. Accordion players meet under it, and the nature trail through the Sudslavice rocks starts here.",
+  "how_to_recognise": "You can recognise it by the enormous trunk, almost twelve metres round, with small roofs over the holes. It stands beside the mill at the start of the nature trail.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102800&outFields=*&f=html"
+  },
+  "access": "Free, at the start of the Sudslavice nature trail.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102800), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 1100 cm (1897), 1177 (2001), 1180. Treated in 2011. Regional tourist board page of 2023 describes it standing.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Sudslavick%C3%A1_l%C3%ADpa",
+   "https://www.jiznicechy.cz/en/targets/793-sudslavicka-lipa",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102800&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "maskovice",
+  "id": "msk_001",
+  "name": "The Last Lime of Maškovice",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "about 500 years",
+  "age_min": 500,
+  "age_max": 900,
+  "girth_cm": 933,
+  "height_m": 18,
+  "location": {
+   "address": "Maškovice, Povrly",
+   "latitude": 50.70239,
+   "longitude": 14.166167,
+   "neighbourhood": "Maškovice"
+  },
+  "story": "Six limes once stood around the inn of Maškovice. The village was emptied after 1945 and most of its houses were pulled down, the inn too. This is the last of the six. Only a shell two or three metres high is left of the old trunk, and two new trunks have grown out of it to make a whole crown.",
+  "how_to_recognise": "You can recognise it by the low hollow shell, over nine metres round, with younger trunks rising out of it. It stands on the slope beside the track.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101787&outFields=*&f=html"
+  },
+  "access": "Free, beside a track in the former village.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 101787), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Ages of 500 and 900 years are given. Photographs of 2011.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Ma%C5%A1kovick%C3%A1_l%C3%ADpa",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101787&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "jachymov",
+  "id": "jac_002",
+  "name": "The Upper Lime of Popov",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "over 400 years",
+  "age_min": 400,
+  "age_max": 450,
+  "girth_cm": 907,
+  "height_m": 22,
+  "location": {
+   "address": "Former village of Popov, Jáchymov",
+   "latitude": 50.340443,
+   "longitude": 12.91937,
+   "neighbourhood": "Popov"
+  },
+  "story": "This lime grew between the cottages of Popov, a village emptied after the Second World War. With nobody left to prune it, it put out branches so heavy that the hollow trunk could not carry them, and the biggest one broke away. In 1998 cuttings were taken to grow young trees from it. The trunk is about nine metres round.",
+  "how_to_recognise": "You can recognise it by the spreading roots and the side where a huge branch has broken out. It stands by the path, uphill of the Lower Lime.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102542&outFields=*&f=html"
+  },
+  "access": "Free, beside a path among the trees of the former village.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102542), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 881 cm (1980) to 907 (2004). Photograph of 30 October 2023.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Hubert Kororo",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+   "status": "approved",
+   "width": 3023,
+   "height": 3000,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102542&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "jachymov",
+  "id": "jac_003",
+  "name": "The Lower Lime of Popov",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "about 400 years",
+  "age_min": 400,
+  "age_max": 450,
+  "girth_cm": 943,
+  "height_m": 20,
+  "location": {
+   "address": "Former village of Popov, Jáchymov",
+   "latitude": 50.339499,
+   "longitude": 12.920661,
+   "neighbourhood": "Popov"
+  },
+  "story": "You can walk straight through this lime. The trunk has split into two halves under the weight of its branches, and a small boardwalk used to lead between them to protect the soil. It stood outside the inn of Popov, with a bench around it and holy pictures on the bark. The village was emptied after the Second World War, and the lime is one of the things still there.",
+  "how_to_recognise": "You can recognise it by the trunk, split into two leaning halves with room to pass between them. It stands beside the track, with benches around it.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102541&outFields=*&f=html"
+  },
+  "access": "Free, beside the track, with benches and an information board.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102541), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 952 cm (1980), 995 (1994), 807 (1998), 943 (2004). Photographs of 30 October 2023.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Hubert Kororo",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102541&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "jachymov",
+  "id": "jac_004",
+  "name": "The Birch of Popov",
+  "species": "Silver Birch (Betula pendula)",
+  "age_estimate": "100 to 130 years",
+  "age_min": 100,
+  "age_max": 130,
+  "girth_cm": 292,
+  "height_m": 22,
+  "location": {
+   "address": "Former village of Popov, Jáchymov",
+   "latitude": 50.340757,
+   "longitude": 12.919023,
+   "neighbourhood": "Popov"
+  },
+  "story": "Birches rarely grow old, and this one is probably the oldest and biggest in the Czech Republic. It is 2.92 metres round and between 100 and 130 years old. It was a finalist for Czech Tree of the Year in 2022. It stands in what used to be the village of Popov, near two huge limes and an old ash.",
+  "how_to_recognise": "You can recognise it by the white and black birch bark on a trunk almost three metres round. It stands alone, with a sign on a post beside it.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102508&outFields=*&f=html"
+  },
+  "access": "Free, in the open ground of the former village.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 102508), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Measured 2022. Photographs of 30 October 2023.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ps_Popovsk%C3%A1_b%C5%99%C3%ADza_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Ps_Popovsk%C3%A1_b%C5%99%C3%ADza_(1).jpg",
+   "status": "approved",
+   "width": 1341,
+   "height": 2000,
+   "taken_month": 3
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Popovsk%C3%A1_b%C5%99%C3%ADza",
+   "https://commons.wikimedia.org/wiki/File:Ps_Popovsk%C3%A1_b%C5%99%C3%ADza_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102508&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "sedlonov",
+  "id": "skz_001",
+  "name": "The Lime of Sedloňov",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "about 450 years",
+  "age_min": 450,
+  "age_max": 500,
+  "girth_cm": 885,
+  "height_m": 25,
+  "location": {
+   "address": "Between houses 100 and 121, Sedloňov",
+   "latitude": 50.337319,
+   "longitude": 16.317206,
+   "neighbourhood": "Sedloňov"
+  },
+  "story": "The Bohemian Brethren, whose church was once banned, are said to have met under this lime. It is the mightiest tree in the Orlické hory, almost nine metres round. The trunk is a hollow double one, and five branches rising from it at three metres make a new crown that reaches the ground in places.",
+  "how_to_recognise": "You can recognise it by the wooden shingles over the gap between its two trunks. It stands on the grass between two houses.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101451&outFields=*&f=html"
+  },
+  "access": "On the grass between two houses. See it from the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 101451), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Girth 848 cm (1980), 855 (1995), 885 (about 2000).",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/1868-Sedlo%C5%88ovsk%C3%A1_l%C3%ADpa.JPG",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Vojtěch Zavadil",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:1868-Sedlo%C5%88ovsk%C3%A1_l%C3%ADpa.JPG",
+   "status": "approved",
+   "width": 1200,
+   "height": 1086,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Sedlo%C5%88ovsk%C3%A1_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:1868-Sedlo%C5%88ovsk%C3%A1_l%C3%ADpa.JPG",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101451&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "rozmital-pod-tremsinem",
+  "id": "rzm_001",
+  "name": "Queen Johanka's Lime",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "girth_cm": 814,
+  "location": {
+   "address": "Start of the Johanka avenue, Rožmitál pod Třemšínem",
+   "latitude": 49.601696,
+   "longitude": 13.857252,
+   "neighbourhood": "Podzámecký pond"
+  },
+  "story": "This lime marks the start of an avenue named after a queen. Johanka of Rožmitál was born to the family that owned the castle here, and married King George of Poděbrady. The avenue runs from the castle pond towards the church of Starý Rožmitál. Jakub Jan Ryba, who wrote the best-known Czech Christmas mass, was cantor in this town.",
+  "how_to_recognise": "You can recognise it as the first and by far the thickest tree of the avenue. It stands behind the castle farm, beside the open field.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105780&outFields=*&f=html"
+  },
+  "access": "Free, beside the lane at the start of the avenue.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 105780), checked on the state aerial photograph of 2025-06-14 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-14. Register 814 cm; the tourist board says 6.75 m.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/L%C3%ADpa_Johany_z_Ro%C5%BEmit%C3%A1lu_II.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tr.ma",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_Johany_z_Ro%C5%BEmit%C3%A1lu_II.jpg",
+   "status": "approved",
+   "width": 3456,
+   "height": 4608,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://www.kudyznudy.cz/aktivity/alej-johanky-v-rozmitale-pod-tremsinem",
+   "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_Johany_z_Ro%C5%BEmit%C3%A1lu_II.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105780&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "chlistov",
+  "id": "cho_001",
+  "name": "Hus's Lime in Chlístov",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "700 to 750 years by estimate",
+  "age_min": 700,
+  "age_max": 750,
+  "girth_cm": 957,
+  "location": {
+   "address": "Chlístov, Kratušín",
+   "latitude": 49.017578,
+   "longitude": 13.913554,
+   "neighbourhood": "Chlístov"
+  },
+  "story": "Jan Hus was born nearby, in Husinec, and is said to have preached under this lime in 1414 with people sitting up in its branches. A cottager later wanted to fell it for the timber. A farmer named Fiedler bought the meadow to stop him. In 1995 a gust of wind took the whole crown, and the lime has since grown a new one.",
+  "how_to_recognise": "You can recognise it by the round young crown sitting to one side on a trunk almost ten metres round. A footpath leads to it from the road.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102799&outFields=*&f=html"
+  },
+  "access": "Free, by a short footpath with an information board.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102799), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 957 cm (1995). The hiking club was given part of the ground in 1898.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Husova_l%C3%ADpa_(Chl%C3%ADstov)",
+   "https://www.jiznicechy.cz/en/targets/793-sudslavicka-lipa",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102799&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "tepla",
+  "id": "tpl_001",
+  "name": "Hroznata's Lime",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "over 250 years",
+  "age_min": 250,
+  "age_max": 300,
+  "girth_cm": 910,
+  "height_m": 41,
+  "location": {
+   "address": "Garden of Teplá Abbey, Teplá",
+   "latitude": 49.966572,
+   "longitude": 12.879655,
+   "neighbourhood": "Teplá Abbey"
+  },
+  "story": "At 41 metres this is one of the three tallest limes on the Czech list. It is named after Hroznata, the nobleman who founded Teplá Abbey in 1193. Robber knights later held him for ransom. He forbade the abbot to pay and starved to death in their cell in 1217. The lime stands in the abbey garden, its trunk 9.1 metres round.",
+  "how_to_recognise": "You can recognise it by its height, about 41 metres, and the hollow stump of a second trunk at its side. It stands beside the convent building.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102497&outFields=*&f=html"
+  },
+  "access": "In the abbey garden, beside the convent building.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102497), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth and height 2004. Photographs of November 2024.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kl%C3%A1%C5%A1ter_Tepl%C3%A1_Hroznatova_l%C3%ADpa_%C4%8Derven_2020_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Kl%C3%A1%C5%A1ter_Tepl%C3%A1_Hroznatova_l%C3%ADpa_%C4%8Derven_2020_(1).jpg",
+   "status": "approved",
+   "width": 2928,
+   "height": 4391,
+   "taken_month": 6
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Hroznatova_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Kl%C3%A1%C5%A1ter_Tepl%C3%A1_Hroznatova_l%C3%ADpa_%C4%8Derven_2020_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102497&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "tepla",
+  "id": "tpl_002",
+  "name": "The Alder of Beranovka",
+  "species": "Black Alder (Alnus glutinosa)",
+  "age_estimate": "not documented",
+  "girth_cm": 635,
+  "height_m": 18,
+  "location": {
+   "address": "Wet meadows south of Beranovka, Teplá",
+   "latitude": 49.935678,
+   "longitude": 12.838528,
+   "neighbourhood": "Beranovka"
+  },
+  "story": "From a distance it looks like an old oak. It is an alder, six trunks grown together from one round base, and the thickest of its kind in the Czech Republic at 6.35 metres. It has been left to live out its life with no pruning at all. It stands by a stream south of the village of Beranovka.",
+  "how_to_recognise": "You can recognise it by the six trunks rising from one swollen base. It stands among thin, straight young alders by the stream.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102490&outFields=*&f=html"
+  },
+  "access": "Open countryside, at the edge of a wood along the stream. No path is mapped right up to it.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 102490), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 635 cm. Photographs of April 2017.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Beranovsk%C3%A1_ol%C5%A1e_%283%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Beranovsk%C3%A1_ol%C5%A1e_(3).jpg",
+   "status": "approved",
+   "width": 3264,
+   "height": 4896,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Beranovsk%C3%A1_ol%C5%A1e",
+   "https://commons.wikimedia.org/wiki/File:Beranovsk%C3%A1_ol%C5%A1e_(3).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102490&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "praskolesy",
+  "id": "prk_001",
+  "name": "The Lime of Praskolesy",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "500 to 800 years",
+  "age_min": 500,
+  "age_max": 800,
+  "girth_cm": 927,
+  "height_m": 23,
+  "location": {
+   "address": "Village green, Praskolesy, Mrákotín",
+   "latitude": 49.175397,
+   "longitude": 15.354808,
+   "neighbourhood": "Praskolesy"
+  },
+  "story": "There is a small bell inside this lime. You reach it through a tall crack in the trunk, which opens into a hollow where twelve people fit. When their faith was forbidden, Protestants are said to have held services in there. The trunk is over nine metres round, and a magazine was already writing about the tree in 1874.",
+  "how_to_recognise": "You can recognise it by the tall crack that opens the trunk down to the ground, with a small bell inside. It stands in the middle of the hamlet.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100950&outFields=*&f=html"
+  },
+  "access": "Free, in the middle of the hamlet.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100950), checked on the state aerial photograph of 2025-06-15 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-15. Girth 790 cm (1874), 927 (2004). Tree of the Year finalist 2020.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Praskolesk%C3%A1_l%C3%ADpa",
+   "https://www.kudyznudy.cz/aktivity/praskoleska-lipa-v-mrakotine",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100950&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "janov",
+  "id": "jnv_001",
+  "name": "The Lime of Janov",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "about 500 years",
+  "age_min": 500,
+  "age_max": 550,
+  "girth_cm": 955,
+  "height_m": 25,
+  "location": {
+   "address": "By house 120, Janov, near Krnov",
+   "latitude": 50.242524,
+   "longitude": 17.471453,
+   "neighbourhood": "Janov"
+  },
+  "story": "When the Prussian army marched into Janov in the summer of 1866, a young mother hid inside this lime with her one-year-old daughter. The soldiers turned out to be kind and helped the village bring in the harvest. The daughter passed the story on. The hollow is still open, in a trunk about nine and a half metres round.",
+  "how_to_recognise": "You can recognise it by the open hollow in a trunk about nine and a half metres round. It stands on the grass near house 120.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100544&outFields=*&f=html"
+  },
+  "access": "On the grass beside house 120. See it from the lane.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100544), checked on the state aerial photograph of 2024-04-29 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-29. Girth 880 cm in the register, 955 in 2006. An estimate of 1928 said 1,000 years, one of 2006 about 500.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Janovsk%C3%A1_l%C3%ADpa",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100544&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "klokocov",
+  "id": "klk_001",
+  "name": "The Royal Lime of Klokočov",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "up to 1,000 years by tradition",
+  "girth_cm": 890,
+  "height_m": 20,
+  "location": {
+   "address": "Village green, Klokočov",
+   "latitude": 49.80137,
+   "longitude": 15.674594,
+   "neighbourhood": "Klokočov"
+  },
+  "story": "Emperor Charles IV is said to have rested in the shade of this lime in 1370. His old wounds were hurting and he was on his way to a healing spring in Modletín. The tree was already big then, by that story, and it has been called the Royal Lime ever since. The trunk is close to nine metres round, and one of its limbs now grows out sideways.",
+  "how_to_recognise": "You can recognise it by the low fence and the stone cross beside it. One limb grows out almost level with the ground.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101740&outFields=*&f=html"
+  },
+  "access": "Free, on the village green, with a low fence around the roots.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 101740), checked on the state aerial photograph of 2024-07-06 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-06. Girth 1050 cm (1913), 888 (2001). Fire in the hollow before 1989, full treatment 1995. Photographs of 2017.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa2017_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Hadonos",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa2017_02.jpg",
+   "status": "approved",
+   "width": 2112,
+   "height": 2816,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa2017_02.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101740&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "mokrosuky",
+  "id": "mks_001",
+  "name": "The Lime at Zelených",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "500 to 600 years",
+  "age_min": 500,
+  "age_max": 600,
+  "girth_cm": 835,
+  "height_m": 27,
+  "location": {
+   "address": "By house 6, Mokrosuky, near Sušice",
+   "latitude": 49.275627,
+   "longitude": 13.453498,
+   "neighbourhood": "Mokrosuky"
+  },
+  "story": "There is a little chapel inside this lime, and in wartime the hollow hid the family's grain. Its roots spill over a stone terrace like stilts. A lord of the manor is said to have thrown out his daughter for loving a serf. When he went looking for her, he saw her standing at this lime, and then she was gone.",
+  "how_to_recognise": "You can recognise it by the roots that climb over the low stone wall below it. It stands at a farmhouse beside the road.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102463&outFields=*&f=html"
+  },
+  "access": "Free to see, right beside the road at the western edge of the village.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102463), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Girth 837 cm (1977), 850 (1998), 835 (2004). Photographs of December 2020.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/L%C3%ADpa_u_Zelen%C3%BDch_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Klokan1988",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_u_Zelen%C3%BDch_01.jpg",
+   "status": "approved",
+   "width": 3547,
+   "height": 4695,
+   "taken_month": 12
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/L%C3%ADpa_u_Zelen%C3%BDch",
+   "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_u_Zelen%C3%BDch_01.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102463&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "jirice",
+  "id": "dmi_001",
+  "name": "The Lime of Jiřice",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "600 to 800 years by estimate",
+  "age_min": 600,
+  "age_max": 800,
+  "girth_cm": 828,
+  "height_m": 20,
+  "location": {
+   "address": "By the village street, Jiřice, near Humpolec",
+   "latitude": 49.553385,
+   "longitude": 15.316552,
+   "neighbourhood": "Jiřice"
+  },
+  "story": "When men came to fell this lime, it is said to have bled at the first touch of the axe, and they left it alone. Jan Želivský was the priest here before he led the Hussites in Prague, and talked with the villagers under the tree until it turned into sermons. The hollow holds ten people. The village paper is named after the lime.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, more than eight metres round, on a raised bank by the street. It stands next to the guesthouse car park.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102903&outFields=*&f=html"
+  },
+  "access": "Free, beside the street, next to a guesthouse car park.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102903), checked on the state aerial photograph of 2024-04-27 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-27. Girth 785 cm (1978), 828 (1996).",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Ji%C5%99ick%C3%A1_l%C3%ADpa",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102903&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "francova-lhota",
+  "id": "flh_001",
+  "name": "Kobza's Lime",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "350 to 500 years",
+  "age_min": 350,
+  "age_max": 500,
+  "girth_cm": 805,
+  "height_m": 24,
+  "location": {
+   "address": "Pošle, by house 77, Francova Lhota",
+   "latitude": 49.207273,
+   "longitude": 18.123599,
+   "neighbourhood": "Pošle"
+  },
+  "story": "In 1663 a Turkish and Tatar raiding party reached this valley, and a handful of villagers hid in the crown of the lime. The raiders tried to drive them out with fire. The chronicle says the tree was planted in 1530, one of four, when a new lord named the village after himself. The other three were still there in 1890.",
+  "how_to_recognise": "You can recognise it by the open split in the trunk and the bench and sign beneath it. It stands on the slope beside the track.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100059&outFields=*&f=html"
+  },
+  "access": "Free to see from the track that passes it, among a few houses.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100059), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Register 805 cm; other measurements 732 (1999) and 740 (2002). Photographs of September 2014.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kobzova_l%C3%ADpa_celkov%C3%BD_pohled.JPG",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Taita",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Kobzova_l%C3%ADpa_celkov%C3%BD_pohled.JPG",
+   "status": "approved",
+   "width": 1953,
+   "height": 2930,
+   "taken_month": 9
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Kobzova_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Kobzova_l%C3%ADpa_celkov%C3%BD_pohled.JPG",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100059&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "dolni-moravice",
+  "id": "dec_001",
+  "name": "The Snake Queen",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "400 to 500 years",
+  "age_min": 400,
+  "age_max": 500,
+  "girth_cm": 927,
+  "height_m": 33,
+  "location": {
+   "address": "By house 3, Horní Moravice, Dolní Moravice",
+   "latitude": 49.984188,
+   "longitude": 17.295871,
+   "neighbourhood": "Horní Moravice"
+  },
+  "story": "A cottager once lifted a stone under this lime and found a white snake wearing a golden crown. He took the crown home. That night a voice kept hissing that he must give it back, and by morning his hens and his only cow were dead. He ran back to the lime in a thunderstorm to return it, and came home to a burned-down cottage. That is the legend. The trunk is 9.27 metres round, and its branches coil like snakes.",
+  "how_to_recognise": "You can recognise it by the squat, swollen trunk that breaks into many limbs low down. It stands near a small shelter by house number 3.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100564&outFields=*&f=html"
+  },
+  "access": "Free, in the village, beside a small shelter.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 100564), checked on the state aerial photograph of 2024-06-19 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-19. Girth 930 cm (1990), 900 (1998), 927 (2002).",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/41-Horni_Moravice-lipa_Hadi_kralovna.jpg",
+   "license": "CC0",
+   "attribution": "Pavel Koudelka",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:41-Horni_Moravice-lipa_Hadi_kralovna.jpg",
+   "status": "approved",
+   "width": 2448,
+   "height": 3264,
+   "taken_month": 3
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Had%C3%AD_kr%C3%A1lovna",
+   "https://commons.wikimedia.org/wiki/File:41-Horni_Moravice-lipa_Hadi_kralovna.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100564&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "mladejovice",
+  "id": "mlj_001",
+  "name": "The Lime of Mladějovice",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "350 to 700 years",
+  "age_min": 350,
+  "age_max": 700,
+  "girth_cm": 888,
+  "height_m": 20,
+  "location": {
+   "address": "By the church, Mladějovice, near Šternberk",
+   "latitude": 49.752809,
+   "longitude": 17.230913,
+   "neighbourhood": "Mladějovice"
+  },
+  "story": "In 1922 a teacher and thirteen children of the village school all stood inside this lime at once. Two trunks lean away from each other like an open pair of tongs, over a base full of knots and roots in which people see fairy-tale creatures. The Hussite commander Prokop Holý is said to have rested here in 1430. In 2009 it came second in the Czech Tree of the Year.",
+  "how_to_recognise": "You can recognise it by the two trunks leaning apart like open tongs. It stands between the church and the farm next door.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100272&outFields=*&f=html"
+  },
+  "access": "Free, beside the church.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100272), checked on the state aerial photograph of 2024-06-15 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-15. Girth 888 cm (2002), 905 in the register. The schoolchildren are in the local chronicle of 1922. Locally called a thousand years old.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Adambajer",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa.jpg",
+   "status": "approved",
+   "width": 3264,
+   "height": 1836,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100272&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "liberec",
+  "id": "lbc_001",
+  "name": "The Jewish Lime of Liberec",
+  "species": "Common Lime (Tilia x europaea)",
+  "age_estimate": "not documented",
+  "girth_cm": 555,
+  "height_m": 28,
+  "location": {
+   "address": "North side of the Regional Research Library, Liberec",
+   "latitude": 50.772106,
+   "longitude": 15.058512,
+   "neighbourhood": "City centre"
+  },
+  "story": "The Old Synagogue of Liberec stood here, and the lime beside it still carries the name. The library that now fills the site was built together with a new synagogue. The tree is 28.5 metres tall and 5.55 metres round, and the city protected it in 2008.",
+  "how_to_recognise": "You can recognise it by the wide round crown pressed up against the glass wall of the library. It stands on the north side of the building.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105522&outFields=*&f=html"
+  },
+  "access": "Free, outside the library in the centre of town.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 105522), checked on the state aerial photograph of 2025-06-14 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-14. Protected from 27 September 2008. Photographs of October 2017.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Liberec_-_%C5%BDidovsk%C3%A1_l%C3%ADpa_v_%C5%99%C3%ADjnu_2017_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "MartinVeselka",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Liberec_-_%C5%BDidovsk%C3%A1_l%C3%ADpa_v_%C5%99%C3%ADjnu_2017_(1).jpg",
+   "status": "approved",
+   "width": 2592,
+   "height": 1944,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/%C5%BDidovsk%C3%A1_l%C3%ADpa",
+   "https://commons.wikimedia.org/wiki/File:Liberec_-_%C5%BDidovsk%C3%A1_l%C3%ADpa_v_%C5%99%C3%ADjnu_2017_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105522&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "vestonovice",
+  "id": "vso_001",
+  "name": "The Great Maple of Věstoňovice",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "age_estimate": "650 to 700 years by local estimate",
+  "age_min": 400,
+  "age_max": 700,
+  "girth_cm": 733,
+  "location": {
+   "address": "Forest edge west of Věstoňovice, Horní Vilémovice",
+   "latitude": 49.287002,
+   "longitude": 15.857916,
+   "neighbourhood": "Věstoňovice"
+  },
+  "story": "The trunk has so many holes in it that people compare it to a coral. Several adults can stand inside, behind a wall of wood no more than 25 centimetres thick. It is the mightiest maple in the Czech Republic, over seven metres round. A fairy who guarded the forest is said to have picked it as her home, because no tree around was more beautiful.",
+  "how_to_recognise": "You can recognise it by the mossy trunk full of openings, with fresh leafy branches above. It stands just inside the wood, beside a shelter.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100768&outFields=*&f=html"
+  },
+  "access": "Free, at the forest edge about 300 metres from the village, with a shelter and an information board.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100768), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Register 733 cm; the Třebíč tourist board says almost 7 m and 650 to 700 years. Photographs of September 2018.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Overview_of_famous_tree_Velk%C3%BD_javor_in_Horn%C3%AD_Vil%C3%A9movice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Jiří Sedláček",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Overview_of_famous_tree_Velk%C3%BD_javor_in_Horn%C3%AD_Vil%C3%A9movice,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+   "status": "approved",
+   "width": 2592,
+   "height": 3888,
+   "taken_month": 9
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Velk%C3%BD_javor_(V%C4%9Bsto%C5%88ovice)",
+   "https://visittrebic.eu/natural-attractions/great-maple-tree",
+   "https://commons.wikimedia.org/wiki/File:Overview_of_famous_tree_Velk%C3%BD_javor_in_Horn%C3%AD_Vil%C3%A9movice,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100768&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "knezice-u-susice",
+  "id": "knz_001",
+  "name": "The Sycamore of Kněžice",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "age_estimate": "about 240 years",
+  "age_min": 240,
+  "age_max": 260,
+  "girth_cm": 560,
+  "height_m": 34,
+  "location": {
+   "address": "By the small chateau, Kněžice, Petrovice u Sušice",
+   "latitude": 49.222643,
+   "longitude": 13.439895,
+   "neighbourhood": "Kněžice"
+  },
+  "story": "All the limbs of this sycamore spring from one point, above a trunk covered in burrs. It was about 240 years old when it was measured in 2009, 34 metres tall and 5.6 metres round. It stands beside the small chateau of Kněžice, in the foothills of the Šumava.",
+  "how_to_recognise": "You can recognise it by the burrs on the trunk and the limbs that all fork from one point. It stands to the left of the lane to Strunkov, beside the chateau.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102432&outFields=*&f=html"
+  },
+  "access": "Free to see beside the lane to Strunkov.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102432), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Register 730 cm against 560 cm in 2009, so the lower one is used. Photographs of April 2017.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Knezicky_klen_20170417_-_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Krvesaj",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Knezicky_klen_20170417_-_01.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Kn%C4%9B%C5%BEick%C3%BD_klen",
+   "https://commons.wikimedia.org/wiki/File:Knezicky_klen_20170417_-_01.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102432&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "babi",
+  "id": "jnn_001",
+  "name": "The Sycamore of Babí",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "age_estimate": "about 300 years",
+  "age_min": 300,
+  "age_max": 350,
+  "girth_cm": 600,
+  "height_m": 30,
+  "location": {
+   "address": "Former hamlet of Babí, near Jenín, Dolní Dvořiště",
+   "latitude": 48.644863,
+   "longitude": 14.39332,
+   "neighbourhood": "Babí"
+  },
+  "story": "Babí had six farms when this sycamore was young, and in 1930 ninety-one people lived there. The village was emptied in 1946 and the farms were pulled down from 1952. The sycamore and a lime nearby are what is left. It stands alone in the meadows, with a crown 28 metres wide.",
+  "how_to_recognise": "You can recognise it by the crown, 28 metres wide, and the trunk that splits into five limbs at two metres. It stands alone beside a farm track.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103101&outFields=*&f=html"
+  },
+  "access": "Free, beside a track through the meadows.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 103101), checked on the state aerial photograph of 2025-06-11 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-11. Girth 580 cm (1995), 600; register 660.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Jen%C3%ADnsk%C3%BD_klen",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103101&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "ostrava",
+  "id": "ova_001",
+  "name": "The Ash of Třebovice Park",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "not documented",
+  "girth_cm": 750,
+  "location": {
+   "address": "Třebovice Park, Ostrava",
+   "latitude": 49.837047,
+   "longitude": 18.195027,
+   "neighbourhood": "Třebovice"
+  },
+  "story": "Among the 139 single ashes measured for the Czech list of memorial trees, none is thicker than this one. It is 7.5 metres round and stands beside a path in the park of Třebovice, in the west of Ostrava.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.5 metres round, the thickest in the park. It stands right beside the footpath.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100168&outFields=*&f=html"
+  },
+  "access": "Free, in a public park beside a footpath.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 100168), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Counted in our copy of the register, fetched August 2026.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100168&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "ostrava",
+  "id": "ova_002",
+  "name": "The Dawn Redwood of Poruba",
+  "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+  "age_estimate": "over 50 years",
+  "age_min": 50,
+  "age_max": 75,
+  "girth_cm": 390,
+  "height_m": 23,
+  "location": {
+   "address": "Náměstí Jana Nerudy, Poruba, Ostrava",
+   "latitude": 49.828766,
+   "longitude": 18.16624,
+   "neighbourhood": "Poruba"
+  },
+  "story": "The dawn redwood was known only as a fossil until living trees turned up in China in the 1940s. This one grows on a square in Poruba, and in 1999 it was already listed as a memorial tree. It is 3.9 metres round, a narrow green pyramid in summer that drops its needles in autumn.",
+  "how_to_recognise": "You can recognise it by the narrow pointed crown and, in winter, by its bare twigs, rare for a conifer. It stands on the lawns of Náměstí Jana Nerudy.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100161&outFields=*&f=html"
+  },
+  "access": "Free, on a public square.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100161), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Register 390 cm; Wikipedia about 320 cm and over 23 m.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Porubsk%C3%A1_metasekvoje",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100161&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "bartosovice",
+  "id": "bts_001",
+  "name": "Josefina's Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "about 190 years",
+  "age_min": 190,
+  "age_max": 195,
+  "girth_cm": 842,
+  "height_m": 37,
+  "location": {
+   "address": "Castle park, Bartošovice",
+   "latitude": 49.671643,
+   "longitude": 18.050215,
+   "neighbourhood": "Castle park"
+  },
+  "story": "The mightiest plane in the Czech Republic is 8.42 metres round, with a crown 42 metres wide. One limb reaches out level towards the castle, and it was already resting on a prop before 1976. The tree is known as Josefina's Plane and is said to have been planted in 1834.",
+  "how_to_recognise": "You can recognise it by the long level limb on a prop, reaching towards the castle. It stands on the lawn just north of the castle.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100331&outFields=*&f=html"
+  },
+  "access": "Free, in the castle park, beside the castle.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100331), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Girth, height and crown measured 2016. In very good health when assessed in 2015. The register still says 700 cm.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Barto%C5%A1ovick%C3%BD_platan",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100331&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "unicov",
+  "id": "unv_001",
+  "name": "The Plane on Bezručovo náměstí",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "girth_cm": 610,
+  "location": {
+   "address": "Bezručovo náměstí, Uničov",
+   "latitude": 49.769155,
+   "longitude": 17.124916,
+   "neighbourhood": "Centre"
+  },
+  "story": "This plane fills a small square in Uničov on its own. The trunk is 6.1 metres round, and the crown reaches over the road on one side and the parked cars on the other. The Czech list of memorial trees calls it the Římských plane.",
+  "how_to_recognise": "You can recognise it by the crown that spreads over the whole road junction and the trunk, 6.1 metres round. It stands on Bezručovo náměstí.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100255&outFields=*&f=html"
+  },
+  "access": "Free, on a square in the town.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100255), checked on the state aerial photograph of 2024-06-15 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-15. Photograph of 28 July 2026 shows it in full leaf. Nothing found about the name.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Uni%C4%8Dov%2C_Bezru%C4%8Dovo_n%C3%A1m%C4%9Bst%C3%AD_%282%29.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Palickap",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Uni%C4%8Dov,_Bezru%C4%8Dovo_n%C3%A1m%C4%9Bst%C3%AD_(2).jpg",
+   "status": "approved",
+   "width": 2794,
+   "height": 2027,
+   "taken_month": 7
+  },
+  "verified_sources": [
+   "https://commons.wikimedia.org/wiki/File:Uni%C4%8Dov,_Bezru%C4%8Dovo_n%C3%A1m%C4%9Bst%C3%AD_(2).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100255&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "lazne-kynzvart",
+  "id": "lkv_001",
+  "name": "The Spruce of Kynžvart",
+  "species": "Norway Spruce (Picea abies)",
+  "age_estimate": "not documented",
+  "girth_cm": 531,
+  "height_m": 39,
+  "location": {
+   "address": "Castle park, Lázně Kynžvart",
+   "latitude": 50.005944,
+   "longitude": 12.607393,
+   "neighbourhood": "Castle park"
+  },
+  "story": "The thickest spruce in the Czech Republic went unprotected until March 2025. It is 5.31 metres round and 39 metres tall, and it stands by a stream in the park of Kynžvart Castle, where the golf course begins.",
+  "how_to_recognise": "You can recognise it by the branches that sweep down almost to the lawn around a trunk 5.31 metres round. It stands by the stream north of the castle.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106547&outFields=*&f=html"
+  },
+  "access": "Free, in the park north of the castle, by the edge of the golf course.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 106547), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Measured 2025. Photographs of 1 April 2025.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kyn%C5%BEvartsk%C3%BD_smrk_duben_2025_%281%29.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Kyn%C5%BEvartsk%C3%BD_smrk_duben_2025_(1).jpg",
+   "status": "approved",
+   "width": 4850,
+   "height": 7276,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Kyn%C5%BEvartsk%C3%BD_smrk",
+   "https://commons.wikimedia.org/wiki/File:Kyn%C5%BEvartsk%C3%BD_smrk_duben_2025_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106547&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "bukovec",
+  "id": "bkv_001",
+  "name": "The Border Guard of Bukovec",
+  "species": "Wych Elm (Ulmus glabra)",
+  "age_estimate": "over 360 years",
+  "age_min": 360,
+  "age_max": 400,
+  "girth_cm": 810,
+  "height_m": 38,
+  "location": {
+   "address": "On the red hiking trail, Bukovec",
+   "latitude": 49.558165,
+   "longitude": 18.819716,
+   "neighbourhood": "Bukovec"
+  },
+  "story": "Bukovec is the easternmost village in the Czech Republic, and this elm by the Polish border is known as the Border Guard. It is probably the largest elm in the country, at least 7.3 metres round and 38 metres tall. Dutch elm disease has killed most of the big elms of Europe. This one is more than 360 years old.",
+  "how_to_recognise": "You can recognise it by the trunk, more than seven metres round, and a crown that towers over the house beside it. It stands by the red hiking trail.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100447&outFields=*&f=html"
+  },
+  "access": "Free, on the red hiking trail about 70 metres from the signpost Bukovec, U Turka.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 100447), checked on the state aerial photograph of 2024-05-10 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-10. Register 810 cm, Wikipedia 730 cm. Protected since 18 February 1972. Tree of the Year finalist 2017.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Bukoveck%C3%BD_hrani%C4%8D%C3%A1%C5%99",
+   "https://www.bukovec.cz/for-tourists/tips-for-a-trip/memorial-tree-elm/memorial-tree-elm-95en.html",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100447&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "brno",
+  "id": "brq_009",
+  "name": "Mendel's Ginkgo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "about 150 years",
+  "age_min": 150,
+  "age_max": 175,
+  "girth_cm": 440,
+  "height_m": 25,
+  "location": {
+   "address": "Augustinian abbey, Mendlovo náměstí, Brno",
+   "latitude": 49.190922,
+   "longitude": 16.594203,
+   "neighbourhood": "Staré Brno"
+  },
+  "story": "Gregor Mendel lived in this abbey from 1843 to 1884 and worked out the laws of heredity here with his peas. The ginkgo in the garden is said to remember him. It has grown so wide that hoops once held the crown together, until the bark began to swallow them and they were replaced in 1988.",
+  "how_to_recognise": "You can recognise it by its fan-shaped leaves, bright yellow in autumn. It stands in the abbey garden, on the side of Mendlovo náměstí.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101083&outFields=*&f=html"
+  },
+  "access": "In the garden of the abbey on Mendlovo náměstí, beside the street.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 101083), checked on the state aerial photograph of 2024-06-17 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-17. Girth 350 cm, 410 (2005), register 440.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Mendel%C5%AFv_jinan",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101083&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "brno",
+  "id": "brq_010",
+  "name": "The Empress Tree of Štýřice",
+  "species": "Empress Tree (Paulownia tomentosa)",
+  "age_estimate": "not documented",
+  "girth_cm": 371,
+  "location": {
+   "address": "By the playground, Štýřice, Brno",
+   "latitude": 49.177762,
+   "longitude": 16.597953,
+   "neighbourhood": "Štýřice"
+  },
+  "story": "This is the only empress tree among the single trees on the Czech list. The species comes from China and flowers violet in spring, before its leaves appear. The trunk is 3.71 metres round, and one limb has grown so long and low that it rests on a post beside the path.",
+  "how_to_recognise": "You can recognise it by the long low limb that rests on a post, and in April by the violet flowers on bare branches. It stands beside the path at the playground.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105816&outFields=*&f=html"
+  },
+  "access": "Free, beside a path at the playground.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 105816), checked on the state aerial photograph of 2024-06-17 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-17. Photographs of 20 April 2020 show it in flower.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Brno-%C5%A0t%C3%BD%C5%99ice-pavlovnie2020.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Ben Skála, Benfoto",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Brno-%C5%A0t%C3%BD%C5%99ice-pavlovnie2020.jpg",
+   "status": "approved",
+   "width": 5568,
+   "height": 3712,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://commons.wikimedia.org/wiki/File:Brno-%C5%A0t%C3%BD%C5%99ice-pavlovnie2020.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105816&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "straznice",
+  "id": "stc_001",
+  "name": "Adam's Service Tree",
+  "species": "Service Tree (Sorbus domestica)",
+  "age_estimate": "400 to 450 years by estimate",
+  "age_min": 400,
+  "age_max": 450,
+  "girth_cm": 471,
+  "height_m": 11,
+  "location": {
+   "address": "Vineyards on Žerotín hill, Strážnice",
+   "latitude": 48.866786,
+   "longitude": 17.326847,
+   "neighbourhood": "Žerotín"
+  },
+  "story": "In 2007 this was recorded as the mightiest fruit tree in the Czech Republic. Service trees bear small fruits like pears, and most are far thinner than this one, which measured 4.71 metres round in 2017. The crown is wider than it is high, over 18 metres across and 11 metres tall. It stands among the vineyards on a hill above Strážnice.",
+  "how_to_recognise": "You can recognise it by the dome of its crown, wider than it is tall, over a trunk 4.71 metres round. It stands among the vineyards near a small red-roofed hut.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100965&outFields=*&f=html"
+  },
+  "access": "Among the vineyards on Žerotín hill. The Oskerušová nature trail runs through this area.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100965), checked on the state aerial photograph of 2024-05-10 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-10. Živa 4/2018 for the size and the 2007 record; it estimates the biggest trees on the hill at 410 to 450 years. Register 466 cm.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Oskeru%C5%A1e_u_Str%C3%A1%C5%BEnice",
+   "https://www.ziva.avcr.cz/files/ziva/pdf/oskeruse-zapomenuty-ovocny-strom-evropy-ii.pdf",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100965&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "podebrady",
+  "id": "pdb_001",
+  "name": "The Meadow Poplar of Poděbrady",
+  "species": "Black Poplar (Populus nigra)",
+  "age_estimate": "not documented",
+  "girth_cm": 622,
+  "height_m": 33,
+  "location": {
+   "address": "Left bank of the Elbe, Poděbrady",
+   "latitude": 50.140155,
+   "longitude": 15.117145,
+   "neighbourhood": "Riverside"
+  },
+  "story": "Two black poplars stand sixty metres apart on the Elbe opposite the castle of Poděbrady. This is the one in the open, 33 metres tall and 6.22 metres round, at the edge of a wide meadow. The other is hidden among trees nearer the bridge.",
+  "how_to_recognise": "You can recognise it by its open side towards the meadow. It stands about 200 metres south-west of the castle, across the river, a little further from the cycle path than its neighbour.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103693&outFields=*&f=html"
+  },
+  "access": "Free, at the edge of a meadow a little way from the riverside cycle path.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 103693), checked on the state aerial photograph of 2025-06-21 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-21. Photographs of 2017.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Topol_%C4%8Dern%C3%BD_v_Pod%C4%9Bbradech_2",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103693&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "nymburk",
+  "id": "nyk_001",
+  "name": "The Cycle Path Poplar of Nymburk",
+  "species": "Black Poplar (Populus nigra)",
+  "age_estimate": "not documented",
+  "girth_cm": 766,
+  "height_m": 33,
+  "location": {
+   "address": "Right bank of the Elbe, Nymburk",
+   "latitude": 50.179886,
+   "longitude": 15.066773,
+   "neighbourhood": "Riverside"
+  },
+  "story": "The cycle path along the Elbe from Nymburk to Poděbrady passes within arm's reach of this poplar. It is 7.66 metres round, thicker than any other single black poplar on the Czech list, and 33 metres tall. Seen from the river it stands well above everything around it.",
+  "how_to_recognise": "You can recognise it by the trunk right at the edge of the cycle path, 7.66 metres round. It stands about halfway between the weir and the Sánský kanál signpost.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106022&outFields=*&f=html"
+  },
+  "access": "Free, right beside the cycle path along the Elbe.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 106022), checked on the state aerial photograph of 2025-06-21 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-21. Photographs of 14 August 2024 show it in leaf.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Topol_%C4%8Dern%C3%BD_v_Nymburce%2C_Nymburk%2C_okres_Nymburk%2C_St%C5%99edo%C4%8Desk%C3%BD_kraj_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Fry72",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Topol_%C4%8Dern%C3%BD_v_Nymburce,_Nymburk,_okres_Nymburk,_St%C5%99edo%C4%8Desk%C3%BD_kraj_02.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Topol_%C4%8Dern%C3%BD_v_Nymburce",
+   "https://commons.wikimedia.org/wiki/File:Topol_%C4%8Dern%C3%BD_v_Nymburce,_Nymburk,_okres_Nymburk,_St%C5%99edo%C4%8Desk%C3%BD_kraj_02.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106022&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "kromeriz",
+  "id": "kze_001",
+  "name": "The Tulip Tree of Podzámecká Garden",
+  "species": "Tulip Tree (Liriodendron tulipifera)",
+  "age_estimate": "not documented",
+  "girth_cm": 510,
+  "location": {
+   "address": "Podzámecká Garden, Kroměříž",
+   "latitude": 49.302029,
+   "longitude": 17.395421,
+   "neighbourhood": "Castle garden"
+  },
+  "story": "The castle and gardens of Kroměříž are a World Heritage site, and this tulip tree is one of the giants of the garden below the castle. It is 5.1 metres round. None of the other seventeen single tulip trees measured for the Czech list is as thick.",
+  "how_to_recognise": "You can recognise it by the leaves, which look as if the tip has been cut off, and the yellow-green flowers in early summer. The trunk is 5.1 metres round.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100864&outFields=*&f=html"
+  },
+  "access": "In the castle garden of Kroměříž. Check the opening hours before you go.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 100864), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Counted in our copy of the register, fetched August 2026. Photographs of 2012.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100864&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "petrovice",
+  "id": "ptv_001",
+  "name": "The Larch of Petrovice",
+  "species": "European Larch (Larix decidua)",
+  "age_estimate": "not documented",
+  "girth_cm": 683,
+  "height_m": 28,
+  "location": {
+   "address": "Edge of the village by the German border, Petrovice",
+   "latitude": 50.810634,
+   "longitude": 13.982605,
+   "neighbourhood": "Petrovice"
+  },
+  "story": "The thickest larch on the Czech list stands a few steps from Germany. It is 6.83 metres round and 28 metres tall, and the trunk splits low down into several stems. The larch is the only native conifer here that drops its needles in winter, after turning gold.",
+  "how_to_recognise": "You can recognise it by the low fork, where one short trunk becomes several stems, and by its soft needles in tufts. It stands at the edge of the village.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101766&outFields=*&f=html"
+  },
+  "access": "Free, at the edge of the village, by the German border.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 101766), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Wikipedia 683 cm, register 550. Photographs of July 2014.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mod%C5%99%C3%ADn_v_Petrovic%C3%ADch2.JPG",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tomas62",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Mod%C5%99%C3%ADn_v_Petrovic%C3%ADch2.JPG",
+   "status": "approved",
+   "width": 2304,
+   "height": 3072,
+   "taken_month": 7
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Mod%C5%99%C3%ADn_u_Petrovic",
+   "https://commons.wikimedia.org/wiki/File:Mod%C5%99%C3%ADn_v_Petrovic%C3%ADch2.JPG",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101766&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "karlova-studanka",
+  "id": "kst_001",
+  "name": "The Duchess",
+  "species": "Silver Fir (Abies alba)",
+  "age_estimate": "180 to 230 years",
+  "age_min": 180,
+  "age_max": 230,
+  "girth_cm": 473,
+  "height_m": 44,
+  "location": {
+   "address": "By the road between Karlova Studánka and Ludvíkov",
+   "latitude": 50.083816,
+   "longitude": 17.32248,
+   "neighbourhood": "Bílá Opava valley"
+  },
+  "story": "Archduke Eugen of Austria, grand master of the Teutonic Knights, is said to have liked to stop under this fir. It is called the Duchess all the same. At 4.73 metres round it is the thickest fir on the Czech list, and it is 44 metres tall. It stands by the road about a kilometre below the spa of Karlova Studánka.",
+  "how_to_recognise": "You can recognise it by the straight pale trunk, 4.73 metres round, with a sign on a post beside it. It stands on the slope beside the road.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100503&outFields=*&f=html"
+  },
+  "access": "Free, beside the road about a kilometre below the spa.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 100503), checked on the state aerial photograph of 2024-07-10 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-10. Girth 450 cm (2009), register 473. Photographs of 12 August 2024.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jedle_V%C3%A9vodkyn%C4%9B_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Stribrohorak",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Jedle_V%C3%A9vodkyn%C4%9B_01.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Jedle_V%C3%A9vodkyn%C4%9B",
+   "https://commons.wikimedia.org/wiki/File:Jedle_V%C3%A9vodkyn%C4%9B_01.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100503&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "karlova-studanka",
+  "id": "kst_002",
+  "name": "The Spa Fir of Karlova Studánka",
+  "species": "Silver Fir (Abies alba)",
+  "age_estimate": "180 to 230 years",
+  "age_min": 180,
+  "age_max": 230,
+  "girth_cm": 444,
+  "height_m": 49,
+  "location": {
+   "address": "Spa park, above the Drinking Pavilion, Karlova Studánka",
+   "latitude": 50.073885,
+   "longitude": 17.302552,
+   "neighbourhood": "Spa park"
+  },
+  "story": "At 49 metres this is the second-tallest fir on the Czech list, and the tallest protected tree in Karlova Studánka. It is really two trunks that have grown together in places and part at about two metres. It stands some ninety metres above the pavilion where visitors come to drink the spa water.",
+  "how_to_recognise": "You can recognise it by the trunk that divides in two at head height, with a sign on a post beside it. It stands above the Drinking Pavilion.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100504&outFields=*&f=html"
+  },
+  "access": "Free, in the spa park.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100504), checked on the state aerial photograph of 2024-07-10 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-10. Listed again on 10 July 2024. Photographs of 12 August 2024.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Karlova_Stud%C3%A1nka%2C_Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku_%282024%29_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Stribrohorak",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Karlova_Stud%C3%A1nka,_Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku_(2024)_01.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku",
+   "https://commons.wikimedia.org/wiki/File:Karlova_Stud%C3%A1nka,_Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku_(2024)_01.jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100504&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "strasice",
+  "id": "tpk_001",
+  "name": "The Douglas Fir of Tři Trubky",
+  "species": "Douglas Fir (Pseudotsuga menziesii)",
+  "age_estimate": "not documented",
+  "girth_cm": 605,
+  "height_m": 35,
+  "location": {
+   "address": "Tři Trubky hunting lodge, Strašice",
+   "latitude": 49.70499,
+   "longitude": 13.790638,
+   "neighbourhood": "Tři Trubky"
+  },
+  "story": "For decades nobody could just walk up to this tree, because the Brdy hills were a military training ground. Now there is a visitor centre in the farm buildings of the Tři Trubky hunting lodge beside it. It is a double Douglas fir, 6.05 metres round and 35 metres tall, and it stands alone on the grass.",
+  "how_to_recognise": "You can recognise it by the broad cone of its crown, 24 metres wide, down almost to the grass. It stands alone beside the hunting lodge.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106333&outFields=*&f=html"
+  },
+  "access": "At the Tři Trubky lodge, where the Brdy visitor centre is. A walking path leads there from Strašice, where the car parks are.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 106333), checked on the state aerial photograph of 2025-06-14 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-14. Measured 2019, protected 7 June 2019.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/3.Trubky.Brdy.Douglaska.JPG",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Mojmir Churavy",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:3.Trubky.Brdy.Douglaska.JPG",
+   "status": "approved",
+   "width": 2304,
+   "height": 3072,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Douglaska_na_T%C5%99ech_trubk%C3%A1ch",
+   "https://www.kudyznudy.cz/aktivity/dum-prirody-brdy",
+   "https://commons.wikimedia.org/wiki/File:3.Trubky.Brdy.Douglaska.JPG",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106333&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "damice",
+  "id": "dmc_001",
+  "name": "The Chestnut of Damice",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "not documented",
+  "girth_cm": 489,
+  "height_m": 25,
+  "location": {
+   "address": "Above the gardens, Damice, Krásný Les",
+   "latitude": 50.3293,
+   "longitude": 13.011978,
+   "neighbourhood": "Damice"
+  },
+  "story": "Sweet chestnuts belong to warmer countries, and this one grows at the foot of the old volcanoes of the Doupov hills. It is 4.89 metres round and 25 metres tall, and you can see it from far away. The trunk splits into three heavy limbs at two metres, and one of those has since broken off. In 2004 it came sixth in the Czech Tree of the Year.",
+  "how_to_recognise": "You can recognise it by the long toothed leaves and the heavy limbs that fork at two metres. It stands alone on the slope behind the gardens of Damice.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102495&outFields=*&f=html"
+  },
+  "access": "On the open slope behind the village gardens, visible from far off.",
+  "location_precision": "approximate",
+  "pin_source": "State register point (AOPK ČR, code 102495), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Measured 2003. Photographs of April 2018.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Damick%C3%BD_ka%C5%A1tanovn%C3%ADk_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Lubor Ferenc",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Damick%C3%BD_ka%C5%A1tanovn%C3%ADk_(1).jpg",
+   "status": "approved",
+   "width": 3264,
+   "height": 4896,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Damick%C3%BD_ka%C5%A1tanovn%C3%ADk",
+   "https://commons.wikimedia.org/wiki/File:Damick%C3%BD_ka%C5%A1tanovn%C3%ADk_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102495&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "pacov",
+  "id": "pvc_001",
+  "name": "The Hornbeam of Pacov",
+  "species": "Hornbeam (Carpinus betulus)",
+  "age_estimate": "not documented",
+  "girth_cm": 441,
+  "location": {
+   "address": "Castle park, Pacov",
+   "latitude": 49.474115,
+   "longitude": 15.000594,
+   "neighbourhood": "Castle park"
+  },
+  "story": "Hornbeams stay slim, and this one is 4.41 metres round. None of the other single hornbeams on the Czech list comes near it. It stands on the lawn of the castle park in Pacov, below the building that is now the town hall, the library and the museum.",
+  "how_to_recognise": "You can recognise it by the smooth grey bark, ridged like muscle, on a trunk 4.41 metres round. It stands on the lawn inside the bend of the path.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102900&outFields=*&f=html"
+  },
+  "access": "Free, in the castle park, near the path.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102900), checked on the state aerial photograph of 2024-04-27 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-27. Register only for the size; the other four hornbeams there measure up to 312 cm.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102900&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "decin",
+  "id": "dcn_001",
+  "name": "The Cut-leaved Beech of Děčín Castle",
+  "species": "Fern-leaved Beech (Fagus sylvatica 'Laciniata')",
+  "age_estimate": "not documented",
+  "girth_cm": 378,
+  "location": {
+   "address": "Courtyard, Děčín Castle, Děčín",
+   "latitude": 50.779042,
+   "longitude": 14.209514,
+   "neighbourhood": "Děčín Castle"
+  },
+  "story": "The leaves of this beech look as if somebody had gone at them with scissors. It is a rare garden form, narrow-leaved and deeply cut. The tree fills the middle of a courtyard of Děčín Castle, high above the Elbe. It is 3.78 metres round.",
+  "how_to_recognise": "You can recognise it by the narrow, deeply cut leaves. It is the big round tree in the middle of the castle courtyard.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102152&outFields=*&f=html"
+  },
+  "access": "In the courtyard of Děčín Castle. Check the castle's opening hours.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 102152), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Register: buk lesní jemně stříhanolistý, thickest of the four listed.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  },
+  "verified_sources": [
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102152&outFields=*&f=html"
+  ]
+ },
+ {
+  "place": "brestek",
+  "id": "bsk_001",
+  "name": "The Giant Sequoia of Chabaně",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "about 150 years",
+  "age_min": 150,
+  "age_max": 155,
+  "girth_cm": 612,
+  "height_m": 32,
+  "location": {
+   "address": "Chabaně, Břestek",
+   "latitude": 49.111096,
+   "longitude": 17.347774,
+   "neighbourhood": "Chabaně"
+  },
+  "story": "This sequoia froze at the top in the winter of 1929 and was split from top to bottom by lightning in 1972. The crack was partly bricked up, and the tree answered with four new tops. It is the thickest giant sequoia in the Czech Republic, 6.12 metres round. Count Berchtold probably planted it with two others in the early 1870s, and those two are gone.",
+  "how_to_recognise": "You can recognise it by the soft red bark and the broad dark cone behind a wooden fence. It stands on the grass beside the road.",
+  "official_register": {
+   "name": "Memorial trees register (AOPK ČR), Czech Republic",
+   "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100676&outFields=*&f=html"
+  },
+  "access": "Free, beside the road at the bus stop, with an information board.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (AOPK ČR, code 100676), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Girth 612 cm (2001). Photographs of October 2017.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Chaban%C4%9B%2C_sekvojovec_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Palickap",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Chaban%C4%9B,_sekvojovec_(1).jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://cs.wikipedia.org/wiki/Sekvojovec_v_Chaban%C3%ADch",
+   "https://commons.wikimedia.org/wiki/File:Chaban%C4%9B,_sekvojovec_(1).jpg",
+   "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100676&outFields=*&f=html"
+  ]
+ }
+]

@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: 53 Czech trees ready, not published
+
+- **Nothing changed on the product.** 53 trees in 47 places wait for Hidde's yes (data/research/czech-dec29-*.json, scripts/build_czech_2026_12_29.py). They would take Czechia from 71 to 124 trees, in the app only.
+- **Chosen from** the 4,279 usable rows of the national register: the thickest of each species, 130 looked at. 10 oaks, 18 limes and 25 others, among them the thickest oak, maple, plane, spruce, alder, larch and giant sequoia of the country.
+- **Alive:** every one shows a crown at its point on the state aerial photographs of 2024 or 2025. 34 have a photograph we may use.
+- **Weakest:** the Třebovice ash, the Pacov hornbeam, the second oak of Nové Hrady and the Kroměříž tulip tree rest on the register and little else. Opening hours at Děčín, Kroměříž, Teplá and Mendel's abbey were not checked.
+- **Fell off:** 77 of the 130, of which 28 have their reason in data/leads/_famous-czech-republic.json. The famous yew of Vilémovice is one: private land.
+- **To publish:** the steps are at the top of the build script. A trial build passed preflight with 0 problems and was taken out again. The Jáchymov and Brno texts change with it. About 450k tokens by estimate.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.
