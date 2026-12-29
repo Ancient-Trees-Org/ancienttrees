@@ -17923,6 +17923,14 @@
       "tokens": 330000,
       "trees": 23,
       "note": "An estimate by the session, no agents, a little over the 300k asked for. Eight of 23 with a photograph. Long search answers and the 15 place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "iberia-registers",
+      "tokens": 390000,
+      "trees": 31,
+      "note": "An estimate by the session, no agents, about 12,600 per tree. Staged, not published. Search answers about nothing (small village trees) and retries of the Portuguese aerial server cost most."
     }
   ]
 }

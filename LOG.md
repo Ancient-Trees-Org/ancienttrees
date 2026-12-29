@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 session: 31 trees from the Spanish and Portuguese registers are ready, none is live
+
+- **Nothing changed on the product.** 16 trees in Castile and León and 15 in Portugal are staged on a branch and wait for Hidde to see the list.
+- Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
+- Weakest part: ten of the 31 show only a green crown from the air as a sign of life. Named in data/research/iberia-registers-dec29-notes.md.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.

@@ -1,0 +1,78 @@
+{
+  "country": "Portugal",
+  "note": "ICNF register read by size for the species on 2026-12-29. 15 staged (data/research/iberia-registers-dec29-trees.json). Below: what was looked at and left.",
+  "leads": [
+    {
+      "name": "Ombu of Quinta da Alorna",
+      "species": "Phytolacca dioica L.",
+      "place": "Almeirim",
+      "register_id": "AIP14030153I",
+      "lat": 39.19921426,
+      "lng": -8.639306218,
+      "status": "lead",
+      "why": "13.74 m, alive 2025-11-20 (iNaturalist 327493046). A wine estate; its site does not say visitors may walk in."
+    },
+    {
+      "name": "Eucalyptus of Covelo",
+      "species": "Eucalyptus globulus Labillardière",
+      "place": "Tábua",
+      "register_id": "KNJ1/118",
+      "lat": 40.30999775,
+      "lng": -8.091314692,
+      "status": "lead",
+      "why": "7.7 m, alive from the air, but the area is fenced ground and there are bigger ones."
+    },
+    {
+      "name": "Ash of Largo do Freixo, Vila Cã",
+      "species": "Fraxinus angustifolia Vahl",
+      "place": "Pombal",
+      "register_id": "AIP10151470I",
+      "lat": 39.86207222,
+      "lng": -8.565888889,
+      "status": "lead",
+      "why": "5.3 m on the square named after it; no measurement year, and the January 2026 storms passed here."
+    },
+    {
+      "name": "Olive of Vila Nova, Tomar",
+      "species": "Olea europaea L. var. europaea",
+      "place": "Tomar",
+      "register_id": "AIP141820100I",
+      "lat": 39.58147222,
+      "lng": -8.266888889,
+      "status": "lead",
+      "why": "13.72 m in the register, several small olives there from the air, not told apart."
+    },
+    {
+      "name": "Ash of Levadinha, Alcobaça",
+      "species": "Fraxinus angustifolia Vahl",
+      "place": "Alcobaça",
+      "register_id": "AIP100121108I",
+      "lat": 39.54593056,
+      "lng": -8.976880556,
+      "status": "lead",
+      "why": "6.7 m, on a path, no life sign or story found."
+    },
+    {
+      "name": "Araucaria of Vila Praia de Âncora",
+      "species": "Araucaria araucana (Molina) K. Koch",
+      "place": "Caminha",
+      "register_id": "KNJ1/272",
+      "lat": 41.81506867,
+      "lng": -8.864453763,
+      "status": "lead",
+      "why": "3.95 m, 38 m, in a private garden by the street; no recent sign that it stands."
+    }
+  ],
+  "blocked": [
+    {
+      "name": "Chestnut of Soito",
+      "species": "Castanea sativa Miller.",
+      "place": "Sabugal",
+      "register_id": "KNJ1/433",
+      "lat": 40.36334977,
+      "lng": -6.97428216,
+      "status": "blocked",
+      "reason": "Dead: bare and broken in a photograph of 2025-07-05 (iNaturalist 295479788). The 8.7 m trunk still stands beside the road."
+    }
+  ]
+}

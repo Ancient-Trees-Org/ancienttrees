@@ -1,0 +1,1018 @@
+[
+ {
+  "slug": "el-tiemblo",
+  "id": "etm_001",
+  "name": "El Abuelo",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "over 500 years",
+  "age_min": 500,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 1536,
+  "height_m": 19.0,
+  "location": {
+   "address": "El Castañar, El Tiemblo, Ávila",
+   "latitude": 40.353465,
+   "longitude": -4.516973,
+   "neighbourhood": "El Castañar"
+  },
+  "story": "When wildfire reached the hills around El Tiemblo in the summer of 2026, about 120 residents came with hoes, rakes and their own machines to keep it from this chestnut. It came through unharmed. El Abuelo, the Grandfather, is a ring of trunks around a hollow the size of a small cave, more than fifteen metres round. The usual estimate is over 500 years.",
+  "how_to_recognise": "You can recognise it by its hollow, ringed by several trunks and more than fifteen metres round in all. It stands in the chestnut wood, on the loop walk from the El Regajo picnic area.",
+  "access": "A loop walk of 4.4 km from the El Regajo picnic area, about 8 km from the town. In autumn, tickets are bought ahead for Fridays, weekends and holidays. Check with the town whether the wood is open since the 2026 fire.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.thelocal.es/20260803/residents-defend-spains-ancient-el-abuelo-tree-from-flames",
+   "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf",
+   "https://www.libertaddigital.com/chic/viajar-comer/2025-01-06/escapada-al-castanar-de-el-tiemblo-el-tesoro-natural-de-avila-0e-7202181/"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "early November, when the chestnut wood turns yellow"
+  },
+  "verify_notes": "2026-12-29 register run, AS-AV-26. Alive: AFP/The Local 2026-08-03, 'unscathed'. Provincial book: 15.67 m round, 25.25 m, 'around a thousand years' possibly; press says over 500. Its GPS is about 250 m from the register's, so the pin is approximate."
+ },
+ {
+  "slug": "estalaya",
+  "id": "eya_001",
+  "name": "El Roblón de Estalaya",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "500 to 800 years",
+  "age_min": 500,
+  "age_max": 800,
+  "age_basis": "source",
+  "girth_cm": 985,
+  "height_m": 17.0,
+  "location": {
+   "address": "Senda del Roblón (P8), Estalaya, Cervera de Pisuerga, Palencia",
+   "latitude": 42.915708,
+   "longitude": -4.476932,
+   "neighbourhood": "Alto de San Cristóbal"
+  },
+  "story": "Everybody here calls it the Roblón, the big oak, or el Abuelo, the grandfather. The trunk is nearly ten metres round and spreads into roots like a skirt. The regional tourist board gives it more than 800 years. The province's own guide is more careful and says at least 500.",
+  "how_to_recognise": "You can recognise it by the swollen trunk, nearly ten metres round, inside a wooden fence. It stands in the oak wood on the signed Senda del Roblón.",
+  "access": "Free. A signed loop of 4.6 km with 125 m of climbing, graded easy. The tree is behind a low fence.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.turismocastillayleon.com/es/naturaleza/p8-senda-roblon-estalaya",
+   "https://palenciaturismo.es/system/files/2019-08/5-Senda-Robl%C3%B3n_0.pdf",
+   "https://www.inaturalist.org/observations/359539995"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2026-07-19 (iNaturalist 382897213, 3 m accuracy).",
+  "verify_notes": "2026-12-29 register run, AS-PA-10. Alive: photographed in leaf 2026-05-01 and 2026-07-19 (iNaturalist 359539995, 382897213). Province guide seen only as a search extract: 10.6 m at the base, over 500 years."
+ },
+ {
+  "slug": "covaleda",
+  "id": "cov_001",
+  "name": "El Pino Rey",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 550,
+  "height_m": 17.5,
+  "location": {
+   "address": "Sendero de los Abuelos del Bosque, Covaleda, Soria",
+   "latitude": 41.970697,
+   "longitude": -2.827571,
+   "neighbourhood": "Pinares de Urbión"
+  },
+  "story": "The Pino Rey, the King Pine, is the last and largest on a path that goes from one old Scots pine to the next. It is five and a half metres round. Local legend has a gang of bandits stealing a statue of the Virgin, which was then found unharmed at the foot of the biggest pine.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.5 metres round, the thickest on the path. It stands at the low point of the Sendero de los Abuelos del Bosque and signposts lead to it.",
+  "access": "Free. A walk of about 2 km there and back from a forest car park at 1,790 m, marked with posts. Snow is possible in winter.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.senditur.com/es/ruta/sendero-de-los-abuelos-del-bosque"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Published GPS of the walking guide (senditur, UTM 30T 514282 4646527), 8 m from the register coordinate.",
+  "verify_notes": "2026-12-29 register run, AS-SO-06. Alive: living crown in the current national orthophoto; no dated photograph found. The register calls it Pino del Rey."
+ },
+ {
+  "slug": "san-cristobal-de-valdueza",
+  "id": "scv_001",
+  "name": "The Yew of San Cristóbal",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 480,
+  "height_m": 14.8,
+  "location": {
+   "address": "Chapel of San Cristóbal de Valdueza, Ponferrada, León",
+   "latitude": 42.46709,
+   "longitude": -6.522392,
+   "neighbourhood": "San Cristóbal de Valdueza"
+  },
+  "story": "Somebody has taken a chainsaw to this yew. The village's old tree has survived three attempts to cut it down, the newspaper Diario de León wrote in 2024. It stands beside the village chapel, close to five metres round. The paper gives it 1,600 years, but nobody has dated it.",
+  "how_to_recognise": "You can recognise it as the one great dark crown beside the chapel. The trunk is 4.8 metres round.",
+  "access": "Free, next to the chapel, beside a track.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://ponferrada.org/en/temas/servicios/parques-jardines/fauna-flora/yew-tree-san-cristobal-de-valdueza",
+   "https://www.diariodeleon.es/sociedad/240324/1516888/talen.html",
+   "https://www.inaturalist.org/observations/396403281"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate on the one large crown beside the chapel in aerial imagery; a 2026 GPS fix is 7 m away.",
+  "verify_notes": "2026-12-29 register run, AS-LE-04. Alive: photographed with fruit 2026-08-28 (iNaturalist 396403281). City measures 4.80 m and 13.75 m; register 4.9 m."
+ },
+ {
+  "slug": "san-juan-de-la-cuesta",
+  "id": "sjq_001",
+  "name": "The Chestnut of San Juan de la Cuesta",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1010,
+  "height_m": 23.0,
+  "location": {
+   "address": "Era del Pozo, San Juan de la Cuesta, Robleda-Cervantes, Zamora",
+   "latitude": 42.107055,
+   "longitude": -6.604383,
+   "neighbourhood": "San Juan de la Cuesta"
+  },
+  "story": "From a distance you would count several trees. It is one chestnut, hollow and more than ten metres round, at the old threshing ground where the path to Rozas leaves the village. When José Ignacio Regueras measured it in October 1998, it was in good health and dropping chestnuts in the wind. It has several owners.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, about ten metres round, which looks like several trees from afar. It stands at the old threshing ground, where the path to Rozas leaves the village.",
+  "access": "Free, at the edge of the village, by the path to Rozas. The tree is privately owned, so leave the chestnuts.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://dialnet.unirioja.es/descarga/articulo/4848345.pdf"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+  "verify_notes": "2026-12-29 register run, AS-ZA-10. Study in Brigecio 23 (2013): 10.10 m at breast height and 22 to 25 m on 1998-10-24, condition good. Alive: large crown in the current national orthophoto; outside the mapped 2025 burnt area (EFFIS). No dated photograph found: the thinnest life sign of the Spanish list."
+ },
+ {
+  "slug": "santo-domingo-de-silos",
+  "id": "sds_001",
+  "name": "The Sequoia of Silos",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "about 130 years",
+  "age_min": 115,
+  "age_max": 145,
+  "age_basis": "source",
+  "girth_cm": 698,
+  "height_m": 32,
+  "location": {
+   "address": "Monastery forecourt, Santo Domingo de Silos, Burgos",
+   "latitude": 41.962028,
+   "longitude": -3.420078,
+   "neighbourhood": "Santo Domingo de Silos"
+  },
+  "story": "Everybody comes for the cypress in the cloister, and walks past this one to get there. The giant sequoia stands before the abbey's main door and is about seven metres round, nearly three times the girth of the cypress. The village's own tree catalogue gives it about 115 years, and that list is over ten years old.",
+  "how_to_recognise": "You can recognise it by its size: a huge broad conifer with red, spongy bark inside a railing. It stands in the forecourt, straight in front of the abbey's main door.",
+  "access": "Free, in the abbey forecourt.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://santodomingodesilos.es/sites/santodomingodesilos/files/documentos/normas20110826/6_CATALOGO_ARBOLES_SINGULARES/6_CATALOGO_ARBOLES_SINGULARES.pdf",
+   "https://www.inaturalist.org/observations/295467150"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2025-06-28 (iNaturalist 295467150, 4 m accuracy).",
+  "verify_notes": "2026-12-29 register run, AS-BU-10. Alive: photographed 2025-06-28 (iNaturalist 295467150). Municipal catalogue: 6.98 m, 32 m, about 115 years; the catalogue's file is dated 2011."
+ },
+ {
+  "slug": "santo-domingo-de-silos",
+  "id": "sds_002",
+  "name": "The Cypress of Silos",
+  "species": "Mediterranean Cypress (Cupressus sempervirens)",
+  "age_estimate": "over 130 years",
+  "age_min": 130,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 259,
+  "height_m": 28,
+  "location": {
+   "address": "Cloister of the Abbey of Santo Domingo de Silos, Burgos",
+   "latitude": 41.962288,
+   "longitude": -3.419865,
+   "neighbourhood": "Santo Domingo de Silos"
+  },
+  "story": "In July 1924 the poet Gerardo Diego stayed the night at the abbey and wrote a sonnet in its guest book, \"El ciprés de Silos\". It was about this tree. The cypress stands in the south-west corner of the Romanesque cloister and rises to roughly thirty metres, far above the roofs.",
+  "how_to_recognise": "You can recognise it as the single tall cypress in the cloister. It stands in the south-west corner of the garden.",
+  "access": "Paid entry, with the visit to the abbey cloister. Check the abbey's opening hours.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://santodomingodesilos.es/sites/santodomingodesilos/files/documentos/normas20110826/6_CATALOGO_ARBOLES_SINGULARES/6_CATALOGO_ARBOLES_SINGULARES.pdf",
+   "https://es.wikipedia.org/wiki/Monasterio_de_Santo_Domingo_de_Silos"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+  "verify_notes": "2026-12-29 register run, AS-BU-11. Municipal catalogue 28 m; Wikipedia over 30 m and over 130 years. Alive: no dated photograph found, only the living mention on current pages.",
+  "location_site": {
+   "name": "the cloister of the abbey",
+   "radius_m": 30
+  },
+  "paid_entry": true
+ },
+ {
+  "slug": "bejar",
+  "id": "bjr_001",
+  "name": "The Sequoia of El Bosque",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1000,
+  "height_m": 35.0,
+  "location": {
+   "address": "El Bosque, Camino El Bosque 16, Béjar, Salamanca",
+   "latitude": 40.38755,
+   "longitude": -5.74554,
+   "neighbourhood": "El Bosque"
+  },
+  "story": "The Dukes of Béjar made this garden in the sixteenth century, and the sequoia arrived three hundred years later. It was planted at the end of the nineteenth century, together with other conifers, and is now about ten metres round. It is the only tree in the garden in the region's catalogue of notable trees.",
+  "how_to_recognise": "You can recognise it by the trunk, about ten metres round, with red, soft bark. It stands in the formal garden beside the palace and pond, among incense cedars, thujas, palms and magnolias.",
+  "access": "Paid entry, €1.50, free on Wednesdays. Closed Mondays and Tuesdays, and the hours change with the season. The gate is shut while a guided tour is on.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.turismocastillayleon.com/es/patrimonio-cultura/jardin-historico/bosque-bejar",
+   "https://www.jcyl.es/jcyl/patrimoniocultural/jarcultur/wp-content/uploads/2023/conociendo-los-arboles-de-el-bosque-de-bejar.pdf"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The formal garden beside the pond, read from aerial imagery; the leaflet places the sequoia there. Not the single trunk.",
+  "verify_notes": "2026-12-29 register run, AS-SA-17. Alive: on the garden's own tree leaflet of 2023. The register coordinate falls in the wood about 200 m from the garden, so the pin is on the formal garden the leaflet names.",
+  "paid_entry": true
+ },
+ {
+  "slug": "valbuena-de-duero",
+  "id": "vbd_001",
+  "name": "The Holm Oak of Valbuena Monastery",
+  "species": "Holm Oak (Quercus ilex)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 375,
+  "height_m": 20,
+  "location": {
+   "address": "Plaza Mayor, San Bernardo, Valbuena de Duero, Valladolid",
+   "latitude": 41.630298,
+   "longitude": -4.262226,
+   "neighbourhood": "San Bernardo"
+  },
+  "story": "Holm oaks usually stand out in the dry pastures. This one has a village square, in front of the monastery of Santa María de Valbuena, with vineyards starting right behind it. It is twenty metres tall and 3.75 metres round, and its crown covers the corner of the square.",
+  "how_to_recognise": "You can recognise it by the wide, dark evergreen crown, 20 metres tall. It stands on the corner of the Plaza Mayor and Calle José Antonio, opposite the monastery.",
+  "access": "Free, on the village square.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://rutadelvinoriberadelduero.es/wp-content/uploads/2025/03/Catalogo-Arboles-vertical.pdf"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate and the 2025 catalogue's GPS agree on one large crown in aerial imagery.",
+  "verify_notes": "2026-12-29 register run, AS-VA-08. Alive: in the wine route's tree catalogue of March 2025, which lists fallen trees separately. 3.75 m, 20 m."
+ },
+ {
+  "slug": "sigueruelo",
+  "id": "sig_001",
+  "name": "La Enebra de Sigueruelo",
+  "species": "Spanish Juniper (Juniperus thurifera)",
+  "age_estimate": "400 to 500 years",
+  "age_min": 400,
+  "age_max": 500,
+  "age_basis": "source",
+  "girth_cm": 760,
+  "height_m": 19.0,
+  "location": {
+   "address": "Sendero del Sabinar del Caslilla, Sigueruelo, Santo Tomé del Puerto, Segovia",
+   "latitude": 41.178802,
+   "longitude": -3.640752,
+   "neighbourhood": "Sigueruelo"
+  },
+  "story": "Spanish juniper grows very slowly, and La Enebra is over seven metres round and nineteen tall. It stands on open ground beside a track, with younger junipers around it. Travel guides say 400 to 500 years.",
+  "how_to_recognise": "You can recognise it by the grey fluted trunk, over seven metres round, inside a low wooden fence. It stands beside the track on the path from Sigueruelo to Casla.",
+  "access": "Free. On the walking path between Sigueruelo and Casla.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.terranostrum.es/senderismo/sendero-el-sabinar-del-caslilla",
+   "https://www.hoteles.net/segovia/santo-tome-del-puerto/santo-tome-del-puerto-segovia.html",
+   "https://www.inaturalist.org/observations/267856538"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2025-03-29 (iNaturalist 267856538, 2 m accuracy).",
+  "verify_notes": "2026-12-29 register run, AS-SG-12. Alive: photographed 2025-03-29, 2024-07-28 and 2023-10-15 at the same spot (iNaturalist). Walking guide 7 m, register 7.6 m."
+ },
+ {
+  "slug": "candeleda",
+  "id": "cnd_001",
+  "name": "The Ash of Chilla",
+  "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+  "age_estimate": "about 300 years",
+  "age_min": 250,
+  "age_max": 350,
+  "age_basis": "source",
+  "girth_cm": 575,
+  "height_m": 18.5,
+  "location": {
+   "address": "Santuario de Nuestra Señora de Chilla, Candeleda, Ávila",
+   "latitude": 40.183744,
+   "longitude": -5.295226,
+   "neighbourhood": "Chilla"
+  },
+  "story": "The ash at the sanctuary of the Virgin of Chilla is almost six metres round and splits into two great limbs. The province of Ávila's tree book gives it about 300 years. The big oak of the sanctuary stands close by.",
+  "how_to_recognise": "You can recognise it by the deeply cracked trunk, almost six metres round, dividing into two main limbs. It stands beside the sanctuary, about twenty metres from the big oak.",
+  "access": "Free, in the grounds of the sanctuary in the woods above Candeleda.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+  "verify_notes": "2026-12-29 register run, AS-AV-01. Provincial book: 5.75 m, 22.5 m, about 300 years, open to visitors, condition perfect. Alive: closed green canopy in the current orthophoto; no dated photograph found."
+ },
+ {
+  "slug": "candeleda",
+  "id": "cnd_002",
+  "name": "The Oak of Chilla",
+  "species": "Pyrenean Oak (Quercus pyrenaica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 510,
+  "height_m": 22.0,
+  "location": {
+   "address": "Santuario de Nuestra Señora de Chilla, Candeleda, Ávila",
+   "latitude": 40.183666,
+   "longitude": -5.29507,
+   "neighbourhood": "Chilla"
+  },
+  "story": "This oak belongs to a brotherhood, the Knights of Chilla, and stands in the garden of their sanctuary. It is a Pyrenean oak with a twisted trunk more than five metres round, and moss grows thick up its damp side.",
+  "how_to_recognise": "You can recognise it by the twisted, mossy trunk, more than five metres round. It stands in the sanctuary garden, about twenty metres from the big ash.",
+  "access": "Free, in the grounds of the sanctuary in the woods above Candeleda.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+  "verify_notes": "2026-12-29 register run, AS-AV-14. Provincial book: 5.10 m, 30.2 m; register 5.6 m, 22 m. Heights disagree, the register's is kept. Alive: closed green canopy in the current orthophoto; no dated photograph found."
+ },
+ {
+  "slug": "guisando",
+  "id": "gsd_001",
+  "name": "The Walnut of El Barranco",
+  "species": "Common Walnut (Juglans regia)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 425,
+  "height_m": 18.5,
+  "location": {
+   "address": "Río Pelayos, Guisando, Ávila",
+   "latitude": 40.235671,
+   "longitude": -5.164997,
+   "neighbourhood": "El Barranco"
+  },
+  "story": "The great walnut of Guisando is not in an orchard. It stands among boulders in the gorge above Guisando, over four metres round, with low limbs that reach out sideways over twenty metres.",
+  "how_to_recognise": "You can recognise it by the low, level limbs and the wide round crown. It stands among boulders in the gorge of the Pelayos, with pines around it.",
+  "access": "Free. In the hills above Guisando, on foot; the province lists it as open to visitors.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf",
+   "https://www.inaturalist.org/observations/384831903"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2026-07-22 (iNaturalist 384831903, 15 m accuracy), between the register's and the provincial book's points.",
+  "verify_notes": "2026-12-29 register run, AS-AV-15. Alive: photographed in full leaf 2026-07-22 (iNaturalist 384831903). Provincial book: 4.25 m, 18.5 m, crown 21 m."
+ },
+ {
+  "slug": "guisando",
+  "id": "gsd_002",
+  "name": "El Pino Bartolo",
+  "species": "Spanish Black Pine (Pinus nigra subsp. salzmannii)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 478,
+  "height_m": 41,
+  "location": {
+   "address": "Guisando, Ávila",
+   "latitude": 40.225581,
+   "longitude": -5.162662,
+   "neighbourhood": "Guisando"
+  },
+  "story": "The Pino Bartolo is a black pine that has a man's name. It stands straight on a steep slope above Guisando and is nearly five metres round. The province measured it at 41 metres, and some put its age close to 500 years. A deep crack runs up from its base.",
+  "how_to_recognise": "You can recognise it by the straight grey trunk, nearly five metres round, with a crack rising from the base and the lowest branches cut. It stands on a steep slope.",
+  "access": "Free. On a slope in the hills above Guisando, on foot; the province lists it as open to visitors.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, in the shadow of one large crown about 12 m to the east in aerial imagery.",
+  "verify_notes": "2026-12-29 register run, AS-AV-19. Provincial book: 4.78 m, 41 m, 'some say close to 500 years'; register 25.5 m tall, so the heights disagree. Alive: large crown in the current orthophoto; no dated photograph found. Source says Pinus nigra, pino cascalbo; subspecies follows our other Gredos pine."
+ },
+ {
+  "slug": "boca-de-huergano",
+  "id": "bhn_001",
+  "name": "El Roblón del Sestil",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 664,
+  "height_m": 24.5,
+  "location": {
+   "address": "Sestil de la Mata, Boca de Huérgano, León",
+   "latitude": 42.990903,
+   "longitude": -4.926537,
+   "neighbourhood": "Sestil de la Mata"
+  },
+  "story": "This oak has a walking route named after it. The Roblón del Sestil de la Mata is a sessile oak more than six and a half metres round and over 24 tall, beside a track in the woods above Boca de Huérgano.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.6 metres round, far thicker than the oaks around it. It stands a few steps from the track on the Roblón route.",
+  "access": "Free. On a circular walk of 13.5 km from Boca de Huérgano, about four hours.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.terranostrum.es/senderismo/sendero-al-roblon-de-sestil-de-la-mata",
+   "https://www.inaturalist.org/observations/382345372"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, 9 m from a 2026 GPS fix on a sessile oak (iNaturalist 382345372, 2 m accuracy).",
+  "verify_notes": "2026-12-29 register run, AS-LE-07. Alive: fresh sessile oak leaves photographed at this spot 2026-07-17 (iNaturalist 382345372); the photo shows leaves, not the trunk."
+ },
+ {
+  "slug": "noceda-de-cabrera",
+  "id": "nbr_001",
+  "name": "The Yew of Noceda",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 530,
+  "height_m": 18.0,
+  "location": {
+   "address": "Church of Noceda de Cabrera, Castrillo de Cabrera, León",
+   "latitude": 42.346213,
+   "longitude": -6.516716,
+   "neighbourhood": "Noceda de Cabrera"
+  },
+  "story": "From above, this yew covers as much ground as the church beside it. It is more than five metres round and eighteen metres tall, in a village of slate roofs in the mountains of La Cabrera.",
+  "how_to_recognise": "You can recognise it as the one great yew, a dark green cone to the ground. It stands against the east end of the church.",
+  "access": "Free, beside the village church.",
+  "verified_sources": [
+   "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+   "https://www.inaturalist.org/observations/283376839"
+  ],
+  "official_register": {
+   "name": "Junta de Castilla y León, Árboles Notables",
+   "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2025-05-21 (iNaturalist 283376839), on the large crown beside the church in aerial imagery.",
+  "verify_notes": "2026-12-29 register run, AS-LE-03. Alive: photographed 2025-05-21 (iNaturalist 283376839). Outside the mapped 2025 burnt area (EFFIS), which was checked against a place known to have burned."
+ },
+ {
+  "slug": "guilhafonso",
+  "id": "guf_001",
+  "name": "The Chestnut of Guilhafonso",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "about 500 years",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 870,
+  "height_m": 19,
+  "location": {
+   "address": "Guilhafonso, Pêra do Moço, Guarda",
+   "latitude": 40.6284,
+   "longitude": -7.2003,
+   "neighbourhood": "Guilhafonso"
+  },
+  "story": "Cars were killing it. People drove up to this chestnut and parked on its roots, until the city of Guarda put a fence around it and cut out the dead wood. By 2020 it was recovering. It is over eight and a half metres round, and the city estimates 500 years.",
+  "how_to_recognise": "You can recognise it by the huge, mossy trunk, over 8.5 metres round, alone in a grass field. It stands close to the road from Guarda to Pinhel, inside a fence.",
+  "access": "Free, in a field close to the Guarda to Pinhel road. A fence keeps cars out.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.plataformamedia.com/2020/11/08/castanheiro-gigante-em-portugal-e-candidato-a-arvore-do-ano-2021/",
+   "https://www.inaturalist.org/observations/207405261"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate on the single large crown in aerial imagery, between two GPS fixes of 2024.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "early November, when the chestnut turns yellow"
+  },
+  "verify_notes": "2026-12-29 register run, KNJ1/187. Alive: photographed in spring 2024-04-15 and again 2024-09-28 (iNaturalist). City 2020: 8.5 m, 18.5 m, 500 years; register 8.7 m, 19 m, 528 years in 2015."
+ },
+ {
+  "slug": "contige",
+  "id": "ctg_001",
+  "name": "The Eucalyptus of Contige",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "planted in 1878",
+  "age_min": 148,
+  "age_max": 148,
+  "age_basis": "source",
+  "girth_cm": 1140,
+  "height_m": 46,
+  "location": {
+   "address": "N229 crossroads, Contige, Sátão, Viseu",
+   "latitude": 40.7367,
+   "longitude": -7.7523,
+   "neighbourhood": "Contige"
+  },
+  "story": "The road passes underneath it. This blue gum was planted in 1878, when the Donárias road was opened, and the road makes a bow to go round it. The trunk is more than eleven metres round. In 2023 it was Portugal's Tree of the Year and came fifth in Europe.",
+  "how_to_recognise": "You can recognise it by the trunk, over eleven metres round, and the crown that arches over the road. It stands at the crossroads on the N229.",
+  "access": "Free, at a road junction. Mind the traffic.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.treeoftheyear.org/previous-years/2023/eucalyptus-of-contige"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, KNJ1/132. Alive: European Tree of the Year finalist 2023; crown over the crossroads in current imagery. The contest's GPS is about 75 m west; the register point is on the crown."
+ },
+ {
+  "slug": "sardoal",
+  "id": "sdo_001",
+  "name": "The Eucalyptus of Sardoal",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1060,
+  "height_m": 55,
+  "location": {
+   "address": "Estrada Municipal 532, Sardoal, Santarém",
+   "latitude": 39.540602,
+   "longitude": -8.158449,
+   "neighbourhood": "Sardoal"
+  },
+  "story": "When the national register last measured it in 2015, this blue gum stood 55 metres tall, about as high as an eighteen-storey building. It is more than ten metres round and divides into two ragged tops above the road into Sardoal.",
+  "how_to_recognise": "You can recognise it by its two tall, separate tops, far above everything around. It stands beside municipal road 532.",
+  "access": "Free, at the roadside.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.inaturalist.org/observations/106546778"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2022-02-11 (iNaturalist 106546778, 8 m accuracy), on the crown in aerial imagery.",
+  "verify_notes": "2026-12-29 register run, KNJ1/188. Alive: photographed 2022-02-11 with the register number in the caption (iNaturalist 106546778); crown in current imagery. No photograph after the January 2026 storms was found."
+ },
+ {
+  "slug": "lagarelhos",
+  "id": "lga_001",
+  "name": "The Chestnut of Lagarelhos",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1127,
+  "height_m": 14,
+  "location": {
+   "address": "Lagarelhos, Vilar de Ossos, Vinhais, Bragança",
+   "latitude": 41.8605,
+   "longitude": -7.0261,
+   "neighbourhood": "Lagarelhos"
+  },
+  "story": "Portugal's tree register gives this chestnut an age of 4,590 years, which would make it older than Stonehenge's great stones. No chestnut is known to live that long. The trunk is real enough: more than eleven metres round, on the corner of a village lane in chestnut country.",
+  "how_to_recognise": "You can recognise it by the enormous, short trunk, over eleven metres round. It stands on the corner where the village lanes meet.",
+  "access": "Free, beside the village road.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, KNJ1/346. Last measured 1999, 11.27 m, 14 m. Alive: green crown on the spot in the 2021 national orthophoto. No dated photograph found; the thinnest life sign of the Portuguese list."
+ },
+ {
+  "slug": "sao-geraldo",
+  "id": "sgo_001",
+  "name": "The Cork Oak of São Geraldo",
+  "species": "Cork Oak (Quercus suber)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 596,
+  "height_m": 14.5,
+  "location": {
+   "address": "Largo de São Geraldo, Veiros, Estarreja, Aveiro",
+   "latitude": 40.7462,
+   "longitude": -8.6065,
+   "neighbourhood": "São Geraldo"
+  },
+  "story": "Most of Portugal's great cork oaks stand in the dry south. This one is up north near the Aveiro lagoon, in the middle of a village square that its crown almost fills. It is close to six metres round.",
+  "how_to_recognise": "You can recognise it by the thick, corky bark and the wide crown over the houses. It stands on the Largo de São Geraldo.",
+  "access": "Free, on the village square.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.allaboutportugal.pt/fr/estarreja/ressources-naturelles/sobreiro-centenario"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, KNJ1/273. Last measured 2015, 5.96 m; the register's 513 years is not repeated. Alive: broad green crown filling the square in current imagery; no recent dated photograph found."
+ },
+ {
+  "slug": "azambujeira-dos-carros",
+  "id": "azb_001",
+  "name": "The Ash of Azambujeira dos Carros",
+  "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 650,
+  "height_m": 11.1,
+  "location": {
+   "address": "Largo da Capela, Azambujeira dos Carros, Roliça, Bombarral",
+   "latitude": 39.288854,
+   "longitude": -9.192159,
+   "neighbourhood": "Azambujeira dos Carros"
+  },
+  "story": "The chapel is dedicated to Our Lady of the Olive Tree, but the tree beside it is an ash. It has the middle of the road to itself and is six and a half metres round, though only eleven metres tall.",
+  "how_to_recognise": "You can recognise it by the short, very thick trunk, 6.5 metres round. It stands alone on its island in the road, beside the chapel.",
+  "access": "Free, on the small square beside the chapel.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, KNJ1/233. Last measured 2015, 6.5 m, 11.1 m. Alive: green crown on the traffic island in current imagery; no recent dated photograph found."
+ },
+ {
+  "slug": "vista-alegre",
+  "id": "vsa_001",
+  "name": "The Ombu of Vista Alegre",
+  "species": "Ombu (Phytolacca dioica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1145,
+  "height_m": 17,
+  "location": {
+   "address": "Vista Alegre, Ílhavo, Aveiro",
+   "latitude": 40.589352,
+   "longitude": -8.680814,
+   "neighbourhood": "Vista Alegre"
+  },
+  "story": "The village was built for the people who made Vista Alegre porcelain, and this ombu grew up between their houses. It comes from the plains of South America. The foot has swollen into a mound of roots more than eleven metres round.",
+  "how_to_recognise": "You can recognise it by the mound of roots it stands on, more than eleven metres round. It grows where the lanes meet between the old workers' houses.",
+  "access": "Free, on the lanes of the factory village.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.inaturalist.org/observations/167909905"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate on the crown in the 2021 orthophoto; GPS of a 2023 photograph is about 20 m away.",
+  "verify_notes": "2026-12-29 register run, AIP01100856I. Alive: photographed whole and in leaf 2023-06-17 (iNaturalist 167909905). Last measured 2015, 11.45 m, 17 m. The register's 191 years is not repeated."
+ },
+ {
+  "slug": "serpa",
+  "id": "sra_001",
+  "name": "The Olive by the Abade Correia da Serra Statue",
+  "species": "Olive (Olea europaea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 825,
+  "height_m": 6.5,
+  "location": {
+   "address": "Beside the statue of Abade Correia da Serra, Serpa, Beja",
+   "latitude": 37.941433,
+   "longitude": -7.597688,
+   "neighbourhood": "Historic centre"
+  },
+  "story": "The statue next to it is of José Correia da Serra, a botanist born in this town. The olive at his side is more than eight metres round and only six and a half tall, wider in the trunk than it is high.",
+  "how_to_recognise": "You can recognise it by the low, massive trunk, over eight metres round. It stands to the left of the statue of Abade Correia da Serra.",
+  "access": "Free, in a public garden in the town centre.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.inaturalist.org/observations/19171643"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+  "verify_notes": "2026-12-29 register run, KNJ1/407. Last measured 2006, 8.25 m, 6.5 m. Alive: olive recorded here 2018-12-23 (iNaturalist 19171643, 6 m); several crowns side by side in current imagery, so the pin is approximate.",
+  "location_site": {
+   "name": "the garden by the Abade Correia da Serra statue",
+   "radius_m": 30
+  }
+ },
+ {
+  "slug": "serpa",
+  "id": "sra_002",
+  "name": "The Olive of Largo 25 de Abril",
+  "species": "Olive (Olea europaea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 800,
+  "height_m": 4.5,
+  "location": {
+   "address": "Largo 25 de Abril, Serpa, Beja",
+   "latitude": 37.940736,
+   "longitude": -7.595321,
+   "neighbourhood": "Historic centre"
+  },
+  "story": "This olive has parked cars all around it. It is eight metres round and four and a half tall, on its own round bed in the middle of a town square.",
+  "how_to_recognise": "You can recognise it by the squat trunk, eight metres round, on a round bed among the parked cars. It stands in the middle of the Largo 25 de Abril.",
+  "access": "Free, on a town square.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, KNJ1/540. Last measured 2009, 8 m, 4.5 m. Alive: single crown on its bed in current imagery; no recent dated photograph found."
+ },
+ {
+  "slug": "sabugal",
+  "id": "sbg_001",
+  "name": "The Sequoia of Sabugal",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "about 120 years",
+  "age_min": 107,
+  "age_max": 130,
+  "age_basis": "source",
+  "girth_cm": 725,
+  "height_m": 34,
+  "location": {
+   "address": "Museum and auditorium garden, Sabugal, Guarda",
+   "latitude": 40.352362,
+   "longitude": -7.093751,
+   "neighbourhood": "Sabugal"
+  },
+  "story": "Sabugal's castle has a rare five-sided keep, and since the last century a rival for height. The giant sequoia in the museum garden below is 34 metres tall and more than seven round.",
+  "how_to_recognise": "You can recognise it by the soft, red, deeply ridged bark and the trunk that flares at the foot, over seven metres round. It stands in the garden of the town museum.",
+  "access": "Free, in the garden of the museum and auditorium.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.inaturalist.org/observations/419288070",
+   "https://snit-mais.dgterritorio.gov.pt/SRUP/AVISO%2010_2008.pdf"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2026-12-08 (iNaturalist 419288070, 6 m accuracy).",
+  "verify_notes": "2026-12-29 register run, KNJ1/512. Alive: photographed 2026-12-08 and 2026-08-02 (iNaturalist). Last measured 2015, 7.25 m, 34 m, 107 years."
+ },
+ {
+  "slug": "paco-de-sousa",
+  "id": "pso_001",
+  "name": "The Plane of Paço de Sousa",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 702,
+  "height_m": 37,
+  "location": {
+   "address": "Largo do Mosteiro, Paço de Sousa, Penafiel, Porto",
+   "latitude": 41.1662,
+   "longitude": -8.344936,
+   "neighbourhood": "Paço de Sousa"
+  },
+  "story": "Somebody asked the state to protect this plane, and in 2021 it did. The request pointed to its size, its age and what it adds to the view of the monastery. It is seven metres round and 37 tall.",
+  "how_to_recognise": "You can recognise it by the trunk, seven metres round, the thickest on the square. It stands on the Largo do Mosteiro, in front of the monastery church.",
+  "access": "Free, on the square in front of the monastery.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://snit-mais.dgterritorio.gov.pt/SRUP/DESP%2012599_2021.pdf"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, AIP131122112I. Alive: classified 2021-12 after inspection; big crown in the 2021 orthophoto. 7.02 m, 37 m."
+ },
+ {
+  "slug": "arrouquelas",
+  "id": "arq_001",
+  "name": "The Cork Oak of Arrouquelas",
+  "species": "Cork Oak (Quercus suber)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 509,
+  "height_m": 19,
+  "location": {
+   "address": "Church of Nossa Senhora da Encarnação, Arrouquelas, Rio Maior, Santarém",
+   "latitude": 39.258811,
+   "longitude": -8.888533,
+   "neighbourhood": "Arrouquelas"
+  },
+  "story": "A cork oak five metres round and nineteen tall stands beside the village church of Arrouquelas. Portugal's forest institute last measured it in 2019.",
+  "how_to_recognise": "You can recognise it by the thick, corky bark and the trunk, five metres round. It stands beside the church, at the edge of the churchyard.",
+  "access": "Free, beside the village church.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+  "verify_notes": "2026-12-29 register run, AIP14140275I. Last measured 2019, 5.09 m, 19 m. Alive: crown beside the church in current imagery; no dated photograph found.",
+  "location_site": {
+   "name": "the churchyard of Arrouquelas",
+   "radius_m": 40
+  }
+ },
+ {
+  "slug": "oliveira-do-hospital",
+  "id": "olh_001",
+  "name": "The Silver Lime of Oliveira do Hospital",
+  "species": "Silver Lime (Tilia tomentosa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 470,
+  "height_m": 26,
+  "location": {
+   "address": "Adro da Igreja Matriz, Oliveira do Hospital, Coimbra",
+   "latitude": 40.359802,
+   "longitude": -7.861758,
+   "neighbourhood": "Town centre"
+  },
+  "story": "In the middle of November the whole crown turns yellow at once above the church terrace. This silver lime is almost five metres round and 26 tall, a great size for a tree that comes from the Balkans.",
+  "how_to_recognise": "You can recognise it by the broad crown, 26 metres tall, and leaves that are silvery white underneath. It stands on the terrace beside the parish church.",
+  "access": "Free, on the church terrace.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.inaturalist.org/observations/101268496"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2021-11-16 (iNaturalist 101268496, 8 m accuracy), beside the crown in aerial imagery.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "mid-November, when the whole crown turns yellow"
+  },
+  "verify_notes": "2026-12-29 register run, KNJ1/196. Alive: photographed whole in autumn colour 2021-11-16 with the register number (iNaturalist 101268496); crown in current imagery. Last measured 2007, 4.7 m, 26 m."
+ },
+ {
+  "slug": "freixo-de-espada-a-cinta",
+  "id": "fec_001",
+  "name": "The Ash of Duarte d'Armas",
+  "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+  "age_estimate": "about 500 years",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 390,
+  "height_m": 12,
+  "location": {
+   "address": "Beside the Igreja Matriz, Freixo de Espada à Cinta, Bragança",
+   "latitude": 41.092418,
+   "longitude": -6.805048,
+   "neighbourhood": "Historic centre"
+  },
+  "story": "The town's name means Ash with a Sword at its Belt, and an old ash still stands beside the parish church. People call it the ash of Duarte d'Armas. The town hall asked for it to be protected, and in 2019 the forest institute agreed and gave it about 500 years.",
+  "how_to_recognise": "You can recognise it as the only big tree on the square between the church and the castle tower. The trunk is 3.9 metres round.",
+  "access": "Free, on the square beside the parish church.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+   "https://www.dn.pt/lusa/interior/freixo-com-cerca-de-500-anos-classificado-como-arvore-de-interesse-publico-10451594.html"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, AIP04040752I. Alive: classified January 2019 as sound and healthy; full crown in the current orthophoto. Last measured 2014, 3.9 m, 12 m."
+ },
+ {
+  "slug": "ribas-celorico-de-basto",
+  "id": "clb_001",
+  "name": "The Eucalyptus of Ribas",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1375,
+  "height_m": 47,
+  "location": {
+   "address": "N206 km 69.5, Lugar Novo, Ribas, Celorico de Basto, Braga",
+   "latitude": 41.4592,
+   "longitude": -8.0263,
+   "neighbourhood": "Lugar Novo"
+  },
+  "story": "Almost fourteen metres round, this blue gum has a thicker trunk than the famous one at Contige. It rises 47 metres beside the N206, its branches reaching over the road and the roof of the house next door.",
+  "how_to_recognise": "You can recognise it by the trunk, almost fourteen metres round, beside a house on the N206. Its crown reaches over the road.",
+  "access": "Seen from the N206. It stands beside a house, so stay on the road side and mind the traffic.",
+  "verified_sources": [
+   "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  ],
+  "official_register": {
+   "name": "ICNF, Arvoredo de Interesse Público",
+   "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+  "verify_notes": "2026-12-29 register run, KNJ1/126. Last measured 2006, 13.75 m, 47 m. Alive: very large crown over the road in the 2021 national orthophoto; no dated photograph found. The ground is probably private, so the access says to look from the road."
+ }
+]
