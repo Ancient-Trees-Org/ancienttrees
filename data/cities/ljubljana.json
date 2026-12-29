@@ -2,10 +2,10 @@
   "city": "Ljubljana",
   "country": "Slovenia",
   "status": "needs_curation",
-  "intro": "Ljubljana's oldest tree turns exactly 400 this year, a linden planted in 1626 for carters travelling between Vienna and Trieste, whose shade later sheltered Slovenia's national poet and, generations on, the architect who redesigned much of the city. Its nearest rival for the title, a linden the same age as the city's own botanical garden, was named for one of Napoleon's marshals. Two plane trees on Streliska ulica are the last living trace of a tree-lined avenue drawn on a map from 1744 and gone everywhere else. None of the four cost anything to visit.",
+  "intro": "Ljubljana's oldest tree turns exactly 400 this year, a linden planted in 1626 for carters travelling between Vienna and Trieste, whose shade later sheltered Slovenia's national poet and, generations on, the architect who redesigned much of the city. Its nearest rival for the title, a linden the same age as the city's own botanical garden, was named for one of Napoleon's marshals. Two plane trees on Streliska ulica are the last living trace of a tree-lined avenue drawn on a map from 1744 and gone everywhere else. None of the city's old trees cost anything to visit.",
   "meta_description": "Ljubljana's oldest tree, a linden planted in 1626, turns exactly 400 in 2026. The city's old trees, their stories and how to reach each one.",
   "question_answer": "Ljubljana's oldest documented tree is the Furmanska lipa (Carter's Linden) on Borstnikov trg, planted in 1626 and turning exactly 400 years old in 2026. It already appears on a city map from 1744 and is closely followed in documented age by the Marmontova lipa in the Botanical Garden, planted in 1810.",
-  "question_meta": "A linden planted in 1626 turns exactly 400 this year, Ljubljana's oldest tree. Where to find it, and the city's other three.",
+  "question_meta": "A linden planted in 1626 turns exactly 400 this year, Ljubljana's oldest tree. Where to find it, and the city's other old trees.",
   "question_context": "The Furmanska lipa, or Carter's Linden, standing on Borstnikov trg in front of the inn Gostilna Pod lipo, carries the strongest documented claim to being Ljubljana's oldest tree: planted in 1626 and named by researchers Miran Satler and France Stele in their study of old Slovenian lindens, it already appears, roughly 118 years old, on Florijancic's 1744 map of the city, and turns exactly 400 in 2026. Its nearest rival by documentation, rather than by age, is the Marmontova lipa in Ljubljana's Botanical Garden, planted in 1810, the same year the garden itself was founded, and named for Auguste de Marmont, the French marshal who governed Ljubljana during Napoleon's brief Illyrian Provinces period; at roughly 216 years old, it is a full 184 years younger than the Carter's Linden. Both trees are individually documented by name and planting year, a level of certainty the city's other two entries, a pair of plane trees on Streliska ulica dated only by their shared appearance on the same 1744 map, do not quite match. The gap between the two lindens is real and not close.",
   "faq": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "q": "Are Ljubljana's ancient trees free to visit?",
-      "a": "Yes, all four stand on public squares or streets, or in a botanical garden with public opening hours, with no charge to see them from outside."
+      "a": "Yes. They stand on public squares and streets, in parks and in a botanical garden with public opening hours. One is in a private garden and is seen from the pavement."
     },
     {
       "q": "Why is the linden in Ljubljana's Botanical Garden called Marmontova lipa?",
@@ -118,8 +118,8 @@
       "age_max": 300,
       "location": {
         "address": "Streliska ulica, Ljubljana",
-        "latitude": 46.0503,
-        "longitude": 14.5147,
+        "latitude": 46.048877,
+        "longitude": 14.512209,
         "neighbourhood": "Center"
       },
       "story": "An avenue of plane trees used to run from the foot of Ljubljana Castle to the start of the road to Dolenjska. It is already on Florjančič's map of 1744. Two trees are left, both in this street and both protected as natural features of national importance.\n\nThis is the thicker one, 5.96 metres round and 33 metres tall. Its age is put at about 280 years, and it is an American sycamore, one of the largest in Slovenia. The old city walls it grew beside were pulled down long ago.",
@@ -136,8 +136,18 @@
         "status": "missing"
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
-      "how_to_recognise": "You can recognise it as the thicker of the two, 5.96 metres round under a crown 33 metres up. Both stand on Streliska ulica and they are all that is left of the avenue."
+      "location_precision": "confirmed",
+      "how_to_recognise": "You can recognise it as the thicker of the two, 5.96 metres round under a crown 33 metres up. Both stand on Streliska ulica and they are all that is left of the avenue.",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 166",
+        "date": "2026-12-29",
+        "note": "Our pin was about 250 m off; OpenStreetMap has the same tree within 3 m of the register."
+      },
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 166: Ljubljana - platana na Streliški ulici 1, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      }
     },
     {
       "id": "lju_004",
@@ -148,8 +158,8 @@
       "age_max": 300,
       "location": {
         "address": "Corner of Streliska ulica and Strossmayerjeva ulica, Ljubljana",
-        "latitude": 46.0509,
-        "longitude": 14.514,
+        "latitude": 46.048618,
+        "longitude": 14.512599,
         "neighbourhood": "Center"
       },
       "story": "Two trees are left of a double row of planes that once ran the length of this street, and this is one of them. The avenue is on the city's map of 1744, and the tree is estimated at about 280 years old. It is an American sycamore, the slimmer of the two, and it is protected as both natural and cultural heritage.",
@@ -166,8 +176,129 @@
         "status": "missing"
       },
       "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "how_to_recognise": "You can recognise it by where it stands, right on the corner where Streliska meets Strossmayerjeva. It is the slimmer of the avenue's last two planes and it carries no plaque.",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 840",
+        "date": "2026-12-29",
+        "note": "Our pin was about 250 m off; OpenStreetMap has the same tree within 3 m of the register."
+      },
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 840: Ljubljana - platana na Streliški ulici 2, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      }
+    },
+    {
+      "id": "lju_005",
+      "name": "The Plane of Fužine Castle",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Park of Fužine Castle, Rusjanov trg 7, Ljubljana",
+        "latitude": 46.050865,
+        "longitude": 14.563546,
+        "neighbourhood": "Fužine"
+      },
+      "story": "A thick plane in the park of Fužine Castle, on the eastern side of Ljubljana. Slovenia's register of natural values lists it by itself, apart from the castle.",
+      "how_to_recognise": "You can recognise it as the thick plane tree in the castle park. It stands beside Fužine Castle, on Rusjanov trg.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 1939)"
+      ],
+      "access": "Free, in the park beside the castle.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 1939: Fužine - platana v graščinskem parku, local importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 1939, coordinates per tree, converted from D48/GK",
+        "date": "2026-12-29",
+        "note": "Checked against 60 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only: 'Debela platana v graščinskem parku Fužine'. No girth or age found. Species given in the register as plane; London Plane assumed as the form planted in castle parks here. No dated proof of life beyond the register's 2023 text."
+    },
+    {
+      "id": "lju_006",
+      "name": "The Weeping Beech of Vodnikova",
+      "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+      "age_estimate": "about 120 years, by the owners",
+      "age_min": 115,
+      "age_max": 125,
+      "age_basis": "source",
+      "location": {
+        "address": "Vodnikova cesta 93, Ljubljana",
+        "latitude": 46.068356,
+        "longitude": 14.484003,
+        "neighbourhood": "Šiška"
+      },
+      "story": "The people of Ljubljana voted this weeping beech their Tree of the Year in 2020, with 41 percent of all votes. It stands in the garden of a house on Vodnikova cesta. The owners think it was planted around 1906, when the house was built.",
+      "how_to_recognise": "You can recognise it by the hanging branches of a weeping beech. It stands in the garden in front of the house at Vodnikova cesta 93.",
+      "verified_sources": [
+        "https://www.rtvslo.si/zabava-in-slog/zanimivosti/ljubljancani-izbrali-drevo-leta-je-mogocna-povesava-bukev/543809",
+        "https://www.24ur.com/trajnostno/drevo-leta.html"
+      ],
+      "access": "In a private garden. See it from the pavement, do not go in.",
       "location_precision": "approximate",
-      "how_to_recognise": "You can recognise it by where it stands, right on the corner where Streliska meets Strossmayerjeva. It is the slimmer of the avenue's last two planes and it carries no plaque."
+      "location_site": {
+        "name": "The front garden of Vodnikova cesta 93",
+        "radius_m": 30
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Two news sources (RTV 2020, 24ur 2021). Pin is the house address, not the trunk. 24ur: 'stoji na vrtu pred hisa', in front of the house, so seen from the street."
+    },
+    {
+      "id": "lju_007",
+      "name": "The Three-stemmed Plane of Ajdovščina",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Ajdovščina park, off Slovenska cesta, Ljubljana",
+        "latitude": 46.05444,
+        "longitude": 14.502157,
+        "neighbourhood": "Center"
+      },
+      "story": "A plane with three trunks, in the small Ajdovščina park in the middle of Ljubljana. It shares one entry in the register of natural values with the old horse chestnut beside it.",
+      "how_to_recognise": "You can recognise it by its three trunks. It stands in the small Ajdovščina park, with an old horse chestnut close by.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 7787)"
+      ],
+      "access": "Free, a public park.",
+      "location_precision": "approximate",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 7787: Ljubljana - divji kostanj in platana v parku Ajdovščina, local importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "location_site": {
+        "name": "Ajdovščina park",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only: 'Divji kostanj in tridebelna platana v parku Ajdovscina'. One coordinate for both trees, so approximate."
     }
   ]
 }

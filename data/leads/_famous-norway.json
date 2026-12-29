@@ -217,6 +217,87 @@
       "place": "Norway",
       "status": "lead",
       "reason": "In the register, NOT researched in the 2026-12-16 run."
+    },
+    {
+      "name": "Hollow oak, Breimvegen 15 B",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 60.330672,
+      "lng": 5.354034,
+      "place": "Bergen, Tveiterås",
+      "status": "lead",
+      "reason": "5.25 m around, the thickest measured in Bergen (BN00097384, 2013), but in a private garden; not shown to be visible from the public road. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Lime avenue and beeches, Rieber-Mohns vei 18",
+      "species": "Lime (Tilia sp.)",
+      "lat": 60.345302,
+      "lng": 5.343542,
+      "place": "Bergen, Fjøsanger",
+      "status": "lead",
+      "reason": "20 clipped limes, 7 beeches and 2 copper beeches, protected 1961 (VV00002125). Private garden; not shown to be visible from the street. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Protected oak, Stamerbakken 7",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 60.344978,
+      "lng": 5.340474,
+      "place": "Bergen, Paradis",
+      "status": "lead",
+      "reason": "Protected 1947, 3.23 m in 2015 (VV00002182). Private plot beside a wall; smaller than the oaks we published. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Pollarded ash, Smøråsvegen 44",
+      "species": "European Ash (Fraxinus excelsior)",
+      "lat": 60.294487,
+      "lng": 5.346522,
+      "place": "Bergen, Smørås",
+      "status": "lead",
+      "reason": "4.35 m measured 0.5 m above the ground (BN00106832, 2015). Good tree; no sign of life since and ash dieback is about. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Japanese cedar of Muséhagen",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "lat": 60.38775,
+      "lng": 5.3208,
+      "place": "Bergen, Muséhagen",
+      "status": "lead",
+      "reason": "20.5 m and 2.26 m in April 2014, a cutting from a tree of about 1870 in Laksevåg. Left out because two older ones of its kind in Bergen are published. The coordinate is a guess inside the old garden. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Oaks of Leangen gård",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 63.438614,
+      "lng": 10.469698,
+      "place": "Trondheim",
+      "status": "lead",
+      "reason": "Four oaks up to 2.75 m (BN00067480 to 83). Smaller than the published ones. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Oak of Paradis",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 58.962592,
+      "lng": 5.741148,
+      "place": "Stavanger",
+      "status": "lead",
+      "reason": "About 2.6 m, on municipal ground by a shelter entrance (BN00105506). Too ordinary beside the others. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Elms of Møllevegen",
+      "species": "Wych Elm (Ulmus glabra)",
+      "lat": 58.951207,
+      "lng": 5.733404,
+      "place": "Stavanger",
+      "status": "lead",
+      "reason": "Row of old elms with rare mosses (BN00061748), last described in 1999; no sign that they survived the hospital works and elm disease. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Old oaks of Hovda, Fogn",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.12265,
+      "lng": 5.89895,
+      "place": "Stavanger municipality, Fogn",
+      "status": "lead",
+      "reason": "Dozens of hollow oaks with an A value in Naturbase, on an island reached by ferry. A run of its own. (Found 2026-12-29.)"
     }
   ]
 }

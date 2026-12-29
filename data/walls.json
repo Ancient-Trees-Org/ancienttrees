@@ -335,6 +335,11 @@
       "slug": "turku",
       "kind": "verify",
       "released_at": "2026-12-29T09:17:44+00:00"
+    },
+    {
+      "slug": "daejeon",
+      "kind": "verify",
+      "released_at": "2026-12-29T11:07:31+00:00"
     }
   ]
 }

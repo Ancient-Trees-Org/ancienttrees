@@ -2,13 +2,13 @@
   "city": "Gwangju",
   "country": "South Korea",
   "status": "needs_curation",
-  "intro": "Gwangju is a large city in the south-west of South Korea. On its edge, in the village of Chunghyo, three great willows stand together on the green, opposite the Gwangju Lake eco park. There were once five of them, with a pine and a plum. They are said to be about 400 years old, and legend ties them to the birth of General Kim Deok-ryeong. The green is free and always open.",
-  "meta_description": "The three great willows of Chunghyo-dong in Gwangju, South Korea, about 400 years old and named after General Kim Deok-ryeong.",
+  "intro": "Gwangju is a large city in south-west South Korea. On its edge, in the village of Chunghyo, three great willows stand together on the green, opposite the Gwangju Lake eco park. There were once five of them, with a pine and a plum. They are said to be about 400 years old, and legend ties them to the birth of General Kim Deok-ryeong. The green is free and always open. In the south of the city stands the ginkgo of Chilseok-dong, about 650 years old, where the village holds its rite at the first full moon of the year.",
+  "meta_description": "Old trees in Gwangju, South Korea: the three great willows of Chunghyo-dong, the 650-year ginkgo of Chilseok-dong and a holly of 400 years.",
   "hero_tree_id": "gwj_001",
-  "oldest_tree_id": "gwj_001",
-  "question_meta": "The remarkable old trees of Gwangju are the three willows of Chunghyo-dong, said to be about 400 years old and up to 8.5 metres round.",
-  "question_answer": "The best-known old trees we have mapped in Gwangju are the three willows of Chunghyo-dong in Buk-gu, said to be about 400 years old. They stand together on a village green that is free and always open.",
-  "question_context": "The village planted them as a grove to protect itself, and it remembers what was in it, one pine, one plum and five willows. That was in the late 1500s, according to the village's own history. The pine, the plum and two of the willows are gone. The three that are left are Natural Monument No. 539, and the heritage register says that they compare well in age and size with the other protected willows of their kind. They are between 10 and 17 metres tall and 7.7 to 8.5 metres round, and the one furthest in is the biggest. They are also called the Kim Deok-ryeong trees. According to legend they were planted when the general was born. The register gives no age, and the figure of 400 years comes from other sources. The species is a willow with broad leaves, and the young ones are red when they open, with shoots like pink candles. The trees still have a place in village life. In November 2026 a ceremony was held under them. There is parking beside the green.",
+  "oldest_tree_id": "gwj_002",
+  "question_meta": "The oldest tree we have mapped in Gwangju is the Chilseok-dong ginkgo, about 650 years old, where the village holds a rite every year.",
+  "question_answer": "The oldest tree we have mapped in Gwangju is the ginkgo of Chilseok-dong in Nam-gu, thought to be about 650 years old. The best-known are the three willows of Chunghyo-dong in Buk-gu, said to be about 400. All are free and always open.",
+  "question_context": "The village of Chunghyo planted its willows as a grove to protect itself, and it remembers what was in it, one pine, one plum and five willows. That was in the late 1500s, according to the village's own history. The pine, the plum and two of the willows are gone. The three that are left are Natural Monument No. 539, and the heritage register says that they compare well in age and size with the other protected willows of their kind. They are between 10 and 17 metres tall and 7.7 to 8.5 metres round, and the one furthest in is the biggest. They are also called the Kim Deok-ryeong trees. According to legend they were planted when the general was born. The register gives no age, and the figure of 400 years comes from other sources. The species is a willow with broad leaves, and the young ones are red when they open, with shoots like pink candles. The trees still have a place in village life. In November 2026 a ceremony was held under them. There is parking beside the green.",
   "faq": [
     {
       "q": "How old are the Chunghyo-dong willows?",
@@ -65,6 +65,139 @@
         "width": 799,
         "height": 606,
         "season_seen": "green"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gwj_002",
+      "name": "The Chilseok-dong Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 650 years",
+      "age_min": 600,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 1300,
+      "height_m": 25,
+      "location": {
+        "address": "120 Chilseok-dong, Nam-gu, Gwangju",
+        "latitude": 35.068869,
+        "longitude": 126.837345,
+        "neighbourhood": "Chilseok-dong, Otdol village"
+      },
+      "story": "The village of Chilseok-dong lies in the shape of a resting ox, they say here, and this ginkgo was planted to tie the ox to.\n\nIt is the Grandmother of the village. The Grandfather is a pine on the hill behind. On the eve of the first full moon of the year the village holds a rite for both, and then its two halves fight Gossaum, a battle with giant loops of straw rope. The ginkgo is about 650 years old, 25 metres tall and 13 metres round in all.",
+      "how_to_recognise": "You can recognise it by its girth, 13 metres round in all, and the low stone wall around it at the edge of the rice fields. It stands in front of Otdol village in Chilseok-dong.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400100000"
+      ],
+      "access": "Free, always open, at the edge of the village.",
+      "location_precision": "confirmed",
+      "verify_notes": "Heritage register point falls on the crown on the aerial. 13 m is the whole circumference of the tree's base as the register words it. One source; no dated visit checked.",
+      "official_register": {
+        "name": "Gwangju Metropolitan City monument (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400100000"
+      },
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, when the leaves turn yellow"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gwj_003",
+      "name": "The Yangnim Holly",
+      "species": "Horned Holly (Ilex cornuta)",
+      "age_estimate": "about 400 years",
+      "age_min": 350,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 120,
+      "height_m": 6,
+      "location": {
+        "address": "20 Jejung-ro 47beon-gil, Nam-gu, Gwangju",
+        "latitude": 35.138236,
+        "longitude": 126.91157,
+        "neighbourhood": "Yangnim-dong"
+      },
+      "story": "Hollies of this kind are usually bushes. This one is a tree, 6 metres tall and about 400 years old, and very large for its species.\n\nThe leaves are thick and shiny with a spine on every corner. In autumn the berries turn red, and they are still bright in the middle of winter. In Korea the species grows only in the warm south.",
+      "how_to_recognise": "You can recognise it by its stiff, shiny leaves, almost square, with a spine on each corner, on a tree 6 metres tall. It stands on Jejung-ro 47beon-gil in Yangnim-dong.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400170000",
+        "https://encykorea.aks.ac.kr/Article/E0035503"
+      ],
+      "access": "Free, from the street in Yangnim-dong.",
+      "location_precision": "approximate",
+      "verify_notes": "OpenStreetMap and the heritage register are 48 m apart; the pin is OpenStreetMap's. 1.2 m is the girth at the base. The Encyclopedia of Korean Culture lists it as a current city natural heritage.",
+      "official_register": {
+        "name": "Gwangju Metropolitan City monument (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400170000"
+      },
+      "location_site": {
+        "name": "Jejung-ro 47beon-gil, Yangnim-dong",
+        "radius_m": 50
+      },
+      "best_time": {
+        "months": [
+          11,
+          12,
+          1
+        ],
+        "kind": "fruit",
+        "label": "from late autumn into winter, when the berries are red"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gwj_004",
+      "name": "The Drum Willow of Wonsan-dong",
+      "species": "Giant Pussy Willow (Salix chaenomeloides)",
+      "age_estimate": "about 600 years",
+      "age_min": 570,
+      "age_max": 630,
+      "age_basis": "source",
+      "height_m": 15,
+      "location": {
+        "address": "579-1 Wonsan-dong, Nam-gu, Gwangju",
+        "latitude": 35.092243,
+        "longitude": 126.848226,
+        "neighbourhood": "Wonsan-dong"
+      },
+      "story": "Whenever a son of the Yi family passed the state exam, a drum was hung in this willow and there was a feast. The scholar Yi Seon-je planted it about 600 years ago, and he said that if the tree died, the family would fall.\n\nIn 1589 his descendant Yi Bal was killed in a purge, together with many of his relatives. The legend says that the willow withered too. When Yi Bal's name was cleared, it put out new leaves. There is a festival at the tree every year since 2019.",
+      "how_to_recognise": "You can recognise it by the round fenced bed it stands in, a single old willow about 15 metres tall. It stands by the village of Wonsan-dong, in the south of Gwangju.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400240000",
+        "https://dh.aks.ac.kr/~heritage/wiki/index.php/괘고정수"
+      ],
+      "access": "Free, always open.",
+      "location_precision": "approximate",
+      "verify_notes": "Register: 15 m, planted by Yi Seon-je (1389 to 1454). On the aerial the tree in the round bed looks hard pruned or bare, so its condition needs a visitor's eye. Pin is the register's.",
+      "official_register": {
+        "name": "Gwangju Metropolitan City monument (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400240000"
+      },
+      "location_site": {
+        "name": "The round bed at Wonsan-dong",
+        "radius_m": 25
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged"
     }

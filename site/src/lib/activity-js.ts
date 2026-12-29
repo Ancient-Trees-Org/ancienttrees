@@ -9,11 +9,12 @@
 //   Earlier headings; W is { one, two, more, fresh, earlier, empty, anon }.
 // It needs AGO_FN (lib/time-ago-js.ts) in the same script for atAgo().
 import { ui } from "./i18n";
+import { icon } from "./icons";
 
 export function activityWords(lang: string) {
   const u = ui(lang);
   return {
-    one: u.activityOne, two: u.activityTwo, more: u.activityMore,
+    tree: u.activityTree, one: u.activityOne, two: u.activityTwo, more: u.activityMore,
     fresh: u.activityNew, earlier: u.activityEarlier, empty: u.activityEmpty, anon: u.noteVisitor,
     follow: u.activityFollow, back: u.activityFollowBack, following: u.activityFollowing,
   };
@@ -41,8 +42,7 @@ export function bellDropJs(lang: string, sb: string, key: string, agoFn: string)
     drop.hidden = false; bell.setAttribute('aria-expanded', 'true');
     list.innerHTML = '<li class="act-wait"><span class="vp-spin" role="status"></span></li>';
     var h = { 'apikey': KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' };
-    var rows = fetch(SB + '/rest/v1/rpc/my_activity', { method: 'POST', headers: h, body: '{"n":6}' })
-      .then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
+    var rows = atActGet(SB, h, 6).catch(function () { return []; });
     var cs = cards ? Promise.resolve(cards) : fetch('/api/visitor-cards.json')
       .then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
     Promise.all([rows, cs]).then(function (v) {
@@ -69,6 +69,12 @@ export function bellDropJs(lang: string, sb: string, key: string, agoFn: string)
 }
 
 export const ACTIVITY_ROWS_FN = `
+  // my_activity until the server has the one with your own trees (supabase/activity-trees.sql).
+  function atActGet(SB, h, n) {
+    function ask(name) { return fetch(SB + '/rest/v1/rpc/' + name, { method: 'POST', headers: h, body: JSON.stringify({ n: n }) }); }
+    return ask('my_activity_all').then(function (r) { return r.ok ? r : ask('my_activity'); })
+      .then(function (r) { return r.ok ? r.json() : []; });
+  }
   function atActRows(rows, cards, W) {
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
     function line(r, tree) {
@@ -102,8 +108,18 @@ export const ACTIVITY_ROWS_FN = `
         + '</a><button type="button" class="act-pill' + (on ? ' on' : '') + '" data-id="' + esc(id) + '" data-back="' + esc(W.back) + '" data-following="' + esc(W.following) + '" aria-pressed="' + (on ? 'true' : 'false') + '">'
         + esc(on ? W.following : W.back) + '</button></li>';
     }
+    // A TREE YOU ADDED IS ON THE MAP, a row per tree (Activity.swift treeRow, 2026-12-29).
+    function treeRow(r) {
+      var c = cards[r.tree_id] || null, img = c ? c.p : (/^https:/.test(r.tree_photo || '') ? r.tree_photo : '');
+      return '<li><a class="act-row' + (r.is_new ? ' is-new' : '') + '" href="' + esc(c ? c.u : /^[/][^/]/.test(r.tree_url || '') ? r.tree_url : '#') + '">'
+        + '<span class="act-faces"><span class="act-face act-pin">${icon("map-pin", "regular")}</span></span>'
+        + '<span class="act-text">' + W.tree.replace('{t}', function () { return '<b>' + esc(c ? c.n : r.tree_name) + '</b>'; }) + ' <span class="act-when">' + esc(atAgo(r.latest_at, false)) + '</span></span>'
+        + (img ? '<img class="act-ph" src="' + esc(img) + '" alt="" loading="lazy">' : '')
+        + '</a></li>';
+    }
     function row(r) {
       if (r.kind === 'follow') return followRow(r);
+      if (r.kind === 'tree') return treeRow(r);
       var c = cards[r.tree_id] || null;
       var img = c ? (c.s[String(r.photo_id).toLowerCase()] || c.p) : '';
       return '<li><a class="act-row' + (r.is_new ? ' is-new' : '') + '" href="' + esc(c ? c.u : '#') + '">'

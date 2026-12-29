@@ -116,29 +116,45 @@
       "age_basis": "source",
       "location": {
         "address": "Canterbury Cathedral precincts, near the Memorial Garden and Son of Man statue, Canterbury CT1 2EH",
-        "latitude": 51.2791,
-        "longitude": 1.0836,
+        "latitude": 51.279471,
+        "longitude": 1.084417,
         "neighbourhood": "Cathedral Quarter"
       },
       "story": "The plaque on this tree says that William Masters, a Canterbury nurseryman, supplied it in the 1820s. According to KentOnline the cathedral's archive also says he planted it. But a member of the city's archaeological society says the wording of the plaque was taken from the society's own website, and has no record behind it. A tree blog says the middle of the 19th century.\n\nThe plaque also calls it an Oriental plane. The Natural History Museum's identification service concluded in 2014 that it is a London plane, swollen by a virus. There are seven of them in Canterbury, named after the swollen trunk of the African baobab.",
       "verified_sources": [
         "https://www.canterbury-archaeology.org.uk/trees-via-street-scenes",
         "https://www.kentonline.co.uk/canterbury/news/secrets-behind-ancient-baobabs-210788/",
-        "http://elmparadise.blogspot.com/2017/05/the-baobab-planes-of-canterbury.html"
+        "http://elmparadise.blogspot.com/2017/05/the-baobab-planes-of-canterbury.html",
+        "Board at the tree by Canterbury Cathedral, photographed by a reader 2026-12-29"
       ],
       "access": "Paid entry: the precincts and cathedral are ticketed (canterbury-cathedral.org); the cathedral's grounds page places the plane just outside the Memorial Garden. Check current ticket terms.",
       "transport": "About 12 minutes' walk from Canterbury East or West station.",
       "how_to_recognise": "You can recognise it by the plaque naming it an Oriental plane and by the swollen, bulging trunk. It stands just outside the Memorial Garden in the cathedral precincts, near the Son of Man statue.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/cbt_003-cathedral-precincts-baobab-plane.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_6da244712fa5d084370b3b7e",
+        "sighting_id": "210c45ce-d472-4857-8efa-2fcee47f7f02",
+        "note": "Photographed by a reader and sent through the app (2026-12-29); a viewing pass approved it on 2026-12-29: The whole tree from close by in winter daylight: the hugely swollen, knobbly trunk under a bare crown, with Canterbury Cathedral's 'The Plane Tree' board standing at its foot, on the lawn of the precincts. The tree has no photograph yet, so this leads. Species seen: plane: mottled flaking bark, hanging seed balls in the bare crown, broad spreading limbs. Fits the description: the swollen, bulging baobab-like trunk the recognition line names, and the Cathedral's sign naming it the Plane Tree, in the cathedral grounds.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
-      "verify_notes": "Position is approximate, from the Baobab Planes blog (south-east of the cathedral) and the cathedral grounds page; precincts are large, so no small-site claim. Cathedral Archive recognises Masters for planting it (KentOnline). Species: CHAS first called these Oriental Planes (the Cathedral plaque says 'Oriental plane'); the Natural History Museum identification service (Feb 2014, quoted by CHAS) concluded they are a clone of the London Plane (Platanus x hispanica) with a viral infection, common name Baobab Plane. Recorded under the repo's London Plane name; species disputed. Age: no archive record; plaque at the Cathedral tree says supplied in the 1820s by nurseryman William Masters, but a CHAS member says the plaque rests on the CHAS website text, not archives; KentOnline: planted more than 150 years ago; blog estimate mid-19th century. Broad range kept. Alive: CHAS pages (live 2026) and KentOnline Aug 2019 list it as standing; no dated 2024+ photo seen, so flagged. Part of a set of seven baobab planes across Canterbury (CHAS) that forms a cross on the map (a theory by Sadie Palmer; unproven).",
-      "paid_entry": true
+      "verify_notes": "Position is approximate, from the Baobab Planes blog (south-east of the cathedral) and the cathedral grounds page; precincts are large, so no small-site claim. Cathedral Archive recognises Masters for planting it (KentOnline). Species: CHAS first called these Oriental Planes (the Cathedral plaque says 'Oriental plane'); the Natural History Museum identification service (Feb 2014, quoted by CHAS) concluded they are a clone of the London Plane (Platanus x hispanica) with a viral infection, common name Baobab Plane. Recorded under the repo's London Plane name; species disputed. Age: no archive record; plaque at the Cathedral tree says supplied in the 1820s by nurseryman William Masters, but a CHAS member says the plaque rests on the CHAS website text, not archives; KentOnline: planted more than 150 years ago; blog estimate mid-19th century. Broad range kept. Alive: CHAS pages (live 2026) and KentOnline Aug 2019 list it as standing; no dated 2024+ photo seen, so flagged. Part of a set of seven baobab planes across Canterbury (CHAS) that forms a cross on the map (a theory by Sadie Palmer; unproven). 2026-12-29: a reader's photograph shows it standing, in winter, with a Canterbury Cathedral board at its foot. Board 'The Plane Tree' (Canterbury Cathedral, UNESCO logo), legible lines: 'Jesus said I am the vine, you are the branches'; 'Canterbury is home to a striking variety of plane tree, which is easy to spot due to its impressively wide trunk. It is commonly known by the nickname of the baobab plane, after its resemblance to the African trees of that name'; 'Seven of these unusual trees are known in the city, with at least three of them being planted in the early 1800s by local botanist and landscape designer William Masters. Interestingly, when marked on a map, the locations of the three form the shape of a cross'; 'This area of the Cathedral grounds is known as The Oaks'; a bill for planting the oaks is held in the Cathedral Archives. Smaller lines too blurred to read. The board does not say which three trees Masters planted, so the story keeps its own wording.",
+      "paid_entry": true,
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "210c45ce-d472-4857-8efa-2fcee47f7f02",
+        "moved_m": 70,
+        "date": "2026-12-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "cbt_004",

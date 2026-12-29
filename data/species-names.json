@@ -802,6 +802,20 @@
    }
   },
   {
+   "common": "Athel Tamarisk",
+   "latin": "Tamarix aphylla",
+   "names": {
+    "en": [
+     "Athel pine",
+     "Athel tree",
+     "tamarisk"
+    ],
+    "pt": [
+     "Tamarisco"
+    ]
+   }
+  },
+  {
    "common": "Atlantic White Cedar",
    "latin": "Chamaecyparis thyoides",
    "names": {
@@ -21113,6 +21127,39 @@
    }
   },
   {
+   "common": "White Acacia",
+   "latin": "Faidherbia albida",
+   "names": {
+    "en": [
+     "Ana tree",
+     "applering acacia"
+    ],
+    "nl": [
+     "Faidherbia"
+    ],
+    "de": [
+     "Anabaum",
+     "Weiße Akazie"
+    ],
+    "es": [
+     "Espina de invierno"
+    ],
+    "fr": [
+     "Balanzan"
+    ],
+    "pt": [
+     "Faidherbia"
+    ],
+    "ja": [
+     "シロアカシア"
+    ]
+   },
+   "shown": {
+    "nl": "Faidherbia",
+    "pt": "Faidherbia"
+   }
+  },
+  {
    "common": "White Ash",
    "latin": "Fraxinus americana",
    "names": {
@@ -24447,6 +24494,16 @@
    "common": "Pumpkin Ash",
    "latin": "Fraxinus profunda",
    "mapped": false
+  },
+  {
+   "common": "Syrian Ash",
+   "latin": "Fraxinus syriaca",
+   "mapped": false,
+   "names": {
+    "fr": [
+     "Frêne de Syrie"
+    ]
+   }
   },
   {
    "common": "Common Garcinia",
@@ -30143,6 +30200,11 @@
     "ja": "ブナ属",
     "ko": "너도밤나무"
    }
+  },
+  {
+   "common": "Acacia",
+   "latin": "Faidherbia",
+   "genus": true
   },
   {
    "common": "Fig",

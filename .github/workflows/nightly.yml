@@ -10,6 +10,8 @@ name: City research
 # A list copied into two places is a list that will differ. One name, both
 # steps.
 env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
   CLAUDE_ALLOWED: "Bash(git:*),Bash(python3:*),Bash(npm:*),Bash(npx:*),Bash(cd:*),Bash(curl:*),Bash(gh run:*),Bash(gh workflow:*),Bash(ls:*),Bash(cat:*),Bash(head:*),Bash(tail:*),Bash(wc:*),Bash(grep:*),Bash(find:*),Bash(mkdir:*),Bash(sort:*),Bash(uniq:*),Bash(diff:*),Bash(sed:*),Bash(awk:*),Bash(echo:*),Bash(jq:*),Bash(cut:*),Bash(tr:*),Bash(date:*),Bash(basename:*),Bash(dirname:*),Bash(cp:*),Bash(mv:*),Bash(test:*),Bash(touch:*),Bash(printf:*),Bash(pdftotext:*),Task,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
   # The coordinator runs on Sonnet (Hidde, 2026-10-12, on tokens): it mostly runs
   # scripts, merges and logs. Judgement stays on Opus inside the agents that

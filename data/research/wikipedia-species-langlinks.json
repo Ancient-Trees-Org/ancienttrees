@@ -3216,6 +3216,11 @@
   "ko": "유럽너도밤나무"
  },
  "Fagus sylvatica,": {},
+ "Faidherbia": {},
+ "Faidherbia albida": {
+  "nl": "Faidherbia",
+  "pt": "Faidherbia"
+ },
  "Ficus": {
   "nl": "Ficus",
   "de": "Feigen",
@@ -3465,6 +3470,7 @@
   "de": "Blau-Esche",
   "es": "Fraxinus quadrangulata"
  },
+ "Fraxinus syriaca": {},
  "Fraxinus texensis": {},
  "Fraxinus uhdei": {
   "es": "Fraxinus uhdei"
@@ -7393,6 +7399,12 @@
   "fr": "Tamarix",
   "pt": "Tamarix",
   "ko": "위성류속"
+ },
+ "Tamarix aphylla": {
+  "nl": "Tamarix aphylla",
+  "es": "Tamarix aphylla",
+  "it": "Tamarix aphylla",
+  "fr": "Tamarix aphylla"
  },
  "Tamarix canariensis": {
   "es": "Tamarix canariensis",

@@ -1,0 +1,65 @@
+{
+  "city": "Petaluma",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Petaluma is a river town in Sonoma County, north of San Francisco, with about 60,000 people. The 1906 earthquake did little damage here, and Victorian houses from before it still stand on the western side of the river. On that side, in a private garden on Eighth Street, grows a pepper tree with a massive trunk swollen into knots and burls. The species comes from the Andes of Peru, though people here call it a California pepper.",
+  "meta_description": "The Pepper Tree of Eighth Street in Petaluma, California: a massive trunk swollen into knots and burls, where it stands and how to see it.",
+  "hero_tree_id": "pmc_001",
+  "oldest_tree_id": "pmc_001",
+  "trees": [
+    {
+      "id": "pmc_001",
+      "name": "The Pepper Tree of Eighth Street",
+      "species": "Peruvian Pepper (Schinus molle)",
+      "location": {
+        "address": "Eighth Street, Petaluma, California",
+        "latitude": 38.22675,
+        "longitude": -122.63802,
+        "neighbourhood": "West Side"
+      },
+      "story": "The foot of this pepper tree has swollen into huge knots and burls, far wider than the trunk above them. People call it a California pepper, but the species comes from South America, from the Andes of Peru.",
+      "how_to_recognise": "A short, massive trunk covered in rounded burls, under long hanging branches with narrow, feathery leaves and small pink berries.",
+      "verified_sources": [
+        "A reader's photograph through the website, 2026-12-28, and their mail the same day: Eighth Street, private property",
+        "https://en.wikipedia.org/wiki/Schinus_molle (the species: native range, size, names and uses)",
+        "https://en.wikipedia.org/wiki/Petaluma,_California (the town)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-3238",
+        "account_row": "f0f0f0f0-0000-4000-8000-000000003238",
+        "date": "2026-12-28"
+      },
+      "verify_notes": "2026-12-29: sent through the website without a coordinate; the reader's mail names the street and says private property. Hidde, 2026-12-29: do not ask the reader again, estimate the place. Street View and aerial images of the whole street looked at: the tree was not found, so the pin is the midpoint of Eighth Street (about 820 m long), up to about 400 m off. Whether the trunk shows from the sidewalk is assumed, not seen. The reader calls it one of the town's Heritage Trees; the city's register (updated April 2006) lists no pepper tree and nothing on Eighth Street, so the page does not say it.",
+      "access": "In a private garden on Eighth Street, so look from the sidewalk only. The pin marks the middle of the street, not the exact spot.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "street named by the reader",
+        "sighting_id": "tip-3238",
+        "date": "2026-12-29",
+        "note": "Midpoint of Eighth Street, an estimate; not a fix."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/pmc_001-pepper-tree-of-eighth-street.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1050,
+        "height": 1400,
+        "source": "contributor",
+        "contributor_user_id": "p_582b5f9fd57bec439d07e6e1",
+        "sighting_id": "tip-3238",
+        "note": "Photographed by a reader and sent through the website (2026-12-28); viewed and approved on 2026-12-29: the whole burled trunk under hanging foliage, a garden bench in front, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The Pepper Tree of Eighth Street in Petaluma, California: a massive trunk swollen into knots and burls, where it stands and how to see it.",
+  "question_answer": "The Pepper Tree of Eighth Street stands in a private garden on Eighth Street, on the West Side of Petaluma, California.",
+  "question_context": "The tree is a Peruvian pepper, Schinus molle, better known here as a California pepper. The species is native to an area from the Peruvian Andes to southern Brazil and is planted around the world as an ornamental tree. It is evergreen, grows up to about 15 metres tall and just as wide, and its upper branches droop, so the leaves hang down like a curtain. It is the largest tree of its genus and possibly the longest lived. The word molle comes from mulli, the name for the tree in Quechua. The small pink berries are often sold as pink peppercorns, although the tree is no relation of black pepper. Around a thousand years ago the Wari of Peru brewed a drink called chicha from them.\n\nThis one is known for its trunk, short and massive, with rounded burls down to the grass. Its age is not known. It stands in a private garden, so look from the sidewalk only. The pin marks the middle of Eighth Street, which is about 800 metres long, and the tree can stand anywhere along it.",
+  "faq": [
+    {
+      "q": "Can I visit The Pepper Tree of Eighth Street?",
+      "a": "In a private garden on Eighth Street, so look from the sidewalk only. The pin marks the middle of the street, not the exact spot."
+    }
+  ]
+}

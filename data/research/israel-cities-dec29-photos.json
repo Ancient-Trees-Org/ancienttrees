@@ -1,0 +1,62 @@
+{
+ "beit": {
+  "t": "File:AmericanGermanTree1.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/AmericanGermanTree1.jpg",
+  "w": 4320,
+  "h": 2880,
+  "lic": "CC BY-SA 4.0",
+  "art": "כובש המלפפונים",
+  "date": "2023-09-08 11:14:48",
+  "desc": "עץ במושבה הגרמנית אמריקאית",
+  "lat": "32.056797",
+  "lon": "34.762563"
+ },
+ "carob": {
+  "t": "File:IHM חרוב ענק.jpeg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/IHM_%D7%97%D7%A8%D7%95%D7%91_%D7%A2%D7%A0%D7%A7.jpeg",
+  "w": 1600,
+  "h": 1200,
+  "lic": "CC BY-SA 4.0",
+  "art": "Yoram Yekutieli",
+  "date": "2021-05-08",
+  "desc": "עץ חרוב אדיר על שביל החרוב",
+  "lat": "31.770992",
+  "lon": "35.165287"
+ },
+ "habima": {
+  "t": "File:Old Shikma tree, Habima square.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Old_Shikma_tree%2C_Habima_square.jpg",
+  "w": 4032,
+  "h": 3024,
+  "lic": "CC BY-SA 4.0",
+  "art": "Yossipik",
+  "date": "2023-07-28",
+  "desc": "עץ השקמה העתיק בקצה הדרום-מזרחי של כיכר הבימה",
+  "lat": "32.072147",
+  "lon": "34.779653"
+ },
+ "cedars": {
+  "t": "File:TheJewishNationalInstitutionsHouseJerusalemMay062023 03.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg",
+  "w": 3490,
+  "h": 2326,
+  "lic": "CC BY-SA 4.0",
+  "art": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+  "date": "2023-05-06 13:28:45",
+  "desc": "The Jewish National Institutions House (Jerusalem)",
+  "lat": "31.777198",
+  "lon": "35.215999"
+ },
+ "mikveh": {
+  "t": "File:יער הפיקוס.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D7%99%D7%A2%D7%A8_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%A1.jpg",
+  "w": 3872,
+  "h": 2592,
+  "lic": "CC BY-SA 4.0",
+  "art": "Limor Noah",
+  "date": "2016-05-26 13:24:38",
+  "desc": "This is a photo of a place that is recognized as a heritage site by the Council for Conservation of Heritage Sites in Israel.The site's ID in Wiki Loves Monuments photographic competition is",
+  "lat": "32.029861",
+  "lon": "34.782589"
+ }
+}

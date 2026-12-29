@@ -1,0 +1,61 @@
+{
+  "city": "Orlek",
+  "country": "Slovenia",
+  "status": "needs_curation",
+  "intro": "Orlek is a village on the Karst plateau, close to the Italian border. An old oak on the path nearby carries Napoleon's name. French soldiers are said to have tied their horses to it. It stands beside a walking path with dry-stone walls, and its thick trunk carries a wide crown of twisting limbs. It was coming into leaf when it was photographed in April 2025.",
+  "meta_description": "Napoleon's Oak near Orlek, Slovenia, an old oak on a Karst path by the Italian border.",
+  "question_meta": "Napoleon's Oak near Orlek, Slovenia, an old oak on a Karst path by the Italian border.",
+  "question_answer": "The tree to see near Orlek is Napoleon's Oak, on a walking path close to the Italian border.",
+  "question_context": "Napoleon's army held this region between 1809 and 1813, as part of the Illyrian Provinces. The name of the oak seems to go back to that time. Two stories go round about the oak. The first is that French soldiers tied their horses to it. The second, which even the people who tell it think less likely, is that Napoleon himself rested in its shade. We found no document for either. The path is popular with walkers and cyclists from Trieste, because the border is so near. The photograph on our map was taken in April 2025 and carries the camera's own position. It shows a short, thick trunk with a swollen middle. The oak is not on Slovenia's national register of natural values, and we know no measurement of it. If you have a tape with you, the girth at chest height is the most useful thing you could send us.",
+  "faq": [
+    {
+      "q": "Why is it called Napoleon's Oak?",
+      "a": "French soldiers are said to have tied their horses to it."
+    }
+  ],
+  "hero_tree_id": "olk_001",
+  "trees": [
+    {
+      "id": "olk_001",
+      "name": "Napoleon's Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "On the Trail del Spago, near Orlek, Sežana",
+        "latitude": 45.671473,
+        "longitude": 13.855488,
+        "neighbourhood": "Karst"
+      },
+      "story": "French soldiers are said to have tied their horses to this oak when Napoleon's army held the Karst, and that is where the name seems to come from. It stands beside a walking path near the Italian border.",
+      "how_to_recognise": "You can recognise it by the thick, short trunk and the wide crown of twisting limbs. It stands by a dry-stone wall beside the path.",
+      "verified_sources": [
+        "https://www.komoot.com/highlight/2673867",
+        "https://commons.wikimedia.org/wiki/File:Napoleonov_hrast_1.jpg"
+      ],
+      "access": "Free, on a walking path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "geotag of a photograph of the tree",
+        "source": "https://commons.wikimedia.org/wiki/File:Napoleonov_hrast_1.jpg",
+        "date": "2025-04-20",
+        "note": "GPS position of the camera at the tree; reverse lookup says Orlek, on the Slovenian side."
+      },
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Napoleonov_hrast_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Bojan Marušič",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Napoleonov_hrast_1.jpg",
+        "status": "approved",
+        "width": 6048,
+        "height": 4024,
+        "taken_month": 4,
+        "season_seen": "fresh_leaf",
+        "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Photographed alive in April 2025. Not in the register. The legend rests on a hikers' page alone. No girth, age or exact species found."
+    }
+  ]
+}

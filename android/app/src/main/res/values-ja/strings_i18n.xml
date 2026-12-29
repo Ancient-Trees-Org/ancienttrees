@@ -5,24 +5,25 @@
     <string name="activity_new_label">アクティビティ、新着</string>
     <string name="activity_day_new">新着</string>
     <string name="activity_day_earlier">以前</string>
-    <string name="activity_empty">まだありません。誰かがあなたの写真にハートを贈ったりフォローしたりすると、ここに表示されます。</string>
+    <string name="activity_empty">まだありません。いいね、新しいフォロワー、追加した木がここに表示されます。</string>
     <string name="activity_followed">**%1$s**さんがあなたをフォローしました。</string>
+    <string name="activity_tree_live">あなたの木、**%1$s**が地図に載りました。</string>
     <string name="activity_a_tree">木</string>
-    <string name="activity_heart_one">**%1$s**さんが、あなたの**%2$s**の写真にハートを贈りました。</string>
-    <string name="activity_heart_two">**%1$s**さんと**%2$s**さんが、あなたの**%3$s**の写真にハートを贈りました。</string>
+    <string name="activity_heart_one">**%1$s**さんがあなたの**%2$s**の写真にいいねしました。</string>
+    <string name="activity_heart_two">**%1$s**さんと**%2$s**さんがあなたの**%3$s**の写真にいいねしました。</string>
     <plurals name="activity_heart_many">
-        <item quantity="other">**%1$s**さんほか**%2$d人**が、あなたの**%3$s**の写真にハートを贈りました。</item>
+        <item quantity="other">**%1$s**さんほか**%2$d人**があなたの**%3$s**の写真にいいねしました。</item>
     </plurals>
-    <string name="likes_you_liked">この写真にハートを贈りました</string>
-    <string name="likes_note_like">このメモにハートを贈る</string>
-    <string name="likes_note_you_liked">このメモにハートを贈りました</string>
-    <string name="likes_like">この写真にハートを贈る</string>
+    <string name="likes_you_liked">この写真にいいねしました</string>
+    <string name="likes_note_like">このメモにいいねする</string>
+    <string name="likes_note_you_liked">このメモにいいねしました</string>
+    <string name="likes_like">この写真にいいねする</string>
     <string name="likes_you">あなた</string>
     <plurals name="likes_hearts">
-        <item quantity="other">ハート%1$d件</item>
+        <item quantity="other">いいね%1$d件</item>
     </plurals>
     <plurals name="likes_see_who">
-        <item quantity="other">ハート%1$d件。ハートを贈った人を見る</item>
+        <item quantity="other">いいね%1$d件。いいねした人を見る</item>
     </plurals>
     <string name="search_lane_top">上位の結果</string>
     <string name="search_lane_places">場所</string>

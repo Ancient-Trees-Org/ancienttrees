@@ -2,16 +2,20 @@
   "city": "Tainan",
   "country": "Taiwan",
   "status": "needs_curation",
-  "intro": "Tainan has two banyans that could hardly be less alike. One is a neat dome on a university lawn, planted by Crown Prince Hirohito of Japan in 1923. The other, in Annan, has spread from a single sapling into something close to a hectare of forest. Between them they show the two ways a banyan can grow, upwards from one trunk or outwards on hundreds. Both are free to visit.",
-  "meta_description": "Tainan's great banyans: a dome planted in 1923 on the university campus, and one tree in Annan that has become a whole forest.",
-  "question_meta": "Tainan's great trees are two banyans, one on the National Cheng Kung University campus and one in Annan that has grown into a forest.",
-  "question_answer": "Tainan's two great trees are banyans. The one at National Cheng Kung University was planted in 1923 and is 7.19 metres round. The one at Shierdian, in Annan District, was planted between 1821 and 1850 and now covers close to a hectare. Both are free.",
+  "intro": "In Tainan the trees took over. In Anping, banyans moved into an abandoned warehouse and became its roof. In Annan one sapling has spread into something close to a hectare of forest. Closer to the station, Tainan Park keeps a bodhi planted in 1901, held to be the oldest in Taiwan, and a Madras thorn covered in knots. On the university lawn stands a neat banyan dome planted by Crown Prince Hirohito of Japan in 1923.",
+  "meta_description": "Tainan's remarkable trees: the warehouse in Anping that banyans took over, one tree that became a forest, and the bodhi of 1901 in Tainan Park.",
+  "question_meta": "Tainan's great trees are the banyans of Anping Tree House, the one-tree forest of Shierdian and the bodhi of 1901 in Tainan Park.",
+  "question_answer": "Tainan's best known trees are the banyans of Anping Tree House, which grew through an abandoned warehouse. The banyan of Shierdian, in Annan District, was planted between 1821 and 1850 and now covers close to a hectare. In Tainan Park stands a bodhi planted in 1901. Only the tree house charges entry.",
   "question_context": "A banyan drops roots from its branches, and where they reach the ground they thicken into trunks. At Shierdian that has gone on for nearly two centuries. On the campus it has hardly happened at all, and one trunk carries the whole crown.\n\nWhat looks like a small wood is one banyan. Villagers planted a single sapling here between 1821 and 1850, hoping it would hold back the floods of the Zengwen River. Its aerial roots reached the sand, thickened into trunks and kept walking outwards, and by one count the tree now covers about 3,000 ping, close to a hectare. When the roots reached a neighbour's field, he burned incense and gave up the ground. One night somebody hacked at it with a blade 236 times. The temple asked its god what to do, and the answer was that the culprit should come and apologise.\n\nYou may have seen this tree before, as a logo.",
   "oldest_tree_id": "tnn_001",
   "faq": [
     {
       "q": "Is the banyan forest really one tree?",
       "a": "Yes. Villagers planted a single sapling between 1821 and 1850, and the trunks around it grew from its aerial roots."
+    },
+    {
+      "q": "Which trees can I walk to from Tainan station?",
+      "a": "The bodhi and the Madras thorn in Tainan Park, about ten minutes on foot, and the banyan on the lawn of National Cheng Kung University, on the other side of the railway."
     },
     {
       "q": "Can visitors walk onto the campus?",
@@ -92,6 +96,110 @@
       "location_precision": "confirmed",
       "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
       "verify_notes": "Planting date and time from Wikipedia; Liberty Times (January 2025) confirms the planting by the later Showa emperor and the pruning of December 2024.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tnn_003",
+      "name": "The Banyans of Anping Tree House",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Anping Tree House, 108 Gubao Street, Anping District, Tainan, Taiwan",
+        "latitude": 23.003841,
+        "longitude": 120.15957,
+        "neighbourhood": "Anping"
+      },
+      "story": "Nobody planted this one. A British trading firm, Tait and Company, stored its goods here in a warehouse from the late nineteenth century. After the Second World War the salt company that had taken it over let it go, and banyans moved in. Their roots run down the brick walls and their branches took the place of the roof. For years it was a dare for the young people of Tainan. In 2004 the city built steel walkways through it, so you can look into the crowns from above.",
+      "how_to_recognise": "You can recognise it by the roofless brick warehouse whose walls are covered in roots, next door to the white Tait and Company merchant house.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/安平樹屋",
+        "https://travel.yam.com/article/137870"
+      ],
+      "access": "Paid entry, one ticket for the tree house and the merchant house.",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Anping_Tree_House%2C_banyan_tree%2C_Tainan_City_%28Taiwan%29.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Mkoo2010, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Anping_Tree_House,_banyan_tree,_Tainan_City_(Taiwan).jpg",
+        "status": "approved",
+        "width": 3681,
+        "height": 2072,
+        "taken_month": 9
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 7 September 2026.",
+      "verify_notes": "Warehouse dated to the late 19th century from its lintel, window stone and timber. An ensemble of banyans with one place to stand.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tnn_004",
+      "name": "The Bodhi Tree of Tainan Park",
+      "species": "Bodhi Tree (Ficus religiosa)",
+      "age_estimate": "planted in 1901",
+      "age_min": 125,
+      "age_max": 125,
+      "age_basis": "source",
+      "location": {
+        "address": "Tainan Park, Gongyuan South Road, North District, Tainan, Taiwan",
+        "latitude": 23.00096,
+        "longitude": 120.21119,
+        "neighbourhood": "Tainan Park"
+      },
+      "story": "This bodhi is generally held to be the oldest in Taiwan. It was planted in 1901, sixteen years before the park around it opened as a trial ground for tropical trees. When Tainan celebrated its 400th birthday in 2024, the city began its programme of old-tree walks under this one.",
+      "how_to_recognise": "You can recognise it by the heart-shaped leaves with a long thin tip. It is the big old bodhi in the southern part of the park, on the Gongyuan South Road side.",
+      "verified_sources": [
+        "https://www.businesstoday.com.tw/article/category/80730/post/201812280010/",
+        "https://www.cna.com.tw/news/aloc/202407100145.aspx",
+        "https://zh.wikipedia.org/wiki/臺南公園"
+      ],
+      "access": "Free. Open public park, about ten minutes on foot from Tainan station.",
+      "location_precision": "confirmed",
+      "pin_source": "Five GPS positions of the species within about ten metres of each other on iNaturalist, 2020 to 2025, one of them noted as the old tree.",
+      "verify_notes": "Oldest: Business Today, 2018. Planted 1901 and largest known: Chinese Wikipedia. Alive: CNA, 10 July 2024, and observations to 2025. No photograph with an open licence found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tnn_005",
+      "name": "The Madras Thorn of Tainan Park",
+      "species": "Madras Thorn (Pithecellobium dulce)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Tainan Park, Gongyuan Road, North District, Tainan, Taiwan",
+        "latitude": 23.002788,
+        "longitude": 120.212012,
+        "neighbourhood": "Tainan Park"
+      },
+      "story": "The trunk looks as if it has boiled over. It is covered from top to bottom in knots and swellings, and two yellow props hold up what is left of the crown. About a hundred Madras thorns were planted when Tainan Park was laid out, between 1912 and 1917, as part of a collection of tropical trees brought in to test in Taiwan.",
+      "how_to_recognise": "You can recognise it by the lumpy brown trunk that forks low and the yellow steel props on both sides. It stands on bare earth near the pond.",
+      "verified_sources": [
+        "https://par.npac-ntch.org/article/tag/20666",
+        "https://www.inaturalist.org/observations/271899940"
+      ],
+      "access": "Free. Open public park, about ten minutes on foot from Tainan station.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489131968/original.jpeg",
+        "license": "CC0",
+        "attribution": "Via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/271899940",
+        "status": "approved",
+        "width": 1153,
+        "height": 2048,
+        "taken_month": 4
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of photographs taken at the tree on 5 April 2025.",
+      "verify_notes": "PAR magazine: about a hundred planted when the park was laid out. No source dates this individual tree, so the age stays empty.",
+      "age_min": null,
+      "age_max": null,
       "curation_status": "flagged"
     }
   ]

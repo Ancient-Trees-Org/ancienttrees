@@ -1,0 +1,91 @@
+{
+  "city": "Strane",
+  "country": "Slovenia",
+  "status": "needs_curation",
+  "intro": "Strane is a small village under Mount Nanos, a few kilometres from Postojna. By its church stand two yews, and the older one is considered the oldest in Slovenia. In 1860 it was believed to be 952 years old, and today the estimate is about 550. The younger yew beside it is both male and female, the only one like that known in Slovenia.",
+  "meta_description": "The yew of Strane, Slovenia, about 550 years old and considered the oldest in the country, beside the village church.",
+  "question_meta": "The yew of Strane, Slovenia, about 550 years old and considered the oldest in the country, beside the village church.",
+  "question_answer": "The tree to see in Strane is the old yew by the church, estimated at about 550 years.",
+  "question_context": "The village is close to Predjama Castle, where another old tree stands, the lime said to grow on a knight's grave. The two are easy to see in one trip by car. Yews are usually male or female, and the younger one here is both. Karel Dežman made his sum in 1860 and supposed that a yew grows more slowly than it does. That is how he came to 952 years. The trunk is 420 centimetres round today, and a study of 2006 gave 409. The second yew is put at about 230 years. Both stand above a wall by the church of the Holy Cross. Slovenia keeps a national register of natural values, and single trees are part of it. A tree is chosen mostly for its size, and the trunk is measured 1.3 metres above the ground. More than 1,800 entries are trees, groups of trees or avenues, and about 390 of them count as nationally important.",
+  "faq": [
+    {
+      "q": "How old is the yew of Strane?",
+      "a": "About 550 years, by today's estimate. In 1860 it was thought to be 952 years old."
+    }
+  ],
+  "hero_tree_id": "snx_001",
+  "trees": [
+    {
+      "id": "snx_001",
+      "name": "The Yew of Strane",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "about 550 years",
+      "age_min": 500,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 420,
+      "location": {
+        "address": "By the church in Strane, Postojna",
+        "latitude": 45.787025,
+        "longitude": 14.08884,
+        "neighbourhood": "Strane"
+      },
+      "story": "In 1860 the naturalist Karel Dežman worked out that this yew was 952 years old. He had assumed that it grew far more slowly than it does. Today it is put at about 550 years, which still makes it the oldest yew in Slovenia by most accounts. It is 420 centimetres round.\n\nVillagers told that Saint Jerome preached under the yew that stood here before it. The younger yew beside it, about 230 years old, is both male and female, the only yew like that known in Slovenia.",
+      "how_to_recognise": "You can recognise it as the thicker of the two yews, 4.2 metres round. They stand above a stone wall beside the village church.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 302)",
+        "https://en.wikipedia.org/wiki/Strane,_Postojna",
+        "https://www.dlib.si/details/URN:NBN:SI:DOC-VYRM5IF2 (409 cm)"
+      ],
+      "access": "Free, beside the church in the village.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 302: Strane - tisi, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "OpenStreetMap tree node",
+        "source": "OSM node 'Najstarejša slovenska tisa'",
+        "date": "2026-12-29",
+        "note": "The register of natural values puts the tree within 15 metres of the same point."
+      },
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Strane%2C_najstarej%C5%A1a_Tisa_v_Sloveniji.jpg",
+        "license": "CC0",
+        "attribution": "Bojan Marušič",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Strane%2C_najstarej%C5%A1a_Tisa_v_Sloveniji.jpg",
+        "status": "approved",
+        "width": 3984,
+        "height": 2984,
+        "taken_month": 10,
+        "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tisi_v_Stranah.jpg",
+          "license": "CC0",
+          "attribution": "Bojan Marušič",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Tisi_v_Stranah.jpg",
+          "status": "approved",
+          "width": 3984,
+          "height": 2984,
+          "taken_month": 10,
+          "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Tisa_v_Stranah.jpg",
+          "license": "CC0",
+          "attribution": "Bojan Marušič",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Tisa_v_Stranah.jpg",
+          "status": "approved",
+          "width": 2864,
+          "height": 3824,
+          "taken_month": 10,
+          "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+        }
+      ],
+      "curation_status": "ai_generated",
+      "verify_notes": "Photographed alive on 2026-10-18. Another photograph on Commons calls the Solcava yew the largest in Slovenia, so the story says oldest, not thickest."
+    }
+  ]
+}

@@ -16,6 +16,10 @@ on:
         options: ["", en, de, nl, fr, es, it, pt, ja]
         default: ""
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   welcome:
     runs-on: ubuntu-latest

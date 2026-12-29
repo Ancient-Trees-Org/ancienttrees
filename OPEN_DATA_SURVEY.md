@@ -4,6 +4,10 @@ Measured 2026-07-21. The question changed halfway through, and so did the answer
 
 It started as "can open data get us to every city in the world", which assumed publishing hundreds of trees per city. Hidde rejected that the same day: ten per city is what makes the passport work, and scarcity is the mechanism rather than a limitation. See BACKLOG.md. So the surviving question is narrower and more useful: **can open data cut the dull half of a city run, finding candidates and fixing coordinates, so runs spend their time on stories?**
 
+## Slovenia: Register naravnih vrednot (VERDICT: fact source, licence not verified; not imported, 2026-12-29)
+
+The annex of the regulation on natural values (gov.si, NaravneVrednote_cistopis.pdf) lists 1,812 tree entries, 391 of national importance, each with name, one line and a D48/GK coordinate. The environment agency's own map service was down (503) that day. No girth, age or vitality. The 391 are in data/research/slovenia-register-trees.json. Girths: the theses and articles on dlib.si, whose /TEXT links open where the /PDF links do not.
+
 ## Upper Austria: Naturdenkmaeler Oberoesterreich, found 2026-11-09 (VERDICT: usable, CC BY 4.0; not yet imported)
 
 Proving sentence: data.europa.eu dataset 50a04bcd-858a-4656-b136-f8de18d8f9c0 ("Naturdenkmaeler Oberoesterreich", publisher Land Oberoesterreich via inspire.gv.at, tagged High Value Dataset) declares licence https://creativecommons.org/licenses/by/4.0/ on its distributions (read from the data.europa.eu API, 2026-11-09). Download: https://www.doris.at/service/metadaten/daten/VWNaturdenkmaeler_ETRS89TM33N.zip (170 KB, one GML, INSPIRE ProtectedSite, EPSG:3045 as northing then easting). Content: 446 sites, each a polygon, a site name (often the tree: "Eibe (Taxus baccata) bei der Pfarrkirche in Bad Goisern", "Tausendjaehrige Linde", "Sterzen's Abendsitz, 7 Linden") and the Bescheid date. No species column, no age, no girth. Around Hallstatt, Bad Goisern and Bad Ischl about 12 tree sites sit within 20 km. Coordinates are polygon centroids, so approximate. Next: an importer into data/registers/ (centroid to WGS84), then a verify pass per tree. Unlike the Steiermark dataset it is polygon-only, so it names the tree and the place, never the trunk.
@@ -57,6 +61,12 @@ It does not, because a *naturminne* is designated by a decision, and decisions a
 **This is now the fourth country where the same shape held**, and it is worth stating as one rule rather than four notes. Italy: the regional cards beat the national MASAF file. Germany: the municipal ordinance beats the state register. Madeira: the monumental-tree table sits inside the municipal PLAN. San Francisco: the Landmark Tree list is webpages, not data. Sweden: the county and municipal decisions, not the national geoserver.
 
 **The rule: the tier that actually protects a tree is the tier that names it, and it usually publishes a DOCUMENT rather than a dataset.** An open-data portal search finds the wrong tier and the wrong format, and answers "no register" when the register is a PDF, an ordinance annexe or a decision. So ask who signs the protection order, then go and read what they signed.
+
+### Sweden, third route: the national natural monuments DO download (2026-12-29)
+
+The endpoints above are shut, the file is not: https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip, 1.2 MB, 1,351 naturminnen with name, number, status, date and position (shapefile, EPSG:3006). Licence read the same day in Naturvardsverket's catalogue, record c6b02e88-8084-4b3f-8a7d-33e5d45349c4 "Skyddade omraden: naturminnen": *"Creative commons CC0 1.0 Universiell"*. It gives no species and no size, and says nothing about whether a tree still stands. Not imported as dots yet.
+
+**Malmo publishes every tree it manages**, CC0 and refreshed daily: https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3 (94,366 rows with species, planting year, trunk diameter in cm, health and position; the kind "Trad sarskilt skyddsvarda" is the city's own list of 32). Multi-stemmed trees carry one diameter for all stems, so never turn that into a girth unseen. Lund and Uppsala publish nothing of the kind on dataportal.se.
 
 ### Sweden, second route: the county inventories of skyddsvärda träd are open data (2026-12-10)
 
@@ -2171,6 +2181,12 @@ gate, is a fast block rather than a hang, so not added to
 approximately 30k (licence resolution fetches, WFS schema discovery, five
 bbox pulls, sanity checks).
 
+## Bern and Lucerne tree registers, open (2026-12-29)
+
+- **Bern**: opendata.swiss/dataset/baumkataster1, 24,135 city trees with point, species and planting year (no girth; 1890 is a catch-all). ArcGIS at map.bern.ch/arcgis/rest/services/Geoportal/Baumkataster/MapServer/0.
+- **Lucerne**: opendata.swiss/dataset/baume-standort-und-informationen, 14,959 trees with point, species, girth, height and crown. The download host map.stadtluzern.ch times out from here; web.archive.org holds the June 2021 file.
+- Licence of both: `https://opendata.swiss/terms-of-use#terms_open`, open use, commercial use allowed, source recommended. Full inventories, so used to verify single trees, never imported as dots.
+
 ## Switzerland, scouted and Geneva imported 2026-08-15
 
 Seven sprint cities had no register (Basel, Bern, Lausanne, Lucerne, Zurich,
@@ -3006,6 +3022,14 @@ to), or treat each Oslo `naturminne` address as a lead and verify species and
 condition the normal from-zero way, the dokument API's photos as a
 first check on whether the tree is even still alive before spending time on
 it.
+
+**Solved on 2026-12-29: the descriptions are reachable.** The fact sheets read
+`kart2.miljodirektoratet.no/arcgis/rest/services/faktaark/vern/MapServer/0/query`
+(`naturvern_id`) and `.../faktaark/naturtyper/MapServer/0/query` (`naturtype_id`),
+plain JSON with species, girth, health and setting. The list comes from
+`kart.miljodirektoratet.no/arcgis/rest/services/naturtyper_hb13/MapServer/0`
+with `naturtype='D12'` (large old trees): 309 in Bergen, 33 in Trondheim, 264 in
+Stavanger municipality. Same licence, NLOD. Works for all of Norway.
 
 ## Edmonton, Alberta: found, stalled on licence and reliability (2026-08-23)
 
@@ -3930,6 +3954,64 @@ Own research opened in Canada on 2026-12-11 (Hidde: "ja open canada"). One verdi
 data.gov.tw/license, translated: agencies "license users to use the data without limit of purpose, time or territory", derivative products and services included, and the terms are "compatible with Creative Commons Attribution 4.0 International". Name the source.
 
 - **Taipei**, data.gov.tw/dataset/121274: 3,874 trees with species, girth, address and a point of four decimals (about 10 metres). Two girths are plainly broken (227 and 173 metres). Refreshed October 2026.
+- **New Taipei**, data.gov.tw/dataset/125615: 1,275 trees with species, girth, address and a surveyed point in TWD97 metres (convert it). Same licence. Some points match a single crown on the 2024 aerial photographs; in dense planting the trunk cannot be told apart, so check each one.
 - **Taoyuan**, data.gov.tw/dataset/26129: 595 trees with species, height, girth and a point. Refreshed December 2026.
 - Same licence, download did not answer on 2026-12-29: Hsinchu City (67542), Penghu (113048), Chiayi County (133889). Taichung and Kaohsiung have lists without points or taken offline.
 - Used for single trees on 2026-12-29 (tpe_005, tyn_001). Not imported: both are lists of protected trees, most of them ordinary street and park trees, so a girth cut comes first.
+
+## The overlooked registers: a search of the whole world, 2026-12-29 (search only, nothing imported)
+
+Two tests, whatever the country: free to use, commercially too, with the proving sentence read at the source; and able to tell a great tree from a street tree (girth, height, age, a jury or a description). How wide it went: data.europa.eu in about 38 search terms, ArcGIS Online in about 70, GBIF, Zenodo, Socrata, OpenDataSoft, opendata.swiss, govdata.de, dati.gov.it, data.gouv.fr and some 45 national portals, then a web search for countries without a portal. "Good ones" below is a guess from the girths, not a count of visited trees.
+
+### Usable, licence proven
+
+| Source | Trees | Per tree | Licence, with the proof | Point, life, ground |
+|---|---:|---|---|---|
+| **Latvia, Aizsargajamie koki** (data.gov.lv/dati/dataset/aizsargajamie-koki, SHP 2 MB) | 26,323 | species, local name (7,770), girth (about 25,000), height (about 8,100) | **CC0 1.0**: the portal's record says `CC0-1.0`, https://creativecommons.org/publicdomain/zero/1.0/ | Exact points, LKS-92; Kaives Sencu ozols falls within metres of Wikidata's point. No life field (161 rows carry a removal date). No owner. 684 trees of 6 m girth or more, 209 of 7, 85 of 8; 20 girths of 15 m and up are typing errors. Never copy F_OBSERVER |
+| **Bulgaria, register of ancient trees** (eea.government.bg/v-trees/bg), through Wikidata | 2,143 | species, girth (1,801), height (2,048), planting year (1,894), register number (2,131) | **CC0 1.0** for Wikidata's copy (wikidata.org/wiki/Wikidata:Licensing). The register's own site states no reuse terms, so take the values from Wikidata and cite the register page `area.jsp?vtGroupNum=<number>` | 1,775 have a point and no end date, 199 are marked gone. 131 of 5 m or more, 59 of 6, 29 of 7. No owner. Checked on the Granit Oak: 7.0 m and 20 m in both |
+| **Wallonia, AHREM** (geoservices.wallonie.be .../FAUNE_FLORE/AHREM/MapServer/0) | 20,245 | species, girth, height, survey year, a remark | CC BY 4.0, sentence quoted in "Blocked, and why" above | **The 2026-07-30 block is lifted**: in Namur's copy (315 rows) `DOMAINE` P holds parks, squares and the citadel, V holds gardens and school courts. Read from the remarks, not from a field dictionary. P = 6,985, of which 708 of 4 m or more, 182 of 5, 55 of 6. Some points are random inside the address, and many surveys are from the 1990s, so check pin and life |
+| **Provence-Alpes-Cote d'Azur, DREAL** (data.gouv.fr 673788602681d108c1c2538a, SHP) | 2,058 | species, girth (1,939), height, condition, why it is remarkable, story, how to get there | Licence Ouverte 2.0 (`lov2`) | Exact points. Condition filled on 2,010. Owner filled: 677 public, 1,189 private, though the title says "accessibles au public". 277 of 5 m or more (first number in the girth text). Never copy OBSERVATEU: names, addresses, phones |
+| **Hauts-de-Seine** (opendata.hauts-de-seine.fr, fr-229200506-arbres-remarquables) | 1,127 | girth, height, crown, year planted (165), reason, 639 photographs | Licence Ouverte (`fr-lo`) | Exact points, survey dates 2013 on, private gardens left out. 274 of 4 m or more, 103 of 5. The licence on the photographs was not read apart |
+| **Bogota, arbol patrimonial** (geoportal.jbb.gov.co .../IDECA/arbolpatrimonial/FeatureServer/0) | 214 | species, height, a long note (mostly on the species) | "CC BY 4.0", Jardin Botanico de Bogota, on the ArcGIS item ac6ba7d5676c4e568ac79c2d411d2c9a | Exact points. `Existencia` SI on 210. Use code PU 135, IN 40, PR 39. 117 are palms, no girth |
+| **Buenos Aires, Arboles Historicos y Notables** (buenosaires.gob.ar, arbopedia, PDF) | about 130 lines | name, place, species, historic or notable | Site footer: "Los contenidos de buenosaires.gob.ar estan licenciados bajo Creative Commons Reconocimiento 2.5 Argentina License" | No point, only park or street. The 1978, 1980 and 2001 books beside it carry the stories; not read |
+| **Fribourg, arbres spectaculaires** (maps.fr.ch .../OpenData/Arbres_spectaculaires/MapServer/0) | 60 | name, species, a fact sheet per tree in French and German | opendata.swiss `terms_open` (free, commercial too) | Exact points, forest trees only. The fact sheets were not opened |
+| **Ille-et-Vilaine (Brittany), MCE** (data.rennesmetropole.fr, mce_arbre_remarquable) | 207 | girth, height, age (136), health, a story (80) | ODbL (share-alike on the database, as with Paris) | Exact points. 48 of 5 m or more. Many in gardens. Never copy the reporters' names |
+| **Noumea, New Caledonia** (ArcGIS bd092c4a648b4012a28b048affa8ec1c) | 144 | species, criteria, a description | Own terms: "Tous usages des donnees du PUD ... devront faire mention des sources et de la date d'entree en vigueur". Uses are allowed with that mention, for information only; no standard licence | Exact points. No girth |
+| **Ballarat, Australia** (data.ballarat.vic.gov.au, exceptional-tree-register) | 150 | reasons, size classes, significance statement | CC BY 3.0 | Exact points, `private` flag. Avenues count as one row |
+| **Plymouth, England** (plymouth.thedata.place, ancient-trees) | 153 | girth (129), age (59), form, condition | Open Government Licence | Exact points, access and alive filled. Surveyed 2011, nothing after 2016 |
+
+Smaller, same tests passed: Riga's own list (CC BY 4.0, inside our Riga place), Roubaix (16), Versailles (19, Etalab), Issy (19), Seine-Saint-Denis (56, no measurements), Dunkirk (137, ODbL, mostly young), Turin (13, no points), Aland (11 monuments, some of them trees, CC BY 4.0), Mons (268) and Namur (315), both parts of AHREM. Cotes-d'Armor (442, Licence Ouverte) has girth on 141 and no point.
+
+**Italy's regions beside the national list** (all CC BY 4.0 on dati.gov.it unless said): Emilia-Romagna adds trees protected by the region only, Sicily, Lazio, Tuscany, Basilicata (IODL 2.0), Friuli, Trento city. Veneto's file (110) has girth and height. Mostly the trees MASAF already gives, so a cross-check, not new supply.
+
+**France, La Rioja and Jura, seen but not read**: La Rioja (Spain, CC BY 4.0) stands behind a bot check and Jura (Switzerland, attribution) returned a web page instead of the file. **Ukraine**: GBIF holds two small CC BY 4.0 surveys (417419c2: 240 old trees with girth in Svydivok forest; b52cf73d: Chornobyl cemeteries, not visitable).
+
+### One permission away
+
+- **Turkey**, anitagaclar.gov.tr, Ministry of Environment, Urbanisation and Climate Change: the ministry protects over 10,000 trees and shows about 900 with age, height, girth, a point and a photograph. A copy on ArcGIS holds 904: 167 said to be 500 years or older, 561 in Istanbul. No reuse terms found. Ask the ministry's nature department (Tabiat Varliklarini Koruma).
+- **Peru**, serfor.gob.pe/arbolespatrimoniales, SERFOR: 228 trees on an official map. No terms found, fields not read. Ask SERFOR. Wikidata has 110 (104 with a point, almost no sizes).
+- **Israel**, Ministry of Agriculture heritage trees: 2,534 with girth and age class. "All rights reserved to the State of Israel". Out of focus since 2026-08-16.
+- **Murcia (Spain)**, ArcGIS 789c63e78f4d41ac85508a8a3fc21469: 162 trees with girth, height and condition, no licence. Ask the region (Medio Natural).
+- **Haut-Rhin (Alsace)**, 137 trees with a fact sheet and photograph each, no licence. Ask the Collectivite europeenne d'Alsace.
+- **Regional parks of Provence** (Luberon and others): licence "notspecified", download refused. Ask the parks; the DREAL list above may already hold these trees.
+- **Istria (Croatia)**: a survey with girth, age and points in Frontiers in Environmental Science 2023 (10.3389/fenvs.2023.1154101). The article is CC BY; the table with the trees (Supplementary Table S1) was not opened. May need no permission at all.
+- **Exmoor** (1,657 trees with girth and owner) and **Dartmoor** national parks: catalogue licences point at a view-only Ordnance Survey licence, and Dartmoor's record contradicts itself with CC BY. Ask the two park authorities.
+- **Recife (Brazil)**: a list of protected trees with places, ODbL according to a search summary. The portal timed out three times, so the licence is not read.
+- **Medellin and Cali (Colombia)**: heritage tree lists exist, Medellin's service is gone and Cali's states no licence. Ask the cities.
+- **Quito (Ecuador)**: a 2013 catalogue of 304 with girth and coordinates, 464 trees today, no open file. Ask the Secretaria de Ambiente.
+- **South Africa and Botswana**, Dendrological Society: over 220 big trees; use needs its written permission, says a search summary of dendro.co.za.
+- **Reunion**: 1,600 trees counted by the CAUE around 2019, no open file.
+
+### No, in one line each
+
+Read or searched by name, no usable register found:
+- **Zimbabwe**: Mullin's printed book only; the Tree Society's records are quarter-degree squares, not trees. **Vietnam**: about 970 heritage trees announced in news, no list with points. **Philippines**: some 37 heritage trees in Metro Manila, names in news only. **India**: no state list with points; Nashik has a report (nmc.gov.in, download failed); Kerala has an iNaturalist project. **Hungary**: books, dendromania.hu and a university database, no licence.
+- **Romania**: a 2023 law orders a national catalogue; it was not found online yet. **Look again in 2027.** **Serbia**: the nature institute has a table of botanical monuments, the file no longer opens. **Greece**: each tree has its own decree; two local map layers (West Lesbos, Messolonghi) are CC BY 4.0 but were not opened. **Denmark**: a 2009 source says there is no central list; the Dendrological Society's register is old. **Moldova**: 109 in Wikidata, 3 with a size. **Belarus**: a state list without open data found.
+- **Mexico**: a 1990s compendium, an Oaxaca book, a Cuernavaca decree and a "Registro de Arboles Majestuosos" without terms found. **Chile**: a field guide, no register. **Uruguay**: street trees only. **Brazil's** portals for Porto Alegre, Fortaleza and Belo Horizonte: none. **Uzbekistan**: works through monumentaltrees.com, which we do not use.
+- **Canada, British Columbia**: the "Big Trees" layers are forest areas under "Access Only". **Guernsey**: protected trees, no licence. **New Zealand districts**: Taupo (33), Manawatu, Marlborough, New Plymouth, Waimakariri and Waitaki publish notable trees openly (CC BY, Waitaki CC BY-SA), without sizes in the one opened (Taupo).
+- **German states**: Lower Saxony, Saxony and Saxony-Anhalt publish natural monuments openly (dl-by-de 2.0), Cologne, Dortmund, Viersen and Goettingen too (dl-zero). Names and points of protected objects, trees and rocks mixed, no sizes in the descriptions: they fail the second test. Same for **Burgenland** (Austria, CC BY).
+- **GBIF, Zenodo, Figshare**: nothing beyond Ireland, the Netherlands (non-commercial) and Ukraine. GBIF's "ARKO gamle edellauvtraer" is lichens on old trees; ONF's "Arbres remarquables" (318, CC BY) has a species and a point, no size.
+
+Shared one search with their neighbours, nothing found, so a weak no: Bosnia and Herzegovina, Montenegro, North Macedonia, Albania, Kosovo; Georgia, Armenia, Azerbaijan, Kazakhstan; Lebanon, Iran, Pakistan, Nepal, Bhutan; Namibia, Botswana, Kenya, Uganda, Tanzania, Ghana, Madagascar; Morocco, Algeria, Tunisia, Senegal, Benin; Malaysia, Indonesia, Sri Lanka.
+
+Not reached: **Malta** (portal behind a bot check), Venezuela, Costa Rica, Cuba and Paraguay (portal or search gave no answer), and every country named nowhere in this file. For those only the world catalogues were searched, and they gave nothing. The full list is in the "World search 2026-12-29" row of data/register-scouting.json.

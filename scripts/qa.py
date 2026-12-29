@@ -1894,6 +1894,39 @@ def check_no_script_mails_through_google():
     return out
 
 
+def check_no_address_in_a_public_log():
+    """No workflow prints a person's address (2026-12-29). On GitHub
+    scripts/log_safe.py turns every address into a code. This holds its
+    two doors: PYTHONPATH in every workflow that runs a script, install() in
+    mailer.py; nothing writes around it; and scripts/test_log_safe.py prints
+    an address through both and fails when one comes out."""
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    want = re.compile(r'^env:\n(?:(?:[ ]+.*|\s*#.*)?\n)*?  PYTHONPATH: "scripts/ci:\.\./scripts/ci"\s*$', re.M)
+    for f in sorted((root / ".github" / "workflows").glob("*.y*ml")):
+        src = f.read_text(encoding="utf-8")
+        if not re.search(r"\bpython3?\b|scripts/\w+\.sh", src):
+            continue
+        if not want.search(src):
+            out.append('%s runs a script without PYTHONPATH: "scripts/ci:../scripts/ci" in its '
+                       "top-level env, so it can print an address in a public log "
+                       "(scripts/log_safe.py)" % f.name)
+        if len(re.findall(r"PYTHONPATH\s*[:=]", src)) > 1 or re.search(r"python3? +-[A-Za-z]*[IES]", src):
+            out.append("%s sets PYTHONPATH a second time or runs python with -I, -E or -S, "
+                       "which skips scripts/log_safe.py" % f.name)
+    if not re.search(r"^log_safe\.install\(\)", (root / "scripts" / "mailer.py").read_text(encoding="utf-8"), re.M):
+        out.append("scripts/mailer.py no longer calls log_safe.install()")
+    for f in sorted((root / "scripts").rglob("*.py")):
+        if f.name != "qa.py" and re.search(r"(sys\.(__)?std(out|err)(__)?\.buffer|sys\.__std(out|err)__|os\.write\([12],)",
+                                           f.read_text(encoding="utf-8", errors="ignore")):
+            out.append("%s writes around scripts/log_safe.py; use print" % f.relative_to(root))
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_log_safe.py")],
+                       capture_output=True, text=True, cwd=root, timeout=120)
+    if r.returncode:
+        out.append("scripts/test_log_safe.py fails: %s" % (r.stdout + r.stderr).strip()[-400:])
+    return out
+
+
 def check_google_is_touched_through_one_door():
     """Nothing gets enthusiastic with Google again (Hidde, 2026-11-24: "kunnen
     we ook iets inbouwen dat we niet ergens anders enthousiast dingen met
@@ -6988,6 +7021,7 @@ def main():
         check_a_website_tree_says_approved_on_my_trees,
         check_one_mail_route_rule,
         check_no_script_mails_through_google,
+        check_no_address_in_a_public_log,
         check_google_is_touched_through_one_door,
         check_one_email_domain_list,
         check_a_readers_words_go_public_only_after_the_field_said_so,

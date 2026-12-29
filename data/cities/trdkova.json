@@ -1,0 +1,67 @@
+{
+  "city": "Trdkova",
+  "country": "Slovenia",
+  "status": "needs_curation",
+  "intro": "Trdkova lies in the hills of Goričko, in the far north-east of Slovenia. An old sessile oak stands beside the road east of the village. It is 493 centimetres round and 22 metres tall, and it is said to be more than 400 years old. Nothing grows close to it, so the whole tree can be seen from the road.",
+  "meta_description": "The sessile oak of Trdkova in Goričko, Slovenia, about five metres round and over 400 years old.",
+  "question_meta": "The sessile oak of Trdkova in Goričko, Slovenia, about five metres round and over 400 years old.",
+  "question_answer": "The tree to see in Trdkova is the old sessile oak by the road, about five metres round.",
+  "question_context": "Goričko is a nature park of low hills in the corner between Austria and Hungary. The oak is protected as a tree of national importance. Sessile oaks carry their acorns close to the twig, while those of the common pedunculate oak hang on stalks. The measurements, 493 centimetres round and 22 metres tall, come from the person who photographed it in 2008. A mapmaker also entered it as a 400-year-old oak. Both figures for the age are hearsay. The photograph shows the oak beside a road junction, with an open field behind it. It is from 2008, so a new one is welcome. Slovenia keeps a national register of natural values, and single trees are part of it. A tree is chosen mostly for its size, and the trunk is measured 1.3 metres above the ground. More than 1,800 entries are trees, groups of trees or avenues, and about 390 of them count as nationally important.",
+  "faq": [
+    {
+      "q": "How old is the oak of Trdkova?",
+      "a": "It is said to be over 400 years old."
+    }
+  ],
+  "hero_tree_id": "tdk_001",
+  "trees": [
+    {
+      "id": "tdk_001",
+      "name": "The Sessile Oak of Trdkova",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "said to be over 400 years",
+      "age_min": 400,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 493,
+      "height_m": 22,
+      "location": {
+        "address": "East of Trdkova, Kuzma",
+        "latitude": 46.853096,
+        "longitude": 16.128186,
+        "neighbourhood": "Trdkova"
+      },
+      "story": "A sessile oak, said to be over 400 years old, in the far north-eastern corner of Slovenia. It is 493 centimetres round and 22 metres tall, and it stands free beside the road, so you see the whole crown.",
+      "how_to_recognise": "You can recognise it by the wide free-standing crown and the trunk, 4.93 metres round. It stands beside the road, east of the village.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 7008)",
+        "https://commons.wikimedia.org/wiki/File:Hrast-Trdkova.JPG"
+      ],
+      "access": "Free, beside the road.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 7008: Trdkova - graden, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "OpenStreetMap tree node",
+        "source": "OSM node 'Hrast-400let'",
+        "date": "2026-12-29",
+        "note": "The register of natural values puts the tree within 15 metres of the same point."
+      },
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hrast-Trdkova.JPG",
+        "license": "Public domain",
+        "attribution": "Žiga",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Hrast-Trdkova.JPG",
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "season_seen": "green",
+        "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth, height and age from the photographer's caption of 2008 and the name of the OSM node. No later proof of life found."
+    }
+  ]
+}

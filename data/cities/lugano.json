@@ -1,0 +1,160 @@
+{
+  "city": "Lugano",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "In Lugano the old trees stand by the lake. Parco Ciani, at the end of the lakefront, has a plane tree 6.10 metres round, four more planes that hang out over the water, and a black pine almost five metres round. A few minutes inland, the small park of Villa Saroli has a California bay, a tree from the west coast of the United States.",
+  "meta_description": "Lugano's remarkable trees: the great plane and the lakeside planes of Parco Ciani, a huge black pine, and a California bay at Villa Saroli.",
+  "question_meta": "The thickest tree we map in Lugano is a plane in Parco Ciani, 6.10 metres round when it was measured in 2012.",
+  "question_answer": "The trees to see in Lugano are in Parco Ciani, on the lake: a plane 6.10 metres round and 32 metres tall, and four planes whose branches hang over the water. The park is free.",
+  "question_context": "The measurements come from Pro Arbora, tree surveyors who recorded the big trees of Parco Ciani and Villa Saroli on one day in July 2012. They dated all four to the nineteenth century, as an estimate and not from a planting record. The trees will have grown since.\n\nParco Ciani covers 63,000 square metres. The half by Villa Ciani has lawns and flower beds, and the great plane stands there. The half towards the river Cassarate is wilder, and that is where the four planes lean out over the lake. The black pine stands between the two, beside the main path.\n\nVilla Saroli is a small park with benches and a playground, two minutes on foot from the bus terminal. Its California bay was last recorded in 2012. The park also has an evergreen magnolia, a blue Atlas cedar, a ginkgo and a sweetgum, so look for the narrow, glossy leaves.",
+  "faq": [
+    {
+      "q": "Can I see these trees in one walk?",
+      "a": "Yes. The planes and the pine are all in Parco Ciani, and Villa Saroli is less than a kilometre away, near the bus terminal."
+    },
+    {
+      "q": "How old are the trees of Parco Ciani?",
+      "a": "Tree surveyors put the biggest ones in the nineteenth century. We know of no exact planting dates."
+    }
+  ],
+  "oldest_tree_id": "lgn_001",
+  "hero_tree_id": "lgn_001",
+  "trees": [
+    {
+      "id": "lgn_001",
+      "name": "The Great Plane of Parco Ciani",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "19th century, by estimate",
+      "age_min": 125,
+      "age_max": 225,
+      "age_basis": "source",
+      "girth_cm": 610,
+      "height_m": 32,
+      "location": {
+        "address": "Parco Civico Ciani, 6900 Lugano, Switzerland",
+        "latitude": 46.004299,
+        "longitude": 8.955958,
+        "neighbourhood": "Centro"
+      },
+      "story": "When the tree surveyors of Pro Arbora measured Parco Ciani in 2012, this was the thickest plane they found, 6.10 metres round and 32 metres tall. They put it in the nineteenth century. It stands in the older, more formal part of the park by Villa Ciani, a few steps from the entrance at the end of the lakefront.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.10 metres round. It stands on the lawn west of Villa Ciani, close to the entrance from the lakefront.",
+      "verified_sources": [
+        "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=228&catid=11&Itemid=24&lang=it",
+        "https://www.ticino.ch/en/commons/details/Parco-Ciani/85874.html"
+      ],
+      "access": "Free. Public city park in the centre of Lugano.",
+      "location_precision": "confirmed",
+      "pin_source": "Pro Arbora's published GPS point falls on the middle of one wide crown on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Pro Arbora sheet 8S, 24-07-2012: 610 cm, 32 m, crown 14 m, XIX century presumed, public property.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lgn_002",
+      "name": "The Lakeside Planes of Parco Ciani",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "19th century, by estimate",
+      "age_min": 125,
+      "age_max": 225,
+      "age_basis": "source",
+      "girth_cm": 500,
+      "height_m": 28,
+      "location": {
+        "address": "Parco Civico Ciani, 6900 Lugano, Switzerland",
+        "latitude": 46.003755,
+        "longitude": 8.959036,
+        "neighbourhood": "Centro"
+      },
+      "story": "Four plane trees on the shore of Parco Ciani lean out so far that half of their crown hangs over Lake Lugano. The thickest is five metres round, the others between 4.00 and 4.75, and they are about 28 metres tall. Tree surveyors measured them in 2012 and dated them to the nineteenth century.",
+      "how_to_recognise": "You can recognise them by the branches reaching out over the lake. They stand together on the shore in the eastern, wilder half of the park.",
+      "verified_sources": [
+        "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=233&catid=11&Itemid=24&lang=it",
+        "https://www.ticino.ch/en/commons/details/Parco-Ciani/85874.html"
+      ],
+      "access": "Free. Public city park in the centre of Lugano.",
+      "location_precision": "confirmed",
+      "pin_source": "Pro Arbora's published GPS point falls on the group of crowns hanging over the water on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Pro Arbora sheet 2S, 24-07-2012: four planes, 475, 500, 400 and 410 cm, 28 m, XIX century presumed. girth_cm is the thickest.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lgn_003",
+      "name": "The Black Pine of Parco Ciani",
+      "species": "Austrian Pine (Pinus nigra)",
+      "age_estimate": "19th century, by estimate",
+      "age_min": 125,
+      "age_max": 225,
+      "age_basis": "source",
+      "girth_cm": 485,
+      "height_m": 30,
+      "location": {
+        "address": "Parco Civico Ciani, 6900 Lugano, Switzerland",
+        "latitude": 46.004389,
+        "longitude": 8.957892000000001,
+        "neighbourhood": "Centro"
+      },
+      "story": "This black pine is almost five metres round. Tree surveyors measured it in 2012 at 4.85 metres, and at least 30 metres tall, and dated it to the nineteenth century. It stands by the main path of Parco Ciani, close to the lake.",
+      "how_to_recognise": "You can recognise it by its needles, held in pairs, and its dark, deeply furrowed trunk, 4.85 metres round. It stands in the middle of the park, beside the main path near the lake.",
+      "verified_sources": [
+        "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=232&catid=11&Itemid=24&lang=it",
+        "https://www.ticino.ch/en/commons/details/Parco-Ciani/85874.html"
+      ],
+      "access": "Free. Public city park in the centre of Lugano.",
+      "location_precision": "confirmed",
+      "pin_source": "Pro Arbora's published GPS point falls at the edge of one dark conifer crown on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Pro Arbora sheet 3S, 24-07-2012: Pinus nigra, 485 cm, 'dai 30' m, crown 14 m, XIX century presumed.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lgn_004",
+      "name": "The California Bay of Villa Saroli",
+      "species": "Oregon Myrtle, California Bay (Umbellularia californica)",
+      "age_estimate": "19th century, by estimate",
+      "age_min": 125,
+      "age_max": 225,
+      "age_basis": "source",
+      "girth_cm": 357,
+      "height_m": 16,
+      "location": {
+        "address": "Parco di Villa Saroli, Viale Stefano Franscini 9, 6900 Lugano, Switzerland",
+        "latitude": 46.009324,
+        "longitude": 8.952554,
+        "neighbourhood": "Centro"
+      },
+      "story": "This evergreen comes from the west coast of the United States, and someone brought it to Lugano in the nineteenth century, by the estimate of the tree surveyors who measured it in 2012. That is the last record we have of it, 3.57 metres round and 16 metres tall. It grows in the small park of Villa Saroli, two minutes on foot from the bus terminal, near a magnolia, a ginkgo and a blue cedar.",
+      "how_to_recognise": "You can recognise it by its narrow, glossy evergreen leaves, like those of a kitchen bay, on a trunk 3.57 metres round. It stands close to the villa.",
+      "verified_sources": [
+        "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=226&catid=11&Itemid=24&lang=it",
+        "https://www.ticino.ch/en/commons/details/Park-of-Villa-Saroli-/3063.html"
+      ],
+      "access": "Free. Small public park with benches and a playground.",
+      "location_precision": "approximate",
+      "pin_source": "The position on Pro Arbora's survey sheet. On the 2024 aerial photograph it falls on a blue cedar, so the bay stands near it and not exactly there.",
+      "verify_notes": "Pro Arbora sheet 9S, 24-07-2012: 357 cm, 16 m, crown 12 m, XIX century presumed. No later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

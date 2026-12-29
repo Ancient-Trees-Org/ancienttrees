@@ -5291,7 +5291,17 @@
   },
   "p_6da244712fa5d084370b3b7e": {
    "last": "2026-12-23",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "210c45ce-d472-4857-8efa-2fcee47f7f02",
+     "tree_id": "cbt_003",
+     "tree_name": "Cathedral Precincts Baobab Plane",
+     "city": "Canterbury",
+     "city_slug": "canterbury",
+     "display_name": null,
+     "live": "2026-12-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "1278ee8d-737b-47c1-a105-1ae066b85e03",
@@ -5918,6 +5928,21 @@
      "mailed": "2026-12-28"
     }
    ]
+  },
+  "p_fd723f9a40ded6eebff4ee0b": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "9486abfb-922d-4a4f-a7d4-a6aa03cf06a3",
+     "tree_id": "rom_017",
+     "tree_name": "The Magnolia of Via Corsini",
+     "city": "Rome",
+     "city_slug": "rome",
+     "display_name": null,
+     "live": "2026-12-29"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

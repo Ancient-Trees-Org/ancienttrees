@@ -282,6 +282,12 @@ final class Push: NSObject {
     /// Where a notification goes: the tree, the visitors' photographs, or
     /// Activity; "/add" (adding a tree) is ContentView's PushTap. Nil when
     /// the app has not heard of the tree yet, never its city instead.
+    /// Several new trees at once carry a "list" beside their link: Activity, where each
+    /// has its row. Apps from before 2026-12-29 read only the link, the first tree.
+    nonisolated static func link(_ info: [AnyHashable: Any]) -> String {
+        info["list"] as? String ?? info["link"] as? String ?? "/activity"
+    }
+
     nonisolated static func route(_ link: String, lookup: WebLink.Lookup) -> Route? {
         guard let c = URLComponents(string: link) else { return nil }
         if c.path == "/activity" { return .activity }
@@ -312,7 +318,7 @@ extension Push: UNUserNotificationCenterDelegate {
     nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive r: UNNotificationResponse,
                                             withCompletionHandler done: @escaping () -> Void) {
         let info = r.notification.request.content.userInfo
-        let link = info["link"] as? String ?? "/activity"
+        let link = Push.link(info)
         // Which message it was, so push_report.py can say what gets opened.
         let about = ["kind", "what", "lang", "tree", "form"].reduce(into: [String: String]()) { $0[$1] = info[$1] as? String }
         // iOS calls this on the main thread.

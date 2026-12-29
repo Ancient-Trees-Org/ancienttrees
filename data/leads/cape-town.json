@@ -1,16 +1,23 @@
 {
   "leads": [
     {
-      "name": "Moreton Bay Fig, Arderne Gardens (reader's tip)",
+      "name": "The Kindergarten Giant, University of Cape Town",
       "species": "Moreton Bay Fig (Ficus macrophylla)",
-      "coordinates": null,
-      "location_hint": "2F77+3X Constantia, Cape Town (plus code)",
+      "coordinates": [
+        -33.958653,
+        18.457939
+      ],
       "status": "lead",
-      "found_by_reader": {
-        "tip": "937"
-      },
-      "seen": "2026-11-17",
-      "reason": "Reader: about 180 years old, 27 m tall, canopy 45 m wide, a protected Champion Tree, called the Wedding Tree; reader's girth 1120 cm. SA Champion Trees register would be the official source. Needs two sources (or a register plus a life check) and a pin resolved from the reader's map link before it ships as a reader-found tree; nothing found against it."
+      "seen": "2026-12-29",
+      "reason": "Register no. 71, crown 41 m, but the register says prior arrangement is necessary. Ships with evidence it can be seen without asking; Commons has 'Nursery Fig UCT 2024.jpg'."
+    },
+    {
+      "name": "The Hohenort camphor grove, Constantia",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "coordinates": null,
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 76, about 250 years, hotel grounds. No tree coordinate and access not settled."
     }
   ],
   "blocked": []

@@ -1,0 +1,112 @@
+{
+  "city": "Somerset West",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "On the Vergelegen wine estate in Somerset West stand five camphor trees that the governor of the Cape planted between 1700 and 1706. Their trunks swell to as much as 12.62 metres round at the foot. About a hundred metres away stands an oak that the national register calls the largest and oldest in South Africa. The estate is open every day, and entry is paid.",
+  "meta_description": "Vergelegen's camphor trees of 1700 to 1706 and South Africa's largest and oldest oak, on one estate in Somerset West.",
+  "question_meta": "Somerset West's trees to see are the camphors of Vergelegen, planted between 1700 and 1706, and Van der Stel's Oak.",
+  "question_answer": "The trees to see in Somerset West are the five camphor trees of Vergelegen, planted between 1700 and 1706 by governor Willem Adriaan van der Stel. The oak he left behind stands about a hundred metres away.",
+  "question_context": "Willem Adriaan van der Stel became governor of the Cape in 1699 and laid out Vergelegen as his own farm. The camphors stand in front of his homestead. Camphor trees come from East Asia, and three centuries here have made them more than 26 metres tall. A tape at breast height gives up to 12.62 metres, because the trunk spreads into a wide foot. Three metres up it is still about seven.\n\nThe oak is a different kind of old. It stands only 14 metres tall, on a trunk 10.73 metres round. The register says it was planted three centuries ago. Oaks grow fast and hollow early at the Cape, so few of the first ones are left.\n\nThe estate is on Lourensford Road. In December 2026 it was open daily from 08:30 to 17:00, with the last entry at 16:00. Entry was R40 a person and R20 for pensioners and scholars, and pensioners entered free on Mondays.",
+  "faq": [
+    {
+      "q": "Do I have to pay?",
+      "a": "Yes, R40 a person and R20 for pensioners and scholars, as published in December 2026."
+    },
+    {
+      "q": "How old are the camphor trees?",
+      "a": "They were planted between 1700 and 1706, so more than 320 years."
+    },
+    {
+      "q": "Are the trees close together?",
+      "a": "Yes. The oak stands about a hundred metres from the camphors."
+    }
+  ],
+  "hero_tree_id": "swz_001",
+  "oldest_tree_id": "swz_001",
+  "trees": [
+    {
+      "id": "swz_001",
+      "name": "The Camphor Trees of Vergelegen",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "planted between 1700 and 1706",
+      "age_min": 320,
+      "age_max": 326,
+      "age_basis": "source",
+      "girth_cm": 1262,
+      "height_m": 26.3,
+      "location": {
+        "address": "Vergelegen Wine Estate, Lourensford Road, Somerset West",
+        "latitude": -34.07685,
+        "longitude": 18.88982,
+        "neighbourhood": "Vergelegen"
+      },
+      "story": "Willem Adriaan van der Stel, governor of the Cape, planted these camphor trees between 1700 and 1706. Five of them still stand in front of his homestead. They are more than 26 metres tall, and their trunks are about seven metres round at three metres above the ground. At the foot one trunk measures 12.62 metres.",
+      "how_to_recognise": "You can recognise them by the swollen feet of the trunks, up to 12.62 metres round. They stand in front of the old homestead of Vergelegen.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://vergelegen.co.za/contact"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 14, The Vergelegen trees",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Paid entry. Vergelegen wine estate is open daily 08:30 to 17:00, last entry 16:00, at R40 a person and R20 for pensioners and scholars (December 2026).",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cinnamomum_camphora_Vergelegen.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Martinvl, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora_Vergelegen.jpg",
+        "status": "approved",
+        "width": 3441,
+        "height": 4460,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's date, 2015-10-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The champion tree register's coordinate for the group. The five trees stand spread out in front of the homestead.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 14. Girth at breast height 12.62 m is a flared foot; 7 m from 3 m height. Alive September 2026 (iNaturalist, camphors on the estate).",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "swz_002",
+      "name": "Van der Stel's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 300 years",
+      "age_min": 300,
+      "age_max": 326,
+      "age_basis": "source",
+      "girth_cm": 1073,
+      "height_m": 14,
+      "location": {
+        "address": "Vergelegen Wine Estate, Lourensford Road, Somerset West",
+        "latitude": -34.076,
+        "longitude": 18.889867,
+        "neighbourhood": "Vergelegen"
+      },
+      "story": "South Africa's champion tree register calls this the largest and oldest oak in the country. It was planted some three centuries ago, when Willem Adriaan van der Stel, governor of the Cape, farmed at Vergelegen. It is only 14 metres tall, but its trunk is 10.73 metres round.",
+      "how_to_recognise": "You can recognise it by the trunk, 10.73 metres round, under a crown only 14 metres high. It stands about a hundred metres north of the camphor trees.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://vergelegen.co.za/contact",
+        "https://www.inaturalist.org/observations/76926407"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 42, Van der Stel's Oak Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Paid entry. Vergelegen wine estate is open daily 08:30 to 17:00, last entry 16:00, at R40 a person and R20 for pensioners and scholars (December 2026).",
+      "paid_entry": true,
+      "location_precision": "confirmed",
+      "pin_source": "The champion tree register's coordinate, 7 m from a GPS photograph taken at the tree on 2021-05-03 (iNaturalist 76926407, 8 m accuracy).",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 42. The observer writes 'planted between 1700 and 1706'; the register only 'three centuries ago'. Last seen May 2021. Photographs non-commercial or CC BY-SA 3.0.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

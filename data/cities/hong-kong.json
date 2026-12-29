@@ -459,14 +459,17 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E6%B5%B7%E9%98%B2%E9%81%93_Haiphong_Road_%E6%A8%9F%E6%A8%B9_Camphora_trees_March_2021_SS2_13.jpg",
+        "url": "https://ancienttrees.app/photos/hkg_009-the-camphor-of-kowloon-park-drive.jpg",
         "license": "CC BY-SA 4.0",
-        "attribution": "Keun PAgosau LVHSOVH, via Wikimedia Commons",
-        "status": "held",
-        "note": "Big camphor well framed on a bank above the road, but the file names Haiphong Road rather than the playground and our own entry records a second camphor standing with ours",
-        "width": 4128,
-        "height": 3096,
-        "taken_month": 3
+        "attribution": "Keun PAgosau LVHSOVH, via Wikimedia Commons, cropped",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E6%B5%B7%E9%98%B2%E9%81%93_Haiphong_Road_%E6%A8%9F%E6%A8%B9_Camphora_trees_March_2021_SS2_13.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E6%B5%B7%E9%98%B2%E9%81%93_Haiphong_Road_%E6%A8%9F%E6%A8%B9_Camphora_trees_March_2021_SS2_13.jpg",
+        "status": "approved",
+        "width": 1917,
+        "height": 2000,
+        "taken_month": 3,
+        "season_seen": "green",
+        "note": "2026-12-29: held until now for a possible mix-up, settled on the register's order along Haiphong Road: YTM/11 (camphor), YTM/10 (banyan) and YTM/9 (camphor) stand east of the flyover, YTM/13 is the low leaning one 41 m west; the camphor directly west of the flyover is YTM/12, 12 m from the camera's own fix. Cropped to leave out the passers-by."
       },
       "height_m": 16.0,
       "verify_notes": "Height 16.0 m from the hongkong-ovt register, matched on our own pin (0 m away).",
@@ -533,7 +536,8 @@
       "verified_sources": [
         "https://ovt.greening.gov.hk/detail.aspx?id=573&m=12",
         "https://www.greening.gov.hk/en/community-outreach/qrcode-tree-labels/index_id_73.html",
-        "https://urbantreesoftheworld.com/2017/05/07/indian-rubber-trees-on-victoria-peak/"
+        "https://urbantreesoftheworld.com/2017/05/07/indian-rubber-trees-on-victoria-peak/",
+        "https://www.inaturalist.org/observations/355993545"
       ],
       "official_register": {
         "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD CW/134",
@@ -541,16 +545,24 @@
       },
       "access": "Free. Lugard Road is a public footpath (part of Hong Kong Trail section 1), open at all hours; the tree grows across the path.",
       "transport": "About 1 km straight-line west of the Peak Tower and Peak Tram upper terminus along Lugard Road (a level walk); Peak Tram from Garden Road, Central.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "Lugard Road runs right through this rubber fig. Roots dropped from the branches, reached the ground and thickened into trunks of their own. Together they measure five metres across, the widest trunk on Hong Kong's register of old and valuable trees. An ordinary tree of this species has a trunk 25 to 40 centimetres across.\n\nIt is 25 metres tall and its age is not recorded. Rubber figs come from north-east India and South-east Asia. They were once tapped for latex on plantations, until the poor quality of the rubber ended the trade.",
       "how_to_recognise": "You can recognise it by its trunks, aerial roots grown into a mass five metres across that spans the footpath. It stands on Lugard Road, about a kilometre west of the Peak Tower.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
-      }
+        "url": "https://ancienttrees.app/photos/hkg_011-the-rubber-fig-of-lugard-road.jpg",
+        "license": "CC0",
+        "attribution": "GAOSJ kwoaM MAOWE, via Wikimedia Commons, cropped",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:HK_Tai_Ping_Shan_%E5%A4%AA%E5%B9%B3%E5%B1%B1_%E5%B1%B1%E9%A0%82_Peak_Victoria_%E7%9B%A7%E5%90%89%E9%81%93_Lugard_Road_trees_n_visitors_Sunday_morning_October_2026_N13P_19.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HK_Tai_Ping_Shan_%E5%A4%AA%E5%B9%B3%E5%B1%B1_%E5%B1%B1%E9%A0%82_Peak_Victoria_%E7%9B%A7%E5%90%89%E9%81%93_Lugard_Road_trees_n_visitors_Sunday_morning_October_2026_N13P_19.jpg",
+        "status": "approved",
+        "width": 1659,
+        "height": 2000,
+        "taken_month": 10,
+        "season_seen": "green",
+        "note": "2026-12-29: viewed. Same tree: the lamp post 16716, the yellow police sign and the information board in the full frame stand in geotagged iNaturalist photographs 14 to 35 m from the register point. Cropped to leave out the walkers and the camera text."
+      },
+      "pin_source": "Register coordinate for LCSD CW/134; iNaturalist observations of this rubber fig stand 3 m (419786949), 8 m (355993545) and 13 m (411919927) from it, each with GPS accuracy 4 m."
     },
     {
       "id": "hkg_012",
@@ -575,7 +587,7 @@
       },
       "access": "Free. Hong Kong Park outdoor areas are open 6:00 to 23:00 daily; the tree stands outside the Tai Chi Garden wall.",
       "transport": "MTR Admiralty, Exit C1, then through Pacific Place and up the escalators to the park (about 10 minutes).",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "This fig is 20 metres tall and 34 metres wide. The trunk is 2.71 metres across. On the government's register of old and valuable trees, only one tree in Central and Western district is thicker, the rubber fig on Lugard Road.\n\nIt is a big-leaved fig, a species native to Hong Kong, and unlike the other local banyans it drops its leaves. Its age is not recorded. A few metres away, three more registered trees grow straight out of stone walls.",
       "how_to_recognise": "You can recognise it by its crown, 34 metres wide over a trunk 2.71 metres through, the thickest registered trunk in the park. It stands just outside the wall of Hong Kong Park's Tai Chi Garden.",
@@ -584,7 +596,8 @@
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "pin_source": "Register coordinate for LCSD CW/103; one round crown of about 30 m stands alone exactly on it on the Lands Department aerial imagery (mapapi.geodata.gov.hk, viewed 2026-12-29), and the register gives this tree a crown of 34 m."
     },
     {
       "id": "hkg_013",
@@ -601,7 +614,8 @@
       },
       "verified_sources": [
         "https://ovt.greening.gov.hk/detail.aspx?id=495&m=12",
-        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://www.inaturalist.org/observations/225258237"
       ],
       "official_register": {
         "name": "Register of Old and Valuable Trees (Hong Kong Government), no. ARCHSD CW/39",
@@ -609,7 +623,7 @@
       },
       "access": "Free. Hong Kong Park outdoor areas open 6:00 to 23:00 daily.",
       "transport": "MTR Admiralty, Exit C1, through Pacific Place and up the escalators (about 10 minutes).",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "This is the tallest of the registered banyans in Hong Kong Park, at 28 metres, and its crown is the widest too, 35 metres. The trunk is 1.78 metres across, almost a metre less than that of the big-leaved fig 70 metres away.\n\nIt is an Indian laurel fig, the same species as the King Banyan in Kowloon Park. The government has it on its register of old and valuable trees, without an age. It was last inspected in August 2026.",
       "how_to_recognise": "You can recognise it by its height: at 28 metres it is the tallest of Hong Kong Park's registered banyans, with the widest crown, 35 metres. It stands about 70 metres from the big-leaved fig by the Tai Chi Garden.",
@@ -618,7 +632,8 @@
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "pin_source": "Register coordinate for ARCHSD CW/39; an iNaturalist photograph of a massive banyan on the slope (225258237, GPS accuracy 4 m) stands 17 m from it; no other registered banyan within 28 m has a trunk over 65 cm."
     },
     {
       "id": "hkg_014",
@@ -635,7 +650,8 @@
       },
       "verified_sources": [
         "https://ovt.greening.gov.hk/detail.aspx?id=492&m=12",
-        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://www.inaturalist.org/observations/268344767"
       ],
       "official_register": {
         "name": "Register of Old and Valuable Trees (Hong Kong Government), no. ARCHSD CW/36",
@@ -643,7 +659,7 @@
       },
       "access": "Free. Hong Kong Park outdoor areas open 6:00 to 23:00 daily.",
       "transport": "MTR Admiralty, Exit C1, through Pacific Place and up the escalators (about 10 minutes).",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "The road past this park is called Cotton Tree Drive, and this is a cotton tree. The other name is kapok. It flowers in late winter on bare branches, after the leaves have dropped.\n\nThis one is 23 metres tall, on a trunk only 86 centimetres across and with a crown 15 metres wide, much slimmer than the banyans around it. Nothing on record says the road was named after this particular tree, and its age is not known. A second registered kapok in the park is seven metres shorter.",
       "how_to_recognise": "You can recognise it by its slim trunk, 86 centimetres through, rising 23 metres among much wider banyans and figs. It stands in Hong Kong Park, the taller of the park's two registered kapoks.",
@@ -652,7 +668,8 @@
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "pin_source": "Register coordinate for ARCHSD CW/36; an iNaturalist photograph of a mature kapok beside the concrete building (268344767) stands 14 m from it, and the crown stands against that building on the Lands Department aerial imagery (mapapi.geodata.gov.hk, viewed 2026-12-29)."
     },
     {
       "id": "hkg_015",
@@ -684,12 +701,34 @@
       "story": "For decades this tree stood in a government car park. Now it grows up through two levels of a hotel. The Murray Building went up beside it in 1969 as government offices, and in January 2018 it opened as a hotel after four years of building work. The car park became the forecourt, with a podium above, and the tree goes through both.\n\nIt is a pink and white shower tree, 17 metres tall with a trunk just over a metre across. Hong Kong's Secretary for Development, who once had an office in the building, wrote that the tree is over a hundred years old and that its health had been only so-so. It came through the building work, and it was in flower in May 2022.",
       "how_to_recognise": "You can recognise it by its trunk rising through two levels, the hotel forecourt and the podium above it. It stands in the open area outside the lobby of The Murray, 22 Cotton Tree Drive.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/hkg_015-the-pink-shower-tree-of-the-murray.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lord Jaraxxus, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E6%B8%AF%E7%BE%8E%E5%88%A9%E9%85%92%E5%BA%97_The_Murray_%E7%AF%80%E6%9E%9C%E6%B1%BA%E6%98%8E_Cassia_Javanica%2C_2021.04.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/%E9%A6%99%E6%B8%AF%E7%BE%8E%E5%88%A9%E9%85%92%E5%BA%97_The_Murray_%E7%AF%80%E6%9E%9C%E6%B1%BA%E6%98%8E_Cassia_Javanica%2C_2021.04.jpg",
+        "status": "approved",
+        "width": 2000,
+        "height": 1333,
+        "taken_month": 4,
+        "season_seen": "blossom",
+        "note": "2026-12-29: viewed. In flower on 25 April 2021 before the hotel's white arches, named in the file; the only registered pink shower tree there."
       },
-      "pin_source": "Register coordinate for LANDSD(LEASED) CW/1; an HKU Digital Arboretum video at the tree (2022) is placed 6 m from it."
+      "pin_source": "Register coordinate for LANDSD(LEASED) CW/1; an HKU Digital Arboretum video at the tree (2022) is placed 6 m from it.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hkg_015-the-pink-shower-tree-of-the-murray-second.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Lord Jaraxxus, via Wikimedia Commons",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E6%B8%AF%E7%BE%8E%E5%88%A9%E9%85%92%E5%BA%97_The_Murray_%E7%AF%80%E6%9E%9C%E6%B1%BA%E6%98%8E_Cassia_Javanica_%E7%89%B9%E5%AF%AB_Close-up%2C_2021.04.jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E9%A6%99%E6%B8%AF%E7%BE%8E%E5%88%A9%E9%85%92%E5%BA%97_The_Murray_%E7%AF%80%E6%9E%9C%E6%B1%BA%E6%98%8E_Cassia_Javanica_%E7%89%B9%E5%AF%AB_Close-up%2C_2021.04.jpg",
+          "status": "approved",
+          "width": 2000,
+          "height": 1333,
+          "taken_month": 4,
+          "season_seen": "blossom",
+          "note": "2026-12-29: the blossom from close by, same photographer, same morning."
+        }
+      ]
     },
     {
       "id": "hkg_016",
@@ -706,7 +745,8 @@
       },
       "verified_sources": [
         "https://ovt.greening.gov.hk/detail.aspx?id=487&m=12",
-        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://www.inaturalist.org/observations/213063269"
       ],
       "official_register": {
         "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD CW/79",
@@ -714,7 +754,7 @@
       },
       "access": "Free. Roadside tree on a public road (Garden Road), visible from the pavement at all hours.",
       "transport": "Garden Road is a 10 to 15 minute walk from MTR Central or Admiralty (estimate); Peak Tram lower terminus is about 150 m away.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "Two other registered banyans on Garden Road have been removed, one of them with a trunk 2.1 metres across. This one is left, beside St. John's Building, with traffic and pavement around it.\n\nIt is an Indian laurel fig, 22 metres tall, with a trunk 1.56 metres across and a crown of 24 metres. When it was planted is not recorded. It was last inspected in September 2026. Two slightly smaller banyans on the register stand about 90 metres away, at the corner of Lower Albert Road.",
       "how_to_recognise": "You can recognise it by its trunk, 1.56 metres through, on the pavement beside St. John's Building. The two smaller registered banyans are about 90 metres north-east, at the Lower Albert Road junction.",
@@ -723,7 +763,8 @@
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "pin_source": "Register coordinate for LCSD CW/79; iNaturalist observations of the banyan in front of St. John's Building stand 9 m (80324822) and 16 m (213063269) from it."
     },
     {
       "id": "hkg_017",
@@ -780,7 +821,8 @@
       },
       "verified_sources": [
         "https://ovt.greening.gov.hk/detail.aspx?id=483&m=12",
-        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://www.inaturalist.org/observations/76013807"
       ],
       "official_register": {
         "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD CW/68",
@@ -788,7 +830,7 @@
       },
       "access": "Free. LCSD public garden; the aviary and greenhouses may keep shorter hours than the grounds.",
       "transport": "About 15 minutes' walk uphill from MTR Central along Garden Road / Upper Albert Road (estimate); several buses stop on Albany Road.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "Braces and cables hold this camphor tree up. It is 18 metres tall, with a crown 16 metres wide and a trunk 1.46 metres across at chest height, and it is on the government's register of old and valuable trees. When it was planted is not recorded.\n\nSeveral trees in these gardens are on that register. Two of them have been removed, one of them a Parkia. The camphor was last inspected in July 2026 and was alive.",
       "how_to_recognise": "You can recognise it by the braces and cables that support it, on a trunk 1.46 metres through. It stands near the octagonal pavilion in the Hong Kong Zoological and Botanical Gardens.",
@@ -797,7 +839,8 @@
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "pin_source": "Register coordinate for LCSD CW/68; iNaturalist observations of this camphor stand 2 m (76013807, GPS accuracy 7 m), 10 m (158560353, 4 m) and 11 m (114150778) from it."
     },
     {
       "id": "hkg_019",
@@ -814,7 +857,8 @@
       },
       "verified_sources": [
         "https://ovt.greening.gov.hk/detail.aspx?id=779&m=12",
-        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://www.inaturalist.org/observations/68718105"
       ],
       "official_register": {
         "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD KWT/3",
@@ -822,7 +866,7 @@
       },
       "access": "Free. A public LCSD sitting-out area beside Castle Peak Road (Kwai Chung section).",
       "transport": "About 1 km straight-line from Kwai Hing MTR station (Tsuen Wan line), uphill on the Castle Peak Road side.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "story": "This rubber fig is 32 metres tall with a crown 43 metres wide, and it grows in a small sitting-out area beside a busy road. It is the tallest of its kind on Hong Kong's register of old and valuable trees, where no age is given for it.\n\nThe trunk is 4.85 metres across, made up of a mass of stems that began as aerial roots. Only the rubber fig on Lugard Road, on the Peak, has a wider one, by 15 centimetres. That tree is better known, because a footpath on the Hong Kong Trail runs through it, but it is seven metres shorter.",
       "how_to_recognise": "You can recognise it by its size: 32 metres tall, a crown 43 metres wide and a trunk mass of aerial roots 4.85 metres across. It stands in the Castle Peak Road Sitting-out Area, Kwai Chung.",
@@ -831,7 +875,8 @@
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "pin_source": "Register coordinate for LCSD KWT/3; it sits in the middle of one broad crown between the two flyovers on the Lands Department aerial imagery (mapapi.geodata.gov.hk, viewed 2026-12-29), and iNaturalist photographs (68718105) show the giant rubber fig there."
     },
     {
       "id": "hkg_020",
@@ -888,7 +933,8 @@
       "verified_sources": [
         "https://ovt.greening.gov.hk/detail.aspx?id=397&m=12",
         "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
-        "https://en.wikipedia.org/wiki/Blackhead_Point"
+        "https://en.wikipedia.org/wiki/Blackhead_Point",
+        "https://www.inaturalist.org/observations/114177893"
       ],
       "official_register": {
         "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD YTM/40",
@@ -896,16 +942,24 @@
       },
       "access": "Free. Signal Hill Garden is an LCSD public garden. The tree is on a slope beside the access road and may be easier to see from the road than from close by.",
       "transport": "About 10 minutes' walk from MTR Tsim Sha Tsui (estimate; the garden is above Salisbury Road / Minden Row).",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "The hill this banyan grows on used to be a cape. It was called Blackhead Point, and the sea came up to it until land reclamation moved the shore of Tsim Sha Tsui further out.\n\nThe tower at the top was built in 1907. From 1908 to 1933 a ball dropped from its mast once or twice a day, so that ships' officers in the harbour could set their chronometers. In the Second World War ammunition was stored there, and since 2015 the tower has been a monument.\n\nThe tree is an Indian laurel fig of unknown age, 18 metres tall, with a trunk 1.95 metres across and a crown 21 metres wide.",
       "how_to_recognise": "You can recognise it by its trunk, 1.95 metres through, on the slope beside the access road off Minden Row. It stands below the Signal Hill Tower, the red-brick time-ball tower at the top of the garden.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
-      }
+        "url": "https://ancienttrees.app/photos/hkg_021-the-banyan-of-signal-hill-garden.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "MICDWIM YAINZ RPMMO, via Wikimedia Commons, cropped",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E7%B7%AC%E7%94%B8%E8%87%BA_Minden_Row_December_2022_Px3_09.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E7%B7%AC%E7%94%B8%E8%87%BA_Minden_Row_December_2022_Px3_09.jpg",
+        "status": "approved",
+        "width": 2000,
+        "height": 1379,
+        "taken_month": 12,
+        "season_seen": "green",
+        "note": "2026-12-29: viewed. The banyan on the slope at the Minden Row entrance of Signal Hill Garden, whose sign is in the full frame, as the register describes it; the same rock slope and blue hoarding are in an iNaturalist photograph 16 m from the register point. Cropped to leave out the refuse station below it."
+      },
+      "pin_source": "Register coordinate for LCSD YTM/40; an iNaturalist photograph of a big banyan on the slope (114177893) stands 16 m from it."
     },
     {
       "id": "hkg_022",
@@ -1005,6 +1059,78 @@
           "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
           "sighting_id": "d41e52df-b380-4248-9b69-23c41bc49a23-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "hkg_023",
+      "name": "The Banyan of Pak Tai Temple",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "location": {
+        "address": "Beside Pak Tai Temple (Yuk Hui Temple), Lung On Street, Wan Chai",
+        "latitude": 22.27306,
+        "longitude": 114.17405,
+        "neighbourhood": "Wan Chai"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The photograph's own location (submission 2200)."
+      },
+      "story": "The temple this banyan leans over keeps a statue of the god Pak Tai with the year 1603 on it. The tree has let its roots down from the branches in curtains, and many have reached the ground and thickened into trunks of their own. The temple was begun in 1862 and finished a year later. How old the banyan is, nobody has written down that we could find.",
+      "how_to_recognise": "The big banyan beside the temple, a column of hanging roots behind a small white pavilion with a green roof. A small tag on it reads T01.",
+      "access": "Free to see from the temple forecourt on Lung On Street. The temple is open daily from 8:00 to 17:00.",
+      "verified_sources": [
+        "Tag on the trunk reading T01, photographed by a reader 2026-12-06",
+        "https://www.devb.gov.hk/en/home/my_blog/index_id_375.html (Development Bureau: the temple built 1862 to 1863, the statue of 1603)",
+        "https://digitalrepository.lib.hku.hk/catalog/cc08pt94x (HKU: a venerable banyan overlooks the temple)",
+        "https://i-discoverasia.com/walks/ding-ding/locations/wan-chai-pak-tai-temple (banyans at the temple, opening hours)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 session: sent by a reader through the app 2026-12-06 (submission 2200). Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there. Photograph viewed: the whole banyan above the temple forecourt, a thick bundle of aerial roots grown into a trunk, people walking past, daylight, colour. Species: the reader's 'likely Ficus microcarpa', and the dense curtains of aerial roots and small glossy leaves in the photographs fit it; no register names this tree. NOT register entry HYD WCH/2, a Ficus virens on a retaining wall on Kennedy Street, 34 m away. Tag: 'T01'. Plaque at the gate is the temple's: 'Declared Monument, Yuk Hui Temple'.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+        "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+        "note": "Sent through the app 2026-12-06; viewed and approved 2026-12-29: the whole banyan above the temple forecourt, a thick bundle of aerial roots grown into a trunk, people walking past, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+          "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1-extra-1",
+          "note": "The same reader's further photograph, viewed 2026-12-29. Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+          "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1-extra-3",
+          "note": "The same reader's further photograph, viewed 2026-12-29. Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

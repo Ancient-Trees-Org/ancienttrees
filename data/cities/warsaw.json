@@ -120,10 +120,17 @@
       "access": "Free, public street, open at any time",
       "transport": "Tram or bus to Ochota, then a short walk, roughly 15-20 minutes from the centre",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Pomnik_barykada_wrze%C5%9Bnia_bez_tablic_27ix_topola_obro%C5%84c%C3%B3w.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Panek, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 4396,
+        "height": 3340,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The poplar in full leaf behind the Barykada Wrzesnia monument, named in the caption, geotag 53 m from the pin."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -192,8 +199,8 @@
       "age_max": 156,
       "location": {
         "address": "Corner of ul. Raclawicka and ul. Baluckiego, Stary Mokotow",
-        "latitude": 52.2018726,
-        "longitude": 21.0204314,
+        "latitude": 52.19929936378451,
+        "longitude": 21.020784461584263,
         "neighbourhood": "Stary Mokotow"
       },
       "story": "Local tradition says this pear tree was planted in 1870 to mark the arrival of Walenty Ciechomski on this corner. He was a veteran of the 1863 uprising against Russian rule and the last village administrator of Mokotow before it became part of Warsaw. His gravestone at Sluzew cemetery still gives him that title.\n\nHistorians have their doubts. A pear is an odd choice for a memorial, and the tree may not be old enough for 1870. They think it more likely that it seeded itself here later and got Ciechomski's name afterwards. It is protected as a natural monument.",
@@ -206,13 +213,20 @@
       "access": "Free, public street corner, open at any time",
       "transport": "Tram or bus to Stary Mokotow, then a short walk, roughly 15-20 minutes from the centre",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Grusza_Walentego_Ciechomskiego.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lukasz Szymankiewicz, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 960,
+        "height": 720,
+        "taken_month": 3,
+        "season_seen": "bare",
+        "note": "The pear alone on its street corner, named in the caption, geotag 5 m from the register's own point."
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "how_to_recognise": "You can recognise it by where it stands, a pear tree on the street corner where Raclawicka meets Baluckiego, which is an odd thing to find on a Warsaw pavement.",
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",
@@ -225,7 +239,8 @@
         ],
         "label": "late April, when Ciechomski's Pear is a froth of white blossom",
         "kind": "flowers"
-      }
+      },
+      "verify_notes": "Pin moved 286 m on 2026-12-29 to the register point (CRFOP PL.ZIPOP.1393.PP.1465011.2989); a Commons photograph of the pear is geotagged 5 m from it."
     },
     {
       "id": "war_006",
@@ -250,10 +265,17 @@
       "access": "Free, the park gardens are open daily to the public at no charge (only some buildings/museum interiors are ticketed)",
       "transport": "Bus or tram to Lazienki Krolewskie, short walk within the park to the New Orangery area",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Royal_oaks_in_Warsaw.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Drumeros, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1024,
+        "height": 768,
+        "taken_month": 9,
+        "season_seen": "green",
+        "note": "Both oaks side by side on their lawn in Lazienki, named in the caption."
       },
       "curation_status": "flagged",
       "notes": "Two oaks, both protected, both at this spot per register + Lazienki Museum's own page (girth 450cm, height 28m, 'almost two centuries'). Museum page says 'Romantic Garden', register says 'near the New Orangery'; both real, closely-sited features inside the same park, very likely the same pair, not asserted as identical beyond that since no single source states it explicitly.",
@@ -382,13 +404,17 @@
       "access": "Free, the park is open daily to the public at no charge",
       "transport": "Tram or bus to Dolna/Pulawska, short walk into the park",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dab_szypulkowy_pomnik_przyrody_Morskie_Oko_Warszawa_palac_Szustra.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Emptywords, via Wikimedia Commons",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154524242/large.jpeg",
+        "license": "CC BY",
+        "attribution": "Marcin Jasiński, via iNaturalist",
         "status": "approved",
-        "width": 3785,
-        "height": 2838,
-        "taken_month": 5
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 9,
+        "season_seen": "green",
+        "note": "An old forked oak with others of the group behind it; the second frame of the same observation shows the POMNIK PRZYRODY plate, and it was taken 10 m from one of the five register points."
       },
       "curation_status": "flagged",
       "notes": "Register (INSPIRE PL.ZIPOP.1393.PP.1465011.2969) designates five oaks as one 1978 listing at Palac Szustra / Park Morskie Oko; single coordinate covers the group. Warsaw's own park page (eko.um.warszawa.pl) and zabytek.pl's heritage record independently confirm a protected oak stands beside the palace within the public park, which is the second, tree-relevant source. No age or girth documented anywhere found; access is not in question, the palace sits inside a public municipal park.",
@@ -848,11 +874,14 @@
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dab_szypulkowy_pomnik_przyrody_Morskie_Oko_Warszawa_palac_Szustra.jpg",
         "license": "CC BY-SA 4.0",
         "attribution": "Emptywords, via Wikimedia Commons",
-        "status": "held",
-        "note": "Good in-leaf oak by the Szustra palace wall, but register number blank and five Szustra Oaks stand within metres; cannot tell which trunk.",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
         "width": 3785,
         "height": 2838,
-        "taken_month": 5
+        "taken_month": 5,
+        "season_seen": "green",
+        "note": "Whole oak in leaf with the palace wall beside it. The Polish list of Warsaw monuments shows this photograph for register no. 3046, our oak, and another one for the five Szustra oaks; that settles the earlier hold."
       },
       "how_to_recognise": "You can recognise it as the one oak registered separately from the five named Szustra Oaks nearby, thirty metres east of the palace. It stands in Park Promenada-Morskie Oko.",
       "best_time": {
@@ -901,10 +930,17 @@
         "kind": "fruit"
       },
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Skwer_ziemi_anio%C5%82%C3%B3w.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Panek, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3421,
+        "height": 4467,
+        "taken_month": 4,
+        "season_seen": "bare",
+        "note": "The whole bare oak with the street sign Ziemi Aniolow in the frame."
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1465011.3143",
@@ -975,10 +1011,17 @@
       "story": "This white poplar is nearly five metres round, 498 centimetres to be exact, and 32 metres tall. It has been protected since 30 December 1987. A wych elm and a silver maple within about 150 metres of it are protected too, which makes three natural monuments in one neighbourhood park.\n\nThe leaves are white and felted underneath, so the crown flashes silver when the wind turns them. The bark is pale with dark diamond-shaped marks.",
       "how_to_recognise": "You can recognise it by the leaves, felted white underneath so the crown flickers silver in wind, above a trunk 498 centimetres round and 32 metres tall. It stands at the southern end of the park, near the sports field.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pomnikowa_topola_w_parku_malickiego.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Panek, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1704,
+        "height": 2272,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The great forked trunk and low crown, named in the caption, from the tree's own category."
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1465011.3290",
@@ -1046,7 +1089,20 @@
         "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",
         "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1465011.4530"
       },
-      "height_m": 17.5
+      "height_m": 17.5,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Klon_park_malickiego_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Panek, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 4505,
+        "height": 3378,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The whole maple over the pond; caption gives our girth of 502 cm."
+      }
     },
     {
       "id": "war_026",
@@ -1595,13 +1651,20 @@
       "transport": "Mokotów, Górny Mokotów area. Take a bus or tram along ul. Puławska or ul. Rakowiecka, then walk a short way.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Pedunculate oak spreads. These two go straight up, narrow and tight as poplars, because they are Quercus robur 'Fastigiata', a naturally occurring upright form that gardeners have propagated since the nineteenth century for exactly this shape. Warsaw protected the pair on 2 July 2013 at one address on ul. Lowicka, and measured them separately rather than as a clump: this one 22 metres tall on a trunk 270 centimetres round, its companion taller at 25 metres and slimmer at 245.\n\nThe university botanical garden has two of the same cultivar flanking an entrance about 1.7 kilometres north, and the effect is identical in both places. An oak that reads as a column instead of a canopy stops anyone who knows what an oak is supposed to look like.\n\nNobody has dated these two. Fastigiate oaks went into European gardens and streets right through the nineteenth and twentieth centuries, which is a period rather than a year, so no figure goes here.\n\nOne useful detail comes from the photograph in the city's records: it was taken from the pavement of ul. Narbutta. You can see both trees from the street corner without entering the courtyard at Lowicka 52, which matters, because whether a visitor can walk up to the trunks themselves is the one thing about this pair we have not established.",
+      "story": "Pedunculate oak spreads. These two go straight up, narrow and tight as poplars, because they are Quercus robur 'Fastigiata', a naturally occurring upright form that gardeners have propagated since the nineteenth century for exactly this shape. Warsaw protected the pair on 2 July 2013 at one address on ul. Lowicka, and measured them separately rather than as a clump. This one is 22 metres tall on a trunk 270 centimetres round, its companion taller at 25 metres and slimmer at 245.\n\nThe university botanical garden has two of the same cultivar flanking an entrance about 1.7 kilometres north, and the effect is identical in both places. An oak that reads as a column instead of a canopy stops anyone who knows what an oak is supposed to look like.\n\nNobody has dated these two. Fastigiate oaks went into European gardens and streets right through the nineteenth and twentieth centuries, which is a period rather than a year, so no figure goes here.\n\nThe photograph in the city's records was taken from the pavement of ul. Narbutta. You can see both trees from the street corner without entering the courtyard at Lowicka 52, which matters, because whether a visitor can walk up to the trunks themselves is the one thing about this pair we have not established.",
       "how_to_recognise": "You can recognise them by their shape, two oaks grown narrow and upright like poplars instead of spreading a crown. They stand in the courtyard at ul. Lowicka 52, visible from the corner of ul. Narbutta.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pomnikowe_d%C4%99by_przy_ul._%C5%81owickiej_52_w_Warszawie_widok_z_ulicy_Narbutta_2025.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Adrian Grycuk, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 4912,
+        "height": 7360,
+        "taken_month": 4,
+        "season_seen": "green",
+        "note": "Both columnar oaks from ul. Narbutta, address in the caption."
       },
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (GDOS), pomnik przyrody",

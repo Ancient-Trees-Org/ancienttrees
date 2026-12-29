@@ -1,0 +1,63 @@
+{
+  "city": "Kočevska Reka",
+  "country": "Slovenia",
+  "status": "needs_curation",
+  "intro": "Kočevska Reka is a village in the forests of southern Slovenia. By its church stands the thickest walnut in the country. The trunk is 434 centimetres round and only about ten metres high. Walnuts like warmth and this is one of the colder parts of Slovenia, so it is a surprising place to find the thickest one in the country.",
+  "meta_description": "The walnut of Kočevska Reka, 434 centimetres round, the thickest known in Slovenia, in a region too cold for walnuts.",
+  "question_meta": "The walnut of Kočevska Reka, 434 centimetres round, the thickest known in Slovenia, in a region too cold for walnuts.",
+  "question_answer": "The tree to see in Kočevska Reka is the walnut by the church, 434 centimetres round.",
+  "question_context": "The Kočevje region is cold, and walnuts like warmth. Trees do sometimes reach their greatest size at the very edge of where they can grow. That is how the forester Robert Brus explains this one. Robert Brus teaches at the forestry department in Ljubljana and included the walnut in a series on great trees that feed the bees. He gives it as 434 centimetres round and ten metres high. Four hundred years would be a remarkable age for a walnut, a kind of tree that seldom lives so long, so please read that figure with some care. Slovenia keeps a national register of natural values, and single trees are part of it. A tree is chosen mostly for its size, and the trunk is measured 1.3 metres above the ground. More than 1,800 entries are trees, groups of trees or avenues, and about 390 of them count as nationally important.",
+  "faq": [
+    {
+      "q": "How old is the walnut?",
+      "a": "The local tourist board says more than 400 years."
+    }
+  ],
+  "hero_tree_id": "kcr_001",
+  "trees": [
+    {
+      "id": "kcr_001",
+      "name": "The Walnut of Kočevska Reka",
+      "species": "Common Walnut (Juglans regia)",
+      "age_estimate": "over 400 years, by the tourist board",
+      "age_min": 400,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 434,
+      "height_m": 10,
+      "location": {
+        "address": "By the church, Kočevska Reka",
+        "latitude": 45.57519,
+        "longitude": 14.800774,
+        "neighbourhood": "Kočevska Reka"
+      },
+      "story": "Walnuts like warmth, and the Kočevje region is one of the colder parts of Slovenia. Yet the thickest walnut known in the country grows here, 434 centimetres round, in the middle of the village by the church. The forester Robert Brus says that trees often reach their greatest size at the very edge of where they can live. The local tourist board puts its age at more than 400 years.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.34 metres round under a crown only about ten metres high. It stands by the church in the middle of the village.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 1905)",
+        "https://www.dlib.si/details/URN:NBN:SI:DOC-LVNVJNM2",
+        "https://buy.kocevsko.com/en/poi/the-thickest-walnut-tree-in-slovenia"
+      ],
+      "access": "Free, in the middle of the village.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 1905: Kočevska Reka - oreh, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "OpenStreetMap tree node",
+        "source": "OSM node 'Oreh v Kočevski Reki'",
+        "date": "2026-12-29",
+        "note": "The register of natural values puts the tree within 15 metres of the same point."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "400 years is very old for a walnut and rests on the tourist board alone. The photograph on Commons is CC BY 3.0, not usable."
+    }
+  ]
+}

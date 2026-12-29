@@ -86,7 +86,7 @@
         <item>noordwest</item>
     </string-array>
     <string name="cf_your_tree_at">Je boom · %1$s</string>
-    <string name="cf_added_title">Toegevoegd aan je bomen</string>
+    <string name="cf_added_title">Je boom is opgeslagen</string>
     <string name="pin_address_search">Zoek een plaats of adres</string>
     <string name="pin_address_none">Geen adres gevonden. Schuif de kaart naar de plek.</string>
     <string name="pin_address_coords">Coördinaten</string>

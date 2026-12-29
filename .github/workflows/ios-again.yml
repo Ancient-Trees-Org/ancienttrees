@@ -13,6 +13,10 @@ permissions:
   checks: read
   contents: read
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   again:
     if: github.event.workflow_run.conclusion != 'success'

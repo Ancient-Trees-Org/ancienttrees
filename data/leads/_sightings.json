@@ -5753,11 +5753,11 @@
    "photo": null,
    "extra_files": [],
    "nearest_published_m": null,
-   "status": "held",
-   "hold": "dead",
-   "why": "App submission 936 (2026-11-16), text only, no photograph, pin placed by hand. The reader writes that this chestnut has been dead for many years but still sends shivers down their spine. Under the standing-dead rule (Hidde, 2026-11-17) it goes live once a photograph shows it standing and striking; held as `dead` only for want of that photo. The reply asks for one (drafts/reply-reader-936-2026-11-17.md, waiting for Hidde's yes). The living forest around it is a lead in data/leads/karystos.json.",
+   "status": "published",
+   "why": "Photographs found in storage and viewed 2026-12-29: a whole standing dead chestnut, grey and bare, leaning with a thick fluted trunk and swept branches on an open stony slope, the sea far below, daylight, colour. Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there.",
    "seen": "2026-11-17",
-   "judged": "2026-11-17"
+   "judged": "2026-12-29",
+   "published_as": "karystos/kys_001"
   },
   {
    "sighting_id": "7ff766ff-d1dd-4ce6-b8dd-c685fb053743",
@@ -26046,7 +26046,7 @@
    "mine": false,
    "name": "California Pepper Tree",
    "unsure_among": null,
-   "species": null,
+   "species": "Peruvian Pepper (Schinus molle)",
    "age": null,
    "girth_cm": null,
    "girth_hugs": null,
@@ -26063,12 +26063,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "held",
-   "why": "Photograph shows a California pepper tree (Schinus molle) with a huge burled, gnarled trunk, a striking tree worth the walk. No GPS fix and no coordinate; the only place given is Petaluma's West Side. Petaluma's heritage tree register is not readable online (city site 403) and no web source names this tree, so it cannot be placed. 2026-12-28 mail reply (feedback 3243): the reader gave only the street, Eighth Street, no number, and wrote that it stands on private property; the photograph shows it on a lawn inside a wooden fence with a house behind, taken from inside the garden. Eighth Street runs well over a kilometre, so no spot can be pinned honestly, and nothing shows it can be seen from the street. Held not_public; the standard mail asks whether it can be seen from a street or path, which would also give the viewing spot for the pin.",
-   "not_public_evidence": "The reader's own reply says it stands on private property; the photograph shows a fenced private garden (lawn, garden bench, wooden fence, house behind).",
+   "status": "published",
+   "why": "A California pepper tree with a huge burled trunk, photograph viewed. The reader gave the street, Eighth Street, and private property. Hidde, 2026-12-29: no further question, estimate the place. Live with an approximate pin at the middle of the street.",
    "seen": "2026-12-28",
-   "hold": "not_public",
-   "judged": "2026-12-28"
+   "judged": "2026-12-29",
+   "published_as": "petaluma/pmc_001"
   },
   {
    "sighting_id": "c4e0577f-4b80-4153-acdf-25c0732307c1",
@@ -26634,6 +26633,173 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "mirbat/mrb_001"
+  },
+  {
+   "sighting_id": "7ecc7b6e-3561-409e-b5d8-d7de4ace712b",
+   "user_id": "p_c838434a1234a476b3f63e04",
+   "mine": false,
+   "name": "A tree in Bredevoort",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.9443077929,
+   "longitude": 6.61525560338786,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c838434a1234a476b3f63e04/7ECC7B6E-3561-409E-B5D8-D7DE4ACE712B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (netherlands-lrmb, Noorse esdoorn): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 51.944305,
+      "lng": 6.615361,
+      "source": "netherlands-lrmb",
+      "designation": "",
+      "name": "Noorse esdoorn",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 7.2
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: looking up from the gravel path at a bare tree with a dark, furrowed trunk knobbed with burrs and tufts of sprouts, on the bank of the water, a small label post at its foot (too small to read), a white eight-sided tea pavilion behind it, a smooth grey beech on the right, a yellow weeping willow across the water, overcast daylight, colour. One person far off by the pavilion, a speck at card size. Live as bredevoort/bdv_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "bredevoort/bdv_001"
+  },
+  {
+   "sighting_id": "b6abde74-c2b1-43a5-be88-04235ca3ba3a",
+   "user_id": "p_cad28a9a8b45022635f49d3c",
+   "mine": false,
+   "name": "Oak in Hässelby",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 59.3637218718229,
+   "longitude": 17.8502683431184,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_cad28a9a8b45022635f49d3c/B6ABDE74-C2B1-43A5-BE88-04235CA3BA3A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b6abde74-c2b1-43a5-be88-04235ca3ba3a-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (sweden-stockholm-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 59.363663,
+      "lng": 17.850259,
+      "source": "sweden-stockholm-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, Lansstyrelsen Stockholm inventory",
+      "name": "",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 546,
+      "height_m": null,
+      "distance_m": 6.6
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the lower trunk of a big bare oak beside a gravel path, deeply furrowed and mossy, splitting about two metres up into three great stems, a bin at the left, open park lawn, pitches and a tower block behind, blue sky, daylight, colour. No people at card size. Register oak LstAB.60009412 (546 cm) 7 m off. Live as stockholm/sto_020 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "stockholm/sto_020"
+  },
+  {
+   "sighting_id": "dfe89b8c-6825-4903-8097-4a578f90650e",
+   "user_id": "p_0b60c590628f46a49a24673b",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "aman",
+   "girth_cm": 855,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 31.2448338,
+   "longitude": 76.3203252,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_0b60c590628f46a49a24673b/DFE89B8C-6825-4903-8097-4A578F90650E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/dfe89b8c-6825-4903-8097-4a578f90650e-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "hold": "wrong_subject",
+   "judged": "2026-12-29",
+   "why": "wrong_subject: both photographs (lead and extra-1) show the inside of a room (a loudspeaker, a bed, a metal trunk, a carpet); no tree in either frame, so nothing to publish. Looked at both files.",
+   "seen": "2026-12-29"
+  },
+  {
+   "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+   "submission_id": 2200,
+   "user_id": "p_83b252f779cc6037a8bb01c4",
+   "mine": false,
+   "name": "The Banyan of Pak Tai Temple",
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "note": "",
+   "latitude": 22.27306,
+   "longitude": 114.17405,
+   "location_kind": "photo",
+   "photo": null,
+   "seen": "2026-12-29",
+   "status": "published",
+   "judged": "2026-12-29",
+   "published_as": "hong-kong/hkg_023",
+   "why": "Photographs found in storage and viewed 2026-12-29: the whole banyan above the temple forecourt, a thick bundle of aerial roots grown into a trunk, people walking past, daylight, colour. Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there."
+  },
+  {
+   "sighting_id": "51d34c55-5c1e-40f5-9362-0389de32d10a",
+   "submission_id": 2946,
+   "user_id": "p_295caeff712bf82da1299717",
+   "mine": false,
+   "name": "The Cypresses of Vipolže",
+   "species": "Mediterranean Cypress (Cupressus sempervirens)",
+   "note": "",
+   "latitude": 45.971894,
+   "longitude": 13.537369,
+   "location_kind": "placed",
+   "photo": null,
+   "seen": "2026-12-29",
+   "status": "published",
+   "judged": "2026-12-29",
+   "published_as": "vipolze/vpz_001",
+   "why": "Photographs found in storage and viewed 2026-12-29: a cypress with a huge fluted base dividing into many upright stems, green crowns, between slimmer cypresses on the grass before a railing, vineyards behind, daylight, colour. Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there."
   }
  ]
 }

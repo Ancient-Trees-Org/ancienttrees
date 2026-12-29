@@ -2,7 +2,7 @@
   "city": "Liverpool",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "In Calderstones Park, Allerton, stands the Allerton Oak, England's Tree of the Year in 2019, split, hollow, propped on metal crutches since 1907, and still dropping acorns, with a sweet chestnut almost seven metres round a short walk away. South of the city, two yews called Adam and Eve fill the cobbled courtyard of Speke Hall, a Tudor house where frames were made to protect them in 1712.",
+  "intro": "In Calderstones Park, Allerton, stands the Allerton Oak, England's Tree of the Year in 2019, split, hollow, propped on metal crutches since 1907, and still dropping acorns, with a sweet chestnut almost seven metres round a short walk away. South of the city, two yews called Adam and Eve fill the cobbled courtyard of Speke Hall, a Tudor house where frames were made to protect them in 1712. Across the Mersey, on the Wirral, Eastham has a famous yew and an oak more than 500 years old, and Birkenhead Park an oak that was there before the park.",
   "meta_description": "The Allerton Oak, England's Tree of the Year 2019, a spiralling Calderstones chestnut, and Speke Hall's Adam and Eve yews, guarded since 1712.",
   "question_meta": "Liverpool's oldest tree is the Allerton Oak in Calderstones Park, called a thousand years old by tradition and 400 to 1,000 on the evidence.",
   "question_answer": "The oldest tree in Liverpool is the Allerton Oak in Calderstones Park, Allerton. It is everywhere called a thousand years old, though that figure is tradition rather than measurement, so the honest band runs from about 400 years to 1,000. It stands behind a protective double fence, a 15 to 20 minute walk from Mossley Hill or West Allerton station, and in 2019 it was voted England's Tree of the Year with 34 percent of more than eleven thousand votes.",
@@ -23,7 +23,7 @@
     },
     {
       "q": "Are Liverpool's trees free to visit?",
-      "a": "Yes. Both stand in Calderstones Park, a public park open daily with no ticket and no gate to negotiate. Mossley Hill and West Allerton stations are each a 15 to 20 minute walk away."
+      "a": "The ones in the parks are. The Allerton Oak and the sweet chestnut stand in Calderstones Park, 15 to 20 minutes on foot from Mossley Hill and West Allerton stations, and Prince's Park, Birkenhead Park and Eastham Country Park are open to everyone too. For the yews at Speke Hall, check the National Trust's page first."
     }
   ],
   "trees": [
@@ -190,11 +190,143 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Eastham_Old_Yew.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Rodhullandemu, via Wikimedia Commons",
+        "status": "approved",
+        "width": 4621,
+        "height": 3456,
+        "taken_month": 3
+      }
+    },
+    {
+      "id": "lvp_005",
+      "name": "The Old Plane of Prince's Park",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "roughly 220 years",
+      "age_min": 180,
+      "age_max": 230,
+      "age_basis": "source",
+      "location": {
+        "address": "Prince's Park, by the Sunburst Gates, Toxteth, Liverpool L8, England",
+        "latitude": 53.3886,
+        "longitude": -2.9557,
+        "neighbourhood": "Toxteth"
+      },
+      "story": "This plane is thought to be about 220 years old, some 40 years older than the park it stands in. The park was laid out by Joseph Paxton and opened in 1842. He was known for moving full-grown trees, so the local naturalists wonder whether he brought this one from Chatsworth, where he was head gardener.",
+      "how_to_recognise": "You can recognise it by the gnarled trunk and the deeply cut, hand-shaped leaves. It stands near the Sunburst Gates and has number 701 of the park's tree posts.",
+      "verified_sources": [
+        "https://naturalistsnotebook.mnapage.info/2021/08/30/princes-park-29th-august-2021/",
+        "https://friendsofprincesparkl8.org.uk/park-trees1/trees-701"
+      ],
+      "access": "Free. Open public park.",
+      "location_precision": "approximate",
+      "pin_source": "The gate at the park's northern entrance on OpenStreetMap; the sources say the tree stands near the Sunburst Gates.",
+      "verify_notes": "Merseyside Naturalists' Association, guided by a member of the Friends of Prince's Park, August 2021: tree 701, gnarled old Oriental Plane near the Sunburst Gates, thought to be the oldest tree in the park at around 220 years. The Paxton link is their question, not a fact. The Friends also describe a second, dwarf Oriental Plane at the south end of the lake.",
+      "photo": {
         "url": null,
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lvp_006",
+      "name": "The Field Oak of Birkenhead Park",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 265 years",
+      "age_min": 240,
+      "age_max": 280,
+      "age_basis": "source",
+      "location": {
+        "address": "Cannon Hill, Birkenhead Park, Birkenhead, Wirral CH41, England",
+        "latitude": 53.39153,
+        "longitude": -3.04544,
+        "neighbourhood": "Birkenhead Park, Wirral"
+      },
+      "story": "This oak was here before the park. It dates from around 1760 and probably stood on the edge of a field. It stayed when Joseph Paxton laid out Birkenhead Park, which opened in 1847. The park calls it possibly its oldest tree.",
+      "how_to_recognise": "You can recognise it by the broad, round crown of a tree that never had neighbours. It stands in the open grass on Cannon Hill, close to the Eisteddfod memorial stone, number 12 on the park's tree trail.",
+      "verified_sources": [
+        "https://birkenhead-park.org.uk/tree-trail/",
+        "https://thestreettree.substack.com/p/118-paxtons-perfect-park-tree"
+      ],
+      "access": "Free. Open public park, a short walk from Birkenhead Park station.",
+      "location_precision": "approximate",
+      "pin_source": "Number 12 on the park's own tree trail map, beside the Eisteddfod memorial. Two large trees stand about 20 metres apart there in aerial imagery; the pin is on the larger one.",
+      "verify_notes": "The park: possibly the oldest tree in the park, dates to about 1760, likely part of a field boundary. Paul Wood, September 2024: a fine old oak, alive. An open-grown oak was photographed 25 m from the pin in September 2024 (iNaturalist 243558833).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lvp_007",
+      "name": "The Himalayan Cedar of Birkenhead Park",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "age_estimate": "about 180 years",
+      "age_min": 175,
+      "age_max": 190,
+      "age_basis": "source",
+      "location": {
+        "address": "By the Rockery, Birkenhead Park, Birkenhead, Wirral CH41, England",
+        "latitude": 53.39381,
+        "longitude": -3.03978,
+        "neighbourhood": "Birkenhead Park, Wirral"
+      },
+      "story": "This cedar was imported while Birkenhead Park was being made in the 1840s, and the park counts it among its oldest trees. The species comes from the western Himalayas, where its wood, which hardly rots, was used to build temples.",
+      "how_to_recognise": "You can recognise it by the soft, blue-green needles and the drooping tips of the branches. It stands by the Rockery at the end of the lake, number 9 on the park's tree trail.",
+      "verified_sources": [
+        "https://birkenhead-park.org.uk/tree-trail/"
+      ],
+      "access": "Free. Open public park, a short walk from Birkenhead Park station.",
+      "location_precision": "approximate",
+      "pin_source": "Number 9 on the park's own drawn tree trail map, read against the playground beside it. Not placed on one crown.",
+      "verify_notes": "One source, the park itself: one of the oldest trees in the park, imported during its creation. The park opened in 1847.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lvp_008",
+      "name": "The Great Oak of Eastham",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 500 years",
+      "age_min": 500,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 535,
+      "location": {
+        "address": "Eastham Country Park, Ferry Road, Eastham, Wirral CH62 0BH, England",
+        "latitude": 53.33,
+        "longitude": -2.958,
+        "neighbourhood": "Eastham, Wirral"
+      },
+      "story": "A core drilled from the trunk showed this oak to be more than 500 years old, so it was young when the Tudors were. The Merseyside naturalists call it the biggest oak on the Wirral. They put a tape around it in 2013 and got about 5.35 metres, 17 centimetres more than twenty years earlier. It has lost large limbs and is slowly coming to its end.",
+      "how_to_recognise": "You can recognise it by the massive trunk with a torn, jagged top on one side. It stands on bare ground among younger trees, on the far side of the car park.",
+      "verified_sources": [
+        "https://naturalistsnotebook.mnapage.info/?p=2633",
+        "https://www.inaturalist.org/observations/219960316",
+        "https://en.wikipedia.org/wiki/Eastham_Country_Park"
+      ],
+      "access": "Free. Open country park on the Mersey. On the Wirral, outside Liverpool.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph of the trunk, 28 April 2024, accurate to 3 metres (iNaturalist 219960316).",
+      "verify_notes": "Girth: 17 ft (5.18 m) in the early 1990s, measured 17 cm more on 29 September 2013. The source rounds 17 ft to 5 m. Bore test over 500 years, who took it is not stated. Alive April 2024. About 2 km from the Eastham Yew (lvp_004).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

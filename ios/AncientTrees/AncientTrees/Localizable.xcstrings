@@ -1722,110 +1722,6 @@
         }
       }
     },
-    "%lld hearts": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Herzen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld corazones"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld cœurs"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld cuori"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ハート%lld件"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "하트 %lld개"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld hartjes"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld corações"
-          }
-        }
-      }
-    },
-    "%lld hearts. See who gave a heart": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Herzen. Sieh dir an, wer ein Herz gegeben hat"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld corazones. Ver quién dio un corazón"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld cœurs. Voir qui a aimé"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld cuori. Vedi chi ha messo un cuore"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ハート%lld件。ハートを付けた人を見る"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "하트 %lld개. 하트를 누른 사람 보기"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld hartjes. Bekijk wie een hartje gaf"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld corações. Ver quem deu um coração"
-          }
-        }
-      }
-    },
     "%lld km": {
       "localizations": {
         "de": {
@@ -2658,162 +2554,6 @@
         }
       }
     },
-    "**%@** and **%@** gave your photograph of **%@** a heart.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** und **%@** haben deinem Foto von **%@** ein Herz gegeben."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** y **%@** han dado un corazón a tu foto de **%@**."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** et **%@** ont aimé votre photo de **%@**."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** e **%@** hanno messo un cuore alla tua fotografia di **%@**."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@**さんと**%@**さんが、あなたの**%@**の写真にハートを付けました。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@**님과 **%@**님이 회원님의 **%@** 사진에 하트를 눌렀어요."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** en **%@** gaven je foto van **%@** een hartje."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** e **%@** deram um coração à tua fotografia de **%@**."
-          }
-        }
-      }
-    },
-    "**%@** and **%lld others** gave your photograph of **%@** a heart.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** und **%lld weitere** haben deinem Foto von **%@** ein Herz gegeben."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** y **%lld más** han dado un corazón a tu foto de **%@**."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** et **%lld autres** ont aimé votre photo de **%@**."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** e **altri %lld** hanno messo un cuore alla tua fotografia di **%@**."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@**さんほか**%lld人**が、あなたの**%@**の写真にハートを付けました。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@**님 외 **%lld명**이 회원님의 **%@** 사진에 하트를 눌렀어요."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** en **%lld anderen** gaven je foto van **%@** een hartje."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** e **%lld outros** deram um coração à tua fotografia de **%@**."
-          }
-        }
-      }
-    },
-    "**%@** gave your photograph of **%@** a heart.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** hat deinem Foto von **%@** ein Herz gegeben."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** ha dado un corazón a tu foto de **%@**."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** a aimé votre photo de **%@**."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** ha messo un cuore alla tua fotografia di **%@**."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@**さんが、あなたの**%@**の写真にハートを付けました。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@**님이 회원님의 **%@** 사진에 하트를 눌렀어요."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** gaf je foto van **%@** een hartje."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "**%@** deu um coração à tua fotografia de **%@**."
-          }
-        }
-      }
-    },
     "**%@** started following you.": {
       "localizations": {
         "de": {
@@ -3024,110 +2764,6 @@
     },
     ", ": {},
     "1": {},
-    "1 heart": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Herz"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 corazón"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 cœur"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 cuore"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ハート1件"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "하트 1개"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 hartje"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 coração"
-          }
-        }
-      }
-    },
-    "1 heart. See who gave a heart": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Herz. Sieh dir an, wer ein Herz gegeben hat"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 corazón. Ver quién dio un corazón"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 cœur. Voir qui a aimé"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 cuore. Vedi chi ha messo un cuore"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ハート1件。ハートを付けた人を見る"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "하트 1개. 하트를 누른 사람 보기"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 hartje. Bekijk wie een hartje gaf"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 coração. Ver quem deu um coração"
-          }
-        }
-      }
-    },
     "1 hug": {
       "localizations": {
         "de": {
@@ -5207,6 +4843,58 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adicionada às tuas árvores"
+          }
+        }
+      }
+    },
+    "Your tree is saved": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Baum ist gespeichert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu árbol está guardado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre arbre est enregistré"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo albero è salvato"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "木を保存しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "나무를 저장했어요"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je boom is opgeslagen"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tua árvore está guardada"
           }
         }
       }
@@ -7449,54 +7137,54 @@
         }
       }
     },
-    "In your trees. We're taking a look for the map.": {
+    "Saved in your trees. We're looking into it for the map.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "In deinen Bäumen. Wir schauen, ob er auf die Karte kommt."
+            "value": "In deinen Bäumen gespeichert. Wir prüfen ihn für die Karte."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "En tus árboles. Estamos viendo si va al mapa."
+            "value": "Guardado en tus árboles. Lo estamos investigando para el mapa."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dans vos arbres. Nous regardons s'il ira sur la carte."
+            "value": "Enregistré dans vos arbres. Nous nous renseignons sur lui pour la carte."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nei tuoi alberi. Stiamo valutando se metterlo sulla mappa."
+            "value": "Salvato nei tuoi alberi. Stiamo facendo ricerche per la mappa."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "あなたの木に追加済み。地図に載せるか確認しています。"
+            "value": "あなたの木に保存しました。地図に載せるために調べています。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "내 나무에 추가했어요. 지도에 올릴지 살펴보고 있어요."
+            "value": "내 나무에 저장했어요. 지도에 올리려고 알아보고 있어요."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "In je bomen. We kijken of hij op de kaart komt."
+            "value": "Opgeslagen in je bomen. We zoeken uit of hij op de kaart kan."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nas tuas árvores. Estamos a ver se vai para o mapa."
+            "value": "Guardada nas tuas árvores. Estamos a investigá-la para o mapa."
           }
         }
       }
@@ -13396,58 +13084,6 @@
         }
       }
     },
-    "Like this photo": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diesem Foto ein Herz geben"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Me gusta esta foto"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aimer cette photo"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Metti un cuore a questa foto"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "この写真にハートを付ける"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 사진에 하트 누르기"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Geef deze foto een hartje"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dar um coração a esta foto"
-          }
-        }
-      }
-    },
     "Lists with an opinion": {
       "localizations": {
         "de": {
@@ -16774,58 +16410,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nada em %@. Experimenta Melhores resultados."
-          }
-        }
-      }
-    },
-    "Nothing yet. When someone gives one of your photographs a heart or follows you, it shows here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Noch nichts. Wenn jemand einem deiner Fotos ein Herz gibt oder dir folgt, siehst du es hier."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todavía nada. Cuando alguien dé un corazón a una de tus fotos o te siga, aparecerá aquí."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rien pour l'instant. Quand quelqu'un aime l'une de vos photos ou commence à vous suivre, cela s'affiche ici."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ancora niente. Quando qualcuno mette un cuore a una tua fotografia o ti segue, lo vedrai qui."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "まだありません。誰かがあなたの写真にハートを付けたり、あなたをフォローしたりすると、ここに表示されます。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "아직 소식이 없어요. 누군가 내 사진에 하트를 누르거나 나를 팔로우하면 여기에 표시돼요."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nog niets. Als iemand een van je foto's een hartje geeft of je volgt, zie je dat hier."
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ainda nada. Quando alguém der um coração a uma das tuas fotografias ou te seguir, aparece aqui."
           }
         }
       }
@@ -22969,6 +22553,58 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aparece na página da árvore com o teu nome de perfil."
+          }
+        }
+      }
+    },
+    "Fill in what you know. We'll look into the rest after you save.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trag ein, was du weißt. Dem Rest gehen wir nach, sobald du gespeichert hast."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rellena lo que sepas. Nosotros investigamos el resto cuando lo guardes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indiquez ce que vous savez. Nous chercherons le reste une fois l'arbre enregistré."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci quello che sai. Al resto pensiamo noi, dopo il salvataggio."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "わかることだけ入力してください。残りは保存後に私たちが調べます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아는 것만 적어 주세요. 나머지는 저장한 뒤에 저희가 알아볼게요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul in wat je weet. De rest zoeken wij uit nadat je hebt opgeslagen."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preenche o que sabes. Nós investigamos o resto depois de guardares."
           }
         }
       }
@@ -32811,58 +32447,6 @@
         }
       }
     },
-    "You liked this photo": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Du hast diesem Foto ein Herz gegeben"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Te gusta esta foto"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vous aimez cette photo"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hai messo un cuore a questa foto"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "この写真にハートを付けました"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 사진에 하트를 눌렀어요"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Je gaf deze foto een hartje"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deste um coração a esta foto"
-          }
-        }
-      }
-    },
     "You need a ticket to see this tree": {
       "localizations": {
         "de": {
@@ -37213,110 +36797,6 @@
         }
       }
     },
-    "Like this note": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dieser Notiz ein Herz geben"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Me gusta esta nota"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aimer cette note"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Metti un cuore a questa nota"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "このメモにハートを付ける"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 메모에 하트 누르기"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Geef deze notitie een hartje"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dar um coração a esta nota"
-          }
-        }
-      }
-    },
-    "You liked this note": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Du hast dieser Notiz ein Herz gegeben"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Te gusta esta nota"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vous aimez cette note"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hai messo un cuore a questa nota"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "このメモにハートを付けました"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "이 메모에 하트를 눌렀어요"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Je gaf deze notitie een hartje"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deste um coração a esta nota"
-          }
-        }
-      }
-    },
     "follow-list.following": {
       "comment": "title of the list of people you follow (Instagram's profile word per language)",
       "extractionState": "manual",
@@ -37430,54 +36910,54 @@
         }
       }
     },
-    "If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way.": {
+    "We'll look into its species, age and story. If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so."
+            "value": "Wir gehen seiner Art, seinem Alter und seiner Geschichte nach. Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso."
+            "value": "Investigaremos su especie, su edad y su historia. Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "S'il vaut le détour, nous le mettrons sur la carte pour tout le monde. Il reste dans vos arbres dans tous les cas."
+            "value": "Nous allons nous renseigner sur son espèce, son âge et son histoire. S'il vaut le détour, nous le mettrons sur la carte pour tout le monde. Il reste dans vos arbres dans tous les cas."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se vale una deviazione, lo mettiamo sulla mappa per tutti. Resta comunque tra i tuoi alberi."
+            "value": "Faremo ricerche su specie, età e storia. Se vale una deviazione, lo mettiamo sulla mappa per tutti. Resta comunque tra i tuoi alberi."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "寄り道する価値があれば、みんなの地図に載せます。どちらでも、あなたの木に残ります。"
+            "value": "樹種、樹齢、物語は私たちが調べます。寄り道する価値があれば、みんなの地図に載せます。どちらでも、あなたの木に残ります。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "일부러 찾아갈 만한 나무라면 모두가 볼 수 있게 지도에 올릴게요. 어느 쪽이든 내 나무에는 남아요."
+            "value": "수종과 나이, 이야기는 저희가 알아볼게요. 일부러 찾아갈 만한 나무라면 모두가 볼 수 있게 지도에 올릴게요. 어느 쪽이든 내 나무에는 남아요."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen."
+            "value": "We zoeken uit welke soort het is, hoe oud hij is en wat zijn verhaal is. Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se valer um desvio, colocamo-la no mapa para todos. Fica nas tuas árvores de qualquer forma."
+            "value": "Vamos investigar a espécie, a idade e a história. Se valer um desvio, colocamo-la no mapa para todos. Fica nas tuas árvores de qualquer forma."
           }
         }
       }
@@ -39628,7 +39108,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "주변의 특별한 나무, 새 사진, 하트 소식을 받아 보세요."
+            "value": "주변의 특별한 나무, 새 사진, 좋아요 소식을 받아 보세요."
           }
         },
         "nl": {
@@ -39952,7 +39432,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "내 나무가 지도에 올라가거나 누군가 내 사진에 하트를 누르면 알려 드려요."
+            "value": "내 나무가 지도에 올라가거나 누군가 내 사진을 좋아하면 알려 드려요."
           }
         },
         "nl": {
@@ -41573,7 +41053,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "하트와 주변의 특별한 나무 소식도 받아 볼 수 있어요."
+            "value": "좋아요와 주변의 특별한 나무 소식도 받아 볼 수 있어요."
           }
         },
         "nl": {
@@ -41625,7 +41105,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "누군가 내 사진에 하트를 누를 때도 알려 드려요."
+            "value": "누군가 내 사진을 좋아할 때도 알려 드려요."
           }
         },
         "nl": {
@@ -41898,6 +41378,682 @@
           "stringUnit": {
             "state": "translated",
             "value": "Colocar eu no mapa"
+          }
+        }
+      }
+    },
+    "**%@** liked your photo of **%@**.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** mag dein Foto von **%@**."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A **%@** le gusta tu foto de **%@**."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** aime votre photo de **%@**."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A **%@** piace la tua foto di **%@**."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@**さんがあなたの**%@**の写真にいいねしました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@**님이 회원님의 **%@** 사진을 좋아해요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** vindt je foto van **%@** leuk."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** gostou da tua foto de **%@**."
+          }
+        }
+      }
+    },
+    "**%@** and **%@** liked your photo of **%@**.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** und **%@** mögen dein Foto von **%@**."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A **%@** y **%@** les gusta tu foto de **%@**."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** et **%@** aiment votre photo de **%@**."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A **%@** e **%@** piace la tua foto di **%@**."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@**さんと**%@**さんがあなたの**%@**の写真にいいねしました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@**님과 **%@**님이 회원님의 **%@** 사진을 좋아해요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** en **%@** vinden je foto van **%@** leuk."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** e **%@** gostaram da tua foto de **%@**."
+          }
+        }
+      }
+    },
+    "**%@** and **%lld others** liked your photo of **%@**.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** und **%lld weitere** mögen dein Foto von **%@**."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A **%@** y **%lld más** les gusta tu foto de **%@**."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** et **%lld autres** aiment votre photo de **%@**."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A **%@** e **altri %lld** piace la tua foto di **%@**."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@**さんほか**%lld人**があなたの**%@**の写真にいいねしました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@**님 외 **%lld명**이 회원님의 **%@** 사진을 좋아해요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** en **%lld anderen** vinden je foto van **%@** leuk."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**%@** e **mais %lld** gostaram da tua foto de **%@**."
+          }
+        }
+      }
+    },
+    "Your tree **%@** is on the map.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Baum **%@** ist auf der Karte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu árbol **%@** está en el mapa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre arbre **%@** est sur la carte."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo albero **%@** è sulla mappa."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あなたの木、**%@**が地図に載りました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "추가한 나무가 지도에 올라갔어요: **%@**"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je boom **%@** staat op de kaart."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tua árvore **%@** está no mapa."
+          }
+        }
+      }
+    },
+    "Nothing yet. Likes, new followers and trees you added show here.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch nichts. Likes, neue Follower und Bäume, die du hinzugefügt hast, siehst du hier."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todavía nada. Aquí verás los me gusta, los nuevos seguidores y los árboles que añadiste."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien pour l'instant. Les j'aime, les nouveaux abonnés et les arbres que vous avez ajoutés s'affichent ici."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancora niente. Qui vedrai i mi piace, i nuovi follower e gli alberi che hai aggiunto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだありません。いいね、新しいフォロワー、追加した木がここに表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 소식이 없어요. 좋아요, 새 팔로워, 추가한 나무 소식이 여기에 표시돼요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog niets. Likes, nieuwe volgers en bomen die je toevoegde zie je hier."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda nada. Aqui vês os gostos, os novos seguidores e as árvores que adicionaste."
+          }
+        }
+      }
+    },
+    "1 like": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Like"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 me gusta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 j'aime"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 mi piace"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いいね1件"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "좋아요 1개"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 like"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 gosto"
+          }
+        }
+      }
+    },
+    "%lld likes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Likes"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld me gusta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld j'aime"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mi piace"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いいね%lld件"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "좋아요 %lld개"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld likes"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld gostos"
+          }
+        }
+      }
+    },
+    "1 like. See who liked it": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Like. Sieh dir an, wem das gefällt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 me gusta. Ver a quién le gusta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 j'aime. Voir qui aime"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 mi piace. Vedi a chi piace"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いいね1件。いいねした人を見る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "좋아요 1개. 좋아한 사람 보기"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 like. Bekijk wie dit leuk vindt"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 gosto. Ver quem gostou"
+          }
+        }
+      }
+    },
+    "%lld likes. See who liked it": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Likes. Sieh dir an, wem das gefällt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld me gusta. Ver a quién le gusta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld j'aime. Voir qui aime"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mi piace. Vedi a chi piace"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "いいね%lld件。いいねした人を見る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "좋아요 %lld개. 좋아한 사람 보기"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld likes. Bekijk wie dit leuk vindt"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld gostos. Ver quem gostou"
+          }
+        }
+      }
+    },
+    "Like this photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Foto liken"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Me gusta esta foto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aimer cette photo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metti mi piace a questa foto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この写真にいいねする"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 사진 좋아요"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vind deze foto leuk"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gostar desta foto"
+          }
+        }
+      }
+    },
+    "You liked this photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dir gefällt dieses Foto"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te gusta esta foto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous aimez cette photo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ti piace questa foto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この写真にいいねしました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 사진을 좋아해요"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je vindt deze foto leuk"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gostaste desta foto"
+          }
+        }
+      }
+    },
+    "Like this note": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Notiz liken"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Me gusta esta nota"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aimer cette note"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metti mi piace a questa nota"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このメモにいいねする"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 메모 좋아요"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vind deze notitie leuk"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gostar desta nota"
+          }
+        }
+      }
+    },
+    "You liked this note": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dir gefällt diese Notiz"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te gusta esta nota"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous aimez cette note"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ti piace questa nota"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このメモにいいねしました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 메모를 좋아해요"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je vindt deze notitie leuk"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gostaste desta nota"
           }
         }
       }

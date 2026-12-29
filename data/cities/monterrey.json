@@ -1,0 +1,101 @@
+{
+  "city": "Monterrey",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "An oak on Avenida Múnich is about 400 years old, almost as old as Monterrey itself, and a plate beside it shows its growth rings with the years. About 2.8 kilometres away in a straight line, 44 old oaks are left of the wood where American soldiers camped in 1846. Both places are in San Nicolás de los Garza, the town that has grown together with Monterrey on the north side.",
+  "meta_description": "Old oaks in Monterrey: a live oak of about 400 years on Avenida Múnich, and the oaks where Zachary Taylor's army camped in 1846.",
+  "question_meta": "The oak of Avenida Múnich in San Nicolás de los Garza is about 400 years old, by the plate beside it and a university journal.",
+  "question_answer": "The oldest known tree in Monterrey is the oak of Avenida Múnich, in San Nicolás de los Garza. A journal of the state university gives it more than 400 years. The plate beside the tree marks its innermost ring with the year 1639.",
+  "question_context": "Both places have Texas live oaks, called encino siempreverde or encino bravo here. The oak of Avenida Múnich was restored to mark the 400 years of Monterrey, which the city celebrated in 1996. Its municipal tag has number 001 in the tree census of 2019. The wood of Las Arboledas was called the Nogalar de Santo Domingo, and the Americans called it Walnut Springs. General Zachary Taylor's troops camped there in September 1846. The park is long and narrow, with a road on each side, and there are younger planted trees between the old ones. Avenida Múnich is being repaired until the end of January 2027, so the traffic there may be slow. The author of the university article counted 44 old oaks in the park in 2013 and wrote that the municipality protects and maintains them. A plant guide of the state says that some are more than 300 years old, and nobody has published a measurement. If you want to see the plate with the growth rings, go to the oak of Avenida Múnich. The two places are about 2.8 kilometres apart in a straight line.",
+  "faq": [
+    {
+      "q": "How old is the oak of Avenida Múnich?",
+      "a": "About 400 years. The innermost ring on the plate beside it is marked 1639, and a university journal gives the tree more than 400 years."
+    },
+    {
+      "q": "Where did Zachary Taylor's army camp?",
+      "a": "In the Nogalar de Santo Domingo, now the park of Las Arboledas in San Nicolás de los Garza. The Americans called it Walnut Springs."
+    },
+    {
+      "q": "Can I visit the oaks freely?",
+      "a": "Yes. One stands beside a public avenue and the others in a public park."
+    }
+  ],
+  "hero_tree_id": "mry_001",
+  "oldest_tree_id": "mry_001",
+  "trees": [
+    {
+      "id": "mry_001",
+      "name": "The Oak of Avenida Múnich",
+      "species": "Texas Live Oak (Quercus fusiformis)",
+      "age_estimate": "about 400 years",
+      "age_min": 385,
+      "location": {
+        "address": "Avenida Múnich, San Nicolás de los Garza",
+        "latitude": 25.725605,
+        "longitude": -100.3048553,
+        "neighbourhood": "San Nicolás de los Garza"
+      },
+      "story": "A metal plate by this oak shows its growth rings with years beside them, and the innermost one is marked 1639. The year 1610 is engraved next to it in large figures. A journal of the state university gives the tree more than 400 years. A company restored it when Monterrey turned 400. The tag on the trunk reads Registro No. 001, from the tree census of San Nicolás de los Garza in 2019.",
+      "how_to_recognise": "You can recognise it by the municipal tag Registro No. 001 on the trunk and the metal plate with growth rings beside it. It stands on the grass strip of Avenida Múnich.",
+      "verified_sources": [
+        "https://cienciauanl.uanl.mx/?p=38",
+        "https://www.inaturalist.org/observations/145640882"
+      ],
+      "official_register": {
+        "name": "Tree census of San Nicolás de los Garza, 2019, Registro No. 001 (tag on the trunk)",
+        "url": "https://www.inaturalist.org/observations/145640882"
+      },
+      "access": "Free, at any hour. It stands on a strip of grass between traffic.",
+      "location_precision": "confirmed",
+      "verify_notes": "Ciencia UANL no. 64 (2013) names the oak on Avenida Múnich, more than 400 years, restored for the 400 years of Monterrey. iNaturalist 145640882 (1 January 2023, CC BY) shows the whole tree, the municipal tag and the plate; its point lies on Avenida Múnich. The plate shows ring years from 1639 to the 20th century and the engraved year 1610 with a heading that is only partly legible in the photograph, so about 380 to 410 years; the journal's more than 400 is the high end. The avenue is under repair from December 2026 to the end of January 2027 (city and Ternium), so look for a newer photograph after that.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250206537/large.jpeg",
+        "license": "CC BY",
+        "attribution": "nasua, via iNaturalist",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1024,
+        "height": 576,
+        "taken_month": 1
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mry_002",
+      "name": "The Oaks of Las Arboledas",
+      "species": "Texas Live Oak (Quercus fusiformis)",
+      "age_estimate": "some said to be over 300 years",
+      "age_min": 100,
+      "location": {
+        "address": "Avenida Las Arboledas, San Nicolás de los Garza",
+        "latitude": 25.7424033,
+        "longitude": -100.2842333,
+        "neighbourhood": "San Nicolás de los Garza"
+      },
+      "location_site": {
+        "name": "Las Arboledas park",
+        "radius_m": 400
+      },
+      "story": "The American troops of Zachary Taylor camped among these oaks in September 1846, before the battle of Monterrey. They called the place Walnut Springs, and to the people of the city it was the Nogalar de Santo Domingo, a wood where they came to rest. What is left is a narrow park with 44 old oaks, counted in 2013. A plant guide of the state gives some of them more than 300 years.",
+      "how_to_recognise": "You can recognise them by their dark, crooked trunks and wide low limbs, many with a small tag. They stand in the long park down the middle of Avenida Las Arboledas.",
+      "verified_sources": [
+        "https://cienciauanl.uanl.mx/?p=38",
+        "https://www.fondoeditorialnl.gob.mx/pdfs/guiadearboles.pdf",
+        "https://www.inaturalist.org/observations/210624077",
+        "https://www.inaturalist.org/observations/355832452"
+      ],
+      "access": "Free, at any hour. A public park.",
+      "location_precision": "confirmed",
+      "verify_notes": "Ciencia UANL no. 64 (2013): 44 centenary oaks, public, protected and kept by the municipality, remnant of the Nogalar de Santo Domingo. State guide p.154: some over 300 years. A volunteer wiki gives about 50 years, which fits the planted ones between them. Pin: iNaturalist fix (3 m, April 2024) at the group of spreading oaks at the west end; the park runs about 800 m east from there. Mixed species: also Quercus polymorpha. Walnut Springs as the American name: La Batalla de Monterrey 1846 (local history blog).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

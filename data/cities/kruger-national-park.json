@@ -1,0 +1,66 @@
+{
+  "city": "Kruger National Park",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "The southernmost wild baobab in Africa stands in Kruger National Park, just off the main road between Satara and Tshokwane. The park's own maps mark it as a landmark, and a short side road leads up to it. It has a broad, folded trunk and a round crown that is in leaf in the summer rains. Entry to the park is paid, and the tree is reached by car.",
+  "meta_description": "The southernmost wild baobab in Africa, just off the road between Satara and Tshokwane in Kruger National Park.",
+  "question_meta": "Kruger's tree to see is the southernmost wild baobab in Africa, between Satara and Tshokwane.",
+  "question_answer": "The tree to see in Kruger National Park is the southernmost wild baobab in Africa, just off the H1-3 between Satara and Tshokwane.",
+  "question_context": "Baobabs belong to the hot, dry lowlands of Africa, and in South Africa most of them grow in the far north, in Limpopo. In Kruger they are common around Pafuri, at the northern end of the park, and become rare to the south. This one, between the rest camps of Satara and Tshokwane, is where the wild ones stop.\n\nThe claim is about trees that grew by themselves. A full-grown baobab from Limpopo was moved by lorry to the glasshouse of Kirstenbosch in Cape Town, which is much further south, and people have planted others.\n\nThe tree stands off the H1-3, at the end of a short side road. We found no published measurement of it, so this page gives no girth and no age. It was photographed in leaf in December 2021 and seen again in December 2025. The largest baobab in the country, at Sagole, is in the far north, outside the park.",
+  "faq": [
+    {
+      "q": "Where is the southernmost baobab?",
+      "a": "Just off the H1-3 between Satara and Tshokwane, on a short side road marked on the park's maps."
+    },
+    {
+      "q": "Can I get out of the car?",
+      "a": "Only where the park allows it. Follow the signs at the tree."
+    },
+    {
+      "q": "How old is it?",
+      "a": "That is not documented. We found no measurement or dating."
+    }
+  ],
+  "hero_tree_id": "krp_001",
+  "oldest_tree_id": "krp_001",
+  "trees": [
+    {
+      "id": "krp_001",
+      "name": "The Southernmost Baobab",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Off the H1-3 between Satara and Tshokwane, Kruger National Park",
+        "latitude": -24.618412,
+        "longitude": 31.787038,
+        "neighbourhood": "Satara"
+      },
+      "story": "This is the southernmost wild baobab in Africa. It stands in the bush between the camps of Satara and Tshokwane in Kruger National Park, and the park's maps mark it as a landmark.",
+      "how_to_recognise": "You can recognise it by its broad, folded trunk and round crown, the only baobab around. It stands at the end of a short side road off the main road between Satara and Tshokwane.",
+      "verified_sources": [
+        "https://janemming.com/2018/10/08/the-worlds-southernmost-baobab-trees/",
+        "https://www.inaturalist.org/observations/103210308",
+        "https://www.inaturalist.org/observations/118659999"
+      ],
+      "access": "Paid: inside Kruger National Park, reached by car. Stay in the car except where the park allows getting out.",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172686665/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Manuel R Popp, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/103210308",
+        "status": "approved",
+        "width": 2048,
+        "height": 1536,
+        "taken_month": 12,
+        "taken_month_basis": "the observation's date, 2021-12-16"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2021-12-16 (iNaturalist 103210308, 9 m accuracy); OpenStreetMap's node 'Most Southerly Baobab' is 34 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Southernmost wild baobab: Jan Emming, a botanist's travel notes, and the park's maps. Alive December 2025. No measurements found.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}

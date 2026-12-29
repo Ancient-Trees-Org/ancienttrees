@@ -96,7 +96,7 @@
     <string name="cf_use_typed_foot">You can name a kind of tree we do not map yet.</string>
     <string name="cf_close">Close</string>
     <string name="cf_your_tree_at">Your tree · %1$s</string>
-    <string name="cf_added_title">Added to your trees</string>
+    <string name="cf_added_title">Your tree is saved</string>
     <string name="pin_address_search">Search a place or address</string>
     <string name="pin_address_none">No address found. Move the map to the spot instead.</string>
     <string name="pin_address_coords">Coordinates</string>

@@ -4469,6 +4469,22 @@
     "species": "European Yew"
    }
   },
+  "7ecc7b6e-3561-409e-b5d8-d7de4ace712b": {
+   "seen_at": "2026-12-29T11:30:55",
+   "tree": "bredevoort/bdv_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.944308,
+    "lng": 6.615256,
+    "months": [
+     12
+    ],
+    "name": "A tree in Bredevoort",
+    "note": null,
+    "species": null
+   }
+  },
   "7f0038ba-2d3c-4bf4-a206-135905bff0f3": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "chiang-mai/cnx_003",
@@ -6789,6 +6805,23 @@
     "species": "Weeping Beech"
    }
   },
+  "b6abde74-c2b1-43a5-be88-04235ca3ba3a": {
+   "seen_at": "2026-12-29T12:03:49",
+   "tree": "stockholm/sto_020",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 59.363722,
+    "lng": 17.850268,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Oak in Hässelby",
+    "note": null,
+    "species": "Oak"
+   }
+  },
   "b6c42a88-4f55-4e46-89f5-1acdf5703851": {
    "seen_at": "2026-12-27T20:10:07",
    "tree": "lincoln-nebraska/lne_001",
@@ -7239,6 +7272,24 @@
      10
     ],
     "name": "The Lagunària de la Llotja",
+    "note": null,
+    "species": null
+   }
+  },
+  "c0379208-7e47-4f36-b7f5-3ce24bb368fa": {
+   "seen_at": "2026-12-29T11:20:28",
+   "tree": "mirbat/mrb_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 17.056269,
+    "lng": 54.608063,
+    "months": [
+     8,
+     8,
+     8
+    ],
+    "name": "A tree I found",
     "note": null,
     "species": null
    }
@@ -9428,6 +9479,22 @@
     "name": "The Big Banyan of Mandrem",
     "note": null,
     "species": "Indian Banyan (Ficus benghalensis)"
+   }
+  },
+  "f0f0f0f0-0000-4000-8000-000000003238": {
+   "seen_at": "2026-12-29T12:38:20",
+   "tree": "petaluma/pmc_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 38.22675,
+    "lng": -122.63802,
+    "months": [
+     12
+    ],
+    "name": "The Pepper Tree of Eighth Street",
+    "note": "5b1cfeb483aee517",
+    "species": "Peruvian Pepper (Schinus molle)"
    }
   },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
