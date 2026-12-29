@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: Norway and South Korea once more, from their national registers
+
+Hidde: "ja start noorwegen en zuid-korea", on the proposal to pick the best trees out of the two registers that are national and open. Norway stood at 47 trees and South Korea at 67. About 300k tokens each, app first, and both close again after their run.
+
 ## 2026-12-29: the register is looked up before a country opens
 
 Hidde, after eight runs had started and he asked whether registers existed ("kijk je ook of er neit gewoon registers zijn?"): "lijkt me een goede check voor je aan een land begint". Each run had looked for itself, and Norway's turned out readable per tree only while its run was going, after the cities had been chosen. So the lookup now comes before the opening and decides how the run is set up.

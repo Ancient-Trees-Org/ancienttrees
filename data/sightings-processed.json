@@ -15122,13 +15122,37 @@
    "date": "2026-12-29"
   },
   "dfe89b8c-6825-4903-8097-4a578f90650e": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-29"
   },
   "f0f0f0f0-0000-4000-8000-000000003238": {
    "outcome": "form_tip",
    "tip": 3238,
    "date": "2026-12-29"
+  },
+  "210c45ce-d472-4857-8efa-2fcee47f7f02": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "cbt_003",
+   "city_slug": "canterbury",
+   "file": "cbt_003-cathedral-precincts-baobab-plane.jpg",
+   "reason": "The whole tree from close by in winter daylight: the hugely swollen, knobbly trunk under a bare crown, with Canterbury Cathedral's 'The Plane Tree' board standing at its foot, on the lawn of the precincts. The tree has no photograph yet, so this leads. Species seen: plane: mottled flaking bark, hang",
+   "lat": 51.2794705301304,
+   "lon": 1.08441700551075,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
+  },
+  "9486abfb-922d-4a4f-a7d4-a6aa03cf06a3": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "rom_017",
+   "city_slug": "rome",
+   "file": "rom_017-the-magnolia-of-via-corsini.jpg",
+   "reason": "The whole magnolia in sunlight from across the street: a broad evergreen crown rising over the cobbled Via Corsini, its trunk inside a railed bed on the pavement, the palace wall and gate behind. The tree has no photograph yet, so this leads. Species seen: Southern Magnolia: large glossy dark evergr",
+   "lat": 41.8925208247898,
+   "lon": 12.4667639290972,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
