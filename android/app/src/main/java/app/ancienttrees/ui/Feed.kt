@@ -15,6 +15,7 @@
 package app.ancienttrees.ui
 
 import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.postTitle
 import androidx.compose.foundation.background
 import androidx.compose.foundation.lazy.items
 import androidx.compose.ui.semantics.selected
@@ -486,6 +487,7 @@ private fun Modifier.offsetTop(dp: Int): Modifier = this.layout { m, c ->
 
 @Composable
 private fun FeedPost(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: () -> Unit) {
+    val title = postTitle(p.treeName, known)
     val brand = Brand.colors
     val tree = known ?: FeedPosts.stub(p)
     val open = {
@@ -535,7 +537,7 @@ private fun FeedPost(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             .aspectRatio(4f / 5f)
             .clip(POST_SHAPE)
             .background(brand.surfaceMuted)
-            .semantics { contentDescription = if (p.place.isEmpty()) p.treeName else "${p.treeName}, ${PlaceShown.name(p.place)}" }
+            .semantics { contentDescription = if (p.place.isEmpty()) title else "$title, ${PlaceShown.name(p.place)}" }
             .testTag("feed-photo")
         Box(if (p.likeId != null) photoMod.doubleTapHeart(p.likeId!!) { open() } else photoMod.clickable(role = Role.Button) { open() }) {
             p.photoUrl?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
@@ -550,7 +552,7 @@ private fun FeedPost(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             verticalArrangement = Arrangement.spacedBy(4.dp),
             modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { open() }.testTag("feed-name"),
         ) {
-            Text(p.treeName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 20.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Text(title, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 20.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
             val story = known?.story.orEmpty()
             if (story.isNotEmpty()) {
                 Text(FeedPosts.firstSentence(story), fontSize = 15.sp, color = brand.inkSoft, maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -611,6 +613,7 @@ private fun LayoutTabs(grid: Boolean, modifier: Modifier = Modifier, choose: (Bo
 /** One tile of the masonry (FeedView.tile on the iPhone, the website's /visitors tile). */
 @Composable
 private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: () -> Unit) {
+    val title = postTitle(p.treeName, known)
     val brand = Brand.colors
     val open = {
         val shared = p.sharedId
@@ -632,7 +635,7 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             .aspectRatio(ratio)
             .clip(RoundedCornerShape(12.dp))
             .background(brand.surfaceMuted)
-            .semantics { contentDescription = if (p.place.isEmpty()) p.treeName else "${p.treeName}, ${PlaceShown.name(p.place)}" }
+            .semantics { contentDescription = if (p.place.isEmpty()) title else "$title, ${PlaceShown.name(p.place)}" }
             .testTag("feed-tile")
         Box(if (p.likeId != null) photoMod.doubleTapHeart(p.likeId!!) { open() } else photoMod.clickable(role = Role.Button) { open() }) {
             p.photoUrl?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
@@ -643,7 +646,7 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             // The save, as on every card: the tree's (not before the check).
             if (p.checked) Box(Modifier.align(Alignment.TopEnd).padding(6.dp)) { SaveMark(known ?: FeedPosts.stub(p), onPhoto = true) }
         }
-        Text(p.treeName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = brand.ink,
+        Text(title, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = brand.ink,
             maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.clickable { open() }.testTag("feed-tile-title"))
         // TOP, not centre (FeedView.tile; build 45 pass 3): the line sits right under
         // the name and the heart's 44 of tap room hangs below it, as on the iPhone.

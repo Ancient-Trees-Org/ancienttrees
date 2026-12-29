@@ -154,5 +154,9 @@ final class SpeciesSearchTests: XCTestCase {
         XCTAssertEqual(t.shownName(in: "en"), "The Oak of Baarn")
         XCTAssertEqual(t.shownName(in: "de"), "The Oak of Baarn")
         XCTAssertEqual(t.name, "The Oak of Baarn")
+        // The feed's posts come with the English title (2026-12-29).
+        XCTAssertEqual(Tree.postTitle("The Oak of Baarn", known: t, language: "nl"), "De eik van Baarn")
+        XCTAssertEqual(Tree.postTitle("The Oak of Baarn", known: t, language: "de"), "The Oak of Baarn")
+        XCTAssertEqual(Tree.postTitle("The Oak of Baarn", known: nil, language: "nl"), "The Oak of Baarn")
     }
 }

@@ -202,6 +202,11 @@ val Tree.shownName: String get() = shownName(SpeciesShown.language)
 fun Tree.shownName(language: String): String =
     if (language == "en") name else titles[language]?.takeIf { it.isNotBlank() } ?: name
 
+/** A feed post's title: the server sends the English one ([sent]), our catalogue may hold
+ *  the reader's own ([known]). A tree newer than the catalogue keeps the sent one. */
+fun postTitle(sent: String, known: Tree?, language: String = SpeciesShown.language): String =
+    if (language == "en") sent else known?.titles?.get(language)?.takeIf { it.isNotBlank() } ?: sent
+
 /** The card's age in the app's language: the feed's age_short is English ("120 years"), and a
  *  Dutch list read "Hollandse iep · 120 years" (2026-12-14). The website's words (i18n.ts ageYears). */
 val Tree.shownAgeShort: String? get() = ageInLanguage(ageShort, SpeciesShown.language)

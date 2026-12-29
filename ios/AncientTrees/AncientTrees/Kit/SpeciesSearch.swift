@@ -131,6 +131,13 @@ extension Tree {
         return t
     }
 
+    /// A feed post's title: the server sends the English one, our catalogue may
+    /// hold the reader's own. A tree newer than the catalogue keeps the sent one.
+    static func postTitle(_ sent: String, known: Tree?, language: String = SpeciesShown.language) -> String {
+        guard language != "en", let t = known?.titles?[language], !t.isEmpty else { return sent }
+        return t
+    }
+
     /// The card's age in the app's language: the feed's age_short is English
     /// ("120 years"), and a Dutch list read "Hollandse iep · 120 years"
     /// (2026-12-14). The words are the website's own (i18n.ts ageYears).
