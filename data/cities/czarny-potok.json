@@ -57,10 +57,17 @@
       "curation_status": "flagged",
       "verify_notes": "Girth 881 cm (2011), 874 cm in the volunteer register. Alive in a photograph of 10 August 2018. Protected 1994.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Czarny_Potok._600-letnia_lipa_%285%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gorofil, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1188,
+        "height": 1578,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The great split trunk under the crown, beside the church, geotag 12 m."
       }
     }
   ]

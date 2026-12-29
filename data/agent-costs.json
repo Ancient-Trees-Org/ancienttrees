@@ -17846,6 +17846,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "photo",
+      "target": "poland",
+      "tokens": 300000,
+      "trees": 36,
+      "note": "One session, no agents; an estimate, not metered. Register-matched photographs from Polish Wikipedia's monument lists did most of the work."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "canada-cities",
       "tokens": 330000,

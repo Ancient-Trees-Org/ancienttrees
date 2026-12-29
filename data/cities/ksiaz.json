@@ -57,10 +57,18 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Cis_Bolko_%28tis_Bolko%29%2C_Ksi%C4%85%C5%BC%2C_Walbrzych%2C_okres_Walbrzych%2C_Dolnoslezsk%C3%A9_vojvodstv%C3%AD%2C_Polsko_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Fry72 (Karel Frydrýšek), via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 6,
+        "season_seen": "green",
+        "people_shown": true,
+        "note": "The whole yew with its name sign, June 2026, geotag 21 m; walkers stand at the edge."
       },
       "how_to_recognise": "You can recognise it by its badly damaged trunk and thin crown, standing inside a wooden fence with metal scaffolding carrying part of its weight. It stands beside the Pelcznica stream gorge in Ksiaz Landscape Park.",
       "best_time": {

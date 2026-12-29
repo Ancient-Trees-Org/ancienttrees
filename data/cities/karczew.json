@@ -57,10 +57,17 @@
       "curation_status": "flagged",
       "verify_notes": "Measured and treated in 2021. Volunteer register updated August 2023, health satisfactory.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Topola_bia%C5%82a_Maryna_w_Glinkach.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Roman Kowalski II, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 480,
+        "height": 640,
+        "taken_month": 1,
+        "season_seen": "bare",
+        "note": "The whole poplar against a blue sky, name in the title."
       }
     }
   ]

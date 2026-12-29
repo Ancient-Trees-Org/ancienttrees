@@ -88,10 +88,16 @@
       "access": "Free in principle (state forest), but genuinely hard to reach: no direct road, stands at the edge of a thicket and marshy meadow on the Oder floodplain terrace near a pool. Unlike its neighbour Sosna Waligóra, which has a marked trail and roadside parking, Rzepicha requires walking off-trail through wet ground.",
       "transport": "About 10.5km from Sulechów town centre and from the Sosna Waligóra site, in the same forest district. No public transport; reached on foot from Górki Małe or Pomorsko.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Rzepicha.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "99kerob (Paweł Borkowski), via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3072,
+        "height": 4096,
+        "taken_month": 3,
+        "note": "The whole many-stemmed pine with its sign at the foot, named in the caption."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
