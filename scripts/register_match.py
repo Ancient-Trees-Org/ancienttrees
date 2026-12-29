@@ -147,6 +147,7 @@ ADAPT = {
     "barcelona-ail": ("register_id", "Arbres d'interès local (Ajuntament de Barcelona)", lambda r: cm_from_text(r.get("girth")), lambda r: m_from_text(r.get("height_m")), None),
     "bayern-naturdenkmale": ("register_id", "Naturdenkmal (Bayerisches Landesamt für Umwelt)", NONE, NONE, None),
     "berlin-naturdenkmale": ("register_id", "Naturdenkmal (Land Berlin)", NONE, NONE, None),
+    "ballarat-exceptional-trees": ("asset_id", "Exceptional Tree Register (City of Ballarat)", NONE, NONE, None),
     "bordeaux-metropole-remarquables": ("gid", "Patrimoine arboré remarquable (Bordeaux Métropole)", G("girth_cm"), H("height_m"), None),
     "brussels-arbres-remarquables": ("register_id", "Inventaire légal des arbres remarquables (heritage.brussels)", G("girth_cm"), NONE, "url"),
     "canada-capital-ncc-remarkable-trees": ("objectid", "Remarkable Trees (National Capital Commission)", NONE, NONE, None),

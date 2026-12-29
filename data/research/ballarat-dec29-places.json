@@ -1,0 +1,50 @@
+{
+ "ballarat": {
+  "city": "Ballarat",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "In Buninyong, on the edge of Ballarat, a road splits in two to go around a gum tree where the Wathaurung people gathered. The rest of Ballarat's great trees came with the gold town. The botanical gardens beside Lake Wendouree have an oak planted by the Druids in 1870 and a pine that smells of vanilla. An elm at the Eastern Oval is said to have been planted by the cricketer W. G. Grace, and a blue gum fills the courtyard of the university.",
+  "meta_description": "Old trees of Ballarat: the Corroboree Tree of Buninyong, the elm of W. G. Grace, the Druids' Oak of 1870 and a blue gum 8.5 metres round.",
+  "question_meta": "The oldest tree on our map of Ballarat is the Corroboree Tree in Buninyong, a manna gum that is possibly several hundred years old.",
+  "question_answer": "The oldest tree on our map of Ballarat is the Corroboree Tree in Nolan Street, Buninyong. The city's tree register calls this manna gum possibly hundreds of years old. The oldest planted tree with a known date is the pine in front of the synagogue, from 1867.",
+  "question_context": "The City of Ballarat keeps a register of exceptional trees, nominated by residents and judged by arborists. Three of the trees here were never planted by anyone. The Corroboree Tree, the manna gum on the Wallaby Track in Brown Hill and the messmate behind the houses of Mount Helen are left over from the forest that stood here before. The others are the work of the people who came for the gold and of their children. Six stand close together in the Ballarat Botanical Gardens, on the west side of Lake Wendouree, and make an easy walk. In October 2021 the worst wind anybody could remember brought down about twenty trees in and around the gardens. The great cottonwood by the fernery was among them, so older lists still name a tree that has gone. In the town centre, the oak beside Robert Burns, the gum in the station car park, the elm of the Eastern Oval and the pine of the synagogue are all within walking distance of each other. Buninyong is a separate small town to the south, with its own old botanic gardens, and Mount Helen lies on the way there.",
+  "faq": [
+   {
+    "q": "What is the biggest tree in Ballarat?",
+    "a": "Of the trees on our map, the Big Tree of Mount Helen. This blue gum on the university campus is 8.5 metres round and about forty metres tall."
+   },
+   {
+    "q": "Did W. G. Grace really plant a tree in Ballarat?",
+    "a": "That is the tradition. The elm at the Eastern Oval dates from January 1874, when he toured Australia, and the National Trust says he is reputed to have planted it."
+   },
+   {
+    "q": "Can I see the trees for free?",
+    "a": "Yes. They stand in public gardens, in streets and on open ground, and the pine of the synagogue is easy to see from the pavement."
+   }
+  ],
+  "hero_tree_id": "blx_012",
+  "oldest_tree_id": "blx_001"
+ },
+ "learmonth": {
+  "city": "Learmonth",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Three old trees stand around the former shire hall in the main street of Learmonth, a small town in the farmland north-west of Ballarat. One is a willow myrtle from Western Australia, held together with cables, and the second a narrow cypress from about the 1860s. The third is a tall cedar that a shire secretary is believed to have planted. A blue cedar stands by the public hall of Coghills Creek, about five kilometres away.",
+  "meta_description": "Old trees of Learmonth near Ballarat: a willow myrtle, a cypress and a cedar around the old shire hall, and the blue cedar of Coghills Creek.",
+  "question_meta": "The oldest tree on our map of Learmonth is the cypress behind the old shire hall, about 160 years old by the National Trust's estimate.",
+  "question_answer": "The oldest tree on our map of Learmonth is the Mediterranean cypress behind the old shire hall in High Street. The National Trust's estimate makes it about 160 years old. The willow myrtle and the cedar in front of the hall are believed to date from the 1870s.",
+  "question_context": "Learmonth was the seat of the old Shire of Ballarat, which looked after the farming country around the gold town, and its hall still stands in High Street. The trees around it belong to those early years. James Richmond, the shire's secretary, is believed to have planted the Himalayan cedar in the 1870s. The willow myrtle is thought to be from the same decade, and a photograph of 1909 shows it already grown. It is the surprise of the three, because the species belongs on the mild coast of Western Australia and is rare around Ballarat. The cypress behind the hall has been on the National Trust's list since 1985. All three can be seen in a few minutes on foot. The fourth tree stands apart. At Coghills Creek the blue cedar stands by the public hall, on a bend in the road with open fields around it. The city's tree experts counted all four among the exceptional trees of Ballarat, which Learmonth is now part of. From the shire hall to Coghills Creek is about five kilometres.",
+  "faq": [
+   {
+    "q": "Where are the old trees of Learmonth?",
+    "a": "Three stand around the old shire hall at 326 High Street. The fourth is beside the public hall of Coghills Creek, about five kilometres away."
+   },
+   {
+    "q": "How old is the cypress behind the shire hall?",
+    "a": "About 160 years, by the National Trust's estimate. Nobody has recorded the exact year it was planted."
+   }
+  ],
+  "hero_tree_id": "lrm_001",
+  "oldest_tree_id": "lrm_002"
+ }
+}

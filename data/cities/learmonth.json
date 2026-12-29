@@ -1,0 +1,190 @@
+{
+  "city": "Learmonth",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Three old trees stand around the former shire hall in the main street of Learmonth, a small town in the farmland north-west of Ballarat. One is a willow myrtle from Western Australia, held together with cables, and the second a narrow cypress from about the 1860s. The third is a tall cedar that a shire secretary is believed to have planted. A blue cedar stands by the public hall of Coghills Creek, about five kilometres away.",
+  "meta_description": "Old trees of Learmonth near Ballarat: a willow myrtle, a cypress and a cedar around the old shire hall, and the blue cedar of Coghills Creek.",
+  "question_meta": "The oldest tree on our map of Learmonth is the cypress behind the old shire hall, about 160 years old by the National Trust's estimate.",
+  "question_answer": "The oldest tree on our map of Learmonth is the Mediterranean cypress behind the old shire hall in High Street. The National Trust's estimate makes it about 160 years old. The willow myrtle and the cedar in front of the hall are believed to date from the 1870s.",
+  "question_context": "Learmonth was the seat of the old Shire of Ballarat, which looked after the farming country around the gold town, and its hall still stands in High Street. The trees around it belong to those early years. James Richmond, the shire's secretary, is believed to have planted the Himalayan cedar in the 1870s. The willow myrtle is thought to be from the same decade, and a photograph of 1909 shows it already grown. It is the surprise of the three, because the species belongs on the mild coast of Western Australia and is rare around Ballarat. The cypress behind the hall has been on the National Trust's list since 1985. All three can be seen in a few minutes on foot. The fourth tree stands apart. At Coghills Creek the blue cedar stands by the public hall, on a bend in the road with open fields around it. The city's tree experts counted all four among the exceptional trees of Ballarat, which Learmonth is now part of. From the shire hall to Coghills Creek is about five kilometres.",
+  "faq": [
+    {
+      "q": "Where are the old trees of Learmonth?",
+      "a": "Three stand around the old shire hall at 326 High Street. The fourth is beside the public hall of Coghills Creek, about five kilometres away."
+    },
+    {
+      "q": "How old is the cypress behind the shire hall?",
+      "a": "About 160 years, by the National Trust's estimate. Nobody has recorded the exact year it was planted."
+    }
+  ],
+  "hero_tree_id": "lrm_001",
+  "oldest_tree_id": "lrm_002",
+  "trees": [
+    {
+      "id": "lrm_001",
+      "name": "The Willow Myrtle of Learmonth",
+      "species": "Willow Myrtle (Agonis flexuosa)",
+      "age_estimate": "by tradition from the 1870s",
+      "age_min": 135,
+      "age_max": 156,
+      "age_basis": "source",
+      "height_m": 14,
+      "location": {
+        "address": "The Old Shire Hall, 326 High Street, Learmonth VIC",
+        "latitude": -37.422822,
+        "longitude": 143.717391,
+        "neighbourhood": "Learmonth"
+      },
+      "story": "Two cables hold this tree together. It comes from the mild coast of Western Australia, where it lines the streets of Perth, and it is a rare sight in the cold country around Ballarat. It is believed to have been planted in the 1870s. A photograph from 1909 already shows it as a grown tree.",
+      "how_to_recognise": "You can recognise it by the hanging, willow-like leaves and the cables in the crown. It stands in front of the old shire hall, on the street side.",
+      "access": "Free to see from the street, in front of the old shire hall.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00252396",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only: planted 1870s 'believed'; the 1909 photograph shows it at about 20 to 30 years, which would make it a little younger, so the age is broad. Height 14 m, spread 18 m. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "lrm_002",
+      "name": "The Cypress of Learmonth Shire Hall",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "age_estimate": "about 160 years, by the National Trust's estimate",
+      "age_min": 155,
+      "age_max": 165,
+      "age_basis": "source",
+      "girth_cm": 340,
+      "height_m": 18,
+      "location": {
+        "address": "The Old Shire Hall, 326 High Street, Learmonth VIC",
+        "latitude": -37.422621,
+        "longitude": 143.717455,
+        "neighbourhood": "Learmonth"
+      },
+      "story": "This cypress is 18 metres high and only about six wide. The National Trust put it on its list in 1985 as an outstanding example of the species. By the Trust's estimate it was planted in the 1860s, and it stands right behind the old shire hall.",
+      "how_to_recognise": "You can recognise it by its shape, a dark column 18 metres high. It stands behind the old shire hall.",
+      "access": "Free, on the public ground around the old shire hall.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70834"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00252398",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Trust measurements: 17 August 2011 height 18 m, spread 6.5 m; girth 3.35 m in 1985 and 3.4 m in 2003 (the 6.5 of 2011 repeats the spread). Age 148 in 2011. The Trust's public site calls its condition poor. The register point lies about 9 m north of the crown on the aerial image; the pin was moved onto the crown. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "lrm_003",
+      "name": "The Shire Secretary's Cedar",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "age_estimate": "by tradition from the 1870s",
+      "age_min": 147,
+      "age_max": 156,
+      "age_basis": "source",
+      "height_m": 30,
+      "location": {
+        "address": "The Old Shire Hall, 326 High Street, Learmonth VIC",
+        "latitude": -37.422964,
+        "longitude": 143.717556,
+        "neighbourhood": "Learmonth"
+      },
+      "story": "James Richmond, secretary of the Shire of Ballarat, is believed to have planted this cedar in the 1870s beside the hall where he worked. It has grown to thirty metres tall and 24 metres wide. In its own mountains, the western Himalaya, Hindus hold the species sacred.",
+      "how_to_recognise": "You can recognise it by its height, about thirty metres, and its drooping branch tips. It stands on the street side of the old shire hall, a little to the south-east.",
+      "access": "Free to see from the street, beside the old shire hall.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00252397",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Planter and decade 'believed' (register). Height 30 m, spread 24 m, health excellent. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "lrm_004",
+      "name": "The Blue Cedar of Coghills Creek",
+      "species": "Atlas Cedar (Cedrus atlantica 'Glauca')",
+      "age_estimate": "about 125 years, by the city's estimate",
+      "age_min": 115,
+      "age_max": 135,
+      "age_basis": "source",
+      "height_m": 25,
+      "location": {
+        "address": "Coghills Creek Hall, 803 Coghills Creek Road, Coghills Creek VIC",
+        "latitude": -37.383927,
+        "longitude": 143.757986,
+        "neighbourhood": "Coghills Creek"
+      },
+      "story": "A silver-blue cedar stands over the little public hall of Coghills Creek, in open farmland, about five kilometres from Learmonth. It is 25 metres tall. The city's tree experts put its age at about 120 years.",
+      "how_to_recognise": "You can recognise it by its silver-blue needles. It is the only big tree beside the hall.",
+      "access": "Free. It stands at a public hall, close to the road.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00301500",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Marked private in the dataset; the city's report says unrestricted, public hall. Height 25 m, spread 18 m, health good, structure excellent, estimated age 120 in the report (about 2017 to 2020). Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}
