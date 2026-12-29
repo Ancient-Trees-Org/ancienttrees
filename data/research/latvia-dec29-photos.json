@@ -1,0 +1,86 @@
+{
+ "tkm_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kaives_Sen%C4%8Du_ozols.JPG",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Edgars Košovojs, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Kaives_Sen%C4%8Du_ozols.JPG",
+  "status": "approved",
+  "width": 3968,
+  "height": 2976,
+  "taken_month": 10,
+  "taken_month_basis": "file date 2014-10-04"
+ },
+ "dug_001": {
+  "url": "https://www.wondermondo.com/wp-content/uploads/2022/12/Rigzemji-Oak2.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Gatis Pāvils, Wondermondo",
+  "attribution_url": "https://www.wondermondo.com/rigzemju-oak/",
+  "status": "approved",
+  "width": 1200,
+  "height": 800
+ },
+ "kld_001": {
+  "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/Upati-Oak-may23.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Gatis Pāvils, Wondermondo",
+  "attribution_url": "https://www.wondermondo.com/upatu-oak/",
+  "status": "approved",
+  "width": 1200,
+  "height": 900,
+  "taken_month": 5,
+  "taken_month_basis": "caption on the source page: May 2023"
+ },
+ "vlm_001": {
+  "url": "https://www.wondermondo.com/wp-content/uploads/2022/12/Rieteklis-Juniper-Trunk2.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Gatis Pāvils, Wondermondo",
+  "attribution_url": "https://www.wondermondo.com/rieteklis-juniper/",
+  "status": "approved",
+  "width": 800,
+  "height": 1200,
+  "taken_month": 8,
+  "taken_month_basis": "caption on the source page: August 2007"
+ },
+ "vlm_002": {
+  "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/StaisuOak2-27mai2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Gatis Pāvils, Wondermondo",
+  "attribution_url": "https://www.wondermondo.com/staisu-oak/",
+  "status": "approved",
+  "width": 1200,
+  "height": 900,
+  "taken_month": 5,
+  "taken_month_basis": "caption on the source page: May 2023"
+ },
+ "btk_001": {
+  "url": "https://www.wondermondo.com/wp-content/uploads/2022/12/Dambji-Oak.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Gatis Pāvils, Wondermondo",
+  "attribution_url": "https://www.wondermondo.com/dambju-oak/",
+  "status": "approved",
+  "width": 1200,
+  "height": 800
+ },
+ "zbe_001": {
+  "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/JaunpilsOak2-27mai2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Gatis Pāvils, Wondermondo",
+  "attribution_url": "https://www.wondermondo.com/jaunpils-oak-zaube-oak/",
+  "status": "approved",
+  "width": 1200,
+  "height": 900,
+  "taken_month": 5,
+  "taken_month_basis": "caption on the source page: May 2023"
+ },
+ "zbe_002": {
+  "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/GrikuOak-27mai2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Gatis Pāvils, Wondermondo",
+  "attribution_url": "https://www.wondermondo.com/griku-oak/",
+  "status": "approved",
+  "width": 900,
+  "height": 1200,
+  "taken_month": 5,
+  "taken_month_basis": "caption on the source page: May 2023"
+ }
+}

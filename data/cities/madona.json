@@ -1,0 +1,60 @@
+{
+  "city": "Madona",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "South-west of Madona, in the village of Sauleskalns, stands an oak 6.7 metres round. It grows between a footpath and the main road, so you can see it without a detour. Many of Latvia's great oaks stand on farms, far from any path. This one stands in the village itself, beside a footpath that anyone may use, with houses around it.",
+  "meta_description": "A great oak in the village of Sauleskalns, near Madona.",
+  "question_meta": "A great oak in the village of Sauleskalns, near Madona.",
+  "question_answer": "The Great Oak of Sauleskalns is 6.7 metres round and stands in the village.",
+  "question_context": "The name Sauleskalns means hill of the sun. We found no age and no story for this oak. If you know one, tell us on its page. In figures, the Great Oak of Sauleskalns measures 6.70 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Where is the great oak near Madona?",
+      "a": "In the village of Sauleskalns, close to the footpath."
+    }
+  ],
+  "hero_tree_id": "mdn_001",
+  "trees": [
+    {
+      "id": "mdn_001",
+      "name": "The Great Oak of Sauleskalns",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 670,
+      "location": {
+        "address": "Sauleskalns, Bērzaune parish, Madona, Latvia",
+        "latitude": 56.807406,
+        "longitude": 26.069114,
+        "neighbourhood": "Sauleskalns"
+      },
+      "story": "Sauleskalns means hill of the sun, and its oak is 6.7 metres round. It stands in the village itself, between a footpath and the main road.",
+      "how_to_recognise": "You can recognise it by its thick trunk between the houses. It stands about 14 metres from the footpath.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 549107)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 549107",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, seen from the footpath through the village.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 549107, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-06-24. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

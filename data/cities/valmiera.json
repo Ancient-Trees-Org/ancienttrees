@@ -1,0 +1,198 @@
+{
+  "city": "Valmiera",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Around Valmiera grow the largest juniper and the largest Norway maple in Latvia. A pine at Vaidava is said to have been planted upside down by a Swedish king. In the woods near Ēvele stands the Staiši Oak, eight and a half metres round and still whole. Two of the four carry a story, about a poet and about a king.",
+  "meta_description": "Latvia's largest juniper and maple and a hidden giant oak, near Valmiera.",
+  "question_meta": "Latvia's largest juniper and maple and a hidden giant oak, near Valmiera.",
+  "question_answer": "Rieteklis's Juniper, near Valmiera, is the thickest juniper in Latvia.",
+  "question_context": "The juniper stands in a field just outside the city. The Staiši Oak lies far from any village and takes a walk through the woods. The maple stands at the edge of a private garden, so look at it from the lane. In figures, Rieteklis's Juniper measures 3.14 metres round and 8.5 metres tall. The Staiši Oak measures 8.43 metres round and 23 metres tall. The Rūtiņas Maple measures 6.60 metres round and 25 metres tall. The Swedish Pine of Vaidava measures 3.20 metres round and 8 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Who was Rieteklis?",
+      "a": "A Latvian poet, born on the farm beside the juniper. He loved to rest there."
+    }
+  ],
+  "hero_tree_id": "vlm_001",
+  "trees": [
+    {
+      "id": "vlm_001",
+      "name": "Rieteklis's Juniper",
+      "species": "Common Juniper (Juniperus communis)",
+      "age_estimate": "not documented",
+      "girth_cm": 314,
+      "height_m": 8.5,
+      "location": {
+        "address": "Baloži, Valmiera parish, Latvia",
+        "latitude": 57.590589,
+        "longitude": 25.531849,
+        "neighbourhood": "Baloži"
+      },
+      "story": "The poet Rieteklis was born on the farm next door and loved to rest beside this juniper. Its twisted trunk is over three metres round, more than any other juniper in Latvia. Old photographs show it upright, but now it leans, and it seems to lean a little further with the years.",
+      "how_to_recognise": "You can recognise it by its leaning, twisted grey trunk under a dense green crown. It stands alone in a field with a low wooden fence around it.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35149)",
+        "https://www.wondermondo.com/rieteklis-juniper/",
+        "https://lv.wikipedia.org/wiki/Rietek%C4%BCa_paeglis"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35149",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, reached by a farm track through the fields. Keep to the track when there is a crop.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 35149, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://www.wondermondo.com/wp-content/uploads/2022/12/Rieteklis-Juniper-Trunk2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gatis Pāvils, Wondermondo",
+        "attribution_url": "https://www.wondermondo.com/rieteklis-juniper/",
+        "status": "approved",
+        "width": 800,
+        "height": 1200,
+        "taken_month": 8,
+        "taken_month_basis": "caption on the source page: August 2007"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vlm_002",
+      "name": "The Staiši Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 843,
+      "height_m": 23,
+      "location": {
+        "address": "Forest near Ēvele, Ēvele parish, Latvia",
+        "latitude": 57.675178,
+        "longitude": 25.516418,
+        "neighbourhood": "Forest near Ēvele"
+      },
+      "story": "You walk through a wood of ordinary trees, and then this trunk appears between them, eight and a half metres round. The oak is healthy and has kept its whole crown, 23 metres tall. In the 1980s and 1990s it still measured less than eight metres.",
+      "how_to_recognise": "You can recognise it by its complete round crown and wide foot. It stands in a grassy clearing, with a small nature post beside it.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34941)",
+        "https://www.wondermondo.com/staisu-oak/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34941",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on foot through the woods near Ēvele. It is a remote spot without a made path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 34941, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); photographed in leaf in May 2023; crown seen on the current Esri aerial photograph, date not read. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/StaisuOak2-27mai2023.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gatis Pāvils, Wondermondo",
+        "attribution_url": "https://www.wondermondo.com/staisu-oak/",
+        "status": "approved",
+        "width": 1200,
+        "height": 900,
+        "taken_month": 5,
+        "taken_month_basis": "caption on the source page: May 2023"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vlm_003",
+      "name": "The Rūtiņas Maple",
+      "species": "Norway Maple (Acer platanoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 660,
+      "height_m": 25,
+      "location": {
+        "address": "Rūtiņas, Trikāta, Latvia",
+        "latitude": 57.536413,
+        "longitude": 25.69053,
+        "neighbourhood": "Rūtiņas"
+      },
+      "story": "The largest Norway maple in Latvia and the Baltic states, more than six metres round. Its trunk splits in two, and in 2009 climbers tied the halves together with cables. They also closed the hollow so that no snow blows in.",
+      "how_to_recognise": "You can recognise it by its double top held by cables. It stands at the edge of the Rūtiņas farm garden near Trikāta.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32890)",
+        "https://lv.wikipedia.org/wiki/R%C5%ABti%C5%86u_k%C4%BCava"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32890",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the lane, eleven metres away. It stands at the edge of a private garden.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 32890, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vlm_004",
+      "name": "The Swedish Pine of Vaidava",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 320,
+      "height_m": 8,
+      "location": {
+        "address": "Vaidava parish, Valmiera, Latvia",
+        "latitude": 57.435,
+        "longitude": 25.290764,
+        "neighbourhood": "Vaidava parish"
+      },
+      "story": "This pine is only eight metres tall but more than three metres round. The story goes that a Swedish king planted it upside down, which is why its crown looks like roots.",
+      "how_to_recognise": "You can recognise it by its short trunk and wide, tangled crown. It stands about 20 metres from the lane at Vaidava.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34453)",
+        "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34453",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the lane, about 20 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 34453, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

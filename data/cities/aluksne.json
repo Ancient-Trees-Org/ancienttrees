@@ -1,0 +1,64 @@
+{
+  "city": "Alūksne",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "In Alūksne stand two oaks with a birthday. Pastor Ernst Glück planted them in 1685 and 1689, when he finished translating the Old and the New Testament into Latvian. A stone with both years lies beside them. Young oaks grown from their acorns now stand in towns all over Latvia, so many Latvians live near one of their children, planted in 2022 and 2023.",
+  "meta_description": "Glück's Oaks in Alūksne, planted in 1685 and 1689 for the Latvian Bible.",
+  "question_meta": "Glück's Oaks in Alūksne, planted in 1685 and 1689 for the Latvian Bible.",
+  "question_answer": "Glück's Oaks were planted in 1685 and 1689 to mark the first Bible in Latvian.",
+  "question_context": "Few old oaks in Latvia have a known planting year, and these two do. The memorial stone was placed in 1985, three hundred years after the first oak. In 2022 the pair came second in the vote for Latvia's Tree of the Year. In figures, the thicker of Glück's Oaks measure 5.44 metres round and 20 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "Why did Glück plant the oaks?",
+      "a": "To mark the end of his work on the Latvian Bible, one oak for each Testament."
+    }
+  ],
+  "hero_tree_id": "alx_001",
+  "trees": [
+    {
+      "id": "alx_001",
+      "name": "Glück's Oaks",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 340 years (planted in 1685 and 1689)",
+      "age_min": 337,
+      "age_max": 341,
+      "age_basis": "Sources: https://lv.wikipedia.org/wiki/Glika_ozoli, https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE, https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/",
+      "girth_cm": 544,
+      "height_m": 20,
+      "location": {
+        "address": "Pils iela, Alūksne, Latvia",
+        "latitude": 57.427459,
+        "longitude": 27.041177,
+        "neighbourhood": "Pils iela"
+      },
+      "story": "Pastor Ernst Glück planted one oak in 1685, when he had translated the Old Testament into Latvian, and the other in 1689, for the New Testament. They are among the few oaks in Latvia with a known planting year. Young oaks from their acorns now grow in towns all over the country.",
+      "how_to_recognise": "You can recognise them by the memorial stone with the years 1685 and 1689. The two oaks stand a few metres apart by the old parsonage.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 225482)",
+        "https://lv.wikipedia.org/wiki/Glika_ozoli",
+        "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE",
+        "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 225482",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, along Pils iela in Alūksne.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 225482, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-04. Access read from the map and the sources; nobody has been on the spot. Second oak: register no. 225882, 4.77 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
