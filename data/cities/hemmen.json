@@ -1,0 +1,61 @@
+{
+  "city": "Hemmen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "No plane with a single trunk in the Netherlands is thicker than this one, according to the national register: 8.33 metres round, partly thanks to an enormous knob on the trunk. It is 33 metres high and hollow, and in August 2026 its inspector still called its condition excellent. The country house it belonged to was built in 1757, after fire took the old castle, and the plane probably dates from the same period.",
+  "meta_description": "The Knobbly Plane of Hemmen in Hemmen: a london plane, roughly 225 to 275 years old.",
+  "question_meta": "The Knobbly Plane of Hemmen in Hemmen: a london plane, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Hemmen is the Knobbly Plane of Hemmen. It is a london plane, roughly 225 to 275 years old.",
+  "question_context": "The Knobbly Plane of Hemmen stands at this address: Castle park, east side of the pond, Hemmen. Free, in the old castle park. A footpath runs nearby. The London plane is a cross between the oriental plane and the American sycamore. It sheds its bark in flakes, which leaves pale patches on the trunk, and its seed balls hang on through the winter. It copes well with hard pruning and paved squares, which is why so many Dutch towns have one. An inspector last visited the Knobbly Plane of Hemmen in August 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "hmm_001",
+  "faq": [
+    {
+      "q": "Can you visit the Knobbly Plane of Hemmen?",
+      "a": "Free, in the old castle park. A footpath runs nearby."
+    },
+    {
+      "q": "How do you recognise the Knobbly Plane of Hemmen?",
+      "a": "You can recognise it by the enormous knob on its trunk, which is 8.33 metres round. It stands on the east side of the pond. The park's other famous plane, the Kabouterboom, is an oriental plane and very hollow."
+    }
+  ],
+  "hero_tree_id": "hmm_001",
+  "trees": [
+    {
+      "id": "hmm_001",
+      "name": "The Knobbly Plane of Hemmen",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "roughly 225 to 275 years",
+      "age_min": 226,
+      "age_max": 276,
+      "age_basis": "source",
+      "girth_cm": 833,
+      "height_m": 33,
+      "location": {
+        "address": "Castle park, east side of the pond, Hemmen",
+        "latitude": 51.934601,
+        "longitude": 5.697573,
+        "neighbourhood": "Overbetuwe, Gelderland"
+      },
+      "story": "No plane with a single trunk in the Netherlands is thicker than this one, according to the national register: 8.33 metres round, partly thanks to an enormous knob on the trunk. It is 33 metres high and hollow, and in August 2026 its inspector still called its condition excellent.\n\nThe country house it belonged to was built in 1757, after fire took the old castle, and the plane probably dates from the same period. That house was destroyed in the Second World War. The tree was spared.",
+      "how_to_recognise": "You can recognise it by the enormous knob on its trunk, which is 8.33 metres round. It stands on the east side of the pond. The park's other famous plane, the Kabouterboom, is an oriental plane and very hollow.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686784&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686784&outFields=*&f=json"
+      },
+      "access": "Free, in the old castle park. A footpath runs nearby.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1686784, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1686784, status 3 (monumental, not dead). Last inspected 2026-08-06, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category stichting.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

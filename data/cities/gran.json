@@ -1,0 +1,59 @@
+{
+  "city": "Gran",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Gran lies in Hadeland, north of Oslo. Above a field at Klæstad, near Grymyr, stands an oak with a branch that leaves the trunk just a metre above the ground. It is hollow and almost six metres around, big for an oak this far inland. A walking path passes it, with a board about large trees. Nobody has counted its rings, because the middle of the trunk is gone.",
+  "meta_description": "The Klæstad Oak in Gran is 5.95 metres around and hollow, with branches reaching twelve metres out. A path passes it.",
+  "hero_tree_id": "gkl_001",
+  "oldest_tree_id": "gkl_001",
+  "question_meta": "The Klæstad Oak is Gran's most remarkable old tree, 5.95 metres around and hollow.",
+  "question_answer": "The most remarkable old tree we know in Gran is the Klæstad Oak near Grymyr. It is 5.95 metres around and hollow, and a survey of 2019 calls it the second largest oak known in Innlandet.",
+  "question_context": "The story of the oak follows the story of the farm. Klæstad moved to its present place around 1760, after the village road was given a new route. The oak and a second one nearby were probably planted on the edge of the old farmyard, and they stayed where they were.\n\nMeasuring it is not an exact science. The ground slopes and the trunk is covered in bumps, so the tape went round at 30 centimetres on the upper side and 80 on the lower.\n\nThe hollow inside is at least a metre and a half high, with two openings. The branches reach up to twelve metres from the trunk, in several directions, and one of them leaves it only a metre above the ground. That is the shape of an oak that grew up in the open, without neighbours.\n\nThe surveyor who came in 2019 gave it national value, the highest grade in the survey. The board beside the path explains more about big trees and oaks.",
+  "faq": [
+    {
+      "q": "Can you visit the oak?",
+      "a": "Yes. A walking path passes it, with an information board."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It is not dated. The survey thinks it was planted before the farm moved around 1760."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gkl_001",
+      "name": "The Klæstad Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 595,
+      "location": {
+        "address": "Klæstad, Grymyr",
+        "latitude": 60.335744,
+        "longitude": 10.423056,
+        "neighbourhood": "Grymyr"
+      },
+      "story": "One branch of this oak leaves the trunk a metre above the ground, and others reach twelve metres out to the side. It is 5.95 metres around where it could be measured, though the trunk is so lumpy that no two people will agree. It is hollow, and the survey calls it the second largest oak known in Innlandet. It was probably planted at the edge of the Klæstad farmyard, before the farm was moved around 1760.",
+      "how_to_recognise": "You can recognise it by the branch that leaves the trunk a metre above the ground. It stands above the field at Klæstad, beside a path with an information board about big trees.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00120030"
+      ],
+      "access": "Free. A walking path passes the tree.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00120030, centre of the registered tree; crown on aerial imagery about 10 m north-east",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2019: 595 cm, hollow, second largest known in Innlandet, path with information board; planting before about 1760 is the survey's inference with Tron Klæstad. Imagery of September 2023 shows a large crown about ten metres north-east of the point.",
+      "location_site": "Klæstad",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "city": "Goes",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "In 2006 the farewell party for this beech had already been planned. A fungus had been found in its roots and the felling permit was out, but people in Goes objected, and together with the town and tree specialists they came up with a rescue plan. The crown was cut back and secured. Twenty years later it is still growing, now 5.69 metres round.",
+  "meta_description": "The Music School Beech in Goes: a copper beech, roughly 190 years old.",
+  "question_meta": "The Music School Beech in Goes: a copper beech, roughly 190 years old.",
+  "question_answer": "The oldest tree on our map in Goes is the Music School Beech. It is a copper beech, roughly 190 years old.",
+  "question_context": "The Music School Beech stands at this address: In front of the former music school, Van de Spiegelstraat 8, Goes. Free to see from the street. A low fence protects the roots. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Music School Beech in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "gsz_001",
+  "faq": [
+    {
+      "q": "Can you visit the Music School Beech?",
+      "a": "Free to see from the street. A low fence protects the roots."
+    },
+    {
+      "q": "How do you recognise the Music School Beech?",
+      "a": "You can recognise it by its broad dark red crown and the low fence around it. It stands in front of the former music school in the Van de Spiegelstraat."
+    }
+  ],
+  "hero_tree_id": "gsz_001",
+  "trees": [
+    {
+      "id": "gsz_001",
+      "name": "The Music School Beech",
+      "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+      "age_estimate": "roughly 190 years",
+      "age_min": 186,
+      "age_max": 196,
+      "age_basis": "source",
+      "girth_cm": 569,
+      "height_m": 16,
+      "location": {
+        "address": "In front of the former music school, Van de Spiegelstraat 8, Goes",
+        "latitude": 51.501563,
+        "longitude": 3.889232,
+        "neighbourhood": "Goes, Zeeland"
+      },
+      "story": "In 2006 the farewell party for this beech had already been planned. A fungus had been found in its roots and the felling permit was out, but people in Goes objected, and together with the town and tree specialists they came up with a rescue plan. The crown was cut back and secured.\n\nTwenty years later it is still growing, now 5.69 metres round. Generations of children walked past it on the way to their first music lesson. The school has since closed and the beech has stayed.",
+      "how_to_recognise": "You can recognise it by its broad dark red crown and the low fence around it. It stands in front of the former music school in the Van de Spiegelstraat.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686521&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686521&outFields=*&f=json"
+      },
+      "access": "Free to see from the street. A low fence protects the roots.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1686521, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1686521, status 3 (monumental, not dead). Last inspected 2025-08-05, condition: Redelijk. Planted band 1830-1840. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

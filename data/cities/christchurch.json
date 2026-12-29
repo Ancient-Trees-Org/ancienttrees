@@ -515,6 +515,428 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "chc_013",
+      "name": "The Gallipoli Oak",
+      "species": "Hartwiss Oak (Quercus hartwissiana)",
+      "age_estimate": "planted in 1924",
+      "girth_cm": 336,
+      "height_m": 22.0,
+      "location": {
+        "address": "Park of Remembrance, Cambridge Terrace, 35 metres north of the Bridge of Remembrance, Christchurch",
+        "latitude": -43.532748,
+        "longitude": 172.633153,
+        "neighbourhood": "Central City"
+      },
+      "story": "This oak came from Gallipoli in a tobacco tin. Douglas Deans, a Canterbury soldier who had fought there, sent home a few acorns from the battlefield in 1918, and his brother James raised them on the family farm at Homebush. A 1982 newspaper says another brother, Colin, had picked them up on Hill 60. On 4 August 1924, ten years after the war began, the mayor planted one of the young oaks here by the Avon. The Bridge of Remembrance next to it was not finished yet.",
+      "how_to_recognise": "You can recognise it by the trunk, 3.4 metres round. It stands on the river bank 35 metres north of the Bridge of Remembrance, between Cambridge Terrace and the Avon.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1848",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 32239, status Current)",
+        "https://www.peelingbackhistory.co.nz/the-anzac-oak-planted-4th-august-1924/",
+        "https://paperspast.natlib.govt.nz/newspapers/CHP19820529.2.62",
+        "https://nzhistory.net.nz/media/photo/christchurch-memorial-oak",
+        "https://www.inaturalist.org/observations/342679204"
+      ],
+      "access": "Free, in a public park beside the river.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/1848; council tree 32239 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured January 2023; council point at 1 m; alive on iNaturalist 13 March 2026. Sources differ on who picked the acorns up. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 102,
+      "age_max": 102,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "chc_014",
+      "name": "The Cathedral Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "planted in 1898",
+      "girth_cm": 722,
+      "height_m": 20.0,
+      "location": {
+        "address": "Cathedral Square, southwest of ChristChurch Cathedral, Christchurch",
+        "latitude": -43.531227,
+        "longitude": 172.636721,
+        "neighbourhood": "Central City"
+      },
+      "story": "The 2011 earthquake brought down the spire of ChristChurch Cathedral. The plane tree beside it still stands. The Christchurch Beautifying Society planted it in 1898, and its trunk is now 7.2 metres round. It is the largest of the three planes left beside the cathedral; a fourth was removed in 1997.",
+      "how_to_recognise": "You can recognise it as the largest plane at the cathedral, 7.2 metres round, with a low trunk that soon divides. It stands off the southwest corner of the church.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1677",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 3275, status Current)",
+        "https://en.wikipedia.org/wiki/ChristChurch_Cathedral",
+        "https://www.inaturalist.org/observations/33506475"
+      ],
+      "access": "Free to see from Cathedral Square. The cathedral grounds may be fenced off, so look from the square.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/1677; council tree 3275 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register measured 2014 (722 cm); council layer 722 cm, 3 m from the pin. Removed fourth tree is council tree 32776 (1997). Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 128,
+      "age_max": 128,
+      "age_basis": "source",
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52629371/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Jon Sullivan, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/33506475",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1024,
+        "height": 683,
+        "taken_month": 9,
+        "taken_month_basis": "the observation's date, 2019-09-27"
+      }
+    },
+    {
+      "id": "chc_015",
+      "name": "The Six-stemmed Plane of St Michael's",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 771,
+      "height_m": 16.8,
+      "location": {
+        "address": "St Michael and All Angels Church, 90 Oxford Terrace, Christchurch",
+        "latitude": -43.534388,
+        "longitude": 172.632607,
+        "neighbourhood": "Central City"
+      },
+      "story": "Six stems rise from one base at the entrance of St Michael and All Angels, together 7.7 metres round. The present church dates from 1872, but the plane is younger. Photographs from 1910 still show it as a small tree.",
+      "how_to_recognise": "You can recognise it by its six stems and low, heavy limbs. It stands at the entrance to the church, on the Oxford Terrace side.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/2267",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 3337, status Current)",
+        "https://www.inaturalist.org/observations/413472095"
+      ],
+      "access": "Free to see from Oxford Terrace, at the entrance of the church.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/2267; council tree 3337 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 5 July 2026 at 1.6 m, multi-stemmed; council 735 cm, 5 m from the pin. Late 19th or early 20th century according to the register. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "chc_016",
+      "name": "Prince Alfred's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted in 1869",
+      "girth_cm": 350,
+      "height_m": 18.0,
+      "location": {
+        "address": "Christchurch Botanic Gardens, south of the Peacock Fountain, Rolleston Avenue, Christchurch",
+        "latitude": -43.531721,
+        "longitude": 172.626904,
+        "neighbourhood": "Botanic Gardens"
+      },
+      "story": "Prince Alfred, Queen Victoria's second son, planted five trees here on 24 April 1869, on the first royal visit to New Zealand. Two are left, this oak and the giant sequoia close by. The tōtara, the cedar of Lebanon and the Himalayan cedar were already gone by 1919. The curator John Armstrong is said to have refused to let anyone prune the prince's oak, however badly it needed it.",
+      "how_to_recognise": "You can recognise it by the low chain fence and the plaque at its foot, which names the Duke of Edinburgh. It stands just south of the Peacock Fountain, near the Rolleston Avenue entrance.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1845",
+        "https://www.treeregister.nz/tree/view/1074",
+        "https://www.inaturalist.org/observations/331125081"
+      ],
+      "access": "Free, in the public botanic gardens.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/1845",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Observed November 2022: good vigour, perhaps a slow decline. Alive on iNaturalist 18 December 2025. The register gives 24 April here and 25 April for the sequoia; the plaque says 24 April. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 157,
+      "age_max": 157,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "chc_017",
+      "name": "The Golden Elm by the Peace Bell",
+      "species": "Golden Elm (Ulmus 'Louis van Houtte')",
+      "age_estimate": "not documented",
+      "girth_cm": 566,
+      "height_m": 20.9,
+      "location": {
+        "address": "Christchurch Botanic Gardens, near the World Peace Bell, Christchurch",
+        "latitude": -43.531089,
+        "longitude": 172.621738,
+        "neighbourhood": "Botanic Gardens"
+      },
+      "story": "This may be one of the two largest golden elms of its kind in the world. The other one is in Christchurch too, on Lincoln Road. That is the judgement of the British elm specialist Peter Bourne, given to the national tree register in 2016. The tree divides close to the ground, and below the fork the trunk is 5.7 metres round.",
+      "how_to_recognise": "You can recognise it by its yellow-green leaves and a wide crown that starts low on a short trunk. It stands beside the path, a short walk from the Peace Bell.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1380",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 115259, status Current)",
+        "https://www.inaturalist.org/observations/349955150"
+      ],
+      "access": "Free, in the public botanic gardens.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/1380; council tree 115259 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 566 cm at 0.6 m, observed 21 October 2025; council calls it Golden Elm, 534 cm, 4 m from the pin. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "chc_018",
+      "name": "The Macrocarpa of the Botanic Gardens",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "not documented",
+      "girth_cm": 1036,
+      "height_m": 36.0,
+      "location": {
+        "address": "Christchurch Botanic Gardens, by the large lawn near the rose garden, Christchurch",
+        "latitude": -43.530051,
+        "longitude": 172.621829,
+        "neighbourhood": "Botanic Gardens"
+      },
+      "story": "The council gives this cypress a trunk 3.3 metres across, which comes to more than ten metres round. Only the great Alpine Ash in the same gardens is much thicker. The trunk is a mass of grey folds and ribs that splits into several upright stems. It is 36 metres tall, with a crown 30 metres wide.",
+      "how_to_recognise": "You can recognise it by the pale, deeply folded trunk that divides into several upright stems. It stands at the edge of the large lawn, beside the path.",
+      "verified_sources": [
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 115515, status Current)",
+        "https://www.inaturalist.org/observations/213374306",
+        "https://www.inaturalist.org/observations/421891169"
+      ],
+      "access": "Free, in the public botanic gardens.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Christchurch City Council tree 115515; iNaturalist 213374306 geotagged 13 m away",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Council layer, observed 4 March 2024: DBH 3.30 m, so 1036 cm derived. No page on the national register was found. Alive on iNaturalist 25 December 2026. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377080350/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Jon Sullivan, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/213374306",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 683,
+        "height": 1024,
+        "taken_month": 4,
+        "taken_month_basis": "the observation's date, 2024-04-28"
+      }
+    },
+    {
+      "id": "chc_019",
+      "name": "The Weeping Lime of Riccarton House",
+      "species": "Weeping Silver Lime (Tilia tomentosa 'Petiolaris')",
+      "age_estimate": "planted around 1855",
+      "girth_cm": 553,
+      "height_m": 28.8,
+      "location": {
+        "address": "Riccarton House, 16 Kahu Road, Riccarton, Christchurch",
+        "latitude": -43.526755,
+        "longitude": 172.59816,
+        "neighbourhood": "Riccarton"
+      },
+      "story": "This lime is as old as the city around it, planted around 1855 on the farm of the Deans family. John and William Deans had settled here in 1843, seven years before the main group of colonists. When John lay dying in 1854 he asked that the native forest beside the farm be kept, and that forest is still there, a few steps from the tree. The lime is now 29 metres tall and 5.5 metres round. It was in excellent condition when it was checked in 2025.",
+      "how_to_recognise": "You can recognise it by its hanging branches and leaves with pale undersides. It stands at the southeast corner of Riccarton House.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/570",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 1299, status Current)",
+        "https://en.wikipedia.org/wiki/Riccarton_House",
+        "https://ccc.govt.nz/riccarton-bush/",
+        "https://www.inaturalist.org/observations/413135085"
+      ],
+      "access": "Free. The grounds are open every day until dusk.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/0570; council tree 1299 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Observed 20 October 2025, excellent condition. Council 515 cm, 31 m, 4 m from the pin. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 165,
+      "age_max": 175,
+      "age_basis": "source",
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "chc_020",
+      "name": "The Giant Sequoia of Ilam Homestead",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "not documented",
+      "girth_cm": 861,
+      "height_m": 30.2,
+      "location": {
+        "address": "Ilam Gardens, 87 Ilam Road, across the footbridge north of the homestead, Christchurch",
+        "latitude": -43.523648,
+        "longitude": 172.576938,
+        "neighbourhood": "Ilam"
+      },
+      "story": "This sequoia stands behind the house where Peter Jackson filmed Heavenly Creatures. Juliet Hulme lived at Ilam Homestead, the home of the college rector, when she and her friend Pauline murdered Pauline's mother in 1954. The trunk is 8.6 metres round and divides into three at eleven metres up. A second sequoia by the drive is a little thinner and five metres taller.",
+      "how_to_recognise": "You can recognise it by its three tops and the trunk 8.6 metres round. It stands north of the homestead, just across the footbridge.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/959",
+        "https://en.wikipedia.org/wiki/Heavenly_Creatures",
+        "https://www.treeregister.nz/tree/view/1635",
+        "https://www.inaturalist.org/observations/404323454"
+      ],
+      "access": "Free. The university's Ilam Gardens are open to walk through.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/0959",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Observed January 2020; alive on iNaturalist 29 September 2026. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "chc_021",
+      "name": "The Macrocarpa at New Brighton Pier",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "probably planted around 1906",
+      "girth_cm": 860,
+      "height_m": 20.0,
+      "location": {
+        "address": "In front of the library and the pier, 195 Marine Parade, New Brighton, Christchurch",
+        "latitude": -43.506594,
+        "longitude": 172.731088,
+        "neighbourhood": "New Brighton"
+      },
+      "story": "This cypress leans away from the sea at the foot of New Brighton Pier. A local story says Ted Howard planted it around 1910; his daughter Mabel became New Zealand's first woman cabinet minister. The tree register thinks it is a little older. In 1906 the paper reported that the new enclosure on the beach was ready for planting and that a Mr Jekyll had given macrocarpas for it. The trunk is now 8.6 metres round.",
+      "how_to_recognise": "You can recognise it by its lean, away from the sea, and two bare branches left on the trunk. It stands between the library and the playground at the entrance to the pier.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/2115",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 6221, status Current)",
+        "https://www.inaturalist.org/observations/140301492",
+        "https://www.inaturalist.org/observations/407164533"
+      ],
+      "access": "Free, on the public seafront.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/2115; council tree 6221 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 23 October 2025; council layer 672 cm. Pin set between the register's coordinate and the crown on the aerial image, about 4 m. Alive 10 October 2026 on iNaturalist. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 116,
+      "age_max": 120,
+      "age_basis": "source",
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240145245/large.jpg",
+        "license": "CC0",
+        "attribution": "Katrina Muir, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/140301492",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 10,
+        "taken_month_basis": "the observation's date, 2022-10-29"
+      }
+    },
+    {
+      "id": "chc_022",
+      "name": "The Gum Tree for Baby Jack",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "planted in 1912",
+      "girth_cm": 610,
+      "height_m": 29.0,
+      "location": {
+        "address": "End of Butts Valley Road, off Horotane Valley Road, Heathcote, Christchurch",
+        "latitude": -43.5755,
+        "longitude": 172.696693,
+        "neighbourhood": "Heathcote"
+      },
+      "story": "Bill Bate planted this gum in 1912, when his first child Jack was born. He had come to New Zealand on the Morning, the supply ship of Scott's Antarctic expedition, and fell for a Lyttelton girl called Fanny Salt. On his second voyage he signed off, married her and settled in this valley. Fruit trees once grew around the gum, on what the family called the orchard. The trunk is now 6.1 metres round.",
+      "how_to_recognise": "You can recognise it by its size, 29 metres high, and a trunk that forks at three metres and again at five. It stands beside the road at the end of Butts Valley Road.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1248",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 107944, status Current)"
+      ],
+      "access": "Free to see from the public road. The houses around it are private.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/1248; council tree 107944 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Family account in the register, measured 2014; council layer observed 19 September 2024, Current, point 11 m away. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 114,
+      "age_max": 114,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

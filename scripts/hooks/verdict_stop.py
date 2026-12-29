@@ -67,6 +67,25 @@ def commands_run(path):
     return "\n".join(out)
 
 
+# The script being run, at the start of a command. A search through the file or a
+# line that prints its name shows him nothing.
+RAN = re.compile(r"(?:^|[;&|(]|\bdo\b)\s*(?:\w+=\S+\s+)*(?:\S*/)?python3?\s+(?:-\w+\s+)*[\"']?(?:\S*/)?"
+                 r"(?:inspect_readers|show_digest)\.py\b", re.M)
+
+
+def typed(e):
+    """True for a message he typed himself.
+
+    NOT EVERY "USER" LINE IS HIS (2026-12-29, "volgens mij een dikke error"): the
+    summary written when a conversation gets long and the notices of finished
+    background commands are user lines too. The summary named three trees from an
+    earlier question, so they were asked again under an answer he had not replied to."""
+    if e.get("type") != "user" or e.get("isMeta") or e.get("isCompactSummary") or e.get("isSidechain"):
+        return False
+    kind = (e.get("origin") or {}).get("kind")
+    return kind in (None, "human")
+
+
 def human_messages(path):
     """(uuid, text) of every message he typed, oldest first."""
     out = []
@@ -75,7 +94,7 @@ def human_messages(path):
             e = json.loads(line)
         except ValueError:
             continue
-        if e.get("type") != "user" or e.get("isMeta"):
+        if not typed(e):
             continue
         c = (e.get("message") or {}).get("content")
         if isinstance(c, list):
@@ -131,7 +150,7 @@ def decide(event, transcript_text, msgs, rows, marker):
         marker = read_marker(marker)
     if event.get("stop_hook_active") or not rows or not msgs:
         return None
-    if "inspect_readers.py" not in transcript_text and "show_digest.py" not in transcript_text:
+    if not RAN.search(transcript_text):
         return None
     last, said = msgs[-1]
     if marker["last"] == last:
