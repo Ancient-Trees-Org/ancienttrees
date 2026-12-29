@@ -18107,6 +18107,13 @@
       "tokens": 330000,
       "trees": 15,
       "note": "An estimate, one session with two small web-fetch agents. About 22,000 a tree, over the 15k target: a small register from 2011 with no sign of life, so each tree needed its own dated photograph or aerial picture. iNaturalist gave the most, search summaries the least."
+    },
+    {
+      "kind": "verify+write",
+      "target": "new-caledonia (noumea, yate, prony, farino)",
+      "tokens": 330000,
+      "trees": 25,
+      "note": "An estimate by the session, no agents. The city's atlas PDF with four photographs per tree did the choosing: 144 trees looked at in eight contact sheets. Finding the three trees outside the city cost about a third."
     }
   ]
 }

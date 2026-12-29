@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: New Caledonia, our first 25 trees there
+
+- **In the app after the next deploy, no web pages.** 22 trees in Nouméa, picked from the 144 in the city's town plan, and three outside it: the Grand Kaori of about 1,000 years in the Rivière Bleue park (Yaté), the banyan that holds a prison wall in Prony, and the cathedral banyan of Farino.
+- **How they were chosen**: the city's own atlas has photographs and a map for each tree; all 144 were looked at. Eight of the 22 are figs, because the great trees of Nouméa are banyans. Pairs count as one.
+- **Pins**: 16 confirmed and 9 approximate. The Farino pin was read off the park's map, good to about 100 metres.
+- **No photographs.** The city's are under copyright and no open one could be shown to be the right tree. An open picture of a hollow fig on the Farino trail is noted in data/leads/noumea.json.
+- **Held back**: the two flamboyants on the bend at Nouville, because no crown shows at their point from the air. 13 other leads with the reason in the same file.
+- **Weak spots**: the register gives no girths and hardly any ages. The harbour banyan's story comes from a city booklet that names the street, not the register number; its photograph matches.
+
 ## 2026-12-29 session: Plymouth in England, 15 new trees in the app
 
 - **In the app after the next deploy, no web pages.** Plymouth is new on the map with 15 trees: 14 from the city's survey of 153 ancient trees (Open Government Licence) and the cypress beside the Belvedere on the Hoe.

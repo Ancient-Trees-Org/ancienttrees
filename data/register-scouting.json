@@ -1330,8 +1330,8 @@
   {
    "place": "Noumea",
    "country": "New Caledonia",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 144 described trees, use allowed with source and date, no girth."
+   "status": "imported",
+   "note": "PICKED 2026-12-29: 25 trees live (Noumea 22, Yate, Prony, Farino), register in data/registers/noumea-arbres-remarquables.json, what was left in data/leads/noumea.json. The atlas PDF (PUD annexes, tome 2) has a photograph and a map per tree. WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 144 described trees, use allowed with source and date, no girth."
   },
   {
    "place": "Ballarat",
