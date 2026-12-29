@@ -1,0 +1,59 @@
+{
+  "city": "Yaté",
+  "country": "New Caledonia",
+  "status": "needs_curation",
+  "intro": "Yaté covers the red-earth south of New Caledonia's main island. Its Rivière Bleue park keeps a piece of the old rainforest, and in it stands the Grand Kaori, a kauri of about a thousand years. It is forty metres high, and a boardwalk leads to its foot. Loggers worked the forests around it for their kauris, and this one is still standing.",
+  "meta_description": "The Grand Kaori of Rivière Bleue, Yaté, New Caledonia: a kauri about 1,000 years old and 40 metres high, and how to reach it.",
+  "question_meta": "The Grand Kaori near Yaté: a thousand-year-old kauri in the Rivière Bleue park, with opening days and the way there.",
+  "question_answer": "The Grand Kaori stands in the Parc provincial de la Rivière Bleue in Yaté. It is about 1,000 years old, 40 metres high and 2.70 metres through the trunk.",
+  "question_context": "The Parc provincial de la Rivière Bleue lies in the south of Grande Terre, on the road from Nouméa to Yaté. Cars go as far as the Pérignon bridge. From there a paid shuttle, a bike or your own feet take you up the valley, and the shuttle has a stop at the Grand Kaori. The tree is an Agathis lanceolata, a kauri found only in New Caledonia. A short, easy trail through the rainforest leads to it, and the park is one of the best places to meet a cagou, the grey crested bird that is the emblem of New Caledonia. The park opens from Wednesday to Sunday, and the last cars are let in at two in the afternoon, so come in the morning: on foot it is about 8 kilometres from the bridge to the tree, and the same back. Loggers worked these southern forests for their kauris, which is why a tree of this size is worth the trip.",
+  "faq": [
+    {
+      "q": "How do I get to the Grand Kaori?",
+      "a": "Drive to the Pérignon bridge in the Rivière Bleue park and take the paid shuttle, a bike or the track on foot for about 8 kilometres."
+    },
+    {
+      "q": "When is the park open?",
+      "a": "Wednesday to Sunday from 7:00 to 17:00, with the last entry at 14:00."
+    }
+  ],
+  "hero_tree_id": "yat_001",
+  "trees": [
+    {
+      "id": "yat_001",
+      "name": "The Grand Kaori of Rivière Bleue",
+      "species": "New Caledonian Kauri (Agathis lanceolata)",
+      "story": "The Grand Kaori is about a thousand years old, forty metres high and 2.70 metres through the trunk. Loggers worked these forests of the south for their kauris. This one is still standing, and a boardwalk leads through the rainforest to its foot. The cagou, the grey bird that cannot fly and lives only in New Caledonia, walks around here.",
+      "how_to_recognise": "You can recognise it by the size of the trunk, 2.70 metres across. It stands on the signposted Grand Kaori trail, at the wooden walkway.",
+      "access": "Park ticket, 600 CFP francs for adults. Open Wednesday to Sunday from 7:00 to 17:00, last entry 14:00. Cars stop at the Pérignon bridge; from there it is about 8 kilometres by paid shuttle, by bike or on foot.",
+      "location": {
+        "address": "Sentier du Grand Kaori, Parc provincial de la Rivière Bleue, Yaté, New Caledonia",
+        "latitude": -22.0967,
+        "longitude": 166.67689,
+        "neighbourhood": "Yaté"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The viewpoint named Grand Kaori on OpenStreetMap; an open photograph of a kauri taken on 2017-10-01 has its position 28 metres away.",
+      "verified_sources": [
+        "https://www.province-sud.nc/decouvrir-et-visiter/pprb",
+        "https://www.newcaledonia.travel/nz/great-south/yate/blue-river-park"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 1000,
+      "age_max": 1000,
+      "verify_notes": "Diameter 2.70 m by the tourist board, so 848 cm round; a province trail sheet puts that diameter at the base. Age and height by the province and the tourist board. Shuttle stop 'Grand Kaori' in the 2026 timetable.",
+      "age_estimate": "about 1,000 years",
+      "age_basis": "source",
+      "girth_cm": 848,
+      "height_m": 40,
+      "paid_entry": true
+    }
+  ],
+  "oldest_tree_id": "yat_001"
+}
