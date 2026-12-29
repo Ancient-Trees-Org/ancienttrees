@@ -286,6 +286,12 @@
    "why": "grass, fence and path along the left edge, sky on the right",
    "date": "2026-12-29",
    "clockwise": 270
+  },
+  {
+   "rule": "blurry",
+   "photo": "787999bc-4e48-4287-b438-709b888cab1e",
+   "why": "telephoto with shallow depth of field: the near-left yew is soft on purpose, the mid-ground yews, roof tiles and window are sharp at full size",
+   "date": "2026-12-29"
   }
  ]
 }
