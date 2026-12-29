@@ -7243,6 +7243,24 @@
     "species": null
    }
   },
+  "c0379208-7e47-4f36-b7f5-3ce24bb368fa": {
+   "seen_at": "2026-12-29T11:20:28",
+   "tree": "mirbat/mrb_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 17.056269,
+    "lng": 54.608063,
+    "months": [
+     8,
+     8,
+     8
+    ],
+    "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
   "c1046494-aeff-40b3-81da-d0f3fc7ac3e4": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "chiang-mai/cnx_002",
