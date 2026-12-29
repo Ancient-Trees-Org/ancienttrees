@@ -1,0 +1,68 @@
+{
+  "city": "Piedimulera",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Cimamulera is a hamlet of Piedimulera, above the point where the Valle Anzasca meets the Ossola. Beside its church stands a horse chestnut 25 metres tall that a guidebook already showed full-grown in 1912. It is 4.75 metres round and has kept its full crown, never cut back by people or broken by storms. The church stands on a terrace above the valley.",
+  "meta_description": "The horse chestnut of Cimamulera, beside the church, already full-grown in a guidebook of 1912.",
+  "question_meta": "The horse chestnut of Cimamulera, beside the church, already full-grown in a guidebook of 1912.",
+  "question_answer": "The tree to see in Piedimulera is the horse chestnut beside the church of Cimamulera, 4.75 metres round.",
+  "question_context": "The church stands on a terrace with a wide view over the valley. The chestnut was probably planted in the second half of the 19th century. Old postcards show it growing up.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "How old is it?",
+      "a": "Around 150 years, going by old photographs."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes, it stands on public ground beside the church."
+    }
+  ],
+  "hero_tree_id": "pdl_001",
+  "oldest_tree_id": "pdl_001",
+  "trees": [
+    {
+      "id": "pdl_001",
+      "name": "The Horse Chestnut of Cimamulera",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "around 150 years",
+      "age_min": 125,
+      "age_max": 175,
+      "age_basis": "source",
+      "girth_cm": 475,
+      "height_m": 25,
+      "location": {
+        "address": "Church of Sant'Antonio Abate, Cimamulera, 28885 Piedimulera (VB), Italy",
+        "latitude": 46.02186,
+        "longitude": 8.24815,
+        "neighbourhood": "Cimamulera"
+      },
+      "story": "A guidebook of 1912 already showed this horse chestnut full-grown beside the church of Cimamulera, high above the Ossola valley. Nobody has ever cut its crown back and no storm has broken it. It is 4.75 metres round and 25 metres tall.",
+      "how_to_recognise": "You can recognise it by the full, round crown, 25 metres high. It stands beside the church of Sant'Antonio Abate, on the terrace above the valley.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://piemonteitalia.eu/it/natura/alberi-monumentali/ippocastano-di-cimamulera",
+        "https://commons.wikimedia.org/wiki/File:Cimamulera_Aesculus_hippocastanum.jpg"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/G600/VB/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free. Beside the church, on public ground.",
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cimamulera_Aesculus_hippocastanum.jpg?width=1280",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Francoerbi",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Cimamulera_Aesculus_hippocastanum.jpg",
+        "status": "approved",
+        "width": 5472,
+        "height": 3648,
+        "season_seen": "green",
+        "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree in leaf beside the church, June 2022"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken beside the church on 13 June 2022, 13 metres from the register point.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Planted probably in the second half of the 19th century, from old photographs and postcards (Piemonte Italia). Guidebook: D'Avino and Grossetti, La Valle Anzasca e il Monte Rosa, 1912.",
+      "curation_status": "flagged"
+    }
+  ]
+}

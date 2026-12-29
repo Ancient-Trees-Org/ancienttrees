@@ -1297,6 +1297,17 @@
 "ja": "ヴィクトリア公園のモートンベイイチジク",
 "ko": "빅토리아 공원 모턴베이무화과나무"
 },
+"als_001": {
+"en": "The Plane Tree of Napoleon",
+"nl": "De plataan van Napoleon",
+"de": "Die Platane Napoleons",
+"fr": "Le platane de Napoléon",
+"es": "El plátano de Napoleón",
+"it": "Il platano di Napoleone",
+"pt": "O plátano de Napoleão",
+"ja": "ナポレオンのプラタナス",
+"ko": "나폴레옹의 플라타너스"
+},
 "alt_001": {
 "en": "The Oak of Hersberg",
 "nl": "De eik van Hersberg",
@@ -11206,6 +11217,17 @@
 "ja": "カステロ・ブランコの野のナラ",
 "ko": "카스텔루브랑쿠의 들판 참나무"
 },
+"ccf_001": {
+"en": "The Frasso del Vote of Carcoforo",
+"nl": "De Frasso del Vote van Carcoforo",
+"de": "Der Frasso del Vote von Carcoforo",
+"fr": "Le Frasso del Vote de Carcoforo",
+"es": "El Frasso del Vote de Carcoforo",
+"it": "Il Frasso del Vote di Carcoforo",
+"pt": "O Frasso del Vote de Carcoforo",
+"ja": "カルコーフォロのフラッソ・デル・ヴォーテ",
+"ko": "카르코포로의 프라소 델 보테"
+},
 "cch_001": {
 "en": "The Curraghchase Yew",
 "nl": "De taxus van Curraghchase",
@@ -14825,6 +14847,17 @@
 "ja": "スミスウッド・コモン・ロードの空洞のオーク",
 "ko": "스미스우드 커먼 로드의 속이 빈 참나무"
 },
+"cro_001": {
+"en": "The Maria Bona Chestnut",
+"nl": "De kastanje Maria Bona",
+"de": "Die Kastanie Maria Bona",
+"fr": "Le châtaignier Maria Bona",
+"es": "El castaño Maria Bona",
+"it": "Il castagno Maria Bona",
+"pt": "O castanheiro Maria Bona",
+"ja": "マリア・ボナのクリ",
+"ko": "마리아 보나 밤나무"
+},
 "crt_001": {
 "en": "The Olive Tree of Vouves",
 "nl": "De olijfboom van Vouves",
@@ -16254,6 +16287,17 @@
 "pt": "O coração das colinas de Dalków",
 "ja": "ダルクフ丘陵の心臓",
 "ko": "달쿠프 언덕의 심장"
+},
+"dmn_001": {
+"en": "The Elm of Bergemolo",
+"nl": "De iep van Bergemolo",
+"de": "Die Ulme von Bergemolo",
+"fr": "L'orme de Bergemolo",
+"es": "El olmo de Bergemolo",
+"it": "L'olmo di Bergemolo",
+"pt": "O olmo de Bergemolo",
+"ja": "ベルジェーモロのニレ",
+"ko": "베르제몰로의 느릅나무"
 },
 "dmo_001": {
 "en": "The Lime of De Moer",
@@ -21524,6 +21568,83 @@
 "ja": "ラ・グランジュ公園のアトラスシーダー",
 "ko": "라 그랑주 공원 아틀라스개잎갈나무"
 },
+"gen_022": {
+"en": "The Atlas Cedar of Parc Trembley",
+"nl": "De Atlasceder van Parc Trembley",
+"de": "Die Atlaszeder im Parc Trembley",
+"fr": "Le cèdre de l'Atlas du parc Trembley",
+"es": "El cedro del Atlas del Parc Trembley",
+"it": "Il cedro dell'Atlante del Parc Trembley",
+"pt": "O cedro-do-atlas do Parc Trembley",
+"ja": "トランブレー公園のアトラスシーダー",
+"ko": "트랑블레 공원의 아틀라스시다"
+},
+"gen_023": {
+"en": "The Cedar by the Rose Garden of La Grange",
+"nl": "De ceder bij de rozentuin van La Grange",
+"de": "Die Zeder am Rosengarten von La Grange",
+"fr": "Le cèdre de la roseraie de La Grange",
+"es": "El cedro junto a la rosaleda de La Grange",
+"it": "Il cedro del roseto di La Grange",
+"pt": "O cedro junto ao roseiral de La Grange",
+"ja": "ラ・グランジュのバラ園脇のシーダー",
+"ko": "라 그랑주 장미원 옆 시다"
+},
+"gen_024": {
+"en": "The Walnut of Meinier",
+"nl": "De notenboom van Meinier",
+"de": "Der Walnussbaum von Meinier",
+"fr": "Le noyer de Meinier",
+"es": "El nogal de Meinier",
+"it": "Il noce di Meinier",
+"pt": "A nogueira de Meinier",
+"ja": "メニエのクルミ",
+"ko": "메니에의 호두나무"
+},
+"gen_025": {
+"en": "The Cedar on Place Duchêne",
+"nl": "De ceder op Place Duchêne",
+"de": "Die Zeder an der Place Duchêne",
+"fr": "Le cèdre de la place Duchêne",
+"es": "El cedro de la Place Duchêne",
+"it": "Il cedro di Place Duchêne",
+"pt": "O cedro da Place Duchêne",
+"ja": "デュシェーヌ広場のシーダー",
+"ko": "뒤셴 광장의 시다"
+},
+"gen_026": {
+"en": "The Cedar of Lebanon at Onex Town Hall",
+"nl": "De Libanonceder bij het gemeentehuis van Onex",
+"de": "Die Libanonzeder am Rathaus von Onex",
+"fr": "Le cèdre du Liban de la mairie d'Onex",
+"es": "El cedro del Líbano del ayuntamiento de Onex",
+"it": "Il cedro del Libano del municipio di Onex",
+"pt": "O cedro-do-líbano da câmara municipal de Onex",
+"ja": "オネ町役場のレバノンシーダー",
+"ko": "오네 시청의 레바논시다"
+},
+"gen_027": {
+"en": "The Blue Cedar of Parc des Délices",
+"nl": "De blauwe ceder van Parc des Délices",
+"de": "Die Blauzeder im Parc des Délices",
+"fr": "Le cèdre bleu du parc des Délices",
+"es": "El cedro azul del Parc des Délices",
+"it": "Il cedro azzurro del Parc des Délices",
+"pt": "O cedro-azul do Parc des Délices",
+"ja": "デリス公園のブルーシーダー",
+"ko": "델리스 공원의 푸른 시다"
+},
+"gen_028": {
+"en": "The Great Cedar of Genthod",
+"nl": "De grote ceder van Genthod",
+"de": "Die große Zeder von Genthod",
+"fr": "Le grand cèdre de Genthod",
+"es": "El gran cedro de Genthod",
+"it": "Il grande cedro di Genthod",
+"pt": "O grande cedro de Genthod",
+"ja": "ジャントの大シーダー",
+"ko": "장토의 큰 시다"
+},
 "gfd_001": {
 "en": "Gresford Yew",
 "nl": "De taxus van Gresford",
@@ -21545,6 +21666,17 @@
 "pt": "A floresta torta (Krzywy Las)",
 "ja": "曲がった森",
 "ko": "굽은 숲"
+},
+"ggl_001": {
+"en": "The Chestnut of the Giaglione Passion Play",
+"nl": "De kastanje van het passiespel van Giaglione",
+"de": "Die Kastanie des Passionsspiels von Giaglione",
+"fr": "Le châtaignier de la Passion de Giaglione",
+"es": "El castaño de la Pasión de Giaglione",
+"it": "Il castagno della Passione di Giaglione",
+"pt": "O castanheiro da Paixão de Giaglione",
+"ja": "ジャリオーネ受難劇のクリ",
+"ko": "잘리오네 수난극의 밤나무"
 },
 "ggu_001": {
 "en": "The Couple Trees of Hegang",
@@ -36780,6 +36912,17 @@
 "ja": "ダナム・マッシーの古いオーク",
 "ko": "던햄 매시의 오래된 참나무"
 },
+"mcs_001": {
+"en": "The Ash of Moncenisio",
+"nl": "De es van Moncenisio",
+"de": "Die Esche von Moncenisio",
+"fr": "Le frêne de Moncenisio",
+"es": "El fresno de Moncenisio",
+"it": "Il frassino di Moncenisio",
+"pt": "O freixo de Moncenisio",
+"ja": "モンチェニージオのトネリコ",
+"ko": "몬체니시오의 물푸레나무"
+},
 "mcy_001": {
 "en": "Meycauayan Tree",
 "nl": "De Meycauayan-boom",
@@ -37604,6 +37747,17 @@
 "pt": "A oliveira da bruxa de Magliano",
 "ja": "マリアーノの魔女のオリーブ",
 "ko": "말리아노 마녀의 올리브나무"
+},
+"mgz_001": {
+"en": "The Elm of Mergozzo",
+"nl": "De iep van Mergozzo",
+"de": "Die Ulme von Mergozzo",
+"fr": "L'orme de Mergozzo",
+"es": "El olmo de Mergozzo",
+"it": "L'olmo di Mergozzo",
+"pt": "O olmo de Mergozzo",
+"ja": "メルゴッツォのニレ",
+"ko": "메르고초의 느릅나무"
 },
 "mhf_001": {
 "en": "Adam Tree",
@@ -39243,6 +39397,17 @@
 "pt": "O teixo sobre andas de Delph Woods",
 "ja": "デルフ・ウッズの根上がりのイチイ",
 "ko": "델프 우즈의 뿌리 위에 선 주목"
+},
+"mrr_001": {
+"en": "The Castagna Granda of Monteu Roero",
+"nl": "De Castagna Granda van Monteu Roero",
+"de": "Die Castagna Granda von Monteu Roero",
+"fr": "La Castagna Granda de Monteu Roero",
+"es": "La Castagna Granda de Monteu Roero",
+"it": "La Castagna Granda di Monteu Roero",
+"pt": "A Castagna Granda de Monteu Roero",
+"ja": "モンテウ・ロエーロのカスターニャ・グランダ",
+"ko": "몬테우 로에로의 카스타냐 그란다"
 },
 "mrs_001": {
 "en": "A Cedar of the Meares Island Big Tree Trail",
@@ -46723,6 +46888,17 @@
 "ja": "エラズムのシナノキ",
 "ko": "에라젬의 피나무"
 },
+"pdl_001": {
+"en": "The Horse Chestnut of Cimamulera",
+"nl": "De paardenkastanje van Cimamulera",
+"de": "Die Rosskastanie von Cimamulera",
+"fr": "Le marronnier de Cimamulera",
+"es": "El castaño de Indias de Cimamulera",
+"it": "L'ippocastano di Cimamulera",
+"pt": "O castanheiro-da-índia de Cimamulera",
+"ja": "チマムレーラのセイヨウトチノキ",
+"ko": "치마물레라의 가시칠엽수"
+},
 "pee_001": {
 "en": "Tanzlinde (Peesten)",
 "nl": "Tanzlinde (Peesten)",
@@ -49957,6 +50133,17 @@
 "ja": "市民公園のセイヨウヒイラギガシ",
 "ko": "시립 공원 털가시나무"
 },
+"pzp_001": {
+"en": "Lou Merze Gros, the Big Larch",
+"nl": "Lou Merze Gros, de grote lariks",
+"de": "Lou Merze Gros, die große Lärche",
+"fr": "Lou Merze Gros, le grand mélèze",
+"es": "Lou Merze Gros, el gran alerce",
+"it": "Lou Merze Gros, il grande larice",
+"pt": "Lou Merze Gros, o grande lariço",
+"ja": "大カラマツ、ルー・メルゼ・グロ",
+"ko": "큰 낙엽송 루 메르제 그로"
+},
 "pzw_001": {
 "en": "King Sobieski's Lime",
 "nl": "De linde van koning Sobieski",
@@ -51870,6 +52057,17 @@
 "pt": "A Erler Femeiche",
 "ja": "エルレのフェーメ裁判のオーク",
 "ko": "에를레 페메 재판 참나무"
+},
+"rsg_001": {
+"en": "The Larch of Rima",
+"nl": "De lariks van Rima",
+"de": "Die Lärche von Rima",
+"fr": "Le mélèze de Rima",
+"es": "El alerce de Rima",
+"it": "Il larice di Rima",
+"pt": "O lariço de Rima",
+"ja": "リーマのカラマツ",
+"ko": "리마의 낙엽송"
 },
 "rsl_001": {
 "en": "The Moreton Bay Fig of Russell",
@@ -55676,6 +55874,17 @@
 "ja": "ロン・ド・ムッシューのセコイアとシーダー",
 "ko": "롱 드 므시외 세쿼이아와 시다"
 },
+"snr_001": {
+"en": "L'Altare, the Plane Tree of Cavour",
+"nl": "L'Altare, de plataan van Cavour",
+"de": "L'Altare, die Platane von Cavour",
+"fr": "L'Altare, le platane de Cavour",
+"es": "L'Altare, el plátano de Cavour",
+"it": "L'Altare, il platano di Cavour",
+"pt": "L'Altare, o plátano de Cavour",
+"ja": "ラルターレ、カヴールのプラタナス",
+"ko": "랄타레, 카보우르의 플라타너스"
+},
 "snx_001": {
 "en": "The Yew of Strane",
 "nl": "De taxus van Strane",
@@ -57281,6 +57490,28 @@
 "pt": "Os teixos da porta norte de St Edward's, Stow-on-the-Wold",
 "ja": "ストウ・オン・ザ・ウォルド、セント・エドワード教会北扉のイチイ",
 "ko": "스토온더월드 세인트 에드워드 교회 북문 주목"
+},
+"stx_001": {
+"en": "The Kashmir Cypress of Isola Madre",
+"nl": "De Kasjmircipres van Isola Madre",
+"de": "Die Kaschmir-Zypresse der Isola Madre",
+"fr": "Le cyprès du Cachemire d'Isola Madre",
+"es": "El ciprés de Cachemira de Isola Madre",
+"it": "Il cipresso del Kashmir dell'Isola Madre",
+"pt": "O cipreste-da-caxemira da Isola Madre",
+"ja": "マードレ島のカシミールイトスギ",
+"ko": "마드레섬의 카슈미르사이프러스"
+},
+"stx_002": {
+"en": "The Camphor Tree of Isola Bella",
+"nl": "De kamferboom van Isola Bella",
+"de": "Der Kampferbaum der Isola Bella",
+"fr": "Le camphrier d'Isola Bella",
+"es": "El alcanforero de Isola Bella",
+"it": "La canfora dell'Isola Bella",
+"pt": "A canforeira da Isola Bella",
+"ja": "ベッラ島のクスノキ",
+"ko": "벨라섬의 녹나무"
 },
 "stz_001": {
 "en": "Indian Laurel Figs of Plaza del Príncipe",
@@ -64265,6 +64496,17 @@
 "pt": "O carvalho de Viiralti (carvalho de Tamme-Koori)",
 "ja": "ヴィーラルトのオーク（タンメ・コーリのオーク）",
 "ko": "비랄트 참나무 (탐메코리 참나무)"
+},
+"vnd_001": {
+"en": "The Larch of Rio Freddo",
+"nl": "De lariks van Rio Freddo",
+"de": "Die Lärche von Rio Freddo",
+"fr": "Le mélèze de Rio Freddo",
+"es": "El alerce de Rio Freddo",
+"it": "Il larice di Rio Freddo",
+"pt": "O lariço de Rio Freddo",
+"ja": "リオ・フレッドのカラマツ",
+"ko": "리오 프레도의 낙엽송"
 },
 "vni_001": {
 "en": "Vainiai Poplar",
