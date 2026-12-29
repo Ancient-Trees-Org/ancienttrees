@@ -279,6 +279,13 @@
    "photo": "0269d848-f4e2-40db-9157-8f6f951a34c6",
    "why": "The same spreading baobab with the long limb resting on the ground as in iNaturalist photographs at the new pin; the reader had placed the old pin by hand",
    "date": "2026-12-29"
+  },
+  {
+   "rule": "turn",
+   "photo": "30ce5c18-ae40-49ed-bc8b-d537d297ecae",
+   "why": "grass, fence and path along the left edge, sky on the right",
+   "date": "2026-12-29",
+   "clockwise": 270
   }
  ]
 }

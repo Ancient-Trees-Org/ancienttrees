@@ -624,6 +624,72 @@
    "agreed": null
   },
   {
+   "id": "sight:9afe30a5-f521-4d85-8842-61c2aad8f8fe",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Twin Planes of the Eleven Fountains",
+   "city": "Rome",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/9afe30a5-f521-4d85-8842-61c2aad8f8fe.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 238,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: both planes flanking the eleven-fountain staircase, bare, daylight; leads, the stock view to the gallery. Our old pin stood 270 m off near the entrance; moved onto the staircase by OSM's fountain node and this photo's position.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:30ce5c18-ae40-49ed-bc8b-d537d297ecae",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Southover Grange Mulberry",
+   "city": "Lewes",
+   "species": "Mulberry (Morus sp.)",
+   "photo": "out/sightings/30ce5c18-ae40-49ed-bc8b-d537d297ecae.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mulberry (Morus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: the whole railed mulberry from the far side, bare, daylight; turned upright first. Gallery behind the reader's rainbow lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ec41caf3-b2bb-4163-8412-9fbdadb960c7",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Southover Grange Mulberry",
+   "city": "Lewes",
+   "species": "Mulberry (Morus sp.)",
+   "photo": "out/sightings/ec41caf3-b2bb-4163-8412-9fbdadb960c7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mulberry (Morus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: closer view of the twisted orange trunk and its low arching limb, same visit; gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
