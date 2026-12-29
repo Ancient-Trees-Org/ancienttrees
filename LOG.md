@@ -9,6 +9,11 @@
 - **The famous plane of Belashtitsa (13.7 metres) is not in.** The state struck it off on 30 September 2026 and we found no reason. Its neighbour is in.
 - Left lying, with the reason: data/leads/_bulgaria-register.json (124, of which about 80 are ready to look at for a second run).
 
+## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
+
+- Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
+- The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
+
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
 - Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
