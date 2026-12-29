@@ -1,0 +1,92 @@
+{
+  "city": "Mérida",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "In Itzimná people leave sweets at the foot of a ceiba, for the goblin that is said to live in it. The tree is about 200 years old and stands on the pavement of a busy street. About 1.7 kilometres north of it, in Colonia México, grows the rain tree that Mérida picked as its 200th heritage tree in August 2026.",
+  "meta_description": "Old trees in Mérida, Yucatán: the giant ceiba of Itzimná with its goblin and its Xtabay, and the rain tree that is the city's heritage tree no. 200.",
+  "question_meta": "The Ceibo de Itzimná in Mérida is about 200 years old, with a trunk almost two metres thick.",
+  "question_answer": "The oldest tree we know in Mérida is the Ceibo de Itzimná, a ceiba of about 200 years. The figure is an estimate that the local press repeats. A ceiba in the tropics is hard to date.",
+  "question_context": "Mérida began to declare trees as Patrimonio Verde, green heritage, in November 2024. The first two were ceibas in the Parque de las Carmelitas, in the west of the city. By August 2026 there were 200 trees of 39 species, and the city wants to reach 300. A tree on the list may not be cut down. The two on this page are both north of the centre, about 1.7 kilometres apart in a straight line. Streets in Mérida have numbers, and the numbers come back in other neighbourhoods, so always look for the name of the colonia as well. The ceiba stands on Calle 21 in Itzimná, and the rain tree where Calle 11 meets Calle 18 in Colonia México. The pin of the rain tree is on the corner, not on the trunk.",
+  "faq": [
+    {
+      "q": "What is an aluxe?",
+      "a": "A small goblin in the stories of the Maya. Some neighbours in Itzimná leave sweets and fruit for the one that is said to live in the ceiba."
+    },
+    {
+      "q": "How many heritage trees does Mérida have?",
+      "a": "The city counted 200 in August 2026, of 39 species. It wants to reach 300."
+    },
+    {
+      "q": "Can I walk from the ceiba to the rain tree?",
+      "a": "Yes, they are about 1.7 kilometres apart in a straight line. It is hot for most of the year, so go early."
+    }
+  ],
+  "hero_tree_id": "mrd_001",
+  "oldest_tree_id": "mrd_001",
+  "trees": [
+    {
+      "id": "mrd_001",
+      "name": "Ceibo de Itzimná",
+      "species": "Kapok (Ceiba pentandra)",
+      "age_estimate": "about 200 years",
+      "age_min": 200,
+      "girth_cm": 600,
+      "height_m": 25,
+      "location": {
+        "address": "Calle 21, between 20 and 22",
+        "latitude": 20.9915487,
+        "longitude": -89.6122771,
+        "neighbourhood": "Itzimná"
+      },
+      "story": "Neighbours leave sweets and fruit at the foot of this ceiba, for the aluxe that is said to live in its trunk. An aluxe is a small goblin of the Maya stories. The Xtabay, a woman who drives men mad, is said to hide behind the same tree. It is more than 25 metres tall and almost two metres thick, and about 200 years old. The tour buses stop here for photographs.",
+      "how_to_recognise": "You can recognise it by the grey, ribbed trunk, almost two metres thick, in front of a row of shops with arches. It stands on Calle 21 in Itzimná, between 20 and 22.",
+      "verified_sources": [
+        "https://lectormx.com/el-gigantesco-ceibo-de-itzimna/",
+        "https://www.inaturalist.org/observations/105823004",
+        "https://www.inaturalist.org/observations/68619232"
+      ],
+      "access": "Free, at any hour, on the street.",
+      "location_precision": "confirmed",
+      "verify_notes": "Text: Lector MX, September 2016. Two iNaturalist fixes in 2021 (2 m and 12 m) agree with the address; both photographs show the same trunk before arched shopfronts. A search excerpt of the city's catalogue lists it as no. 194, declared on 6 August 2026; the page itself refuses automated reading, so it is not a source here.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mrd_002",
+      "name": "Mérida's Green Heritage Tree No. 200",
+      "species": "Rain Tree (Samanea saman)",
+      "height_m": 21.5,
+      "location": {
+        "address": "Calle 11 and Calle 18, Colonia México",
+        "latitude": 21.0063975,
+        "longitude": -89.608917,
+        "neighbourhood": "Colonia México"
+      },
+      "location_site": {
+        "name": "Corner of Calle 11 and Calle 18",
+        "radius_m": 40
+      },
+      "story": "When Mérida protected its 200th heritage tree, in August 2026, it chose this one. It is a rain tree, called algarrobo negro here, and its crown is wider than the tree is tall. It measures 21.5 metres in height and 27.7 metres across. The shade falls on the houses and streets around it, and the city may no longer let it be cut down.",
+      "how_to_recognise": "You can recognise it by a crown almost 28 metres wide that shades the street and the houses. It stands where Calle 11 meets Calle 18 in Colonia México.",
+      "verified_sources": [
+        "https://lineasemergentes.mx/merida-alcanza-200-arboles-protegidos-como-patrimonio-verde/",
+        "https://infolliteras.com/2026/08/28/alcaldesa-cecilia-patron-laviada-encabezo-la-declaratoria-de-arbol-patrimonio-verde-de-merida-numero-200-a-un-majestuoso-algarrobo-negro/"
+      ],
+      "access": "Free, at any hour, on the street.",
+      "location_precision": "approximate",
+      "verify_notes": "Declared on 27 August 2026. Pin is the corner of Calle 11 and Calle 18 in Colonia México on OSM, not the trunk. Mérida repeats street numbers between neighbourhoods; two other 11 by 18 corners lie outside Colonia México. No age or girth published.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

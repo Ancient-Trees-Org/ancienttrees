@@ -1,0 +1,154 @@
+{
+  "city": "Puebla",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "In two streets of Puebla the cars drive round a tree. One is the ash of Xonaca, about a century old, and the other is a pepper tree in San Baltazar with a crown as wide as the road. A third tree in a roadway, beside the dentistry faculty, was set on fire in 2024 and still has living branches. The fourth is the ahuehuete of the Paseo Bravo, a park in the centre.",
+  "meta_description": "Four old trees in Puebla: the ash of Xonaca in the middle of its street, the Paseo Bravo ahuehuete, a giant pepper tree and an ash that survived a fire.",
+  "question_meta": "The Fresno de Xonaca in Puebla is about 90 to 100 years old, the best known age among the city's proposed heritage trees.",
+  "question_answer": "The best documented old tree in Puebla is the Fresno de Xonaca, an ash of about 90 to 100 years. The ahuehuete of the Paseo Bravo is also called centenary, but we have found no year of planting for it.",
+  "question_context": "In January 2026 a commission of the city council proposed four trees as the first heritage trees of Puebla, and these are the four. It is a proposal, and we have not seen a formal declaration. The ash of Xonaca stands where 22 Norte meets 22 Oriente, opposite the church of La Candelaria. The ahuehuete stands at the corner of Reforma and 13 Sur, at the edge of the park. The ash by the dentistry faculty is about 1.3 kilometres south-west of it in a straight line, and the pepper tree of San Baltazar is about 1.9 kilometres from that ash. All four are on public ground, and three of them stand in the road, so watch the traffic when you look up. The burnt ash is in poor health.",
+  "faq": [
+    {
+      "q": "Why does a tree stand in the middle of the street in Xonaca?",
+      "a": "Nobody knows who planted the ash. The street runs round it, and it has a planter of its own."
+    },
+    {
+      "q": "Is the burnt ash of Puebla still alive?",
+      "a": "Yes. It was set on fire on 30 January 2024. Two years later about 30 percent of it was living wood."
+    },
+    {
+      "q": "Are these trees protected?",
+      "a": "The city council proposed them as heritage trees in January 2026. We have not seen a formal declaration yet."
+    }
+  ],
+  "hero_tree_id": "pue_001",
+  "oldest_tree_id": "pue_001",
+  "trees": [
+    {
+      "id": "pue_001",
+      "name": "Fresno de Xonaca",
+      "species": "Shamel Ash (Fraxinus uhdei)",
+      "age_estimate": "about 90 to 100 years",
+      "age_min": 90,
+      "age_max": 100,
+      "girth_cm": 612,
+      "height_m": 15,
+      "location": {
+        "address": "22 Norte and 22 Oriente, opposite the church of La Candelaria",
+        "latitude": 19.0469145,
+        "longitude": -98.1808691,
+        "neighbourhood": "Barrio de Xonaca"
+      },
+      "story": "This ash stands in the middle of the street, and the cars of Xonaca have to drive round it. Nobody knows who planted it. It is about 90 to 100 years old, with a trunk almost two metres through and a crown 21 metres wide. In 2026 the city council proposed it as one of Puebla's first four heritage trees.",
+      "how_to_recognise": "You can recognise it by the round planter in the middle of the road and a crown 21 metres wide. It stands where 22 Norte meets 22 Oriente, opposite the church of La Candelaria.",
+      "verified_sources": [
+        "https://pueblacapital.gob.mx/noticias/regidurias/con-sociedad-comision-impulsa-punto-de-acuerdo-para-reconocer-arboles-patrimoniales",
+        "https://www.milenio.com/comunidad/arboles-patrimoniales-una-iniciativa-de-reconocimiento-en-puebla",
+        "https://www.identidadpuebla.com/2022/12/11/el-fresno-vigia-de-xonaca/",
+        "https://www.openstreetmap.org/node/10129411043",
+        "https://www.inaturalist.org/observations/133871613"
+      ],
+      "access": "Free, at any hour. It stands in the roadway, so mind the traffic.",
+      "location_precision": "confirmed",
+      "verify_notes": "Pin: OSM tree node 10129411043, agrees with an iNaturalist fix 5 m accurate or better (133871613). Age: about 90 years on the 2022 plaque account (Identidad Puebla), about 100 in Milenio January 2026. Girth from the diameter of 1.95 m. Identidad Puebla's '19.5 m circumference' is a slip and not used. Heritage status is a council proposal (January 2026), not a declaration. Photograph viewed for identity only (NC licence).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "pue_002",
+      "name": "Ahuehuete of the Paseo Bravo",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "location": {
+        "address": "Paseo Bravo, Avenida Reforma and 13 Sur",
+        "latitude": 19.0488142,
+        "longitude": -98.2073087,
+        "neighbourhood": "Centro"
+      },
+      "story": "Among the round-topped trees of the Paseo Bravo stands an ahuehuete, the national tree of Mexico, with its branches hanging in curtains. It is known as the centenary ahuehuete of the park, though we have found no year of planting. It is one of the four trees the city council proposed as heritage of Puebla in 2026.",
+      "how_to_recognise": "You can recognise it by the hanging curtains of fine leaves and a trunk painted white at the foot. It stands at the edge of the Paseo Bravo, at the corner of Reforma and 13 Sur.",
+      "verified_sources": [
+        "https://pueblacapital.gob.mx/noticias/regidurias/con-sociedad-comision-impulsa-punto-de-acuerdo-para-reconocer-arboles-patrimoniales",
+        "https://www.milenio.com/comunidad/arboles-patrimoniales-una-iniciativa-de-reconocimiento-en-puebla",
+        "https://www.inaturalist.org/observations/133873390",
+        "https://www.inaturalist.org/observations/23637391"
+      ],
+      "access": "Free. A public park in the centre.",
+      "location_precision": "confirmed",
+      "verify_notes": "Pin: iNaturalist fix (1 m accuracy, June 2021), agrees with the corner named by the council. Called 'centenario' by the council and by an observer in 2019; no planting year and no girth found, so no age is given. The white-painted foot was seen in the 2021 photograph (NC licence, viewed only). Heritage status is a proposal.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "pue_003",
+      "name": "Pirul of San Baltazar",
+      "species": "Peruvian Pepper (Schinus molle)",
+      "height_m": 18,
+      "location": {
+        "address": "Calle 20 de Noviembre",
+        "latitude": 19.0250845,
+        "longitude": -98.2063749,
+        "neighbourhood": "San Baltazar"
+      },
+      "story": "A pepper tree 18 metres tall fills the whole width of a street in San Baltazar. Its crown spreads 17 metres, and the trunk has only a small planter in the middle of the road. The city council named it as one of four trees to protect as heritage of Puebla in 2026.",
+      "how_to_recognise": "You can recognise it by its drooping, feathery crown right across the road. It stands on a small planter in the middle of Calle 20 de Noviembre.",
+      "verified_sources": [
+        "https://pueblacapital.gob.mx/noticias/regidurias/con-sociedad-comision-impulsa-punto-de-acuerdo-para-reconocer-arboles-patrimoniales",
+        "https://www.milenio.com/comunidad/arboles-patrimoniales-una-iniciativa-de-reconocimiento-en-puebla",
+        "https://www.openstreetmap.org/node/12159157916",
+        "https://www.inaturalist.org/observations/133871939"
+      ],
+      "access": "Free, at any hour. It stands in the roadway, so mind the traffic.",
+      "location_precision": "confirmed",
+      "verify_notes": "Pin: OSM tree node 12159157916, surveyed with a photograph in September 2024; an iNaturalist fix from 2021 lies about 17 m away. Height and crown from OSM. No age and no girth found. Heritage status is a proposal.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "pue_004",
+      "name": "Fresno de Estomatología",
+      "species": "Shamel Ash (Fraxinus uhdei)",
+      "girth_cm": 597,
+      "height_m": 10,
+      "location": {
+        "address": "Avenida 27 Poniente, between 13 Sur and 15 Sur, by the dentistry faculty",
+        "latitude": 19.0398824,
+        "longitude": -98.2151691,
+        "neighbourhood": "Near the BUAP dentistry faculty"
+      },
+      "story": "Somebody set this ash on fire on 30 January 2024, and it is still alive. About 30 percent of it is living wood, by a count published in January 2026, and those branches still come into leaf. The trunk is 1.9 metres through. It stands in the roadway beside the dentistry faculty of the university, which gave it its name.",
+      "how_to_recognise": "You can recognise it by the burnt, mostly bare trunk with a few living branches. It stands in the roadway of Avenida 27 Poniente, beside the dentistry faculty.",
+      "verified_sources": [
+        "https://pueblacapital.gob.mx/noticias/regidurias/con-sociedad-comision-impulsa-punto-de-acuerdo-para-reconocer-arboles-patrimoniales",
+        "https://www.milenio.com/comunidad/arboles-patrimoniales-una-iniciativa-de-reconocimiento-en-puebla",
+        "https://pragma.buap.mx/index.php/revistafabuap/article/download/50/164/332",
+        "https://www.openstreetmap.org/node/11610966038",
+        "https://www.inaturalist.org/observations/133871273"
+      ],
+      "access": "Free, at any hour. It stands in the roadway, so mind the traffic.",
+      "location_precision": "confirmed",
+      "verify_notes": "Pin: OSM tree node 11610966038, agrees with iNaturalist 133871273. Fire of 30 January 2024 and the diameter of 1.90 m from the BUAP journal; about 30% living matter from Milenio, 24 January 2026. Health is poor: check again within a year. Heritage status is a proposal.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

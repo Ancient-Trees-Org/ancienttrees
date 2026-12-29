@@ -20,13 +20,6 @@
       "by": "session-f79fbb8b",
       "claimed_at": "2026-12-29T09:19:10+00:00",
       "trees_at_claim": 5
-    },
-    {
-      "target": "_mexico-cities",
-      "kind": "verify",
-      "by": "session-ab81a77b",
-      "claimed_at": "2026-12-29T10:23:22+00:00",
-      "trees_at_claim": null
     }
   ]
 }
