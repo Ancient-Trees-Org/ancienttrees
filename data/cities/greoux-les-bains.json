@@ -1,0 +1,97 @@
+{
+  "city": "Gréoux-les-Bains",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "People have come to Gréoux-les-Bains for its warm sulphur water since Roman times. The grounds of the old thermal baths were planted in the grand manner, with cedars of Lebanon, and then left to themselves, so the largest now stands in a wood. Down the Durance at Sainte-Tulle about ninety cypresses form a dark wall around the village cemetery, some of them close to five metres round.",
+  "meta_description": "The cedar of Lebanon in the overgrown grounds of the old baths at Gréoux-les-Bains, and some ninety great cypresses around Sainte-Tulle's cemetery.",
+  "question_meta": "Nobody has dated the old trees here. The cedar of the old baths at Gréoux and the cypresses of Sainte-Tulle are the largest we know.",
+  "question_answer": "We have found no planting date for any of them. The largest old trees we know here are the cedar of Lebanon at the old baths of Gréoux, 4.55 metres round, and the cypresses around the cemetery of Sainte-Tulle, the thickest of which is 4.9 metres round.",
+  "question_context": "The cedar is easy to visit, because the old baths are on the Avenue des Thermes on the edge of the town. A second one of the same kind, 3.84 metres round, stands about a hundred metres away. The larger one has lost big branches, so do not linger under it in a storm. The cypresses of Sainte-Tulle are some fifteen kilometres to the west, near Manosque. They stand outside the cemetery, five metres from the wall. Planting them that far out was sensible, since their roots could otherwise lift the graves. In Provence cypresses mark both farmhouses and cemeteries. They stay green, they take little room and they stop the wind. We have seen the whole row standing on a street photograph from October 2026. How old it is we cannot say. The cemetery's own records might tell, and we have not seen them. The measurements are from the regional survey of remarkable trees and are now some fifteen to twenty years old.",
+  "faq": [
+    {
+      "q": "Where is the great cedar of Gréoux-les-Bains?",
+      "a": "In the overgrown grounds of the old thermal baths, off the Avenue des Thermes, beside the parking area."
+    },
+    {
+      "q": "How many cypresses are there at Sainte-Tulle?",
+      "a": "About ninety, in a row around the outside of the cemetery wall."
+    },
+    {
+      "q": "Can I visit both on one day?",
+      "a": "Yes. Sainte-Tulle is some fifteen kilometres from Gréoux by road, near Manosque."
+    }
+  ],
+  "hero_tree_id": "gxb_002",
+  "trees": [
+    {
+      "id": "gxb_001",
+      "name": "The Cedar of the Old Baths at Gréoux",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "story": "This cedar grew up beside the old thermal baths of Gréoux, and a wood has since taken over the grounds. It is 4.55 metres round and about 30 metres high, and it has lost some of its largest branches.",
+      "how_to_recognise": "You can recognise it by its blue-green crown among darker trees. It stands beside the parking area of the old baths, near a canal.",
+      "access": "Free, by the old baths off the Avenue des Thermes.",
+      "location": {
+        "address": "Gréoux-les-Bains, France",
+        "latitude": 43.758517,
+        "longitude": 5.892989,
+        "neighbourhood": "Gréoux-les-Bains"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 455,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-094-25",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "gxb_002",
+      "name": "The Cypresses of Sainte-Tulle",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "story": "About ninety cypresses stand guard around the cemetery of Sainte-Tulle, five metres outside its wall. The thickest is 4.9 metres round and 16 metres high.",
+      "how_to_recognise": "You can recognise them as the long dark row outside the cemetery wall. The thickest trunk is 4.9 metres round.",
+      "access": "Free, around the village cemetery.",
+      "location": {
+        "address": "Sainte-Tulle, France",
+        "latitude": 43.788851,
+        "longitude": 5.765169,
+        "neighbourhood": "Sainte-Tulle"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 490,
+      "height_m": 16.5,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-197-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

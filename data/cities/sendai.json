@@ -1,0 +1,55 @@
+{
+  "city": "Sendai",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Two kilometres east of Sendai Station a whole neighbourhood is named after one tree, the milk ginkgo of Nigatake. It is about eight metres round and stands behind a small shrine. The name of the neighbourhood, Ichocho, means ginkgo town. You can walk there from Miyaginohara Station in about five minutes, and the best view is from the side of Miyagino Hachiman Shrine.",
+  "meta_description": "Two kilometres east of Sendai Station a whole neighbourhood is named after one tree, the milk ginkgo of Nigatake.",
+  "question_meta": "In Sendai it is the Milk Ginkgo of Nigatake, 7.8 metres round. The age given for it is roughly 1000 years, by the prefecture's estimate.",
+  "question_answer": "In Sendai it is the Milk Ginkgo of Nigatake, 7.8 metres round. The age given for it is roughly 1000 years, by the prefecture's estimate.",
+  "question_context": "The trunk stands on private ground, so look at it from the shrine and stay outside the stone fence. The city looks after the tree. It is female, and people prayed for milk at the small shrine under it, to a figure they called the old woman of the ginkgo. The age of about a thousand years is the estimate of the prefecture. The growths that hang from old ginkgos are called chichi in Japanese, which means breasts. They grow down from the branches, and in many places mothers prayed to such a tree for milk. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Milk Ginkgo of Nigatake?",
+      "a": "You can recognise it by the thick growths that hang from its branches. It stands inside a stone fence, right behind Miyagino Hachiman Shrine. Free. Look from the side of Miyagino Hachiman Shrine: the tree is privately owned. About 5 minutes on foot from Miyaginohara Station on the JR Senseki Line."
+    }
+  ],
+  "oldest_tree_id": "sdi_001",
+  "hero_tree_id": "sdi_001",
+  "trees": [
+    {
+      "id": "sdi_001",
+      "name": "The Milk Ginkgo of Nigatake",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Roughly 1000 years, by the prefecture's estimate",
+      "age_basis": "source",
+      "girth_cm": 780,
+      "height_m": 32.0,
+      "location": {
+        "address": "Ichocho 7, Miyagino-ku, Sendai, Miyagi, Japan",
+        "latitude": 38.26298,
+        "longitude": 140.9073,
+        "neighbourhood": "Ichocho, Miyagino"
+      },
+      "story": "This ginkgo gave the neighbourhood its name: Ichocho means ginkgo town. It is a female tree about eight metres round, with heavy growths hanging from the branches. People prayed for milk at the small shrine under it, to a figure called the old woman of the ginkgo. The trunk stands on private ground in the middle of the city, looked after by Sendai.",
+      "how_to_recognise": "You can recognise it by the thick growths that hang from its branches. It stands inside a stone fence, right behind Miyagino Hachiman Shrine.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/nigatake-ichou.html",
+        "https://www.pref.miyagi.jp/soshiki/bunkazai/08nigatake-ityou.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free. Look from the side of Miyagino Hachiman Shrine: the tree is privately owned. About 5 minutes on foot from Miyaginohara Station on the JR Senseki Line.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 10 m onto the crown seen on Esri World Imagery, image of 2025-11-05.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-11-05. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
