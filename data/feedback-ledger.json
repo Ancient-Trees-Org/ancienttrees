@@ -972,9 +972,9 @@
   },
   "3249": {
    "bug": "ESC-2026-12-28-moving-the-pin-of-a-tree-in-your-own-col",
-   "date": "2026-12-28",
-   "status": "bug",
-   "what": "pin move on an own pending tree filed as a bug; the corrected pin used for the tree going live; the aerial-map wish sits under DON'T in PRODUCT_TODO.md (satellite tiles, paid provider) and is his to read"
+   "date": "2026-12-29",
+   "status": "needs_hidde",
+   "what": "The pin: this reader is on the old Android test app (build 5), which no update reaches; the fix has been in the new app since build 9, and both phones now have a walk that catches it. The published pin is right. Answer by hand that they need the new app from Google Play. The aerial-photo wish was looked up (CONVENTIONS.md, Satellite view while placing a pin) and is his call."
   },
   "3251": {
    "date": "2026-12-28",

@@ -23,6 +23,15 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - A reminder to upload an app version leaves "Waiting for you" by itself once phones with a store build run that version (`already_released()`).
 - Tests in test_digest_state.py and test_digest_seen.py. Feedback 3249 (the pin in a reader's own collection, aerial photographs) has a session of its own.
 
+## 2026-12-29 session: the pin that did not move (feedback 3249), and what aerial photos would take
+
+- **The pin of your own tree does move, in every app we still ship.** The reader is on build 5 of the old Android test app, which Google removed and no update reaches. There, moving the pin of a tree still being added only sent us a correction, and Save kept the old spot. The new app has had it right since build 9 (29 November), the iPhone since the same day. No app code changed.
+- **What was missing is a test on the screen itself.** OwnPinWalk, the same on iPhone and Android: a tree being added, and a tree in your collection through Edit tree, each moved and then opened again to see it stands there. With the old behaviour put back, the first goes red on both; the collection one was not tried that way. In the release check from now on. ESC-2026-12-28 closed.
+- **What the reader sees now:** the live tree shows the corrected pin, and My trees on all three follows the published one. The website moves your own pin at once too; nothing to fix.
+- **For Hidde:** this reader needs the new app from Google Play, and only a mail by hand can say so (nothing was sent). Five phones on the old app opened it since 27 December.
+- **Aerial photos while placing a pin:** looked up, not built (CONVENTIONS.md "Satellite view while placing a pin"). It no longer needs a paid provider: Esri's imagery works in our own map on all three, free up to 2 million tiles a month. One thing to ask Esri in writing first: whether we may keep the pins readers place on it.
+- Found beside it, filed and not fixed: on Android's Move the pin the address field lies hidden behind the title bar (ESC-2026-12-29).
+
 ## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood
 
 - **The North Walsham oak's page now says where it really stands.** The reader who added it edited their text to say it grows in Pigney's Wood. OpenStreetMap confirms that: the pin is at the edge of the Pigney's Wood nature reserve (North Norfolk Community Woodland Trust, permissive access, free car park), next to the Paston Way. The address, access line, story, recognition line, intro, question texts and two FAQ answers now say so. The access line no longer says "we do not know whether a path passes". Their new text follows into their note (reader_text_notes --follow). The edit is taken in (reader_edits --done). The name and pin are unchanged.

@@ -2523,9 +2523,21 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
    "summary": "Moving the pin of a tree in your own collection that is not live yet only sends us a correction; the pin in the collection stays where it was (feedback 3249, the Pitau Road Pohutukawa)",
    "first_seen": "2026-12-28",
-   "status": "open",
+   "status": "fixed",
    "found_by": "reader",
-   "reader_line": "when you move the pin of a tree you added, the pin in your collection now moves with it"
+   "reader_line": "when you move the pin of a tree you are adding, the tree now moves with it",
+   "test": "AncientTreesUITests/OwnPinWalk + android/app/src/androidTest/java/app/ancienttrees/OwnPinWalk.kt (the walk of a tree being added goes red on both with the old behaviour put back)",
+   "fixed_in": "f0f8e0c02"
+  },
+  {
+   "id": "ESC-2026-12-29-android-move-the-pin-the-address-field-l",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/PlacePin.kt",
+   "summary": "Android, Move the pin: the address field lies hidden behind the title bar (Where is it really?), so an address cannot be typed there; the add flow's own pin map shows it",
+   "first_seen": "2026-12-29",
+   "status": "open",
+   "found_by": "review"
   }
  ]
 }

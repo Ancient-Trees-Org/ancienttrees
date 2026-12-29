@@ -152,7 +152,7 @@ def ios_stages():
               xcode("test-without-building", SMALL_OLD, only=[
                   f"{ui}/{w}" for w in ("FirstTreeWalk", "ListRisesWalk", "TreeBarStaysWalk", "BackKeepsPlaceWalk", "CardSwipeUpWalk", "SnackOnCardWalk", "CountryStaysWalk",
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
-                                        "ShareProfileWalk", "ShareOwnPhotoWalk", "PinchPhotoWalk", "PhotoOpensItselfWalk", "TreeMenuWalk", "TreeCardDragWalk", "UndoWalk",
+                                        "ShareProfileWalk", "ShareOwnPhotoWalk", "PinchPhotoWalk", "PhotoOpensItselfWalk", "TreeMenuWalk", "OwnPinWalk", "TreeCardDragWalk", "UndoWalk",
                                         "WantRemoveWalk", "AddTileWalk", "AmbassadorAskWalk",
                                         "ReviewNotReallyWalk", "PushWalk", "FarPlaceStaysWalk", "GreySpeciesWalk", "CountryFilterWalk", "PlaceOpensHalfwayWalk", "PullPageWalk")]), 40 * MIN,
               ["ios:walk:ReviewNotReallyWalk"]),
@@ -230,7 +230,7 @@ def android_stages():
         # As ios-other-walks: until 2026-12-27 these ran on GitHub only, never in this check.
         stage("android-other-walks", "the walks each bug report left behind, and a save on the real test account",
               py("scripts/android_walk.py", "--no-build", "--limit", "1500", "--only", "SendWaitsWalk", "NoSignalWalk", "SaveFailsWalk",
-                 "PushWalk", "SnackOnCardWalk", "PinOverSheetWalk", "PinchPhotoWalk", "PhotoOpensItselfWalk", "PullToRefreshWalk", "TreeMenuWalk", "ShareOwnPhotoWalk", "SheetGoesWalk",
+                 "PushWalk", "SnackOnCardWalk", "PinOverSheetWalk", "OwnPinWalk", "PinchPhotoWalk", "PhotoOpensItselfWalk", "PullToRefreshWalk", "TreeMenuWalk", "ShareOwnPhotoWalk", "SheetGoesWalk",
                  "AddTileWalk", "BarIconsWalk", "LongWordsWalk", "UsedLinkWalk", "OneWindowWalk", "TagBreakTest", "SignedInRoundTrip"), 60 * MIN),
     ]
 
