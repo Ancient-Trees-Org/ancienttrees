@@ -62,7 +62,7 @@ def main(folder):
     for slug in sorted({t["place"] for t in written}):
         path = os.path.join(CITIES, slug + ".json")
         d = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else dict(places[slug], trees=[])
-        for k, v in places.get(slug, {}).items():
+        for k, v in places.get(slug, {}).items():  # texts are rewritten each run
             d[k] = v
         have = {t["id"] for t in d["trees"]}
         for src in written:
