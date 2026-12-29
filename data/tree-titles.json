@@ -18191,6 +18191,17 @@
 "ja": "ダルボク・イズヴォルのクロポプラ",
 "ko": "덜보크이즈보르의 흑양"
 },
+"dck_001": {
+"en": "The Sycamore on the Potomac at Dickerson",
+"nl": "De plataan aan de Potomac bij Dickerson",
+"de": "Die Platane am Potomac bei Dickerson",
+"fr": "Le platane du Potomac à Dickerson",
+"es": "El sicómoro del Potomac en Dickerson",
+"it": "Il platano sul Potomac a Dickerson",
+"pt": "O plátano do Potomac em Dickerson",
+"ja": "ディッカーソンのポトマック河畔のアメリカスズカケノキ",
+"ko": "디커슨 포토맥강 가의 미국플라타너스"
+},
 "dcn_001": {
 "en": "The Cut-leaved Beech of Děčín Castle",
 "nl": "De varenbeuk van kasteel Děčín",
@@ -22392,6 +22403,17 @@
 "pt": "O carvalho da justiça de Fenffe",
 "ja": "ファンフの裁きのオーク",
 "ko": "팡프의 정의의 참나무"
+},
+"fno_001": {
+"en": "The Cathedral Banyan of Farino",
+"nl": "De kathedraalbanyan van Farino",
+"de": "Der Kathedralen-Banyan von Farino",
+"fr": "Le banian cathédrale de Farino",
+"es": "El baniano catedral de Farino",
+"it": "Il baniano cattedrale di Farino",
+"pt": "A figueira-catedral de Farino",
+"ja": "ファリノの大聖堂バニヤン",
+"ko": "파리노의 대성당 반얀나무"
 },
 "fnx_001": {
 "en": "The Tchabotte de Saint-Nicolas",
@@ -36154,6 +36176,28 @@
 "ja": "リベレツのユダヤのシナノキ",
 "ko": "리베레츠의 유대인 피나무"
 },
+"lbi_001": {
+"en": "The Oak of Katuri, Labin",
+"nl": "De eik van Katuri, Labin",
+"de": "Die Eiche von Katuri, Labin",
+"fr": "Le chêne de Katuri, Labin",
+"es": "El roble de Katuri, Labin",
+"it": "La roverella di Katuri, Albona",
+"pt": "O carvalho de Katuri, Labin",
+"ja": "ラビン、カトゥリのオーク",
+"ko": "라빈 카투리의 참나무"
+},
+"lbi_002": {
+"en": "The Hackberry of Skitača",
+"nl": "De netelboom van Skitača",
+"de": "Der Zürgelbaum von Skitača",
+"fr": "Le micocoulier de Skitača",
+"es": "El almez de Skitača",
+"it": "Il bagolaro di Skitača",
+"pt": "O lódão de Skitača",
+"ja": "スキタチャのエノキ",
+"ko": "스키타차의 팽나무"
+},
 "lbk_001": {
 "en": "The Fritz Reuter Oak",
 "nl": "De Fritz Reuter-eik",
@@ -38056,6 +38100,50 @@
 "pt": "Os teixos de Llanfihangel-nant-Melan",
 "ja": "スランヴィハンゲル・ナント・メランのイチイ",
 "ko": "흘란비항엘난트멜란 주목"
+},
+"lnq_001": {
+"en": "The Lime of Slum",
+"nl": "De linde van Slum",
+"de": "Die Linde von Slum",
+"fr": "Le tilleul de Slum",
+"es": "El tilo de Slum",
+"it": "Il tiglio di Slum",
+"pt": "A tília de Slum",
+"ja": "スルムのボダイジュ",
+"ko": "슬룸의 피나무"
+},
+"lnq_002": {
+"en": "The Church Limes of Vodice",
+"nl": "De kerklinden van Vodice",
+"de": "Die Kirchenlinden von Vodice",
+"fr": "Les tilleuls de l'église de Vodice",
+"es": "Los tilos de la iglesia de Vodice",
+"it": "I tigli della chiesa di Vodice",
+"pt": "As tílias da igreja de Vodice",
+"ja": "ヴォディツェ教会のボダイジュ",
+"ko": "보디체 교회의 피나무들"
+},
+"lnq_003": {
+"en": "The Twin Limes of Vodice",
+"nl": "De tweelinglinden van Vodice",
+"de": "Die Zwillingslinden von Vodice",
+"fr": "Les tilleuls jumeaux de Vodice",
+"es": "Los tilos gemelos de Vodice",
+"it": "I tigli gemelli di Vodice",
+"pt": "As tílias gémeas de Vodice",
+"ja": "ヴォディツェの双子のボダイジュ",
+"ko": "보디체의 쌍둥이 피나무"
+},
+"lnq_004": {
+"en": "The Roadside Lime of Dane",
+"nl": "De linde langs de weg in Dane",
+"de": "Die Linde an der Straße in Dane",
+"fr": "Le tilleul du bord de route à Dane",
+"es": "El tilo junto a la carretera de Dane",
+"it": "Il tiglio lungo la strada a Dane",
+"pt": "A tília à beira da estrada em Dane",
+"ja": "ダネの道端のボダイジュ",
+"ko": "다네의 길가 피나무"
 },
 "lns_001": {
 "en": "The Resilient Oak",
@@ -42048,6 +42136,17 @@
 "pt": "A faia mamã de Pendle Hill",
 "ja": "ペンドル・ヒルのお母さんブナ",
 "ko": "펜들 힐의 엄마 너도밤나무"
+},
+"mdq_001": {
+"en": "The Yew of Horvat's Steps",
+"nl": "De taxus van de Horvattrappen",
+"de": "Die Eibe an der Horvat-Treppe",
+"fr": "L'if des marches de Horvat",
+"es": "El tejo de los escalones de Horvat",
+"it": "Il tasso dei gradini di Horvat",
+"pt": "O teixo dos degraus de Horvat",
+"ja": "ホルヴァトの階段のイチイ",
+"ko": "호르바트 계단의 주목"
 },
 "mdr_001": {
 "en": "The Ginkgo of the Botanical Garden",
@@ -46063,6 +46162,50 @@
 "ja": "ミュールの大きなダウニーオーク",
 "ko": "뮈르의 큰 솜털참나무"
 },
+"mvq_001": {
+"en": "The Stone Pines of Karojba",
+"nl": "De parasoldennen van Karojba",
+"de": "Die Pinien von Karojba",
+"fr": "Les pins parasols de Karojba",
+"es": "Los pinos piñoneros de Karojba",
+"it": "I pini domestici di Karojba",
+"pt": "Os pinheiros-mansos de Karojba",
+"ja": "カロイバのカサマツ",
+"ko": "카로이바의 우산소나무"
+},
+"mvq_002": {
+"en": "The Ash of Livade",
+"nl": "De es van Livade",
+"de": "Die Esche von Livade",
+"fr": "Le frêne de Livade",
+"es": "El fresno de Livade",
+"it": "Il frassino di Livade",
+"pt": "O freixo de Livade",
+"ja": "リヴァデのトネリコ",
+"ko": "리바데의 물푸레나무"
+},
+"mvq_003": {
+"en": "The Hollow Oak of Vrnjak",
+"nl": "De holle eik van Vrnjak",
+"de": "Die hohle Eiche von Vrnjak",
+"fr": "Le chêne creux de Vrnjak",
+"es": "El roble hueco de Vrnjak",
+"it": "La roverella cava di Vrnjak",
+"pt": "O carvalho oco de Vrnjak",
+"ja": "ヴルニャクの空洞のオーク",
+"ko": "브르냐크의 속 빈 참나무"
+},
+"mvq_004": {
+"en": "The Oak of Tićan",
+"nl": "De eik van Tićan",
+"de": "Die Eiche von Tićan",
+"fr": "Le chêne de Tićan",
+"es": "El roble de Tićan",
+"it": "La roverella di Tićan",
+"pt": "O carvalho de Tićan",
+"ja": "ティチャンのオーク",
+"ko": "티찬의 참나무"
+},
 "mvv_001": {
 "en": "The Canary Pine of Leighton Gardens",
 "nl": "De Canarische den van de Leighton Gardens",
@@ -47350,6 +47493,17 @@
 "ja": "ニーデンシュタインの踊りのボダイジュ",
 "ko": "니덴슈타인 춤의 피나무"
 },
+"ndq_001": {
+"en": "The Plane of Nedelišće",
+"nl": "De plataan van Nedelišće",
+"de": "Die Platane von Nedelišće",
+"fr": "Le platane de Nedelišće",
+"es": "El plátano de Nedelišće",
+"it": "Il platano di Nedelišće",
+"pt": "O plátano de Nedelišće",
+"ja": "ネデリシュチェのプラタナス",
+"ko": "네델리슈체의 플라타너스"
+},
 "neb_001": {
 "en": "Tsukize no Osugi",
 "nl": "Tsukize no Osugi",
@@ -48065,6 +48219,248 @@
 "ja": "サンタ・ルチア・ディ・メンドラのセイヨウヒイラギガシ",
 "ko": "산타루치아 디 멘돌라 털가시나무"
 },
+"nou_001": {
+"en": "The Harbour Banyan, Rue Jules Ferry",
+"nl": "De havenbanyan, Rue Jules Ferry",
+"de": "Der Hafen-Banyan, Rue Jules Ferry",
+"fr": "Le banian du port, rue Jules-Ferry",
+"es": "El baniano del puerto, Rue Jules Ferry",
+"it": "Il baniano del porto, Rue Jules Ferry",
+"pt": "A figueira-de-bengala do porto, Rue Jules Ferry",
+"ja": "港のバニヤン（ジュール・フェリー通り）",
+"ko": "항구의 반얀나무, 쥘 페리 거리"
+},
+"nou_002": {
+"en": "The Baobab of the Quartier Latin",
+"nl": "De baobab van het Quartier Latin",
+"de": "Der Baobab im Quartier Latin",
+"fr": "Le baobab du Quartier latin",
+"es": "El baobab del Quartier Latin",
+"it": "Il baobab del Quartier Latin",
+"pt": "O embondeiro do Quartier Latin",
+"ja": "カルチエ・ラタンのバオバブ",
+"ko": "카르티에 라탱의 바오바브나무"
+},
+"nou_003": {
+"en": "The Roadside Baobab of Trianon",
+"nl": "De baobab langs de weg in Trianon",
+"de": "Der Baobab am Straßenrand in Trianon",
+"fr": "Le baobab du Trianon",
+"es": "El baobab de la carretera de Trianon",
+"it": "Il baobab sulla strada del Trianon",
+"pt": "O embondeiro da estrada de Trianon",
+"ja": "トリアノンの道端のバオバブ",
+"ko": "트리아농 길가의 바오바브나무"
+},
+"nou_004": {
+"en": "The Strangled Palm of Nouville",
+"nl": "De gewurgde palm van Nouville",
+"de": "Die umschlungene Palme von Nouville",
+"fr": "Le palmier étranglé de Nouville",
+"es": "La palmera estrangulada de Nouville",
+"it": "La palma strangolata di Nouville",
+"pt": "A palmeira estrangulada de Nouville",
+"ja": "ヌーヴィルの絞められたヤシ",
+"ko": "누빌의 휘감긴 야자나무"
+},
+"nou_005": {
+"en": "The Joined Banyans of Nouville",
+"nl": "De vergroeide banyans van Nouville",
+"de": "Die verwachsenen Banyans von Nouville",
+"fr": "Les banians réunis de Nouville",
+"es": "Los banianos unidos de Nouville",
+"it": "I baniani uniti di Nouville",
+"pt": "As figueiras-de-bengala unidas de Nouville",
+"ja": "ヌーヴィルのひとつになったバニヤン",
+"ko": "누빌의 하나가 된 반얀나무"
+},
+"nou_006": {
+"en": "The Great Banyan of Nouville",
+"nl": "De grote banyan van Nouville",
+"de": "Der große Banyan von Nouville",
+"fr": "Le grand banian de Nouville",
+"es": "El gran baniano de Nouville",
+"it": "Il grande baniano di Nouville",
+"pt": "A grande figueira-de-bengala de Nouville",
+"ja": "ヌーヴィルの大バニヤン",
+"ko": "누빌의 큰 반얀나무"
+},
+"nou_007": {
+"en": "The Rubber Fig of the Pacific Community",
+"nl": "De rubberboom van de Pacific Community",
+"de": "Der Gummibaum der Pazifischen Gemeinschaft",
+"fr": "Le caoutchouc de la Communauté du Pacifique",
+"es": "El ficus elástica de la Comunidad del Pacífico",
+"it": "Il ficus elastica della Comunità del Pacifico",
+"pt": "A falsa-seringueira da Comunidade do Pacífico",
+"ja": "太平洋共同体のインドゴムノキ",
+"ko": "태평양공동체의 인도고무나무"
+},
+"nou_008": {
+"en": "The Biarritz Banyan, Anse Vata",
+"nl": "De banyan van de Biarritz, Anse Vata",
+"de": "Der Biarritz-Banyan, Anse Vata",
+"fr": "Le banian du Biarritz, Anse-Vata",
+"es": "El baniano del Biarritz, Anse Vata",
+"it": "Il baniano del Biarritz, Anse Vata",
+"pt": "A figueira-de-bengala do Biarritz, Anse Vata",
+"ja": "アンスヴァタ、ビアリッツ跡のバニヤン",
+"ko": "앙스 바타, 비아리츠 터의 반얀나무"
+},
+"nou_009": {
+"en": "The Banyan of Ouen Toro",
+"nl": "De banyan van Ouen Toro",
+"de": "Der Banyan am Ouen Toro",
+"fr": "Le banian de l'Ouen Toro",
+"es": "El baniano de Ouen Toro",
+"it": "Il baniano di Ouen Toro",
+"pt": "A figueira-de-bengala de Ouen Toro",
+"ja": "ウエン・トロのバニヤン",
+"ko": "우엔 토로의 반얀나무"
+},
+"nou_010": {
+"en": "The Banyan of the Tjibaou Centre",
+"nl": "De banyan van het Tjibaou-centrum",
+"de": "Der Banyan des Tjibaou-Zentrums",
+"fr": "Le banian du centre Tjibaou",
+"es": "El baniano del Centro Tjibaou",
+"it": "Il baniano del Centro Tjibaou",
+"pt": "A figueira-de-bengala do Centro Tjibaou",
+"ja": "チバウ文化センターのバニヤン",
+"ko": "치바우 문화센터의 반얀나무"
+},
+"nou_011": {
+"en": "The Moved Pines of the Tjibaou Centre",
+"nl": "De verplante dennen van het Tjibaou-centrum",
+"de": "Die verpflanzten Araukarien des Tjibaou-Zentrums",
+"fr": "Les pins colonnaires transplantés du centre Tjibaou",
+"es": "Las araucarias trasplantadas del Centro Tjibaou",
+"it": "Le araucarie trapiantate del Centro Tjibaou",
+"pt": "As araucárias transplantadas do Centro Tjibaou",
+"ja": "チバウ文化センターの移植されたナンヨウスギ",
+"ko": "치바우 문화센터의 옮겨 심은 아라우카리아"
+},
+"nou_012": {
+"en": "The Twisted Niaouli of the Conservatoire",
+"nl": "De gedraaide niaouli van het conservatorium",
+"de": "Der gedrehte Niaouli am Konservatorium",
+"fr": "Le niaouli torsadé du conservatoire",
+"es": "El niaulí retorcido del conservatorio",
+"it": "Il niaouli contorto del conservatorio",
+"pt": "O niaouli torcido do conservatório",
+"ja": "音楽院のねじれたニアウリ",
+"ko": "음악원의 뒤틀린 니아울리"
+},
+"nou_013": {
+"en": "The Yellow Poinciana of Vallée du Tir",
+"nl": "De gele flamboyant van Vallée du Tir",
+"de": "Der gelbe Flammenbaum von Vallée du Tir",
+"fr": "Le flamboyant jaune de la Vallée-du-Tir",
+"es": "El flamboyán amarillo de Vallée du Tir",
+"it": "Il flamboyant giallo di Vallée du Tir",
+"pt": "O flamboyant amarelo de Vallée du Tir",
+"ja": "ヴァレ・デュ・ティールの黄色い鳳凰木",
+"ko": "발레 뒤 티르의 노란 봉황목"
+},
+"nou_014": {
+"en": "The Two Poincianas of Rue Édouard Unger",
+"nl": "De twee flamboyants van de Rue Édouard Unger",
+"de": "Die zwei Flammenbäume der Rue Édouard Unger",
+"fr": "Les deux flamboyants de la rue Édouard-Unger",
+"es": "Los dos flamboyanes de Rue Édouard Unger",
+"it": "I due flamboyant di Rue Édouard Unger",
+"pt": "Os dois flamboyants da Rue Édouard Unger",
+"ja": "エドゥアール・ウンガー通りの二本の鳳凰木",
+"ko": "에두아르 웅제 거리의 봉황목 두 그루"
+},
+"nou_015": {
+"en": "The Tree Without a Name, Vallée du Tir",
+"nl": "De boom zonder naam, Vallée du Tir",
+"de": "Der Baum ohne Namen, Vallée du Tir",
+"fr": "L'arbre sans nom, Vallée-du-Tir",
+"es": "El árbol sin nombre, Vallée du Tir",
+"it": "L'albero senza nome, Vallée du Tir",
+"pt": "A árvore sem nome, Vallée du Tir",
+"ja": "名のない木（ヴァレ・デュ・ティール）",
+"ko": "이름 없는 나무, 발레 뒤 티르"
+},
+"nou_016": {
+"en": "The Rubber Fig of Montagne Coupée",
+"nl": "De rubberboom van Montagne Coupée",
+"de": "Der Gummibaum von Montagne Coupée",
+"fr": "Le caoutchouc de la Montagne-Coupée",
+"es": "El ficus elástica de Montagne Coupée",
+"it": "Il ficus elastica di Montagne Coupée",
+"pt": "A falsa-seringueira de Montagne Coupée",
+"ja": "モンターニュ・クペのインドゴムノキ",
+"ko": "몽타뉴 쿠페의 인도고무나무"
+},
+"nou_017": {
+"en": "The Poinciana in the Fence, Vallée des Colons",
+"nl": "De flamboyant in het hek, Vallée des Colons",
+"de": "Der Flammenbaum im Zaun, Vallée des Colons",
+"fr": "Le flamboyant de la clôture, Vallée-des-Colons",
+"es": "El flamboyán de la valla, Vallée des Colons",
+"it": "Il flamboyant nella recinzione, Vallée des Colons",
+"pt": "O flamboyant na vedação, Vallée des Colons",
+"ja": "柵の中の鳳凰木（ヴァレ・デ・コロン）",
+"ko": "울타리 사이의 봉황목, 발레 데 콜롱"
+},
+"nou_018": {
+"en": "The Screwpine on the Point, Ouen Toro",
+"nl": "De schroefpalm op de punt, Ouen Toro",
+"de": "Der Schraubenbaum an der Spitze, Ouen Toro",
+"fr": "Le pandanus de la pointe, Ouen Toro",
+"es": "El pandano de la punta, Ouen Toro",
+"it": "Il pandano sulla punta, Ouen Toro",
+"pt": "O pandano da ponta, Ouen Toro",
+"ja": "岬のタコノキ（ウエン・トロ）",
+"ko": "곶의 판다누스, 우엔 토로"
+},
+"nou_019": {
+"en": "The Twin Royal Palms of Vallée des Colons",
+"nl": "De twee koningspalmen van Vallée des Colons",
+"de": "Die zwei Königspalmen von Vallée des Colons",
+"fr": "Les deux palmiers royaux de la Vallée-des-Colons",
+"es": "Las dos palmeras reales de Vallée des Colons",
+"it": "Le due palme reali di Vallée des Colons",
+"pt": "As duas palmeiras-reais de Vallée des Colons",
+"ja": "ヴァレ・デ・コロンの双子のダイオウヤシ",
+"ko": "발레 데 콜롱의 쌍둥이 대왕야자"
+},
+"nou_020": {
+"en": "The Sandalwood of Rue Marc Bourgade",
+"nl": "Het sandelhout van de Rue Marc Bourgade",
+"de": "Der Sandelholzbaum der Rue Marc Bourgade",
+"fr": "Le santal de la rue Marc-Bourgade",
+"es": "El sándalo de Rue Marc Bourgade",
+"it": "Il sandalo di Rue Marc Bourgade",
+"pt": "O sândalo da Rue Marc Bourgade",
+"ja": "マルク・ブルガード通りのビャクダン",
+"ko": "마르크 부르가드 거리의 백단향"
+},
+"nou_021": {
+"en": "The Flame Tree of the Buddhist Temple",
+"nl": "De gele vlamboom van de boeddhistische tempel",
+"de": "Der Gelbe Flammenbaum am buddhistischen Tempel",
+"fr": "Le faux flamboyant du temple bouddhiste",
+"es": "El flamboyán amarillo del templo budista",
+"it": "L'albero della fiamma gialla del tempio buddista",
+"pt": "A canafístula-amarela do templo budista",
+"ja": "仏教寺院のコウエンボク",
+"ko": "불교 사원의 노란불꽃나무"
+},
+"nou_022": {
+"en": "The Frangipani of the High Commission",
+"nl": "De frangipani van het Hoge Commissariaat",
+"de": "Der Frangipani am Hochkommissariat",
+"fr": "Le frangipanier du haut-commissariat",
+"es": "El frangipani del Alto Comisionado",
+"it": "Il frangipani dell'Alto Commissariato",
+"pt": "O frangipani do Alto Comissariado",
+"ja": "高等弁務官府のプルメリア",
+"ko": "고등판무관실의 플루메리아"
+},
 "npl_001": {
 "en": "The Ancient Pūriri of Brooklands",
 "nl": "De oeroude pūriri van Brooklands",
@@ -48625,6 +49021,17 @@
 "pt": "A faia junto ao pequeno lago",
 "ja": "小さな池のそばのブナ",
 "ko": "작은 연못 옆 너도밤나무"
+},
+"nvq_001": {
+"en": "The Hackberry of Novigrad",
+"nl": "De netelboom van Novigrad",
+"de": "Der Zürgelbaum von Novigrad",
+"fr": "Le micocoulier de Novigrad",
+"es": "El almez de Novigrad",
+"it": "Il bagolaro di Cittanova",
+"pt": "O lódão de Novigrad",
+"ja": "ノヴィグラードのエノキ",
+"ko": "노비그라드의 팽나무"
 },
 "nvt_001": {
 "en": "The Valley Oak of O'Hair Park",
@@ -50055,6 +50462,17 @@
 "pt": "Shimojo no Oichou (o grande ginkgo de Shimojo)",
 "ja": "下城の大イチョウ",
 "ko": "시모조의 큰 은행나무"
+},
+"ogq_001": {
+"en": "The Flooded Oak of Drežnica",
+"nl": "De eik in het water van Drežnica",
+"de": "Die überflutete Eiche von Drežnica",
+"fr": "Le chêne inondé de Drežnica",
+"es": "El roble inundado de Drežnica",
+"it": "La farnia sommersa di Drežnica",
+"pt": "O carvalho inundado de Drežnica",
+"ja": "ドレジュニツァの水に沈むオーク",
+"ko": "드레주니차의 물에 잠기는 참나무"
 },
 "ogr_001": {
 "en": "The Zāģeri Elm",
@@ -55149,6 +55567,105 @@
 "ja": "ポポヴィツェの水車小屋のオーク",
 "ko": "포포비체의 방앗간 참나무"
 },
+"pqr_001": {
+"en": "The Oak of St Ana, Červar",
+"nl": "De eik van Sint-Ana, Červar",
+"de": "Die Eiche von St. Ana, Červar",
+"fr": "Le chêne de Sainte-Ana, Červar",
+"es": "El roble de Santa Ana, Červar",
+"it": "La roverella di Sant'Anna, Červar",
+"pt": "O carvalho de Santa Ana, Červar",
+"ja": "チェルヴァル、聖アナ教会のオーク",
+"ko": "체르바르 성 아나 교회의 참나무"
+},
+"pqr_002": {
+"en": "The Holm Oak of Stari Červar",
+"nl": "De steeneik van Stari Červar",
+"de": "Die Steineiche von Stari Červar",
+"fr": "Le chêne vert de Stari Červar",
+"es": "La encina de Stari Červar",
+"it": "Il leccio di Stari Červar",
+"pt": "A azinheira de Stari Červar",
+"ja": "スタリ・チェルヴァルのセイヨウヒイラギガシ",
+"ko": "스타리체르바르의 털가시나무"
+},
+"pqr_003": {
+"en": "The Aleppo Pine of Kosinožići",
+"nl": "De aleppoden van Kosinožići",
+"de": "Die Aleppo-Kiefer von Kosinožići",
+"fr": "Le pin d'Alep de Kosinožići",
+"es": "El pino carrasco de Kosinožići",
+"it": "Il pino d'Aleppo di Kosinožići",
+"pt": "O pinheiro-de-alepo de Kosinožići",
+"ja": "コシノジチのアレッポマツ",
+"ko": "코시노지치의 알레포소나무"
+},
+"pqr_004": {
+"en": "The Hackberry of Kosinožići",
+"nl": "De netelboom van Kosinožići",
+"de": "Der Zürgelbaum von Kosinožići",
+"fr": "Le micocoulier de Kosinožići",
+"es": "El almez de Kosinožići",
+"it": "Il bagolaro di Kosinožići",
+"pt": "O lódão de Kosinožići",
+"ja": "コシノジチのエノキ",
+"ko": "코시노지치의 팽나무"
+},
+"pqr_005": {
+"en": "The Hollow Hackberry of Mugeba",
+"nl": "De holle netelboom van Mugeba",
+"de": "Der hohle Zürgelbaum von Mugeba",
+"fr": "Le micocoulier creux de Mugeba",
+"es": "El almez hueco de Mugeba",
+"it": "Il bagolaro cavo di Mugeba",
+"pt": "O lódão oco de Mugeba",
+"ja": "ムゲバの空洞のエノキ",
+"ko": "무게바의 속 빈 팽나무"
+},
+"pqr_006": {
+"en": "The Swallow's Oak of Veleniki",
+"nl": "De zwaluweik van Veleniki",
+"de": "Die Schwalbeneiche von Veleniki",
+"fr": "Le chêne de l'hirondelle de Veleniki",
+"es": "El roble de la golondrina de Veleniki",
+"it": "Il cerro della rondine di Veleniki",
+"pt": "O carvalho da andorinha de Veleniki",
+"ja": "ヴェレニキのツバメのオーク",
+"ko": "벨레니키의 제비 참나무"
+},
+"pqr_007": {
+"en": "The Wild Pear of Baredine",
+"nl": "De wilde peer van Baredine",
+"de": "Die Wildbirne von Baredine",
+"fr": "Le poirier sauvage de Baredine",
+"es": "El peral silvestre de Baredine",
+"it": "Il pero selvatico di Baredine",
+"pt": "A pereira-brava de Baredine",
+"ja": "バレディネの野生のナシの木",
+"ko": "바레디네의 야생 배나무"
+},
+"pqr_008": {
+"en": "The Oak of Rogovići, Tar",
+"nl": "De eik van Rogovići, Tar",
+"de": "Die Eiche von Rogovići, Tar",
+"fr": "Le chêne de Rogovići, Tar",
+"es": "El roble de Rogovići, Tar",
+"it": "La roverella di Rogovići, Tar",
+"pt": "O carvalho de Rogovići, Tar",
+"ja": "タル、ロゴヴィチのオーク",
+"ko": "타르 로고비치의 참나무"
+},
+"pqr_009": {
+"en": "The Mulberry Couple of Vrsar",
+"nl": "Het moerbeipaar van Vrsar",
+"de": "Das Maulbeerpaar von Vrsar",
+"fr": "Le couple de mûriers de Vrsar",
+"es": "La pareja de moreras de Vrsar",
+"it": "La coppia di gelsi di Vrsar",
+"pt": "O casal de amoreiras de Vrsar",
+"ja": "ヴルサルの夫婦のクワの木",
+"ko": "브르사르의 부부 뽕나무"
+},
 "prc_001": {
 "en": "The Oak of Prince Ulrich (Oldřichův dub)",
 "nl": "De eik van prins Ulrich (Oldřichův dub)",
@@ -55742,6 +56259,17 @@
 "pt": "A pícea-de-sitka do San Juan River",
 "ja": "サン・フアンのシトカトウヒ",
 "ko": "샌 후안 시트카가문비나무"
+},
+"pry_001": {
+"en": "The Prison Banyan of Prony",
+"nl": "De gevangenisbanyan van Prony",
+"de": "Der Gefängnis-Banyan von Prony",
+"fr": "Le banian du bagne de Prony",
+"es": "El baniano del penal de Prony",
+"it": "Il baniano della prigione di Prony",
+"pt": "A figueira-de-bengala da prisão de Prony",
+"ja": "プロニーの監獄のバニヤン",
+"ko": "프로니 감옥의 반얀나무"
 },
 "prz_001": {
 "en": "Dąb Dunin",
@@ -56491,6 +57019,28 @@
 "ja": "メドゥリンのヨーロッパエノキ、ナイスタリヤ・メドゥリンカ",
 "ko": "메둘린 남유럽팽나무, 나이스타리야 메둘린카"
 },
+"pul_003": {
+"en": "The Plane of Kandler Street",
+"nl": "De plataan van de Kandlerstraat",
+"de": "Die Platane der Kandlerstraße",
+"fr": "Le platane de la rue Kandler",
+"es": "El plátano de la calle Kandler",
+"it": "Il platano di via Kandler",
+"pt": "O plátano da rua Kandler",
+"ja": "カンドレル通りのプラタナス",
+"ko": "칸들러 거리의 플라타너스"
+},
+"pul_004": {
+"en": "The Montpellier Maple of Prodol",
+"nl": "De Franse esdoorn van Prodol",
+"de": "Der Französische Ahorn von Prodol",
+"fr": "L'érable de Montpellier de Prodol",
+"es": "El arce de Montpellier de Prodol",
+"it": "L'acero minore di Prodol",
+"pt": "O bordo-de-montpellier de Prodol",
+"ja": "プロドルのモンペリエカエデ",
+"ko": "프로돌의 몽펠리에단풍나무"
+},
 "pur_001": {
 "en": "La Ceiba de Vieques",
 "nl": "La Ceiba de Vieques",
@@ -56589,6 +57139,83 @@
 "pt": "O castanheiro-da-índia-amarelo de MacKenzie",
 "ja": "マッケンジーのキバナトチノキ",
 "ko": "매켄지 노랑칠엽수"
+},
+"pzi_001": {
+"en": "The Chestnut of Heki",
+"nl": "De kastanje van Heki",
+"de": "Die Kastanie von Heki",
+"fr": "Le châtaignier de Heki",
+"es": "El castaño de Heki",
+"it": "Il castagno di Heki",
+"pt": "O castanheiro de Heki",
+"ja": "ヘキのクリの木",
+"ko": "헤키의 밤나무"
+},
+"pzi_002": {
+"en": "The Oak of Gologorički Dol",
+"nl": "De eik van Gologorički Dol",
+"de": "Die Eiche von Gologorički Dol",
+"fr": "Le chêne de Gologorički Dol",
+"es": "El roble de Gologorički Dol",
+"it": "La roverella di Gologorički Dol",
+"pt": "O carvalho de Gologorički Dol",
+"ja": "ゴロゴリチュキ・ドルのオーク",
+"ko": "골로고리치키돌의 참나무"
+},
+"pzi_003": {
+"en": "The Turkey Oak of Mandalenčići",
+"nl": "De moseik van Mandalenčići",
+"de": "Die Zerreiche von Mandalenčići",
+"fr": "Le chêne chevelu de Mandalenčići",
+"es": "El roble cabelludo de Mandalenčići",
+"it": "Il cerro di Mandalenčići",
+"pt": "O carvalho-turco de Mandalenčići",
+"ja": "マンダレンチチのトルコオーク",
+"ko": "만달렌치치의 터키참나무"
+},
+"pzi_004": {
+"en": "The Station Plane of Cerovlje",
+"nl": "De stationsplataan van Cerovlje",
+"de": "Die Bahnhofsplatane von Cerovlje",
+"fr": "Le platane de la gare de Cerovlje",
+"es": "El plátano de la estación de Cerovlje",
+"it": "Il platano della stazione di Cerovlje",
+"pt": "O plátano da estação de Cerovlje",
+"ja": "ツェロヴリェ駅のプラタナス",
+"ko": "체로블레역의 플라타너스"
+},
+"pzi_005": {
+"en": "The Oak of Banki",
+"nl": "De eik van Banki",
+"de": "Die Eiche von Banki",
+"fr": "Le chêne de Banki",
+"es": "El roble de Banki",
+"it": "La roverella di Banki",
+"pt": "O carvalho de Banki",
+"ja": "バンキのオーク",
+"ko": "반키의 참나무"
+},
+"pzi_006": {
+"en": "The Hackberry of Pamići",
+"nl": "De netelboom van Pamići",
+"de": "Der Zürgelbaum von Pamići",
+"fr": "Le micocoulier de Pamići",
+"es": "El almez de Pamići",
+"it": "Il bagolaro di Pamići",
+"pt": "O lódão de Pamići",
+"ja": "パミチのエノキ",
+"ko": "파미치의 팽나무"
+},
+"pzi_007": {
+"en": "The Churchyard Cypress of Kašćerga",
+"nl": "De kerkhofcipres van Kašćerga",
+"de": "Die Friedhofszypresse von Kašćerga",
+"fr": "Le cyprès du cimetière de Kašćerga",
+"es": "El ciprés del cementerio de Kašćerga",
+"it": "Il cipresso del cimitero di Kašćerga",
+"pt": "O cipreste do cemitério de Kašćerga",
+"ja": "カシュチェルガ教会墓地のイトスギ",
+"ko": "카슈체르가 교회 묘지의 사이프러스"
 },
 "pzl_001": {
 "en": "Cypress of the Villa Comunale",
@@ -59174,6 +59801,28 @@
 "pt": "Chêne du Xe Congrès Forestier",
 "ja": "第10回林業会議のオーク",
 "ko": "제10차 산림 총회 참나무"
+},
+"rvq_001": {
+"en": "The Oak of Rovinjsko Selo",
+"nl": "De eik van Rovinjsko Selo",
+"de": "Die Eiche von Rovinjsko Selo",
+"fr": "Le chêne de Rovinjsko Selo",
+"es": "El roble de Rovinjsko Selo",
+"it": "La roverella di Rovinjsko Selo",
+"pt": "O carvalho de Rovinjsko Selo",
+"ja": "ロヴィンスコ・セロのオーク",
+"ko": "로빈스코셀로의 참나무"
+},
+"rvq_002": {
+"en": "The Hackberry of Kanfanar",
+"nl": "De netelboom van Kanfanar",
+"de": "Der Zürgelbaum von Kanfanar",
+"fr": "Le micocoulier de Kanfanar",
+"es": "El almez de Kanfanar",
+"it": "Il bagolaro di Kanfanar",
+"pt": "O lódão de Kanfanar",
+"ja": "カンファナルのエノキ",
+"ko": "칸파나르의 팽나무"
 },
 "rvs_001": {
 "en": "Parent Washington Navel Orange Tree",
@@ -65169,6 +65818,17 @@
 "ja": "ケンブリッジ・パークの空洞のクリ",
 "ko": "케임브리지 파크의 속이 빈 밤나무"
 },
+"stq_001": {
+"en": "The Giant Sequoia of Slatina",
+"nl": "De mammoetboom van Slatina",
+"de": "Der Riesenmammutbaum von Slatina",
+"fr": "Le séquoia géant de Slatina",
+"es": "La secuoya gigante de Slatina",
+"it": "La sequoia gigante di Slatina",
+"pt": "A sequoia-gigante de Slatina",
+"ja": "スラティナのジャイアントセコイア",
+"ko": "슬라티나의 자이언트세쿼이아"
+},
 "stu_001": {
 "en": "The Bernhardskirche Linden",
 "de": "Die Linde an der Bernhardskirche",
@@ -70261,6 +70921,28 @@
 "ja": "コニスヘッド小修道院のダグラスファー",
 "ko": "코니스헤드 소수도원 미송"
 },
+"umq_001": {
+"en": "The Oak at the Crveni Vrh Turning",
+"nl": "De eik bij de afslag naar Crveni Vrh",
+"de": "Die Eiche am Abzweig nach Crveni Vrh",
+"fr": "Le chêne du carrefour de Crveni Vrh",
+"es": "El roble del desvío a Crveni Vrh",
+"it": "Il rovere del bivio per Crveni Vrh",
+"pt": "O carvalho do desvio para Crveni Vrh",
+"ja": "ツルヴェニ・ヴルフ分かれ道のオーク",
+"ko": "츠르베니브르흐 갈림길의 참나무"
+},
+"umq_002": {
+"en": "The Crouching Pine of Umag",
+"nl": "De kruipende den van Umag",
+"de": "Die kauernde Kiefer von Umag",
+"fr": "Le pin couché d'Umag",
+"es": "El pino agazapado de Umag",
+"it": "Il pino accovacciato di Umago",
+"pt": "O pinheiro agachado de Umag",
+"ja": "ウマグのうずくまる松",
+"ko": "우마그의 웅크린 소나무"
+},
 "unn_001": {
 "en": "Ushio no Katsura",
 "nl": "Ushio no Katsura",
@@ -71097,6 +71779,17 @@
 "ja": "ジアルの野生リンゴの古木",
 "ko": "지아르 야생 사과나무 고목"
 },
+"vbq_001": {
+"en": "The Old Yew of Međedi",
+"nl": "De oude taxus van Međedi",
+"de": "Die alte Eibe von Međedi",
+"fr": "Le vieil if de Međedi",
+"es": "El viejo tejo de Međedi",
+"it": "Il vecchio tasso di Međedi",
+"pt": "O velho teixo de Međedi",
+"ja": "メジェディの古いイチイ",
+"ko": "메제디의 오래된 주목"
+},
 "vbz_001": {
 "en": "The Village Lime of Vrba",
 "nl": "De dorpslinde van Vrba",
@@ -71184,6 +71877,39 @@
 "pt": "Rogna, a sorveira de Vardøhus",
 "ja": "ログナ、ヴァルドフースのナナカマド",
 "ko": "바르되후스의 마가목 로그나"
+},
+"vdq_001": {
+"en": "The Holm Oak of Mandriol",
+"nl": "De steeneik van Mandriol",
+"de": "Die Steineiche von Mandriol",
+"fr": "Le chêne vert de Mandriol",
+"es": "La encina de Mandriol",
+"it": "Il leccio di Mandriol",
+"pt": "A azinheira de Mandriol",
+"ja": "マンドリオルのセイヨウヒイラギガシ",
+"ko": "만드리올의 털가시나무"
+},
+"vdq_002": {
+"en": "The Settlers' Hackberry of Peroj",
+"nl": "De kolonistennetelboom van Peroj",
+"de": "Der Siedler-Zürgelbaum von Peroj",
+"fr": "Le micocoulier des colons de Peroj",
+"es": "El almez de los colonos de Peroj",
+"it": "Il bagolaro dei coloni di Peroi",
+"pt": "O lódão dos colonos de Peroj",
+"ja": "ペロイの入植者のエノキ",
+"ko": "페로이 정착민의 팽나무"
+},
+"vdq_003": {
+"en": "The Holm Oak of Stara Barbariga",
+"nl": "De steeneik van Stara Barbariga",
+"de": "Die Steineiche von Stara Barbariga",
+"fr": "Le chêne vert de Stara Barbariga",
+"es": "La encina de Stara Barbariga",
+"it": "Il leccio di Stara Barbariga",
+"pt": "A azinheira de Stara Barbariga",
+"ja": "スタラ・バルバリガのセイヨウヒイラギガシ",
+"ko": "스타라바르바리가의 털가시나무"
 },
 "vdr_001": {
 "en": "The Tamarindo Histórico",
@@ -73704,6 +74430,17 @@
 "ja": "アルフォンソ・ロペス広場のマンゴーの木",
 "ko": "알폰소 로페스 광장의 망고나무"
 },
+"vvq_001": {
+"en": "Bela's Lime, Visoko",
+"nl": "De linde van Béla, Visoko",
+"de": "Die Béla-Linde, Visoko",
+"fr": "Le tilleul de Béla, Visoko",
+"es": "El tilo de Béla, Visoko",
+"it": "Il tiglio di Béla, Visoko",
+"pt": "A tília de Béla, Visoko",
+"ja": "ヴィソコ、ベーラ王のボダイジュ",
+"ko": "비소코 벨러 왕의 피나무"
+},
 "vvs_001": {
 "en": "The Cedar of the Parc Frédéric Pic",
 "nl": "De ceder van het Parc Frédéric Pic",
@@ -75926,6 +76663,17 @@
 "ja": "陽朔の大榕樹",
 "ko": "양숴의 큰 반얀나무"
 },
+"yat_001": {
+"en": "The Grand Kaori of Rivière Bleue",
+"nl": "De Grand Kaori van Rivière Bleue",
+"de": "Der Grand Kaori von Rivière Bleue",
+"fr": "Le Grand Kaori de la Rivière Bleue",
+"es": "El Grand Kaori de Rivière Bleue",
+"it": "Il Grand Kaori di Rivière Bleue",
+"pt": "O Grand Kaori de Rivière Bleue",
+"ja": "リヴィエール・ブルーのグラン・カオリ",
+"ko": "리비에르 블루의 그랑 카오리"
+},
 "ybr_001": {
 "en": "The Curtain Fig Tree",
 "nl": "De Gordijnvijg",
@@ -76970,742 +77718,5 @@
 "pt": "Dąb Franciszek (o carvalho Franciszek)",
 "ja": "フランチシェクのオーク",
 "ko": "프란치셰크 참나무"
-},
-"fno_001": {
-"en": "The Cathedral Banyan of Farino",
-"nl": "De kathedraalbanyan van Farino",
-"de": "Der Kathedralen-Banyan von Farino",
-"fr": "Le banian cathédrale de Farino",
-"es": "El baniano catedral de Farino",
-"it": "Il baniano cattedrale di Farino",
-"pt": "A figueira-catedral de Farino",
-"ja": "ファリノの大聖堂バニヤン",
-"ko": "파리노의 대성당 반얀나무"
-},
-"nou_001": {
-"en": "The Harbour Banyan, Rue Jules Ferry",
-"nl": "De havenbanyan, Rue Jules Ferry",
-"de": "Der Hafen-Banyan, Rue Jules Ferry",
-"fr": "Le banian du port, rue Jules-Ferry",
-"es": "El baniano del puerto, Rue Jules Ferry",
-"it": "Il baniano del porto, Rue Jules Ferry",
-"pt": "A figueira-de-bengala do porto, Rue Jules Ferry",
-"ja": "港のバニヤン（ジュール・フェリー通り）",
-"ko": "항구의 반얀나무, 쥘 페리 거리"
-},
-"nou_002": {
-"en": "The Baobab of the Quartier Latin",
-"nl": "De baobab van het Quartier Latin",
-"de": "Der Baobab im Quartier Latin",
-"fr": "Le baobab du Quartier latin",
-"es": "El baobab del Quartier Latin",
-"it": "Il baobab del Quartier Latin",
-"pt": "O embondeiro do Quartier Latin",
-"ja": "カルチエ・ラタンのバオバブ",
-"ko": "카르티에 라탱의 바오바브나무"
-},
-"nou_003": {
-"en": "The Roadside Baobab of Trianon",
-"nl": "De baobab langs de weg in Trianon",
-"de": "Der Baobab am Straßenrand in Trianon",
-"fr": "Le baobab du Trianon",
-"es": "El baobab de la carretera de Trianon",
-"it": "Il baobab sulla strada del Trianon",
-"pt": "O embondeiro da estrada de Trianon",
-"ja": "トリアノンの道端のバオバブ",
-"ko": "트리아농 길가의 바오바브나무"
-},
-"nou_004": {
-"en": "The Strangled Palm of Nouville",
-"nl": "De gewurgde palm van Nouville",
-"de": "Die umschlungene Palme von Nouville",
-"fr": "Le palmier étranglé de Nouville",
-"es": "La palmera estrangulada de Nouville",
-"it": "La palma strangolata di Nouville",
-"pt": "A palmeira estrangulada de Nouville",
-"ja": "ヌーヴィルの絞められたヤシ",
-"ko": "누빌의 휘감긴 야자나무"
-},
-"nou_005": {
-"en": "The Joined Banyans of Nouville",
-"nl": "De vergroeide banyans van Nouville",
-"de": "Die verwachsenen Banyans von Nouville",
-"fr": "Les banians réunis de Nouville",
-"es": "Los banianos unidos de Nouville",
-"it": "I baniani uniti di Nouville",
-"pt": "As figueiras-de-bengala unidas de Nouville",
-"ja": "ヌーヴィルのひとつになったバニヤン",
-"ko": "누빌의 하나가 된 반얀나무"
-},
-"nou_006": {
-"en": "The Great Banyan of Nouville",
-"nl": "De grote banyan van Nouville",
-"de": "Der große Banyan von Nouville",
-"fr": "Le grand banian de Nouville",
-"es": "El gran baniano de Nouville",
-"it": "Il grande baniano di Nouville",
-"pt": "A grande figueira-de-bengala de Nouville",
-"ja": "ヌーヴィルの大バニヤン",
-"ko": "누빌의 큰 반얀나무"
-},
-"nou_007": {
-"en": "The Rubber Fig of the Pacific Community",
-"nl": "De rubberboom van de Pacific Community",
-"de": "Der Gummibaum der Pazifischen Gemeinschaft",
-"fr": "Le caoutchouc de la Communauté du Pacifique",
-"es": "El ficus elástica de la Comunidad del Pacífico",
-"it": "Il ficus elastica della Comunità del Pacifico",
-"pt": "A falsa-seringueira da Comunidade do Pacífico",
-"ja": "太平洋共同体のインドゴムノキ",
-"ko": "태평양공동체의 인도고무나무"
-},
-"nou_008": {
-"en": "The Biarritz Banyan, Anse Vata",
-"nl": "De banyan van de Biarritz, Anse Vata",
-"de": "Der Biarritz-Banyan, Anse Vata",
-"fr": "Le banian du Biarritz, Anse-Vata",
-"es": "El baniano del Biarritz, Anse Vata",
-"it": "Il baniano del Biarritz, Anse Vata",
-"pt": "A figueira-de-bengala do Biarritz, Anse Vata",
-"ja": "アンスヴァタ、ビアリッツ跡のバニヤン",
-"ko": "앙스 바타, 비아리츠 터의 반얀나무"
-},
-"nou_009": {
-"en": "The Banyan of Ouen Toro",
-"nl": "De banyan van Ouen Toro",
-"de": "Der Banyan am Ouen Toro",
-"fr": "Le banian de l'Ouen Toro",
-"es": "El baniano de Ouen Toro",
-"it": "Il baniano di Ouen Toro",
-"pt": "A figueira-de-bengala de Ouen Toro",
-"ja": "ウエン・トロのバニヤン",
-"ko": "우엔 토로의 반얀나무"
-},
-"nou_010": {
-"en": "The Banyan of the Tjibaou Centre",
-"nl": "De banyan van het Tjibaou-centrum",
-"de": "Der Banyan des Tjibaou-Zentrums",
-"fr": "Le banian du centre Tjibaou",
-"es": "El baniano del Centro Tjibaou",
-"it": "Il baniano del Centro Tjibaou",
-"pt": "A figueira-de-bengala do Centro Tjibaou",
-"ja": "チバウ文化センターのバニヤン",
-"ko": "치바우 문화센터의 반얀나무"
-},
-"nou_011": {
-"en": "The Moved Pines of the Tjibaou Centre",
-"nl": "De verplante dennen van het Tjibaou-centrum",
-"de": "Die verpflanzten Araukarien des Tjibaou-Zentrums",
-"fr": "Les pins colonnaires transplantés du centre Tjibaou",
-"es": "Las araucarias trasplantadas del Centro Tjibaou",
-"it": "Le araucarie trapiantate del Centro Tjibaou",
-"pt": "As araucárias transplantadas do Centro Tjibaou",
-"ja": "チバウ文化センターの移植されたナンヨウスギ",
-"ko": "치바우 문화센터의 옮겨 심은 아라우카리아"
-},
-"nou_012": {
-"en": "The Twisted Niaouli of the Conservatoire",
-"nl": "De gedraaide niaouli van het conservatorium",
-"de": "Der gedrehte Niaouli am Konservatorium",
-"fr": "Le niaouli torsadé du conservatoire",
-"es": "El niaulí retorcido del conservatorio",
-"it": "Il niaouli contorto del conservatorio",
-"pt": "O niaouli torcido do conservatório",
-"ja": "音楽院のねじれたニアウリ",
-"ko": "음악원의 뒤틀린 니아울리"
-},
-"nou_013": {
-"en": "The Yellow Poinciana of Vallée du Tir",
-"nl": "De gele flamboyant van Vallée du Tir",
-"de": "Der gelbe Flammenbaum von Vallée du Tir",
-"fr": "Le flamboyant jaune de la Vallée-du-Tir",
-"es": "El flamboyán amarillo de Vallée du Tir",
-"it": "Il flamboyant giallo di Vallée du Tir",
-"pt": "O flamboyant amarelo de Vallée du Tir",
-"ja": "ヴァレ・デュ・ティールの黄色い鳳凰木",
-"ko": "발레 뒤 티르의 노란 봉황목"
-},
-"nou_014": {
-"en": "The Two Poincianas of Rue Édouard Unger",
-"nl": "De twee flamboyants van de Rue Édouard Unger",
-"de": "Die zwei Flammenbäume der Rue Édouard Unger",
-"fr": "Les deux flamboyants de la rue Édouard-Unger",
-"es": "Los dos flamboyanes de Rue Édouard Unger",
-"it": "I due flamboyant di Rue Édouard Unger",
-"pt": "Os dois flamboyants da Rue Édouard Unger",
-"ja": "エドゥアール・ウンガー通りの二本の鳳凰木",
-"ko": "에두아르 웅제 거리의 봉황목 두 그루"
-},
-"nou_015": {
-"en": "The Tree Without a Name, Vallée du Tir",
-"nl": "De boom zonder naam, Vallée du Tir",
-"de": "Der Baum ohne Namen, Vallée du Tir",
-"fr": "L'arbre sans nom, Vallée-du-Tir",
-"es": "El árbol sin nombre, Vallée du Tir",
-"it": "L'albero senza nome, Vallée du Tir",
-"pt": "A árvore sem nome, Vallée du Tir",
-"ja": "名のない木（ヴァレ・デュ・ティール）",
-"ko": "이름 없는 나무, 발레 뒤 티르"
-},
-"nou_016": {
-"en": "The Rubber Fig of Montagne Coupée",
-"nl": "De rubberboom van Montagne Coupée",
-"de": "Der Gummibaum von Montagne Coupée",
-"fr": "Le caoutchouc de la Montagne-Coupée",
-"es": "El ficus elástica de Montagne Coupée",
-"it": "Il ficus elastica di Montagne Coupée",
-"pt": "A falsa-seringueira de Montagne Coupée",
-"ja": "モンターニュ・クペのインドゴムノキ",
-"ko": "몽타뉴 쿠페의 인도고무나무"
-},
-"nou_017": {
-"en": "The Poinciana in the Fence, Vallée des Colons",
-"nl": "De flamboyant in het hek, Vallée des Colons",
-"de": "Der Flammenbaum im Zaun, Vallée des Colons",
-"fr": "Le flamboyant de la clôture, Vallée-des-Colons",
-"es": "El flamboyán de la valla, Vallée des Colons",
-"it": "Il flamboyant nella recinzione, Vallée des Colons",
-"pt": "O flamboyant na vedação, Vallée des Colons",
-"ja": "柵の中の鳳凰木（ヴァレ・デ・コロン）",
-"ko": "울타리 사이의 봉황목, 발레 데 콜롱"
-},
-"nou_018": {
-"en": "The Screwpine on the Point, Ouen Toro",
-"nl": "De schroefpalm op de punt, Ouen Toro",
-"de": "Der Schraubenbaum an der Spitze, Ouen Toro",
-"fr": "Le pandanus de la pointe, Ouen Toro",
-"es": "El pandano de la punta, Ouen Toro",
-"it": "Il pandano sulla punta, Ouen Toro",
-"pt": "O pandano da ponta, Ouen Toro",
-"ja": "岬のタコノキ（ウエン・トロ）",
-"ko": "곶의 판다누스, 우엔 토로"
-},
-"nou_019": {
-"en": "The Twin Royal Palms of Vallée des Colons",
-"nl": "De twee koningspalmen van Vallée des Colons",
-"de": "Die zwei Königspalmen von Vallée des Colons",
-"fr": "Les deux palmiers royaux de la Vallée-des-Colons",
-"es": "Las dos palmeras reales de Vallée des Colons",
-"it": "Le due palme reali di Vallée des Colons",
-"pt": "As duas palmeiras-reais de Vallée des Colons",
-"ja": "ヴァレ・デ・コロンの双子のダイオウヤシ",
-"ko": "발레 데 콜롱의 쌍둥이 대왕야자"
-},
-"nou_020": {
-"en": "The Sandalwood of Rue Marc Bourgade",
-"nl": "Het sandelhout van de Rue Marc Bourgade",
-"de": "Der Sandelholzbaum der Rue Marc Bourgade",
-"fr": "Le santal de la rue Marc-Bourgade",
-"es": "El sándalo de Rue Marc Bourgade",
-"it": "Il sandalo di Rue Marc Bourgade",
-"pt": "O sândalo da Rue Marc Bourgade",
-"ja": "マルク・ブルガード通りのビャクダン",
-"ko": "마르크 부르가드 거리의 백단향"
-},
-"nou_021": {
-"en": "The Flame Tree of the Buddhist Temple",
-"nl": "De gele vlamboom van de boeddhistische tempel",
-"de": "Der Gelbe Flammenbaum am buddhistischen Tempel",
-"fr": "Le faux flamboyant du temple bouddhiste",
-"es": "El flamboyán amarillo del templo budista",
-"it": "L'albero della fiamma gialla del tempio buddista",
-"pt": "A canafístula-amarela do templo budista",
-"ja": "仏教寺院のコウエンボク",
-"ko": "불교 사원의 노란불꽃나무"
-},
-"nou_022": {
-"en": "The Frangipani of the High Commission",
-"nl": "De frangipani van het Hoge Commissariaat",
-"de": "Der Frangipani am Hochkommissariat",
-"fr": "Le frangipanier du haut-commissariat",
-"es": "El frangipani del Alto Comisionado",
-"it": "Il frangipani dell'Alto Commissariato",
-"pt": "O frangipani do Alto Comissariado",
-"ja": "高等弁務官府のプルメリア",
-"ko": "고등판무관실의 플루메리아"
-},
-"pry_001": {
-"en": "The Prison Banyan of Prony",
-"nl": "De gevangenisbanyan van Prony",
-"de": "Der Gefängnis-Banyan von Prony",
-"fr": "Le banian du bagne de Prony",
-"es": "El baniano del penal de Prony",
-"it": "Il baniano della prigione di Prony",
-"pt": "A figueira-de-bengala da prisão de Prony",
-"ja": "プロニーの監獄のバニヤン",
-"ko": "프로니 감옥의 반얀나무"
-},
-"yat_001": {
-"en": "The Grand Kaori of Rivière Bleue",
-"nl": "De Grand Kaori van Rivière Bleue",
-"de": "Der Grand Kaori von Rivière Bleue",
-"fr": "Le Grand Kaori de la Rivière Bleue",
-"es": "El Grand Kaori de Rivière Bleue",
-"it": "Il Grand Kaori di Rivière Bleue",
-"pt": "O Grand Kaori de Rivière Bleue",
-"ja": "リヴィエール・ブルーのグラン・カオリ",
-"ko": "리비에르 블루의 그랑 카오리"
-},
-"lbi_001": {
-"en": "The Oak of Katuri, Labin",
-"nl": "De eik van Katuri, Labin",
-"de": "Die Eiche von Katuri, Labin",
-"fr": "Le chêne de Katuri, Labin",
-"es": "El roble de Katuri, Labin",
-"it": "La roverella di Katuri, Albona",
-"pt": "O carvalho de Katuri, Labin",
-"ja": "ラビン、カトゥリのオーク",
-"ko": "라빈 카투리의 참나무"
-},
-"lbi_002": {
-"en": "The Hackberry of Skitača",
-"nl": "De netelboom van Skitača",
-"de": "Der Zürgelbaum von Skitača",
-"fr": "Le micocoulier de Skitača",
-"es": "El almez de Skitača",
-"it": "Il bagolaro di Skitača",
-"pt": "O lódão de Skitača",
-"ja": "スキタチャのエノキ",
-"ko": "스키타차의 팽나무"
-},
-"lnq_001": {
-"en": "The Lime of Slum",
-"nl": "De linde van Slum",
-"de": "Die Linde von Slum",
-"fr": "Le tilleul de Slum",
-"es": "El tilo de Slum",
-"it": "Il tiglio di Slum",
-"pt": "A tília de Slum",
-"ja": "スルムのボダイジュ",
-"ko": "슬룸의 피나무"
-},
-"lnq_002": {
-"en": "The Church Limes of Vodice",
-"nl": "De kerklinden van Vodice",
-"de": "Die Kirchenlinden von Vodice",
-"fr": "Les tilleuls de l'église de Vodice",
-"es": "Los tilos de la iglesia de Vodice",
-"it": "I tigli della chiesa di Vodice",
-"pt": "As tílias da igreja de Vodice",
-"ja": "ヴォディツェ教会のボダイジュ",
-"ko": "보디체 교회의 피나무들"
-},
-"lnq_003": {
-"en": "The Twin Limes of Vodice",
-"nl": "De tweelinglinden van Vodice",
-"de": "Die Zwillingslinden von Vodice",
-"fr": "Les tilleuls jumeaux de Vodice",
-"es": "Los tilos gemelos de Vodice",
-"it": "I tigli gemelli di Vodice",
-"pt": "As tílias gémeas de Vodice",
-"ja": "ヴォディツェの双子のボダイジュ",
-"ko": "보디체의 쌍둥이 피나무"
-},
-"lnq_004": {
-"en": "The Roadside Lime of Dane",
-"nl": "De linde langs de weg in Dane",
-"de": "Die Linde an der Straße in Dane",
-"fr": "Le tilleul du bord de route à Dane",
-"es": "El tilo junto a la carretera de Dane",
-"it": "Il tiglio lungo la strada a Dane",
-"pt": "A tília à beira da estrada em Dane",
-"ja": "ダネの道端のボダイジュ",
-"ko": "다네의 길가 피나무"
-},
-"mdq_001": {
-"en": "The Yew of Horvat's Steps",
-"nl": "De taxus van de Horvattrappen",
-"de": "Die Eibe an der Horvat-Treppe",
-"fr": "L'if des marches de Horvat",
-"es": "El tejo de los escalones de Horvat",
-"it": "Il tasso dei gradini di Horvat",
-"pt": "O teixo dos degraus de Horvat",
-"ja": "ホルヴァトの階段のイチイ",
-"ko": "호르바트 계단의 주목"
-},
-"mvq_001": {
-"en": "The Stone Pines of Karojba",
-"nl": "De parasoldennen van Karojba",
-"de": "Die Pinien von Karojba",
-"fr": "Les pins parasols de Karojba",
-"es": "Los pinos piñoneros de Karojba",
-"it": "I pini domestici di Karojba",
-"pt": "Os pinheiros-mansos de Karojba",
-"ja": "カロイバのカサマツ",
-"ko": "카로이바의 우산소나무"
-},
-"mvq_002": {
-"en": "The Ash of Livade",
-"nl": "De es van Livade",
-"de": "Die Esche von Livade",
-"fr": "Le frêne de Livade",
-"es": "El fresno de Livade",
-"it": "Il frassino di Livade",
-"pt": "O freixo de Livade",
-"ja": "リヴァデのトネリコ",
-"ko": "리바데의 물푸레나무"
-},
-"mvq_003": {
-"en": "The Hollow Oak of Vrnjak",
-"nl": "De holle eik van Vrnjak",
-"de": "Die hohle Eiche von Vrnjak",
-"fr": "Le chêne creux de Vrnjak",
-"es": "El roble hueco de Vrnjak",
-"it": "La roverella cava di Vrnjak",
-"pt": "O carvalho oco de Vrnjak",
-"ja": "ヴルニャクの空洞のオーク",
-"ko": "브르냐크의 속 빈 참나무"
-},
-"mvq_004": {
-"en": "The Oak of Tićan",
-"nl": "De eik van Tićan",
-"de": "Die Eiche von Tićan",
-"fr": "Le chêne de Tićan",
-"es": "El roble de Tićan",
-"it": "La roverella di Tićan",
-"pt": "O carvalho de Tićan",
-"ja": "ティチャンのオーク",
-"ko": "티찬의 참나무"
-},
-"ndq_001": {
-"en": "The Plane of Nedelišće",
-"nl": "De plataan van Nedelišće",
-"de": "Die Platane von Nedelišće",
-"fr": "Le platane de Nedelišće",
-"es": "El plátano de Nedelišće",
-"it": "Il platano di Nedelišće",
-"pt": "O plátano de Nedelišće",
-"ja": "ネデリシュチェのプラタナス",
-"ko": "네델리슈체의 플라타너스"
-},
-"nvq_001": {
-"en": "The Hackberry of Novigrad",
-"nl": "De netelboom van Novigrad",
-"de": "Der Zürgelbaum von Novigrad",
-"fr": "Le micocoulier de Novigrad",
-"es": "El almez de Novigrad",
-"it": "Il bagolaro di Cittanova",
-"pt": "O lódão de Novigrad",
-"ja": "ノヴィグラードのエノキ",
-"ko": "노비그라드의 팽나무"
-},
-"ogq_001": {
-"en": "The Flooded Oak of Drežnica",
-"nl": "De eik in het water van Drežnica",
-"de": "Die überflutete Eiche von Drežnica",
-"fr": "Le chêne inondé de Drežnica",
-"es": "El roble inundado de Drežnica",
-"it": "La farnia sommersa di Drežnica",
-"pt": "O carvalho inundado de Drežnica",
-"ja": "ドレジュニツァの水に沈むオーク",
-"ko": "드레주니차의 물에 잠기는 참나무"
-},
-"pqr_001": {
-"en": "The Oak of St Ana, Červar",
-"nl": "De eik van Sint-Ana, Červar",
-"de": "Die Eiche von St. Ana, Červar",
-"fr": "Le chêne de Sainte-Ana, Červar",
-"es": "El roble de Santa Ana, Červar",
-"it": "La roverella di Sant'Anna, Červar",
-"pt": "O carvalho de Santa Ana, Červar",
-"ja": "チェルヴァル、聖アナ教会のオーク",
-"ko": "체르바르 성 아나 교회의 참나무"
-},
-"pqr_002": {
-"en": "The Holm Oak of Stari Červar",
-"nl": "De steeneik van Stari Červar",
-"de": "Die Steineiche von Stari Červar",
-"fr": "Le chêne vert de Stari Červar",
-"es": "La encina de Stari Červar",
-"it": "Il leccio di Stari Červar",
-"pt": "A azinheira de Stari Červar",
-"ja": "スタリ・チェルヴァルのセイヨウヒイラギガシ",
-"ko": "스타리체르바르의 털가시나무"
-},
-"pqr_003": {
-"en": "The Aleppo Pine of Kosinožići",
-"nl": "De aleppoden van Kosinožići",
-"de": "Die Aleppo-Kiefer von Kosinožići",
-"fr": "Le pin d'Alep de Kosinožići",
-"es": "El pino carrasco de Kosinožići",
-"it": "Il pino d'Aleppo di Kosinožići",
-"pt": "O pinheiro-de-alepo de Kosinožići",
-"ja": "コシノジチのアレッポマツ",
-"ko": "코시노지치의 알레포소나무"
-},
-"pqr_004": {
-"en": "The Hackberry of Kosinožići",
-"nl": "De netelboom van Kosinožići",
-"de": "Der Zürgelbaum von Kosinožići",
-"fr": "Le micocoulier de Kosinožići",
-"es": "El almez de Kosinožići",
-"it": "Il bagolaro di Kosinožići",
-"pt": "O lódão de Kosinožići",
-"ja": "コシノジチのエノキ",
-"ko": "코시노지치의 팽나무"
-},
-"pqr_005": {
-"en": "The Hollow Hackberry of Mugeba",
-"nl": "De holle netelboom van Mugeba",
-"de": "Der hohle Zürgelbaum von Mugeba",
-"fr": "Le micocoulier creux de Mugeba",
-"es": "El almez hueco de Mugeba",
-"it": "Il bagolaro cavo di Mugeba",
-"pt": "O lódão oco de Mugeba",
-"ja": "ムゲバの空洞のエノキ",
-"ko": "무게바의 속 빈 팽나무"
-},
-"pqr_006": {
-"en": "The Swallow's Oak of Veleniki",
-"nl": "De zwaluweik van Veleniki",
-"de": "Die Schwalbeneiche von Veleniki",
-"fr": "Le chêne de l'hirondelle de Veleniki",
-"es": "El roble de la golondrina de Veleniki",
-"it": "Il cerro della rondine di Veleniki",
-"pt": "O carvalho da andorinha de Veleniki",
-"ja": "ヴェレニキのツバメのオーク",
-"ko": "벨레니키의 제비 참나무"
-},
-"pqr_007": {
-"en": "The Wild Pear of Baredine",
-"nl": "De wilde peer van Baredine",
-"de": "Die Wildbirne von Baredine",
-"fr": "Le poirier sauvage de Baredine",
-"es": "El peral silvestre de Baredine",
-"it": "Il pero selvatico di Baredine",
-"pt": "A pereira-brava de Baredine",
-"ja": "バレディネの野生のナシの木",
-"ko": "바레디네의 야생 배나무"
-},
-"pqr_008": {
-"en": "The Oak of Rogovići, Tar",
-"nl": "De eik van Rogovići, Tar",
-"de": "Die Eiche von Rogovići, Tar",
-"fr": "Le chêne de Rogovići, Tar",
-"es": "El roble de Rogovići, Tar",
-"it": "La roverella di Rogovići, Tar",
-"pt": "O carvalho de Rogovići, Tar",
-"ja": "タル、ロゴヴィチのオーク",
-"ko": "타르 로고비치의 참나무"
-},
-"pqr_009": {
-"en": "The Mulberry Couple of Vrsar",
-"nl": "Het moerbeipaar van Vrsar",
-"de": "Das Maulbeerpaar von Vrsar",
-"fr": "Le couple de mûriers de Vrsar",
-"es": "La pareja de moreras de Vrsar",
-"it": "La coppia di gelsi di Vrsar",
-"pt": "O casal de amoreiras de Vrsar",
-"ja": "ヴルサルの夫婦のクワの木",
-"ko": "브르사르의 부부 뽕나무"
-},
-"pul_003": {
-"en": "The Plane of Kandler Street",
-"nl": "De plataan van de Kandlerstraat",
-"de": "Die Platane der Kandlerstraße",
-"fr": "Le platane de la rue Kandler",
-"es": "El plátano de la calle Kandler",
-"it": "Il platano di via Kandler",
-"pt": "O plátano da rua Kandler",
-"ja": "カンドレル通りのプラタナス",
-"ko": "칸들러 거리의 플라타너스"
-},
-"pul_004": {
-"en": "The Montpellier Maple of Prodol",
-"nl": "De Franse esdoorn van Prodol",
-"de": "Der Französische Ahorn von Prodol",
-"fr": "L'érable de Montpellier de Prodol",
-"es": "El arce de Montpellier de Prodol",
-"it": "L'acero minore di Prodol",
-"pt": "O bordo-de-montpellier de Prodol",
-"ja": "プロドルのモンペリエカエデ",
-"ko": "프로돌의 몽펠리에단풍나무"
-},
-"pzi_001": {
-"en": "The Chestnut of Heki",
-"nl": "De kastanje van Heki",
-"de": "Die Kastanie von Heki",
-"fr": "Le châtaignier de Heki",
-"es": "El castaño de Heki",
-"it": "Il castagno di Heki",
-"pt": "O castanheiro de Heki",
-"ja": "ヘキのクリの木",
-"ko": "헤키의 밤나무"
-},
-"pzi_002": {
-"en": "The Oak of Gologorički Dol",
-"nl": "De eik van Gologorički Dol",
-"de": "Die Eiche von Gologorički Dol",
-"fr": "Le chêne de Gologorički Dol",
-"es": "El roble de Gologorički Dol",
-"it": "La roverella di Gologorički Dol",
-"pt": "O carvalho de Gologorički Dol",
-"ja": "ゴロゴリチュキ・ドルのオーク",
-"ko": "골로고리치키돌의 참나무"
-},
-"pzi_003": {
-"en": "The Turkey Oak of Mandalenčići",
-"nl": "De moseik van Mandalenčići",
-"de": "Die Zerreiche von Mandalenčići",
-"fr": "Le chêne chevelu de Mandalenčići",
-"es": "El roble cabelludo de Mandalenčići",
-"it": "Il cerro di Mandalenčići",
-"pt": "O carvalho-turco de Mandalenčići",
-"ja": "マンダレンチチのトルコオーク",
-"ko": "만달렌치치의 터키참나무"
-},
-"pzi_004": {
-"en": "The Station Plane of Cerovlje",
-"nl": "De stationsplataan van Cerovlje",
-"de": "Die Bahnhofsplatane von Cerovlje",
-"fr": "Le platane de la gare de Cerovlje",
-"es": "El plátano de la estación de Cerovlje",
-"it": "Il platano della stazione di Cerovlje",
-"pt": "O plátano da estação de Cerovlje",
-"ja": "ツェロヴリェ駅のプラタナス",
-"ko": "체로블레역의 플라타너스"
-},
-"pzi_005": {
-"en": "The Oak of Banki",
-"nl": "De eik van Banki",
-"de": "Die Eiche von Banki",
-"fr": "Le chêne de Banki",
-"es": "El roble de Banki",
-"it": "La roverella di Banki",
-"pt": "O carvalho de Banki",
-"ja": "バンキのオーク",
-"ko": "반키의 참나무"
-},
-"pzi_006": {
-"en": "The Hackberry of Pamići",
-"nl": "De netelboom van Pamići",
-"de": "Der Zürgelbaum von Pamići",
-"fr": "Le micocoulier de Pamići",
-"es": "El almez de Pamići",
-"it": "Il bagolaro di Pamići",
-"pt": "O lódão de Pamići",
-"ja": "パミチのエノキ",
-"ko": "파미치의 팽나무"
-},
-"pzi_007": {
-"en": "The Churchyard Cypress of Kašćerga",
-"nl": "De kerkhofcipres van Kašćerga",
-"de": "Die Friedhofszypresse von Kašćerga",
-"fr": "Le cyprès du cimetière de Kašćerga",
-"es": "El ciprés del cementerio de Kašćerga",
-"it": "Il cipresso del cimitero di Kašćerga",
-"pt": "O cipreste do cemitério de Kašćerga",
-"ja": "カシュチェルガ教会墓地のイトスギ",
-"ko": "카슈체르가 교회 묘지의 사이프러스"
-},
-"rvq_001": {
-"en": "The Oak of Rovinjsko Selo",
-"nl": "De eik van Rovinjsko Selo",
-"de": "Die Eiche von Rovinjsko Selo",
-"fr": "Le chêne de Rovinjsko Selo",
-"es": "El roble de Rovinjsko Selo",
-"it": "La roverella di Rovinjsko Selo",
-"pt": "O carvalho de Rovinjsko Selo",
-"ja": "ロヴィンスコ・セロのオーク",
-"ko": "로빈스코셀로의 참나무"
-},
-"rvq_002": {
-"en": "The Hackberry of Kanfanar",
-"nl": "De netelboom van Kanfanar",
-"de": "Der Zürgelbaum von Kanfanar",
-"fr": "Le micocoulier de Kanfanar",
-"es": "El almez de Kanfanar",
-"it": "Il bagolaro di Kanfanar",
-"pt": "O lódão de Kanfanar",
-"ja": "カンファナルのエノキ",
-"ko": "칸파나르의 팽나무"
-},
-"stq_001": {
-"en": "The Giant Sequoia of Slatina",
-"nl": "De mammoetboom van Slatina",
-"de": "Der Riesenmammutbaum von Slatina",
-"fr": "Le séquoia géant de Slatina",
-"es": "La secuoya gigante de Slatina",
-"it": "La sequoia gigante di Slatina",
-"pt": "A sequoia-gigante de Slatina",
-"ja": "スラティナのジャイアントセコイア",
-"ko": "슬라티나의 자이언트세쿼이아"
-},
-"umq_001": {
-"en": "The Oak at the Crveni Vrh Turning",
-"nl": "De eik bij de afslag naar Crveni Vrh",
-"de": "Die Eiche am Abzweig nach Crveni Vrh",
-"fr": "Le chêne du carrefour de Crveni Vrh",
-"es": "El roble del desvío a Crveni Vrh",
-"it": "Il rovere del bivio per Crveni Vrh",
-"pt": "O carvalho do desvio para Crveni Vrh",
-"ja": "ツルヴェニ・ヴルフ分かれ道のオーク",
-"ko": "츠르베니브르흐 갈림길의 참나무"
-},
-"umq_002": {
-"en": "The Crouching Pine of Umag",
-"nl": "De kruipende den van Umag",
-"de": "Die kauernde Kiefer von Umag",
-"fr": "Le pin couché d'Umag",
-"es": "El pino agazapado de Umag",
-"it": "Il pino accovacciato di Umago",
-"pt": "O pinheiro agachado de Umag",
-"ja": "ウマグのうずくまる松",
-"ko": "우마그의 웅크린 소나무"
-},
-"vbq_001": {
-"en": "The Old Yew of Međedi",
-"nl": "De oude taxus van Međedi",
-"de": "Die alte Eibe von Međedi",
-"fr": "Le vieil if de Međedi",
-"es": "El viejo tejo de Međedi",
-"it": "Il vecchio tasso di Međedi",
-"pt": "O velho teixo de Međedi",
-"ja": "メジェディの古いイチイ",
-"ko": "메제디의 오래된 주목"
-},
-"vdq_001": {
-"en": "The Holm Oak of Mandriol",
-"nl": "De steeneik van Mandriol",
-"de": "Die Steineiche von Mandriol",
-"fr": "Le chêne vert de Mandriol",
-"es": "La encina de Mandriol",
-"it": "Il leccio di Mandriol",
-"pt": "A azinheira de Mandriol",
-"ja": "マンドリオルのセイヨウヒイラギガシ",
-"ko": "만드리올의 털가시나무"
-},
-"vdq_002": {
-"en": "The Settlers' Hackberry of Peroj",
-"nl": "De kolonistennetelboom van Peroj",
-"de": "Der Siedler-Zürgelbaum von Peroj",
-"fr": "Le micocoulier des colons de Peroj",
-"es": "El almez de los colonos de Peroj",
-"it": "Il bagolaro dei coloni di Peroi",
-"pt": "O lódão dos colonos de Peroj",
-"ja": "ペロイの入植者のエノキ",
-"ko": "페로이 정착민의 팽나무"
-},
-"vdq_003": {
-"en": "The Holm Oak of Stara Barbariga",
-"nl": "De steeneik van Stara Barbariga",
-"de": "Die Steineiche von Stara Barbariga",
-"fr": "Le chêne vert de Stara Barbariga",
-"es": "La encina de Stara Barbariga",
-"it": "Il leccio di Stara Barbariga",
-"pt": "A azinheira de Stara Barbariga",
-"ja": "スタラ・バルバリガのセイヨウヒイラギガシ",
-"ko": "스타라바르바리가의 털가시나무"
-},
-"vvq_001": {
-"en": "Bela's Lime, Visoko",
-"nl": "De linde van Béla, Visoko",
-"de": "Die Béla-Linde, Visoko",
-"fr": "Le tilleul de Béla, Visoko",
-"es": "El tilo de Béla, Visoko",
-"it": "Il tiglio di Béla, Visoko",
-"pt": "A tília de Béla, Visoko",
-"ja": "ヴィソコ、ベーラ王のボダイジュ",
-"ko": "비소코 벨러 왕의 피나무"
 }
 }

@@ -292,6 +292,12 @@
    "photo": "787999bc-4e48-4287-b438-709b888cab1e",
    "why": "telephoto with shallow depth of field: the near-left yew is soft on purpose, the mid-ground yews, roof tiles and window are sharp at full size",
    "date": "2026-12-29"
+  },
+  {
+   "rule": "twin",
+   "photo": "a46be0d0-19b1-4990-b50d-50477dbcb706-extra-2",
+   "why": "the same send arrived twice from one reader (4a532134 is its duplicate, filed as duplicate of dickerson/dck_001); one tree, one page",
+   "date": "2026-12-29"
   }
  ]
 }

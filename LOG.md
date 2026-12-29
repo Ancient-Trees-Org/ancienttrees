@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 reader judge: Dickerson's first tree, a sycamore on the Potomac bank
+
+- **What changed in the product:** Dickerson, Maryland, is a new place on the map. Its one tree is a reader's: dickerson/dck_001, "The Sycamore on the Potomac at Dickerson". It is an American sycamore on the river bank in Dickerson Conservation Park (Montgomery Parks), between the Potomac and the C&O Canal towpath. The pin is confirmed from the photograph's own location. OpenStreetMap puts it inside the county park, so it is public ground. The reader's trunk photograph leads, and their look up into the white crown is in the gallery. The river view was left out because it shows no one tree. The story says only where it stands and what a sycamore is. No girth, height or age is known. Titles are in eight languages.
+- This is the tree the earlier run left waiting (tip:3281, data/leads/leesburg.json) because its photographs were still uploading. They arrived, twice: sighting 4a532134 is the same send, with the same three photographs and fix, and is filed as a duplicate of dck_001. The upload was slow, not lost, so there is no bug.
+- The reader's note says they were told it is the biggest tree in Maryland. We have no source, so it stays their note and is not in our story.
+- Nothing else waited: no reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
 ## 2026-12-29 session: the iPhone no longer downloads the whole catalogue at every start
 
 - **Every cold launch fetched all trees, walks, species and browse files again (3.6 MB over the line, 16 MB unpacked), even when nothing had changed.** Measured on the simulator: 3.6 MB received per launch before, 10 KB after. iOS calls a launch "active" too, so the check meant for coming back to the app ran before the saved copy had been read, had no version to compare, and took everything. Seen in the simulator: two launches in a row on the live version, both files rewritten both times.

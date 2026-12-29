@@ -793,8 +793,61 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": "lead",
-   "reason": "App tree whose sighting and photograph had not reached the database 25 minutes after the submission; filed in data/leads/leesburg.json and judged from the photograph when the intake brings it in, not blind (as tip:3151).",
+   "verdict": "publish",
+   "reason": "The app tree filed as a lead while its photographs were uploading; they arrived as sighting a46be0d0, judged from the photographs and live as dickerson/dck_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:4a532134-0736-4734-a8ca-3b755b4b6683",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Dickerson",
+   "city": null,
+   "species": null,
+   "photo": "p_7000e289bb3522744b204b19/4A532134-0736-4734-A8CA-3B755B4B6683.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "The same send as a46be0d0 arriving twice: the same three photographs and fix. Filed as a duplicate of dickerson/dck_001, which is live; nothing published twice.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a46be0d0-19b1-4990-b50d-50477dbcb706",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "American Sycamore in Dickerson",
+   "city": null,
+   "species": "American Sycamore",
+   "photo": "p_7000e289bb3522744b204b19/A46BE0D0-19B1-4990-B50D-50477DBCB706.jpg",
+   "reader_note": "Biggest tree in Maryland I was told! ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about American Sycamore"
+   },
+   "verdict": "publish",
+   "reason": "An American sycamore on the Potomac bank inside Dickerson Conservation Park (Montgomery Parks), photographed at the tree with the photograph's own fix: a flared brown foot under bark peeling white, grey and olive, and big white limbs. Public ground. Live as dickerson/dck_001, the reader's trunk photograph leading, the look up into the crown in the gallery, the river view left out (no_tree).",
    "hidde": null,
    "agreed": null
   },

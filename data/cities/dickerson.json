@@ -1,0 +1,97 @@
+{
+  "city": "Dickerson",
+  "country": "United States",
+  "state": "Maryland",
+  "status": "needs_curation",
+  "intro": "Dickerson is a small community in the farmland of western Montgomery County, Maryland, on the Potomac across from Loudoun County, Virginia. The towpath of the Chesapeake and Ohio Canal follows the river here, and between it and the water lies Dickerson Conservation Park, a strip of floodplain woods kept by Montgomery Parks. On the bank in that park stands an American sycamore whose peeling bark leaves its upper trunk and limbs white.",
+  "meta_description": "An American sycamore on the Potomac bank in Dickerson Conservation Park, Maryland: what we know and where to find it.",
+  "hero_tree_id": "dck_001",
+  "oldest_tree_id": "dck_001",
+  "trees": [
+    {
+      "id": "dck_001",
+      "name": "The Sycamore on the Potomac at Dickerson",
+      "species": "American Sycamore (Platanus occidentalis)",
+      "species_basis": "the reader's own word, and the photograph: bark flaking into white, grey and olive patches, white upper limbs",
+      "location": {
+        "address": "Dickerson Conservation Park, on the Potomac bank by the C&O Canal towpath, Dickerson, Montgomery County, Maryland",
+        "latitude": 39.194795,
+        "longitude": -77.4717166666667,
+        "neighbourhood": "Dickerson"
+      },
+      "how_to_recognise": "On the wooded bank between the towpath and the river: a sycamore with a rough brown foot flaring over the leaf litter and a trunk peeling white, grey and olive above it, a straight dark-barked tree a few metres to its right.",
+      "access": "Free. In Dickerson Conservation Park, kept by Montgomery Parks, on the river side of the C&O Canal towpath; a path follows the bank. We do not know the park's opening hours. The bank floods when the river is high.",
+      "verified_sources": [
+        "A reader's photographs and the photograph's own location, sent through the Ancient Trees app (sighting a46be0d0-19b1-4990-b50d-50477dbcb706)",
+        "https://www.openstreetmap.org/relation/13249542 (OpenStreetMap: Dickerson Conservation Park, nature reserve, operator Montgomery Parks, county-owned; the pin lies inside it, the C&O Canal Trail about 150 m east)",
+        "https://www.montgomeryparks.org/parks-and-trails/dickerson-conservation-park/ (Montgomery Parks: Dickerson Conservation Park)"
+      ],
+      "story": "This American sycamore stands on the Maryland bank of the Potomac in Dickerson Conservation Park, between the river and the towpath of the Chesapeake and Ohio Canal. The American sycamore grows a thicker trunk than any other broadleaf tree of eastern North America, and its peeling bark leaves the upper trunk and limbs white, so that in winter they show far through the bare woods.",
+      "found_by_reader": {
+        "sighting_id": "a46be0d0-19b1-4990-b50d-50477dbcb706",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a46be0d0-19b1-4990-b50d-50477dbcb706",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The photograph's own location where the reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (a46be0d0-19b1-4990-b50d-50477dbcb706), location_kind photo, taken in December; the same send arrived twice (4a532134-0736-4734-a8ca-3b755b4b6683 is its duplicate, same photographs and fix), and the submissions row 3281 had been filed as a lead in data/leads/leesburg.json while the photographs were still uploading. Photograph viewed: the lower trunk of a bare American sycamore on a wooded slope, rough brown bark at the flared foot, above it the bark peeling into a camouflage of white, grey and olive; a straight dark-barked tree a few metres to its right, leaf litter, blue sky, daylight, colour. A second frame of the same send looks up into its crown: long white limbs and one great pale horizontal branch. A third shows the river path along the flooded Potomac with the reader's shadow. Species from the reader and the bark. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Inside Dickerson Conservation Park (OpenStreetMap is_in: nature reserve, Montgomery Parks, county-owned), so public ground. The reader's note says they were told it is the biggest tree in Maryland; we have no source for that and it stays out of the story (it is their note). No girth, height or age known. Live under the closed list for a reader's tree: a big white-limbed sycamore on the river bank, and when in doubt it goes live.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dck_001-sycamore-on-the-potomac.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7000e289bb3522744b204b19",
+        "sighting_id": "a46be0d0-19b1-4990-b50d-50477dbcb706",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-29: the lower trunk of a bare American sycamore on a wooded slope, rough brown bark at the flared foot, above it the bark peeling into a camouflage of white, grey and olive; a straight dark-barked tree a few metres to its right, leaf litter, blue sky, daylight, colour. A second frame of the same send looks up into its crown: long white limbs and one great pale horizontal branch. A third shows the river path along the flooded Potomac with the reader's shadow. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/dck_001-the-sycamore-on-the-potomac-at-dickerson-a46be0d0-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7000e289bb3522744b204b19",
+          "sighting_id": "a46be0d0-19b1-4990-b50d-50477dbcb706-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "A remarkable tree in Dickerson, Maryland: an American sycamore on the Potomac bank in Dickerson Conservation Park, and where it stands.",
+  "question_answer": "The tree we map in Dickerson is an American sycamore on the bank of the Potomac in Dickerson Conservation Park, between the river and the C&O Canal towpath. It is free to visit.",
+  "question_context": "Dickerson is a small unincorporated community in the west of Montgomery County, Maryland, where the county's Agricultural Reserve of farms and woods meets the Potomac River. Across the water lies Loudoun County, Virginia, and Leesburg is about twelve kilometres to the south-west. Along the Maryland bank runs the towpath of the Chesapeake and Ohio Canal, built in the nineteenth century to carry boats from Georgetown up the river valley to Cumberland and now a national historical park, walked and cycled along its whole length. A few kilometres up the towpath the canal crosses the Monocacy River on the Monocacy Aqueduct, the largest of its aqueducts. Between the towpath and the river at Dickerson lies Dickerson Conservation Park, county land kept by Montgomery Parks, a strip of floodplain woods with a path along the bank. The tree on our map is an American sycamore in that park, on the river's edge. Sycamores grow the thickest trunks of any broadleaf tree in eastern North America, and their bark peels away to leave the upper trunk and limbs white. We do not yet know this one's girth, height or age; if you have measured it, tell us on its page.",
+  "faq": [
+    {
+      "q": "Where is the sycamore in Dickerson?",
+      "a": "On the Potomac bank in Dickerson Conservation Park, between the river and the C&O Canal towpath, in western Montgomery County, Maryland."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes, it is free. The park is county land kept by Montgomery Parks, and a path follows the bank. The bank floods when the river is high."
+    },
+    {
+      "q": "What else is near it?",
+      "a": "The C&O Canal towpath passes the park, and a few kilometres up it the canal crosses the Monocacy River on the Monocacy Aqueduct."
+    }
+  ]
+}

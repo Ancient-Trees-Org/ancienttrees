@@ -26873,9 +26873,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "duplicate",
+   "why": "2026-12-29: the same send as a46be0d0, the same three photographs and photo fix, arrived twice; duplicate.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "duplicate_of": "dickerson/dck_001"
   },
   {
    "sighting_id": "a46be0d0-19b1-4990-b50d-50477dbcb706",
@@ -26910,9 +26912,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the lower trunk of a bare American sycamore on a wooded slope, rough brown bark at the flared foot, above it the bark peeling into a camouflage of white, grey and olive; a straight dark-barked tree a few metres to its right, leaf litter, blue sky, daylight, colour. A second frame of the same send looks up into its crown: long white limbs and one great pale horizontal branch. A third shows the river path along the flooded Potomac with the reader's shadow. Live as dickerson/dck_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "dickerson/dck_001"
   }
  ]
 }

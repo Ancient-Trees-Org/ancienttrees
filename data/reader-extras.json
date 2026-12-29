@@ -4565,6 +4565,29 @@
    },
    "tree": "amsterdam/ams_032"
   },
+  "a46be0d0-19b1-4990-b50d-50477dbcb706": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "reason": "no_tree",
+     "verdict": "left_out",
+     "what": "the river path along the flooded Potomac with the reader's shadow; no one tree is the subject"
+    },
+    "2": {
+     "date": "2026-12-29",
+     "file": "dck_001-the-sycamore-on-the-potomac-at-dickerson-a46be0d0-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "2": {
+     "feature": "the mottled white, grey and olive peeling bark",
+     "in_new": "on the great pale limb crossing the frame and the trunk below it",
+     "in_old": "on the trunk above the brown foot"
+    }
+   },
+   "tree": "dickerson/dck_001"
+  },
   "a51429ec-837e-4506-bd3b-c369efa44428": {
    "extras": {
     "1": {
