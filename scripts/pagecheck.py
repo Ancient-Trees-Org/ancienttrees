@@ -645,6 +645,58 @@ def walk_country_arrival(browser, base):
             pass
 
 
+# THE EMPTY CARD, ONLY WHERE THERE IS PLAINLY NOTHING (Hidde, 2026-12-29): a
+# country searched on the map filtered the list before the map had left, and "No
+# trees mapped here yet" stood there on the way. Every draw of the list during
+# the flight is watched; then a street with a tree round the corner keeps the
+# card away, and the middle of the ocean shows it.
+NEAR_A_TREE = (-0.1802, 51.6323)
+
+
+def walk_empty_card(browser, base):
+    ctx = browser.new_context(viewport={"width": 375, "height": 812}, is_mobile=True, has_touch=True,
+                              reduced_motion="no-preference")
+    page = ctx.new_page()
+    bad = []
+    try:
+        page.goto(base + "/explore#map=11/52.37/4.9", wait_until="domcontentloaded", timeout=LOAD_MS)
+        page.wait_for_function("() => window.atMainMap && atMainMap.loaded() && document.querySelector('#ex-panel .tree-row, #ex-panel .tree-rows')", timeout=LOAD_MS)
+        # A map still drawing its tiles jumps instead of flying (world-js.ts), and
+        # a jump proves nothing: go once the map is loaded, in the same breath.
+        flew = page.evaluate("""async () => { window._ask = 0;
+          new MutationObserver(() => { if (document.querySelector('#ex-panel .exc-ask')) window._ask++; })
+            .observe(document.getElementById('ex-panel'), {childList: true});
+          for (let i = 0; i < 100 && !atMainMap.loaded(); i++) await new Promise(r => setTimeout(r, 100));
+          window.atMapPlace('country', 'Australia');
+          return atMainMap.isMoving(); }""")
+        if not flew:
+            print("  note  the empty card: the map jumped to Australia, so the flight was not tested")
+        page.wait_for_function("() => atMainMap.getCenter().lng > 105 && !atMainMap.isMoving()", timeout=LOAD_MS)
+        page.wait_for_timeout(300)
+        if page.evaluate("() => window._ask"):
+            bad.append("the empty card came up while the map was on its way to Australia")
+        if not page.evaluate("() => !!document.querySelector('#ex-panel .tree-rows')"):
+            bad.append("Australia was reached and the list shows no trees")
+        # Beyond the edge of the screen from the Totteridge Yew (PAGES), well
+        # within 5 km of it. The drag ends the search for Australia.
+        page.evaluate("() => { atMainMap.fire('dragstart'); atMainMap.jumpTo({center: [%s, %s], zoom: 17}); }" % NEAR_A_TREE)
+        page.wait_for_timeout(500)
+        if page.evaluate("() => !!document.querySelector('#ex-panel .exc-ask')"):
+            bad.append("the empty card stands over a street with a tree of ours within 5 km")
+        page.evaluate("() => atMainMap.jumpTo({center: [-35, 35], zoom: 9})")
+        page.wait_for_timeout(500)
+        if not page.evaluate("() => !!document.querySelector('#ex-panel .exc-ask')"):
+            bad.append("the middle of the Atlantic does not ask for a first tree")
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # A LINK TO A TREE WITHOUT A PAGE, ON ITS CITY'S MAP (Hidde, 2026-12-28, "Ja,
 # los dat op"): /krakow#tree=kra_002 showed Krakow and no tree, in every city,
 # from the Google cut of 12-24 on. The app's share link and the notifications
@@ -1370,6 +1422,13 @@ def run_walk(browser, pw, base, failures):
             print("  FAIL  country arrival %s" % one)
     else:
         print("  ok    country arrival, on Australia from the start")
+    what = walk_empty_card(browser, base)
+    if what:
+        for one in what:
+            failures.append(("/explore", "the empty card", "phone", one))
+            print("  FAIL  the empty card: %s" % one)
+    else:
+        print("  ok    the empty card, only over a place with plainly nothing")
     for size in ((1280, 800), (375, 812)):
         name = "phone" if size[0] < 800 else "desktop"
         what = walk_tree_on_city_map(browser, base, size)

@@ -541,8 +541,13 @@ struct TreeMap: UIViewRepresentable {
         let seenWide = CLLocation(latitude: seen.sw.latitude, longitude: seen.sw.longitude)
             .distance(from: CLLocation(latitude: seen.ne.latitude, longitude: seen.ne.longitude))
         if metres < max(seenWide, 1) * 1.5 {
-            flying(false)
-            map.setCenter(centre, zoomLevel: zoom, animated: true)
+            // A slide is a flight too: the rising sheet cuts it short and starts
+            // it again, and the stop in between was reported as where the map
+            // stood, "No trees mapped here yet" on the way (Hidde, 2026-12-29).
+            flying(true)
+            map.setCenter(centre, zoomLevel: zoom, direction: map.direction, animated: true) {
+                MainActor.assumeIsolated { landed() }
+            }
             return
         }
         // Long enough to read the move, never a wait: 1.1 s next door, up to
@@ -1479,6 +1484,8 @@ struct TreeMap: UIViewRepresentable {
                 // inset change in the next four seconds must not fly the map back
                 // to where it opened (Réno-Valdieu reader, 2026-12-11).
                 lastMove = nil
+                // And the flight itself: from here the list follows the finger.
+                flying = false
                 // Next tick: this can arrive inside a camera update.
                 if let f = parent.onUserMove { DispatchQueue.main.async { f() } }
             }

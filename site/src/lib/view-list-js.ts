@@ -92,12 +92,23 @@ function _cardModel(f, variant) {
 function _cardWords() { return { save: WORDS.save, saved: WORDS.saved, noPhoto: WORDS.noPhoto, seen: WORDS.seen }; }
 function _hlHtml(f) { return atTreeCard(_cardModel(f, 'highlight'), _cardWords()); }
 function _rowHtml(f) { return atTreeCard(_cardModel(f, 'row'), _cardWords()); }
-function renderPanel() {
+// The map is on its way: a searched country is about to be framed (_searchFit,
+// world-js.ts) or a flight is under way.
+function _travelling(moved) {
+  if (typeof _searchFit !== 'undefined' && _searchFit) { return true; }
+  return !moved && map.isMoving();
+}
+// moved: the map's own moveend, which is when it has come to rest.
+function renderPanel(moved) {
   // A hidden panel draws nothing: on a city page the list waits until you
   // leave the city (window.atViewListShow, below).
   if (_listHidden() || typeof map === 'undefined' || !map) return;
   var b = map.getBounds();
   var trees = SHOWN.filter(function(f) { var g = f.geometry.coordinates; return g[0] !== null && g[1] !== null && b.contains(g); });
+  // Nothing in view means nothing until the map has landed: a searched country
+  // filtered the list while the map still stood elsewhere, so the empty card
+  // came up on the way there (Hidde, 2026-12-29). The old list stays meanwhile.
+  if (!trees.length && _travelling(moved)) { return; }
   if (!trees.length) { panel.classList.remove('ex-trees'); panel.innerHTML = emptyHere(); return; }
   // Rows: the searched place first, then photograph first and readers' saves
   // (pinPriority, the pins' own order); sort is stable, so ties keep the
@@ -153,28 +164,34 @@ function _km(a, b) {
   return 12742 * Math.asin(Math.sqrt(h));
 }
 function _esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
-// No tree in view: the ask, named after the town while the map is still on
-// it, then the tree nearest the middle of the map.
+// No tree in view: the tree nearest the middle of the map, and above it the
+// ask, named after the town while the map is still on it, only where there is
+// plainly nothing (Hidde, 2026-12-29): none of our trees on the map, a filtered
+// one included, and none within 5 km, the search's own line (search-form.ts).
 function emptyHere() {
   var c = map.getCenter(), here = [c.lng, c.lat];
   var named = PLACE && PLACE.name && _km(here, [PLACE.lng, PLACE.lat]) < 15;
   var title = named ? EMPTY.title.replace('{place}', PLACE.name) : EMPTY.here;
-  var html = '<div class="td-notes-empty exc-ask">' +
+  var ask = '<div class="td-notes-empty exc-ask">' +
     '<span class="td-notes-empty-ic" aria-hidden="true">' + EMPTY.ic + '</span>' +
     '<p class="td-notes-empty-t">' + _esc(title) + '</p>' +
     '<p class="td-notes-empty-s">' + _esc(EMPTY.ask) + '</p>' +
     '<div class="td-notes-empty-act"><a class="addphoto-btn quiet td-note-ask" href="/contribute?kind=tree' +
     (named ? '&city=' + encodeURIComponent(PLACE.name) : '') +
     '" data-ev="empty-place-add">' + EMPTY.plus + '<span>' + _esc(EMPTY.add) + '</span></a></div></div>';
-  var best = null, bd = Infinity;
+  var best = null, bd = Infinity, close = Infinity, hidden = false, view = map.getBounds();
   DATA.features.forEach(function(f) {
     var g = f.geometry.coordinates;
+    if (g[0] === null || g[1] === null) { return; }
+    var d = _km(here, g);
+    if (d < close) { close = d; }
+    if (view.contains(g)) { hidden = true; }
     // An app-only tree has a pin but no page (APP_ONLY_PINS), so it is never
     // the "nearest tree" link here.
-    if (g[0] === null || !f.properties.url) { return; }
-    var d = _km(here, g);
+    if (!f.properties.url) { return; }
     if (d < bd) { bd = d; best = f; }
   });
+  var html = !hidden && close >= 5 ? ask : '';
   if (best) {
     html += '<div class="exc-cityhead"><h2>' + _esc(EMPTY.nearest) + '</h2></div>' +
       // The one place card (lib/browse-card.ts). No photograph, as the app's
@@ -188,7 +205,7 @@ if (panel) panel.addEventListener('click', function(e) {
   var a = e.target.closest ? e.target.closest('[data-ev]') : null;
   if (a) at.track(a.getAttribute('data-ev'), 'map');
 });
-map.on('moveend', renderPanel);
+map.on('moveend', function() { renderPanel(true); });
 // The photographs, from the catalogue the pins' cards share. Not behind the
 // map's load, which waits for every street tile: on a slow phone, or with the
 // tile host busy, the list stood as grey tiles until the streets had come in.

@@ -857,6 +857,14 @@
    "android": "PlaceShown in feed/SpeciesSearch.kt, used by TreeMapView.kt, MapTab.kt and MapSearch.kt: the same as the iPhone (after build 18)",
    "status": "one-sided",
    "why": "The names travel in the feed (browse.json), so a translated page can print them the day one returns"
+  },
+  {
+   "what": "The empty card (No trees mapped here yet) waits until the map has landed, and only stands where none of our trees is within 5 km; closer by only the nearest tree is shown",
+   "since": "2026-12-29",
+   "web": "view-list-js.ts _travelling and emptyHere, world-js.ts atMapPlace; pagecheck.py walk_empty_card",
+   "ios": "EmptyPlace.asks, MapTab.swift emptyHere, TreeMap.swift go: a slide counts as a flight (in the next build)",
+   "android": "EmptyPlace.asks, MapTab.kt, TreeMapView.kt holder.flying: the same as the iPhone (in the next build)",
+   "status": "done"
   }
  ]
 }

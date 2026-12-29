@@ -331,10 +331,14 @@ struct MapTab: View {
                                                    longitude: (lngs[lo] + lngs[hi]) / 2), own, ts.count == 1)
     }
 
-    /// The grey card, then the nearest tree we hold to the map's centre.
+    /// The nearest tree we hold to the map's centre, and above it the grey card
+    /// where there is plainly nothing (EmptyPlace.asks).
     @ViewBuilder private var emptyHere: some View {
-        EmptyPlaceCard(place: placeInView)
-        if let n = EmptyPlace.nearest(in: catalogue, lat: focus.lat, lng: focus.lng) {
+        let nearest = EmptyPlace.nearest(in: catalogue, lat: focus.lat, lng: focus.lng)
+        if EmptyPlace.asks(nearestKm: nearest?.km, searching: focusPlace != nil) {
+            EmptyPlaceCard(place: placeInView)
+        }
+        if let n = nearest {
             VStack(alignment: .leading, spacing: 0) {
                 // MapSearch's small heading, the app's eyebrow.
                 Text("Nearest")
