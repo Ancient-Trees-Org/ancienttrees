@@ -194,11 +194,16 @@ struct FeedPeopleRow: View {
     }
 
     private func toggle(_ id: String) async {
+        // The demo people exist on no server, and the stand-in session has no token.
+        if DemoPeople.on {
+            if followed.contains(id) { followed.remove(id) } else { followed.insert(id) }
+            return
+        }
         guard let me = account.session?.userId, let t = await account.freshToken() else { return }
         if followed.contains(id) {
             if await profiles.unfollow(id, me: me, token: t) { followed.remove(id) }
         } else {
-            let ok = DemoPeople.on ? true : await profiles.follow(id, me: me, token: t)
+            let ok = await profiles.follow(id, me: me, token: t)
             if ok { followed.insert(id) }
         }
     }

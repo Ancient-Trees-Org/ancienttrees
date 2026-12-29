@@ -5,6 +5,22 @@ import XCTest
 final class ActivityWalk: XCTestCase {
     override func setUpWithError() throws { continueAfterFailure = false }
 
+    /// Follow back turns into Following; the follower's face and words open their page.
+    func testAFollowerIsFollowedBackAndOpens() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-no-wall", "-no-cover", "-no-location-ask", "-no-review-prompt", "-AppleLanguages", "(en)",
+                               "-signed-in", "-activity-demo", "-tab=1", "-open=activity:me"]
+        app.launch()
+        let follow = app.buttons["activity-follow"].firstMatch
+        XCTAssertTrue(follow.waitForExistence(timeout: 30), "no Follow back on the follower's row")
+        XCTAssertEqual(follow.label, "Follow back")
+        follow.tapWhenSettled()
+        expectation(for: NSPredicate(format: "label == 'Following'"), evaluatedWith: follow)
+        waitForExpectations(timeout: 5)
+        app.buttons["activity-follow-open"].firstMatch.tap()
+        XCTAssertTrue(app.buttons["person-profile-more"].firstMatch.waitForExistence(timeout: 15), "the follower's words opened no page")
+    }
+
     func testANewTreeHasItsRowAndOpens() {
         let app = XCUIApplication()
         app.launchArguments = ["-no-wall", "-no-cover", "-no-location-ask", "-no-review-prompt", "-signed-in", "-activity-demo", "-tab=2"]

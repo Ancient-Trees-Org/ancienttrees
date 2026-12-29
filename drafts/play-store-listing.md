@@ -351,7 +351,7 @@ Full description:
 
 ## Korean, ko-KR
 
-Written 2026-12-24, not in Play yet: it waits for Hidde's yes.
+Written 2026-12-24, sent to Play on 2026-12-29 (Hidde: "Ja, zet erop"). No native speaker has read it.
 
 App name:
 

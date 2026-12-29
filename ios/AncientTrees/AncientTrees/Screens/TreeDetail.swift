@@ -529,7 +529,7 @@ struct TreeDetail: View {
             if mine == nil {
                     ShareTo(url: URL(string: "https://ancienttrees.app" + tree.url)!,
                         subject: tree.shownName,
-                        message: "\(tree.shownName), \(tree.city).",
+                        message: "\(tree.shownName), \(tree.shownCity).",
                         label: String(localized: "Share this tree"), from: "tree")
                 // THE SAME ELLIPSIS ON OUR TREES (Hidde, 2026-08-26: "we hadden
                 // daar rechtsboven drie puntjes bedacht waar je eigenlijk alle
@@ -679,7 +679,7 @@ struct TreeDetail: View {
                             title: tree.shownName, isPresented: $showingPhoto, authors: photoAuthors,
                             // Only where the tree has a page (the toolbar's rule).
                             shareURL: mine == nil ? URL(string: "https://ancienttrees.app" + tree.url) : nil,
-                            shareMessage: "\(tree.shownName), \(tree.city).",
+                            shareMessage: "\(tree.shownName), \(tree.shownCity).",
                             // Back on the page at the picture you closed on.
                             onPage: { i in if tree.shots.indices.contains(i) { shotAt = i } },
                             startZoomed: $photoZoomed)
@@ -1168,12 +1168,12 @@ struct TreeDetail: View {
                 }
                 VStack(spacing: 0) {
                     if cityHasMore {
-                        nextRow(String(localized: "Trees in \(tree.city)", comment: "row that opens a city's list of trees"), id: "tree-next-city") {
+                        nextRow(String(localized: "Trees in \(tree.shownCity)", comment: "row that opens a city's list of trees"), id: "tree-next-city") {
                             next("city"); navigator.push = .city(tree.citySlug)
                         }
                     }
                     if countryHasMore {
-                        nextRow(String(localized: "Trees in \(tree.country)", comment: "row that opens a country's list of trees"), id: "tree-next-country") {
+                        nextRow(String(localized: "Trees in \(tree.shownCountry)", comment: "row that opens a country's list of trees"), id: "tree-next-country") {
                             next("country"); navigator.push = .country(tree.country)
                         }
                     }
@@ -1358,7 +1358,7 @@ struct TreeDetail: View {
                         Measure.event("share_tapped", ["where": "your_photo"])
                         let words = ownRow != nil
                             ? String(localized: "I put this tree on the map.")
-                            : String(localized: "My photo of \(tree.shownName) in \(tree.city) is on Ancient Trees.")
+                            : String(localized: "My photo of \(tree.shownName) in \(tree.shownCity) is on Ancient Trees.")
                         var items: [Any] = [words, url]
                         if let photo = sightings.thumbnail(shot, maxPixel: 1600) {
                             items.append(ShareCard.render(photo: photo, name: tree.shownName,
@@ -1506,17 +1506,17 @@ struct TreeDetail: View {
             // interessant, denk ik beter dan wijk"). The district stands at
             // the address, under Getting there.
             HStack(spacing: 0) {
-                placeButton(tree.city) { navigator.push = .city(tree.citySlug) }
+                placeButton(tree.shownCity) { navigator.push = .city(tree.citySlug) }
                     .layoutPriority(1)
                 if !tree.country.isEmpty, tree.country != tree.city {
                     Text(verbatim: ", ").foregroundStyle(Brand.ink)
-                    placeButton(tree.country) { navigator.push = .country(tree.country) }
+                    placeButton(tree.shownCountry) { navigator.push = .country(tree.country) }
                 }
             }
         } else if let found = minePlace {
             // Near a city we publish, so there is a page to open.
             Button { navigator.push = .city(found.slug) } label: {
-                Text(found.name)
+                Text(PlaceShown.name(found.name))
                     .underline()
                     .lineLimit(1)
                     .frame(minHeight: 44)
@@ -1524,7 +1524,7 @@ struct TreeDetail: View {
             }
             .buttonStyle(.plain)
             .foregroundStyle(Brand.ink)
-            .accessibilityLabel("See every tree in \(found.name)")
+            .accessibilityLabel("See every tree in \(PlaceShown.name(found.name))")
         } else if let named = geocodedPlace {
             // Too far from anything we map for a link to lead anywhere, so the
             // name stands on its own rather than promising a page.
@@ -2772,7 +2772,7 @@ struct TreeDetail: View {
         let street = (tree.address ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
         let district = Self.placeDistrict(neighbourhood: tree.neighbourhood, city: tree.city) ?? ""
         let away = kmAway.flatMap { $0 <= 100 ? units?.away(km: $0) : nil } ?? ""
-        let first = street.isEmpty ? (district.isEmpty ? tree.city : district) : street
+        let first = street.isEmpty ? (district.isEmpty ? tree.shownCity : district) : street
         let second = [street.isEmpty || street.contains(district) ? "" : district, away]
             .filter { !$0.isEmpty }.joined(separator: " · ")
         HStack(alignment: .firstTextBaseline, spacing: 12) {
@@ -3416,7 +3416,7 @@ struct TreeDetail: View {
             } else {
             HStack(spacing: 0) {
                 ShareLink(item: Shared.tag(URL(string: "https://ancienttrees.app" + tree.url)!, from: "tree"),
-                          subject: Text(tree.shownName), message: Text("\(tree.shownName), \(tree.city).")) {
+                          subject: Text(tree.shownName), message: Text("\(tree.shownName), \(tree.shownCity).")) {
                     Image(systemName: "square.and.arrow.up")
                         .font(.system(size: 17, weight: .semibold))
                         .frame(width: 44, height: 44)

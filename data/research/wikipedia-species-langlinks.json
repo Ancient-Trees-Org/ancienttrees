@@ -935,6 +935,8 @@
  },
  "Argania sideroxylon": {},
  "Argania sideroxylon,": {},
+ "Arizonica": {},
+ "Arizonica glauca": {},
  "Artocarpus": {
   "nl": "Artocarpus",
   "de": "Brotfruchtbäume",
@@ -6034,6 +6036,16 @@
   "fr": "Podocarpus totara",
   "pt": "Podocarpus totara"
  },
+ "Poncirus": {
+  "de": "Dreiblättrige Orange",
+  "es": "Citrus trifoliata",
+  "it": "Citrus trifoliata",
+  "fr": "Poncirus trifoliata",
+  "pt": "Poncirus",
+  "ja": "カラタチ",
+  "ko": "탱자나무"
+ },
+ "Poncirus trifoliata": {},
  "Pongamia": {
   "es": "Pongamia",
   "fr": "Pongamia",
@@ -6580,6 +6592,11 @@
   "pt": "Pyrus communis",
   "ja": "セイヨウナシ",
   "ko": "서양배나무"
+ },
+ "Pyrus cordata": {
+  "es": "Pyrus cordata",
+  "fr": "Poirier à feuilles en cœur",
+  "pt": "Pyrus cordata"
  },
  "Pyrus elaeagrifolia": {},
  "Pyrus pyraster": {
@@ -7349,6 +7366,15 @@
   "fr": "Schinus",
   "pt": "Schinus",
   "ko": "페퍼나무속"
+ },
+ "Schinus areira": {
+  "de": "Peruanischer Pfefferbaum",
+  "es": "Schinus molle",
+  "it": "Schinus molle",
+  "fr": "Faux-poivrier odorant",
+  "pt": "Aroeira-salso",
+  "ja": "コショウボク",
+  "ko": "페퍼나무"
  },
  "Schinus longifolia": {},
  "Schinus molle": {

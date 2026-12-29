@@ -36,7 +36,7 @@ struct AmbassadorBadge: View {
                 .buttonStyle(.plain)
                 .frame(minHeight: 44)
                 .contentShape(.rect)
-                .accessibilityHint("Opens \(first.place_name)")
+                .accessibilityHint("Opens \(PlaceShown.name(first.place_name))")
         } else {
             pill
         }
@@ -76,7 +76,7 @@ struct AmbassadorBadge: View {
     /// "Paris ambassador", or "Paris and Lyon ambassador" for the rare person
     /// with two. Never a list longer than that: scarcity is the point.
     private var label: String {
-        let names = places.map(\.place_name)
+        let names = places.map { PlaceShown.name($0.place_name) }
         if compact {
             return names.count == 1 ? names[0] : String(localized: "\(names[0]) and \(names.count - 1) more")
         }
@@ -215,7 +215,7 @@ struct AmbassadorRow: View {
                 Text(name)
                     .font(.system(size: 14, weight: .bold))
                     .foregroundStyle(Brand.ink)
-                Text(affiliation.map { String(localized: "\(place) ambassador · \($0)") } ?? String(localized: "\(place) ambassador"))
+                Text(affiliation.map { String(localized: "\(PlaceShown.name(place)) ambassador · \($0)") } ?? String(localized: "\(PlaceShown.name(place)) ambassador"))
                     .font(.system(size: 12))
                     .foregroundStyle(Brand.inkSoft)
             }
@@ -280,7 +280,7 @@ struct AmbassadorWantedRow: View {
                 .frame(width: 32, height: 32)
                 .overlay(Circle().strokeBorder(Brand.moss, style: StrokeStyle(lineWidth: 1.5, dash: [3, 3])))
             VStack(alignment: .leading, spacing: 1) {
-                Text("\(place) is looking for an ambassador")
+                Text("\(PlaceShown.name(place)) is looking for an ambassador")
                     .font(.system(size: 14, weight: .bold))
                     .foregroundStyle(Brand.ink)
                     .fixedSize(horizontal: false, vertical: true)
@@ -370,7 +370,7 @@ struct AmbassadorWantedRow: View {
                 .font(.system(size: 15, weight: .semibold))
                 .foregroundStyle(Brand.moss)
                 .frame(width: 18)
-            Text(asked ? String(localized: "Request sent.") : (seated ? String(localized: "Become a \(place) ambassador") : String(localized: "Become the \(place) ambassador")))
+            Text(asked ? String(localized: "Request sent.") : (seated ? String(localized: "Become a \(PlaceShown.name(place)) ambassador") : String(localized: "Become the \(PlaceShown.name(place)) ambassador")))
                 .font(.brand(15, .medium))
                 .foregroundStyle(Brand.ink)
                 .lineLimit(2)
@@ -528,7 +528,7 @@ struct AmbassadorApplySheet: View {
         } else {
             BrandSheet(
                 icon: "checkmark.seal",
-                title: seated ? String(localized: "Become an ambassador for \(place)") : String(localized: "Become the ambassador for \(place)"),
+                title: seated ? String(localized: "Become an ambassador for \(PlaceShown.name(place))") : String(localized: "Become the ambassador for \(PlaceShown.name(place))"),
                 message: String(localized: "You know the trees here best. As an ambassador you can:"),
                 points: [String(localized: "Add photographs of the trees"),
                          String(localized: "Check the facts and tell us which trees are missing"),

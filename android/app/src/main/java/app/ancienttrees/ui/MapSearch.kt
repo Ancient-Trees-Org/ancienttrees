@@ -747,9 +747,9 @@ private fun recentRows(res: Resources, c: Catalogue, idx: SearchIndex, rows: Lis
         "species" -> if (e.ref in c.speciesNames) {
             val sci = c.scientificName(e.ref)
             val n = treesLabel(res, c.treesOfSpecies(e.ref).size)
-            RecentRow(e, e.ref, if (sci != null) "$sci · $n" else n, SearchHit.Species(e.ref))
+            RecentRow(e, SpeciesShown.name(e.ref), if (sci != null) "$sci · $n" else n, SearchHit.Species(e.ref))
         } else null
-        "tree" -> c.tree(e.ref)?.let { RecentRow(e, it.name, "${it.shownCommonName} · ${it.shownCity}", SearchHit.OneTree(it)) }
+        "tree" -> c.tree(e.ref)?.let { RecentRow(e, it.shownName, "${it.shownCommonName} · ${it.shownCity}", SearchHit.OneTree(it)) }
         "place" -> {
             val p = e.ref.split(",").mapNotNull { it.toDoubleOrNull() }
             // The account keeps the English words; the row speaks the phone's language.

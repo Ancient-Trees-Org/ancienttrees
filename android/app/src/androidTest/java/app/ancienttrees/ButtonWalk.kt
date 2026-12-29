@@ -1,7 +1,7 @@
 // EVERY BUTTON ANSWERS A FINGER: the Android twin of ios AncientTreesUITests/
 // ButtonWalk.swift (2026-11-08; review 2026-11-11: Android had none).
 //
-// Opens each of the iPhone's 14 screens, signed out and signed in, finds every
+// Opens the iPhone's screens, signed out and signed in, finds every
 // control a finger can reach on it (scrolling down a few times), and for each
 // one: launches the screen fresh, waits for it to stand still, taps the
 // control's centre as a finger does, and asserts that SOMETHING CHANGED: a new
@@ -158,7 +158,18 @@ class ButtonWalk {
             "collection" to listOf("-tab=0", "-open=collection:ancient-oaks-of-europe"),
             // Every photograph visitors sent, Discover's See all (2026-11-18).
             "visitors" to listOf("-tab=1", "-open=visitors:all"),
+            // Pages no button test opened until 2026-12-29 (ButtonWalk.swift the same day);
+            // release_coverage.py refuses a new page that is not here.
+            "person" to listOf("-tab=1", "-people-demo", "-open=person:00000000-0000-0000-0000-0000000000a1"),
+            "stats" to listOf("-tab=2", "-people-demo", "-open=stats:00000000-0000-0000-0000-0000000000a1"),
+            "people" to listOf("-tab=2", "-people-demo", "-people"),
+            "privacy" to listOf("-tab=2", "-privacy"),
+            "notifications" to listOf("-tab=2", "-notifications"),
+            "mine" to listOf("-tab=2", "-mine-demo", "-open=mine:00000000-0000-0000-0000-0000000000a1"),
         )
+
+        /** Pages that are only yours: signed out there is nothing on them to tap. */
+        val signedInOnly = setOf("people", "privacy", "notifications", "mine")
 
         /**
          * Signed in only, "<screen>|<tag>": controls the stand-in session cannot answer.
@@ -193,6 +204,7 @@ class ButtonWalk {
             "map-bar|map-recentre" to "the camera already stands on the test's location",
             "my-trees|map-recentre" to "the camera already stands on the test's location",
             "my-trees|Collected" to "already on Collected, the lane My trees opens on",
+            "person|person-lane-collected" to "already on Collected, the lane a profile opens on",
         )
     }
 
@@ -487,7 +499,7 @@ class ButtonWalk {
         startWatchdog()
         // -e screens map,tree: only those (python3 scripts/android_walk.py --only ButtonWalk --screens map,tree).
         val only = InstrumentationRegistry.getArguments().getString("screens")?.split(",")?.filter { it.isNotBlank() }
-        for ((name, args) in screens.filter { only.isNullOrEmpty() || it.first in only }) {
+        for ((name, args) in screens.filter { (only.isNullOrEmpty() || it.first in only) && (signedIn || it.first !in signedInOnly) }) {
             val label = name + if (signedIn) " (signed in)" else " (signed out)"
             runCatching { walk(label, name, if (signedIn) args + "-signed-in" else args, problems) }
                 .onFailure { e ->

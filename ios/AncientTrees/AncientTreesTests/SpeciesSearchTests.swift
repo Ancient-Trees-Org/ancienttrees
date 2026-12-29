@@ -124,6 +124,32 @@ final class SpeciesSearchTests: XCTestCase {
         XCTAssertEqual(SpeciesShown.name("Pedunculate Oak"), "Pedunculate Oak")
     }
 
+    // Hidde's walk through the Dutch app, 2026-12-28: the map said Kopenhagen,
+    // the photograph Copenhagen. The key stays English, whatever is printed, and
+    // a feed from before `names` opens and prints the English one. Android's
+    // SpeciesSearchTest holds the same rows.
+    func testADutchPhonePrintsThePlaceInDutchAndKeepsTheKey() throws {
+        let json = #"""
+        {"version":"v1","collections":[],"cities":[
+         {"slug":"copenhagen","name":"Copenhagen","aka":["Kopenhagen"],"names":{"nl":"Kopenhagen","ja":"コペンハーゲン"}},
+         {"slug":"baarn","name":"Baarn"}]}
+        """#
+        let cities = try XCTUnwrap(JSONDecoder().decode(BrowseFeed.self, from: Data(json.utf8)).cities)
+        defer { PlaceShown.load([]) }
+        PlaceShown.load(cities, language: "nl")
+        XCTAssertEqual(PlaceShown.name("Copenhagen"), "Kopenhagen")
+        XCTAssertEqual(PlaceShown.name("Baarn"), "Baarn")
+        XCTAssertEqual(PlaceShown.name("Nowhere we map"), "Nowhere we map")
+        XCTAssertEqual(PlaceShown.country("Denmark", in: "nl"), "Denemarken")
+        XCTAssertEqual(PlaceShown.country("Denmark", in: "en"), "Denmark")
+        XCTAssertEqual(cities[0].name, "Copenhagen")
+        XCTAssertNil(cities[1].names)
+        PlaceShown.load(cities, language: "ja")
+        XCTAssertEqual(PlaceShown.name("Copenhagen"), "コペンハーゲン")
+        PlaceShown.load(cities, language: "en")
+        XCTAssertEqual(PlaceShown.name("Copenhagen"), "Copenhagen")
+    }
+
     func testAnOldFeedWithoutNamesStillDecodes() {
         let json = #"{"version":"v","count":0,"species":[]}"#
         let feed = try! JSONDecoder().decode(SpeciesFeed.self, from: Data(json.utf8))
@@ -154,5 +180,9 @@ final class SpeciesSearchTests: XCTestCase {
         XCTAssertEqual(t.shownName(in: "en"), "The Oak of Baarn")
         XCTAssertEqual(t.shownName(in: "de"), "The Oak of Baarn")
         XCTAssertEqual(t.name, "The Oak of Baarn")
+        // The feed's posts come with the English title (2026-12-29).
+        XCTAssertEqual(Tree.postTitle("The Oak of Baarn", known: t, language: "nl"), "De eik van Baarn")
+        XCTAssertEqual(Tree.postTitle("The Oak of Baarn", known: t, language: "de"), "The Oak of Baarn")
+        XCTAssertEqual(Tree.postTitle("The Oak of Baarn", known: nil, language: "nl"), "The Oak of Baarn")
     }
 }

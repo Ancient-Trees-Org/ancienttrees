@@ -111,7 +111,7 @@ struct CollectedTile: View {
     /// is, and that is the question a collection of trees across countries
     /// raises first.
     @ViewBuilder private var tag: some View {
-        if let city, !city.isEmpty { TagPill(text: city) }
+        if let shown = city, !shown.isEmpty { TagPill(text: shown) }
     }
 }
 

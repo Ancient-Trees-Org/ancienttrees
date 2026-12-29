@@ -158,8 +158,18 @@ def install(apk):
         print("another build's signature on the phone; uninstalling it for the debug build")
         adb("uninstall", PACKAGE)
         r = adb("install", "-r", "-t", str(apk))
+    if "VERSION_DOWNGRADE" in r.stdout + r.stderr:
+        # A newer version from another branch is on the phone (2026-12-29: 21 there, 19 here).
+        print("a newer version was on the phone; the build under test goes over it")
+        r = adb("install", "-r", "-t", "-d", str(apk))
     if "Success" not in r.stdout:
         sys.exit(f"adb install {apk.name} failed:\n{r.stdout[-800:]}{r.stderr[-800:]}")
+
+
+def own_language():
+    """The walks look for English words, and a language chosen for this app outlives an install
+    (2026-12-29: French, left by a look at the French texts, failed three walks)."""
+    adb("shell", "cmd", "locale", "set-app-locales", PACKAGE, "--user", "0", "--locales", "''")
 
 
 PER_SCREEN = 1200       # seconds: a ButtonWalk screen takes 1 to 12 minutes
@@ -435,6 +445,7 @@ def main():
             sys.exit("the emulator does not draw its screen and did not come back; no walk was run")
         install(APKS / "debug" / "app-debug.apk")
         install(APKS / "androidTest" / "debug" / "app-debug-androidTest.apk")
+        own_language()
         for perm in () if a.no_location else ("ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"):
             adb("shell", "pm", "grant", PACKAGE, "android.permission." + perm)
         adb("shell", "rm", "-rf", "/data/local/tmp/walk")

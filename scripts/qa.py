@@ -2515,6 +2515,21 @@ def check_every_crash_names_its_catch():
     return out
 
 
+def check_the_release_check_grows_with_the_app():
+    """A new test, page or button of either app is in the release check, or says why not.
+
+    Hidde, 2026-12-29: "op een manier dat als de app zich uitbreidt, dat de tests
+    vanzelf meegaan". The release check named its walks by hand and had missed
+    five; Activity, Edit tree and a person's profile were in no button test.
+    scripts/release_coverage.py; what is left out stands in
+    data/release-coverage.json with its reason. Removing this check needs Hidde."""
+    import release_coverage
+    try:
+        return release_coverage.check()
+    except (OSError, ValueError, KeyError, IndexError, AttributeError) as e:
+        return ["release_coverage.py could not read the apps' tests: %s: %s" % (type(e).__name__, e)]
+
+
 def check_an_escaped_bug_has_a_test():
     """A bug a person found is closed only with the test that now catches it.
 
@@ -5835,13 +5850,21 @@ def check_the_apps_print_places_in_the_readers_language():
             problems.append("/api/browse.json: only %d places carry their names, so the apps print English ones" % len(named))
     printed = re.compile(
         r"""(?:\bText|TagPill|FeedPill|CollectedTile|IndexRow|PlaceLink|placeButton)\((?:text: |kind: [^,]+, city: )?(?:\w+\.)*(?:city|placeName|place_name)\s*[,)]"""
-        r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·| in) (?:\\\(|\$\{)(?:\w+\.)+city[)}]""")
-    # The iPhone joins with branch place-names-apps, after 1.1.1 (its session, 2026-12-28).
-    for base, ext in (("android/app/src/main/java", "*.kt"),):
+        r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·| in) (?:\\\(|\$\{)(?:\w+\.)+city[)}]"""
+        r"""|\bText\(p\.(?:treeName|tree_name)\b"""  # a feed post's English title: postTitle() (2026-12-29)
+        r"""|\bname = n\.name,"""  # the nearest tree under an empty map (2026-12-29)
+        r"""|RecentRow\(e, (?:e\.ref|it\.name),""")  # a recent search in English (2026-12-29)
+    for base, ext in (("ios/AncientTrees/AncientTrees", "*.swift"), ("android/app/src/main/java", "*.kt")):
         for f in sorted((ROOT / base).rglob(ext)):
             for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
                 if printed.search(line) and not line.lstrip().startswith("//"):
-                    problems.append("%s:%d prints a place's English name; use shownCity or PlaceShown.name()" % (f.relative_to(ROOT), i))
+                    problems.append("%s:%d prints an English name; use shownCity, PlaceShown.name() or postTitle()" % (f.relative_to(ROOT), i))
+    # French says "vous", as the iPhone does; Android mixed 35 "tu" texts in (2026-12-29).
+    tu = re.compile(r"\b(?:ton|ta|tes|tu|toi)\b", re.I)
+    for f in sorted((ROOT / "android/app/src/main/res/values-fr").glob("*.xml")):
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if tu.search(re.sub(r"<[^>]*>|<!--.*?-->", " ", line)):
+                problems.append("%s:%d says tu; French says vous" % (f.relative_to(ROOT), i))
     return problems
 
 
@@ -7152,6 +7175,7 @@ def main():
         check_one_map_script,
         check_readers_content_is_in_the_html,
         check_every_crash_names_its_catch,
+        check_the_release_check_grows_with_the_app,
         check_every_register_has_a_public_name,
     ]
     if args.source_only:
@@ -7377,6 +7401,7 @@ def main():
     failures += check_a_sign_in_ends_where_the_tap_was_going()
     failures += check_an_escaped_bug_has_a_test()
     failures += check_every_crash_names_its_catch()
+    failures += check_the_release_check_grows_with_the_app()
     failures += check_the_contribute_form_never_drops_a_photo_silently()
     failures += check_every_reader_photo_reaches_hidde()
     failures += check_everything_sent_reaches_hidde()

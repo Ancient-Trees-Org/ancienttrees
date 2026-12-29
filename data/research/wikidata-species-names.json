@@ -4824,6 +4824,8 @@
   ]
  },
  "Argania sideroxylon,": {},
+ "Arizonica": {},
+ "Arizonica glauca": {},
  "Artocarpus": {
   "de": [
    "Artocarpus",
@@ -32601,6 +32603,88 @@
    "Podocarpus totara"
   ]
  },
+ "Poncirus": {
+  "en": [
+   "Poncirus",
+   "poncirus"
+  ],
+  "de": [
+   "Poncirus"
+  ],
+  "es": [
+   "Poncirus"
+  ],
+  "fr": [
+   "Poncirus"
+  ],
+  "it": [
+   "Poncirus"
+  ],
+  "nl": [
+   "Poncirus"
+  ],
+  "pt": [
+   "Poncirus"
+  ]
+ },
+ "Poncirus trifoliata": {
+  "en": [
+   "Citrus trifoliata",
+   "Poncirus trifoliata",
+   "hardy orange"
+  ],
+  "es": [
+   "Aegle sepiaria",
+   "Citrus trifolia",
+   "Citrus trifoliata",
+   "Citrus trifoliata subf. monstrosa",
+   "Citrus trifoliata var. monstrosa",
+   "Citrus triptera",
+   "Limonia trichocarpa",
+   "Naranja espinosa",
+   "Naranja trifolia",
+   "Naranjo espinoso",
+   "Naranjo trifoliado",
+   "Naranjo trifolio",
+   "Poncirus trifoliata",
+   "Pseudaegle sepiaria",
+   "Pseudaegle trifoliata"
+  ],
+  "de": [
+   "Bitterzitrone",
+   "Dreiblättrige Bitterorange",
+   "Dreiblättrige Orange",
+   "Poncirus trifoliata"
+  ],
+  "fr": [
+   "Citronnier epineux",
+   "Citronnier épineux",
+   "Poncirus trifoliata"
+  ],
+  "it": [
+   "Arancio Trifogliato",
+   "Poncirus trifogliata",
+   "Poncirus trifoliata"
+  ],
+  "ko": [
+   "탱자",
+   "탱자나무",
+   "탱자나무속"
+  ],
+  "nl": [
+   "Chinese bittere sinaasappel",
+   "Citrus trifoliata",
+   "Poncirus trifoliata",
+   "driebladige citroen",
+   "wilde citroen"
+  ],
+  "ja": [
+   "カラタチ"
+  ],
+  "pt": [
+   "Poncirus"
+  ]
+ },
  "Pongamia": {
   "en": [
    "Pongamia"
@@ -35817,6 +35901,39 @@
   "ko": [
    "서양배",
    "서양배나무"
+  ]
+ },
+ "Pyrus cordata": {
+  "fr": [
+   "Poirasse",
+   "Poirier sauvage",
+   "Poirier à feuilles en cœur",
+   "Pyrus cordata"
+  ],
+  "en": [
+   "Plymouth pear",
+   "Pyrus cordata"
+  ],
+  "es": [
+   "Avuguero",
+   "Carupero",
+   "Espino negral",
+   "Peral silvestre atlantico",
+   "Peral silvestre atlántico",
+   "Peretero",
+   "Pyrus cordata"
+  ],
+  "de": [
+   "Pyrus cordata"
+  ],
+  "it": [
+   "Pyrus cordata"
+  ],
+  "nl": [
+   "Pyrus cordata"
+  ],
+  "pt": [
+   "Pyrus cordata"
   ]
  },
  "Pyrus elaeagrifolia": {
@@ -40003,6 +40120,31 @@
   ],
   "ko": [
    "페퍼나무속"
+  ]
+ },
+ "Schinus areira": {
+  "es": [
+   "Schinus areira",
+   "Schinus molle var areira",
+   "Schinus molle var. areira"
+  ],
+  "de": [
+   "Schinus areira"
+  ],
+  "en": [
+   "Schinus areira"
+  ],
+  "fr": [
+   "Schinus areira"
+  ],
+  "it": [
+   "Schinus areira"
+  ],
+  "nl": [
+   "Schinus areira"
+  ],
+  "pt": [
+   "Schinus areira"
   ]
  },
  "Schinus longifolia": {

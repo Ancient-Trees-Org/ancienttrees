@@ -24,9 +24,13 @@ object SentAgo {
         val (u, n) = unit(t, now)
         val m = when (u) { U.MINUTE -> MeasureUnit.MINUTE; U.HOUR -> MeasureUnit.HOUR; U.DAY -> MeasureUnit.DAY; U.WEEK -> MeasureUnit.WEEK }
         return runCatching {
-            MeasureFormat.getInstance(Locale.getDefault(), MeasureFormat.FormatWidth.NARROW).format(Measure(n, m))
+            MeasureFormat.getInstance(Locale.getDefault(), width(Locale.getDefault().language)).format(Measure(n, m))
         }.getOrNull()
     }
+
+    /** Android's narrow form is "2h" in Japanese too; the short one is 2 時間, as the iPhone prints it. */
+    internal fun width(language: String): MeasureFormat.FormatWidth =
+        if (language == "ja") MeasureFormat.FormatWidth.SHORT else MeasureFormat.FormatWidth.NARROW
 
     fun long(iso: String?, now: Long = System.currentTimeMillis()): String? {
         val t = millis(iso) ?: return null

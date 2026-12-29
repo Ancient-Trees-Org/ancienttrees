@@ -1,6 +1,22 @@
 {
  "leads": [
   {
+   "name": "Tree across the Potomac from Leesburg, Maryland side, reader tip #3281",
+   "location": {
+    "address": "Montgomery County, Maryland, United States (across the Potomac from Leesburg)",
+    "latitude": 39.19479,
+    "longitude": -77.47172,
+    "neighbourhood": "Leesburg"
+   },
+   "location_precision": "approximate",
+   "pin_source": "the photograph's own location (submissions row 3281); confirmed once the photograph is seen",
+   "reason": "Reader tree sent from the app 2026-12-29 16:08 UTC (submissions row 3281, sighting A46BE0D0), its point taken from the photograph. The reader was told it is the biggest tree in Maryland (unconfirmed). The sighting and its photograph had not reached the database 25 minutes later (likely still uploading), so it was not judged blind. When the sighting arrives the intake files it again and it is judged under the closed list.",
+   "found": "2026-12-29",
+   "status": "open",
+   "needs_verification": true,
+   "sighting_id": "a46be0d0-19b1-4990-b50d-50477dbcb706"
+  },
+  {
    "name": "Norway Maple (Virginia champion), 226 N King St",
    "lat": 39.11915,
    "lng": -77.56216,

@@ -345,6 +345,7 @@ struct FeedView: View {
 
     private func tile(_ p: FeedPosts.Post, prev: FeedPosts.Post?, width: CGFloat, ratio: CGFloat) -> some View {
         let known = p.tree_id.flatMap { catalogue.tree($0) }
+        let title = Tree.postTitle(p.tree_name, known: known)
         let route: Route = if let shared = p.sharedId { .shared(shared) }
             else if let k = known { .tree(k.id) } else { .feedPost(p) }
         let name = p.author_name ?? String(localized: "A visitor", comment: "byline for a person whose profile is private")
@@ -353,7 +354,7 @@ struct FeedView: View {
                 TreePhoto(url: p.photo) { Brand.surfaceMuted }
                     .frame(width: width, height: width * ratio)
                     .overlay(alignment: .bottomLeading) {
-                        if !p.place.isEmpty { TagPill(text: p.place).padding(6) }
+                        if !p.place.isEmpty { TagPill(text: PlaceShown.name(p.place)).padding(6) }
                     }
                     // First find on a tree somebody added, at the size it has on a
                     // tile in a collection; the website's grid had it, the
@@ -368,7 +369,7 @@ struct FeedView: View {
             }
             .buttonStyle(.plain)
             .modifier(DoubleTapLike(id: p.likeId))
-            .accessibilityLabel([p.tree_name, p.place, p.isNewTree ? String(localized: "First find", comment: "label on a tree you found first") : ""]
+            .accessibilityLabel([title, PlaceShown.name(p.place), p.isNewTree ? String(localized: "First find", comment: "label on a tree you found first") : ""]
                 .filter { !$0.isEmpty }.joined(separator: ", "))
             .accessibilityIdentifier("feed-tile")
             // The website's /visitors tile (Hidde, 2026-11-19 and 11-20): the
@@ -379,7 +380,7 @@ struct FeedView: View {
             .overlay(alignment: .topTrailing) {
                 if p.isChecked { SaveHeart(tree: known ?? FeedPosts.stub(p), look: .onPhoto).padding(6) }
             }
-            Text(p.tree_name)
+            Text(title)
                 .font(.brand(14, .bold, relativeTo: .subheadline))
                 .foregroundStyle(Brand.ink)
                 .lineLimit(2)
@@ -443,6 +444,7 @@ struct FeedView: View {
 
     private func post(_ p: FeedPosts.Post, prev: FeedPosts.Post?, width: CGFloat) -> some View {
         let known = p.tree_id.flatMap { catalogue.tree($0) }
+        let title = Tree.postTitle(p.tree_name, known: known)
         let tree = known ?? FeedPosts.stub(p)
         // A photograph of a tree we have opens that tree, checked or not (Hidde,
         // 2026-11-26: "Yes, fix both"); a tree they added and nobody has
@@ -462,12 +464,12 @@ struct FeedView: View {
                         if p.isNewTree { FirstFindPill(feed: true).padding(10) }
                     }
                     .overlay(alignment: .bottomLeading) {
-                        if !p.place.isEmpty { FeedPill(text: p.place).padding(10) }
+                        if !p.place.isEmpty { FeedPill(text: PlaceShown.name(p.place)).padding(10) }
                     }
                     .clipShape(.rect(cornerRadius: 14, style: .continuous))
                     .contentShape(.rect)
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel(p.place.isEmpty ? p.tree_name : "\(p.tree_name), \(p.place)")
+                    .accessibilityLabel(p.place.isEmpty ? title : "\(title), \(PlaceShown.name(p.place))")
             }
             .buttonStyle(.plain)
             .accessibilityIdentifier("feed-photo")
@@ -484,7 +486,7 @@ struct FeedView: View {
             }
             NavigationLink(value: route) {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(p.tree_name)
+                    Text(title)
                         .font(.brand(20, .bold, relativeTo: .title3))
                         .foregroundStyle(Brand.ink)
                         .multilineTextAlignment(.leading)

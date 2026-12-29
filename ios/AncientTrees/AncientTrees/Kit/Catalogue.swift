@@ -91,6 +91,7 @@ public struct Catalogue: Sendable {
         self.otherNamesByCommon = other
         // A catalogue without the species dictionary (a preview, a test) keeps the names it had.
         if !speciesDirectory.isEmpty { SpeciesShown.load(speciesDirectory) }
+        if !facets.cities.isEmpty { PlaceShown.load(facets.cities) }
     }
 
     /// The scientific name behind a common name, where we hold one.
