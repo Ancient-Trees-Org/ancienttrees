@@ -2487,6 +2487,45 @@ def is_vote(row):
     return low in ("worth it", "not worth it") or low.startswith("vote undone")
 
 
+def settle_unsure(rows, leads, live):
+    """(rows without the "could not tell which tree" reports we settled,
+    the days on which one of them turned out to be a new tree).
+
+    Hidde, 2026-12-29, on three such reports that were one cherry we did not
+    have: "is dit dan could not tell which tree - of is dit add a new one?".
+    A photograph that became a tree of ours is a tree added; the same one sent
+    again, or a photograph of a tree we had, is settled and leaves the row.
+    What stays is what nobody could place. `leads` and `live` are keyed by
+    sighting id: the row in data/leads/_sightings.json, and the ids of trees
+    whose own finder's sighting it is."""
+    kept, new = [], []
+    for r in rows:
+        if feedback_kind(r.get("why"), r.get("page")) != "Could not tell which tree":
+            kept.append(r)
+            continue
+        sid = str(r.get("tree") or "").lower()
+        if sid in live:
+            new.append(r["created_at"])
+        elif (leads.get(sid) or {}).get("status") not in ("duplicate", "published"):
+            kept.append(r)
+    return kept, new
+
+
+def _unsure_ledgers():
+    import glob
+    doc = json.load(open(os.path.join(ROOT, "data", "leads", "_sightings.json"), encoding="utf-8"))
+    rows = doc if isinstance(doc, list) else next(
+        (v for v in doc.values() if isinstance(v, list) and v and isinstance(v[0], dict)), [])
+    leads = {str(r.get("sighting_id") or "").lower(): r for r in rows}
+    live = set()
+    for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
+        for t in json.load(open(path, encoding="utf-8")).get("trees") or []:
+            found = t.get("found_by_reader")
+            if isinstance(found, dict) and found.get("sighting_id"):
+                live.add(str(found["sighting_id"]).lower())
+    return leads, live
+
+
 def feedback_kind(why, page=None):
     """Which of FEEDBACK_KINDS one feedback or correction row is, from its
     words (Hidde, 2026-11-16: the day table's single Feedback row of 98 was
@@ -2646,13 +2685,15 @@ def day_by_day_section(today):
         except Exception as e:
             print("day_by_day photos: %s" % str(e)[:100])
         try:
-            subs = _supa_rows("/rest/v1/submissions?select=id,created_at,kind,why,user_id,page"
+            subs = _supa_rows("/rest/v1/submissions?select=id,created_at,kind,why,user_id,page,tree"
                               "&created_at=gte.%s&order=created_at" % since, key)
             subs = _with_reports(subs, key, since)
             subs = [r for r in subs or [] if r.get("id") not in TEST_SUBMISSION_IDS
                     and not is_ours(r.get("user_id")) and not is_mail(r)
                     and not (r.get("why") or "").startswith("vote undone")]
-            fill("New trees added", ((r["created_at"], 1) for r in subs if r.get("kind") in ("tree", "city")))
+            subs, unsure_new = settle_unsure(subs, *_unsure_ledgers())
+            fill("New trees added", [(r["created_at"], 1) for r in subs if r.get("kind") in ("tree", "city")]
+                 + [(d, 1) for d in unsure_new])
             feedback = [r for r in subs if r.get("kind") not in ("tree", "city", "ambassador")
                         and not is_vote(r)]
             # One row per kind, in the table itself (Hidde, 2026-11-24: "can
@@ -2828,6 +2869,42 @@ MAIL_LINE = re.compile(r"drafts/[\w./-]+\.(?:md|json)|\b(e-?mails?|mails?|repl(y
                        re.I)
 
 
+def released_versions():
+    """{"android": newest build, "ios": newest version} that phones with a
+    store build run now, from PostHog. {} when it cannot be read."""
+    key = os.environ.get("POSTHOG_READ_KEY")
+    try:
+        if not key:
+            import posthog
+            key = posthog.read_key()
+        project = _ph_project(key)[0] if key else None
+        rows = _posthog("""SELECT properties.os LIKE 'Android%%', properties.app_version, properties.build_number
+                           FROM events WHERE timestamp > now() - INTERVAL 7 DAY
+                           AND properties.build IN ('play', 'appstore', 'app-store', 'store')
+                           GROUP BY 1, 2, 3""".replace("%%", "%"), key, project) if project else []
+    except Exception as e:  # noqa: BLE001
+        print("released versions: %s" % str(e)[:100])
+        return {}
+    out = {}
+    for android, version, build in rows or []:
+        if android and str(build or "").isdigit():
+            out["android"] = max(out.get("android", 0), int(build))
+        elif not android and re.fullmatch(r"\d+(\.\d+)+", str(version or "")):
+            out["ios"] = max(out.get("ios", ()), tuple(int(n) for n in version.split(".")))
+    return out
+
+
+def already_released(text, out):
+    """A line that asks him to upload a version people already run is done
+    (Hidde, 2026-12-29: "ik wil dat de dd me overzicht brengt en niet allerlei
+    taken geeft die al gedaan zijn")."""
+    m = re.search(r"ancient-trees-[\d.]+-(\d+)\.aab", text)
+    if m:
+        return out.get("android", 0) >= int(m.group(1))
+    m = re.search(r"\b(?:archiv|upload)\w*[^.]*?\b(\d+\.\d+\.\d+)\b", text, re.I)
+    return bool(m) and out.get("ios", ()) >= tuple(int(n) for n in m.group(1).split("."))
+
+
 def waiting_for_you_section(today, since=None):
     """What the runs and sessions of the last day left for Hidde, from the
     "For Hidde:" lines in LOG.md, newest first, each kind once.
@@ -2844,6 +2921,7 @@ def waiting_for_you_section(today, since=None):
     # not come back (Hidde, 2026-12-08: "ik lees ook daar de helft niet van").
     since = since or (today - datetime.timedelta(days=1)).isoformat()
     lines, seen, entry_day = [], set(), None
+    released = released_versions()
     for line in open(path, encoding="utf-8"):
         m = re.match(r"^## (\d{4}-\d{2}-\d{2})", line)
         if m:
@@ -2871,6 +2949,8 @@ def waiting_for_you_section(today, since=None):
             # 2026-12-09: "dont put emails also in waiting for you that belong
             # in the email sections").
             if MAIL_LINE.search(text):
+                continue
+            if already_released(text, released):
                 continue
             key = re.sub(r"[\d\W]+", " ", text.lower())
             key = re.sub(r"\b(still|wait|waits|the)\b", "", key).split()

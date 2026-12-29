@@ -19,6 +19,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - The list behind "Trees to inspect" is built with the page, so the count and the list agree.
 - "Waiting for you" drops our own tests' uploads, and a line marked done with its date. The red photograph light came from a run before yesterday's rule change; run again, green.
 - "Open for you" still showed the Union Ridge trustee's mail (3212), answered on 28 December with The Queen's page live. The check that closes answered rows looked only at an address on the row, and this row names an account. It reads the account's address now, and it runs before every build, not only at night (test_feedback_replied.py).
+- A "could not tell which tree" that turned out to be a new tree counts under New trees added, and a settled one leaves its own row (`settle_unsure()`). This week's three were one cherry in Paris, par_082.
+- A reminder to upload an app version leaves "Waiting for you" by itself once phones with a store build run that version (`already_released()`).
 - Tests in test_digest_state.py and test_digest_seen.py. Feedback 3249 (the pin in a reader's own collection, aerial photographs) has a session of its own.
 
 ## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood
@@ -99,7 +101,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-28 session: Android build 19, not sent to Google yet
 
 - **A sign-in link no longer opens a second copy of the app when what opened it closes itself at once.** Build 17 repaired the ordinary case; the full check of build 18 went red once in 106 walks and that was this gap, made to fail every time and then fixed (OneWindow.kt, a second walk in OneWindowWalk).
-- **Build 19 is build 18 plus only this.** Build 18 was uploaded as a draft and taken out again, nothing was sent. The draft in Google Play holds the release notes. For Hidde: drag `ancient-trees-0.1.1-19.aab` into it once the full online check is green, then 20%.
+- **Build 19 is build 18 plus only this.** Build 18 was uploaded as a draft and taken out again, nothing was sent. The draft in Google Play holds the release notes. For Hidde: Android build 19 can go out, the online check is green: drag `ancient-trees-0.1.1-19.aab` into that draft in Google Play, then 20%.
 - Place names in the reader's language are not in build 19; they come in the version after it.
 - New from visitors: his SQL is in, the list from the server holds no known sign photograph, and the app data on the site has the fix.
 

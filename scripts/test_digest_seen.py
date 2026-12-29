@@ -87,6 +87,19 @@ def main():
     for name, part in (("show_digest.py", "looked.PAGE_JS"), ("reader_photos.py", "looked.PHOTO_JS")):
         assert part in open(os.path.join(here, name), encoding="utf-8").read(), name
 
+    # A "could not tell which tree" we settled is no open question.
+    why = "report: could not tell which tree"
+    unsure = [{"tree": t, "why": why, "created_at": "2026-12-24"} for t in ("NEW", "AGAIN", "OPEN")]
+    kept, new = daily_digest.settle_unsure(unsure + [{"why": "wrong age"}],
+                                           {"again": {"status": "duplicate"}, "open": {"status": "lead"}}, {"new"})
+    assert [r.get("tree") for r in kept] == ["OPEN", None] and new == ["2026-12-24"], (kept, new)
+
+    # A version people already run is not waiting for him.
+    aab, ipa = "drag `ancient-trees-0.1.1-19.aab` into it, then 20%.", "archiving and uploading 1.1.1. Nothing was uploaded."
+    gone = daily_digest.already_released
+    assert not gone(aab, {"android": 17, "ios": (1, 0, 9)}) and not gone(ipa, {"android": 17, "ios": (1, 0, 9)})
+    assert gone(aab, {"android": 19}) and gone(ipa, {"ios": (1, 1, 1)}) and not gone(aab, {}) and not gone(ipa, {})
+
     # The filter for Waiting for you.
     for line in ("none.", "a Mac session should reproduce those two walks",
                  "both need a dispatch from a session with workflow rights",
