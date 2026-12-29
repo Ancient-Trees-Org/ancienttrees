@@ -12446,6 +12446,40 @@
    }
   },
   {
+   "common": "Mimosa",
+   "latin": "Mimosa sp.",
+   "names": {
+    "en": [
+     "mimosas",
+     "sensitive plant"
+    ],
+    "de": [
+     "Mimosen",
+     "Sinnpflanzen"
+    ],
+    "es": [
+     "Acanthopteron",
+     "Haitimimosa",
+     "Leptoglottis",
+     "Lomoplis"
+    ],
+    "fr": [
+     "Mimosas"
+    ],
+    "ja": [
+     "オジギソウ属",
+     "ミモサ"
+    ],
+    "ko": [
+     "미모사속"
+    ]
+   },
+   "shown": {
+    "de": "Mimosen",
+    "ko": "미모사속"
+   }
+  },
+  {
    "common": "Miquel's Linden",
    "latin": "Tilia miqueliana",
    "names": {
@@ -16355,6 +16389,31 @@
    }
   },
   {
+   "common": "Sacred Garlic Pear",
+   "latin": "Crateva religiosa",
+   "names": {
+    "en": [
+     "Balai Lamok",
+     "abiyuch",
+     "barna",
+     "bidasi"
+    ],
+    "es": [
+     "Crateva"
+    ],
+    "pt": [
+     "Crateva"
+    ],
+    "ja": [
+     "ギョボク",
+     "ギョボク属"
+    ]
+   },
+   "shown": {
+    "ja": "ギョボク"
+   }
+  },
+  {
    "common": "Saga",
    "latin": "Adenanthera pavonina",
    "names": {
@@ -17821,6 +17880,15 @@
     "fr": "Tilleul à petites feuilles",
     "ja": "フユボダイジュ",
     "ko": "작은잎피나무"
+   }
+  },
+  {
+   "common": "Smooth Mesquite",
+   "latin": "Prosopis laevigata",
+   "names": {
+    "es": [
+     "mezquite blanco"
+    ]
    }
   },
   {
@@ -19542,6 +19610,10 @@
    }
   },
   {
+   "common": "Tsar's Poplar",
+   "latin": "Populus × petrowskiana"
+  },
+  {
    "common": "Tsukubane Oak",
    "latin": "Quercus sessilifolia",
    "names": {
@@ -19860,6 +19932,10 @@
      "산돌배나무"
     ]
    }
+  },
+  {
+   "common": "Valley Fig",
+   "latin": "Ficus crocata"
   },
   {
    "common": "Valley Oak",
@@ -30660,6 +30736,37 @@
     "ja": [
      "コルクヤシ"
     ]
+   }
+  },
+  {
+   "common": "Mimosas",
+   "latin": "Mimosa",
+   "genus": true,
+   "names": {
+    "en": [
+     "sensitive plant"
+    ],
+    "de": [
+     "Mimosen",
+     "Sinnpflanzen"
+    ],
+    "es": [
+     "Acanthopteron",
+     "Haitimimosa",
+     "Leptoglottis",
+     "Lomoplis"
+    ],
+    "ja": [
+     "オジギソウ属",
+     "ミモサ"
+    ],
+    "ko": [
+     "미모사속"
+    ]
+   },
+   "shown": {
+    "de": "Mimosen",
+    "ko": "미모사속"
    }
   },
   {

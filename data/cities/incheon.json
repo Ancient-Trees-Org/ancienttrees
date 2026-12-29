@@ -1,0 +1,89 @@
+{
+  "city": "Incheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Incheon is a port city on the west coast of South Korea, next to Seoul. Its old village tree is a ginkgo at Manuigol in Jangsu-dong, by the east gate of Incheon Grand Park. The trunk splits into five from the ground and the branches hang like a weeping willow's. For about 200 years the village has held a rite under it on the first day of the seventh lunar month. It is free to visit.",
+  "meta_description": "The Jangsu-dong ginkgo in Incheon, South Korea, a five-stemmed village guardian with weeping branches beside Incheon Grand Park.",
+  "hero_tree_id": "inc_001",
+  "oldest_tree_id": "inc_001",
+  "question_meta": "The remarkable old tree of Incheon is the Jangsu-dong ginkgo, a village guardian with five stems beside Incheon Grand Park. Its age is not recorded.",
+  "question_answer": "The best-known old tree we have mapped in Incheon is the Jangsu-dong ginkgo at Manuigol, by the east gate of Incheon Grand Park. It is a Natural Monument, and the heritage register gives no age for it.",
+  "question_context": "The ginkgo became Natural Monument No. 562 in 2021. The register says that nothing is known about where it came from, only that it has been held sacred for a very long time. Villagers brought offerings when a family had bad luck or when an illness went round. Out of that grew a yearly rite for a good harvest and a quiet year, held for about 200 years now, with a meal that the neighbours share. There was a strict rule as well. Nobody was to take a leaf or a branch into the house. And there is a story that explains why the village had many old people and few famous ones, because the spirit of the tree kept that energy for itself. The shape is what sets it apart from other ginkgos. Five stems of about equal size rise from one base, and the branches droop. The register calls it very healthy. Paid public car parks are close by, and the busiest weeks are late October to early November, when the leaves turn yellow. On 5 November 2026 nearly all of them had.",
+  "faq": [
+    {
+      "q": "How old is the Jangsu-dong ginkgo?",
+      "a": "The heritage register gives no age. It does say that the village has held a yearly rite here for about 200 years."
+    },
+    {
+      "q": "Where is it?",
+      "a": "At Manuigol, 63-6 Jangsu-dong in Namdong-gu, by the east gate of Incheon Grand Park."
+    },
+    {
+      "q": "When does it turn yellow?",
+      "a": "Late October to early November. In 2026 it was almost completely yellow on 5 November."
+    }
+  ],
+  "trees": [
+    {
+      "id": "inc_001",
+      "name": "The Jangsu-dong Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "63-6 Jangsu-dong, Namdong-gu, Incheon",
+        "latitude": 37.460283,
+        "longitude": 126.769671,
+        "neighbourhood": "Manuigol, by the east gate of Incheon Grand Park"
+      },
+      "story": "No leaf or branch of this ginkgo may be carried into a house. That is the old rule in Manuigol, the village beside what is now Incheon Grand Park. People here also said that the spirit of the tree takes the energy that great men are made of, so the villagers live long but rarely produce a famous son.\n\nWhen a family had bad luck or sickness went round, they laid out offerings under it. For about 200 years the village has held a rite here on the first day of the seventh lunar month, and shared the food afterwards.\n\nThe trunk splits into five at the ground, and the branches hang down like those of a weeping willow, which is unusual for a ginkgo. It became a Natural Monument in 2021.",
+      "how_to_recognise": "You can recognise it by the trunk, which splits evenly into five from the ground, and by branches that hang like a weeping willow's. It stands at Manuigol, by the east gate of Incheon Grand Park.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305620000",
+        "https://mom-mom.net/travel/places/6a90e249e6073a31375a2eae",
+        "https://ko.wikipedia.org/wiki/인천_장수동_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 562 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305620000"
+      },
+      "access": "Free, outdoors at Manuigol next to Incheon Grand Park; paid public car parks nearby. Busy late October to early November.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October to early November, when the hanging branches turn yellow"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: place page quotes a visitor blog of 5 November 2026 (leaves about 98% yellow). Register (designated 2021): trunk splits evenly into five from the root collar, branches hang like a weeping willow, very healthy; village guardian tree, offerings at times of illness; for about 200 years a rite on the first day of the 7th lunar month with shared food. Legend/taboo: no leaf or branch may be taken into a house; the tree takes the energy that would produce great men, so villagers live long but rarely produce talents. No girth or height in register. 800 years appears in popular pages only (not verified, not used). Pin: ko.wikipedia 15 m from register.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ginkgo_biloba_in_Incheon%2C_Korea.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "ZbnKhl / Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_in_Incheon,_Korea.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "people_shown": false
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/%EC%9E%A5%EC%88%98%EB%8F%99_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4_2025%EB%85%84_11%EC%9B%94.jpg",
+          "license": "CC BY 4.0",
+          "attribution": "Narubaru7 / Wikimedia Commons",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:%EC%9E%A5%EC%88%98%EB%8F%99_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4_2025%EB%85%84_11%EC%9B%94.jpg",
+          "status": "approved",
+          "width": 1351,
+          "height": 1284,
+          "taken_month": 11,
+          "season_seen": "turning",
+          "people_shown": true
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "city": "Taoyuan",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "Taoyuan runs from the coast to the high mountains, and its two great trees show it. In Yangmei a camphor 7.3 metres round was saved by the end of a war. On Lalashan stand 24 numbered giants, and No. 5 turned out to be 2,000 years younger than visitors had been told. The researchers who took a core from it found an even older tree in the same grove.",
+  "meta_description": "Taoyuan's remarkable trees: the camphor of Yangmei, 7.3 metres round, and Giant No. 5 in the cypress grove of Lalashan.",
+  "question_meta": "Taoyuan's great trees are the camphor of Yangmei and the giant cypresses of Lalashan, where No. 5 is 848 years old.",
+  "question_answer": "The great trees of Taoyuan are the camphor of Yangmei, 7.3 metres round, and Giant No. 5 of Lalashan, a red cypress dated to 848 years. The camphor is free to visit. Lalashan is a national forest recreation area with an entrance fee.",
+  "question_context": "Big red cypresses are hard to date from outside, because several trees often fuse into one trunk. On Lalashan No. 3 is stouter than No. 4 and less than half its age.\n\nThe end of a war saved this camphor. Workmen had already moved the earth god's shrine out from under it, ready to fell it for the camphor the Japanese army wanted, when Japan surrendered. Most of the camphors between here and Miaoli had gone that way. The city's register has it at 7.3 metres round and 13.6 metres high. Local people say it is 750 years old. A mayor once came to tie a red sash around the trunk.\n\nFor decades visitors were told this red cypress was 2,800 years old. Then researchers took a core from it and brought it down to 848. The same work reshuffled the whole grove of 24 numbered giants on Lalashan, found by a university professor in 1973.",
+  "oldest_tree_id": "tyn_002",
+  "faq": [
+    {
+      "q": "How old are the giant trees of Lalashan?",
+      "a": "Core samples gave 848 years for No. 5 and 1,495 for No. 24, the oldest of the 24."
+    },
+    {
+      "q": "Is Lalashan free?",
+      "a": "No. It is a national forest recreation area and you pay to get in."
+    }
+  ],
+  "hero_tree_id": "tyn_001",
+  "trees": [
+    {
+      "id": "tyn_001",
+      "name": "The Camphor of Yangmei",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "roughly 750 years by local account",
+      "girth_cm": 730,
+      "height_m": 13.6,
+      "location": {
+        "address": "5 Xiaoyangmei, Yongning, Yangmei District, Taoyuan, Taiwan",
+        "latitude": 24.884887,
+        "longitude": 121.149162,
+        "neighbourhood": "Yangmei"
+      },
+      "story": "The end of a war saved this camphor. Workmen had already moved the earth god's shrine out from under it, ready to fell it for the camphor the Japanese army wanted, when Japan surrendered. Most of the camphors between here and Miaoli had gone that way. The city's register has it at 7.3 metres round and 13.6 metres high. Local people say it is 750 years old. A mayor once came to tie a red sash around the trunk.",
+      "how_to_recognise": "You can recognise it by the huge trunk that divides low down into limbs as thick as trees, usually tied with a red sash, beside a tiny earth god shrine.",
+      "verified_sources": [
+        "https://data.gov.tw/dataset/26129",
+        "https://zh.wikipedia.org/wiki/永寧里樟樹伯公",
+        "https://news.ltn.com.tw/news/local/paper/755791"
+      ],
+      "official_register": {
+        "name": "Taoyuan City register of protected trees",
+        "url": "https://data.gov.tw/dataset/26129"
+      },
+      "access": "Free. A short path from the road near the Huangwu bus stop on Taoyuan route 71 leads past an old family courtyard to the tree.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%E6%A5%8A%E6%A2%85%E6%A8%9F%E6%A8%B9%E4%BC%AF%E5%85%AC%E9%81%A0%E6%99%AF2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%A5%8A%E6%A2%85%E6%A8%9F%E6%A8%B9%E4%BC%AF%E5%85%AC%E9%81%A0%E6%99%AF2.jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 2448,
+        "taken_month": 10
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Register entry Yangmei 032: girth 7.302 m, height 13.576 m, updated December 2026. The age is a local claim.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tyn_002",
+      "name": "Giant No. 5 of Lalashan",
+      "species": "Taiwan Red Cypress (Chamaecyparis formosensis)",
+      "age_estimate": "848 years",
+      "age_min": 800,
+      "age_max": 900,
+      "age_basis": "source",
+      "location": {
+        "address": "Lalashan National Forest Recreation Area, Fuxing District, Taoyuan, Taiwan",
+        "latitude": 24.70859,
+        "longitude": 121.43937,
+        "neighbourhood": "Lalashan, Fuxing"
+      },
+      "story": "For decades visitors were told this red cypress was 2,800 years old. Then researchers took a core from it and brought it down to 848. The same work reshuffled the whole grove of 24 numbered giants on Lalashan, found by a university professor in 1973. No. 3 turned out to be at least six trees fused together and only 326 years old, and the real elder is No. 24, at 1,495. Even with 2,000 years taken off, No. 5 was already a tree before Marco Polo was born.",
+      "how_to_recognise": "You can recognise it by its number: the giants along the trail are signed, and this one is No. 5.",
+      "verified_sources": [
+        "https://news.pts.org.tw/article/631949",
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001107&id=R147"
+      ],
+      "access": "Paid entry. On the giant tree trail in Lalashan National Forest Recreation Area.",
+      "paid_entry": true,
+      "location_precision": "approximate",
+      "pin_source": "OpenStreetMap tree node 'giant no. 5' (24.70859, 121.43937), not checked against a second position.",
+      "verify_notes": "848 years by core sampling and the figures for No. 3 and No. 24: Public Television Service, quoting the forestry agency. The tourism bureau's page still prints 2,800.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

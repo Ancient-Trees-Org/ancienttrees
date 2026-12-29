@@ -8,6 +8,52 @@
 - **Not certain**: the last sign of life is older for six trees: Bąkowo and Januszkowice (2023), Szczecin, Młock, the Kosynier oak in Łódź and Czarny Potok (2018). It is written in their notes, and their pages say so where the health was poor.
 - **Left out**: Wiąz Wiedźmin, Dąb Chrobry in Nogat, Buk Sobieskiego and two more are dead or cut down. Five others wait in data/leads/_famous-poland.json for a sign of life, a sure pin or a public view. Poznań got nothing new: it already had ten, and nothing better was found.
 - Titles are in eight languages. Japanese and Korean names were transliterated from knowledge, not looked up. No press work was done and no mail was sent.
+## 2026-12-29 session: Taiwan from 9 to 28 trees (Hidde: "i mean that you will look for trees in these countries")
+
+- **What changed in the product:** 19 new trees in the app, 18 with a photograph, in 12 new places and Taipei. Taichung 4, Tainan 2, Gukeng 2, Taoyuan 2, and one each in Changhua, Gongguan, Jiji, Caotun, Nantou, Fenglin, Ligang, Baisha (Penghu) and Taipei. App first, no web pages. Titles in eight languages.
+- **The three best:** the Zemin Camphor in Houli, 17.87 metres round over a temple that lends money; the Great Banyan of Tongliang, one tree over a whole temple square; the banyan of Shierdian, one sapling that became a forest.
+- **Pins:** 18 confirmed, matched to GPS photographs or to OpenStreetMap. Giant No. 5 of Lalashan is approximate and has no photograph.
+- **Thin spots:** the Sun and Moon Trees and the Changhua bishop wood rest on one written source. Most ages are press or local estimates and the texts say so. Titles were written by AI, no native speaker has read them.
+- **Corrected on the way:** the Taiwan country text said a shampoo advert of 2001 made the Chishang tree famous; our own tree page has the airline commercial of 2013.
+- **Left out, in data/leads/_famous-taiwan.json:** the school tree of Kaohsiung (no proof visitors may enter), the mango of Yufeng (two thirds rotten in 2023), the great camphor of Shenmu (cut off by debris flows), Smangus (no single trunk pinned). Xitou's giant fell in 2016 and is blocked. The registers of Taipei and Taoyuan are open for reuse: OPEN_DATA_SURVEY.md.
+- Cost: about 300,000 tokens, estimated, one session without agents.
+
+## 2026-12-29 session: Iceland from 4 to 17 trees, app first
+
+- **13 new trees**, on the maps and in the app, no web pages. Three in Akureyri, two in Seyðisfjörður, two more in Reykjavik, and one each in Selfoss, Kirkjubæjarklaustur, Öræfi, Hafnarfjörður, Dýrafjörður and Hallormsstaður. Seven have a photograph.
+- **The best three:** the spruce on a rock in the river at Selfoss, which nobody knows who planted; the lone rowan of the abandoned farm Sandfell, with a photograph; and the spruce in Seyðisfjörður that was left standing when a landslide destroyed the houses around it in 2020.
+- **Source:** the Icelandic Forestry Association's Tree of the Year, read article by article, with Akureyri's own forestry society for later measurements. Text and photographs there are theirs; the photographs we use are from Wikimedia Commons under CC BY-SA 4.0.
+- **One published position was wrong.** The association's map link for the Selfoss spruce lies on another islet, about 350 metres off. The aerial photograph shows the tree; our pin is on the bank where you look at it.
+- **13 left out, kept in data/leads/_famous-iceland.json with the reason:** mostly no exact spot (the great willow of Skógar), a private garden nobody can see into, or a modest tree.
+- **Found wrong, not changed:** the Reykjavik whitebeam is called the oldest planted tree in Iceland. The rowans of Skriða were planted about 1825. It is probably the oldest imported tree.
+- Iceland was opened for this in findable.py and is closed again.
+
+## 2026-12-29 session: 31 old trees in South Korea, before its press mails (Hidde: "Ja, doe de run")
+
+- **What changed in the product:** South Korea goes from 13 trees in 4 places to 44 in 27, from Sokcho to Jeju. All 31 new ones are national Natural Monuments. App and map first, no web pages of their own (Google recovery mode).
+- **The ones to see:** the Wonju ginkgo (15.7 m round), the pine with a minister's rank and its wife, the Andong ginkgo raised 15 metres out of a reservoir, the hackberry from Extraordinary Attorney Woo, the eight pines of Sancheondan on Jeju.
+- **Two fell off:** the Ballyong pine in Icheon (pine wilt disease, city closed the access, retry when it reopens) and the Daechi-ri zelkova in Damyang (in a school yard, no word that anybody may enter). Both in data/leads.
+- **Source:** the Korea Heritage Service's search service is open without an account, so the old block is lifted in data/register-scouting.json, with the addresses. It holds more trees for a later run.
+- **Photographs:** 6 of the 31 have one. The heritage service has its own of nearly every tree under KOGL Type 1, a licence not on our list: Hidde's call.
+- **Not certain:** no dated 2025 or 2026 report on health for Andong's Sasin-ri zelkova, the Nine Pine and the three on Jeju; the register lists them as standing. The Daejeon zelkova's pin is approximate. Titles in eight languages were read by no native speaker.
+- Own research in South Korea is closed again in scripts/findable.py.
+
+## 2026-12-29 session: Mexico run, 24 new trees (Hidde: "do a mexico run")
+
+- **What changed in the product:** Mexico went from 18 to 42 trees on the map and in the apps, in 23 places instead of 7. 21 have a photograph (11 of the 24 new ones, all openly licensed and looked at). No web pages: app first. All 24 have their title in eight languages.
+- **Where:** Oaxaca state 8 (three in the city, Cuilápam, San Sebastián Tutla, the Son of the Tule, Tlacolula, Santa Ana del Río), Aguascalientes 3, Mexico City 2, Querétaro 2 and Concá, and one each in Cuernavaca, General Terán, La Antigua, Guadalajara, Tzintzuntzan, San Javier (Baja California Sur), Chalma and Pachuca.
+- **Best source:** the state of Oaxaca's own register of notable trees (Nuestras Raíces, 2020). Its printed coordinates for Güilá, Lachigoló and Libres are wrong, so those trees were left out.
+- **Left out, kept as leads:** Teitipac and San Miguel del Río (two giants, access not confirmed), El Guapo and the Huentitán fig (no recent proof they stand), the second fig at Oaxaca's old station, the Kikil ceiba (drying out in 2024). Yucatán, Campeche and Quintana Roo gave nothing new.
+- **Weak spots:** 13 new trees have no photograph, and Tlacolula and Santa Ana del Río rest on the 2020 register plus satellite pictures from 2025 and 2026. Which of two ahuehuetes in the Tule churchyard is "the son" is not settled; the text names no side.
+- Mexico is out of the open set again (scripts/findable.py). Mexico City's thickest tree no longer says "twelve declared so far": the city added trees in May 2026.
+
+## 2026-12-29 session with Hidde: Finland from 14 to 34 trees, app first, before its nine press mails of 25 January
+
+- **20 new trees**, on the maps and in the app, no web pages. Ten in Espoo, among them two oaks of about 400 years less than 200 metres apart near lake Bodom, and one each in Hämeenlinna, Hämeenkyrö, Heinola, Tampere, Pargas, Kitee, Uurainen, Jyväskylä, Pello and Salo. Three have a photograph (Timi's Pine, the Tsar's Poplar, the Cygnaeus Oak).
+- **Two dead trees caught by looking.** Plattertallen on Åland was verified as standing, but has no needles left in its own 2011 photographs: not published. Timi's Pine is dead too, by the municipality's 2024 photograph; it stands and is striking, so it is on with "the pine has died since" in the story.
+- **Nine of the Espoo trees come from the city's own list** (a point per tree, girth, health, decisions up to 2026), kept in data/research/espoo-natural-monuments.json. Only trees within sight of a street or path were taken. No dated visit was found for them, and the pages carry `flagged`.
+- Still open: the Wijk manor oak in Kemiönsaari (676 cm) needs a pin and an answer about access. Tampere's and Oulu's lists did not answer that day.
+- Finland was opened for this in findable.py and is closed again. South Korea and Mexico run in their own sessions.
 
 ## 2026-12-29 session: every tree title proofread in eight languages (Hidde: "Ja, doe maar")
 

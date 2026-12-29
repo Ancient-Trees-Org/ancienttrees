@@ -1,0 +1,56 @@
+{
+  "city": "Pargas",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Pargas, Parainen in Finnish, is a town on the islands south of Turku. On the slope up towards Tennby grows a spruce with many tops, where the poet Johan Ludvig Runeberg is said to have waited for the girl he later married. Fredrika Tengström became a novelist, and he became the national poet of Finland. Children of the town have hung poems in the branches. Seeing the tree is free, and it stands close to the road.",
+  "meta_description": "Runeberg's Spruce in Pargas, where Finland's national poet is said to have waited for Fredrika Tengström.",
+  "hero_tree_id": "prh_001",
+  "oldest_tree_id": "prh_001",
+  "question_meta": "Pargas has Runeberg's Spruce, a many-topped spruce where Finland's national poet is said to have waited for his later wife.",
+  "question_answer": "The tree Pargas tells stories about is Runeberg's Spruce, on the slope up towards Tennby. It is free to visit.",
+  "question_context": "Runeberg wrote the poem that became the Finnish national anthem. Fredrika Tengström, whom he married, became a novelist and one of the first woman journalists in Finland. In February 2022 local children hung poems in the spruce.\n\nFinland's national poet is said to have climbed this spruce to wait for a girl. The story goes that Johan Ludvig Runeberg sat up here in the 1820s, watching the road for Fredrika Tengström, who later became his wife and a writer herself.\n\nThe children of Pargas have hung poems in its branches as part of a poetry walk. No source says whether this is the very tree the poet climbed or one that grew up in its place.\n\nYou can recognise it by its many tops: a bushy, lumpy spruce instead of a straight one. It stands on the slope up towards Tennby, by Tennbyvägen.\n\nFree. A stop on the children's poetry walk (Runostigen) in Pargas in February 2021 and 2022, on the slope by Tennbyvägen.",
+  "faq": [
+    {
+      "q": "Where is Runeberg's Spruce?",
+      "a": "On the slope up towards Tennby, by Tennbyvägen in Pargas."
+    },
+    {
+      "q": "Did Runeberg really climb this tree?",
+      "a": "That is how the story is told in Pargas. No source confirms that the spruce standing there now is the one of the 1820s."
+    }
+  ],
+  "trees": [
+    {
+      "id": "prh_001",
+      "name": "Runeberg's Spruce",
+      "species": "Norway Spruce (Picea abies)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "On the slope up towards Tennby, Tennbyvägen, across Kalkvägen, Pargas (Parainen)",
+        "latitude": 60.30098,
+        "longitude": 22.31803,
+        "neighbourhood": "Gamla Malmen"
+      },
+      "story": "Finland's national poet is said to have climbed this spruce to wait for a girl. The story goes that Johan Ludvig Runeberg sat up here in the 1820s, watching the road for Fredrika Tengström, who later became his wife and a writer herself.\n\nThe children of Pargas have hung poems in its branches as part of a poetry walk. No source says whether this is the very tree the poet climbed or one that grew up in its place.",
+      "how_to_recognise": "You can recognise it by its many tops: a bushy, lumpy spruce instead of a straight one. It stands on the slope up towards Tennby, by Tennbyvägen.",
+      "verified_sources": [
+        "https://www.maaseuduntulevaisuus.fi/mielipide/2601aec7-b73d-50f6-ac4c-d6a84d3e80be",
+        "https://www.lehtiluukku.fi/esikatselu/paraisten_kuulutukset/3.2.2022/301463.html",
+        "https://www.pargas.spfpension.fi/Site/Data/703/Files/Parentesen/2021/Parentese%201%20januari%202021%20ver%204%20web.pdf",
+        "http://www.runeberg.net/swe/c_2_3.html"
+      ],
+      "access": "Free. A stop on the children's poetry walk (Runostigen) in Pargas in February 2021 and 2022, on the slope by Tennbyvägen.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "verify_notes": "Town settled: Pargas. FLAGGED: no source says whether the living spruce is the one of Runeberg's time (1820s) or a successor; newest evidence it stands is February 2022 (Paraisten Kuulutukset 3.2.2022: poems hung in Runeberg's spruce on the slope up towards Tennby at child height). Maaseudun Tulevaisuus column, T. Kesäläinen, 29.8.2020: 'an odd, many-topped lump of a spruce'; story that J. L. Runeberg used to climb it to wait for a meeting with Fredrika, his later wife; gives ETRS-TM35FIN N 6694118 E 241373, converted here to 60.30098, 22.31803. runeberg.net (as read in search summary only, not re-confirmed on page): he crouched in it to watch for Fredrika on the road. Pargas SPF newsletter Feb 2021 (seen via search summary): 'Runebergs gran (Tennbyvägen på andra sidan Kalkvägen)'. Legend, tell it as 'the story goes'. Recognise: many-topped bushy spruce.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

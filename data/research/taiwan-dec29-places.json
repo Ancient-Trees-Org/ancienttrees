@@ -1,0 +1,254 @@
+{
+  "taichung": {
+    "city": "Taichung",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "Taichung's great trees stand in the villages north and east of the centre. Houli has a camphor 17.87 metres round over a temple that lends out money, and a camphor and banyan the village regards as married. In Shigang a mango 12.17 metres round grows a few minutes from the Dongfeng bicycle path. The oldest camphors here are at least centuries old, and all four trees are free to visit.",
+    "meta_description": "Taichung's remarkable trees: a camphor 17.87 metres round in Houli, a married camphor and banyan, and a giant mango beside the Dongfeng bicycle path.",
+    "question_meta": "The great trees of Taichung are the Zemin Camphor in Houli, 17.87 metres round, and the giant mango of Meizi in Shigang.",
+    "question_answer": "The tree to see in Taichung is the Zemin Camphor in Houli, 17.87 metres round and at least 500 years old. In Shigang, the mango of Meizi measures 12.17 metres round and stands a few minutes from the Dongfeng bicycle path. All four trees here are free to visit.",
+    "question_context": "Camphor was an export industry under Japanese rule, and most big camphors in these hills were cut for it. The ones that remain usually had a shrine under them or neighbours who argued for them. Shigang's Five Blessings Tree was kept as seed tree number 36.\n\nThe temple under this camphor lends out money. People came with an identity card, threw divination blocks for permission and took home 200 dollars from the earth god to start a business with. The tree measures 17.87 metres round on the city's own sign and is counted as the second-largest camphor in Taiwan. It once stood on a mound in a pool. Silt filled the pool and buried the lower trunk, so one tree now rises as if it were two. Nobody knows its age, though a diseased stem that had to be cut off showed at least 500 rings. A businessman said the tree came to him in a dream four times, as an old man with a stick, to say it was dying. Tree doctors from Taiwan and Japan then nursed it back.",
+    "oldest_tree_id": "tcg_001",
+    "faq": [
+      {
+        "q": "Which big trees can I reach by bicycle?",
+        "a": "The Meizi mango. It stands two or three minutes on foot from the Dongfeng Bicycle Green Way, at about the 5.7 km mark in the direction of Dongshi."
+      },
+      {
+        "q": "How old is the Zemin Camphor?",
+        "a": "Nobody knows exactly. A diseased stem that was cut off showed at least 500 rings, and local people say 1,000 years."
+      }
+    ]
+  },
+  "tainan": {
+    "city": "Tainan",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "Tainan has two banyans that could hardly be less alike. One is a neat dome on a university lawn, planted by Crown Prince Hirohito of Japan in 1923. The other, in Annan, has spread from a single sapling into something close to a hectare of forest. Between them they show the two ways a banyan can grow, upwards from one trunk or outwards on hundreds. Both are free to visit.",
+    "meta_description": "Tainan's great banyans: a dome planted in 1923 on the university campus, and one tree in Annan that has become a whole forest.",
+    "question_meta": "Tainan's great trees are two banyans, one on the National Cheng Kung University campus and one in Annan that has grown into a forest.",
+    "question_answer": "Tainan's two great trees are banyans. The one at National Cheng Kung University was planted in 1923 and is 7.19 metres round. The one at Shierdian, in Annan District, was planted between 1821 and 1850 and now covers close to a hectare. Both are free.",
+    "question_context": "A banyan drops roots from its branches, and where they reach the ground they thicken into trunks. At Shierdian that has gone on for nearly two centuries. On the campus it has hardly happened at all, and one trunk carries the whole crown.\n\nWhat looks like a small wood is one banyan. Villagers planted a single sapling here between 1821 and 1850, hoping it would hold back the floods of the Zengwen River. Its aerial roots reached the sand, thickened into trunks and kept walking outwards, and by one count the tree now covers about 3,000 ping, close to a hectare. When the roots reached a neighbour's field, he burned incense and gave up the ground. One night somebody hacked at it with a blade 236 times. The temple asked its god what to do, and the answer was that the culprit should come and apologise.\n\nYou may have seen this tree before, as a logo.",
+    "oldest_tree_id": "tnn_001",
+    "faq": [
+      {
+        "q": "Is the banyan forest really one tree?",
+        "a": "Yes. Villagers planted a single sapling between 1821 and 1850, and the trunks around it grew from its aerial roots."
+      },
+      {
+        "q": "Can visitors walk onto the campus?",
+        "a": "Yes. The Banyan Garden is an open lawn on the Kuang-Fu Campus, near Tainan railway station."
+      }
+    ]
+  },
+  "changhua": {
+    "city": "Changhua",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "A bishop wood 9 metres round stands on a street corner in Changhua, against the red wall of its own temple. The road and the neighbourhood are named after its kind, and the Dajia Mazu procession passes it every year. Parents still bring their children here to be taken in as the tree's godchildren. A fire once burned some of its branches, and a low wall now keeps incense away from the trunk.",
+    "meta_description": "Changhua's Bishop Wood King, 9 metres round, stands beside its own temple on the route of the Dajia Mazu procession.",
+    "question_meta": "The remarkable tree of Changhua is a bishop wood 9 metres round on Jiadong Road, with its own temple beside it.",
+    "question_answer": "The tree to see in Changhua is the Bishop Wood King on Jiadong Road, 9 metres round and free to visit. It has its own temple, and parents bring children to become its godchildren.",
+    "question_context": "Jiadong is the Chinese name of the bishop wood, and many places in Taiwan carry it because one stood there first. The trees often became shrines, which kept them from being felled. The tree was measured at 9 metres round and a little over 12 metres high. The county has fitted the trunk with a lightning rod.\n\nThe great Dajia Mazu procession, which carries a sea goddess across western Taiwan on foot, passes this tree every year. It is a bishop wood 9 metres round, about as far as seven or eight people can reach, and the neighbourhood, the road and the temple beside it are all named after its kind. Parents bring children here to become the tree's godchildren. Stories about its age run in every direction. A low wall keeps incense away from the trunk since a fire, thought to have started that way, burned some of its branches.",
+    "oldest_tree_id": "chx_001",
+    "faq": [
+      {
+        "q": "Where is the Bishop Wood King?",
+        "a": "On the corner beside its temple at 292, Section 2, Jiadong Road, in Changhua City."
+      },
+      {
+        "q": "How old is it?",
+        "a": "Stories differ widely and nobody has tested it, so no age is given here."
+      }
+    ]
+  },
+  "gongguan": {
+    "city": "Gongguan",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "In the village of Hegang, in Gongguan, a camphor and a bishop wood have grown together at the foot. People call them a married couple and put them at about 800 and 500 years. In 2000 a typhoon broke the camphor's main trunk, but the two still grow through each other's branches. They stand beside a small earth god temple in an open village park.",
+    "meta_description": "The Couple Trees of Hegang in Gongguan, Miaoli: a camphor and a bishop wood grown together beside a small temple.",
+    "question_meta": "The remarkable trees of Gongguan are the Couple Trees of Hegang, a camphor and a bishop wood joined at the base.",
+    "question_answer": "The trees to see in Gongguan are the Couple Trees of Hegang, a camphor of about 800 years and a bishop wood of about 500, joined at the base beside the Shipu earth god temple. Visiting is free.",
+    "question_context": "In 2000 a typhoon broke the camphor's main trunk. The paving around the trees has since been changed so that rain can reach the roots, and the old village washing place by the temple was kept. The county keeps the pair as number 13 on its list of protected trees.\n\nTwo old trees have leaned on each other here for so long that their feet have joined. One is a camphor put at about 800 years, the other a bishop wood put at about 500, and Hegang calls them a married couple. Typhoon Xangsane snapped the camphor's main trunk before dawn on 1 November 2000. The wreckage blocked the road and missed both the temple and the house next to it. The two are lower than they were, 10 and 13 metres when last reported, and still grow through each other's branches. In 2020 the county treated the bishop wood for an attack of thrips.",
+    "oldest_tree_id": "ggu_001",
+    "faq": [
+      {
+        "q": "Is it one tree or two?",
+        "a": "Two, of different species. Their bases have joined and their branches cross."
+      },
+      {
+        "q": "Is there an entrance fee?",
+        "a": "No. The trees stand in a small open park beside the temple."
+      }
+    ]
+  },
+  "jiji": {
+    "city": "Jiji",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "Jiji's great camphor stands on a lawn beside the temple of the unnamed dead. It is about 30 metres high and 5.5 metres round, and older people say the fallen of an 1863 battle lie beneath it. Some years ago the plants growing on it had almost finished it off. A tree doctor brought it back, and the town held a party for it under the branches.",
+    "meta_description": "The Camphor of Jiji, about 30 metres high and 5.5 metres round, stands where the dead of an 1863 battle are said to lie.",
+    "question_meta": "The remarkable tree of Jiji is a camphor about 30 metres high, beside Dazhongye Temple.",
+    "question_answer": "The tree to see in Jiji is the great camphor beside Dazhongye Temple, about 30 metres high, 5.5 metres round and put at around 700 years. It stands on an open lawn and is free to visit.",
+    "question_context": "Jiji was a camphor town. From the late 1870s workers set up stoves here to boil camphor out of the trees around them, and later the trade had its own office in the town. It stands on an open lawn beside the temple, where a tiled post props up one heavy limb.\n\nOlder people in Jiji say the dead of a battle lie under this camphor. Rebels led by Tai Chao-chuen attacked the town again in 1863, many were killed, and the tree's feast day is still kept on the date of the fight, the 23rd of the eighth lunar month. It is about 30 metres high and 5.5 metres round, on the lawn beside the temple of the unnamed dead. Plants growing on it once nearly finished it off. Three years later, with a tree doctor's help, the town threw it a party, with incense from the elders and fertiliser from the schoolchildren.",
+    "oldest_tree_id": "jij_001",
+    "faq": [
+      {
+        "q": "Where is the tree?",
+        "a": "On the lawn beside Dazhongye Temple in Heping, Jiji."
+      },
+      {
+        "q": "Is the age certain?",
+        "a": "No. About 700 years is the figure used locally, and it has not been tested."
+      }
+    ]
+  },
+  "caotun": {
+    "city": "Caotun",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "Above Caotun, on the slopes of Pingding, stands a camphor of more than 500 years. A petition saved it from being boiled down for camphor, and in the 1980s gamblers came to read lottery numbers in the snakes on its trunk. At the end of 2024 a tree doctor came to look at it with the forestry agency, found a strangler fig on the trunk and had it marked for removal.",
+    "meta_description": "The Pingding Camphor above Caotun, Nantou: more than 500 years old and saved from the camphor trade by a petition.",
+    "question_meta": "The remarkable tree of Caotun is the Pingding Camphor, more than 500 years old, in the hills east of the town.",
+    "question_answer": "The tree to see near Caotun is the Pingding Camphor, more than 500 years old and about 32 metres high. It stands on public forest land in the hills east of the town and is free to visit.",
+    "question_context": "Neighbours have looked after this tree in turns. Whoever held a wooden tablet from the local Mazu temple lit incense and swept under it for ten days, then passed the tablet on. It is about 32 metres high. The forestry agency owns the ground and the township rents it as a small recreation area.\n\nWhen Taiwan went mad for illegal lottery numbers in the 1980s, gamblers travelled to this camphor to photograph snakes winding round the trunk and read winning digits in them. The trunk survived something worse before that. The Japanese administration meant to boil it down for camphor, and the head of the neighbourhood got up a petition that saved it. Foresters put the tree at more than 500 years, though people around Caotun call it a thousand. At the end of 2024 a tree doctor found a strangler fig growing on it for the second time and had it marked for removal.",
+    "oldest_tree_id": "cto_001",
+    "faq": [
+      {
+        "q": "How do I get there?",
+        "a": "It stands at Pingding in the hills east of Caotun. Local people walk up from the town in about 50 minutes."
+      },
+      {
+        "q": "How old is it?",
+        "a": "More than 500 years according to the forestry agency's visit in 2024. One estimate says 600."
+      }
+    ]
+  },
+  "nantou": {
+    "city": "Nantou",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "On the ridge road west of Nantou stands a camphor 7.1 metres round with a much smaller tree pressed against it. People called them mother and daughter until tree doctors found in 2019 that the two are different species. The camphor is about 25 metres high and between 250 and 300 years old, one of the last left on a hill that was once full of them.",
+    "meta_description": "The Mother and Daughter Trees of Nantou: a camphor 7.1 metres round and the small tree people took for her child.",
+    "question_meta": "The remarkable tree of Nantou is the mother of the Mother and Daughter Trees, a camphor 7.1 metres round on County Road 139.",
+    "question_answer": "The tree to see in Nantou is the camphor of the Mother and Daughter Trees, 7.1 metres round and 250 to 300 years old, beside County Road 139 in Fengshan. You can see it from the roadside for free.",
+    "question_context": "The hill was once called the camphor huts, after the trees that grew here. Nearly all of them were cut for camphor oil under Japanese rule. The camphor is number 6 on the county's list of protected trees. In 1996 the county built a wooden viewing deck around it, but the land is private and the deck came down again.\n\nFor generations people here saw a mother camphor with her daughter pressed against her side, and wondered why the daughter never grew up. In 2019 tree doctors came to treat the pair for rot and termites and found they are not related. The small one is an elaeocarpus, a different species altogether. The mother is 7.1 metres round and about 25 metres high, a survivor from the time this hill was called the camphor huts. Loggers cut the rest for camphor oil and are said to have left this one for fear of offending a god.",
+    "oldest_tree_id": "nto_001",
+    "faq": [
+      {
+        "q": "Are they really mother and daughter?",
+        "a": "No. The big tree is a camphor and the small one an elaeocarpus. Tree doctors confirmed it in 2019."
+      },
+      {
+        "q": "Can I walk up to the trees?",
+        "a": "You can see them well from the roadside. The ground belongs to a local family."
+      }
+    ]
+  },
+  "gukeng": {
+    "city": "Gukeng",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "Gukeng keeps two of the oldest bishop woods in Yunlin. The one in Xinzhuang has its own story house, and the one higher up in Zhanghu has most of the village for godchildren. Xinzhuang's is number one on the county's list of protected trees. Zhanghu's is said by the people who live around it to be over a thousand years old.",
+    "meta_description": "Gukeng's two ancient bishop woods: Xinzhuang's tree with its own story house, and the giant of Zhanghu in the hills.",
+    "question_meta": "Gukeng's remarkable trees are two bishop woods, one in Xinzhuang and one in Zhanghu, both thought to be around 500 years old or more.",
+    "question_answer": "The trees to see in Gukeng are two bishop woods. The one in Xinzhuang is 5.3 metres round and put at 450 to 500 years. The one in Zhanghu, in the hills, is about 25 metres high and at least as old. Both are free to see.",
+    "question_context": "The township library spent two years visiting 77 old trees and writing down what older residents knew about them. The bishop wood came up more often than any other kind.\n\nThis bishop wood has its own museum. The village of Xinzhuang first made a picture book about the tree, then built a small story house and a wishing pavilion next to it, with a tiger painted on the front as guard. Tree gods, unlike most gods, do not get a tiger of their own. The trunk was measured at 5.3 metres round in 1990, when the tree was put at 450 years. In 2008 Yunlin County made it number one on its list of protected trees.\n\nZhanghu means camphor lake, and hardly any old camphors are left there. The tree that outlived them is a bishop wood. Most of the village has been given to it as godchildren, a custom meant to make a child easier to raise, and people bring offerings at New Year, the Dragon Boat Festival and Mid-Autumn.",
+    "oldest_tree_id": "gkg_002",
+    "faq": [
+      {
+        "q": "Which one is older?",
+        "a": "Zhanghu, by local account. Residents say over 1,000 years, and the forestry agency said 500 or more."
+      },
+      {
+        "q": "What is the story house?",
+        "a": "A small building beside the Xinzhuang tree about its history, built by the village together with a wishing pavilion."
+      }
+    ]
+  },
+  "fenglin": {
+    "city": "Fenglin",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "The first settlers in this part of Fenglin named their hamlet after a bishop wood, and it is still standing. It is 5.7 metres round, about 300 years old, and has a small shrine at its foot. Sugar cane workers once kept an incense burner in a hollow among its roots. The road beside it carried their cane trains and is now one of the quieter ones in the township.",
+    "meta_description": "The Bishop Wood of Fenglin, Hualien: about 300 years old, 5.7 metres round, and the tree a hamlet was named after.",
+    "question_meta": "The remarkable tree of Fenglin is a bishop wood of about 300 years on Pinghe Road.",
+    "question_answer": "The tree to see in Fenglin is the old bishop wood on Pinghe Road in Nanping, 5.7 metres round, 20 metres high and about 300 years old. It stands beside the road and is free to visit.",
+    "question_context": "Pinghe Road was a light railway for sugar cane before the main highway was built. The traffic moved away and the tree was left on a quiet road among the fields. The county has 331 protected trees. The township has announced paths, signs and railings around this one, so that people can walk to it more easily.\n\nThe first settlers of this part of Fenglin named their hamlet after this tree: Jiadongjiao, the foot of the bishop wood. Pinghe Road, where it stands, was once a light railway for sugar cane. Under Japanese rule cane workers put an incense burner in a hollow among the roots and prayed there for a safe day. The hollow has since been buried by raised ground, and the shrine moved next to the trunk. The tree is 5.7 metres round, 20 metres high and thought to be the oldest in the township, at about 300 years.",
+    "oldest_tree_id": "fgl_001",
+    "faq": [
+      {
+        "q": "Where is it?",
+        "a": "Beside 31 Pinghe Road in Nanping, Fenglin."
+      },
+      {
+        "q": "How old is it?",
+        "a": "About 300 years, by the estimate used since the 1990s. It is thought to be the oldest tree in the township."
+      }
+    ]
+  },
+  "ligang": {
+    "city": "Ligang",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "Ligang once chose its mayor over a tree. The bishop wood beside Highway 22 was to be moved for a straighter road, the candidate who wanted to keep it won, and it is still there with a temple underneath. It is 5.7 metres round and more than 500 years old, the last of over a hundred that once grew around the village.",
+    "meta_description": "The Bishop Wood King of Ligang, Pingtung: more than 500 years old, and still in place because a mayor was elected to keep it.",
+    "question_meta": "The remarkable tree of Ligang is a bishop wood of more than 500 years beside Provincial Highway 22.",
+    "question_answer": "The tree to see in Ligang is the Bishop Wood King in Jiadong village, 5.7 metres round and more than 500 years old. It stands beside Provincial Highway 22 with Bao'an Temple under its branches, and it is free to visit.",
+    "question_context": "The village is named after the bishop woods that grew here, more than a hundred of them. This is the one that was spared. Its height was given as 15 to 16 metres when the county listed it in 1995. The temple keeps a register of the tree's godchildren, and it holds ties with other old bishop woods across Taiwan, in Puli, Mingjian, Changhua and Taichung.\n\nAn election was once fought over this tree. One candidate for mayor of Ligang wanted to straighten the highway and move the bishop wood out of the way. The other promised to leave it where it was, and won. It stands beside Provincial Highway 22 with a temple under its branches, 5.7 metres round. More than a hundred others of its kind used to grow around the village until the Japanese administration felled them and spared this one. Every year around Mid-Autumn hundreds of its godchildren come back to pay their respects.",
+    "oldest_tree_id": "lgg_001",
+    "faq": [
+      {
+        "q": "Where is it?",
+        "a": "In Jiadong village, beside Provincial Highway 22, next to Bao'an Temple."
+      },
+      {
+        "q": "When is it busiest?",
+        "a": "Around the Mid-Autumn Festival, when hundreds of the tree's godchildren come back."
+      }
+    ]
+  },
+  "taoyuan": {
+    "city": "Taoyuan",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "Taoyuan runs from the coast to the high mountains, and its two great trees show it. In Yangmei a camphor 7.3 metres round was saved by the end of a war. On Lalashan stand 24 numbered giants, and No. 5 turned out to be 2,000 years younger than visitors had been told. The researchers who took a core from it found an even older tree in the same grove.",
+    "meta_description": "Taoyuan's remarkable trees: the camphor of Yangmei, 7.3 metres round, and Giant No. 5 in the cypress grove of Lalashan.",
+    "question_meta": "Taoyuan's great trees are the camphor of Yangmei and the giant cypresses of Lalashan, where No. 5 is 848 years old.",
+    "question_answer": "The great trees of Taoyuan are the camphor of Yangmei, 7.3 metres round, and Giant No. 5 of Lalashan, a red cypress dated to 848 years. The camphor is free to visit. Lalashan is a national forest recreation area with an entrance fee.",
+    "question_context": "Big red cypresses are hard to date from outside, because several trees often fuse into one trunk. On Lalashan No. 3 is stouter than No. 4 and less than half its age.\n\nThe end of a war saved this camphor. Workmen had already moved the earth god's shrine out from under it, ready to fell it for the camphor the Japanese army wanted, when Japan surrendered. Most of the camphors between here and Miaoli had gone that way. The city's register has it at 7.3 metres round and 13.6 metres high. Local people say it is 750 years old. A mayor once came to tie a red sash around the trunk.\n\nFor decades visitors were told this red cypress was 2,800 years old. Then researchers took a core from it and brought it down to 848. The same work reshuffled the whole grove of 24 numbered giants on Lalashan, found by a university professor in 1973.",
+    "oldest_tree_id": "tyn_002",
+    "faq": [
+      {
+        "q": "How old are the giant trees of Lalashan?",
+        "a": "Core samples gave 848 years for No. 5 and 1,495 for No. 24, the oldest of the 24."
+      },
+      {
+        "q": "Is Lalashan free?",
+        "a": "No. It is a national forest recreation area and you pay to get in."
+      }
+    ]
+  },
+  "baisha": {
+    "city": "Baisha",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "On the windy island of Baisha in Penghu, one fig tree roofs the whole square in front of a temple. By tradition it washed ashore as a sapling from a shipwreck in 1673. It now covers more than 2,000 square metres. The first trunk has died and still stands in the square, tied with red cloth, while the rest of the tree goes on growing.",
+    "meta_description": "The Great Banyan of Tongliang in Baisha, Penghu: one tree from a 1673 shipwreck that shades an entire temple square.",
+    "question_meta": "The remarkable tree of Baisha is the Great Banyan of Tongliang, which covers more than 2,000 square metres.",
+    "question_answer": "The tree to see in Baisha is the Great Banyan of Tongliang, about 350 years old by tradition. It covers more than 2,000 square metres in front of Bao'an Temple and is free to visit.",
+    "question_context": "Penghu's winter monsoon keeps most trees low. This one grew outwards over a frame of beams, and its aerial roots became new trunks. The first trunk has died and the rest lives on. The square has stone tables and benches, and people from the village come to sit and talk in the shade.\n\nThe story goes that a merchant ship from Xiamen went down off this village in 1673 and one fig sapling washed ashore. A villager named Lin planted it. On an island where the winter wind keeps most trees small, it grew sideways, sending down close to a hundred aerial roots that became trunks of their own. Today it roofs the whole square in front of Bao'an Temple, more than 2,000 square metres of shade held up on concrete beams. The first trunk has died. It still stands, wrapped in red cloth beside a stone that tells the story, and the rest of the tree carries on without it.",
+    "oldest_tree_id": "phu_001",
+    "faq": [
+      {
+        "q": "How do I get there?",
+        "a": "Penghu buses run from Magong and stop at Tongliang Banyan, close to the Penghu Great Bridge."
+      },
+      {
+        "q": "Is the original trunk still there?",
+        "a": "Yes. It has died, but it still stands, tied with red cloth, to the right as you face the temple."
+      }
+    ]
+  }
+}

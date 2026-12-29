@@ -1,0 +1,59 @@
+{
+  "city": "Cuernavaca",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "An ahuehuete called El Gigante grows in Santa María Ahuacatitlán, a neighbourhood of Cuernavaca. The trunk is 14.6 metres round, and the city gives it an age of 500 years. It stands in a neighbourhood park beside a spring that has supplied the village for centuries. The park is named after its ahuehuetes and is free to visit. Cuernavaca put the tree on its list of notable trees in 2023.",
+  "meta_description": "El Gigante in Cuernavaca is an ahuehuete 14.6 metres round, beside the spring of Santa María Ahuacatitlán. The city gives it 500 years.",
+  "question_meta": "Cuernavaca's oldest known tree is El Gigante, an ahuehuete that the city gives an age of 500 years, with a trunk 14.6 metres round.",
+  "question_answer": "The oldest known tree in Cuernavaca is El Gigante, an ahuehuete in the Parque Los Ahuehuetes in Santa María Ahuacatitlán. The city attributes 500 years to it in its list of notable trees. The trunk is 14.6 metres round.",
+  "question_context": "The city council of Cuernavaca adopted its list of notable and heritage trees in May 2023. It gives El Gigante a trunk of 4.56 metres through and 14.6 metres round, a height of 20 metres and an attributed age of 500 years. The name is recent, because people have called the tree El Gigante since 2010. A spring rises at the entrance of the park and has supplied the village of Santa María Ahuacatitlán for centuries. Ahuehuete is the Mexican name for the Montezuma cypress, Taxodium mucronatum. In July 2026 the website Tamoanchan México wrote that works there, with concrete kerbs, levelling and sports courts, had not respected the roots. It is a public neighbourhood park on Calle Francisco Villa and there is no entry fee. The opening hours are not published, so go in the daytime. If you stand in front of it, add your photograph, and the next visitor can see how it is doing after the works.",
+  "faq": [
+    {
+      "q": "Where is El Gigante?",
+      "a": "In the Parque Los Ahuehuetes on Calle Francisco Villa, in Santa María Ahuacatitlán, a part of Cuernavaca."
+    },
+    {
+      "q": "How old is El Gigante?",
+      "a": "The city attributes 500 years to it. That is an attributed age and not a measured one."
+    }
+  ],
+  "hero_tree_id": "cva_001",
+  "oldest_tree_id": "cva_001",
+  "trees": [
+    {
+      "id": "cva_001",
+      "name": "El Gigante",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "roughly 500 years",
+      "girth_cm": 1460,
+      "height_m": 20,
+      "location": {
+        "address": "Parque Los Ahuehuetes, Calle Francisco Villa, Santa María Ahuacatitlán",
+        "latitude": 19.0125,
+        "longitude": -99.26389,
+        "neighbourhood": "Santa María Ahuacatitlán"
+      },
+      "story": "El Gigante grows beside a spring that has supplied the village of Santa María Ahuacatitlán for centuries. People have called this ahuehuete the giant since 2010. In 2023 Cuernavaca put it on its list of notable trees, with a trunk 14.6 metres round, a height of 20 metres and an attributed age of 500 years. In July 2026 the website Tamoanchan México wrote that works in the park, with concrete kerbs, levelling and sports courts, had not respected its roots.",
+      "how_to_recognise": "You can recognise it by the trunk, 14.6 metres round. It stands in the Parque Los Ahuehuetes in Santa María Ahuacatitlán, where the spring rises by the park entrance.",
+      "verified_sources": [
+        "https://cuernavaca.gob.mx/dmer/wp-content/uploads/2024/05/342.-ACUERDO-SO-AC-342-17-V-2023.-ACUERDO-DECLARATORIA-ARBOLES-NOTABLES-Y-PATRIMONIALES-CUERNAVACA.docx",
+        "https://tamoanchanmexico.com/el-gigante/",
+        "https://www.diariodemorelos.com/noticias/santa-mar-y-sus-ahuehuetes-centenarios"
+      ],
+      "official_register": {
+        "name": "Cuernavaca, Acuerdo SO/AC-342/17-V-2023, Árboles Notables y/o Patrimoniales",
+        "url": "https://cuernavaca.gob.mx/dmer/wp-content/uploads/2024/05/342.-ACUERDO-SO-AC-342-17-V-2023.-ACUERDO-DECLARATORIA-ARBOLES-NOTABLES-Y-PATRIMONIALES-CUERNAVACA.docx"
+      },
+      "access": "Free. This is a public neighbourhood park. Check the opening hours before you go.",
+      "location_precision": "approximate",
+      "verify_notes": "Official: trunk diameter 4.56 m, perimeter 14.60 m, height 20 m, attributed age 500, listed alive; coordinate 19°0'45\"N 99°15'50\"W (to the second). Nickname El Gigante since 2010 (Tamoanchan, 2026-07-25). Grows beside a spring that has supplied the village for centuries; spring is at the park entrance. Tamoanchan (July 2026) says park works (concrete kerbs, levelling, courts) did not respect the roots. Diario de Morelos calls it 'more than half a century' old, evidently an error. No free photo found. lifecheck: no dated observation nearby; alive rests on the 2023 register and the July 2026 article.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

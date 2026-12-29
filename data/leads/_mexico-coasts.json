@@ -1,0 +1,35 @@
+{
+ "leads": [
+  {
+   "name": "Two ceibas, Parque de las Carmelitas (Xoclán Canto)",
+   "town": "Mérida",
+   "reason": "declared heritage Nov 2024, but no coordinate for the park found (not in OSM by name) and no photo"
+  },
+  {
+   "name": "Ceiba number 100, colonia Mulsay",
+   "town": "Mérida",
+   "reason": "heritage declaration Sept 2025, no street or park named"
+  },
+  {
+   "name": "Ceiba, UADY Campus de Administración Central",
+   "town": "Mérida",
+   "reason": "declared 2026, 23 m; public access to the campus not shown, no exact spot"
+  },
+  {
+   "name": "Glorieta de los Ahuehuetes",
+   "town": "Mexico City",
+   "reason": "decreed May 2026 but 289 cm on a traffic glorieta: not judged worth a walk"
+  },
+  {
+   "name": "Ceiba, Av. Vallarta and Calle Nelson",
+   "town": "Guadalajara",
+   "reason": "comsoc.udg.mx page returns 404; no second source, no coordinate"
+  },
+  {
+   "name": "Ahuehuete at the entrance of Bosque Los Colomos II",
+   "town": "Guadalajara",
+   "reason": "only a search summary mentions it; source page 404"
+  }
+ ],
+ "blocked": []
+}

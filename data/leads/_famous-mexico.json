@@ -11,7 +11,8 @@
         "https://commons.wikimedia.org/wiki/File:%C3%81rbol_%22Pata_de_Elefante%22_en_Pachuca._02.jpg",
         "https://commons.wikimedia.org/wiki/File:%C3%81rbol_%22Pata_de_Elefante%22_en_Pachuca._03.jpg"
       ],
-      "status": "lead"
+      "status": "published",
+      "tree_id": "pch_001"
     },
     {
       "name": "Ceiba de Hernán Cortés, La Antigua, Veracruz",
@@ -22,9 +23,10 @@
         "https://commons.wikimedia.org/wiki/File:La_Ceiba_at_La_Antigua,_Veracruz.jpg",
         "https://commons.wikimedia.org/wiki/File:Veracruz,_La_Antigua_1986_07.jpg"
       ],
-      "status": "lead",
+      "status": "published",
       "species": "Ceiba (Ceiba sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
+      "species_basis": "genus read from the tree's own name; ask the reader which species",
+      "tree_id": "lat_001"
     },
     {
       "name": "El Guapo",
@@ -35,7 +37,8 @@
         "https://commons.wikimedia.org/wiki/File:ElGuapoMexicoCity_02.JPG",
         "https://commons.wikimedia.org/wiki/File:ElGuapoMexicoCity_03.JPG"
       ],
-      "status": "lead"
+      "status": "lead",
+      "verify_note": "2026-12-29: latest dated evidence that it stands is from 2022; needs a current look. Its Commons photographs are CC BY-SA 3.0, not usable."
     },
     {
       "name": "El Sargento",
@@ -46,7 +49,8 @@
         "https://commons.wikimedia.org/wiki/File:Big_tree_in_the_forest_of_Chapultepec,_Mexico_City,_Mexico,_ca.1900._(CHS-694).jpg",
         "https://commons.wikimedia.org/wiki/File:El_Sargento_-_Ancient_Tree_Trunk_-_Chapultepec_Park_-_Mexico_City_-_Mexico_(15236129050).jpg"
       ],
-      "status": "lead"
+      "status": "published",
+      "tree_id": "mex_011"
     },
     {
       "name": "El Árbol del Tule",
@@ -81,7 +85,8 @@
         "https://commons.wikimedia.org/wiki/File:%C3%81rbol_de_la_Amistad_con_vista_a%C3%A9rea_nocturna_a_la_ciudad_de_Quer%C3%A9taro.png",
         "https://commons.wikimedia.org/wiki/File:%C3%81rbol_de_la_Amistad_con_vista_a%C3%A9rea_nocturna_a_la_ciudad_de_Quer%C3%A9taro_2.png"
       ],
-      "status": "lead"
+      "status": "published",
+      "tree_id": "qro_001"
     },
     {
       "name": "Árbol de la Noche Triste",

@@ -187,6 +187,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/83/GR%C3%81OSP.jpg": {
+   "base": "aku_003-the-grey-poplar-of-brekkugata",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/abh_001-the-bildeiche-of-albertshausen.jpg": {
    "base": "abh_001-the-bildeiche-of-albertshausen",
    "widths": [
@@ -1900,6 +1906,18 @@
     1280
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b8/Songni_Jeongipumsong_Pine_Tree_%282%29.jpg": {
+   "base": "bun_001-the-jeongipum-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mistress_Pine_tree_in_Korea.jpg": {
+   "base": "bun_002-the-seowon-ri-pine-lady-pine",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/boi_002-the-moved-giant-sequoia-of-fort-boise-park.jpg": {
    "base": "boi_002-the-moved-giant-sequoia-of-fort-boise-park",
    "widths": [
@@ -3443,6 +3461,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6a/%EC%B2%98%EC%A7%84%EC%86%8C%EB%82%98%EB%AC%B4.jpg": {
+   "base": "chg_001-the-unmunsa-weeping-pine",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-9656ddd1.jpg": {
    "base": "cnx_001-yang-na-of-the-city-pillar-wat-chedi-luang-9656ddd1",
    "widths": [
@@ -4949,6 +4973,12 @@
   },
   "https://ancienttrees.app/photos/dnf_002-giant-sequoias-by-the-dunsfold-stones.jpg": {
    "base": "dnf_002-giant-sequoias-by-the-dunsfold-stones",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a0/Evropulerki.jpg": {
+   "base": "dyr_001-the-larch-of-skr-ur",
    "widths": [
     500
    ]
@@ -6781,6 +6811,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/cb/HellisgerdiTreArsins2017.jpg": {
+   "base": "hfj_001-the-beech-of-hellisger-i",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/28/H%C3%A4gerums_ek%2C_juni_2019a.jpg": {
    "base": "hgr_001-h-gerums-ek",
    "widths": [
@@ -6793,6 +6829,12 @@
     500,
     1000,
     1280
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/06/TA2007.jpg": {
+   "base": "hal_001-the-siberian-pine-of-m-rkin",
+   "widths": [
+    500
    ]
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/44/ND_650_Eibe_in_Bad_Goisern_0004.jpg": {
@@ -6915,6 +6957,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Timin_manty.jpg": {
+   "base": "hmk_001-timi-s-pine",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5d/Emancipation_Oak.jpg": {
    "base": "hmp_001-the-emancipation-oak",
    "widths": [
@@ -6991,6 +7039,12 @@
   },
   "https://ancienttrees.app/photos/hei_010-oak-on-the-drachenhoehlenweg.jpg": {
    "base": "hei_010-oak-on-the-drachenhoehlenweg",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a4/Heinolan_tsaarinpoppeli.jpg": {
+   "base": "hnm_001-the-tsar-s-poplar",
    "widths": [
     500
    ]
@@ -7525,6 +7579,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/25/Ginkgo_biloba_in_Incheon%2C_Korea.jpg": {
+   "base": "inc_001-the-jangsu-dong-ginkgo",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/59/Villapalen_p%C3%A5_Letnes_1.jpg": {
    "base": "idr_001-the-wild-apple-of-letnes",
    "widths": [
@@ -7809,6 +7869,12 @@
   },
   "https://ancienttrees.app/photos/jju_001-600-year-old-ginkgo-of-jeonju-hanok-village.jpg": {
    "base": "jju_001-600-year-old-ginkgo-of-jeonju-hanok-village",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cygnaeuksen_tammi_2.jpg": {
+   "base": "jyv_001-the-cygnaeus-oak",
    "widths": [
     500
    ]
@@ -12482,6 +12548,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3b/SandfellTreArsins2015.jpg": {
+   "base": "orf_001-the-rowan-of-sandfell",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/orc_001-the-baobab-in-the-field-at-orchha-7bc25f53.jpg": {
    "base": "orc_001-the-baobab-in-the-field-at-orchha-7bc25f53",
    "widths": [
@@ -14018,6 +14090,12 @@
     1000
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/94/Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg": {
+   "base": "rey_005-the-poplar-of-h-kot",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/e/e6/20240727_Oude_Linde_Achterberg_01.jpg": {
    "base": "rhe_002-the-lime-of-achterberg",
    "widths": [
@@ -15076,6 +15154,12 @@
   },
   "https://ancienttrees.app/photos/sev_045-olive-of-the-virgen-del-roc-o-hospital.jpg": {
    "base": "sev_045-olive-of-the-virgen-del-roc-o-hospital",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/28/Tr%C3%A9_%C3%A1rsins_2004.jpg": {
+   "base": "sys_002-the-twisted-larch-of-sey-isfj-r-ur",
    "widths": [
     500
    ]
@@ -18289,6 +18373,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ginkgo_Tree_of_Bangye-ri%2C_Summer.jpg": {
+   "base": "wnj_001-the-bangye-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/wdd_001-the-methuselah-tree-74724432.jpg": {
    "base": "wdd_001-the-methuselah-tree-74724432",
    "widths": [
@@ -18447,6 +18537,12 @@
   },
   "https://ancienttrees.app/photos/yel_001-petrified-tree.jpg": {
    "base": "yel_001-petrified-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/74/260801_Yeongwol_Real_rism_09.jpg": {
+   "base": "ygw_001-the-gwaneum-pine-of-cheongnyeongpo",
    "widths": [
     500
    ]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "fi_c_1",
+  "name": "Keisarinmänty (Emperor's Pine)",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "place": "Hämeenlinna",
+  "place_lat": 60.9959,
+  "place_lng": 24.4643,
+  "age_estimate": "roughly 400 years",
+  "age_min": 300,
+  "age_max": 450,
+  "girth_cm": 496,
+  "height_m": 11.5,
+  "location": {
+   "address": "Pikku-Parola, off Varikontie, Hämeenlinna",
+   "latitude": 61.0156711,
+   "longitude": 24.391871,
+   "neighbourhood": "Pikku-Parola"
+  },
+  "verified_sources": [
+   "https://yle.fi/a/74-20245886",
+   "https://fi.wikipedia.org/wiki/Keisarinm%C3%A4nty"
+  ],
+  "access": "Free. Stands by an old field track at the edge of farmland, right against the Parolannummi military area (do not enter; rifle fire may be heard). No signs or marked path (Yle, Nov 2026). The service roads from the north are private.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "The living tree is the one of the stories: Yle (10.11.2026) reports it alive ('still full of life'), about 400 years, standing in place since before Gustav III ate in its shade in 1783. Named when Alexander II came in 1863 and a large celebration was held at its foot, J.V. Snellman among the guests (Yle). fi.wikipedia adds Alexander I 1819 and dates Alexander II's visit 29 July 1863; earlier names King's Pine and Dragoon's Pine (a dragoon is said to have hidden his unit's flag in a hollow in 1808, tradition). Yle calls it Finland's thickest 400-year-old forest pine, girth nearly 5.5 m (wikipedia 548 cm); Dendrological Society measured 496 cm at 0.7 m (recorded), crown 17-20 m, height 11.5 m. Recognise: low squat pine, trunk forks about 1 m up, branches reach almost to the ground, plated bark. Protected 1957 (wikipedia, DS, OSM) vs 1959 by Hämeenlinna lyceum boys (Yle). In 2026 an electricity substation and industrial lots are being built about 100 m away; the tree itself is outside the plan. Pin: OSM natural=tree node 5401664657, matches Wikidata."
+ },
+ {
+  "id": "fi_c_2",
+  "name": "Timin mänty (Timi's Pine)",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "place": "Hämeenkyrö",
+  "place_lat": 61.6365,
+  "place_lng": 23.1967,
+  "age_estimate": "roughly 400 years",
+  "age_min": 350,
+  "age_max": 450,
+  "location": {
+   "address": "Timintie 257, 39100 Hämeenkyrö",
+   "latitude": 61.644247,
+   "longitude": 23.2621847,
+   "neighbourhood": "Timi"
+  },
+  "verified_sources": [
+   "https://visittampere.fi/en/destination/timis-pine/",
+   "https://fi.wikipedia.org/wiki/Timin_m%C3%A4nty",
+   "https://visitlakelandfinland.com/?p=15448"
+  ],
+  "access": "Free, all year (Visit Lakeland, listed by Hämeenkyrö municipality), at the end of Timintie by the forest edge. The service road beside it is private.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "About 400 years, based on drilling (Visit Tampere, municipality text); possibly the oldest pine in Pirkanmaa (same; fi.wikipedia says the same with 'probably'). Alive: municipality photo captioned summer 2024 on Visit Tampere; iNaturalist plant record 'at Timi's pine' 9 July 2023 (171929116). Probably a sacred tree of the old Finns (Visit Tampere, wikipedia citing Finnish Nature Conservation Association). Toothache cure: the gum was poked with a stick until it bled, then the stick was struck into the pine, moving the ache into the tree (Visit Tampere; do not encourage). Bear skulls and coloured ribbons were reportedly found on its branches; bear skulls and coins in a crack at least into the 1930s (fi.wikipedia citing Puiden kansa). Protected with its roots 1966 (fi and en wikipedia). Photo caption mentions an 1890s picture of it. No girth found. Pin: OSM natural=tree node 8268077179, matches Wikidata within 10 m."
+ },
+ {
+  "id": "fi_c_3",
+  "name": "Tsaarinpoppeli (Tsar's Poplar)",
+  "species": "Tsar's Poplar (Populus × petrowskiana)",
+  "place": "Heinola",
+  "place_lat": 61.2036,
+  "place_lng": 26.0322,
+  "age_estimate": "not documented",
+  "girth_cm": 637,
+  "height_m": 34.5,
+  "location": {
+   "address": "Rantapuisto, near Torikatu, 18100 Heinola",
+   "latitude": 61.200789,
+   "longitude": 26.0309935,
+   "neighbourhood": "Rantapuisto"
+  },
+  "verified_sources": [
+   "https://www.heinola.fi/wp-content/uploads/2026/05/heinola-paketti-kesaoppaille-2026.pdf",
+   "https://fi.wikipedia.org/wiki/Tsaarinpoppeli_(Heinola)",
+   "https://www.heinola.fi/hyvinvointi-ja-vapaa-aika/museot/heinola-250-promenadi/rantapuisto/"
+  ],
+  "access": "Free, public riverside park in the town centre, open all year.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Called Finland's largest tree (Heinola's 2026 summer guide; fi.wikipedia citing Ilta-Sanomat). Guide: 865 cm round at the base, 637 cm at 1.5 m, 34.5 m tall. Crown 23 m, trunk volume over 30 cubic metres counting the main trunk and seven giant limbs, each the size of an ordinary tree (wikipedia). Laser scan 2011 (outinthenature, a blog, not counted as source). Survived the 1901 Kymijoki flood (wikipedia); the city's park page says the park was largely replanted after the 1899-1900 floods, that old trees such as a large poplar still grow there, and that the large poplars on the main avenue date from the replanting: do not state an age. Alive: in the city's 2026 guide as a sight. Pin: OSM natural=tree node 2318283867 tagged Tsaarinpoppeli."
+ },
+ {
+  "id": "fi_c_4",
+  "name": "Viikinsaari Linden (Viikinsaaren laivarannan lehmus)",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "place": "Tampere",
+  "place_lat": 61.4981,
+  "place_lng": 23.761,
+  "age_estimate": "not documented",
+  "location": {
+   "address": "Viikinsaari boat landing, Pyhäjärvi, Tampere",
+   "latitude": 61.484418,
+   "longitude": 23.6989582,
+   "neighbourhood": "Viikinsaari"
+  },
+  "verified_sources": [
+   "https://data.tampere.fi/data/en_GB/dataset/tampereen-luonnonmuistomerkit"
+  ],
+  "official_register": {
+   "name": "City of Tampere natural monuments (Tampereen luonnonmuistomerkit), no. 95/321/yvi 343",
+   "url": "https://data.tampere.fi/data/en_GB/dataset/tampereen-luonnonmuistomerkit"
+  },
+  "access": "Public recreation island; 20-minute ferry from Laukontori, Tampere (paid, Hopealinjat, summer season). The tree is by the landing.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Register only. Decision 4 May 1995 protected two large small-leaved limes at the Viikinsaari boat landing with their roots; the smaller fell 15 July 2010 and its protection was lifted 6 October 2010, so one remains. No girth, height or age. Alive not directly shown: iNaturalist activity at the spot 15 June 2024 is of another plant; OSM maps the tree as a natural monument. Pin: OSM natural=tree node named Viikinsaaren laivarannan lehmus, next to the ferry pier. Ferry season not checked against a timetable."
+ }
+]

@@ -1,0 +1,67 @@
+{
+  "city": "Hafnarfjörður",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Hafnarfjörður is built on lava, a short way south of Reykjavik. Its park, Hellisgerði, was begun in 1922 among the rocks, and a beech has grown there since about 1927. Very few beeches grow in Iceland. The one to look for stands at the north-western end of the park, beside the street Skúlaskeið, with a small sign in front of it.",
+  "meta_description": "A beech has grown among the lava rocks of Hellisgerði park in Hafnarfjörður since about 1927. It was Iceland's Tree of the Year in 2017.",
+  "hero_tree_id": "hfj_001",
+  "oldest_tree_id": "hfj_001",
+  "question_meta": "The most remarkable tree in Hafnarfjörður is the beech of Hellisgerði park, planted about 1927 and Iceland's Tree of the Year in 2017.",
+  "question_answer": "The most remarkable tree in Hafnarfjörður is the beech in Hellisgerði, planted about 1927. The park is public and free.",
+  "question_context": "Hellisgerði was the idea of Magni, a society founded in Hafnarfjörður in December 1920 with eighteen members. It began the park in 1922. In the spring of 1924 it took on Ingvar Gunnarsson as keeper, and he looked after the place until he died in 1961. He had no training in growing trees, and went to the few people in the country who did.\n\nThe beeches are dated by a visitor. In August 1929 the newspaper Tíminn printed an account of the park by Ragnar Ásgeirsson, who listed horse chestnut, ash, elm, maple and beech, and wrote that they had done well there for two years.\n\nThere are four old beeches. The one that became Tree of the Year stands at the north-western end, beside the street Skúlaskeið. In July 2017 it was 9.05 metres high and 1.3 metres round. It is not the tallest in Iceland: a beech at Laufásvegur 43 in Reykjavik was measured at thirteen metres in 2008. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "Do beech trees grow in Iceland?",
+      "a": "A few do. The summers are short and cool for them. There are four old ones in Hellisgerði park in Hafnarfjörður."
+    },
+    {
+      "q": "Is Hellisgerði free?",
+      "a": "Yes, it is a public park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hfj_001",
+      "name": "The Beech of Hellisgerði",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "about 100 years",
+      "age_min": 99,
+      "age_max": 105,
+      "girth_cm": 130,
+      "height_m": 9.05,
+      "location": {
+        "address": "Hellisgerði park, near Skúlaskeið, Hafnarfjörður",
+        "latitude": 64.071612,
+        "longitude": -21.959565,
+        "neighbourhood": "Hafnarfjörður"
+      },
+      "story": "Beech wants a longer, warmer summer than Iceland has to give, and very few grow here. This one has managed among the lava rocks of Hellisgerði, a park the town's Magni society began in 1922. A newspaper report of August 1929 already lists beech among its trees and says they had grown there for two years, which puts the planting in 1927. It was 9.05 metres high when it became Iceland's Tree of the Year in 2017. There are four old beeches in the park, and this is the one at the north-western end.",
+      "how_to_recognise": "You can recognise it by the small sign in front of it, at the north-western end of the park beside Skúlaskeið, with the lava rocks behind.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2019/02/ta2017.pdf",
+        "https://www.skog.is/2017-european-beech/"
+      ],
+      "access": "Free, a public park in the centre of town.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "published coordinate",
+        "ref": "https://goo.gl/maps/4vAnNdPQrKxpi7i59 (Icelandic Forestry Association)",
+        "date": "2017-07-29"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "9.05 m, 1.3 m round (2017). Planting year derived in the article from Ragnar Asgeirsson in Timinn, 3 August 1929. Pin is the association's marker 64.0716118,-21.9595654, kept approximate because four old beeches stand in the park.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/HellisgerdiTreArsins2017.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Rfreysteins, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:HellisgerdiTreArsins2017.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 2664,
+        "taken_month": 7,
+        "taken_month_basis": "the file page date, 2017-07-29",
+        "season_seen": "green"
+      }
+    }
+  ]
+}

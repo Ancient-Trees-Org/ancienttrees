@@ -1,0 +1,61 @@
+{
+  "city": "Ligang",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "Ligang once chose its mayor over a tree. The bishop wood beside Highway 22 was to be moved for a straighter road, the candidate who wanted to keep it won, and it is still there with a temple underneath. It is 5.7 metres round and more than 500 years old, the last of over a hundred that once grew around the village.",
+  "meta_description": "The Bishop Wood King of Ligang, Pingtung: more than 500 years old, and still in place because a mayor was elected to keep it.",
+  "question_meta": "The remarkable tree of Ligang is a bishop wood of more than 500 years beside Provincial Highway 22.",
+  "question_answer": "The tree to see in Ligang is the Bishop Wood King in Jiadong village, 5.7 metres round and more than 500 years old. It stands beside Provincial Highway 22 with Bao'an Temple under its branches, and it is free to visit.",
+  "question_context": "The village is named after the bishop woods that grew here, more than a hundred of them. This is the one that was spared. Its height was given as 15 to 16 metres when the county listed it in 1995. The temple keeps a register of the tree's godchildren, and it holds ties with other old bishop woods across Taiwan, in Puli, Mingjian, Changhua and Taichung.\n\nAn election was once fought over this tree. One candidate for mayor of Ligang wanted to straighten the highway and move the bishop wood out of the way. The other promised to leave it where it was, and won. It stands beside Provincial Highway 22 with a temple under its branches, 5.7 metres round. More than a hundred others of its kind used to grow around the village until the Japanese administration felled them and spared this one. Every year around Mid-Autumn hundreds of its godchildren come back to pay their respects.",
+  "oldest_tree_id": "lgg_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "In Jiadong village, beside Provincial Highway 22, next to Bao'an Temple."
+    },
+    {
+      "q": "When is it busiest?",
+      "a": "Around the Mid-Autumn Festival, when hundreds of the tree's godchildren come back."
+    }
+  ],
+  "hero_tree_id": "lgg_001",
+  "trees": [
+    {
+      "id": "lgg_001",
+      "name": "The Bishop Wood King of Ligang",
+      "species": "Bishop Wood (Bischofia javanica)",
+      "age_estimate": "roughly 520 to 560 years",
+      "age_min": 520,
+      "age_max": 560,
+      "girth_cm": 570,
+      "height_m": 16,
+      "location": {
+        "address": "67-1 Jiadong Road, Jiadong, Ligang Township, Pingtung County, Taiwan",
+        "latitude": 22.776705,
+        "longitude": 120.522164,
+        "neighbourhood": "Jiadong"
+      },
+      "story": "An election was once fought over this tree. One candidate for mayor of Ligang wanted to straighten the highway and move the bishop wood out of the way. The other promised to leave it where it was, and won. It stands beside Provincial Highway 22 with a temple under its branches, 5.7 metres round. More than a hundred others of its kind used to grow around the village until the Japanese administration felled them and spared this one. Every year around Mid-Autumn hundreds of its godchildren come back to pay their respects.",
+      "how_to_recognise": "You can recognise it by the wide dark crown right beside Highway 22, with the small Bao'an Temple built in underneath it.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/里港茄苳尊王",
+        "https://web.archive.org/web/20191211113633/http://news.e2.com.tw/big5/2008-9/8542310.htm"
+      ],
+      "access": "Free. Beside Provincial Highway 22, next to Bao'an Temple.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E9%87%8C%E6%B8%AF%E8%8C%84%E8%8B%B3%E5%B0%8A%E7%8E%8B.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%87%8C%E6%B8%AF%E8%8C%84%E8%8B%B3%E5%B0%8A%E7%8E%8B.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "5.7 m round, 15 to 16 m high and 530 years when listed in 1995 (Wikipedia); 520 years in a 2008 local report. Photograph December 2019.",
+      "curation_status": "flagged"
+    }
+  ]
+}

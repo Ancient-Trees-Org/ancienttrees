@@ -1,0 +1,68 @@
+{
+  "city": "Gangjin",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gangjin is a county on the south coast of South Korea, and celadon was fired here in the Goryeo period. Near the old kilns, by the road in front of Dangjeon village, stands a muku tree with six stems and a girth of about ten metres. It is thought to be about 300 years old. The village has long held it sacred, and a woodcutter who cut one of its branches is said to have died suddenly. The tree is free to visit.",
+  "meta_description": "A sacred muku tree with six stems in Gangjin, South Korea, about 300 years old, beside the old celadon kilns at Sadang-ri.",
+  "hero_tree_id": "gjn_001",
+  "oldest_tree_id": "gjn_001",
+  "question_meta": "The oldest mapped tree in Gangjin, South Korea, is the muku tree of Sadang-ri, estimated at about 300 years and about ten metres round.",
+  "question_answer": "The oldest tree we have mapped in Gangjin is the muku tree of Sadang-ri, estimated at about 300 years. It stands beside the road in front of Dangjeon village in Daegu-myeon and is free to visit.",
+  "question_context": "The muku tree is a relative of the elms that grows in the warmer parts of Korea, near streams and villages. It copes well with salt wind, which is why it was often planted as a windbreak near the sea. The one at Sadang-ri has six stems, and by one account they grew up after an older trunk broke in a storm about 300 years ago. The national register gives it 18.8 metres high and 10.5 metres round, while a county figure for the girth is 9.7 metres. It has been a Natural Monument since 1962. The tree grows near kilns where Goryeo celadon was made, and the heritage service thinks the potters looked after it. Later the village did. People told of a woodcutter who cut a branch and died suddenly, and they held a rite for the tree that brought the whole village together. The rite stopped for a time and has since been taken up again. You can park in the small space next to the tree, and there is no ticket.",
+  "faq": [
+    {
+      "q": "How old is the muku tree of Sadang-ri?",
+      "a": "About 300 years, according to the estimate in South Korea's national heritage register."
+    },
+    {
+      "q": "How big is it?",
+      "a": "The register gives 18.8 metres high and 10.5 metres round, spread over six stems. A county figure puts the girth at 9.7 metres."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes, for free. It stands at the roadside in front of Dangjeon village, with a small parking space next to it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gjn_001",
+      "name": "The Sadang-ri Muku Tree",
+      "species": "Muku Tree (Aphananthe aspera)",
+      "age_estimate": "about 300 years",
+      "age_min": 300,
+      "age_max": 400,
+      "age_basis": "source",
+      "girth_cm": 1050,
+      "height_m": 18.8,
+      "location": {
+        "address": "51-1 Sadang-ri, Daegu-myeon, Gangjin",
+        "latitude": 34.508274,
+        "longitude": 126.805956,
+        "neighbourhood": "Dangjeon village, Daegu-myeon, by the celadon kiln site"
+      },
+      "story": "A woodcutter who cut a branch from this muku tree is said to have dropped dead, and the village has treated it as sacred since. It stands by the road in front of Dangjeon village, near the kilns where Goryeo celadon was once fired, and the heritage service thinks the potters' care is why it is still here. Its age is estimated at about 300 years. By one account an older trunk broke in a storm around that time and the six stems you see now grew up from it. The tree measures 10.5 metres round in the national register, though a county figure says 9.7. The village rite for the tree stopped for a while and is held again.",
+      "how_to_recognise": "You can recognise it by its six stems rising from one enormous base, about ten metres round. It stands right beside the road in front of Dangjeon village, with a small parking space next to it.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600350000",
+        "https://blog.naver.com/modu1029/224342091323",
+        "https://blog.naver.com/sinopark/224373632445",
+        "https://blog.naver.com/jvj24601/224509454967",
+        "https://www.openstreetmap.org/node/7576780298"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 35 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600350000"
+      },
+      "access": "Free; at the roadside by the village, small parking space next to the tree.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: visitor posts July, August and December 2026. Six stems; register girth 10.5 m, county figure quoted by a blog 9.7 m and height 19 m. Among the thickest muku trees in Korea (blog claim). Encyclopaedia: original trunk broke in a storm about 300 years ago and the six shoots grew from it. Stands near Goryeo celadon kilns. Legend: a woodcutter who cut a branch died suddenly. Rite held again (register text). OSM tree node 28 m, Wikipedia about 37 m from register point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

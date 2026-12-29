@@ -22,7 +22,7 @@
     },
     {
       "q": "Are Reykjavik's remarkable trees free to visit?",
-      "a": "Yes, all four stand in public parks, a public cemetery, or on a public street corner, with no charge to see them."
+      "a": "Yes. Most stand in public parks, a public cemetery, a national forest or on a street corner. The poplar at Garðastræti is in a private garden and is seen from the lane. None of them costs anything to see."
     }
   ],
   "trees": [
@@ -219,6 +219,82 @@
       },
       "girth_cm": 74,
       "height_m": 12.2
+    },
+    {
+      "id": "rey_005",
+      "name": "The Poplar of Hákot",
+      "species": "Black Cottonwood (Populus trichocarpa)",
+      "age_estimate": "about 72 years",
+      "age_min": 70,
+      "age_max": 75,
+      "girth_cm": 180,
+      "height_m": 17.5,
+      "location": {
+        "address": "Garðastræti 11a (Hákot), Reykjavik",
+        "latitude": 64.148749,
+        "longitude": -21.943385,
+        "neighbourhood": "Grjótaþorp"
+      },
+      "story": "One morning in July 1986 the woman who lived at Hákot woke late and saw that builders had cut down every tree next door except this poplar. She ran out in her nightdress shouting stop. They gave her three hours to reach the city's head gardener. At noon she heard a thud. They had dug the tree up with its roots and dropped it on her plot. The gardener arrived just then and made them plant it properly, and she watered it until the frost came in November. It was some thirty years old at the time. In 2016 it stood 17.5 metres high and was Iceland's Tree of the Year.",
+      "how_to_recognise": "You can recognise it as the tall poplar beside the little white house Hákot, behind a low dark fence, towering over the roofs of Grjótaþorp.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2019/02/ta2016.pdf",
+        "https://www.skog.is/2016-black-cottonwood/",
+        "https://heidmork.is/borgartre-og-tre-arsins-i-reykjavik/"
+      ],
+      "access": "In a private garden. Look over the fence from the lane.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "photograph GPS",
+        "ref": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg",
+        "date": "2017-08-07"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "17.5 m, 180 cm at breast height, 2016. Told by the owner herself in the 2016 article; no name on the page. Planted between 1952 and 1956 most likely. Pin: the association's marker (64.1487552,-21.943396) and the GPS of the Commons photograph (64.148743,-21.943376) agree within 2 m.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Vera de Kok, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg",
+        "status": "approved",
+        "width": 3480,
+        "height": 4640,
+        "taken_month": 8,
+        "taken_month_basis": "Exif date, 2017-08-07",
+        "season_seen": "green"
+      }
+    },
+    {
+      "id": "rey_006",
+      "name": "The Crown Prince's Ash",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "about 60 years",
+      "age_min": 59,
+      "age_max": 64,
+      "girth_cm": 94,
+      "height_m": 15.1,
+      "location": {
+        "address": "Mógilsá forestry research station, below Mount Esja, Reykjavik",
+        "latitude": 64.2089,
+        "longitude": -21.7057,
+        "neighbourhood": "Mógilsá, Esja"
+      },
+      "story": "Harald of Norway planted this ash in 1967, when he was still crown prince. He had come to open the forestry research station at Mógilsá, built with money the Norwegian people gave Iceland in thanks for its help during the war. Ash is fussy about warmth and shelter and is not common here, but this one has reached 15.1 metres. King Harald died on 28 August 2026. Less than a month later the ash was named Iceland's Tree of the Year in his memory.",
+      "how_to_recognise": "You can recognise it by the sign put up beside it in September 2026, which names it as Tree of the Year. It stands by the research station at Mógilsá.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2026/12/TA2026.pdf",
+        "https://island.is/s/land-og-skogur/frett/konunglegur-askur"
+      ],
+      "access": "Free, in the national forest at Mógilsá, about 20 kilometres from the centre of Reykjavik, near the car parks for the walk up Esja.",
+      "location_precision": "approximate",
+      "curation_status": "ai_generated",
+      "verify_notes": "15.1 m, about 30 cm diameter, 22 September 2026. The station opened on 15 August 1967. The gift was handed over by King Olaf V in 1961. Pin approximate, at the station; no published position for the tree.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

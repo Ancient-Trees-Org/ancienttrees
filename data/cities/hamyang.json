@@ -1,0 +1,66 @@
+{
+  "city": "Hamyang",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Hamyang is a county in the south of South Korea, and its old pine has a name that promises more than one tree. Gusong means nine pines. It is a single red pine beside a stream at Mokhyeon-ri that split into nine limbs close to the ground, of which seven are still alive. The Jinyang Jeong family are said to have planted it about 300 years ago, when they were the first to settle in the village. It stands about 500 metres from the road.",
+  "meta_description": "The Nine Pine of Hamyang, South Korea, is one tree that split into nine limbs. Seven are left, beside a stream at Mokhyeon-ri.",
+  "hero_tree_id": "hyn_001",
+  "oldest_tree_id": "hyn_001",
+  "question_meta": "The oldest mapped tree in Hamyang, South Korea, is the Nine Pine of Mokhyeon-ri, one tree with many limbs, about 300 years old.",
+  "question_answer": "The oldest tree we have mapped in Hamyang is the Nine Pine of Mokhyeon-ri, called Gusong in Korean and estimated at about 300 years. It stands beside a stream in Hyucheon-myeon, about 500 metres from the road.",
+  "question_context": "Most red pines grow one trunk and branch high up. The Nine Pine divides almost at the ground, a form that Koreans call bansong and that is uncommon among pines. Nine limbs gave it its name, and two of them have since died. At chest height the tree is three stems, 2.1, 1.7 and 3.4 metres round, and the whole is 11.2 metres high. The planting is part of the history of Mokhyeon-ri. The Jinyang Jeong family are said to have put the pine in the ground when they came to live here about 300 years ago, as the first people of the village. That link with the founding of the village is one of the reasons it was made a Natural Monument in 1988. The other is its shape, which the heritage service calls beautiful. The Korean tourist board describes the tree as healthy, though that page carries no date. To see it, leave the road and go about 500 metres to the stream where it grows. It stands outdoors, and we have found no ticket or opening hours.",
+  "faq": [
+    {
+      "q": "Why is it called the Nine Pine?",
+      "a": "Because it split into nine limbs near the ground. Two have died, so you will count seven."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 300 years, according to the estimate in the national heritage register."
+    },
+    {
+      "q": "Where does it stand?",
+      "a": "Beside a stream at Mokhyeon-ri in Hyucheon-myeon, Hamyang, about 500 metres from the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hyn_001",
+      "name": "The Mokhyeon-ri Nine Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "age_basis": "source",
+      "girth_cm": 340,
+      "height_m": 11.2,
+      "location": {
+        "address": "854 Mokhyeon-ri, Hyucheon-myeon, Hamyang",
+        "latitude": 35.48029,
+        "longitude": 127.753029,
+        "neighbourhood": "Mokhyeon-ri, Hyucheon-myeon"
+      },
+      "story": "The name Gusong means nine pines, but this is one tree. It split into nine limbs close to the ground. Two have died and seven are left. It grows beside a stream at Mokhyeon-ri, about 500 metres from the road, and is said to have been planted some 300 years ago by the Jinyang Jeong family, the first to settle in the village.",
+      "how_to_recognise": "You can recognise it by the way it divides close to the ground into seven living limbs, like a group of pines on one foot. It stands beside the stream at Mokhyeon-ri, about 500 metres from the road.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803580000",
+        "https://ko.wikipedia.org/wiki/%ED%95%A8%EC%96%91_%EB%AA%A9%ED%98%84%EB%A6%AC_%EA%B5%AC%EC%86%A1",
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=b6ae71c3-6ab1-45ec-9228-bf0c4d95dee7"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 358 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803580000"
+      },
+      "access": "Free, outdoors beside a stream, about 500 metres off the road.",
+      "location_precision": "confirmed",
+      "verify_notes": "Gusong = nine pines: it split into nine limbs low down, two have died, seven remain. Girth given is the largest of three stems at chest height (2.1, 1.7 and 3.4 m). Said to have been planted about 300 years ago by the Jinyang Jeong family who first settled the village. A multi-stemmed pine form (bansong). No dated 2025 or 2026 sign found; visitkorea (undated) calls it healthy; register record updated January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
