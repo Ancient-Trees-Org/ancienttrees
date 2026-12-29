@@ -1599,7 +1599,10 @@
    ],
    "updated_at": "2026-12-29T17:10:01.325422+00:00",
    "flagged": "2026-12-29T17:12:07",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "A champion claim the writer heard second-hand; no source for it, so it stays their note and out of our fields and story (already recorded in verify_notes).",
+   "closed": "2026-12-29"
   }
  }
 }

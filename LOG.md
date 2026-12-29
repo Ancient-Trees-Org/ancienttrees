@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 reader judge: Campo nell'Elba's first tree, a cypress grown into a stone wall
+
+- **What changed in the product:** Campo nell'Elba, on the island of Elba, is a new place on the map. Its one tree is a reader's: campo-nell-elba/cne_001, "The Cypress in the Wall at Sant'Ilario". It is a Mediterranean cypress in a row behind a dry-stone wall on the hillside above Sant'Ilario in Campo, and its fluted grey trunk has grown out over the wall and pushed through it. The reader's photograph leads; it is seen from the lane. The story says only that and where it stands. No girth, height or age is known. Titles are in eight languages.
+- The pin is the reader's own, placed by hand, so it is approximate. OpenStreetMap shows only dirt tracks and footpaths within 400 m of it, while the photograph shows a paved lane, so the pin may be some way off. The page says the pin marks the area, and the reader is asked where it stands by the standard mail after it goes live. I had no aerial imagery to match the wall against.
+- Note check on the Dickerson sycamore ("biggest tree in Maryland, I was told") closed `holds`: it is hearsay with no source, so it stays the reader's note. That note is now marked read.
+- Nothing else waited: no reports, reader edits, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
+
 ## 2026-12-29 reader judge: Dickerson's first tree, a sycamore on the Potomac bank
 
 - **What changed in the product:** Dickerson, Maryland, is a new place on the map. Its one tree is a reader's: dickerson/dck_001, "The Sycamore on the Potomac at Dickerson". It is an American sycamore on the river bank in Dickerson Conservation Park (Montgomery Parks), between the Potomac and the C&O Canal towpath. The pin is confirmed from the photograph's own location. OpenStreetMap puts it inside the county park, so it is public ground. The reader's trunk photograph leads, and their look up into the white crown is in the gallery. The river view was left out because it shows no one tree. The story says only where it stands and what a sycamore is. No girth, height or age is known. Titles are in eight languages.

@@ -26945,9 +26945,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: a row of tall Mediterranean cypresses behind a dry-stone wall along a lane; the nearest has a massive grey, fluted, mossy trunk that has grown out over the wall and through it, its crown thin and partly bare above ivy, the other cypresses dense and dark; a paved lane at the foot, low winter sun, daylight, colour. Live as campo-nell-elba/cne_001 under the closed list; pin approximate (placed by hand).",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "campo-nell-elba/cne_001"
   }
  ]
 }

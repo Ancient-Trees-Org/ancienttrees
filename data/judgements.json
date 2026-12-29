@@ -852,6 +852,31 @@
    "agreed": null
   },
   {
+   "id": "lead:3343d2b8-d7d5-4946-b099-f6cef5b370b9",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Un albero a Campo nell'Elba",
+   "city": null,
+   "species": null,
+   "photo": "p_55427cc2fd831acf88d840a0/3343D2B8-D7D5-4946-B099-F6CEF5B370B9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A Mediterranean cypress whose huge fluted trunk has grown out over and through a dry-stone wall along a lane above Sant'Ilario in Campo, Elba; seen from the lane. Live as campo-nell-elba/cne_001 with an approximate pin (placed by hand, no paved lane near it in OpenStreetMap), the reader asked where it stands.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
