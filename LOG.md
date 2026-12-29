@@ -6,6 +6,14 @@
 - **The pin is an estimate**: the middle of Eighth Street, up to about 400 metres off. The page says so. The street was looked at on Street View and from the air, and the tree was not found. That it shows from the sidewalk is assumed.
 - **The mail planned for 30 December is withdrawn** (submission 3238). Hidde: "i just dont want you to repeat questions", and about whether it can be seen from the sidewalk: "obviously a yes than dont ask". Both are in BRIEF_READER_JUDGE.md now.
 - The reader calls it a Heritage Tree of the town. The city's register, last updated in 2006, does not list it, so the page does not say it.
+## 2026-12-29 session: Slovenia, 23 new trees in the app
+
+- **In the app after the next deploy, no web pages**: Slovenia goes from 5 to 28 trees. Maribor 5 (the Old Vine, over 400 years old; the Betnava plane, 7.85 m round; the Radvanje plane; the oak by the Judgement Tower; the ginkgo on Slomškov trg), Ljubljana from 4 to 7, Ptuj 2, and one each in Bled, Vrba, Portorož, Strane, Predjama, Črna na Koroškem, Radeče, Kočevska Reka, Kostanjevica, Brežice, Orlek, Trdkova and Gorenja Trebuša.
+- **Photographs**: 8 of the 23, from Wikimedia, all looked at. Below the half that was asked: Commons has almost nothing usable of the city trees.
+- **Two wrong pins put right**: the two planes on Streliška in Ljubljana stood about 250 m from where they are. The official register and OpenStreetMap agree within 3 m.
+- **Not reached**: Ljubljana has 7 of about 8. Bohinj, Celje and Piran town have none (Bohinj's great spruces are deep in the forest, Celje's two giant planes stand among farm buildings).
+- **Thin**: the planes of Fužine, Ajdovščina, Ptuj and Bled rest on the official register alone, without a size or an age, and no recent proof of life. Napoleon's Oak has its story from a hikers' page only.
+- 16 leads with their reason in data/leads/_famous-slovenia.json, and the 391 trees of national importance with coordinates in data/research/slovenia-register-trees.json. Slovenia is closed again in findable.py. No press work, no mails. About 330k tokens, over the 300k planned.
 
 ## 2026-12-29 session: photographs for the Singapore trees, from 5 to 13
 

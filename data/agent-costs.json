@@ -17915,6 +17915,14 @@
       "tokens": 250000,
       "trees": 8,
       "note": "One session, no agents, estimate. 8 of 29 missing photographs found. Commons species categories and one uploader's timed walk did it; position searches gave one."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "slovenia",
+      "tokens": 330000,
+      "trees": 23,
+      "note": "An estimate by the session, no agents, a little over the 300k asked for. Eight of 23 with a photograph. Long search answers and the 15 place texts cost most."
     }
   ]
 }

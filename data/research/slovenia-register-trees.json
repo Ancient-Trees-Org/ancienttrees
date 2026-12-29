@@ -1,0 +1,2744 @@
+{
+"source": "Pravilnik o določitvi in varstvu naravnih vrednot, annex, consolidated text on gov.si (NaravneVrednote_cistopis.pdf), read 2026-12-29",
+"licence": "Not verified: annex of a government regulation, no licence line read. Used one tree at a time as a source; not imported as map dots.",
+"note": "The 391 tree entries of national importance (1,812 in all). Coordinates converted from D48/GK, usually within 15 m of the OpenStreetMap node. A register does not say whether a tree still stands.",
+"trees": [
+{
+"id": "3669",
+"name": "Abitanti - hrast",
+"desc": "Hrast izjemnih dimenzij pri Abitantih",
+"lat": 45.437504,
+"lng": 13.826176
+},
+{
+"id": "6907",
+"name": "Abšnerjeva hruška",
+"desc": "Velika stara hruška pri domačiji Abšner v Starem trgu, jugozahodno od Slovenj Gradca",
+"lat": 46.502578,
+"lng": 15.051761
+},
+{
+"id": "6906",
+"name": "Abšnerjeva lipa",
+"desc": "Debela lipa pri domačiji Abšner v Starem Trgu, jugozahodno od Slovenj Gradca",
+"lat": 46.502893,
+"lng": 15.051592
+},
+{
+"id": "1071",
+"name": "Ahacova tisa",
+"desc": "Tisa na Zgornjem Slemenu, severovzhodno od Selnice ob Dravi",
+"lat": 46.59991,
+"lng": 15.519504
+},
+{
+"id": "80189",
+"name": "Ankaran - hrast",
+"desc": "Hrast izjemnih dimenzij v Ankaranu",
+"lat": 45.58029,
+"lng": 13.736328
+},
+{
+"id": "6280",
+"name": "Arlova tisa",
+"desc": "Debela tisa pri domačiji Arl na Smolniku, jugozahodno od Ruš",
+"lat": 46.520719,
+"lng": 15.445211
+},
+{
+"id": "6082",
+"name": "Atelškova bodika",
+"desc": "Bodika na dvorišču domačije Atelšek v Teru",
+"lat": 46.356195,
+"lng": 14.858196
+},
+{
+"id": "877",
+"name": "Belečov hrast",
+"desc": "Dob izjemnih dimenzij v Čakovi, južno od Radencev",
+"lat": 46.580212,
+"lng": 16.017091
+},
+{
+"id": "5460",
+"name": "Beljava - bukve in gabri",
+"desc": "Bukov gozd in gabri s krošnjami izjemnih dimenzij na širokem vršaju hudournika na Beljavi nad severno stranjo Bohinjskega jezera",
+"lat": 46.290549,
+"lng": 13.862531
+},
+{
+"id": "1929",
+"name": "Bizeljska vas - lipa",
+"desc": "Mogočna stara lipa v Bizeljski vasi",
+"lat": 46.039218,
+"lng": 15.690937
+},
+{
+"id": "6282",
+"name": "Blažičova tisa",
+"desc": "Tisa pri domačiji Blažič v Ruti, severno od Lovrenca na Pohorju",
+"lat": 46.547934,
+"lng": 15.438484
+},
+{
+"id": "80104",
+"name": "Bled - Lawsonova pacipresa",
+"desc": "Velika Lawsonova pacipresa pred vilo Adele na Bledu",
+"lat": 46.359271,
+"lng": 14.096998
+},
+{
+"id": "5632",
+"name": "Bovhanova bodika",
+"desc": "Bodika v naselju Zdole",
+"lat": 46.089623,
+"lng": 15.552255
+},
+{
+"id": "6594",
+"name": "Brabarjeva tisa",
+"desc": "Debela tisa na Rdečem bregu, severno od Lovrenca na Pohorju",
+"lat": 46.559127,
+"lng": 15.349727
+},
+{
+"id": "8265",
+"name": "Breg - hruška",
+"desc": "Hruška izjemnih dimenzij ob zdencu zahodno od vasi Breg pri Sinjem Vrhu",
+"lat": 45.446926,
+"lng": 15.127443
+},
+{
+"id": "7077",
+"name": "Bregova bodika",
+"desc": "Bodika v Krčevini pri Vurbergu, severozahodno od Ptuja",
+"lat": 46.472179,
+"lng": 15.816344
+},
+{
+"id": "525",
+"name": "Brestrnica - tisa",
+"desc": "Tisa na cesti na Žavcarja 6 v Brestrnici, zahodno od Maribora",
+"lat": 46.567043,
+"lng": 15.572268
+},
+{
+"id": "1287",
+"name": "Brezni vrh - rastišče tis",
+"desc": "Rastišče tis na Breznem vrhu, severovzhodno od Radelj ob Dravi",
+"lat": 46.645023,
+"lng": 15.321073
+},
+{
+"id": "1932",
+"name": "Brezova Reber - lipa 1",
+"desc": "Lepo raščena lipa pri cerkvi sv. Katarine na Brezovi Rebri",
+"lat": 45.690995,
+"lng": 15.213952
+},
+{
+"id": "6632",
+"name": "Brezovec - lipa",
+"desc": "Velika lipa pri cerkvi Treh Kraljev na Brezovcu, severozahodno od Radelj ob Dravi",
+"lat": 46.63673,
+"lng": 15.198286
+},
+{
+"id": "27",
+"name": "Brezovica - lipe pred cerkvijo sv. Štefana",
+"desc": "Lipe izjemnih dimenzij pred cerkvijo sv. Štefana na Brezovici",
+"lat": 45.597373,
+"lng": 13.999653
+},
+{
+"id": "80248",
+"name": "Brežice - tisa",
+"desc": "Tisa pri policijski postaji v Brežicah",
+"lat": 45.89873,
+"lng": 15.592739
+},
+{
+"id": "6331",
+"name": "Cebejeva smreka",
+"desc": "Orjaška smreka na Smolniku, jugozahodno od Ruš",
+"lat": 46.516974,
+"lng": 15.452635
+},
+{
+"id": "6283",
+"name": "Celebrantova tisa",
+"desc": "Orjaška tisa na Rdečem bregu, severozahodno od Lovrenca na Pohorju",
+"lat": 46.556743,
+"lng": 15.404058
+},
+{
+"id": "1923",
+"name": "Cerklje na Gorenjskem - lipovec",
+"desc": "Vaški lipovec ob znamenju zahodno od Cerkelj na Gorenjskem",
+"lat": 46.251353,
+"lng": 14.488557
+},
+{
+"id": "6029",
+"name": "Cevzarjeva bukev",
+"desc": "Bukev pri Blagotinškovi kmetiji v Andražu nad Polzelo",
+"lat": 46.336148,
+"lng": 15.084865
+},
+{
+"id": "175",
+"name": "Cvelbarjev hrast",
+"desc": "Mogočen hrast dob v Malencah pri Kostanjevici na Krki",
+"lat": 45.860177,
+"lng": 15.400054
+},
+{
+"id": "6237",
+"name": "Čadram - dobi",
+"desc": "Trije dobi pri Čadramu, vzhodno od Oplotnice",
+"lat": 46.383073,
+"lng": 15.461169
+},
+{
+"id": "6284",
+"name": "Čandrova tisa",
+"desc": "Tisa pri domačiji Čander v Lobnici, južno od Ruš",
+"lat": 46.518625,
+"lng": 15.521033
+},
+{
+"id": "6399",
+"name": "Čepejev pravi kostanj",
+"desc": "Orjaški pravi kostanj na Zgornjem Slemenu, severovzhodno od Selnice ob Dravi",
+"lat": 46.612106,
+"lng": 15.520143
+},
+{
+"id": "7020",
+"name": "Črenšovci - beli topol",
+"desc": "Beli topol izjemnih dimenzij jugozahodno od Hotize, zahodno od Lendave",
+"lat": 46.545559,
+"lng": 16.330959
+},
+{
+"id": "35",
+"name": "Črmošnjiška jelka",
+"desc": "Jelka izrednih dimenzij južno od Žage Rog na Kočevskem Rogu",
+"lat": 45.65136,
+"lng": 15.02314
+},
+{
+"id": "8779",
+"name": "Črna vas - divji kostanj 1",
+"desc": "Divji kostanj pri hiši 128 v Črni vasi pri Ljubljani",
+"lat": 46.008343,
+"lng": 14.497624
+},
+{
+"id": "6987",
+"name": "Črni gaj - črni bor",
+"desc": "Črni bor izjemnih dimenzij jugovzhodno od Negove, južno od Gornje Radgone",
+"lat": 46.605824,
+"lng": 15.945056
+},
+{
+"id": "6144",
+"name": "Črnogova tisa",
+"desc": "Tisa pri domačiji Črnoga v Podboču, jugovzhodno od Poljčan",
+"lat": 46.302802,
+"lng": 15.592931
+},
+{
+"id": "970",
+"name": "Črnotiče - cerov gozdič",
+"desc": "Cerov gozdič v Črnotičah",
+"lat": 45.550211,
+"lng": 13.900411
+},
+{
+"id": "8567",
+"name": "Čužnja vas - tepka",
+"desc": "Mogočna tepka z dvema vrhovoma na Grabnarjevem vrtu v Čužnji vasi",
+"lat": 45.909744,
+"lng": 15.200426
+},
+{
+"id": "7221",
+"name": "Deseteroglavi očak",
+"desc": "Smreka izjemnih dimenzij južno od planinskega doma pod Malo Peco",
+"lat": 46.488491,
+"lng": 14.794161
+},
+{
+"id": "6037",
+"name": "Dežnikarjeva lipa",
+"desc": "Lipa ob planinski poti Prebold - Žvajga jugozahodno od Prebolda",
+"lat": 46.228007,
+"lng": 15.076281
+},
+{
+"id": "6285",
+"name": "Dobnikova tisa",
+"desc": "Orjaška tisa pri domačiji Dobnik v Lobnici, južno od Ruš",
+"lat": 46.531129,
+"lng": 15.529144
+},
+{
+"id": "259",
+"name": "Dolarjev pravi kostanj",
+"desc": "Pravi kostanj na Hočkem Pohorju, jugozahodno od Maribora",
+"lat": 46.494875,
+"lng": 15.583636
+},
+{
+"id": "8435",
+"name": "Dole - lipa 2",
+"desc": "Mogočna lipa v vasi Dole",
+"lat": 45.701303,
+"lng": 15.254623
+},
+{
+"id": "8548",
+"name": "Dolenji Radenci - hruška",
+"desc": "Mogočna hruška v sadovnjaku v vasi Dolenji Radenci",
+"lat": 45.468409,
+"lng": 15.097707
+},
+{
+"id": "7302",
+"name": "Dolinski pašnik - dobi",
+"desc": "Rastišče dobov na območju Dolinskega pašnika, jugovzhodno od Lendave",
+"lat": 46.530397,
+"lng": 16.498206
+},
+{
+"id": "6001",
+"name": "Donačka Gora - bodika",
+"desc": "Bodika na jugozahodnem pobočju Donačke gore",
+"lat": 46.258346,
+"lng": 15.732307
+},
+{
+"id": "51",
+"name": "Dravčbaherjev bor",
+"desc": "Orjaški rdeči bor pri domačiji Dravčbaher v Šentjanžu na Dravčami, jugozahodno od Vuzenice",
+"lat": 46.5803,
+"lng": 15.152802
+},
+{
+"id": "7379",
+"name": "Dularjeva lipa",
+"desc": "Lipa pri domačiji Dular na Viču, zahodno od Dravograda",
+"lat": 46.596878,
+"lng": 14.997924
+},
+{
+"id": "1545",
+"name": "Fabianijeva murva",
+"desc": "Murva izjemnih dimenzij v Kobdilju",
+"lat": 45.815979,
+"lng": 13.855875
+},
+{
+"id": "532",
+"name": "Fabjanove tise",
+"desc": "Debele tise na Ruti, severno od Lovrenca na Pohorju",
+"lat": 46.552598,
+"lng": 15.432575
+},
+{
+"id": "528",
+"name": "Fikejeva tisa",
+"desc": "Stara tisa na Zgornjem Slemenu, zahodno od Maribora",
+"lat": 46.614082,
+"lng": 15.536508
+},
+{
+"id": "4535",
+"name": "Fortunova brajda",
+"desc": "Stoletna brajda z devetinštiridesetimi trtami samorodnice jugovzhodno od Sinjega Vrha",
+"lat": 45.451628,
+"lng": 15.171805
+},
+{
+"id": "6288",
+"name": "Franclova tisa",
+"desc": "Tisa pri domačiji Francl v Lobnici, južno od Ruš",
+"lat": 46.530436,
+"lng": 15.533048
+},
+{
+"id": "6525",
+"name": "Frtnatova hruška",
+"desc": "Hruška na Planici, jugozahodno od Maribora",
+"lat": 46.467936,
+"lng": 15.59103
+},
+{
+"id": "1650",
+"name": "Gabrovica pri Komnu - lipe pri cerkvi sv. Petra",
+"desc": "Stare lipe velikih dimenzij pred cerkvijo sv. Petra v Gabrovici pri Komnu",
+"lat": 45.806982,
+"lng": 13.780998
+},
+{
+"id": "1823",
+"name": "Gašperjev kostanj",
+"desc": "Mogočen pravi kostanj v Močilnem pri Radečah",
+"lat": 46.054026,
+"lng": 15.138468
+},
+{
+"id": "5910",
+"name": "Gašperjeva bodika",
+"desc": "Rumenoplodna bodika na domačiji Gašper zahodno od Močilnega",
+"lat": 46.054142,
+"lng": 15.138894
+},
+{
+"id": "7005",
+"name": "Gerlinci - pravi kostanj",
+"desc": "Pravi kostanj izjemnih dimenzij v Gerlincih, zahodno od Ledavskega jezera",
+"lat": 46.758512,
+"lng": 16.0097
+},
+{
+"id": "7014",
+"name": "Gibina - skorš",
+"desc": "Skorš izjemnih dimenzij pri Novaku, jugovzhodno od Gibine, zahodno od Ljutomera",
+"lat": 46.512325,
+"lng": 16.297241
+},
+{
+"id": "4549",
+"name": "Golek pri Vinici - tepka",
+"desc": "Mogočna tepka v sadovnjaku ob Župančičevi poti v Goleku pri Vinici",
+"lat": 45.46444,
+"lng": 15.257844
+},
+{
+"id": "1181",
+"name": "Gorenje Vrhpolje - lipa 1",
+"desc": "Mogočna vaška lipa z odebeljenim koreničnikom v Gorenjem Vrhpolju",
+"lat": 45.813603,
+"lng": 15.327017
+},
+{
+"id": "4505",
+"name": "Gorenje Vrhpolje - lipa 2",
+"desc": "Lipa izjemnih dimenzij pri cerkvi sv. Urbana v Gorenjem Vrhpolju",
+"lat": 45.811653,
+"lng": 15.326375
+},
+{
+"id": "2449",
+"name": "Grad Snežnik - hrastov drevored 2",
+"desc": "Hrastov drevored pri gradu Snežnik",
+"lat": 45.678478,
+"lng": 14.473873
+},
+{
+"id": "292",
+"name": "Grad Snežnik - štirivrstni drevored",
+"desc": "Štirivrstni drevored lip in divjih kostanjev pri gradu Snežnik",
+"lat": 45.681994,
+"lng": 14.471504
+},
+{
+"id": "1907",
+"name": "Gradišče pri Dolah - lipa",
+"desc": "Vaška lipa v Gradišču pri Dolah",
+"lat": 46.030858,
+"lng": 15.0686
+},
+{
+"id": "1972",
+"name": "Gradišče pri Primskovem - lipa",
+"desc": "Lipa pri cerkvi Marijinega rojstva na Gradišču nad Primskovim",
+"lat": 45.982439,
+"lng": 14.911129
+},
+{
+"id": "6508",
+"name": "Gradišnikova kostanja",
+"desc": "Dva stara prava kostanja v Gradišču",
+"lat": 46.456784,
+"lng": 15.584998
+},
+{
+"id": "8138",
+"name": "Grajska lipa",
+"desc": "Mogočna lipa pred gradom Vinica",
+"lat": 45.459856,
+"lng": 15.255598
+},
+{
+"id": "6601",
+"name": "Gregornova bukev",
+"desc": "Orjaška bukev pri Gregornu v Hudem kotu, zahodno od Ribnice na Pohorju",
+"lat": 46.532868,
+"lng": 15.241446
+},
+{
+"id": "6414",
+"name": "Grizoldov jesen",
+"desc": "Orjaški jesen pri domačiji Grizold na Smolniku, jugozahodno od Ruš",
+"lat": 46.517231,
+"lng": 15.47766
+},
+{
+"id": "6290",
+"name": "Grobelnikova tisa",
+"desc": "Debela tisa pri domačiji Grobelnik na Kumnu jugozahodno od Lovrenca na Pohorju",
+"lat": 46.52574,
+"lng": 15.385748
+},
+{
+"id": "6173",
+"name": "Grobnikova lipa",
+"desc": "Lipa pri domačiji Grobnik v Bojtini, severno od Slovenske Bistrice",
+"lat": 46.460363,
+"lng": 15.500334
+},
+{
+"id": "6026",
+"name": "Guzejeva bukev",
+"desc": "Bukev na severnem pobočju Gozdnika pri Pongracu",
+"lat": 46.196255,
+"lng": 15.14843
+},
+{
+"id": "6259",
+"name": "Hajšekova bukev",
+"desc": "Bukev v Videžu, jugozahodno od Slovenske Bistrice",
+"lat": 46.355089,
+"lng": 15.560182
+},
+{
+"id": "6391",
+"name": "Hajšekova bukev",
+"desc": "Debela bukev na Kumnu, jugozahodno od Lovrenca na Pohorju",
+"lat": 46.525101,
+"lng": 15.396393
+},
+{
+"id": "8672",
+"name": "Hartmanova lipa",
+"desc": "Lipa večjih dimenzij pri domačiji Hartman v Brdinju, vzhodno od Raven na Koroškem",
+"lat": 46.545199,
+"lng": 14.979148
+},
+{
+"id": "6541",
+"name": "Hauptmanov skorš",
+"desc": "Velik skorš v Rošpohu, severno od Maribora",
+"lat": 46.60424,
+"lng": 15.60814
+},
+{
+"id": "7083",
+"name": "Hercegovščak - ginko",
+"desc": "Ginko izjemnih dimenzij v Hercegovščaku, jugozahodno od Gornje Radgone",
+"lat": 46.673369,
+"lng": 15.973265
+},
+{
+"id": "68",
+"name": "Hincejeva sekvoja",
+"desc": "Sekvoja izjemnih dimenzij v Orešju, severozahodno od Ptuja",
+"lat": 46.438316,
+"lng": 15.838364
+},
+{
+"id": "5949",
+"name": "Hlišev dren",
+"desc": "Dren pri domačiji Hliš v Lazah južno od Velenja",
+"lat": 46.343546,
+"lng": 15.130347
+},
+{
+"id": "7081",
+"name": "Horvatov cer",
+"desc": "Cer izjemnih dimenzij v Žetalah, jugovzhodno od Majšperka",
+"lat": 46.274827,
+"lng": 15.82107
+},
+{
+"id": "809",
+"name": "Hrib pri Novem mestu - dob",
+"desc": "Mogočen hrast ob gostilni na Hribu pri Novem mestu",
+"lat": 45.78118,
+"lng": 15.154834
+},
+{
+"id": "6644",
+"name": "Hudi kot - lipa",
+"desc": "Velika lipa pri cerkvi sv. Bolfenka v Hudem kotu, zahodno od Ribnice na Pohorju",
+"lat": 46.525034,
+"lng": 15.22238
+},
+{
+"id": "1133",
+"name": "Iga vas - lipa ob križišču",
+"desc": "Lipa ob križišču v Iga vasi",
+"lat": 45.6903,
+"lng": 14.485562
+},
+{
+"id": "21",
+"name": "Ižekove lipe",
+"desc": "Skupina velikih lip na Ižekovem na Braniku, severno od Mute",
+"lat": 46.647284,
+"lng": 15.150772
+},
+{
+"id": "7226",
+"name": "Jakobe - smreka",
+"desc": "Smreka večjih dimenzij v Jakobah, severozahodno od Črne na Koroškem",
+"lat": 46.48142,
+"lng": 14.794383
+},
+{
+"id": "5635",
+"name": "Jakopinova bodika",
+"desc": "Bodika na Vrenski Gorci",
+"lat": 46.099266,
+"lng": 15.569308
+},
+{
+"id": "6936",
+"name": "Janžekovičev dob 1",
+"desc": "Dob izjemnih dimenzij v Koračicah, severozahodno od Ormoža",
+"lat": 46.490897,
+"lng": 16.084788
+},
+{
+"id": "1121",
+"name": "Javorič - cemprini",
+"desc": "Cemprini na Javoriču, severovzhodno od Mislinje",
+"lat": 46.490529,
+"lng": 15.297948
+},
+{
+"id": "6790",
+"name": "Javorič - jerebika",
+"desc": "Debela jerebika pod Javoričem na Pohorju, severovzhodno od Mislinje",
+"lat": 46.485117,
+"lng": 15.289556
+},
+{
+"id": "5469",
+"name": "Javorje - smreka velikanka",
+"desc": "Smreka v Javorju zahodno od planinske poti na planino Suho (Pod klancem)",
+"lat": 46.248203,
+"lng": 13.865753
+},
+{
+"id": "7243",
+"name": "Javorje - vetrni pas",
+"desc": "Vetrni pas gorskih brestov, velikih jesenov in lip večjih dimenzij pri Mežnerju v Javorju, jugovzhodno od Črne na Koroškem",
+"lat": 46.456992,
+"lng": 14.929982
+},
+{
+"id": "5637",
+"name": "Jazbinškov hrast",
+"desc": "Hrast zahodno od cerkve sv. Primoža na Gubnem pri Lesičnem",
+"lat": 46.117389,
+"lng": 15.509876
+},
+{
+"id": "6912",
+"name": "Jegartov črni bezeg",
+"desc": "Črni bezeg pri domačiji Jegart na Golavabuki, jugovzhodno od Slovenj Gradca",
+"lat": 46.486733,
+"lng": 15.165484
+},
+{
+"id": "7252",
+"name": "Jelenovi lipi",
+"desc": "Lipi večjih dimenzij pri kmetiji Jelen pod Uršljo goro, vzhodno od Žerjava",
+"lat": 46.474584,
+"lng": 14.952776
+},
+{
+"id": "4543",
+"name": "Jesenice - skorš",
+"desc": "Mogočen skorš z izjemno krošnjo v Jesenicah pri Obrežju",
+"lat": 45.85402,
+"lng": 15.691544
+},
+{
+"id": "6910",
+"name": "Jesenkov rumeni dren",
+"desc": "Velik rumeni dren pri domačiji Jesenk v Pamečah, severno od Slovenj Gradca",
+"lat": 46.55021,
+"lng": 15.110465
+},
+{
+"id": "6843",
+"name": "Jesenkova jesena",
+"desc": "Orjaška jesena pri domačiji Jesenk nad Pamečami, severno od Slovenj Gradca",
+"lat": 46.55021,
+"lng": 15.111248
+},
+{
+"id": "6841",
+"name": "Jesenkova lipa",
+"desc": "Stara lipa pri domačiji Jesenk nad Pamečami, severno od Slovenj Gradca",
+"lat": 46.550363,
+"lng": 15.110987
+},
+{
+"id": "6792",
+"name": "Jurijeva bodika",
+"desc": "Velika bodika pri domačiji Jurij na Kozjaku, južno od Mislinje",
+"lat": 46.393373,
+"lng": 15.192193
+},
+{
+"id": "122",
+"name": "Jurševa tisa",
+"desc": "Orjaška tisa v Logu pri Bistrici, vzhodno od Ruš",
+"lat": 46.54386,
+"lng": 15.548175
+},
+{
+"id": "6294",
+"name": "Kajzerjeva tisa",
+"desc": "Velika tisa na Ruti, severno od Lovrenca na Pohorju",
+"lat": 46.545957,
+"lng": 15.444766
+},
+{
+"id": "3829",
+"name": "Kajžarjeva lipa",
+"desc": "Lipa izjemnih dimenzij pri kmetiji Kajžar severno od Jankovca, vzhodno od Mežice",
+"lat": 46.513055,
+"lng": 14.897072
+},
+{
+"id": "7015",
+"name": "Kamenščak - skorš",
+"desc": "Skorš izjemnih dimenzij jugozahodno od Ljutomera",
+"lat": 46.511828,
+"lng": 16.189171
+},
+{
+"id": "6869",
+"name": "Kamnikova lipa",
+"desc": "Debela lipa v Selah, zahodno od Slovenj Gradca",
+"lat": 46.50438,
+"lng": 15.017209
+},
+{
+"id": "1200",
+"name": "Kasteličev hrast",
+"desc": "Hrast dob izrednih dimenzij v Cundrovcu pri Brežicah",
+"lat": 45.928421,
+"lng": 15.605099
+},
+{
+"id": "130",
+"name": "Kebrova tisa",
+"desc": "Tisa v Hrastju pri Limbušu, zahodno od Maribora",
+"lat": 46.529962,
+"lng": 15.575019
+},
+{
+"id": "6610",
+"name": "Klančnikov hrast",
+"desc": "Orjaški hrast na Rdečem bregu, severno od Lovrenca na Pohorju",
+"lat": 46.56643,
+"lng": 15.359257
+},
+{
+"id": "129",
+"name": "Klanec pri Kozini - lipa pred cerkvijo sv. Petra",
+"desc": "Lipa izjemnih dimenzij pred cerkvijo sv. Petra v Klancu pri Kozini",
+"lat": 45.590513,
+"lng": 13.924861
+},
+{
+"id": "1117",
+"name": "Klopni vrh - cemprini",
+"desc": "Skupina cemprinov pri spomeniku na Klopnem vrhu, jugovzhodno od Lovrenca na Pohorju",
+"lat": 46.494595,
+"lng": 15.398254
+},
+{
+"id": "6485",
+"name": "Knezarjeva lipa",
+"desc": "Orjaška lipa pri domačiji Knezar v Grušovi, vzhodno od Maribora",
+"lat": 46.556753,
+"lng": 15.762654
+},
+{
+"id": "132",
+"name": "Kobilje - brek",
+"desc": "Brek izjemnih dimenzij pri cerkvi sv. Martina v Kobilju",
+"lat": 46.685843,
+"lng": 16.392517
+},
+{
+"id": "133",
+"name": "Kobilje - skorš",
+"desc": "Skorš izjemnih dimenzij jugozahodno od Kobilja",
+"lat": 46.675755,
+"lng": 16.383069
+},
+{
+"id": "6402",
+"name": "Kocetov pravi kostanj",
+"desc": "Orjaški pravi kostanj na Zgornjem Slemenu, severovzhodno od Selnice ob Dravi",
+"lat": 46.593286,
+"lng": 15.511871
+},
+{
+"id": "2533",
+"name": "Koča vas - lipa",
+"desc": "Lipa izjemnih dimenzij pred graščino Koča vas na Loškem polju",
+"lat": 45.70965,
+"lng": 14.496405
+},
+{
+"id": "6005",
+"name": "Kočetov kostanj",
+"desc": "Kostanj pri Kočetovi domačiji jugozahodno od Matk",
+"lat": 46.202359,
+"lng": 15.105089
+},
+{
+"id": "1905",
+"name": "Kočevska Reka - oreh",
+"desc": "Mogočen oreh v Kočevski Reki",
+"lat": 45.575183,
+"lng": 14.800645
+},
+{
+"id": "80069",
+"name": "Kodrasti vrh - smreka",
+"desc": "Velika smreka na južnem pobočju Jelovice",
+"lat": 46.325724,
+"lng": 14.131173
+},
+{
+"id": "6364",
+"name": "Koglerjeva lipa",
+"desc": "Lipa pri kmetiji Kogler na Recenjaku, zahodno od Lovrenca na Pohorju",
+"lat": 46.533022,
+"lng": 15.368292
+},
+{
+"id": "7186",
+"name": "Kogovnikove lipe",
+"desc": "Vetrni pas lip izjemnih dimenzij pri kmetiji Kogovnik v Podgori, južno od Kotelj",
+"lat": 46.506243,
+"lng": 14.981728
+},
+{
+"id": "2564",
+"name": "Komenda - Glavarjeva lipa",
+"desc": "Lipa ob župni cerkvi v Komendi",
+"lat": 46.208711,
+"lng": 14.538651
+},
+{
+"id": "2092",
+"name": "Komenda - Mejačev hrast",
+"desc": "Hrast izjemnih dimenzij v Komendi",
+"lat": 46.205653,
+"lng": 14.539065
+},
+{
+"id": "139",
+"name": "Komenda - Turška lipa",
+"desc": "Lipa velikih dimenzij zahodno od cerkve v Komendi",
+"lat": 46.208783,
+"lng": 14.538702
+},
+{
+"id": "6571",
+"name": "Kompošev vrh - rastišče tis",
+"desc": "Rastišče tis na Kompošovem vrhu nad Vuhredom, južno od Radelj ob Dravi",
+"lat": 46.592456,
+"lng": 15.208472
+},
+{
+"id": "5127",
+"name": "Konavčev žleb - jelka",
+"desc": "Jelka večjih dimenzij severno od Konavčevega žleba južno od doline Radovne",
+"lat": 46.410362,
+"lng": 13.980625
+},
+{
+"id": "7235",
+"name": "Končnikov vrh - cemprini",
+"desc": "Gozdno rastišče cemprinov na Končnikovem vrhu, južno od Črne na Koroškem",
+"lat": 46.422526,
+"lng": 14.853916
+},
+{
+"id": "6751",
+"name": "Konečnikova lipa",
+"desc": "Debela lipa pri domačiji Konečnik v Mali Mislinji, severno od Mislinje",
+"lat": 46.458519,
+"lng": 15.188128
+},
+{
+"id": "3673",
+"name": "Koper - platana na nabrežju Belveder",
+"desc": "Platana velikih dimenzij v Kopru",
+"lat": 45.549779,
+"lng": 13.728468
+},
+{
+"id": "6603",
+"name": "Koretnikova bukev",
+"desc": "Debela bukev pri Koretniku na Breznem vrhu, severovzhodno od Radelj ob Dravi",
+"lat": 46.647838,
+"lng": 15.327517
+},
+{
+"id": "3929",
+"name": "Korita - lipa pri hiši št. 4",
+"desc": "Lipa izjemnih dimenzij pri hiši št. 4 pri Tratniku v naselju Korita",
+"lat": 46.043866,
+"lng": 14.075626
+},
+{
+"id": "7383",
+"name": "Kosova lipa 2",
+"desc": "Lipa pri domačiji Kos na Svetem Duhu, severovzhodno od Dravograda",
+"lat": 46.622008,
+"lng": 15.059048
+},
+{
+"id": "6982",
+"name": "Košeri - bukev",
+"desc": "Bukev izjemnih dimenzij južno od Ivanjševcev",
+"lat": 46.757185,
+"lng": 16.306597
+},
+{
+"id": "1399",
+"name": "Kot pri Semiču - lipa",
+"desc": "Lipa izjemnih dimenzij pred Kondovo zidanico v Kotu pri Semiču",
+"lat": 45.643168,
+"lng": 15.165982
+},
+{
+"id": "6744",
+"name": "Kotniško - jelka",
+"desc": "Jelka na Kotniškem ob Črnem potoku, severovzhodno od Mislinje",
+"lat": 46.473779,
+"lng": 15.252251
+},
+{
+"id": "7131",
+"name": "Kozelovi lipi",
+"desc": "Lipi izjemnih dimenzij pri kmetiji Kozel na Kozlovem hribu, zahodno od Mežice",
+"lat": 46.533108,
+"lng": 14.82815
+},
+{
+"id": "5659",
+"name": "Kozje - platana",
+"desc": "Platana pred graščino v Kozjem",
+"lat": 46.070925,
+"lng": 15.556256
+},
+{
+"id": "535",
+"name": "Krajnerjeva tisa",
+"desc": "Tisa pri domačiji Spodnji Krajner v Vrhovem dolu, vzhodno od Ruš",
+"lat": 46.532264,
+"lng": 15.545972
+},
+{
+"id": "80041",
+"name": "Kralj Roga",
+"desc": "Jelka izjemnih dimenzij na Kočevskem Rogu",
+"lat": 45.674722,
+"lng": 14.993718
+},
+{
+"id": "2705",
+"name": "Kraljica Roga",
+"desc": "Jelka izjemnih dimenzij na Kočevskem Rogu",
+"lat": 45.650013,
+"lng": 15.009655
+},
+{
+"id": "6752",
+"name": "Krejanova lipa",
+"desc": "Debela lipa pri domačiji Krejan v Srednjem Doliču, južno od Mislinje",
+"lat": 46.401109,
+"lng": 15.227529
+},
+{
+"id": "6860",
+"name": "Krenkerjev pravi kostanj",
+"desc": "Pravi kostanj pri domačiji Krenker na Legnu, vzhodno od Slovenj Gradca",
+"lat": 46.499343,
+"lng": 15.141629
+},
+{
+"id": "157",
+"name": "Kresnikove lipe",
+"desc": "Lipe pri domačiji Kresnik v Bojtini, severno od Slovenske Bistrice",
+"lat": 46.467378,
+"lng": 15.520972
+},
+{
+"id": "80204",
+"name": "Križate - lipa",
+"desc": "Lipa na vzhodu naselja Križate",
+"lat": 46.14467,
+"lng": 14.832948
+},
+{
+"id": "6300",
+"name": "Krlatecova tisa",
+"desc": "Velika tisa na Rdečem bregu, severozahodno od Lovrenca na Pohorju",
+"lat": 46.549333,
+"lng": 15.374075
+},
+{
+"id": "6368",
+"name": "Krofova lipa",
+"desc": "Lipa na Gradišču na Kozjaku, severozahodno od Selnice ob Dravi",
+"lat": 46.654639,
+"lng": 15.4183
+},
+{
+"id": "159",
+"name": "Krvavica - rastišče tis",
+"desc": "Rastišče tis severovzhodno od Čemšeniške planine",
+"lat": 46.201581,
+"lng": 14.990436
+},
+{
+"id": "1371",
+"name": "Kuharjev beli gaber",
+"desc": "Beli gaber pri Kuharju v Zaborštu pri Krškem",
+"lat": 45.837858,
+"lng": 15.403884
+},
+{
+"id": "6981",
+"name": "Kunovska dobrava - bukev",
+"desc": "Bukev v gozdu, severno od Negovskega jezera v Slovenskih Goricah",
+"lat": 46.604,
+"lng": 15.961054
+},
+{
+"id": "6861",
+"name": "Kurnikova lipa",
+"desc": "Velika lipa pri domačiji Kurnik na Legnu, vzhodno od Slovenj Gradca",
+"lat": 46.511999,
+"lng": 15.136944
+},
+{
+"id": "6596",
+"name": "Lamprehtova tisa na Zgornji Kapli",
+"desc": "Tisa pri domačiji Lampreht na Zgornji Kapli, severovzhodno od Radelj ob Dravi",
+"lat": 46.628346,
+"lng": 15.3534
+},
+{
+"id": "6709",
+"name": "Lapovnikove lipe",
+"desc": "Skupina debelih lip na Lapovnikovem na Braniku, severno od Mute",
+"lat": 46.645761,
+"lng": 15.146209
+},
+{
+"id": "5463",
+"name": "Laz - smreke",
+"desc": "Debele smreke v razgibanem površju jugovzhodno od planine Laz",
+"lat": 46.322621,
+"lng": 13.837128
+},
+{
+"id": "80271",
+"name": "Lebičev skorš",
+"desc": "Skorš v Lastniču na Kozjanskem",
+"lat": 46.073864,
+"lng": 15.592445
+},
+{
+"id": "6895",
+"name": "Legen - kavkaška jelka",
+"desc": "Velika kavkaška jelka na Legnu, vzhodno od Slovenj Gradca",
+"lat": 46.500999,
+"lng": 15.10893
+},
+{
+"id": "6897",
+"name": "Legen - oreh",
+"desc": "Debel oreh nad Krenkerjevo bajto na Legnu, vzhodno od Slovenj Gradca",
+"lat": 46.495689,
+"lng": 15.149957
+},
+{
+"id": "5880",
+"name": "Lekažinčeva bodika",
+"desc": "Bodika na domačiji Lekažinc jugozahodno od Doblatine",
+"lat": 46.179983,
+"lng": 15.26456
+},
+{
+"id": "6825",
+"name": "Lešnikova bodika",
+"desc": "Velika bodika pri domačiji Lešnik na Golavabuki, jugovzhodno od Slovenj Gradca",
+"lat": 46.489738,
+"lng": 15.138985
+},
+{
+"id": "45",
+"name": "Levstikova lipa",
+"desc": "Vaška lipa v Dolnjih Retjah",
+"lat": 45.825089,
+"lng": 14.652283
+},
+{
+"id": "7023",
+"name": "Lisjakova struga - vrba",
+"desc": "Vrba izjemnih dimenzij v Lisjakovi strugi, jugovzhodno od Gornje Radgone",
+"lat": 46.6688,
+"lng": 16.003268
+},
+{
+"id": "2116",
+"name": "Livek - lipa pri cerkvi sv. Jakoba",
+"desc": "Lipa velikih dimenzij pri cerkvi sv. Jakoba v Livku",
+"lat": 46.201621,
+"lng": 13.599762
+},
+{
+"id": "166",
+"name": "Ljubljana - platana na Streliški ulici 1",
+"desc": "Platana izjemnih dimenzij na Streliški ulici v Ljubljani",
+"lat": 46.048877,
+"lng": 14.512209
+},
+{
+"id": "840",
+"name": "Ljubljana - platana na Streliški ulici 2",
+"desc": "Platana izjemnih dimenzij na Streliški ulici v Ljubljani",
+"lat": 46.048618,
+"lng": 14.512599
+},
+{
+"id": "2120",
+"name": "Log pod Mangrtom - divji kostanj pri hiši št. 34",
+"desc": "Mogočen divji kostanj pri hiši št. 34 v Logu pod Mangartom",
+"lat": 46.400759,
+"lng": 13.597413
+},
+{
+"id": "6240",
+"name": "Ložakov dob",
+"desc": "Dob v Partovcu, jugovzhodno od Oplotnice",
+"lat": 46.37257,
+"lng": 15.452865
+},
+{
+"id": "7151",
+"name": "Macigojevi lipi",
+"desc": "Lipi izjemnih dimenzij pri kmetiji Macigoj pod Jankovcem, jugovzhodno od Mežice",
+"lat": 46.505127,
+"lng": 14.905634
+},
+{
+"id": "5929",
+"name": "Majheničeva smreka",
+"desc": "Smreka severno od domačije Zagorc v Dobriču",
+"lat": 46.320433,
+"lng": 15.067997
+},
+{
+"id": "1064",
+"name": "Makekova tisa in lipa",
+"desc": "Tisa in lipa na Zgornjem Jezerskem",
+"lat": 46.389798,
+"lng": 14.510206
+},
+{
+"id": "174V",
+"name": "Mala Pišnica - dolina",
+"desc": "Naravno ohranjena gorska dolina levega pritoka Save Dolinke",
+"lat": 46.459448,
+"lng": 13.748935
+},
+{
+"id": "632",
+"name": "Mala Pišnica - macesen",
+"desc": "Macesen izjemnih dimenzij v Mali Pišnici",
+"lat": 46.449157,
+"lng": 13.727849
+},
+{
+"id": "6523",
+"name": "Malečnik - topol",
+"desc": "Velik topol v Malečniku, severno od Maribora",
+"lat": 46.552102,
+"lng": 15.709577
+},
+{
+"id": "1372",
+"name": "Mali boršt - črni oreh",
+"desc": "Črni oreh v Malem borštu pri Kostanjevici na Krki",
+"lat": 45.840334,
+"lng": 15.400748
+},
+{
+"id": "6931",
+"name": "Mali Brebrovnik - pravi kostanj",
+"desc": "Pravi kostanj izjemnih dimenzij ob cesti Jeruzalem - Mali Brebrovnik, severovzhodno od Ormoža",
+"lat": 46.470824,
+"lng": 16.186219
+},
+{
+"id": "6517",
+"name": "Maribor - hrast",
+"desc": "Orjaški hrast v Belokrajnski ulici v Mariboru",
+"lat": 46.543316,
+"lng": 15.653172
+},
+{
+"id": "4532",
+"name": "Marindol - lipa v vasi",
+"desc": "Mogočna stara lipa, hišno drevo v Marindolu",
+"lat": 45.503435,
+"lng": 15.329467
+},
+{
+"id": "4531",
+"name": "Marindolska lipa",
+"desc": "Stara lipa na mestu nekdanje mitnice v Marindolu",
+"lat": 45.505739,
+"lng": 15.338452
+},
+{
+"id": "7004",
+"name": "Markovci - pravi kostanj",
+"desc": "Pravi kostanj v Markovcih, severovzhodno od Murske Sobote",
+"lat": 46.846411,
+"lng": 16.230626
+},
+{
+"id": "533",
+"name": "Matejcova tisa",
+"desc": "Tisa pri domačiji Matejc na Ruti, severno od Lovrenca na Pohorju",
+"lat": 46.554485,
+"lng": 15.440415
+},
+{
+"id": "5907",
+"name": "Medlog - platane",
+"desc": "Platane v Medlogu",
+"lat": 46.23604,
+"lng": 15.234464
+},
+{
+"id": "6307",
+"name": "Megličeva tisa",
+"desc": "Tisa pri domačiji Meglič v Lobnici, južno od Ruš",
+"lat": 46.521927,
+"lng": 15.519018
+},
+{
+"id": "537",
+"name": "Meranove tise",
+"desc": "Tise v Vrhovem dolu, zahodno od Maribora",
+"lat": 46.538029,
+"lng": 15.55766
+},
+{
+"id": "6794",
+"name": "Miklavževa bodika",
+"desc": "Velika bodika pri domačiji Miklavž, severno od Mislinje",
+"lat": 46.466522,
+"lng": 15.23809
+},
+{
+"id": "5471",
+"name": "Mirniki - kraljica bohinjskih smrek",
+"desc": "Smreka na Mirnikih vzhodno od Rjave skale",
+"lat": 46.265863,
+"lng": 13.845761
+},
+{
+"id": "6788",
+"name": "Mislinja - hrast",
+"desc": "Orjaški hrast v Mislinji",
+"lat": 46.443956,
+"lng": 15.20682
+},
+{
+"id": "6308",
+"name": "Mlačnikova tisa",
+"desc": "Velika tisa v Spodnjem Slemenu, severovzhodno od Selnice ob Dravi",
+"lat": 46.586435,
+"lng": 15.534551
+},
+{
+"id": "8628",
+"name": "Močile - lipa",
+"desc": "Mogočna lipa vzhodno od Močil",
+"lat": 45.496864,
+"lng": 15.08468
+},
+{
+"id": "7366",
+"name": "Močnikova smreka",
+"desc": "Smreka pri domačiji Močnik na Otiškem vrhu, jugovzhodno od Dravograda",
+"lat": 46.564482,
+"lng": 15.074741
+},
+{
+"id": "6611",
+"name": "Mravljakov hrast",
+"desc": "Hrast graden pri domačiji Mravljak na Šentjanžu nad Dravčami, jugozahodno od Vuzenice",
+"lat": 46.551433,
+"lng": 15.143005
+},
+{
+"id": "6741",
+"name": "Mravljakova smreka",
+"desc": "Debela smreka pod domačijo Mravljak na Tolstem vrhu, vzhodno od Mislinje",
+"lat": 46.4292,
+"lng": 15.230835
+},
+{
+"id": "191",
+"name": "Mrčna sela - bodiki",
+"desc": "Bodiki v Mrčnih selih, severovzhodno od Senovega",
+"lat": 46.058843,
+"lng": 15.519584
+},
+{
+"id": "6248",
+"name": "Muhov pravi kostanj",
+"desc": "Pravi kostanj v Ošlju, severno od Slovenske Bistrice",
+"lat": 46.435304,
+"lng": 15.530685
+},
+{
+"id": "7019",
+"name": "Mulečova tisa",
+"desc": "Tisa izjemnih dimenzij v Kunovi, severovzhodno od Lenarta v Slovenskih Goricah",
+"lat": 46.589774,
+"lng": 15.945038
+},
+{
+"id": "197",
+"name": "Najevska lipa",
+"desc": "Lipa izjemnih dimenzij pri kmetiji Narovnik na Ludranskem vrhu, južno od Črne na Koroškem",
+"lat": 46.447387,
+"lng": 14.855542
+},
+{
+"id": "864",
+"name": "Niderlov hrast",
+"desc": "Dob izjemnih dimenzij severovzhodno od Spodnje Ščavnice, jugozahodno od Gornje Radgone",
+"lat": 46.654179,
+"lng": 15.912308
+},
+{
+"id": "6951",
+"name": "Noršinci - dob",
+"desc": "Dob v Noršincih, severozahodno od Ljutomera",
+"lat": 46.662088,
+"lng": 16.199302
+},
+{
+"id": "203",
+"name": "Nova Štifta - lipi pri cerkvi sv. Marije",
+"desc": "Dve lipi med samostanom in cerkvijo sv. Marije v Novi Štifti",
+"lat": 45.745132,
+"lng": 14.664293
+},
+{
+"id": "7187",
+"name": "Obretanov gorski brest",
+"desc": "Gorski brest izjemnih dimenzij na Obretanovem pod Uršljo goro, južno od Prevalj",
+"lat": 46.499753,
+"lng": 14.927271
+},
+{
+"id": "665",
+"name": "Orehek - lipa pri cerkvi sv. Florjana",
+"desc": "Stara lipa velikih dimenzij pri cerkvi sv. Florjana v vasi Orehek",
+"lat": 45.749516,
+"lng": 14.153492
+},
+{
+"id": "664",
+"name": "Orehek - lipa pri graščini",
+"desc": "Stara lipa izjemnih dimenzij pri graščini v Orehku",
+"lat": 45.748648,
+"lng": 14.151821
+},
+{
+"id": "6933",
+"name": "Ormož - dob",
+"desc": "Dob izjemnih dimenzij ob izlivu Lešnice v Dravo, zahodno od Ormoža",
+"lat": 46.406349,
+"lng": 16.138619
+},
+{
+"id": "6589",
+"name": "Pahernikova smreka",
+"desc": "Orjaška smreka v Hudem kotu, zahodno od Ribnice na Pohorju",
+"lat": 46.520202,
+"lng": 15.218268
+},
+{
+"id": "4192",
+"name": "Pajenkova lipa 1",
+"desc": "Lipa pri domačiji Pajenk na Viču, severozahodno od Dravograda",
+"lat": 46.602339,
+"lng": 14.999908
+},
+{
+"id": "524",
+"name": "Pajtlerjeva tisa",
+"desc": "Velika tisa v Sredmi, zahodno od Maribora",
+"lat": 46.57921,
+"lng": 15.573531
+},
+{
+"id": "663",
+"name": "Parje pri Pivki - lipa",
+"desc": "Lipa izjemnih dimenzij v Parju pri Pivki",
+"lat": 45.662509,
+"lng": 14.217568
+},
+{
+"id": "6241",
+"name": "Pečke - dob",
+"desc": "Dob v Pečkah, vzhodno od Poljčan",
+"lat": 46.333327,
+"lng": 15.674392
+},
+{
+"id": "6375",
+"name": "Pečke na Ruškem Pohorju - lipa",
+"desc": "Lipa pri lovskem domu Pečke, jugovzhodno od Ruš",
+"lat": 46.522706,
+"lng": 15.541053
+},
+{
+"id": "6835",
+"name": "Peganov hrast",
+"desc": "Velik hrast pri domačiji Pegan v Brdih, jugovzhodno od Slovenj Gradca",
+"lat": 46.473635,
+"lng": 15.144921
+},
+{
+"id": "530",
+"name": "Petrovi tisi",
+"desc": "Tisi na Kumnu, jugozahodno od Lovrenca na Pohorju",
+"lat": 46.531344,
+"lng": 15.423932
+},
+{
+"id": "6765",
+"name": "Pezmanova lipa",
+"desc": "Debela lipa ob kapelici na Kozjaku, južno od Mislinje",
+"lat": 46.408138,
+"lng": 15.191881
+},
+{
+"id": "3811",
+"name": "Pikovo - lipa",
+"desc": "Lipa izjemnih dimenzij pri cerkvi sv. Helene na Pikovem, severozahodno od Črne na Koroškem",
+"lat": 46.488748,
+"lng": 14.836677
+},
+{
+"id": "80280",
+"name": "Pilštanj - cerkvena lipa",
+"desc": "Lipa pri cerkvi sv. Mihaela na Pilštanju",
+"lat": 46.098542,
+"lng": 15.525054
+},
+{
+"id": "1274",
+"name": "Pilštanj - vaška lipa",
+"desc": "Vaška lipa v Pilštanju",
+"lat": 46.098859,
+"lng": 15.524695
+},
+{
+"id": "7277",
+"name": "Pišekov dob",
+"desc": "Hrast izjemnih dimenzij pri kmetiji Pišek na Bregu, jugozahodno od Ptuja",
+"lat": 46.335198,
+"lng": 15.735465
+},
+{
+"id": "7013",
+"name": "Plavečov skorš",
+"desc": "Skorš izjemnih dimenzij na Murščaku, jugozahodno od Radencev",
+"lat": 46.603499,
+"lng": 16.060344
+},
+{
+"id": "6909",
+"name": "Plešivčnikovi macesni",
+"desc": "Skupina debelih macesnov pod Uršljo goro, jugozahodno od Slovenj Gradca",
+"lat": 46.471001,
+"lng": 14.978002
+},
+{
+"id": "6908",
+"name": "Plešivec - javor",
+"desc": "Velik javor na Uršlji Gori, jugozahodno od Slovenj Gradca",
+"lat": 46.475455,
+"lng": 14.981724
+},
+{
+"id": "5652",
+"name": "Plešivec - kostanja",
+"desc": "Kostanja na južnem pobočju Plešivca pri domačiji Matej",
+"lat": 46.264074,
+"lng": 15.641821
+},
+{
+"id": "6891",
+"name": "Plešivec - lipe",
+"desc": "Skupina debelih lip pri Plešivskem gradu pod Uršljo goro, zahodno od Slovenj Gradca",
+"lat": 46.473519,
+"lng": 14.972662
+},
+{
+"id": "7147",
+"name": "Počevova lipa",
+"desc": "Lipa izjemnih dimenzij pri kmetiji Počev, južno od Prevalj",
+"lat": 46.527494,
+"lng": 14.918032
+},
+{
+"id": "5470",
+"name": "Pod Kratkimi plazi - smreka",
+"desc": "Smreka, zraščena s skalnim balvanom, Pod Kratkimi plazi nad planino Storeča raven",
+"lat": 46.255738,
+"lng": 13.853496
+},
+{
+"id": "4441",
+"name": "Podsreda - lipa",
+"desc": "Lipa ob cesti na Podsreški grad",
+"lat": 46.02558,
+"lng": 15.584229
+},
+{
+"id": "7060",
+"name": "Pohorje - rastišče tis",
+"desc": "Rastišče tis na vzhodnem pobočju Pohorja v Halozah, južno od Ptuja",
+"lat": 46.315243,
+"lng": 15.982687
+},
+{
+"id": "5657",
+"name": "Pokojnik - bodika",
+"desc": "Bodika v zaselku Pokojnik na Veterniku",
+"lat": 46.069084,
+"lng": 15.517327
+},
+{
+"id": "5658",
+"name": "Pokojnik - lipa",
+"desc": "Lipa v zaselku Pokojnik na Veterniku",
+"lat": 46.069099,
+"lng": 15.517974
+},
+{
+"id": "6995",
+"name": "Polanski log - dob",
+"desc": "Dob izjemnih dimenzij pri Logarnici v Polanskem logu, severovzhodno od Murske Sobote",
+"lat": 46.59067,
+"lng": 16.365996
+},
+{
+"id": "3848",
+"name": "Poljana - lipa 2",
+"desc": "Lipa izjemnih dimenzij pri gostilni na Poljani, zahodno od Prevalj",
+"lat": 46.544944,
+"lng": 14.873751
+},
+{
+"id": "5685",
+"name": "Polzela - robinija",
+"desc": "Robinija pri cerkvi sv. Marjete na Polzeli",
+"lat": 46.279003,
+"lng": 15.078313
+},
+{
+"id": "7049",
+"name": "Pongerce - gozd",
+"desc": "Gozd črne jelše na Dravskem polju, jugovzhodno od Pragerskega",
+"lat": 46.384559,
+"lng": 15.691978
+},
+{
+"id": "4555",
+"name": "Portorož - črničevje",
+"desc": "Vednozeleni hrast v parku Rastelli v Portorožu",
+"lat": 45.513371,
+"lng": 13.584504
+},
+{
+"id": "6513",
+"name": "Potnikov pravi kostanj",
+"desc": "Pravi kostanj pri kmetiji Potnik na Planici, jugozahodno od Maribora",
+"lat": 46.468813,
+"lng": 15.560049
+},
+{
+"id": "1903",
+"name": "Povšnarjeva bukev",
+"desc": "Bukev blizu kmetije Povšnar v Kokri",
+"lat": 46.341044,
+"lng": 14.491998
+},
+{
+"id": "6567",
+"name": "Požarnik - gozd",
+"desc": "Naravni gozdni sestoji s prehodom v sekundarni pragozd nad Požarskim jarkom na Pohorju, južno od Vuzenice",
+"lat": 46.56015,
+"lng": 15.144397
+},
+{
+"id": "2248",
+"name": "Predjama - lipa pri cerkvici Žalostne matere božje",
+"desc": "Lipa izjemnih dimenzij pri cerkvici Matere Božje v Predjami",
+"lat": 45.81406,
+"lng": 14.128403
+},
+{
+"id": "80281",
+"name": "Preskarjeva drnula",
+"desc": "Rumeni dren v Križah nad Podsredo",
+"lat": 46.020085,
+"lng": 15.576693
+},
+{
+"id": "3817",
+"name": "Pričnikova smreka",
+"desc": "Smreka izjemnih dimenzij na Stržovem, severno od Mežice",
+"lat": 46.527001,
+"lng": 14.848947
+},
+{
+"id": "6715",
+"name": "Primoževa lipa 2",
+"desc": "Orjaška lipa pri domačiji Primož na Sv. Jerneju, severno od Mute",
+"lat": 46.654219,
+"lng": 15.145043
+},
+{
+"id": "4922",
+"name": "Pristava na Javorniškem Rovtu - debele smreke",
+"desc": "Skupina debelih smrek na Pristavi na Javorniškem Rovtu",
+"lat": 46.454792,
+"lng": 14.091049
+},
+{
+"id": "6905",
+"name": "Prnjakova lipa",
+"desc": "Debela lipa pri domačiji Prnjak na Vrheh, zahodno od Slovenj Gradca",
+"lat": 46.499064,
+"lng": 15.04398
+},
+{
+"id": "1441",
+"name": "Ptuj - platana",
+"desc": "Platana izjemnih dimenzij na Ptuju",
+"lat": 46.425021,
+"lng": 15.876372
+},
+{
+"id": "3813",
+"name": "Pudgarsko - veliki jesen",
+"desc": "Veliki jesen izjemnih dimenzij na Pudgarskem, južno od Črne na Koroškem",
+"lat": 46.434135,
+"lng": 14.863853
+},
+{
+"id": "989",
+"name": "Pudob - lipa pri cerkvi sv. Jakoba",
+"desc": "Lipa pri cerkvi sv. Jakoba v Pudobu",
+"lat": 45.700447,
+"lng": 14.476788
+},
+{
+"id": "6243",
+"name": "Pušnikov dob",
+"desc": "Dob v Dobrovi, jugovzhodno od Oplotnice",
+"lat": 46.364478,
+"lng": 15.473722
+},
+{
+"id": "246",
+"name": "Puteržnikova tisa",
+"desc": "Tisa pri domačiji Puteržnik v Frajhajmu, severovzhodno od Slovenske Bistrice",
+"lat": 46.477639,
+"lng": 15.520015
+},
+{
+"id": "1924",
+"name": "Radomlje - lipa",
+"desc": "Lipa ob cerkvi v Radomljah",
+"lat": 46.174697,
+"lng": 14.615763
+},
+{
+"id": "6487",
+"name": "Radvanje - lipa",
+"desc": "Lipa v Radvanju, zahodno od Maribora",
+"lat": 46.53863,
+"lng": 15.612399
+},
+{
+"id": "6528",
+"name": "Radvanje - platana",
+"desc": "Orjaška platana pri Radvanjskem gradu, zahodno od Maribora",
+"lat": 46.537102,
+"lng": 15.612121
+},
+{
+"id": "6018",
+"name": "Ramšakova lipa",
+"desc": "Lipa na dvorišču Ramšakove kmetije južno od Tabora",
+"lat": 46.223056,
+"lng": 15.019392
+},
+{
+"id": "1288",
+"name": "Ranče - rastišče tis",
+"desc": "Rastišče tis v Rančah pri domačiji Cvirn, jugozahodno od Maribora",
+"lat": 46.47217,
+"lng": 15.600439
+},
+{
+"id": "6884",
+"name": "Rdečnikove lipe",
+"desc": "Skupina debelih lip pri domačiji Rdečnik v Spodnjem Razborju, jugozahodno od Slovenj Gradca",
+"lat": 46.445841,
+"lng": 15.056495
+},
+{
+"id": "526",
+"name": "Rebernikova tisa",
+"desc": "Velika tisa v Srednjem, zahodno od Maribora",
+"lat": 46.578804,
+"lng": 15.559162
+},
+{
+"id": "529",
+"name": "Rebernikova tisa",
+"desc": "Debela tisa v gozdu na Rebernikovem vrhu na Rdečem bregu, severno od Lovrenca na Pohorju",
+"lat": 46.56301,
+"lng": 15.394974
+},
+{
+"id": "531",
+"name": "Rečnikova tisa",
+"desc": "Debela tisa na Činžatu, severovzhodno od Lovrenca na Pohorju",
+"lat": 46.531031,
+"lng": 15.435544
+},
+{
+"id": "7132",
+"name": "Rehtovi lipi",
+"desc": "Lipi izjemnih dimenzij pri kmetiji Reht v Podkraju, zahodno od Mežice",
+"lat": 46.526988,
+"lng": 14.8268
+},
+{
+"id": "6317",
+"name": "Repoluskova tisa",
+"desc": "Tisa pri Repolusku v Lobnici, južno od Ruš",
+"lat": 46.528074,
+"lng": 15.520498
+},
+{
+"id": "3852",
+"name": "Rezarjev kostanj",
+"desc": "Pravi kostanj izjemnih dimenzij pri kmetiji Rezar na Tolstem vrhu, severovzhodno od Raven na Koroškem",
+"lat": 46.553773,
+"lng": 14.981427
+},
+{
+"id": "5505",
+"name": "Riharska Draga - jelka 2",
+"desc": "Jelka na Riharskem Koglu vzhodno od Podvolovljeka",
+"lat": 46.317326,
+"lng": 14.734741
+},
+{
+"id": "7072",
+"name": "Rihtaričeva lipa",
+"desc": "Lipa izjemnih dimenzij na Gradiščih, jugovzhodno od Ptuja",
+"lat": 46.359984,
+"lng": 15.97043
+},
+{
+"id": "3268",
+"name": "Rjavče - lipe pri cerkvi Matere Božje",
+"desc": "Štiri stare lipe pri cerkvi Matere Božje v Rjavčah",
+"lat": 45.591115,
+"lng": 14.102169
+},
+{
+"id": "1927",
+"name": "Robnikova lipa",
+"desc": "Lipa izjemnih dimenzij ob hiši Spodnje Jezersko 21",
+"lat": 46.395829,
+"lng": 14.466316
+},
+{
+"id": "7278",
+"name": "Rodoškova skorša",
+"desc": "Skorša izjemnih dimenzij pri domačiji Rodošek v Podložah, severovzhodno od Majšperka, jugozahodno od Ptuja",
+"lat": 46.355574,
+"lng": 15.771318
+},
+{
+"id": "5998",
+"name": "Romihova divja hruška",
+"desc": "Divja hruška pri domačiji Romih zahodno od Dobja pri Planini",
+"lat": 46.135808,
+"lng": 15.404513
+},
+{
+"id": "6326",
+"name": "Ropičeva tisa",
+"desc": "Tisa na Velikem Boču, severno od Selnice ob Dravi",
+"lat": 46.615315,
+"lng": 15.494584
+},
+{
+"id": "6316",
+"name": "Ropičevi tisi",
+"desc": "Debeli tisi na Recenjaku, zahodno od Lovrenca na Pohorju",
+"lat": 46.541558,
+"lng": 15.37187
+},
+{
+"id": "4512",
+"name": "Rosalnice - lipe",
+"desc": "Lipe pred cerkvami Pri Treh Farah v Rosalnicah",
+"lat": 45.652021,
+"lng": 15.337001
+},
+{
+"id": "6503",
+"name": "Rozmanitovi tisi",
+"desc": "Tisi v Vrhovem dolu, zahodno od Maribora",
+"lat": 46.534786,
+"lng": 15.556688
+},
+{
+"id": "80263",
+"name": "Ruperčvrh - mamutovec",
+"desc": "Mamutovec na Ruperčvrhu pri Stranski vasi",
+"lat": 45.764545,
+"lng": 15.153103
+},
+{
+"id": "6379",
+"name": "Ruše - lipa",
+"desc": "Lipa pri želežniški postaji v Rušah.",
+"lat": 46.541092,
+"lng": 15.504533
+},
+{
+"id": "527",
+"name": "Rušnikova tisa",
+"desc": "Tisa v Spodnjem Slemenu, severovzhodno od Selnice ob Dravi",
+"lat": 46.590899,
+"lng": 15.532181
+},
+{
+"id": "265",
+"name": "Rut - lipa",
+"desc": "Lipa izjemnih dimenzij pred cerkvijo sv. Lamberta v Rutu",
+"lat": 46.204817,
+"lng": 13.891383
+},
+{
+"id": "6319",
+"name": "Sadonikova tisa",
+"desc": "Velika tisa na Rdečem bregu, severozahodno od Lovrenca na Pohorju",
+"lat": 46.551372,
+"lng": 15.383088
+},
+{
+"id": "6009",
+"name": "Sedminekov jesen",
+"desc": "Jesen v Spodnjih Rojah",
+"lat": 46.246518,
+"lng": 15.138763
+},
+{
+"id": "271",
+"name": "Sedovnikova lipa",
+"desc": "Velikolistna lipa pri domačiji Sedovnik na Svetem Primožu na Pohorju, južno od Vuzenice",
+"lat": 46.54133,
+"lng": 15.162992
+},
+{
+"id": "6868",
+"name": "Sele - lipa",
+"desc": "Debela lipa pri cerkvi sv. Roka v Selah, zahodno od Slovenj Gradca",
+"lat": 46.500509,
+"lng": 15.02737
+},
+{
+"id": "6932",
+"name": "Senčak - hruška",
+"desc": "Hruška v mali Nedelji, zahodno od Ljutomera",
+"lat": 46.527683,
+"lng": 16.065056
+},
+{
+"id": "6779",
+"name": "Senčne Završe - lipa",
+"desc": "Debela, stara lipa pri Spodnjem Pustineku v Senčnih Završah, jugozahodno od Mislinje",
+"lat": 46.408902,
+"lng": 15.15778
+},
+{
+"id": "7026",
+"name": "Senekovičeva vrba",
+"desc": "Vrba izjemnih dimenzij v Zamarkovi, zahodno od Lenarta v Slovenskih Goricah",
+"lat": 46.570095,
+"lng": 15.778692
+},
+{
+"id": "3883",
+"name": "Sgermova smreka",
+"desc": "Najvišja slovenska smreka na Orlici, severno od Ribnice na Pohorju",
+"lat": 46.552848,
+"lng": 15.258554
+},
+{
+"id": "6254",
+"name": "Skerbinjekova hruška",
+"desc": "Najdebelejša hruška v Sloveniji, jugozahodno od Treh Kraljev na Pohorju",
+"lat": 46.430276,
+"lng": 15.508776
+},
+{
+"id": "6767",
+"name": "Skočajeva lipa",
+"desc": "Debela lipa pri domačiji Skočaj v Završah, jugozahodno od Mislinje",
+"lat": 46.416915,
+"lng": 15.15338
+},
+{
+"id": "6791",
+"name": "Skrivni hriber - jerebiki",
+"desc": "Debeli jerebiki na Skrivnem hribru, severovzhodno od Mislinje",
+"lat": 46.474786,
+"lng": 15.279603
+},
+{
+"id": "522",
+"name": "Slanova tisa",
+"desc": "Velika tisa v Rošpohu, severno od Maribora",
+"lat": 46.596743,
+"lng": 15.608552
+},
+{
+"id": "2840",
+"name": "Slivje - lipe pri cerkvi sv. Martina",
+"desc": "Lipe velikih dimenzij pri cerkvi sv. Martina v Slivju",
+"lat": 45.571214,
+"lng": 14.044831
+},
+{
+"id": "6214",
+"name": "Smogavčeva lipa",
+"desc": "Orjaška lipa pri domačiji Smogavec na Planini, severozahodno od Slovenske Bistrice",
+"lat": 46.44942,
+"lng": 15.471597
+},
+{
+"id": "6337",
+"name": "Smolnik - smreka",
+"desc": "Velika smreka nad Švajgerjevo žago na Smolniku, jugozahodno od Ruš",
+"lat": 46.511581,
+"lng": 15.4602
+},
+{
+"id": "80260",
+"name": "Smreka pod Kunčem",
+"desc": "Smreka pod Kunčem na Kočevskem rogu",
+"lat": 45.736333,
+"lng": 14.990924
+},
+{
+"id": "7233",
+"name": "Smreke v Ježevih repih",
+"desc": "Smreke izjemnih dimenzij nad dolino Bistre, jugozahodno od Črne na Koroškem",
+"lat": 46.435416,
+"lng": 14.760863
+},
+{
+"id": "2154",
+"name": "Soča - lipa pred cerkvijo sv. Jožefa",
+"desc": "Mogočna lipa pred cerkvijo sv. Jožefa v vasi Soča",
+"lat": 46.342051,
+"lng": 13.666663
+},
+{
+"id": "295",
+"name": "Solčavska tisa",
+"desc": "Stara tisa na Hribu nad Solčavo",
+"lat": 46.422988,
+"lng": 14.687826
+},
+{
+"id": "6724",
+"name": "Spodnja Muta - jesen",
+"desc": "Velik jesen nad jezom v Spodnji Muti, severovzhodno od Mute",
+"lat": 46.612502,
+"lng": 15.164435
+},
+{
+"id": "1947",
+"name": "Spodnji Hotič - trta izabela",
+"desc": "Stara vinska trta v Spodnjem Hotiču pri Litiji",
+"lat": 46.094006,
+"lng": 14.827318
+},
+{
+"id": "7384",
+"name": "Srebnikova lipa",
+"desc": "Lipa pri domačiji Srebnik na Ojstrici, severovzhodno od Dravograda",
+"lat": 46.622366,
+"lng": 15.043
+},
+{
+"id": "6771",
+"name": "Srednje Završe - lipa pri cerkvi sv. Vida",
+"desc": "Lipa pri cerkvi sv. Vida v Srednjih Završah, jugozahodno od Mislinje",
+"lat": 46.422298,
+"lng": 15.1583
+},
+{
+"id": "6507",
+"name": "Stajnkova tisa",
+"desc": "Tisa v Razvanju, južno od Maribora",
+"lat": 46.513808,
+"lng": 15.627106
+},
+{
+"id": "7022",
+"name": "Stara struga - vez",
+"desc": "Vez izjemnih dimenzij vzhodno od Radencev",
+"lat": 46.641229,
+"lng": 16.054773
+},
+{
+"id": "802",
+"name": "Stara trta",
+"desc": "Stara trta na Lentu v Mariboru",
+"lat": 46.556736,
+"lng": 15.644152
+},
+{
+"id": "660",
+"name": "Stare Svete Gore - lipa",
+"desc": "Lipa ob cerkvi na Starih Svetih Gorah",
+"lat": 46.042645,
+"lng": 15.59534
+},
+{
+"id": "6017",
+"name": "Stiplovškov hrast",
+"desc": "Hrast na dvorišču kmetije Stiplovšek vzhodno od Kaple",
+"lat": 46.249698,
+"lng": 15.017133
+},
+{
+"id": "8127",
+"name": "Stopno - lipa",
+"desc": "Mogočna lipa pri cerkvi sv. Marije na Stopnem",
+"lat": 45.928225,
+"lng": 15.305606
+},
+{
+"id": "302",
+"name": "Strane - tisi",
+"desc": "Tisovec in tisa izjemnih dimenzij v Stranah pod Nanosom",
+"lat": 45.787036,
+"lng": 14.088811
+},
+{
+"id": "7389",
+"name": "Strmčnikov hrast",
+"desc": "Hrast pri domačiji Strmčnik v Dravogradu",
+"lat": 46.590973,
+"lng": 15.026883
+},
+{
+"id": "6769",
+"name": "Strmčnikovi lipi",
+"desc": "Dve debeli lipi pri domačiji Strmčnik na Mali Mislinji, severno od Mislinje",
+"lat": 46.466615,
+"lng": 15.204354
+},
+{
+"id": "5727",
+"name": "Strožičeva lipa",
+"desc": "Lipa pri domačiji Nagorivčnik v Sv. Florjanu pri Šoštanju",
+"lat": 46.398099,
+"lng": 14.991293
+},
+{
+"id": "80088",
+"name": "Strunjan - črničevje",
+"desc": "Vednozeleni hrast v Strunjanu",
+"lat": 45.532221,
+"lng": 13.606335
+},
+{
+"id": "141",
+"name": "Strunjan - drevored pinij",
+"desc": "Dvostranski strnjen pinijev drevored pri Strunjanu",
+"lat": 45.526014,
+"lng": 13.614605
+},
+{
+"id": "7244",
+"name": "Sveta Magdalena - lipe",
+"desc": "Vetrni pas lip izjemnih dimenzij pri cerkvi sv. Magdalene v Javorju, jugovzhodno od Črne na Koroškem",
+"lat": 46.45737,
+"lng": 14.929643
+},
+{
+"id": "6512",
+"name": "Svetejeva prava kostanja",
+"desc": "Dva velika prava kostanja pri kmetiji Svetej na Planici, jugozahodno od Maribora",
+"lat": 46.468171,
+"lng": 15.597803
+},
+{
+"id": "3834",
+"name": "Sveti Mohor - lipa",
+"desc": "Lipa izjemnih dimenzij pri cerkvi sv. Mohorja, zahodno od Kotelj",
+"lat": 46.518414,
+"lng": 14.972771
+},
+{
+"id": "307",
+"name": "Sveto pri Komnu - lipa",
+"desc": "Mogočna lipa pred cerkvijo sv. Egidija v Svetem pri Komnu",
+"lat": 45.824315,
+"lng": 13.731546
+},
+{
+"id": "6012",
+"name": "Šenek - beli gaber",
+"desc": "Beli gaber v parku graščine Šenek na Polzeli",
+"lat": 46.284871,
+"lng": 15.074804
+},
+{
+"id": "6013",
+"name": "Šenek - čuga",
+"desc": "Čuga v parku graščine Šenek na Polzeli",
+"lat": 46.284818,
+"lng": 15.074298
+},
+{
+"id": "6011",
+"name": "Šenek - tulipovec",
+"desc": "Tulipovec v parku graščine Šenek na Polzeli",
+"lat": 46.284736,
+"lng": 15.07457
+},
+{
+"id": "310",
+"name": "Šentjanž nad Štorami - bodika",
+"desc": "Mogočna bodika v Šentjanžu nad Štorami",
+"lat": 46.201347,
+"lng": 15.328636
+},
+{
+"id": "6837",
+"name": "Škratkova lipa",
+"desc": "Debela lipa pri domačiji Škratek nad Pamečami, severno od Slovenj Gradca",
+"lat": 46.552953,
+"lng": 15.092656
+},
+{
+"id": "7386",
+"name": "Škurlejeva lipa",
+"desc": "Lipa pri domačiji Škurlej na Ojstrici, severno od Dravograda",
+"lat": 46.618291,
+"lng": 15.043428
+},
+{
+"id": "6417",
+"name": "Šlausov oreh",
+"desc": "Velik oreh na Šlausovem na Kumnu, južno od Lovrenca na Pohorju",
+"lat": 46.514102,
+"lng": 15.384505
+},
+{
+"id": "6323",
+"name": "Šlausova tisa",
+"desc": "Velika tisa na Kumnu, južno od Lovrenca na Pohorju",
+"lat": 46.514317,
+"lng": 15.385002
+},
+{
+"id": "6015",
+"name": "Šmatevž - zelena duglazija",
+"desc": "Zelena duglazija v parku graščine Štrovsenek v Šmatevžu",
+"lat": 46.259381,
+"lng": 15.041652
+},
+{
+"id": "5865",
+"name": "Šmohor - lipe",
+"desc": "Lipe pri cerkvi sv. Mohorja na Šmohorju",
+"lat": 46.181688,
+"lng": 15.179659
+},
+{
+"id": "6325",
+"name": "Štiblerjevi tisi",
+"desc": "Veliki tisi na Štiblerjevem nosu, severno od Lovrenca na Pohorju",
+"lat": 46.563945,
+"lng": 15.450679
+},
+{
+"id": "7010",
+"name": "Štrasarova jama - lipovec",
+"desc": "Lipovec izjemnih dimenzij v Štrasarovi jami, severno od Ljutomera",
+"lat": 46.53131,
+"lng": 16.197458
+},
+{
+"id": "6617",
+"name": "Štrucov pravi kostanj",
+"desc": "Mogočen pravi kostanj pri domačiji Štruc nad Josipdolom, južno od Ribnice na Pohorju",
+"lat": 46.525338,
+"lng": 15.287359
+},
+{
+"id": "6228",
+"name": "Šurcovi lipi",
+"desc": "Lipi pri domačiji Šurc v Frajhajmu, severovzhodno od Slovenske Bistrice",
+"lat": 46.472357,
+"lng": 15.514248
+},
+{
+"id": "6156",
+"name": "Švaganova brina",
+"desc": "Brina pri domačiji Švagan v Križeči vasi, vzhodno od Poljčan",
+"lat": 46.31191,
+"lng": 15.609494
+},
+{
+"id": "6387",
+"name": "Švajgerjeva lipa",
+"desc": "Orjaška lipa pri domačiji Švajger na Smolniku, jugozahodno od Ruš",
+"lat": 46.511049,
+"lng": 15.449327
+},
+{
+"id": "7001",
+"name": "Tetajni breg - pravi kostanj",
+"desc": "Pravi kostanj izjemnih dimenzij južno od",
+"lat": 46.778146,
+"lng": 16.241338
+},
+{
+"id": "7002",
+"name": "Tetajni breg - pravi kostanj",
+"desc": "Pravi kostanj izjemnih dimenzij južno od",
+"lat": 46.777316,
+"lng": 16.239892
+},
+{
+"id": "682",
+"name": "Tolmin - tulipovec",
+"desc": "Tulipovec izjemnih dimenzij v Tolminu",
+"lat": 46.181577,
+"lng": 13.73119
+},
+{
+"id": "631",
+"name": "Tolminske Ravne - češnja",
+"desc": "Češnja v Tollminskih Ravnah",
+"lat": 46.229701,
+"lng": 13.76873
+},
+{
+"id": "6027",
+"name": "Tomaž nad Vojnikom - črni gaber",
+"desc": "Črni gaber pri cerkvi sv. Tomaža vzhodno od Vojnika",
+"lat": 46.291758,
+"lng": 15.326557
+},
+{
+"id": "7008",
+"name": "Trdkova - graden",
+"desc": "Graden izjemnih dimenzij vzhodno od Trdkove, severovzhodno od Kuzme",
+"lat": 46.853091,
+"lng": 16.128202
+},
+{
+"id": "2945",
+"name": "Trenta - lipa ob cerkvi Device Marije",
+"desc": "Stara lipa ob cerkvi Device Marije v Trenti",
+"lat": 46.396752,
+"lng": 13.745269
+},
+{
+"id": "5461",
+"name": "Trstje - jelke in smreka",
+"desc": "Debele jelke in smreka z dvojnim deblom izjemnih dimenzij pod opuščeno planino Trstje",
+"lat": 46.341615,
+"lng": 13.881416
+},
+{
+"id": "1179",
+"name": "Trška Gora - lipe",
+"desc": "Skupina lip pri cerkvi sv. Marije na Trški Gori, med njimi najdebelejše na Dolenjskem",
+"lat": 45.843648,
+"lng": 15.18802
+},
+{
+"id": "327",
+"name": "Turjaška lipa",
+"desc": "Stara lipa pred gradom Turjak",
+"lat": 45.876834,
+"lng": 14.607055
+},
+{
+"id": "485",
+"name": "Turkova bodika",
+"desc": "Mogočna bodika v Žekovcu",
+"lat": 46.355975,
+"lng": 14.933863
+},
+{
+"id": "80324",
+"name": "Turnišče - hrast dob",
+"desc": "Hrast dob v parku Turnišče pri Ptuju",
+"lat": 46.396331,
+"lng": 15.864221
+},
+{
+"id": "1926",
+"name": "Tuštanj - platana",
+"desc": "Večja vitalna platana pri gradu Tuštanj",
+"lat": 46.127209,
+"lng": 14.722437
+},
+{
+"id": "331",
+"name": "Unec - lipa",
+"desc": "Lipa ob cerkvi v Uncu",
+"lat": 45.819933,
+"lng": 14.291054
+},
+{
+"id": "6592",
+"name": "Urbancova jelka",
+"desc": "Velika jelka na Lehnu, vzhodno od Ribnice na Pohorju",
+"lat": 46.523286,
+"lng": 15.314916
+},
+{
+"id": "333",
+"name": "Urkova lipa",
+"desc": "Lipa pri domačiji Urk na Tolstem vrhu pri Ravnah na Koroškem, jugozahodno od Dravograda",
+"lat": 46.575322,
+"lng": 15.002426
+},
+{
+"id": "6830",
+"name": "Vajžerjeva lipa",
+"desc": "Debela lipa pri domačiji Vajžer na Brdihi, jugovzhodno od Slovenj Gradca",
+"lat": 46.475108,
+"lng": 15.171843
+},
+{
+"id": "6923",
+"name": "Veličane - lipa",
+"desc": "Lipa izjemnih dimenzij ob cesti Svetinje - Jeruzalem, severno od Ormoža",
+"lat": 46.469963,
+"lng": 16.17284
+},
+{
+"id": "6918",
+"name": "Velika Nedelja - beli topol",
+"desc": "Orjaški beli topol na otoku pri Veliki Nedelji, zahodno od Ormoža",
+"lat": 46.397043,
+"lng": 16.102261
+},
+{
+"id": "80032",
+"name": "Velike Češnjice - beli gaber",
+"desc": "Beli gaber na gozdnem robu v Velikih Češnjicah, severovzhodno od Šentvida pri Stični",
+"lat": 45.961978,
+"lng": 14.849967
+},
+{
+"id": "7380",
+"name": "Verdnikova povešava lipa",
+"desc": "Povešava lipa pri domačiji Mlačnik v Dravogradu",
+"lat": 46.587067,
+"lng": 15.029308
+},
+{
+"id": "6889",
+"name": "Vernerškovi bukvi",
+"desc": "Dve debeli bukvi pri domačiji Verneršek na Plešivški Kopi, jugozahodno od Slovenj Gradca",
+"lat": 46.473846,
+"lng": 14.999826
+},
+{
+"id": "6991",
+"name": "Veržej - divji kostanj 1",
+"desc": "Divji kostanj v Veržeju",
+"lat": 46.581711,
+"lng": 16.162686
+},
+{
+"id": "6992",
+"name": "Veržej - divji kostanj 2",
+"desc": "Divji kostanj v Veržeju",
+"lat": 46.581757,
+"lng": 16.16257
+},
+{
+"id": "6230",
+"name": "Vešnikova lipa",
+"desc": "Lipa pri domačiji Vešnik v Frajhajmu, severovzhodno od Slovenske Bistrice",
+"lat": 46.46871,
+"lng": 15.544162
+},
+{
+"id": "5856",
+"name": "Veterškova bodika",
+"desc": "Bodika pri domačiji Veteršek vzhodno od Bukovja pri Slivnici",
+"lat": 46.167735,
+"lng": 15.44905
+},
+{
+"id": "4442",
+"name": "Vetrnik - cer",
+"desc": "Cer na Vetrniku",
+"lat": 46.05491,
+"lng": 15.566924
+},
+{
+"id": "6341",
+"name": "Viltuš - duglazija",
+"desc": "Velika duglazija v parku Viltuš, severovzhodno od Selnice ob Dravi",
+"lat": 46.561774,
+"lng": 15.536552
+},
+{
+"id": "1180",
+"name": "Vinji vrh - lipa",
+"desc": "Lipa pri cerkvi sv. Jožefa na Velikem Vinjem vrhu",
+"lat": 45.876921,
+"lng": 15.269033
+},
+{
+"id": "4554",
+"name": "Vipava - črni topol na brežini reke Vipave",
+"desc": "Črni topol izjemnih dimenzij na levem bregu reke Vipave jugozahodno od Vipave",
+"lat": 45.844636,
+"lng": 13.949558
+},
+{
+"id": "347",
+"name": "Vipolže - cipresi pri gradu",
+"desc": "Najdebelejši cipresi v Sloveniji pri gradu v Vipolžah",
+"lat": 45.971894,
+"lng": 13.537369
+},
+{
+"id": "7239",
+"name": "Virtičeva smreka",
+"desc": "Smreka izjemnih dimenzij v Javorju, jugovzhodno od Črne na Koroškem",
+"lat": 46.443258,
+"lng": 14.958268
+},
+{
+"id": "489",
+"name": "Visočnikov javor",
+"desc": "Mogočen javor v Teru pri Ljubnem",
+"lat": 46.392513,
+"lng": 14.878674
+},
+{
+"id": "5462",
+"name": "Viševnik - smreki",
+"desc": "Dve debeli smreki na planini Viševnik",
+"lat": 46.305801,
+"lng": 13.815595
+},
+{
+"id": "6776",
+"name": "Višnarjeva lipa",
+"desc": "Debela, stara lipa pri domačiji Višnar, severno od Mislinje",
+"lat": 46.453619,
+"lng": 15.211868
+},
+{
+"id": "5464",
+"name": "Vodični vrh",
+"desc": "Debele smreke na planini Vodični vrh v Fužinskih planinah",
+"lat": 46.30174,
+"lng": 13.845307
+},
+{
+"id": "2758",
+"name": "Vodiška planina - lipa",
+"desc": "Lipa na Vodiški planini na Jelovici",
+"lat": 46.293168,
+"lng": 14.180736
+},
+{
+"id": "6520",
+"name": "Vodolska smreka",
+"desc": "Velika smreka v Vodolah, severno od Maribora",
+"lat": 46.564334,
+"lng": 15.691149
+},
+{
+"id": "6865",
+"name": "Vodovnikovi hruški",
+"desc": "Debeli hruški v Podgorju, jugozahodno od Slovenj Gradca",
+"lat": 46.464133,
+"lng": 15.055148
+},
+{
+"id": "6867",
+"name": "Vodriž - bukev",
+"desc": "Velika bukev pri razvalinah gradu Vodriž, južno od Slovenj Gradca",
+"lat": 46.44874,
+"lng": 15.09353
+},
+{
+"id": "5465",
+"name": "Voglova Jelovica - skupina smrek v ostanku pragozda",
+"desc": "Skupina v edinem ostanku pragozda na Voglovi Jelovici ali Lopati jugozahodno od Rjave skale na Voglu",
+"lat": 46.259323,
+"lng": 13.829878
+},
+{
+"id": "1843",
+"name": "Vojnik - medvedja leska",
+"desc": "Medvedja leska v Vojniku, najdebelejša v Sloveniji",
+"lat": 46.290438,
+"lng": 15.302941
+},
+{
+"id": "4572",
+"name": "Vojsko - lipa pri hiši št. 65",
+"desc": "Stara lipa izjemnih dimenzij pri hiši št. 65 pri Maganiji na Vojskem",
+"lat": 46.03813,
+"lng": 13.888863
+},
+{
+"id": "6880",
+"name": "Vrčkovnikov oreh",
+"desc": "Velik oreh pri domačiji Vrčovnik v Selah, zahodno od Slovenj Gradca",
+"lat": 46.514047,
+"lng": 15.036043
+},
+{
+"id": "6871",
+"name": "Vrhe - lipi pri cerkvi sv. Neže",
+"desc": "Lipi pri cerkvi sv. Neže na Vrheh, zahodno od Slovenj Gradca",
+"lat": 46.542527,
+"lng": 15.013571
+},
+{
+"id": "6509",
+"name": "Vrhov dol - pravi kostanj",
+"desc": "Pravi kostanj pri Zgornjem Marinu v Vrhovem dolu, zahodno od Maribora",
+"lat": 46.527558,
+"lng": 15.560915
+},
+{
+"id": "534",
+"name": "Vrhov dol - tise",
+"desc": "Tise pri Zgornjem Krajnerju v Vrhovem dolu, zahodno od Maribora",
+"lat": 46.531114,
+"lng": 15.551305
+},
+{
+"id": "8241",
+"name": "Vrhovci - skorš",
+"desc": "Skorš večjih dimenzij v Veseličevem sadovnjaku na Vrhovcih pri Adlešičih",
+"lat": 45.508914,
+"lng": 15.326543
+},
+{
+"id": "8499",
+"name": "Vrhovci - skorša",
+"desc": "Skorša večjih dimenzij v Fabinovem sadovnjaku na Vrhovcih pri Adlešičih",
+"lat": 45.51038,
+"lng": 15.326782
+},
+{
+"id": "5467",
+"name": "Vrtača - jelka in skupina smrek",
+"desc": "Jelka in tri smreke na Vrtači v južnih Bohinjskih gorah",
+"lat": 46.242461,
+"lng": 13.919518
+},
+{
+"id": "4551",
+"name": "Zadlog - lipa pri hiši št. 11",
+"desc": "Stara lipa izjemnih dimenzij pri hiši št. 11 pri Ivanšku v Zadlogu",
+"lat": 45.949149,
+"lng": 14.016599
+},
+{
+"id": "4553",
+"name": "Zadlog - lipa pri hiši št. 35",
+"desc": "Stara lipa izjemnih dimenzij pri hiši št. 35 pri Majnku v Zadlogu",
+"lat": 45.940345,
+"lng": 13.995319
+},
+{
+"id": "4552",
+"name": "Zadlog - lipa pri hiši št. 39",
+"desc": "Stara lipa izjemnih dimenzij pri hiši št. 39 pri Ozbiču v Zadlogu",
+"lat": 45.942303,
+"lng": 14.005267
+},
+{
+"id": "661",
+"name": "Zagorje - lipa pri cerkvi",
+"desc": "Stara lipa izjemnih dimenzij pred cerkvijo sv. Helene v Zagorju",
+"lat": 45.640707,
+"lng": 14.225631
+},
+{
+"id": "4534",
+"name": "Zagozdac - lipa 1",
+"desc": "Mogočna lipa z votlim deblom ob cerkvi sv. Marije v naselju Zagozdac v Poljanski dolini",
+"lat": 45.525359,
+"lng": 15.062385
+},
+{
+"id": "1182",
+"name": "Zagozdac - lipa 2",
+"desc": "Mogočna stara lipa v naselju Zagozdac v Poljanski dolini",
+"lat": 45.525458,
+"lng": 15.062168
+},
+{
+"id": "7017",
+"name": "Zamudovi smreki",
+"desc": "Smreki izjemnih dimenzij v Terbegovcih, južno od Radencev",
+"lat": 46.545559,
+"lng": 16.017825
+},
+{
+"id": "3830",
+"name": "Zdovčeva lipa",
+"desc": "Lipa večjih dimenzij pri kmetiji Zdovc, severozahodno od Kotelj",
+"lat": 46.52331,
+"lng": 14.981345
+},
+{
+"id": "381",
+"name": "Zejčarjeva kostanja",
+"desc": "Domača kostanja v Florjanu nad Zmincem",
+"lat": 46.140817,
+"lng": 14.22642
+},
+{
+"id": "1370",
+"name": "Zgornja Radovna – Gogalov lipovec",
+"desc": "Lipovec v dolini Radovne",
+"lat": 46.431906,
+"lng": 13.953223
+},
+{
+"id": "4545",
+"name": "Zilje - vrbe",
+"desc": "Sestoj starih mogočnih vrb na loki ob Kolpi, južno od vasi Zilje",
+"lat": 45.459456,
+"lng": 15.298048
+},
+{
+"id": "7012",
+"name": "Zlata jama - rdeči bor",
+"desc": "Rdeči bor na Zlati jami jugozahodno od Kobilja",
+"lat": 46.672092,
+"lng": 16.372702
+},
+{
+"id": "6539",
+"name": "Zorkov pravi kostanj",
+"desc": "Debel pravi kostanj v Rošpohu, severno od Maribora",
+"lat": 46.613324,
+"lng": 15.615201
+},
+{
+"id": "4444",
+"name": "Zvonar - lipa",
+"desc": "Lipa pri domačiji Zvonar severovzhodno od Kozjega",
+"lat": 46.078701,
+"lng": 15.577538
+},
+{
+"id": "6330",
+"name": "Žampova tisa",
+"desc": "Tisa pri domačiji Žamp v Lobnici, južno od Ruš",
+"lat": 46.526752,
+"lng": 15.512416
+},
+{
+"id": "368",
+"name": "Žiganja vas - lipa",
+"desc": "Vaška lipa v Žiganji vasi",
+"lat": 46.322346,
+"lng": 14.298738
+},
+{
+"id": "6994",
+"name": "Žigrtov hrast",
+"desc": "Hrast izjemnih dimenzij jugovzhodno od Negove, južno od Gornje Radgone",
+"lat": 46.594534,
+"lng": 15.967504
+},
+{
+"id": "7021",
+"name": "Župnijska šuma - črni topol",
+"desc": "Črni topol v Župnijski šumi, vzhodno od Veržeja",
+"lat": 46.582392,
+"lng": 16.189111
+},
+{
+"id": "80290",
+"name": "Žurajev hrast",
+"desc": "Hrast ob domačiji Žuraj na Križan vrhu",
+"lat": 46.066901,
+"lng": 15.607753
+}
+]
+}

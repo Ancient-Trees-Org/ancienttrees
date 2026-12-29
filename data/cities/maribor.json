@@ -1,0 +1,278 @@
+{
+  "city": "Maribor",
+  "country": "Slovenia",
+  "status": "needs_curation",
+  "intro": "Maribor is Slovenia's second city, on the river Drava. A vine on the front of a house by the water has borne grapes for more than 400 years. A few minutes away stand an old oak by a medieval tower and a ginkgo on the cathedral square, and two great planes grow beside the manors of Betnava and Radvanje. All five are free to see.",
+  "meta_description": "Old trees in Maribor, Slovenia: the Old Vine on the Drava, the oak by the Judgement Tower, a great ginkgo and two manor planes.",
+  "question_meta": "Old trees in Maribor, Slovenia: the Old Vine on the Drava, the oak by the Judgement Tower, a great ginkgo and two manor planes.",
+  "question_answer": "The oldest plant to see in Maribor is the Old Vine, more than 400 years old and still bearing grapes, on the front of a house in the Lent quarter by the Drava.",
+  "question_context": "The vine, the oak by the Judgement Tower and the ginkgo on Slomškov trg are within a short walk of each other in the old town. The thickest tree of the city is the plane at Betnava, 785 centimetres round in 2019. The plane at Radvanje is older on paper, planted near the end of the 18th century by the experts' estimate. You could begin at the Old Vine House on the river, go on to the Judgement Tower and end on Slomškov trg. The oak by the tower has stood through building work on both sides of the old wall, and the city had its ground and crown cared for in 2019. Betnava and Radvanje lie south of the river, in other parts of the city. Slovenia keeps a national register of natural values, and single trees are part of it. A tree is chosen mostly for its size, and the trunk is measured 1.3 metres above the ground. More than 1,800 entries are trees, groups of trees or avenues, and about 390 of them count as nationally important.",
+  "faq": [
+    {
+      "q": "Can I see the Old Vine for free?",
+      "a": "Yes. It grows on the outside of the Old Vine House, on the street."
+    },
+    {
+      "q": "What is the thickest tree in Maribor?",
+      "a": "The plane in the park of Betnava manor, 785 centimetres round when measured in 2019."
+    }
+  ],
+  "hero_tree_id": "mbo_001",
+  "oldest_tree_id": "mbo_001",
+  "trees": [
+    {
+      "id": "mbo_001",
+      "name": "The Old Vine of Maribor",
+      "species": "Grapevine (Vitis vinifera)",
+      "age_estimate": "over 400 years",
+      "age_min": 400,
+      "age_max": 450,
+      "age_basis": "source",
+      "location": {
+        "address": "Old Vine House, Vojašniška ulica 8, Maribor",
+        "latitude": 46.55672,
+        "longitude": 15.644234,
+        "neighbourhood": "Lent"
+      },
+      "story": "This vine has borne grapes for more than 400 years, and it is counted as the oldest in the world that still does. A laboratory in Paris confirmed its age. The grape is Žametovka, and each year the vine gives about 25 litres of wine. The city bottles it in bottles of 250 millilitres and gives them to important guests.\n\nIt grows along the front of the Old Vine House, beside the Drava. A younger vine grown from one of its cuttings stands next to it.",
+      "how_to_recognise": "You can recognise it by the gnarled stem behind a curved iron fence and the leaves running along the whole front of the house. It is the Old Vine House in Lent, by the river.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 802)",
+        "https://en.wikipedia.org/wiki/%C5%BDametovka",
+        "https://www.wikidata.org/wiki/Q920765"
+      ],
+      "access": "Free, on the street, seen at any time.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 802: Stara trta, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "OpenStreetMap tree node",
+        "source": "OSM node 'Stara trta'",
+        "date": "2026-12-29",
+        "note": "The register of natural values puts the tree within 15 metres of the same point."
+      },
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maribor%2C_Stara_trta_%283%29.jpg?width=1280",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Palickap",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Maribor%2C_Stara_trta_%283%29.jpg",
+        "status": "approved",
+        "width": 4640,
+        "height": 3472,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+      },
+      "photos": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maribor%2C_Stara_trta_%282%29.jpg?width=1280",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Palickap",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Maribor%2C_Stara_trta_%282%29.jpg",
+          "status": "approved",
+          "width": 4624,
+          "height": 3472,
+          "taken_month": 7,
+          "season_seen": "green",
+          "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stara_trta%2C_Maribor_2.jpg?width=1280",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Marco Almbauer",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Stara_trta%2C_Maribor_2.jpg",
+          "status": "approved",
+          "width": 4661,
+          "height": 2883,
+          "taken_month": 8,
+          "season_seen": "green",
+          "note": "Viewed 2026-12-29 (Slovenia session): the named tree, daylight, colour."
+        }
+      ],
+      "curation_status": "ai_generated",
+      "verify_notes": "A vine, not a tree; ships under the rule for old vines. Photographed alive in September 2026 (Commons). OSM start_date 1605..1645."
+    },
+    {
+      "id": "mbo_002",
+      "name": "The Betnava Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "up to 350 years, by its growth",
+      "age_min": 200,
+      "age_max": 350,
+      "age_basis": "source",
+      "girth_cm": 785,
+      "location": {
+        "address": "Park of Betnava manor, Streliška cesta, Maribor",
+        "latitude": 46.530073,
+        "longitude": 15.640447,
+        "neighbourhood": "Betnava"
+      },
+      "story": "This is the thickest tree in Maribor. The plane in the park of Betnava manor measured 767 centimetres round in 2011 and 785 in 2019. If it always grew at that pace it could be as much as 350 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.85 metres round when measured in 2019. It stands on the island in the park of Betnava manor.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 80325)",
+        "https://okolje.maribor.si/data/user_upload/okolje/Narava/platana_pri_Radvanjskem_dvorcu.pdf (city information sheet: 785 cm, the thickest tree in the city)",
+        "https://zbirke.zotks.si/2022/resources/OS_ekolo_1357.pdf (2022: measured 2011 and 2019, age up to 350)"
+      ],
+      "access": "Free, in the manor park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 80325: Betnava - platana, local importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 80325, coordinates per tree, converted from D48/GK",
+        "date": "2026-12-29",
+        "note": "Checked against 60 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register: on the island by Betnava castle."
+    },
+    {
+      "id": "mbo_003",
+      "name": "The Radvanje Manor Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 230 to 270 years",
+      "age_min": 225,
+      "age_max": 270,
+      "age_basis": "source",
+      "girth_cm": 536,
+      "height_m": 30,
+      "location": {
+        "address": "Radvanje manor, Lackova cesta, Maribor",
+        "latitude": 46.537102,
+        "longitude": 15.612121,
+        "neighbourhood": "Radvanje"
+      },
+      "story": "The plane beside Radvanje manor can be seen on a postcard sent in 1905. Experts think it was planted near the end of the 18th century, about a hundred years after the manor was built. It is more than 5.3 metres round and over 30 metres tall, one of the thickest planes in Slovenia.",
+      "how_to_recognise": "You can recognise it by its size, over 5.3 metres round and more than 30 metres tall. It stands beside Radvanje manor.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 6528)",
+        "https://okolje.maribor.si/data/user_upload/okolje/Narava/platana_pri_Radvanjskem_dvorcu.pdf",
+        "https://zbirke.zotks.si/2022/resources/OS_ekolo_1357.pdf (536 cm; age put at 220 to 260 years in 2018)"
+      ],
+      "access": "Free to see beside the manor.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 6528: Radvanje - platana, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 6528, coordinates per tree, converted from D48/GK",
+        "date": "2026-12-29",
+        "note": "Checked against 60 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Age 220-260 was the estimate of 2018, eight years added."
+    },
+    {
+      "id": "mbo_004",
+      "name": "The Oak by the Judgement Tower",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "at least 200 years, perhaps 300 or more",
+      "age_min": 200,
+      "age_max": 350,
+      "age_basis": "source",
+      "girth_cm": 481,
+      "height_m": 25,
+      "location": {
+        "address": "Judgement Tower (Sodni stolp), Pristan, Maribor",
+        "latitude": 46.556941,
+        "longitude": 15.64139,
+        "neighbourhood": "Lent"
+      },
+      "story": "In the Middle Ages there was hardly room for a tree inside Maribor's walls. This oak stands on one of the few open pieces of ground, in the former Minorite monastery. It is probably the only tree left from the old walled town, apart from the Old Vine nearby.\n\nThe city puts it at 200 years at least, and perhaps 300 or more. It was 481 centimetres round in 2019 and is over 25 metres tall. Building work on both sides of the wall has weakened it, and it is looked after.",
+      "how_to_recognise": "You can recognise it as the thickest tree of the old town, 4.81 metres round. It stands by the Judgement Tower, near the river.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 80184)",
+        "https://okolje.maribor.si/data/user_upload/okolje/Narava/hrast_pri_Sodnem_stolpu.pdf"
+      ],
+      "access": "Free to see by the tower.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 80184: Maribor - hrast pri Sodnem stolpu, local importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 80184, coordinates per tree, converted from D48/GK",
+        "date": "2026-12-29",
+        "note": "Checked against 60 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "City information sheet: vitality reduced in recent years, care carried out in 2019. No later proof of life found."
+    },
+    {
+      "id": "mbo_005",
+      "name": "The Slomškov trg Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 135 years",
+      "age_min": 125,
+      "age_max": 140,
+      "age_basis": "source",
+      "girth_cm": 452,
+      "location": {
+        "address": "Slomškov trg, Maribor",
+        "latitude": 46.559382,
+        "longitude": 15.64404,
+        "neighbourhood": "Center"
+      },
+      "story": "Around 1891 Maribor's mayor had the parish garden beside the cathedral cleared to make a city square. The ginkgo is thought to have been planted then. It is now about 4.5 metres round.",
+      "how_to_recognise": "You can recognise it by its fan-shaped leaves and the trunk, about 4.5 metres round. It stands on Slomškov trg, the cathedral square.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 6537)",
+        "https://zbirke.zotks.si/2022/resources/OS_ekolo_1357.pdf",
+        "https://kwanten.home.xs4all.nl/slovenia.htm"
+      ],
+      "access": "Free, a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 6537: Maribor - ginko, local importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Register naravnih vrednot no. 6537, coordinates per tree, converted from D48/GK",
+        "date": "2026-12-29",
+        "note": "Checked against 60 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, when the leaves turn yellow"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "452 cm measured by the author of a 2022 school research paper; a tourist guide says 450 cm in 2021."
+    }
+  ]
+}

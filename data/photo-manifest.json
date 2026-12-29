@@ -20080,6 +20080,54 @@
    "widths": [
     500
    ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NajevskaLipa1.JPG?width=1280": {
+   "base": "crk_001-the-najevnik-lime",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Javor_nad_mojsko_drago_1.jpg?width=1280": {
+   "base": "gtj_001-the-sycamore-above-mojska-draga",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Maribor%2C_Stara_trta_%283%29.jpg?width=1280": {
+   "base": "mbo_001-the-old-vine-of-maribor",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleonov_hrast_1.jpg?width=1280": {
+   "base": "olk_001-napoleon-s-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Erazmova_lipa_v_Predjami_1.jpg?width=1280": {
+   "base": "pdj_001-the-lime-of-erasmus",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Strane%2C_najstarej%C5%A1a_Tisa_v_Sloveniji.jpg?width=1280": {
+   "base": "snx_001-the-yew-of-strane",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Hrast-Trdkova.JPG?width=1280": {
+   "base": "tdk_001-the-sessile-oak-of-trdkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Vrba_lipa.JPG?width=1280": {
+   "base": "vbz_001-the-village-lime-of-vrba",
+   "widths": [
+    500
+   ]
   }
  }
 }
