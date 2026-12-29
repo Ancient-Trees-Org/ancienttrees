@@ -212,6 +212,8 @@ RESEARCH_OPEN_COUNTRIES = {
     "Poland",
     "Latvia", "Bulgaria", "Belgium", "France", "Colombia", "Argentina",
     "Switzerland", "Australia", "New Caledonia", "United Kingdom",
+    # Free after a second look at their terms, the same day: Murcia, Istria, Recife.
+    "Spain", "Croatia", "Brazil",
 }
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
