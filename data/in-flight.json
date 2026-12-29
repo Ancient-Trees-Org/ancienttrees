@@ -27,6 +27,13 @@
       "by": "session-3d34457f",
       "claimed_at": "2026-12-29T08:55:09+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "taiwan",
+      "kind": "verify",
+      "by": "session-e0e467fd",
+      "claimed_at": "2026-12-29T09:13:33+00:00",
+      "trees_at_claim": null
     }
   ]
 }
