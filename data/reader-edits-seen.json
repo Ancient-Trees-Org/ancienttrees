@@ -7487,8 +7487,7 @@
    }
   },
   "cd0b9102-2b68-4dc6-8acc-83a24031a381": {
-   "edit_since": "2026-12-29T06:39:39",
-   "seen_at": "2026-12-29T06:12:50",
+   "seen_at": "2026-12-29T06:41:18",
    "tree": "north-walsham/nwa_001",
    "values": {
     "age": "450",
@@ -7499,7 +7498,7 @@
      12
     ],
     "name": "Pedunculate Oak in North Walsham",
-    "note": "8f6fdb543459c5bf",
+    "note": "dc4b58855577bff2",
     "species": "Pedunculate Oak"
    }
   },

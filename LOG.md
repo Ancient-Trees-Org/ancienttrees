@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood
+
+- **The North Walsham oak's page now says where it really stands.** The reader who added it edited their text to say it grows in Pigney's Wood. OpenStreetMap confirms that: the pin is at the edge of the Pigney's Wood nature reserve (North Norfolk Community Woodland Trust, permissive access, free car park), next to the Paston Way. The address, access line, story, recognition line, intro, question texts and two FAQ answers now say so. The access line no longer says "we do not know whether a path passes". Their new text follows into their note (reader_text_notes --follow). The edit is taken in (reader_edits --done). The name and pin are unchanged.
+- Two new notes read, none hidden. The Taos blue spruce note ("largest in Taos") was already in the story.
+- The 12 `lead` rows without a hold in _sightings.json are all our own account (`mine`), so they were not judged here. No copyright notices, reports, note checks, open feedback or new submissions. The backlog was empty at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems (the question context first ran 205 words, then was trimmed to 198). i18ncheck clean.
+
 ## 2026-12-29 reader judge: an old oak near North Walsham is live, a new place
 
 - **New on the map: North Walsham, Norfolk.** The Old Oak of Old Hall Street (north-walsham/nwa_001) is a reader's tree. It is a veteran pedunculate oak with a short, very thick, knobbly trunk that splits low into great limbs, at a field edge about 2 km north-east of the town centre. The reader's age of about 450 years is on the page as their estimate. They placed the pin by hand, so it is approximate. OpenStreetMap shows paths about 30 m from the pin and a public footpath about 50 m off. The access line says we do not know whether a path passes the trunk. The photograph came inside plain white page margins with nothing written on them. I cut the margins off (photo_checks --allow bars --crop) and it leads the page. It shows the tree bare, filed as `bare` with no month. Titles are in all eight languages, and the search names are set (city_names.py). The congratulation mail goes once the deploy is out.
