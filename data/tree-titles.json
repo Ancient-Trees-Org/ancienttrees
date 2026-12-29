@@ -52202,15 +52202,15 @@
 "ko": "프투이의 큰 플라타너스"
 },
 "ptx_001": {
-"en": "The Black Poplar of the Île de Puteaux",
-"nl": "De zwarte populier van het Île de Puteaux",
-"de": "Die Schwarzpappel der Île de Puteaux",
-"fr": "Le peuplier noir de l'île de Puteaux",
-"es": "El chopo negro de la Île de Puteaux",
-"it": "Il pioppo nero dell'Île de Puteaux",
-"pt": "O choupo-negro da Île de Puteaux",
-"ja": "ピュトー島のヨーロッパクロヤマナラシ",
-"ko": "퓌토섬의 검은포플러"
+"en": "The Oak of Grambois",
+"nl": "De eik van Grambois",
+"de": "Die Eiche von Grambois",
+"fr": "Le chêne de Grambois",
+"es": "El roble de Grambois",
+"it": "La quercia di Grambois",
+"pt": "O carvalho de Grambois",
+"ja": "グランボワのオーク",
+"ko": "그랑부아의 참나무"
 },
 "ptx_002": {
 "en": "The Cedar of Villelaure",
@@ -52343,6 +52343,17 @@
 "pt": "La Ceiba de Vieques",
 "ja": "ビエケスのセイバ",
 "ko": "비에케스 케이폭나무"
+},
+"pux_001": {
+"en": "The Black Poplar of the Île de Puteaux",
+"nl": "De zwarte populier van het Île de Puteaux",
+"de": "Die Schwarzpappel der Île de Puteaux",
+"fr": "Le peuplier noir de l'île de Puteaux",
+"es": "El chopo negro de la Île de Puteaux",
+"it": "Il pioppo nero dell'Île de Puteaux",
+"pt": "O choupo-negro da Île de Puteaux",
+"ja": "ピュトー島のヨーロッパクロヤマナラシ",
+"ko": "퓌토섬의 검은포플러"
 },
 "pvd_001": {
 "en": "The Betsey Williams Sycamore",
