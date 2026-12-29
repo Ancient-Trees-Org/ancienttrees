@@ -113,6 +113,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "paris-arbres-remarquables": { name: "Arbres remarquables de Paris", licence: "ODbL" },
   "piemonte-alberi-monumentali": { name: "Alberi monumentali del Piemonte", licence: "CC BY 4.0" },
   "poland-gdos-pomniki-przyrody": { name: "Pomniki przyrody, natural monuments of Poland", attribution: "GDOŚ (Generalna Dyrekcja Ochrony Środowiska)", licence: "CC0 1.0" },
+  "plymouth-ancient-trees": { name: "Ancient trees in Plymouth", attribution: "Plymouth City Council. Contains public sector information licensed under the Open Government Licence v3.0", licence: "Open Government Licence v3.0" },
   "portland-heritage-trees": { name: "Heritage Trees of Portland, Oregon", licence: "CC BY-SA" },
   "portugal-icnf": { name: "Arvoredo de Interesse Público", attribution: "ICNF", licence: "CC BY 4.0" },
   "murcia-ley-14-2016": { name: "Catálogo de árboles monumentales, Ley 14/2016, anexo I", attribution: "Región de Murcia (BOE)", licence: "Official text, no copyright" },

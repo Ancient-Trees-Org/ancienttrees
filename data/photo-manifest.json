@@ -14927,6 +14927,18 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/432679468/large.jpeg": {
+   "base": "ply_001-the-treehouse-oak-of-saltram",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/432680748/large.jpeg": {
+   "base": "ply_002-the-twisted-chestnut-of-saltram",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pcn_001-the-couple-pines-of-jikdu-ri.jpg": {
    "base": "pcn_001-the-couple-pines-of-jikdu-ri",
    "widths": [
