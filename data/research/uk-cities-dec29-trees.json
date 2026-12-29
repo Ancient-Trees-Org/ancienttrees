@@ -1,0 +1,367 @@
+[
+  {
+    "id": "bhx_001",
+    "slug": "birmingham",
+    "name": "The Elmdon Park Chestnut",
+    "species": "Sweet Chestnut (Castanea sativa)",
+    "location": {
+      "address": "Elmdon Park, Tanhouse Farm Road, Solihull B92, England",
+      "latitude": 52.441816,
+      "longitude": -1.763882,
+      "neighbourhood": "Elmdon Park, Solihull"
+    },
+    "story": "Local legend says Thomas Becket planted this chestnut, which would make it more than 850 years old. A dating from its growth rings gives 1518, still the reign of Henry VIII. It stands on the hill of the vanished Elmdon Hall, 6.90 metres round when a visitor's blog described it in 2014. Most of the crown is now bare, silver wood, and in the autumn of 2020 new leafy shoots were growing from the old trunk.",
+    "how_to_recognise": "You can recognise it by the huge bare limbs that spread from one short trunk like an open hand. It stands in the open grass, just below the beacon on the hill.",
+    "access": "Free. Open public park, run by Solihull Council. In Solihull, next to Birmingham.",
+    "verified_sources": [
+      "https://visitsolihull.co.uk/urbs-in-rure-elmdon/",
+      "https://solihulllife.org/2024/08/03/elmdon-estate/",
+      "https://raggedrobinsnaturenotes.blogspot.com/2014/10/following-in-footsteps-of-edwardian.html",
+      "https://en.wikipedia.org/wiki/Elmdon,_West_Midlands"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "OpenStreetMap tree node 2911350248, which lands on the bare limbs of this one tree in aerial imagery (Esri World Imagery, looked at 2026-12-29).",
+    "verify_notes": "1518 by increment dating: Visit Solihull and Solihull Life, neither names who did it. Girth 6.90 m: one blog, 2014. Alive: iNaturalist observation 64811132 (13 November 2020) shows chestnut leaves on shoots from the trunk under dead limbs; no later proof of life found.",
+    "age_estimate": "about 500 years",
+    "age_min": 400,
+    "age_max": 510,
+    "age_basis": "source",
+    "girth_cm": 690
+  },
+  {
+    "id": "bhx_002",
+    "slug": "birmingham",
+    "name": "The Oak in Arden Road",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "location": {
+      "address": "Arden Road, Acocks Green, Birmingham B27, England",
+      "latitude": 52.450988,
+      "longitude": -1.827772,
+      "neighbourhood": "Acocks Green"
+    },
+    "story": "Cars slow down for this oak, because it stands in the road itself. It is a remnant of the landscape that was here before the suburb. The street is named after the Forest of Arden, and the tree writer Paul Wood wonders whether that forest once reached this far. The city's street tree records class it as a veteran.",
+    "how_to_recognise": "You can recognise it by its place, in the carriageway of Arden Road instead of on the pavement like the street trees around it.",
+    "access": "Free. It stands in a public street with traffic, so look at it from the pavement.",
+    "verified_sources": [
+      "https://thestreettree.substack.com/p/34-acocks-green-oak",
+      "https://www.openstreetmap.org/#map=19/52.450988/-1.827772"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Birmingham City Council's street tree inventory as mapped in OpenStreetMap: Quercus robur, age class veteran, site Arden Road, height 12 m. The only oak recorded in the street.",
+    "verify_notes": "Paul Wood, The Street Tree no. 34, 21 May 2023 (opening paragraph is free to read): an oak in the middle of a suburban street, a remnant from a former landscape. No girth or age in either source.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "height_m": 12
+  },
+  {
+    "id": "bhx_003",
+    "slug": "birmingham",
+    "name": "The Cedar of Grove Park",
+    "species": "Cedar of Lebanon (Cedrus libani)",
+    "location": {
+      "address": "Grove Park, Harborne Park Road, Harborne, Birmingham B17 0BJ, England",
+      "latitude": 52.451108,
+      "longitude": -1.95329,
+      "neighbourhood": "Harborne"
+    },
+    "story": "The house this cedar was planted for is gone, and the cedar is still here. The Grove was a Georgian mansion, later the home of Thomas Attwood, one of Birmingham's first members of parliament. The council thinks the tree dates from the late 1700s. A local historian puts it around 1785, the year Thomas Green bought the manor of Harborne.",
+    "how_to_recognise": "You can recognise it by the wide, flat layers of dark needles. It stands beside the level ground where the house used to be.",
+    "access": "Free. Open public park with a car park and a playground.",
+    "verified_sources": [
+      "https://www.birmingham.gov.uk/directory_record/518216/grove_park_harborne",
+      "http://normanfield.com/index.php/grove/",
+      "https://thestreettree.substack.com/p/127-attwoods-cedar"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "The park, not the tree: no source gives the spot of the cedar.",
+    "verify_notes": "Birmingham City Council: ancient cedar, thought planted in the late 1700s, a centrepiece of the park. normanfield.com: thought planted around 1785 by Thomas Green. Paul Wood, November 2024: the best looking of Birmingham's cedars, alive. No girth.",
+    "age_estimate": "about 240 years",
+    "age_min": 225,
+    "age_max": 245,
+    "age_basis": "source"
+  },
+  {
+    "id": "bhx_004",
+    "slug": "birmingham",
+    "name": "The Old Oak of Moseley Bog",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "location": {
+      "address": "Moseley Bog and Joy's Wood, Yardley Wood Road, Moseley, Birmingham B13, England",
+      "latitude": 52.43726,
+      "longitude": -1.8661,
+      "neighbourhood": "Moseley"
+    },
+    "story": "Tolkien lived nearby as a boy, and named this wood as an inspiration for the ancient forests in The Hobbit and The Lord of the Rings. This oak looks the part. Its short trunk splits into thick limbs that twist in every direction. The Wildlife Trust, which looks after the reserve, speaks of a 300-year-old oak here.",
+    "how_to_recognise": "You can recognise it by the low, knobbly trunk and the dark limbs that bend back and forth like snakes. It stands alone on bare, trodden ground in a clearing.",
+    "access": "Free. Open nature reserve with paths and boardwalks.",
+    "verified_sources": [
+      "https://www.wildlifetrusts.org/where-see-ancient-and-unusual-trees",
+      "https://www.inaturalist.org/observations/210250416",
+      "https://www.inaturalist.org/observations/157669767",
+      "https://en.wikipedia.org/wiki/Moseley_Bog"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of two photographs of this same trunk on iNaturalist, 2023 and 2024, accurate to 9 and 4 metres and 14 metres apart.",
+    "verify_notes": "The Wildlife Trusts name a 300 year old oak in the reserve without saying which. A visitor's photograph of this oak gives 350 years (iNaturalist 157517962). That the two are the same tree is likely, not stated. Alive, coming into leaf 27 April 2024.",
+    "age_estimate": "about 300 years",
+    "age_min": 250,
+    "age_max": 350,
+    "age_basis": "source"
+  },
+  {
+    "id": "bhx_005",
+    "slug": "birmingham",
+    "name": "The Copper Beech of the Botanical Gardens",
+    "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+    "location": {
+      "address": "Birmingham Botanical Gardens, Westbourne Road, Edgbaston, Birmingham B15 3TR, England",
+      "latitude": 52.466923,
+      "longitude": -1.929351,
+      "neighbourhood": "Edgbaston"
+    },
+    "story": "This beech is older than the botanical garden around it. It already stood on old maps when the land was still Holly Bank Farm, before the Gardens opened in 1832. The gardeners put it at 200 years, and in 2025 they mulched it and eased the packed soil over its roots.",
+    "how_to_recognise": "You can recognise it by the deep purple leaves and its size. It stands near the main lawn.",
+    "access": "Paid entry with a day ticket. Check the opening times before you go.",
+    "paid_entry": true,
+    "verified_sources": [
+      "https://birminghambotanicalgardens.org.uk/birmingham-botanical-gardens-turns-193-years-old/",
+      "https://birminghambotanicalgardens.org.uk/tree-mendous-supporters-06-25/"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "A visitor's photograph of copper beech leaves by the main lawn, April 2026 (iNaturalist 352804994), without a stated accuracy.",
+    "verify_notes": "All facts from the Gardens themselves, 2025. The iNaturalist photograph shows leaves only, so that it is this beech is likely, not proven.",
+    "age_estimate": "about 200 years",
+    "age_min": 195,
+    "age_max": 250,
+    "age_basis": "source"
+  },
+  {
+    "id": "lds_005",
+    "slug": "leeds",
+    "name": "The Mount Preston Street Sycamore",
+    "species": "Sycamore (Acer pseudoplatanus)",
+    "location": {
+      "address": "Mount Preston Street, University of Leeds, Leeds LS2, England",
+      "latitude": 53.805726,
+      "longitude": -1.5594994,
+      "neighbourhood": "University of Leeds campus"
+    },
+    "story": "The University of Leeds measured every tree on its campus, more than 1,400 of them, and this sycamore came out as the widest. Three stems grow from a single base. The researchers worked out that it holds about five tonnes of carbon, which they compare to 330,000 cups of tea.",
+    "how_to_recognise": "You can recognise it by the three thick stems that rise from one base. It is stop 3 of the campus tree trail, beside the road.",
+    "access": "Free. The campus streets are open to everyone.",
+    "verified_sources": [
+      "https://leaf.leeds.ac.uk/campus-tree-trail/",
+      "https://leaf.leeds.ac.uk/projects/i-tree/"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The university's own tree map (i-Tree Leeds) gives this sycamore's coordinate, and it lands on one large crown in aerial imagery (Esri World Imagery, looked at 2026-12-29).",
+    "verify_notes": "Measured in the summers of 2017 and 2018. The map lists 4,977.7 kg of carbon for the sycamore at this point; the trail says five tons and widest tree on campus. No girth or age published.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null
+  },
+  {
+    "id": "lds_006",
+    "slug": "leeds",
+    "name": "The Beech of St George's Field",
+    "species": "European Beech (Fagus sylvatica)",
+    "location": {
+      "address": "St George's Field, University of Leeds, Leeds LS2, England",
+      "latitude": 53.8093387,
+      "longitude": -1.5572745,
+      "neighbourhood": "University of Leeds campus"
+    },
+    "story": "The university's tree trail calls this the biggest beech on campus, more than 25 metres tall and almost a metre through the trunk. By the university's sums it holds 2.6 tonnes of carbon and takes almost a kilogram of pollution out of the city air every year.",
+    "how_to_recognise": "You can recognise it by the smooth grey trunk, almost a metre thick, and the wide crown. It is stop 11 of the campus tree trail, in the north of St George's Field.",
+    "access": "Free. A green space on the campus, open to everyone.",
+    "verified_sources": [
+      "https://leaf.leeds.ac.uk/campus-tree-trail/",
+      "https://leaf.leeds.ac.uk/projects/i-tree/"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The university's own tree map (i-Tree Leeds): the beech listed there with 2,576.5 kg of carbon, the 2.6 tonnes the tree trail gives for this tree.",
+    "verify_notes": "Measured in 2017 and 2018. The same map gives another beech 35 m to the east more carbon (3,332.5 kg), so 'biggest' is the trail's word, not ours. No age published.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "height_m": 25
+  },
+  {
+    "id": "lvp_005",
+    "slug": "liverpool",
+    "name": "The Old Plane of Prince's Park",
+    "species": "Oriental Plane (Platanus orientalis)",
+    "location": {
+      "address": "Prince's Park, by the Sunburst Gates, Toxteth, Liverpool L8, England",
+      "latitude": 53.3886,
+      "longitude": -2.9557,
+      "neighbourhood": "Toxteth"
+    },
+    "story": "This plane is thought to be about 220 years old, some 40 years older than the park it stands in. The park was laid out by Joseph Paxton and opened in 1842. He was known for moving full-grown trees, so the local naturalists wonder whether he brought this one from Chatsworth, where he was head gardener.",
+    "how_to_recognise": "You can recognise it by the gnarled trunk and the deeply cut, hand-shaped leaves. It stands near the Sunburst Gates and has number 701 of the park's tree posts.",
+    "access": "Free. Open public park.",
+    "verified_sources": [
+      "https://naturalistsnotebook.mnapage.info/2021/08/30/princes-park-29th-august-2021/",
+      "https://friendsofprincesparkl8.org.uk/park-trees1/trees-701"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "The gate at the park's northern entrance on OpenStreetMap; the sources say the tree stands near the Sunburst Gates.",
+    "verify_notes": "Merseyside Naturalists' Association, guided by a member of the Friends of Prince's Park, August 2021: tree 701, gnarled old Oriental Plane near the Sunburst Gates, thought to be the oldest tree in the park at around 220 years. The Paxton link is their question, not a fact. The Friends also describe a second, dwarf Oriental Plane at the south end of the lake.",
+    "age_estimate": "roughly 220 years",
+    "age_min": 180,
+    "age_max": 230,
+    "age_basis": "source"
+  },
+  {
+    "id": "lvp_006",
+    "slug": "liverpool",
+    "name": "The Field Oak of Birkenhead Park",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "location": {
+      "address": "Cannon Hill, Birkenhead Park, Birkenhead, Wirral CH41, England",
+      "latitude": 53.39153,
+      "longitude": -3.04544,
+      "neighbourhood": "Birkenhead Park, Wirral"
+    },
+    "story": "This oak was here before the park. It dates from around 1760 and probably stood on the edge of a field. It stayed when Joseph Paxton laid out Birkenhead Park, which opened in 1847. The park calls it possibly its oldest tree.",
+    "how_to_recognise": "You can recognise it by the broad, round crown of a tree that never had neighbours. It stands in the open grass on Cannon Hill, close to the Eisteddfod memorial stone, number 12 on the park's tree trail.",
+    "access": "Free. Open public park, a short walk from Birkenhead Park station.",
+    "verified_sources": [
+      "https://birkenhead-park.org.uk/tree-trail/",
+      "https://thestreettree.substack.com/p/118-paxtons-perfect-park-tree"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "Number 12 on the park's own tree trail map, beside the Eisteddfod memorial. Two large trees stand about 20 metres apart there in aerial imagery; the pin is on the larger one.",
+    "verify_notes": "The park: possibly the oldest tree in the park, dates to about 1760, likely part of a field boundary. Paul Wood, September 2024: a fine old oak, alive. An open-grown oak was photographed 25 m from the pin in September 2024 (iNaturalist 243558833).",
+    "age_estimate": "about 265 years",
+    "age_min": 240,
+    "age_max": 280,
+    "age_basis": "source"
+  },
+  {
+    "id": "lvp_007",
+    "slug": "liverpool",
+    "name": "The Himalayan Cedar of Birkenhead Park",
+    "species": "Himalayan Cedar (Cedrus deodara)",
+    "location": {
+      "address": "By the Rockery, Birkenhead Park, Birkenhead, Wirral CH41, England",
+      "latitude": 53.39381,
+      "longitude": -3.03978,
+      "neighbourhood": "Birkenhead Park, Wirral"
+    },
+    "story": "This cedar was imported while Birkenhead Park was being made in the 1840s, and the park counts it among its oldest trees. The species comes from the western Himalayas, where its wood, which hardly rots, was used to build temples.",
+    "how_to_recognise": "You can recognise it by the soft, blue-green needles and the drooping tips of the branches. It stands by the Rockery at the end of the lake, number 9 on the park's tree trail.",
+    "access": "Free. Open public park, a short walk from Birkenhead Park station.",
+    "verified_sources": [
+      "https://birkenhead-park.org.uk/tree-trail/"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "Number 9 on the park's own drawn tree trail map, read against the playground beside it. Not placed on one crown.",
+    "verify_notes": "One source, the park itself: one of the oldest trees in the park, imported during its creation. The park opened in 1847.",
+    "age_estimate": "about 180 years",
+    "age_min": 175,
+    "age_max": 190,
+    "age_basis": "source"
+  },
+  {
+    "id": "lvp_008",
+    "slug": "liverpool",
+    "name": "The Great Oak of Eastham",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "location": {
+      "address": "Eastham Country Park, Ferry Road, Eastham, Wirral CH62 0BH, England",
+      "latitude": 53.33,
+      "longitude": -2.958,
+      "neighbourhood": "Eastham, Wirral"
+    },
+    "story": "A core drilled from the trunk showed this oak to be more than 500 years old, so it was young when the Tudors were. The Merseyside naturalists call it the biggest oak on the Wirral. They put a tape around it in 2013 and got about 5.35 metres, 17 centimetres more than twenty years earlier. It has lost large limbs and is slowly coming to its end.",
+    "how_to_recognise": "You can recognise it by the massive trunk with a torn, jagged top on one side. It stands on bare ground among younger trees, on the far side of the car park.",
+    "access": "Free. Open country park on the Mersey. On the Wirral, outside Liverpool.",
+    "verified_sources": [
+      "https://naturalistsnotebook.mnapage.info/?p=2633",
+      "https://www.inaturalist.org/observations/219960316",
+      "https://en.wikipedia.org/wiki/Eastham_Country_Park"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of a photograph of the trunk, 28 April 2024, accurate to 3 metres (iNaturalist 219960316).",
+    "verify_notes": "Girth: 17 ft (5.18 m) in the early 1990s, measured 17 cm more on 29 September 2013. The source rounds 17 ft to 5 m. Bore test over 500 years, who took it is not stated. Alive April 2024. About 2 km from the Eastham Yew (lvp_004).",
+    "age_estimate": "over 500 years",
+    "age_min": 500,
+    "age_max": 600,
+    "age_basis": "source",
+    "girth_cm": 535
+  },
+  {
+    "id": "mcr_006",
+    "slug": "manchester",
+    "name": "The Red Oak of Longford Park",
+    "species": "Northern Red Oak (Quercus rubra)",
+    "location": {
+      "address": "Longford Park, Stretford, Manchester M32, England",
+      "latitude": 53.445873,
+      "longitude": -2.292844,
+      "neighbourhood": "Stretford"
+    },
+    "story": "This red oak has a signboard of its own in Longford Park. The local tree charity City of Trees put it up in 2019. The tree stands wide and alone in the middle of the field, and the species comes from eastern North America.",
+    "how_to_recognise": "You can recognise it by the information board beside it and the large leaves with pointed lobes. It stands alone in the field next to the tennis courts.",
+    "access": "Free. Open public park.",
+    "best_time": {
+      "months": [
+        10,
+        11
+      ],
+      "kind": "autumn colour",
+      "label": "late October, when the leaves turn red and brown"
+    },
+    "verified_sources": [
+      "https://friendsoflongfordpark.org.uk/brand-new-red-oak-panel-2/",
+      "https://friendsoflongfordpark.org.uk/park-facilities/tree-trail/"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "OpenStreetMap tree node 10951448354 (Quercus rubra) with the board 'Longford Park Red Oak' mapped 10 metres away; one wide, solitary crown in aerial imagery.",
+    "verify_notes": "Stop 5 of the Friends' tree trail. An age of 162 to 214 years was seen only in a search summary of a 2017 news item and is not used.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null
+  },
+  {
+    "id": "mcr_007",
+    "slug": "manchester",
+    "name": "The Old Oak of Dunham Massey",
+    "species": "Pedunculate Oak (Quercus robur)",
+    "location": {
+      "address": "Beside the moat, Dunham Massey, Altrincham WA14 4SJ, England",
+      "latitude": 53.38251,
+      "longitude": -2.401168,
+      "neighbourhood": "Dunham Massey, Altrincham"
+    },
+    "story": "This oak is over 500 years old, older than the great house across the moat, says the National Trust's sign beside it. It has started to lean towards the water. In the autumn of 2022 the rangers took weight out of its crown, and in February 2023 they gave it a prop. The trunk is about six metres round, bare and hollow on one side, and above the old wood it still carries a full green crown.",
+    "how_to_recognise": "You can recognise it by the hollow, grey, deeply grooved trunk with two bare stumps of limbs pointing up. It stands behind a low fence at the edge of the moat.",
+    "access": "National Trust deer park. Check the Trust's page for opening times and parking. Outside Altrincham, about 13 km from the centre of Manchester.",
+    "verified_sources": [
+      "https://commons.wikimedia.org/wiki/File:At_Dunham_Massey_2024_067.jpg",
+      "https://commons.wikimedia.org/wiki/File:At_Dunham_Massey_2024_059.jpg",
+      "https://www.geograph.org.uk/photo/2494381",
+      "https://www.geograph.org.uk/photo/6601913",
+      "https://www.inaturalist.org/observations/275064895"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "OpenStreetMap tree node 5381769993, within 10 metres of the GPS of a photograph of the trunk (April 2025, accurate to 4 metres) and of two geotagged Geograph photographs.",
+    "verify_notes": "National Trust sign at the tree, read from a photograph of 24 August 2024: over 500 years old, the oldest oak in the Dunham Massey deer park, predates the historic buildings, leaning towards the moat, crown thinned from autumn 2022, prop installed February 2023. Geograph 2494381 (2011) says a sapling in Elizabethan times, which is younger; the sign is the owner's word and leads. Geograph 6601913 (2020): the only tree on the estate the Woodland Trust classes as ancient, girth 6 metres. Alive and in leaf 27 April 2025. Photograph geotagged 11 metres from the pin.",
+    "age_estimate": "over 500 years",
+    "age_min": 450,
+    "age_max": 600,
+    "age_basis": "source",
+    "girth_cm": 600,
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/At_Dunham_Massey_2024_101.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Mike Peel (www.mikepeel.net), via Wikimedia Commons",
+      "status": "approved",
+      "width": 4640,
+      "height": 6960,
+      "taken_month": 8
+    }
+  }
+]

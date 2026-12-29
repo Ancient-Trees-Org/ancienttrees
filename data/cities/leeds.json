@@ -2,12 +2,12 @@
   "city": "Leeds",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Leeds has a ginkgo that turns bright gold every November in the grounds of a ruined abbey, and a yew in a village pub garden said to be older than the pub itself. Neither is as old as its setting suggests, and we say so on each page. Each tree here has a story and a clear place to stand, and there is plenty of room for readers to add more and to settle the questions we could not.",
-  "meta_description": "A Kirkstall Abbey ginkgo that turns gold every November and a Bardsey pub yew said to be a thousand years old: two Leeds trees and where to find them.",
+  "intro": "Leeds has a ginkgo that turns bright gold every November in the grounds of a ruined abbey, and a yew in a village pub garden said to be older than the pub itself. The university measured more than 1,400 trees on its campus, and two of them are here: the widest, a sycamore with three stems, and a beech more than 25 metres tall in St George's Field.",
+  "meta_description": "A Kirkstall Abbey ginkgo that turns gold every November, a Bardsey pub yew and two giants on the university campus: four Leeds trees.",
   "hero_tree_id": "lds_003",
-  "question_meta": "The oldest tree in Leeds is said to be the yew at the Bingley Arms in Bardsey, but its thousand years are pub lore. Where to find it and one more.",
+  "question_meta": "The oldest tree in Leeds is said to be the yew at the Bingley Arms in Bardsey, but its thousand years are pub lore. Where to find it and what we know.",
   "question_answer": "The Bingley Arms yew at Bardsey is said to be over a thousand years old, but that is pub lore with no measurement behind it. All we can show is that it is older than the 18th-century pub. The Kirkstall Abbey ginkgo is better documented, planted in the late 19th century according to the abbey's own board.",
-  "question_context": "Leeds has few trees with a measured age, and we list two so far. The Bardsey yew grows in a pub beer garden, and its claim to over a thousand years comes from a travel page, not from a girth, a register entry or a ring count. Wikipedia and the Yorkshire Post say only that it pre-dates the pub, whose stone building is 18th century. The Kirkstall Abbey ginkgo stands outside the Abbot's Lodging and is not medieval, whatever the setting suggests, since the abbey's interpretation board says it was planted in the late 19th century. It turns bright gold each November and draws the local press. No source we found gives a girth for either tree, so a reader who measures them would settle more than anything we can write from a desk. Both can be seen on public ground or from a public house garden, the abbey grounds with opening times to check, and each sits in a different corner of the city, the abbey west of the centre and Bardsey about seven miles to the north-north-east.",
+  "question_context": "Leeds has few trees with a known age. The Bardsey yew grows in a pub beer garden, and its claim to over a thousand years comes from a travel page, not from a girth, a register entry or a ring count. Wikipedia and the Yorkshire Post say only that it pre-dates the pub, whose stone building is 18th century. The Kirkstall Abbey ginkgo stands outside the Abbot's Lodging and is not medieval, whatever the setting suggests, since the abbey's interpretation board says it was planted in the late 19th century. The two trees on the University of Leeds campus were measured by staff and students in 2017 and 2018, who published their carbon but no ages. All four can be seen on public ground or from a public house garden, the abbey grounds with opening times to check. The campus is close to the city centre, the abbey is west of it, and Bardsey is about seven miles to the north-north-east.",
   "faq": [
     {
       "q": "How old is the Kirkstall Abbey ginkgo?",
@@ -108,6 +108,69 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "lds_005",
+      "name": "The Mount Preston Street Sycamore",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Mount Preston Street, University of Leeds, Leeds LS2, England",
+        "latitude": 53.805726,
+        "longitude": -1.5594994,
+        "neighbourhood": "University of Leeds campus"
+      },
+      "story": "The University of Leeds measured every tree on its campus, more than 1,400 of them, and this sycamore came out as the widest. Three stems grow from a single base. The researchers worked out that it holds about five tonnes of carbon, which they compare to 330,000 cups of tea.",
+      "how_to_recognise": "You can recognise it by the three thick stems that rise from one base. It is stop 3 of the campus tree trail, beside the road.",
+      "verified_sources": [
+        "https://leaf.leeds.ac.uk/campus-tree-trail/",
+        "https://leaf.leeds.ac.uk/projects/i-tree/"
+      ],
+      "access": "Free. The campus streets are open to everyone.",
+      "location_precision": "confirmed",
+      "pin_source": "The university's own tree map (i-Tree Leeds) gives this sycamore's coordinate, and it lands on one large crown in aerial imagery (Esri World Imagery, looked at 2026-12-29).",
+      "verify_notes": "Measured in the summers of 2017 and 2018. The map lists 4,977.7 kg of carbon for the sycamore at this point; the trail says five tons and widest tree on campus. No girth or age published.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lds_006",
+      "name": "The Beech of St George's Field",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "not documented",
+      "height_m": 25,
+      "location": {
+        "address": "St George's Field, University of Leeds, Leeds LS2, England",
+        "latitude": 53.8093387,
+        "longitude": -1.5572745,
+        "neighbourhood": "University of Leeds campus"
+      },
+      "story": "The university's tree trail calls this the biggest beech on campus, more than 25 metres tall and almost a metre through the trunk. By the university's sums it holds 2.6 tonnes of carbon and takes almost a kilogram of pollution out of the city air every year.",
+      "how_to_recognise": "You can recognise it by the smooth grey trunk, almost a metre thick, and the wide crown. It is stop 11 of the campus tree trail, in the north of St George's Field.",
+      "verified_sources": [
+        "https://leaf.leeds.ac.uk/campus-tree-trail/",
+        "https://leaf.leeds.ac.uk/projects/i-tree/"
+      ],
+      "access": "Free. A green space on the campus, open to everyone.",
+      "location_precision": "confirmed",
+      "pin_source": "The university's own tree map (i-Tree Leeds): the beech listed there with 2,576.5 kg of carbon, the 2.6 tonnes the tree trail gives for this tree.",
+      "verify_notes": "Measured in 2017 and 2018. The same map gives another beech 35 m to the east more carbon (3,332.5 kg), so 'biggest' is the trail's word, not ours. No age published.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

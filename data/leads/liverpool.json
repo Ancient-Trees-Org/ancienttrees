@@ -57,6 +57,22 @@
    "reason": "'Mighty' per one blog, listed in the 2022 walk; no size, no location. Park-level only.",
    "species": "Oak (Quercus sp.)",
    "species_basis": "genus read from the tree's own name; ask the reader which species"
+  },
+  {
+   "name": "Variegated oak, Childwall Woods",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "city": "Liverpool",
+   "reason": "County champion next to a path, but no spot found. (2026-12-29)",
+   "sources": []
+  },
+  {
+   "name": "Cricket bat willow no. 708, Prince's Park",
+   "species": "White Willow (Salix alba)",
+   "city": "Liverpool",
+   "reason": "County champion, 359 cm. Needs its spot in the park. (2026-12-29)",
+   "sources": [
+    "https://friendsofprincesparkl8.org.uk/"
+   ]
   }
  ],
  "blocked": [

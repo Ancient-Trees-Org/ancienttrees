@@ -9,6 +9,27 @@
 - **Still without a photograph, best known first:** the Kapok of Seah Im Road, the Banyan of Tiong Bahru Park, the Burmese Banyan, the Baobab, the Cannon Ball Tree, the Bodhi Tree of Pearl's Hill, the Tamalan of Fort Canning, the Mandela Tree, and 13 more in the Gardens.
 - Searched: Wikimedia by position, by category and by species name, and iNaturalist around every pin. Openverse (Flickr) refused us for the day and Wikimedia's text search was too busy, so those two are not exhausted.
 
+## 2026-12-29 session: four British cities, 13 new trees in the app
+
+- **New in the app:** Birmingham from 1 to 6 trees, Leeds from 2 to 4, Liverpool from 4 to 8, Manchester from 5 to 7. Titles are in eight languages. They are app first, so no web page.
+- **The three best:** the sweet chestnut of Elmdon Park next to Birmingham (dated to 1518 from its growth rings), the hollow oak by the moat of Dunham Massey outside Manchester (over 500 years by the National Trust's sign, propped since 2023), the Great Oak of Eastham across the water from Liverpool (over 500 years, about 5.35 metres round, 2 km from the yew we already had).
+- **Photographs:** only the Dunham Massey oak has one. The Eastham Yew, which we already had, got its first. Of the other twelve there is no photograph we may use.
+- **Pins:** eight confirmed. Five are approximate: the cedar in Harborne, the copper beech in the Botanical Gardens, the plane in Prince's Park and the two trees in Birkenhead Park.
+- **Short of the aim** of about 8 each, on purpose: Leeds has 4, because the old oaks of Harewood, Roundhay and Temple Newsam have no spot anybody wrote down. Birmingham has 6 and Manchester 7.
+- **Not certain:** the last proof that the Elmdon chestnut lives is a photograph of November 2020. That the oak photographed in Moseley Bog is the 300-year-old one the Wildlife Trust names is likely, not stated. Titles were written by AI and not read by native speakers.
+- What was left out waits with its reason in data/leads/ (birmingham-uk, leeds, liverpool, manchester). The United Kingdom is closed again in findable.py. No press work, no mails. About 420k tokens by estimate, over the 350k asked for.
+
+## 2026-12-29 session with Hidde: the other notifications say who it was too
+
+- **Live with this commit, iPhone and Android, no new build needed.** Hidde: "heb je de les naar vergelijkbare berichten en andere talen doorgepakt". Every notification about people was checked, in all nine languages:
+  - several photos liked by one person: "Anna liked 2 of your photos" (it said "liked your photo", whatever the number);
+  - two people: "Anna and Ben liked your photos", "Anna and Ben now follow you" (it said "2 people"); too long for a line, or a private profile, and the number comes back;
+  - several notes by one person: "Anna left you 2 notes", with the first note under it (it said "2 new notes on your trees");
+  - a heart and a note by the same person: the note, with its words (it said "New likes and notes for you");
+  - one photo: "Anna shared a new photo" (it said "shared a tree", also for a photo of a tree already on the map).
+- German: "Ein Besucher gefällt dein Foto" was wrong grammar, now "mag".
+- Left alone: photos of saved trees keep no name in the title (Hidde, 2026-12-27).
+
 ## 2026-12-29 session: Bern, Lucerne and Lugano, 15 new trees in the app
 
 - **New in the app**: Bern is new with 5 trees, Lugano new with 4, Lucerne from 1 to 7. Titles are in nine languages. They are app first, so no web page.
