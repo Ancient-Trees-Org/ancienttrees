@@ -5,7 +5,7 @@
 - **New in the app: 16 trees in Castile and León and 15 in Portugal**, on Hidde's "Publish all 31". App first: no web page until a reader adds something. None has a photograph.
 - Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
 - Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
-- Spain and Portugal were opened for this run only and are closed again.
+- Spain and Portugal stay closed for new searching; placing these did not need them open.
 
 ## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
 

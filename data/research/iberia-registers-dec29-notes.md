@@ -1,6 +1,6 @@
 # Registers of Castile and León and Portugal, 2026-12-29
 
-31 trees staged, 16 Spanish and 15 Portuguese. Nothing is published: `scripts/build_iberia_registers_2026_12_29.py` says how, after Hidde's yes.
+31 trees, 16 Spanish and 15 Portuguese, published in the app on 2026-12-29 after Hidde's yes (`scripts/build_iberia_registers_2026_12_29.py`).
 
 - Life signs that worked: iNaturalist within 60 m (date and GPS), the Ribera del Duero tree catalogue of 2025 (lists fallen trees), EFFIS burnt area (layer `effis.nrt.ba.poly`; tested against a known burn for 2025, not proven for 2026).
 - Aerial: PNOA (ign.es) for Spain. Portugal's 2021 orthophoto (DGT) needs EPSG:3857 and image/png and drops requests; Esri tiles z18/19 filled the gaps.

@@ -2,11 +2,8 @@
 
     python3 scripts/build_iberia_registers_2026_12_29.py [--check]
 
-STAGED, NOT PUBLISHED: Hidde sees the list first. After his yes:
-  1. add "Spain" and "Portugal" to findable.RESEARCH_OPEN_COUNTRIES
-  2. run this script, then python3 scripts/tree_titles.py --apply
-     data/research/iberia-registers-dec29-titles.json
-  3. run preflight.py and qa.py, push, and close the two countries again.
+PUBLISHED 2026-12-29 on Hidde's "Publish all 31". Afterwards the titles:
+python3 scripts/tree_titles.py --apply data/research/iberia-registers-dec29-titles.json
 Reads iberia-registers-dec29-trees.json and -places.json in data/research/.
 Re-runnable: a tree already in its place is left alone. APP FIRST.
 """

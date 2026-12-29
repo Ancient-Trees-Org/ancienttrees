@@ -1,0 +1,107 @@
+{
+  "city": "Guisando",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Guisando is a village on the south side of Gredos, with pine forest running up to bare rock. Two of its trees are in the province's tree book: a walnut in the gorge and a black pine of more than four and a half metres round. The Walnut of El Barranco is 4.2 metres round and about 18.5 metres tall.",
+  "meta_description": "The trees to see in Guisando are the Walnut of El Barranco and El Pino Bartolo, 4.2 and 4.8 metres round.",
+  "question_meta": "The trees to see in Guisando are the Walnut of El Barranco and El Pino Bartolo, 4.2 and 4.8 metres round.",
+  "question_answer": "The trees to see in Guisando are the Walnut of El Barranco and El Pino Bartolo, 4.2 and 4.8 metres round.",
+  "question_context": "The two trees stand about a kilometre apart, above the village. The Walnut of El Barranco is 4.2 metres round and about 18.5 metres tall. El Pino Bartolo is 4.8 metres round and about 41 metres tall.\n\nYou can recognise it by the low, level limbs and the wide round crown. It stands among boulders in the gorge of the Pelayos, with pines around it. You can recognise it by the straight grey trunk, nearly five metres round, with a crack rising from the base and the lowest branches cut. It stands on a steep slope. The pin is on the tree itself.\n\nBoth trees are on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree. In the hills above Guisando, on foot; the province lists it as open to visitors. Free. On a slope in the hills above Guisando, on foot; the province lists it as open to visitors.",
+  "faq": [
+    {
+      "q": "How big is the Walnut of El Barranco?",
+      "a": "The trunk is 4.2 metres round and the tree is about 18.5 metres tall."
+    },
+    {
+      "q": "Can you visit the Walnut of El Barranco?",
+      "a": "Free. In the hills above Guisando, on foot; the province lists it as open to visitors."
+    },
+    {
+      "q": "How big is El Pino Bartolo?",
+      "a": "The trunk is 4.8 metres round and the tree is about 41 metres tall."
+    },
+    {
+      "q": "Can you visit El Pino Bartolo?",
+      "a": "Free. On a slope in the hills above Guisando, on foot; the province lists it as open to visitors."
+    }
+  ],
+  "hero_tree_id": "gsd_001",
+  "oldest_tree_id": "gsd_001",
+  "trees": [
+    {
+      "id": "gsd_001",
+      "name": "The Walnut of El Barranco",
+      "species": "Common Walnut (Juglans regia)",
+      "age_estimate": "not documented",
+      "girth_cm": 425,
+      "height_m": 18.5,
+      "location": {
+        "address": "Río Pelayos, Guisando, Ávila",
+        "latitude": 40.235671,
+        "longitude": -5.164997,
+        "neighbourhood": "El Barranco"
+      },
+      "story": "The great walnut of Guisando is not in an orchard. It stands among boulders in the gorge above Guisando, over four metres round, with low limbs that reach out sideways over twenty metres.",
+      "how_to_recognise": "You can recognise it by the low, level limbs and the wide round crown. It stands among boulders in the gorge of the Pelayos, with pines around it.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf",
+        "https://www.inaturalist.org/observations/384831903"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free. In the hills above Guisando, on foot; the province lists it as open to visitors.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2026-07-22 (iNaturalist 384831903, 15 m accuracy), between the register's and the provincial book's points.",
+      "verify_notes": "2026-12-29 register run, AS-AV-15. Alive: photographed in full leaf 2026-07-22 (iNaturalist 384831903). Provincial book: 4.25 m, 18.5 m, crown 21 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gsd_002",
+      "name": "El Pino Bartolo",
+      "species": "Spanish Black Pine (Pinus nigra subsp. salzmannii)",
+      "age_estimate": "not documented",
+      "girth_cm": 478,
+      "height_m": 41,
+      "location": {
+        "address": "Guisando, Ávila",
+        "latitude": 40.225581,
+        "longitude": -5.162662,
+        "neighbourhood": "Guisando"
+      },
+      "story": "The Pino Bartolo is a black pine that has a man's name. It stands straight on a steep slope above Guisando and is nearly five metres round. The province measured it at 41 metres, and some put its age close to 500 years. A deep crack runs up from its base.",
+      "how_to_recognise": "You can recognise it by the straight grey trunk, nearly five metres round, with a crack rising from the base and the lowest branches cut. It stands on a steep slope.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free. On a slope in the hills above Guisando, on foot; the province lists it as open to visitors.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, in the shadow of one large crown about 12 m to the east in aerial imagery.",
+      "verify_notes": "2026-12-29 register run, AS-AV-19. Provincial book: 4.78 m, 41 m, 'some say close to 500 years'; register 25.5 m tall, so the heights disagree. Alive: large crown in the current orthophoto; no dated photograph found. Source says Pinus nigra, pino cascalbo; subspecies follows our other Gredos pine.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
