@@ -26759,8 +26759,10 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "status": "held",
+   "hold": "wrong_subject",
+   "judged": "2026-12-29",
+   "why": "wrong_subject: both photographs (lead and extra-1) show the inside of a room (a loudspeaker, a bed, a metal trunk, a carpet); no tree in either frame, so nothing to publish. Looked at both files.",
    "seen": "2026-12-29"
   }
  ]

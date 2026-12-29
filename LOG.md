@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-29 reader judge: one app tree held, nothing else waiting
+
+- **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.
+- Empty lists: copyright notices, the photo queue, reports, note checks, readers' edits, new notes, feedback. reader_backlog `--unjudged` showed 0 at the start and the end.
+
 ## 2026-12-29 session: the Petaluma pepper tree is live, and the second question to its reader is gone
 
 - **New: The Pepper Tree of Eighth Street, Petaluma** (pmc_001), a reader's tree with a huge burled trunk. It was held as private ground.

@@ -407,6 +407,35 @@
    "agreed": null
   },
   {
+   "id": "lead:dfe89b8c-6825-4903-8097-4a578f90650e",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_0b60c590628f46a49a24673b/DFE89B8C-6825-4903-8097-4A578F90650E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 855,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 2.181,
+    "via": "girth",
+    "note": "218% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "hold",
+   "reason": "wrong_subject: both photographs show the inside of a room, no tree in frame",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
