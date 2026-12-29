@@ -2594,8 +2594,10 @@
    "file": "scripts/preflight.py",
    "summary": "Every deploy stopped: Buenos Aires' pepper tree carried a second Latin name, and preflight did not count app-only trees",
    "first_seen": "2026-12-29",
-   "status": "open",
-   "found_by": "review"
+   "status": "fixed",
+   "found_by": "review",
+   "test": "scripts/preflight.py check_one_latin_name_per_common_name",
+   "fixed_in": "1382400e8"
   }
  ]
 }
