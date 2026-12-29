@@ -4414,7 +4414,7 @@
       "lng": 15.886239,
       "gps_as_published": "N 51°39'44.92'', E 15°53'10.46''",
       "source_url": "https://www.treeoftheyear.org/previous-years/2025/heart-of-the-dalkowski-hills",
-      "status": "lead",
+      "status": "RESOLVED 2026-12-29, delivered as dlw_001",
       "nearest_published": {
         "id": "sul_003",
         "name": "Dąb 500-lecia",
@@ -4823,7 +4823,7 @@
       "lng": 20.853628,
       "gps_as_published": "N 51°13'37.48'', E 20°51'13.06''",
       "source_url": "https://www.treeoftheyear.org/previous-years/2026/crooked-tree",
-      "status": "lead",
+      "status": "RESOLVED 2026-12-29, delivered as szy_001",
       "nearest_published": {
         "id": "cie_001",
         "name": "The Cielętniki Linden",

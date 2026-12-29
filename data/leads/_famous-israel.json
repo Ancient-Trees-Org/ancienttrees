@@ -1,0 +1,239 @@
+{
+  "country": "Israel",
+  "note": "What the run of 2026-12-29 found and did not publish, each with its reason. Sources and readings: data/research/israel-dec29-notes.md.",
+  "leads": [
+    {
+      "name": "The Oak of Rabbi Halafta",
+      "lat": 32.92079,
+      "lng": 35.41727,
+      "photos": [],
+      "status": "held",
+      "species": "Mount Tabor Oak (Quercus ithaburensis)",
+      "reason": "Strong and nearly ready: ynet puts it at about 500 years, a traveller wrote of a large tree at the grave in 1523, it stands at the tomb by Halafta Junction on Route 85. HELD because the photograph of the tomb of 2025-07-06 on Commons (File:קבר רבי חלפתא ובניו.jpg) does not show the tree that stands right beside it in photographs of 2010. It may only be out of the frame. Needs one recent sight of the tree."
+    },
+    {
+      "name": "The Giant Carob of the Carob Trail, Jerusalem Forest",
+      "lat": 31.7710513,
+      "lng": 35.1652502,
+      "photos": [],
+      "status": "held",
+      "species": "Carob (Ceratonia siliqua)",
+      "reason": "Good photograph (Commons, IHM חרוב ענק, CC BY-SA 4.0, 2021-05-08) and an OpenStreetMap tree, but one photographer and no second source found. Publish when a second source or a reader confirms it."
+    },
+    {
+      "name": "The Fifteen-Armed Jujube of Tel Shahar",
+      "photos": [],
+      "status": "held",
+      "species": "Christ's Thorn Jujube (Ziziphus spina-christi)",
+      "reason": "KKL-JNF in the Jerusalem Post: through Moshav Tel Shahar by the southern gate, 1 km to Nahal Sorek, right along the stream, 400 m. No coordinate and no recent sight."
+    },
+    {
+      "name": "The Bengal Fig of Mikveh Israel",
+      "lat": 32.0325,
+      "lng": 34.7825,
+      "photos": [],
+      "status": "held",
+      "species": "Banyan (Ficus benghalensis)",
+      "reason": "Planted 1888, crown over 30 m, called the largest tree in the country by the ministry's survey. Visits to the school grounds go by booking. The visitor centre's page refused our request, so opening is not confirmed, and the coordinate is only the school's."
+    },
+    {
+      "name": "The Rashbi Carob of Peki'in",
+      "lat": 32.97706,
+      "lng": 35.3376,
+      "photos": [],
+      "status": "held",
+      "species": "Carob (Ceratonia siliqua)",
+      "reason": "At the entrance of the cave of Rabbi Shimon bar Yochai, free and open (showcaves.com). No recent sign that the tree lives, and no measurement."
+    },
+    {
+      "name": "The Zippori Study Olive",
+      "lat": 32.75359,
+      "lng": 35.26716,
+      "photos": [],
+      "status": "held",
+      "species": "Olive (Olea europaea)",
+      "reason": "KKL journal Yaar 29 (December 2025): girth 6 m, 8 m high, crown 11 m, the first olive whose soil and roots are being dated. In the fields of a farm near Zippori, access not known. The dating results will be news."
+    },
+    {
+      "name": "The Olive of Ein al-Asad",
+      "photos": [],
+      "status": "held",
+      "species": "Olive (Olea europaea)",
+      "reason": "Yaacov Shkolnik in israel21c: about 7 m round and still bearing, in the old groves between two villages on Mount Meron. No coordinate."
+    },
+    {
+      "name": "The Giant Mastic of Kiryat Tiv'on",
+      "photos": [],
+      "status": "held",
+      "species": "Mastic (Pistacia lentiscus)",
+      "reason": "KKL-JNF walking page: one of the most impressive trees in the country, its trunk has split the rock, on the marked trail by the giant oak. No coordinate."
+    },
+    {
+      "name": "The Toothbrush Tree of Ein Hatzeva",
+      "photos": [],
+      "status": "held",
+      "species": "Toothbrush Tree (Salvadora persica)",
+      "reason": "KKL-JNF walking page: 15 m across and 8 m high, by Route 90 about 1.1 km south of Ein Hatzeva Junction. More a thicket than a tree; no coordinate."
+    },
+    {
+      "name": "The Sycamores of King George Street, Tel Aviv",
+      "lat": 32.0727,
+      "lng": 34.7744,
+      "photos": [],
+      "status": "held",
+      "species": "Sycamore Fig (Ficus sycomorus)",
+      "reason": "Six old street sycamores. Photograph of 2018 on Commons. Not checked further."
+    },
+    {
+      "name": "The Oaks of Khirbet Sa'adim",
+      "lat": 31.7679,
+      "lng": 35.1249,
+      "photos": [],
+      "status": "held",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "reason": "Grove of large oaks by a ruined Byzantine church in the Jerusalem Hills, with a sign at the spot. Our only open photograph shows the sign."
+    },
+    {
+      "name": "The Forty Oaks of Carmel",
+      "lat": 32.7547,
+      "lng": 35.0276,
+      "photos": [],
+      "status": "held",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "reason": "Holy Druze grove near Isfiya. No open photograph and no recent sight."
+    },
+    {
+      "name": "The Oak of Gan Ilan, Kiryat Tiv'on",
+      "lat": 32.7149346,
+      "lng": 35.1325956,
+      "photos": [],
+      "status": "rejected",
+      "species": "Mount Tabor Oak (Quercus ithaburensis)",
+      "reason": "Looks DEAD: photographs of November 2025 show a bare propped trunk. Girth was 5.3 m. Do not publish without a sight of leaves."
+    },
+    {
+      "name": "The Old Oak at 32.6126, 35.1382",
+      "lat": 32.61255,
+      "lng": 35.13818,
+      "photos": [],
+      "status": "held",
+      "species": "Mount Tabor Oak (Quercus ithaburensis)",
+      "reason": "Bare and doubtful on its photograph of November 2020. Not published."
+    },
+    {
+      "name": "The Taibe Oak",
+      "photos": [],
+      "status": "held",
+      "species": "Mount Tabor Oak (Quercus ithaburensis)",
+      "reason": "The thickest oak in Israel (KKL: 7.30 m round), but it stands inside a private fruit orchard."
+    },
+    {
+      "name": "The Olive of Shfaram",
+      "photos": [],
+      "status": "held",
+      "species": "Olive (Olea europaea)",
+      "reason": "Newspapers give it 4,000 years and a trunk of 15 m. Private grove, and nothing behind the age."
+    },
+    {
+      "name": "The Nahlaot Carob, Jerusalem",
+      "photos": [],
+      "status": "held",
+      "species": "Carob (Ceratonia siliqua)",
+      "reason": "About 500 years by the Jerusalem Post, in the courtyard of a private house."
+    },
+    {
+      "name": "The Methuselah Date Palm, Ketura",
+      "photos": [],
+      "status": "held",
+      "species": "Date Palm (Phoenix dactylifera)",
+      "reason": "Grown from a seed of about 2,000 years old that sprouted in 2005. A young tree with an old seed; whether visitors may walk up to it is not clear."
+    },
+    {
+      "name": "The Pistachio of Malkiya (el-Butma)",
+      "photos": [],
+      "status": "held",
+      "species": "Mount Atlas Mastic (Pistacia atlantica)",
+      "reason": "North of Route 89: the UK Foreign Office advised against all travel there on 2026-12-29 (page updated 2026-12-01). Look again when the advice changes."
+    },
+    {
+      "name": "The Trees of Tel Dan and Horshat Tal",
+      "photos": [],
+      "status": "held",
+      "species": "Mount Tabor Oak (Quercus ithaburensis)",
+      "reason": "North of Route 89: the UK Foreign Office advised against all travel there on 2026-12-29 (page updated 2026-12-01). Look again when the advice changes."
+    },
+    {
+      "name": "The Kermes Oak at 32.9907, 35.4114",
+      "lat": 32.9907,
+      "lng": 35.4114,
+      "photos": [],
+      "status": "held",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "reason": "Beautiful round tree on a bare hill (Commons, IHM אלון מצוי). On the edge of the area the UK advises against, and no written source."
+    },
+    {
+      "name": "The Junipers of Birket Ram",
+      "photos": [],
+      "status": "held",
+      "species": "Greek Juniper (Juniperus excelsa)",
+      "reason": "Outside this run: Golan Heights. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde."
+    },
+    {
+      "name": "The Oaks of Har HaBetarim",
+      "photos": [],
+      "status": "held",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "reason": "Outside this run: Golan Heights. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde. Also a military zone."
+    },
+    {
+      "name": "The Lone Oak of Gush Etzion",
+      "photos": [],
+      "status": "held",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "reason": "Outside this run: West Bank. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde."
+    },
+    {
+      "name": "The Oak of Mamre, Hebron",
+      "photos": [],
+      "status": "held",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "reason": "Outside this run: West Bank. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde. Reported dead."
+    },
+    {
+      "name": "The Oaks of Samuel (Alonei Shmuel)",
+      "photos": [],
+      "status": "held",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "reason": "Outside this run: West Bank. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde."
+    },
+    {
+      "name": "The Strawberry Trees of Ein Qiniya",
+      "photos": [],
+      "status": "held",
+      "species": "Greek Strawberry Tree (Arbutus andrachne)",
+      "reason": "Outside this run: West Bank. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde."
+    },
+    {
+      "name": "The Olives of Gethsemane",
+      "lat": 31.7794,
+      "lng": 35.2397,
+      "photos": [],
+      "status": "held",
+      "species": "Olive (Olea europaea)",
+      "reason": "Outside this run: East Jerusalem. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde. By far the best-known trees left out: eight olives, open to visitors."
+    },
+    {
+      "name": "The Trees of the Temple Mount",
+      "photos": [],
+      "status": "held",
+      "reason": "Outside this run: East Jerusalem. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde."
+    },
+    {
+      "name": "The Strawberry Tree of Mount Scopus Cemetery",
+      "photos": [],
+      "status": "held",
+      "species": "Greek Strawberry Tree (Arbutus andrachne)",
+      "reason": "Outside this run: East Jerusalem. The session that started the run left out trees in the West Bank, East Jerusalem and on the Golan Heights rather than label them with a country; that was its choice, not a ruling by Hidde."
+    }
+  ]
+}

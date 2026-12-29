@@ -426,6 +426,20 @@
       "アシュビル",
       "애슈빌"
     ],
+    "ashkelon": [
+      "Asjkelon",
+      "Aschkelon",
+      "Ascalón",
+      "Ashqelon",
+      "Ascalão",
+      "アシュケロン",
+      "아슈켈론",
+      "Ascaló",
+      "Askalon",
+      "Aszkelon",
+      "Aškelon",
+      "Aškelonas"
+    ],
     "aspromonte": [
       "アスプロモンテ",
       "Asprumunti"
@@ -724,6 +738,20 @@
       "Pekini",
       "Bắc Kinh"
     ],
+    "beit-shemesh": [
+      "Bet Shemesh",
+      "Bet Schemesch",
+      "Bete-Semes",
+      "ベト・シェメシュ",
+      "베이트셰메시",
+      "Betxèmeix",
+      "Bet Szemesz",
+      "Bejt Šemeš",
+      "Bét Semes",
+      "Beit Șemeș",
+      "Beyt Şemeş",
+      "Beitšemeša"
+    ],
     "belfast": [
       "ベルファスト",
       "벨파스트",
@@ -751,6 +779,11 @@
       "Beogradi",
       "Belogradum",
       "Belgaraad"
+    ],
+    "ben-shemen": [
+      "Ben-Shemen",
+      "Ben Szemen",
+      "Ben Šemen"
     ],
     "benevento": [
       "Bénévent",
@@ -1379,6 +1412,14 @@
       "Cantwaraburg",
       "Kenterberi"
     ],
+    "caotun": [
+      "草屯鎮",
+      "차오툰진",
+      "Caotun Zhen",
+      "Chháu-tūn-tìn",
+      "Chhó-thùn-tsṳ́n",
+      "cawtun"
+    ],
     "cape-town": [
       "Kaapstad",
       "Kapstadt",
@@ -1564,6 +1605,19 @@
       "Crumlovia",
       "Krumau",
       "Çeski Krumlov"
+    ],
+    "changhua": [
+      "彰化市",
+      "장화시",
+      "Txanghua",
+      "Zhanghua",
+      "Čang-chua",
+      "Džanghua",
+      "Chương Hóa",
+      "Changhua City",
+      "Chiong-hòa-chhī",
+      "Chông-fa-sṳ",
+      "Ĉanghua"
     ],
     "chapel-hill-north-carolina": [
       "Chapel Hill",
@@ -1962,6 +2016,9 @@
     "deblin": [
       "Demblina"
     ],
+    "deir-hanna": [
+      "Dejr Channa"
+    ],
     "delft": [
       "デルフト",
       "델프트",
@@ -2191,6 +2248,16 @@
     "effeltrich": [
       "エッフェルトリヒ"
     ],
+    "eilat": [
+      "エイラート",
+      "에일라트",
+      "Elat",
+      "Ejlat",
+      "Elatas",
+      "Elata",
+      "Ejlato",
+      "Eylat"
+    ],
     "eindhoven": [
       "アイントホーフェン",
       "에인트호번",
@@ -2303,6 +2370,14 @@
     ],
     "farndon": [
       "Rhedynfre"
+    ],
+    "fenglin": [
+      "鳳林鎮",
+      "펑린진",
+      "Phượng Lâm",
+      "Fenglin Zhen",
+      "Fung-lìm-chṳ́n",
+      "Hōng-lîm-tìn"
     ],
     "ferrara": [
       "Ferrare",
@@ -2725,6 +2800,11 @@
       "Gifu-shi",
       "Gihu-chhī"
     ],
+    "ginosar": [
+      "Ginnossar",
+      "Genesaré",
+      "Ginnosar"
+    ],
     "girona": [
       "Gérone",
       "Gerona",
@@ -2791,6 +2871,14 @@
     ],
     "goll-woods": [
       "Goll Woods Nature Preserve"
+    ],
+    "gongguan": [
+      "公館郷",
+      "궁관향",
+      "Công Quán",
+      "Gongguan Xiang",
+      "Kong-koán-hiong",
+      "Kûng-kón-hiông"
     ],
     "gonzales-texas": [
       "Gonzales",
@@ -2971,6 +3059,14 @@
       "Vimaranum",
       "Qimaraynş"
     ],
+    "gukeng": [
+      "古坑郷",
+      "구컹향",
+      "Cổ Khanh",
+      "Gukeng Xiang",
+      "Kó͘-kheⁿ-hiong",
+      "Kú-hâng-hiông"
+    ],
     "haarlem": [
       "ハールレム",
       "하를럼",
@@ -3079,6 +3175,11 @@
       "Hasseletum",
       "Haselto",
       "Hasse"
+    ],
+    "hatzeva": [
+      "Chazewa",
+      "Chacewa",
+      "Chaceva"
     ],
     "havelock-north": [
       "Havelock Utara"
@@ -3586,10 +3687,38 @@
     "jericoacoara": [
       "Jijoca de Jericoacoara"
     ],
+    "jerusalem": [
+      "Jeruzalem",
+      "Jerusalén",
+      "Gerusalemme",
+      "エルサレム",
+      "예루살렘",
+      "Jerozolima",
+      "Jeruzsálem",
+      "Ierusalim",
+      "Kudüs",
+      "Jeruzalė",
+      "Jeruzaleme",
+      "Jeruusalemm"
+    ],
     "jihlava": [
       "イフラヴァ",
       "이흘라바",
       "Iglavia"
+    ],
+    "jiji": [
+      "Jiji-Erdbeben",
+      "Séisme de 1999 à Chichi",
+      "Terremoto de Chichi de 1999",
+      "Terremoto di Jiji del 1999",
+      "Sismo de Jiji de 1999",
+      "921大地震",
+      "921 대지진",
+      "Terratrèmol de Chichi del 1999",
+      "Jordbävningen i Chichi 1999",
+      "Chi-Chin maanjäristys",
+      "Zemětřesení v Ťi-ťi",
+      "Chi-Chi lurrikara"
     ],
     "kaga": [
       "加賀市",
@@ -4221,6 +4350,14 @@
       "리베리아",
       "Liberija",
       "Liberii"
+    ],
+    "ligang": [
+      "里港郷",
+      "리강향",
+      "Lí Cảng",
+      "Ligang Xiang",
+      "Lí-káng-hiong",
+      "Lî-kóng-hiông"
     ],
     "lima": [
       "リマ",
@@ -5113,6 +5250,16 @@
       "Nanti",
       "Nanto"
     ],
+    "nantou": [
+      "南投市",
+      "난터우시",
+      "Nantou by",
+      "Nan-tchou",
+      "Kota Nantou",
+      "Lâm-tâu-chhī",
+      "Nàm-thèu-sṳ",
+      "lizuk a lamtaw"
+    ],
     "naples": [
       "Napels",
       "Neapel",
@@ -5175,6 +5322,14 @@
       "Kyrkjeskip",
       "Laiva",
       "Nawa"
+    ],
+    "netanya": [
+      "Netanja",
+      "Natanya",
+      "ネタニヤ",
+      "네타냐",
+      "Netania",
+      "Netanija"
     ],
     "neudrossenfeld": [
       "ノイドロッセンフェルト"
@@ -5720,6 +5875,11 @@
       "Pampalona",
       "Pamplono"
     ],
+    "pardes-hanna-karkur": [
+      "Pardes Chana-Karkur",
+      "Pardes Channa-Karkur",
+      "Pardes Chana – Karkur"
+    ],
     "paris": [
       "Parijs",
       "Parigi",
@@ -6046,6 +6206,10 @@
       "Rambyno kalnas",
       "Rambinas",
       "Rombīns"
+    ],
+    "ramot-menashe": [
+      "Ramot Menasze",
+      "Ramot Menaše"
     ],
     "ramsau-am-dachstein": [
       "람자우암다흐슈타인",
@@ -6615,6 +6779,10 @@
       "Skotsdeila",
       "Forrotenhēg"
     ],
+    "sde-boker": [
+      "Sedé Bóqer",
+      "Sede Boker"
+    ],
     "seattle": [
       "シアトル",
       "시애틀",
@@ -7127,6 +7295,34 @@
       "トーシンエ島",
       "토싱에섬"
     ],
+    "taichung": [
+      "台中市",
+      "타이중시",
+      "Taizhong",
+      "Tchaj-čung",
+      "Tajcsung",
+      "Tayçung",
+      "Taičungas",
+      "Taidžuna",
+      "Kota Taichung",
+      "Daizcungh",
+      "Dài-dṳ̆ng",
+      "T'aychun"
+    ],
+    "tainan": [
+      "台南市",
+      "타이난시",
+      "Tchaj-nan",
+      "Tajnan",
+      "Tainanas",
+      "Tainaņa",
+      "Kota Tainan",
+      "Daiznanz",
+      "Dài-nàng",
+      "T'aynam",
+      "Tajnano",
+      "Teynen shehiri"
+    ],
     "taipei": [
       "Taipeh",
       "Taipé",
@@ -7240,6 +7436,20 @@
       "タオス",
       "타오스"
     ],
+    "taoyuan": [
+      "桃園市",
+      "타오위안시",
+      "Tchao-jüan",
+      "Taojüan megye",
+      "Taojuanas",
+      "Taoyuang",
+      "Kota Taoyuan",
+      "Dauzyenz",
+      "Taojuano",
+      "Taoyuan City",
+      "Thò-yèn-sṳ",
+      "Thô-hn̂g-chhī"
+    ],
     "tarragona": [
       "Tarragone",
       "タラゴナ",
@@ -7276,6 +7486,20 @@
       "Te Araroa Trail",
       "Senda Te Araroa",
       "テ・アラロア"
+    ],
+    "tel-aviv": [
+      "Tel Aviv-Jaffa",
+      "テルアビブ",
+      "텔아비브",
+      "Tel-Aviv",
+      "Tel Awiw-Jafa",
+      "Tel Aviv-Jafo",
+      "Tel Avivas",
+      "Telaviva",
+      "Tel Aviv-Jafa",
+      "Telavivum",
+      "Tel Abib",
+      "Tel Avėvs"
     ],
     "telavi": [
       "Telawi",
@@ -7551,6 +7775,12 @@
       "Aboa",
       "ma tomo Tuku",
       "Ēabūan"
+    ],
+    "tzuba": [
+      "Palmach-Tzuva",
+      "Tzova",
+      "Cowa",
+      "Cova"
     ],
     "uda": [
       "宇陀市",
@@ -8317,6 +8547,7 @@
     "amerongen": "Amerongen",
     "amersfoort": "Amersfoort",
     "ames": "Ames, Iowa",
+    "amiad": "Ami'ad",
     "amsterdam": "Amsterdam",
     "amt-neuhaus": "Amt Neuhaus",
     "ancient-bristlecone-pine-forest": "Ancient Bristlecone Pine Forest",
@@ -8342,6 +8573,7 @@
     "asago": "Asago, Hyōgo",
     "ashbrittle": "Ashbrittle",
     "asheville": "Asheville, North Carolina",
+    "ashkelon": "Ashkelon",
     "aspromonte": "Aspromonte",
     "assen": "Assen",
     "assisi": "Assisi",
@@ -8385,9 +8617,11 @@
     "bedomin": "Będomin",
     "beechworth": "Beechworth",
     "beijing": "Beijing",
+    "beit-shemesh": "Beit Shemesh",
     "belfast": "Belfast",
     "belgrade": "Belgrade",
     "beltingham": "Beltingham",
+    "ben-shemen": "Ben Shemen",
     "benevento": "Benevento",
     "bengaluru": "Bengaluru",
     "benmore": "Benmore Botanic Garden",
@@ -8471,6 +8705,7 @@
     "canicosa-de-la-sierra": "Canicosa de la Sierra",
     "cannock-chase": "Cannock Chase",
     "canterbury": "Canterbury",
+    "caotun": "Caotun",
     "cape-neddick": "Cape Neddick, Maine",
     "cape-town": "Cape Town",
     "capeni": "Baraolt",
@@ -8501,6 +8736,7 @@
     "ceska-lipa": "Česká Lípa",
     "cesky-krumlov": "Český Krumlov",
     "chadds-ford": "Chadds Ford, Pennsylvania",
+    "changhua": "Changhua",
     "chapel-hill-north-carolina": "Chapel Hill, North Carolina",
     "charleston": "Charleston, South Carolina",
     "charlwood": "Charlwood",
@@ -8569,6 +8805,7 @@
     "daylesford": "Daylesford, Victoria",
     "deblin": "Dęblin",
     "defynnog": "Defynnog",
+    "deir-hanna": "Deir Hanna",
     "delft": "Delft",
     "delhi": "Delhi",
     "den-bosch": "'s-Hertogenbosch",
@@ -8604,6 +8841,7 @@
     "edwinstowe": "Edwinstowe",
     "effeltrich": "Effeltrich",
     "eichigt": "Eichigt",
+    "eilat": "Eilat",
     "eindhoven": "Eindhoven",
     "ekero": "Ekerö",
     "el-hierro": "El Hierro",
@@ -8626,6 +8864,7 @@
     "farndon": "Farndon, Cheshire",
     "farnham": "Farnham",
     "felsomocsolad": "Felsőmocsolád",
+    "fenglin": "Fenglin, Hualien",
     "ferrara": "Ferrara",
     "feternes": "Féternes",
     "fish-lake-utah": "Fish Lake (Utah)",
@@ -8679,6 +8918,7 @@
     "giethoorn": "Giethoorn",
     "gifu": "Gifu",
     "gilgandra": "Gilgandra, New South Wales",
+    "ginosar": "Ginosar",
     "girona": "Girona",
     "gjerdrum": "Gjerdrum",
     "glasgow": "Glasgow",
@@ -8690,6 +8930,7 @@
     "gliniak": "Gliniak",
     "goliad": "Goliad, Texas",
     "goll-woods": "Goll Woods State Nature Preserve",
+    "gongguan": "Gongguan, Miaoli",
     "gonzales-texas": "Gonzales, Texas",
     "goose-island-state-park": "Goose Island State Park",
     "goostrey": "Goostrey",
@@ -8715,6 +8956,7 @@
     "guernica": "Guernica",
     "guidonia-montecelio": "Guidonia Montecelio",
     "guimaraes": "Guimarães",
+    "gukeng": "Gukeng",
     "gumeli": "Gümeli",
     "gutau": "Gutau",
     "gwytherin": "Gwytherin",
@@ -8729,6 +8971,7 @@
     "harderwijk": "Harderwijk",
     "hasselt": "Hasselt",
     "hatley": "Hatley, Cambridgeshire",
+    "hatzeva": "Hatzeva",
     "havelock-north": "Havelock North",
     "hawling": "Hawling",
     "hazelwood-sligo": "Hazelwood, County Sligo",
@@ -8815,7 +9058,9 @@
     "jauze": "Jauzé",
     "jeonju": "Jeonju",
     "jericoacoara": "Jijoca de Jericoacoara",
+    "jerusalem": "Jerusalem",
     "jihlava": "Jihlava",
+    "jiji": "1999 Jiji earthquake",
     "johnstown-castle": "Johnstown Castle",
     "jurgaiciai": "Jurgaičiai",
     "kaga": "Kaga, Ishikawa",
@@ -8918,6 +9163,7 @@
     "lexington-kentucky": "Lexington, Kentucky",
     "liberia-costa-rica": "Liberia, Costa Rica",
     "liernu": "Liernu",
+    "ligang": "Ligang",
     "lightning-ridge": "Lightning Ridge, New South Wales",
     "lima": "Lima",
     "limmersdorf": "Thurnau",
@@ -9060,6 +9306,7 @@
     "nairobi": "Nairobi",
     "nanjing": "Nanjing",
     "nantes": "Nantes",
+    "nantou": "Nantou City",
     "naples": "Naples",
     "nara": "Nara (city)",
     "narita": "Narita, Chiba",
@@ -9068,6 +9315,7 @@
     "navajas": "Navajas",
     "nave": "Nave",
     "nedvedice": "Nedvědice",
+    "netanya": "Netanya",
     "nether-alderley": "Nether Alderley",
     "neudrossenfeld": "Neudrossenfeld",
     "neuenrade": "Neuenrade",
@@ -9153,6 +9401,7 @@
     "palma-de-mallorca": "Palma de Mallorca",
     "palo-alto": "Palo Alto, California",
     "pamplona": "Pamplona",
+    "pardes-hanna-karkur": "Pardes Hanna-Karkur",
     "paris": "Paris",
     "parma": "Parma",
     "paros": "Paros",
@@ -9209,6 +9458,7 @@
     "raelingen": "Rælingen",
     "raesfeld": "Raesfeld",
     "rambynas": "Rambynas",
+    "ramot-menashe": "Ramot Menashe",
     "ramsau-am-dachstein": "Ramsau am Dachstein",
     "ramsau-bei-berchtesgaden": "Ramsau bei Berchtesgaden",
     "rannee": "Rannée",
@@ -9293,6 +9543,7 @@
     "schlettau": "Schlettau",
     "scone": "Scone",
     "scottsdale": "Scottsdale, Arizona",
+    "sde-boker": "Sde Boker",
     "seattle": "Seattle",
     "sebastopol": "Sebastopol, California",
     "sedona": "Sedona, Arizona",
@@ -9368,6 +9619,8 @@
     "sydney": "Sydney",
     "syracuse": "Syracuse, Sicily",
     "taasinge": "Tåsinge",
+    "taichung": "Taichung",
+    "tainan": "Tainan",
     "taipei": "Taipei",
     "takachiho": "Takachiho, Miyazaki",
     "takahagi": "Takahagi, Ibaraki",
@@ -9386,6 +9639,7 @@
     "tannay": "Tannay, Switzerland",
     "taormina": "Taormina",
     "taos": "Taos, New Mexico",
+    "taoyuan": "Taoyuan, Taiwan",
     "tarragona": "Tarragona",
     "tasinge": "Tåsinge",
     "tata": "Tata, Hungary",
@@ -9394,6 +9648,7 @@
     "tauranga": "Tauranga",
     "tavira": "Tavira",
     "te-araroa": "Te Araroa",
+    "tel-aviv": "Tel Aviv",
     "telavi": "Telavi",
     "teleci": "Telecí",
     "telgte": "Telgte",
@@ -9437,6 +9692,7 @@
     "tulsa": "Tulsa, Oklahoma",
     "turin": "Turin",
     "turku": "Turku",
+    "tzuba": "Tzova",
     "uda": "Uda, Nara",
     "ueda": "Ueda, Nagano",
     "ueki": "Ueki, Kumamoto",
@@ -9564,6 +9820,7 @@
     "aguas-de-moura": "Águas de Moura",
     "alstonville": "Alstonville, New South Wales",
     "amerongen": "Amerongen",
+    "amiad": "Ami'ad",
     "ancient-bristlecone-pine-forest": "Ancient Bristlecone Pine Forest",
     "arambol": "Arambol",
     "ashbrittle": "Ashbrittle",
@@ -9800,6 +10057,7 @@
     "ards": "no article within 40 km, tried Ards (Ards, no coordinates, disambiguation page); Ards, Ireland; search: Newtownards; search: High King of Ireland; search: Ards Peninsula",
     "augusta-georgia": "no article within 40 km, tried Augusta (Augusta, no coordinates, disambiguation page); Augusta, United States; search: List of United States cities by population; search: Augusta, Maine; search: Augusta, Kansas",
     "azores": "no article within 40 km, tried Azores (Azores, 233 km away); Azores, Portugal (Azores, 233 km away); search: Azores; search: List of cities in Portugal; search: Horta, Azores",
+    "baisha": "no article within 40 km, tried Baisha (Baisha, no coordinates, disambiguation page); Baisha, Taiwan; search: Baisha Bay; search: List of islands of Taiwan; search: List of cities in Taiwan",
     "baldenhain": "no article within 40 km, tried Baldenhain; Baldenhain, Germany; search: Wismut (company)",
     "balloch": "no article within 40 km, tried Balloch (Balloch, no coordinates, disambiguation page); Balloch, United Kingdom; search: List of United Kingdom locations: Bab-Bal; search: List of mass shootings in the United Kingdom; search: List of companies of the United Kingdom K–Z",
     "belton": "no article within 40 km, tried Belton (Belton, no coordinates, disambiguation page); Belton, United Kingdom; search: Nocebo (film); search: Kingdom of Sardinia (1720–1861); search: ChatGPT",

@@ -1,0 +1,63 @@
+{
+  "city": "Hallormsstaður",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Hallormsstaður has one of Iceland's few large forests, on the shore of the lake Lagarfljót in the east. In its arboretum, Mörkin, grow Siberian pines that came up from seed sown in 1906. Mice are thought to have eaten most of it, and 87 trees were counted in 1995. One of them was Iceland's Tree of the Year in 2007.",
+  "meta_description": "In the arboretum of Hallormsstaður grows a Siberian pine from seed sown in 1906. It was Iceland's Tree of the Year in 2007.",
+  "hero_tree_id": "hal_001",
+  "oldest_tree_id": "hal_001",
+  "question_meta": "The most remarkable tree in Hallormsstaður is a Siberian pine in the Mörkin arboretum, grown from seed sown in 1906.",
+  "question_answer": "The most remarkable old tree in Hallormsstaður is the Siberian pine of Mörkin, Iceland's Tree of the Year in 2007. It grew from seed sown in 1906.",
+  "question_context": "The seed was a gift from a seed merchant in Copenhagen, Johannes Rafn. Christian Flensborg described the sowing in his report for 1906. Half of the 25 kilos went into square plots in the birch scrub beside the nursery, and the rest into clearings in the wood. Siberian pine seed has to lie on the ground for at least one winter before it sprouts, which gave the mice all the time they needed.\n\nAfter 1940, when the nursery was being enlarged, small pines growing in the way were dug up and set out in two groups. In 1955 more were moved, one of them already about three metres high. The Tree of the Year was never moved. It stands where it came up.\n\nThe seed probably came from around Omsk in western Siberia. By 2007 the pines had begun to seed themselves. The tree was 13.2 metres high that year, and the tallest pine of its kind in the arboretum was 15.1 metres. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "How old are the Siberian pines at Hallormsstaður?",
+      "a": "They grew from seed sown in 1906."
+    },
+    {
+      "q": "What is Mörkin?",
+      "a": "It is the arboretum in Hallormsstaður forest, with about 80 kinds of tree."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hal_001",
+      "name": "The Siberian Pine of Mörkin",
+      "species": "Siberian Pine (Pinus sibirica)",
+      "age_estimate": "about 120 years",
+      "age_min": 112,
+      "age_max": 120,
+      "girth_cm": 157,
+      "height_m": 13.2,
+      "location": {
+        "address": "Mörkin arboretum, Hallormsstaður",
+        "latitude": 65.091901,
+        "longitude": -14.755955,
+        "neighbourhood": "Hallormsstaður"
+      },
+      "story": "In the spring of 1906 foresters sowed 25 kilos of Siberian pine seed in the birch scrub at Hallormsstaður, about four thousand seeds to the kilo. Then, it seems, the wood mice ate most of it. A few years later small pines began to come up here and there. In 1995 somebody counted them all and got to 87. This is one of them, never planted, growing where its seed was dropped. It was 13.2 metres high when it became Iceland's Tree of the Year in 2007.",
+      "how_to_recognise": "You can recognise it by its dense dark cone of long needles, reaching almost to the ground, and by the thick bare foot of the trunk. It stands in the Mörkin arboretum.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2019/02/ta2007.pdf",
+        "https://www.skog.is/2007-siberian-pine/",
+        "https://www.east.is/en/place/arboretum-in-hallormsstadar-forest"
+      ],
+      "access": "In the arboretum at Mörkin, part of Hallormsstaður forest, with paths and a parking place.",
+      "location_precision": "approximate",
+      "curation_status": "ai_generated",
+      "verify_notes": "13.2 m, 50 cm diameter, August 2007. Age counted from the sowing of 1906; the seedlings appeared over some years. The mice are 'talid er vist' (held to be certain) in the article. Pin is the centre of the association's map view, in the arboretum: approximate.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/TA2007.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Rfreysteins, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:TA2007.jpg",
+        "status": "approved",
+        "width": 1880,
+        "height": 2816,
+        "taken_month": 8,
+        "taken_month_basis": "the file page date, 2007-08-18",
+        "season_seen": "green"
+      }
+    }
+  ]
+}

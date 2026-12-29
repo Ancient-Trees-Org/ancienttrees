@@ -79,7 +79,7 @@ data class PlaceAnswer(
             return PlaceAnswer(
                 ours, rest.take(maxOf(2, 5 - ours.size)),
                 // A town with one of our trees inside 5 km is not empty.
-                card = top?.takeIf { (nearestKm ?: Double.MAX_VALUE) >= 5 },
+                card = top?.takeIf { (nearestKm ?: Double.MAX_VALUE) >= EmptyPlace.EMPTY_KM },
                 from = top,
             )
         }
@@ -89,6 +89,16 @@ data class PlaceAnswer(
 object EmptyPlace {
     /** Zoom 11 or so: a town and the country lanes around it. */
     const val SPAN_METRES = 20_000.0
+
+    /** With one of our trees closer than this a place is not empty, in the search and under the map alike. */
+    const val EMPTY_KM = 5.0
+
+    /**
+     * Whether the map asks for a first tree (EmptyPlace.swift asks): only where there is
+     * plainly nothing (Hidde, 2026-12-29), never for a searched place, which has trees, and
+     * never before the catalogue is there to say so.
+     */
+    fun asks(nearestKm: Double?, searching: Boolean): Boolean = nearestKm != null && !searching && nearestKm >= EMPTY_KM
 
     /**
      * Places matching the query, best first. Empty on any failure (offline), which

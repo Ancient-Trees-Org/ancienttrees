@@ -1,0 +1,62 @@
+{
+  "city": "Pardes Hanna-Karkur",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Pardes Hanna-Karkur lies inland between Hadera and the hills of Menashe. Until the end of the 19th century a forest of Mount Tabor oaks covered this land. Scattered trees are left in fields and gardens, and the best known stands alone on a low hill on the east side of Karkur. People call it the Lone Oak or the Wishing Tree, and leave their wishes on paper in its hollow trunk. It is thought to be more than 400 years old.",
+  "meta_description": "The Wishing Oak of Karkur, Israel, a hollow Mount Tabor oak of more than 400 years where people leave their wishes.",
+  "question_meta": "The Wishing Oak of Karkur, Israel, a hollow Mount Tabor oak of more than 400 years where people leave their wishes.",
+  "question_answer": "The remarkable tree of Pardes Hanna-Karkur is the Wishing Oak, a hollow Mount Tabor oak on a hill east of Karkur. It is thought to be more than 400 years old.",
+  "question_context": "The Mount Tabor oak loses its leaves in winter and is one of the native oaks of the region. It once grew over most of the Sharon plain. In 2018 the founder of the Israel Oak Registry spent four weeks here and found hundreds of oaks still standing, one in five with a trunk more than 85 centimetres across. That set off new efforts to protect them. The hill of the Lone Oak is on the cycle path round the town. Most of the forest of this plain went when the Turks built the railways, which needed wood in great amounts. The trunk of the oak that is left on this hill is thick and grey, with a large round hole at chest height. People push their folded notes into it. Fields lie all around, so you see the tree from far off and have a wide view when you get there. In spring the new leaves are a fresh light green, and in autumn the big acorns in their shaggy cups drop on the stones below. Please leave the notes of others where they are.",
+  "faq": [
+    {
+      "q": "Where is the Wishing Oak?",
+      "a": "On a low hill among the fields on the east side of Karkur, by the cycle path round the town."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It is estimated at more than 400 years."
+    },
+    {
+      "q": "Why is it called the Wishing Tree?",
+      "a": "Because people leave notes with their wishes in its hollow trunk."
+    }
+  ],
+  "hero_tree_id": "krk_001",
+  "oldest_tree_id": "krk_001",
+  "trees": [
+    {
+      "id": "krk_001",
+      "name": "The Wishing Oak of Karkur",
+      "species": "Mount Tabor Oak (Quercus ithaburensis)",
+      "age_estimate": "more than 400 years, by estimate",
+      "age_min": 400,
+      "age_max": 450,
+      "age_basis": "source",
+      "location": {
+        "address": "Hilltop on the east side of Karkur",
+        "latitude": 32.4735193,
+        "longitude": 35.0049703,
+        "neighbourhood": "Karkur"
+      },
+      "story": "People leave notes with their wishes in the hollow of this oak, and so it is called the Wishing Tree. It is also called the Lone Oak. Until the end of the 19th century a forest of Mount Tabor oaks covered the land around Karkur, and only scattered trees are left of it. This one, on a hilltop among the fields, is thought to be more than 400 years old.",
+      "how_to_recognise": "You can recognise it by the large hollow in the side of the thick grey trunk. It stands alone on a low hill among fields, with stones around its foot.",
+      "verified_sources": [
+        "https://he.wikipedia.org/wiki/אלון_התבור",
+        "https://www.internationaloaksociety.org/content/israel-oak-registry",
+        "https://commons.wikimedia.org/wiki/File:IHM_עץ_המשאלות_האלון_הבודד.jpeg"
+      ],
+      "access": "Free, by the dirt road and cycle path round Pardes Hanna-Karkur.",
+      "best_time": "year-round",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree, with the GPS position of photographs of 2023 at the same point",
+      "verify_notes": "Hebrew Wikipedia: more than 450 years; the hikers' map: about 400. Alive and in leaf on photographs of 2023, not used because people fill the frame. The International Oak Society page describes the lost forest, not this tree. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

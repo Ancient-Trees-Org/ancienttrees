@@ -127,6 +127,24 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mezquite_de_La_Pona_%28ejemplar_1%29_-_05.jpg": {
+   "base": "ags_001-the-mesquite-at-the-la-pona-car-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/73/Mezquite_de_La_Pona_%28ejemplar_10%29_-_02.jpg": {
+   "base": "ags_002-the-mesquite-with-a-pepper-tree-in-its-trunk",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mezquite_de_La_Pona_%28ejemplar_12%29_-_01.jpg": {
+   "base": "ags_003-the-mesquite-a-ranger-saved-from-fire",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/agu_001-the-centenary-fig-of-plaza-de-espa-a-a09c3efc-x3.jpg": {
    "base": "agu_001-the-centenary-fig-of-plaza-de-espa-a-a09c3efc-x3",
    "widths": [
@@ -183,6 +201,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/309594084/large.jpg": {
    "base": "akr_002-the-big-t-tara-of-hinewai",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/83/GR%C3%81OSP.jpg": {
+   "base": "aku_003-the-grey-poplar-of-brekkugata",
    "widths": [
     500
    ]
@@ -563,6 +587,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/14/Ficus_sycomorus_in_Ashkelon%2C_19_January_2026_41.jpg": {
+   "base": "akq_001-the-lady-of-the-sycamore",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tasso-del-Conte-Pucci-%28Assisi%29.jpg": {
    "base": "asi_001-the-yew-of-count-pucci",
    "widths": [
@@ -934,6 +964,12 @@
   },
   "https://ancienttrees.app/photos/bsv_001-weeping-willow-of-via-dante-alighieri.jpg": {
    "base": "bsv_001-weeping-willow-of-via-dante-alighieri",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tongliang_Great_Banyan_20260923.jpg": {
+   "base": "phu_001-the-great-banyan-of-tongliang",
    "widths": [
     500
    ]
@@ -1324,6 +1360,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/91/IHM_%D7%A2%D7%A5_%D7%96%D7%99%D7%AA_%D7%A2%D7%AA%D7%99%D7%A7_%D7%99%D7%95%D7%9E%D7%99%D7%9F.jpeg": {
+   "base": "bjm_001-the-olive-of-rabban-gamliel",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bfs_001-the-belvoir-oak.jpg": {
    "base": "bfs_001-the-belvoir-oak",
    "widths": [
@@ -1380,6 +1422,12 @@
   },
   "https://ancienttrees.app/photos/btn_001-oak-no-1577-of-belton-park-c79d68fa-x1.jpg": {
    "base": "btn_001-oak-no-1577-of-belton-park-c79d68fa-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/76/IHM_%D7%97%D7%A0%D7%99%D7%95%D7%9F_%D7%A9%D7%99%D7%96%D7%A4%D7%99%D7%9D_%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_1.jpeg": {
+   "base": "bsm_001-the-old-jujube-of-ben-shemen-forest",
    "widths": [
     500
    ]
@@ -1898,6 +1946,18 @@
     500,
     1000,
     1280
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b8/Songni_Jeongipumsong_Pine_Tree_%282%29.jpg": {
+   "base": "bun_001-the-jeongipum-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mistress_Pine_tree_in_Korea.jpg": {
+   "base": "bun_002-the-seowon-ri-pine-lady-pine",
+   "widths": [
+    500
    ]
   },
   "https://ancienttrees.app/photos/boi_002-the-moved-giant-sequoia-of-fort-boise-park.jpg": {
@@ -2914,6 +2974,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E5%9D%AA%E9%A0%82%E4%B8%83%E8%82%A1%E7%A5%9E%E6%9C%A8.jpg": {
+   "base": "cto_001-the-pingding-camphor",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cpn_001-roadside-oak-of-cape-neddick.jpg": {
    "base": "cpn_001-roadside-oak-of-cape-neddick",
    "widths": [
@@ -3352,6 +3418,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%BD%B0%E5%8C%96%E5%B8%82%E8%8C%84%E8%8B%B3%E7%8E%8B%E5%85%AC.jpg": {
+   "base": "chx_001-the-bishop-wood-king-of-changhua",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/427773301/large.jpeg": {
    "base": "cph_001-davie-poplar",
    "widths": [
@@ -3439,6 +3511,12 @@
   },
   "https://ancienttrees.app/photos/gnp_001-the-gennett-poplar-ae132f45-x1.jpg": {
    "base": "gnp_001-the-gennett-poplar-ae132f45-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6a/%EC%B2%98%EC%A7%84%EC%86%8C%EB%82%98%EB%AC%B4.jpg": {
+   "base": "chg_001-the-unmunsa-weeping-pine",
    "widths": [
     500
    ]
@@ -3599,6 +3677,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5f/Chojna_platan_Olbrzym_%281%29.jpg": {
+   "base": "chj_001-the-giant-of-chojna-platan-olbrzym",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/270650516/medium.jpg": {
    "base": "chc_002-the-albert-edward-oak",
    "widths": [
@@ -3753,6 +3837,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8e/Platano_piazza_camerlata_como.jpg": {
    "base": "com_008-the-plane-tree-of-piazza-camerlata",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/317606703/medium.jpeg": {
+   "base": "con_001-rbol-milenario-de-conc",
    "widths": [
     500
    ]
@@ -4513,6 +4603,14 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dhn_001-the-ancient-olives-of-deir-hanna.jpg": {
+   "base": "dhn_001-the-ancient-olives-of-deir-hanna",
+   "widths": [
+    500,
+    1000,
+    1280
+   ]
+  },
   "https://ancienttrees.app/photos/dlh_001-peepal-on-the-plinth.jpg": {
    "base": "dlh_001-peepal-on-the-plinth",
    "widths": [
@@ -4953,6 +5051,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a0/Evropulerki.jpg": {
+   "base": "dyr_001-the-larch-of-skr-ur",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ely_001-the-airport-oak-of-earlysville.jpg": {
    "base": "ely_001-the-airport-oak-of-earlysville",
    "widths": [
@@ -5128,6 +5232,12 @@
     500,
     1000,
     1280
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b6/Israel_Hiking_Map_%D7%93%D7%A7%D7%9C_%D7%94%D7%93%D7%95%D7%9D.jpeg": {
+   "base": "elt_001-the-doum-palms-of-evrona",
+   "widths": [
+    500
    ]
   },
   "https://ancienttrees.app/photos/eis_001-schlosseiche-bei-eisolzried.jpg": {
@@ -5442,6 +5552,12 @@
   },
   "https://ancienttrees.app/photos/frn_001-waverley-abbey-yew.jpg": {
    "base": "frn_001-waverley-abbey-yew",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9b/%E9%B3%B3%E6%9E%97%E8%8C%84%E8%8B%B3%E7%A5%9E%E6%9C%A8.jpg": {
+   "base": "fgl_001-the-bishop-wood-of-fenglin",
    "widths": [
     500
    ]
@@ -6385,6 +6501,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6c/IHM_%D7%A2%D7%A5_%D7%A9%D7%A7%D7%9E%D7%94_%D7%92%D7%93%D7%95%D7%9C_1.jpeg": {
+   "base": "gnr_001-the-abu-shusha-sycamore",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/gir_008-plane-by-the-mercat-del-lle.jpg": {
    "base": "gir_008-plane-by-the-mercat-del-lle",
    "widths": [
@@ -6595,6 +6717,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E9%B6%BC%E9%B0%88%E8%80%81%E6%A8%B9%E4%B8%80%E6%99%AF1.jpg": {
+   "base": "ggu_001-the-couple-trees-of-hegang",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/02/Big_tree.jpg": {
    "base": "gis_001-the-big-tree",
    "widths": [
@@ -6739,6 +6867,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/bb/20260816_Krzywy_Las_Nowe_Czarnowo_anagoria_09.jpg": {
+   "base": "gfn_001-the-crooked-forest-krzywy-las",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/e/e4/Parson_Jones_Tree_-_January_2023_-_Sarah_Stierch_02.jpg": {
    "base": "gue_002-parson-jones-tree",
    "widths": [
@@ -6747,6 +6881,18 @@
   },
   "https://ancienttrees.app/photos/gdm_001-holm-oak-of-la-pietrara.jpg": {
    "base": "gdm_001-holm-oak-of-la-pietrara",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/13/%E6%96%B0%E5%BA%84%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF1.jpg": {
+   "base": "gkg_001-the-bishop-wood-of-xinzhuang",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E6%A8%9F%E6%B9%96%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg": {
+   "base": "gkg_002-the-bishop-wood-of-zhanghu",
    "widths": [
     500
    ]
@@ -6781,6 +6927,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/cb/HellisgerdiTreArsins2017.jpg": {
+   "base": "hfj_001-the-beech-of-hellisger-i",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/28/H%C3%A4gerums_ek%2C_juni_2019a.jpg": {
    "base": "hgr_001-h-gerums-ek",
    "widths": [
@@ -6793,6 +6945,12 @@
     500,
     1000,
     1280
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/06/TA2007.jpg": {
+   "base": "hal_001-the-siberian-pine-of-m-rkin",
+   "widths": [
+    500
    ]
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/44/ND_650_Eibe_in_Bad_Goisern_0004.jpg": {
@@ -6915,6 +7073,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Timin_manty.jpg": {
+   "base": "hmk_001-timi-s-pine",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5d/Emancipation_Oak.jpg": {
    "base": "hmp_001-the-emancipation-oak",
    "widths": [
@@ -6991,6 +7155,12 @@
   },
   "https://ancienttrees.app/photos/hei_010-oak-on-the-drachenhoehlenweg.jpg": {
    "base": "hei_010-oak-on-the-drachenhoehlenweg",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a4/Heinolan_tsaarinpoppeli.jpg": {
+   "base": "hnm_001-the-tsar-s-poplar",
    "widths": [
     500
    ]
@@ -7525,6 +7695,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/25/Ginkgo_biloba_in_Incheon%2C_Korea.jpg": {
+   "base": "inc_001-the-jangsu-dong-ginkgo",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/59/Villapalen_p%C3%A5_Letnes_1.jpg": {
    "base": "idr_001-the-wild-apple-of-letnes",
    "widths": [
@@ -7809,6 +7985,24 @@
   },
   "https://ancienttrees.app/photos/jju_001-600-year-old-ginkgo-of-jeonju-hanok-village.jpg": {
    "base": "jju_001-600-year-old-ginkgo-of-jeonju-hanok-village",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/10/%E9%9B%86%E9%9B%86%E5%A4%A7%E6%A8%9F%E6%A8%B9.jpg": {
+   "base": "jij_001-the-camphor-of-jiji",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cygnaeuksen_tammi_2.jpg": {
+   "base": "jyv_001-the-cygnaeus-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Baysen-Eiche_03.jpg": {
+   "base": "kdn_001-the-ba-y-ski-oak-d-b-ba-y-skiego",
    "widths": [
     500
    ]
@@ -8185,6 +8379,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a5/Quercus_Bartek_in_Kotwasice_%281%29.jpg": {
+   "base": "ktw_001-the-bartek-oak-of-kotwasice",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b8/2013_Plane_tree_in_Kozy_PL.jpg": {
    "base": "koz_001-the-kozy-plane-tree-platan-klonolistny",
    "widths": [
@@ -8420,6 +8620,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/20/251218_Shoren-in_Kyoto_Japan17s3.jpg": {
    "base": "kyo_024-the-great-camphor-of-shoren-in",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/778548215/medium.jpg": {
+   "base": "lat_001-ceiba-de-hern-n-cort-s",
    "widths": [
     500
    ]
@@ -8903,6 +9109,12 @@
   },
   "https://ancienttrees.app/photos/lcr_001-the-earpod-tree-at-the-liberia-crossroads-8fc724b5-x1.jpg": {
    "base": "lcr_001-the-earpod-tree-at-the-liberia-crossroads-8fc724b5-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E9%87%8C%E6%B8%AF%E8%8C%84%E8%8B%B3%E5%B0%8A%E7%8E%8B.jpg": {
+   "base": "lgg_001-the-bishop-wood-king-of-ligang",
    "widths": [
     500
    ]
@@ -11694,6 +11906,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/09/%E8%80%81%E6%A8%9F%E6%AF%8D%E5%A5%B3%E6%A8%B91.jpg": {
+   "base": "nto_001-the-mother-and-daughter-trees",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nap_002-the-camphor-of-the-royal-orchard.jpg": {
    "base": "nap_002-the-camphor-of-the-royal-orchard",
    "widths": [
@@ -11786,6 +12004,12 @@
   },
   "https://ancienttrees.app/photos/nav_001-chestnut-above-cortine.jpg": {
    "base": "nav_001-chestnut-above-cortine",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1e/The_old_Sycamore_tree_in_Netanya.jpg": {
+   "base": "nty_001-the-umm-khalid-sycamore",
    "widths": [
     500
    ]
@@ -12422,6 +12646,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/326392861/medium.jpg": {
+   "base": "oax_003-the-coquitos-of-jalatlaco",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Grand_Squared_Buddhist_Pine_in_Ogi_Park_1.jpg": {
    "base": "ogi_001-kakumaki-ogi-park",
    "widths": [
@@ -12478,6 +12708,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/58/Eimeiji_Osmanthus_tree._A.jpg": {
    "base": "ora_001-the-eimeiji-osmanthus",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3b/SandfellTreArsins2015.jpg": {
+   "base": "orf_001-the-rowan-of-sandfell",
    "widths": [
     500
    ]
@@ -12670,6 +12906,12 @@
   },
   "https://ancienttrees.app/photos/oxf_008-magdalen-plane.jpg": {
    "base": "oxf_008-magdalen-plane",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/ec/%C3%81rbol_%22Pata_de_Elefante%22_en_Pachuca._08.jpg": {
+   "base": "pch_001-pata-de-elefante",
    "widths": [
     500
    ]
@@ -13551,6 +13793,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b9/Widok_z_Sokolicy_w_Pieninach%2C_20231014_1134_2417.jpg": {
+   "base": "pnn_001-the-pine-on-sokolica",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1c/65_-_Raganos_uosis.jpg": {
    "base": "plg_006-the-witch-s-ash",
    "widths": [
@@ -13883,6 +14131,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/82/%C3%81rbol_de_la_Amistad_en_Quer%C3%A9taro_4.jpg": {
+   "base": "qro_001-rbol-de-la-amistad",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/uio_001-many-stemmed-pine-of-la-pradera.jpg": {
    "base": "uio_001-many-stemmed-pine-of-la-pradera",
    "widths": [
@@ -13933,6 +14187,12 @@
   },
   "https://ancienttrees.app/photos/rgs_001-moreton-bay-figs-of-donnafugata-castle-park-3c77a74b.jpg": {
    "base": "rgs_001-moreton-bay-figs-of-donnafugata-castle-park-3c77a74b",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b9/IHM_tree_2.jpeg": {
+   "base": "rmn_001-the-big-cypress-of-ramot-menashe",
    "widths": [
     500
    ]
@@ -14016,6 +14276,12 @@
    "widths": [
     500,
     1000
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/94/Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg": {
+   "base": "rey_005-the-poplar-of-h-kot",
+   "widths": [
+    500
    ]
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e6/20240727_Oude_Linde_Achterberg_01.jpg": {
@@ -14512,6 +14778,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/262940788/medium.jpeg": {
+   "base": "sjv_001-the-old-olive-of-mission-san-javier",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/sdl_001-pollarded-ashes-of-sandholt.jpg": {
    "base": "sdl_001-pollarded-ashes-of-sandholt",
    "widths": [
@@ -14622,6 +14894,12 @@
   },
   "https://ancienttrees.app/photos/tul_001-el-rbol-del-tule-664dff11-x2.jpg": {
    "base": "tul_001-el-rbol-del-tule-664dff11-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/45/El_Tule_19.jpg": {
+   "base": "tul_002-el-hijo-del-tule",
    "widths": [
     500
    ]
@@ -14822,6 +15100,12 @@
   },
   "https://ancienttrees.app/photos/sct_001-winfield-scott-s-olive-trees.jpg": {
    "base": "sct_001-winfield-scott-s-olive-trees",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/78/IHM_%D7%A9%D7%99%D7%98%D7%94_11.jpeg": {
+   "base": "sdb_001-the-acacia-of-nahal-etz",
    "widths": [
     500
    ]
@@ -15076,6 +15360,12 @@
   },
   "https://ancienttrees.app/photos/sev_045-olive-of-the-virgen-del-roc-o-hospital.jpg": {
    "base": "sev_045-olive-of-the-virgen-del-roc-o-hospital",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/28/Tr%C3%A9_%C3%A1rsins_2004.jpg": {
+   "base": "sys_002-the-twisted-larch-of-sey-isfj-r-ur",
    "widths": [
     500
    ]
@@ -15370,6 +15660,12 @@
   },
   "https://ancienttrees.app/photos/stp_001-hollow-chestnut-of-cambridge-park.jpg": {
    "base": "stp_001-hollow-chestnut-of-cambridge-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/85/Topola_P%C5%82awianka_Stalowa_Wola.jpg": {
+   "base": "slw_001-the-p-awianka-poplar",
    "widths": [
     500
    ]
@@ -15864,6 +16160,48 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/35/%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg": {
+   "base": "tcg_001-the-zemin-camphor-of-houli",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/62/%E6%97%A5%E6%9C%88%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg": {
+   "base": "tcg_002-the-sun-and-moon-trees-of-houli",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E7%9F%B3%E5%B2%A1%E4%BA%94%E7%A6%8F%E8%87%A8%E9%96%80%E7%A5%9E%E6%9C%A8.jpg": {
+   "base": "tcg_003-the-five-blessings-tree-of-shigang",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%A2%85%E5%AD%90%E7%A4%BE%E5%8D%80%E7%99%BE%E5%B9%B4%E8%8A%92%E6%9E%9C%E6%A8%B9.jpg": {
+   "base": "tcg_004-the-mango-of-meizi",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/54/%E5%8D%81%E4%BA%8C%E4%BD%83%E7%A5%9E%E6%A6%95%E5%85%AC%E5%9C%92%E5%BA%AD%E5%9C%92.jpg": {
+   "base": "tnn_001-the-banyan-forest-of-shierdian",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/27/%E5%9C%8B%E6%B3%B0%E5%A4%A7%E6%A6%95%E6%A8%B9.jpg": {
+   "base": "tnn_002-the-banyan-of-national-cheng-kung-university",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/48/20260411_%E5%8A%A0%E7%BE%85%E6%9E%97%E9%AD%9A%E6%9C%A8_%E5%8F%B0%E5%8C%97%E5%B8%82%E6%BA%AB%E5%B7%9E%E8%A1%97-2.jpg": {
+   "base": "tpe_005-the-garlic-pear-of-wenzhou-park",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/tkc_001-chichibu-sugi-the-cedar-of-takachiho-shrine-8bfeb681.jpg": {
    "base": "tkc_001-chichibu-sugi-the-cedar-of-takachiho-shrine-8bfeb681",
    "widths": [
@@ -16011,6 +16349,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3a/%E6%A5%8A%E6%A2%85%E6%A8%9F%E6%A8%B9%E4%BC%AF%E5%85%AC%E9%81%A0%E6%99%AF2.jpg": {
+   "base": "tyn_001-the-camphor-of-yangmei",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pl%C3%A0tan_de_la_Pla%C3%A7a_de_la_Riera_de_Gai%C3%A0_2.jpg": {
    "base": "tgn_001-the-plane-of-the-riera-de-gaia-square",
    "widths": [
@@ -16109,6 +16453,12 @@
   },
   "https://ancienttrees.app/photos/tar_001-te-waha-o-rerekohu.jpg": {
    "base": "tar_001-te-waha-o-rerekohu",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ficus_sycomorus_in_Gan_Yaakov.jpg": {
+   "base": "tva_001-the-sycamores-of-gan-yaakov",
    "widths": [
     500
    ]
@@ -16951,6 +17301,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/46/Kalmin_tammi_26012025_03.jpg": {
    "base": "tku_001-kalm-s-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/31281382/medium.jpg": {
+   "base": "tzi_001-the-olive-trees-of-the-santa-ana-atrium",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/09/Mapeak_%D7%94%D7%A2%D7%A6%D7%99%D7%9D_%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_2.jpeg": {
+   "base": "tzb_002-the-hollow-olive-of-tzuba",
    "widths": [
     500
    ]
@@ -18289,6 +18651,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ginkgo_Tree_of_Bangye-ri%2C_Summer.jpg": {
+   "base": "wnj_001-the-bangye-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/wdd_001-the-methuselah-tree-74724432.jpg": {
    "base": "wdd_001-the-methuselah-tree-74724432",
    "widths": [
@@ -18339,6 +18707,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/3c/Platan_%C5%9Awiadek%2C_Stare_Miasto%2C_Wroc%C5%82aw%2C_Dolnoslezsk%C3%A9_vojvodstv%C3%AD_01.jpg": {
    "base": "wro_005-the-witness-plane-swiadek",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/98/D%C4%85b_Przewodnik_%282024%29_01.jpg": {
+   "base": "wro_012-the-guide-oak-d-b-przewodnik",
    "widths": [
     500
    ]
@@ -18447,6 +18821,12 @@
   },
   "https://ancienttrees.app/photos/yel_001-petrified-tree.jpg": {
    "base": "yel_001-petrified-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/74/260801_Yeongwol_Real_rism_09.jpg": {
+   "base": "ygw_001-the-gwaneum-pine-of-cheongnyeongpo",
    "widths": [
     500
    ]
@@ -18597,6 +18977,12 @@
   },
   "https://ancienttrees.app/photos/zaf_001-ilice-di-carrinu.jpg": {
    "base": "zaf_001-ilice-di-carrinu",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/dc/2025_D%C4%85b_Bartek_16.jpg": {
+   "base": "zgn_001-the-bartek-oak-d-b-bartek",
    "widths": [
     500
    ]

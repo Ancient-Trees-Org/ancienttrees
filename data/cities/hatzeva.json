@@ -1,0 +1,61 @@
+{
+  "city": "Hatzeva",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "The Arava is the long dry valley between the Dead Sea and the Red Sea. At Ein Hatzeva, beside the ruins of an old desert fortress, stands a jujube that travellers have written about for more than a century. A spring once made a marsh around it. The spring is gone, and the tree is now kept alive with water from a pipe. It is about 14 metres high with a trunk of six to seven metres round, and many call it the oldest tree in Israel.",
+  "meta_description": "The ancient jujube of Ein Hatzeva in the Arava, Israel, 14 metres high beside the ruins of a desert fortress.",
+  "question_meta": "The ancient jujube of Ein Hatzeva in the Arava, Israel, 14 metres high beside the ruins of a desert fortress.",
+  "question_answer": "The remarkable tree of Hatzeva is the Ein Hatzeva jujube, a Christ's thorn jujube about 14 metres high. It stands beside the ruins of the Hatzeva fortress, just off Route 227.",
+  "question_context": "Nobody knows how old the tree is. Sources give 500, 800, 1,000 and even 2,000 years, and they do not agree on how to tell. What is certain is that it was already large when Alois Musil took its picture in 1902. The ruins beside it go back to the time of the kings of Judah, and some see in them the Tamar of the Bible. In summer it gets very hot here, so come early and bring water. Until the middle of the 20th century the spring still ran, and its water turned the ground around the tree into a real swamp. Nothing is left of that but the jujube itself. The Jewish National Fund put in the pipes that water it now, and around 2011 a raised walkway was built so that visitors do not press the soil down over the roots. The best-known story about it is that of the demon, which kept people from laying an axe to it for generations. A few hundred metres further on, a blue-marked path leads through the desert to a small canyon. The ruins next to the tree have been uncovered bit by bit by volunteers.",
+  "faq": [
+    {
+      "q": "Where is the Ein Hatzeva jujube?",
+      "a": "At the Hatzeva fortress, about a kilometre from Ein Hatzeva Junction on Route 90."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody knows. Guesses run from 500 to 2,000 years."
+    },
+    {
+      "q": "How big is it?",
+      "a": "About 14 metres high, with a trunk of six to seven metres round."
+    }
+  ],
+  "hero_tree_id": "hzv_001",
+  "oldest_tree_id": "hzv_001",
+  "trees": [
+    {
+      "id": "hzv_001",
+      "name": "The Ein Hatzeva Jujube",
+      "species": "Christ's Thorn Jujube (Ziziphus spina-christi)",
+      "age_estimate": "unknown, with guesses from 500 to 2,000 years",
+      "girth_cm": 600,
+      "height_m": 14,
+      "location": {
+        "address": "Hatzeva Fortress (Biblical Tamar), off Route 227, Ein Hatzeva, Arava",
+        "latitude": 30.80891,
+        "longitude": 35.24494,
+        "neighbourhood": "Ein Hatzeva"
+      },
+      "story": "The Czech explorer Alois Musil photographed this jujube in 1902 on his way to Petra. The Bedouin said a demon lived in it, and so it was left alone. The spring that fed it has dried up, and today a watering system keeps it going in one of the driest valleys in the country. The trunk is six to seven metres round and the tree stands about 14 metres high. Guesses at its age run from 500 to 2,000 years.",
+      "how_to_recognise": "You can recognise it by its size, about 14 metres high, in open desert. It stands beside the ruins of the fortress, with a raised walkway round the foot.",
+      "verified_sources": [
+        "https://kkl-jnf.org/hiking_and_walking_tracks/nahal-gidron-arava-tihona",
+        "https://biblewalks.com/biblicaltamar",
+        "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל"
+      ],
+      "access": "From Ein Hatzeva Junction on Route 90, follow Route 227 for 400 metres, turn left towards Ir Ovot and after half a kilometre left into the fortress car park. The site is looked after by volunteers, so check that it is open.",
+      "best_time": "year-round",
+      "location_precision": "approximate",
+      "pin_source": "Hebrew Wikipedia's coordinate for the tree, in line with the way KKL-JNF describes",
+      "verify_notes": "Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF), pages 25 to 27: demon story, height about 15 m, trunk about 3 m across, walkway built around 2011. Ages differ widely between sources (500 to 2,000; Hebrew Wikipedia's species page has 800), so none is entered as a number. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

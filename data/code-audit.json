@@ -2538,6 +2538,18 @@
    "first_seen": "2026-12-29",
    "status": "open",
    "found_by": "review"
+  },
+  {
+   "id": "ESC-2026-12-29-searching-a-place-near-by-on-the-map-sho",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeMap.swift",
+   "summary": "Searching a place near by on the map showed No trees mapped here yet until the map got there",
+   "first_seen": "2026-12-29",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "AncientTreesTests/MapOnTheWayTests",
+   "fixed_in": "4211e480e"
   }
  ]
 }

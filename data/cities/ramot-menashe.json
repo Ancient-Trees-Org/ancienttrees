@@ -1,0 +1,64 @@
+{
+  "city": "Ramot Menashe",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Ramot Menashe is a stretch of soft open hills between Mount Carmel and the Jezreel Valley, with streams, fields and oak woods. On one of its dirt roads stands a cypress like few others. Dozens of stems fan out from just above the ground, and together they make a crown almost as wide as it is high. Cyclists and walkers use it as a landmark and a place to rest. The maps they carry call it simply the Big Cypress.",
+  "meta_description": "The Big Cypress of Ramot Menashe, Israel, a cypress with dozens of stems and a crown almost as wide as it is high.",
+  "question_meta": "The Big Cypress of Ramot Menashe, Israel, a cypress with dozens of stems and a crown almost as wide as it is high.",
+  "question_answer": "The remarkable tree of Ramot Menashe is the Big Cypress, which stands alone by a dirt road between Ramot Menashe and Alona. Dozens of stems fan out from its short trunk.",
+  "question_context": "The cypress of the Mediterranean comes in two shapes. The narrow one was planted along drives and in graveyards. The other spreads its branches wide, and that is the one that grows in the wild. This tree is of the wide kind and has had all the room it needed. The hills around it are at their best from winter to spring, when they are green and full of flowers. After rain the dirt roads turn to heavy mud. Have a look under the crown. The stems stand so close together that they look like the pipes of an organ, and the lowest branches run out almost level with the ground. In front of it is a wide bare patch of earth, big enough for a group to rest, and behind it the fields run up to wooded slopes. From the road it looks like a broad cone. The area is known for its small streams, such as Nahal Dalia and Nahal Taninim, and for the many wild flowers in the fields. UNESCO has made the whole region of Ramot Menashe a biosphere reserve, a place where farming and nature are meant to go together.",
+  "faq": [
+    {
+      "q": "Where is the Big Cypress?",
+      "a": "Beside a dirt road in the hills between Ramot Menashe and Alona."
+    },
+    {
+      "q": "How do I get there?",
+      "a": "On foot or by bicycle along the dirt roads. After rain they are muddy."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "By the dozens of stems that fan out from one short trunk."
+    }
+  ],
+  "hero_tree_id": "rmn_001",
+  "oldest_tree_id": "rmn_001",
+  "trees": [
+    {
+      "id": "rmn_001",
+      "name": "The Big Cypress of Ramot Menashe",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "location": {
+        "address": "Beside a dirt road in the hills between Ramot Menashe and Alona",
+        "latitude": 32.5857817,
+        "longitude": 35.0363398,
+        "neighbourhood": "Ramot Menashe"
+      },
+      "story": "Think of a cypress and you see a narrow column. This one has dozens of stems that fan out from just above the ground into a crown almost as wide as it is high. It stands by itself beside a dirt road in the hills of Ramot Menashe, where cyclists stop for its shade. Walkers' maps simply call it the Big Cypress.",
+      "how_to_recognise": "You can recognise it by the dozens of stems that fan out from one short trunk, under a broad dark crown. It stands alone beside a dirt road, among open fields.",
+      "verified_sources": [
+        "https://commons.wikimedia.org/wiki/File:IHM_tree_2.jpeg",
+        "https://commons.wikimedia.org/wiki/File:IHM_הברוש_הגדול.jpeg",
+        "https://commons.wikimedia.org/wiki/File:IHM_tree.jpeg",
+        "https://www.openstreetmap.org/?mlat=32.5857817&mlon=35.0363398#map=18/32.5857817/35.0363398"
+      ],
+      "access": "Free, on foot or by bicycle along the dirt roads between Ramot Menashe and Alona. The tracks turn to mud after rain.",
+      "best_time": "year-round",
+      "location_precision": "confirmed",
+      "pin_source": "GPS positions of photographs by three different people, 2020 and 2021, at the OpenStreetMap tree",
+      "verify_notes": "No written source found. Published on three independent photographers at one point; the story says only what the photographs and the map show. No age or measurement claimed. Alive and in full leaf 2021. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IHM_tree_2.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "eugene5n, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_tree_2.jpeg",
+        "status": "approved",
+        "width": 1599,
+        "height": 1200,
+        "taken_month": 9,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

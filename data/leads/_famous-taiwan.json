@@ -25,17 +25,6 @@
       "reason": "Live as alishan/alh_002. The a28_001 entry in data/research/taiwan-verified.json is the same tree (0 m apart, same name), so it was not written again (write pass 2026-12-17)."
     },
     {
-      "name": "Xitou Giant Tree",
-      "lat": 23.674263,
-      "lng": 120.798281,
-      "photos": [
-        "https://commons.wikimedia.org/wiki/File:558,_Taiwan,_%E5%8D%97%E6%8A%95%E7%B8%A3%E9%B9%BF%E8%B0%B7%E9%84%89%E5%85%A7%E6%B9%96%E6%9D%91_-_panoramio_(29).jpg",
-        "https://commons.wikimedia.org/wiki/File:Giant_tree_in_the_mountain_area_of_Xitou.jpg",
-        "https://commons.wikimedia.org/wiki/File:Xitou_Giant_Tree.JPG"
-      ],
-      "status": "lead"
-    },
-    {
       "name": "Xiangyang Famous Tree",
       "lat": 23.256666,
       "lng": 120.988055,
@@ -45,6 +34,74 @@
       ],
       "status": "lead",
       "note": "Real, alive, well-documented Yushan cypress (Juniperus squamata subsp. morrisonicola) estimated 700-800 years old, but it sits at 3,300 m on DAY TWO of the multi-day, permit-gated Jiaming Lake National Trail out of Xiangyang National Forest Recreation Area, reachable only via an overnight wilderness trek with a mountain entry permit filed in advance. Fails the day-trip standard and the single-tree-destination test: hikers travel for Jiaming Lake, and this tree (locally nicknamed the 'thousand-year-old grandfather', officially a female specimen since 2021 research) is a highlight along the way rather than the reason for the trip. Left as a lead rather than blocked outright in case a future pass finds evidence that demand centres on the tree itself rather than the lake. Checked 2026-09-08."
+    },
+    {
+      "name": "Cao Gong Bishop Wood (曹公巨樹), Kaohsiung",
+      "lat": 22.627472,
+      "lng": 120.357793,
+      "photos": [
+        "https://commons.wikimedia.org/wiki/Category:Cao_Gong_tree"
+      ],
+      "status": "lead",
+      "note": "Planted about 1879, 4 m round, a good CC BY 4.0 photo; stands inside the grounds of Caogong Elementary School and no source says visitors may walk in. Checked 2026-12-29."
+    },
+    {
+      "name": "Mango King of Yufeng (玉峰村芒果神木), Shuili",
+      "lat": 23.805292,
+      "lng": 120.836599,
+      "photos": [
+        "https://commons.wikimedia.org/wiki/Category:Mango_Tree_King"
+      ],
+      "status": "lead",
+      "note": "Over 300 years, 4.3 m round, listed as Nantou no. 99, but two thirds of the trunk was rotten in 2023 and it was pruned to keep it going. Needs a life check from 2025 or later. Checked 2026-12-29."
+    },
+    {
+      "name": "The great camphor of Shenmu village (神木村樟樹公), Xinyi, Nantou",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "The largest camphor in Taiwan, 46.4 m high, 700 to 800 years (Public Television Service). Access was wrecked by debris flows and lies in a nature reserve; no source found that says it can be visited now, and no verified pin. Checked 2026-12-29."
+    },
+    {
+      "name": "Giant trees of Smangus (司馬庫斯巨木群)",
+      "lat": 24.573236,
+      "lng": 121.373413,
+      "photos": [],
+      "status": "lead",
+      "note": "Red cypresses of the Smangus grove, a walk of about 5 km each way; only old CC 3.0 photos and no single trunk pinned. Good candidate for a next pass. Checked 2026-12-29."
+    },
+    {
+      "name": "Bishop Wood King of Dali (大里杙樹王公), Taichung",
+      "lat": 24.0985,
+      "lng": 120.66405,
+      "photos": [],
+      "status": "lead",
+      "note": "Over 800 years by Liberty Times, OSM tree node, famous temple tree. No photo or girth looked at yet; best next one in Taichung. Checked 2026-12-29."
+    },
+    {
+      "name": "Fig of Muzha Park No. 2, Taipei",
+      "lat": 24.9867,
+      "lng": 121.5589,
+      "photos": [],
+      "status": "lead",
+      "note": "Taipei register 1336, Ficus caulocarpa 10.74 m round, public park. No photo and a register coordinate of four decimals only. Checked 2026-12-29."
+    },
+    {
+      "name": "Tree of 45 Zhenxing Street, Beitou, Taipei",
+      "lat": 25.1172,
+      "lng": 121.522,
+      "photos": [],
+      "status": "lead",
+      "note": "Taipei register 3169, Indian laurel fig 14.4 m round, public land managed by a hospital. No photo, access not checked. Checked 2026-12-29."
+    },
+    {
+      "name": "Couple mango tree and lychees, Shetou, Tianzhong, Mingjian, Nangang, Chelongpu, Puli, Beidou",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "Named trees with their own Wikidata item and geotagged Commons photos by Outlookxp (CC BY-SA 4.0 or CC BY 4.0), not worked through in this pass. Checked 2026-12-29."
     }
   ],
   "blocked": [
@@ -76,6 +133,12 @@
       "longitude": 120.8097294,
       "reason": "duplicate: already live as alh_002 (data/cities, 0 m away, same name); a28_001 from taiwan-verified.json folded 2026-12-24",
       "date": "2026-12-24"
+    },
+    {
+      "name": "Xitou Giant Tree",
+      "lat": 23.674263,
+      "lng": 120.798281,
+      "reason": "DEAD: the hollow trunk collapsed on 2016-09-11 (zh.wikipedia, Xitou Nature Education Area; noted in taiwan-verified.json). Moved from leads 2026-12-29."
     }
   ]
 }

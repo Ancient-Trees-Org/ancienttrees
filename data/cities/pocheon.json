@@ -1,0 +1,64 @@
+{
+  "city": "Pocheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Pocheon is a city in Gyeonggi, north of Seoul. Its remarkable trees are a couple, two weeping pines that stand so close together on a low rise in Jikdu-ri that they look like one from far away. The heritage register puts them at about 300 years. They stand at the foot of Suwonsan beside a small village, with a viewing deck, and they are free to visit.",
+  "meta_description": "The Couple Pines of Jikdu-ri in Pocheon, South Korea, two weeping pines that look like one tree from a distance.",
+  "hero_tree_id": "pcn_001",
+  "oldest_tree_id": "pcn_001",
+  "question_meta": "The remarkable old trees of Pocheon are the Couple Pines of Jikdu-ri, two weeping pines estimated at about 300 years.",
+  "question_answer": "The best-known old trees we have mapped in Pocheon are the Couple Pines of Jikdu-ri, two weeping red pines at the foot of Suwonsan. The heritage register estimates them at about 300 years, though a recent newspaper column gives one of them only half that.",
+  "question_context": "They nearly had a duller name. The plan was to list them as the weeping pines of Jikdu-ri, but when they became Natural Monument No. 460 the city of Pocheon held a public contest, and people chose to call them husband and wife. It suits them. The two trees stand so close that they seem to hold each other, and seen from the north or the south the whole mass of branches seems to flow down the slope. The age is less clear. The register says about 300 years for the pair, while a column published in March 2026 gives about 300 years for one and about 150 for the other. The register records no girth or height. It does record a legend, that the Japanese cut ten branches from the pines during the occupation, to break the spirit of the land. The trees are still a place of prayer for shamans, so you may find somebody there. You look at them from a deck on the low rise beside the village. The visit is free.",
+  "faq": [
+    {
+      "q": "How old are the Couple Pines?",
+      "a": "The heritage register says about 300 years. A newspaper column from 2026 says about 300 for one and about 150 for the other."
+    },
+    {
+      "q": "Why are they called the Couple Pines?",
+      "a": "Because they stand side by side as if holding each other. The name was chosen in a public contest."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Yes, for free. They stand beside a small village in Jikdu-ri, and there is a viewing deck."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pcn_001",
+      "name": "The Couple Pines of Jikdu-ri",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "age_basis": "source",
+      "location": {
+        "address": "180 Cheonggun-ro 2985beon-gil, Gunnae-myeon, Pocheon, Gyeonggi",
+        "latitude": 37.85567,
+        "longitude": 127.245202,
+        "neighbourhood": "Jikdu-ri, foot of Suwonsan"
+      },
+      "story": "From a distance these look like one tree. They are two weeping pines, side by side at the foot of Suwonsan, and they seem to hold each other. When they became a Natural Monument the city of Pocheon asked the public for a name, and the answer was the Couple Pines.\n\nThe heritage register puts them at about 300 years. A newspaper column from 2026 gives that age to one of them and about 150 years to the other. According to legend, the Japanese occupiers cut off ten branches to break the spirit of the land. Shamans still come here to pray.",
+      "how_to_recognise": "You can recognise them by the shape, two weeping pines so close together that they look like one tree from afar. They stand on a low rise beside the village of Jikdu-ri, with a viewing deck.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363104600000",
+        "https://m.g-enews.com/article/Opinion/2026/03/202603041013316186e250e8e188_1",
+        "https://ko.wikipedia.org/wiki/포천_직두리_부부송"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 460 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363104600000"
+      },
+      "access": "Free, on a low rise beside a small village, viewing deck for visitors; about 10 minutes by car off Cheonggun-ro.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: column by a visitor, 2026-03-04, describes fresh needles and a viewing deck. Two weeping pines side by side that look like one tree from afar; one about 300 years, the other about 150 (column). Name chosen by public naming contest. Legend: Japanese occupiers cut off 10 branches to break the spirit of the land. Shamanic practitioners still pray here. No girth or height in register. Pin: register and ko.wikipedia differ by about 100 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

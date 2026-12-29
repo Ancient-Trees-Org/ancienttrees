@@ -1,0 +1,60 @@
+{
+  "city": "Hämeenkyrö",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Hämeenkyrö is a municipality north-west of Tampere. At the end of the road called Timintie stands a pine where people once left bear skulls and coins, and tried to get rid of toothache. Drilling showed it to be about 400 years old. The pine has died, but it is still standing. You can go there for free all year round, and the municipality has put a sign beside it.",
+  "meta_description": "Timi's Pine in Hämeenkyrö, about 400 years old, was a place for offerings and a cure for toothache. It has died but still stands.",
+  "hero_tree_id": "hmk_001",
+  "oldest_tree_id": "hmk_001",
+  "question_meta": "Hämeenkyrö's most remarkable old tree is Timi's Pine, about 400 years old. It has died but is still standing at the end of Timintie.",
+  "question_answer": "The most remarkable old tree in Hämeenkyrö is Timi's Pine, a Scots pine of about 400 years at the end of Timintie. It is dead but still standing, and free to visit all year.",
+  "question_context": "The municipality lists the pine as a sight and has put a sign in front of it. The tree and its roots were protected in 1966. The bear skulls and the coins are described in Puiden kansa, a Finnish book about people and their sacred trees.\n\nPeople came to this pine to be rid of toothache. You poked the sore gum with a stick until it bled, then drove the stick into the trunk, and the pain moved into the tree. It was probably a place of offerings long before that. Bear skulls were seen in its branches, and coins were still being pushed into a crack in the 1930s.\n\nDrilling put its age at about 400 years, possibly the oldest pine in the Tampere region. The pine has died since, but it is still standing, silver and bare, in a clearing at the edge of the forest. The tree and its roots have been protected since 1966.",
+  "faq": [
+    {
+      "q": "Is Timi's Pine still alive?",
+      "a": "No. A photograph from the summer of 2024 shows no green on it any more. It is still standing."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes, for free and all year. It stands at the edge of the forest at the end of Timintie."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hmk_001",
+      "name": "Timi's Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "roughly 400 years",
+      "age_min": 350,
+      "age_max": 450,
+      "location": {
+        "address": "Timintie 257, 39100 Hämeenkyrö",
+        "latitude": 61.644247,
+        "longitude": 23.2621847,
+        "neighbourhood": "Timi"
+      },
+      "story": "People came to this pine to be rid of toothache. You poked the sore gum with a stick until it bled, then drove the stick into the trunk, and the pain moved into the tree. It was probably a place of offerings long before that. Bear skulls were seen in its branches, and coins were still being pushed into a crack in the 1930s.\n\nDrilling put its age at about 400 years, possibly the oldest pine in the Tampere region. The pine has died since, but it is still standing, silver and bare, in a clearing at the edge of the forest. The tree and its roots have been protected since 1966.",
+      "how_to_recognise": "You can recognise it by the bare silver wood of its two upper stems and one long limb that bends down to the left. It stands in a small clearing at the end of Timintie, with a sign in the grass in front of it.",
+      "verified_sources": [
+        "https://visittampere.fi/en/destination/timis-pine/",
+        "https://fi.wikipedia.org/wiki/Timin_m%C3%A4nty",
+        "https://visitlakelandfinland.com/?p=15448"
+      ],
+      "access": "Free, all year (Visit Lakeland, listed by Hämeenkyrö municipality), at the end of Timintie by the forest edge. The service road beside it is private.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "About 400 years, based on drilling (Visit Tampere, municipality text); possibly the oldest pine in Pirkanmaa (same; fi.wikipedia says the same with 'probably'). Alive: municipality photo captioned summer 2024 on Visit Tampere; iNaturalist plant record 'at Timi's pine' 9 July 2023 (171929116). Probably a sacred tree of the old Finns (Visit Tampere, wikipedia citing Finnish Nature Conservation Association). Toothache cure: the gum was poked with a stick until it bled, then the stick was struck into the pine, moving the ache into the tree (Visit Tampere; do not encourage). Bear skulls and coloured ribbons were reportedly found on its branches; bear skulls and coins in a crack at least into the 1930s (fi.wikipedia citing Puiden kansa). Protected with its roots 1966 (fi and en wikipedia). Photo caption mentions an 1890s picture of it. No girth found. Pin: OSM natural=tree node 8268077179, matches Wikidata within 10 m. DEAD, STANDING: in the municipality's photograph of summer 2024 there is no green left on it (in 2016 one branch still had needles). Ships as a striking standing dead tree, pin from the geotag of the 2016 photograph and OSM; the page says so.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Timin_manty.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Torspo, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Timin_manty.jpg",
+        "status": "approved",
+        "width": 2340,
+        "height": 3417,
+        "taken_month": 8,
+        "taken_month_basis": "file date 2016-08-06"
+      }
+    }
+  ]
+}

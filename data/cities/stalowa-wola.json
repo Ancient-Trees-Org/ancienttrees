@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "slw_001",
+  "oldest_tree_id": "slw_001",
+  "city": "Stalowa Wola",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Stalowa Wola is a steel town on the river San, built in the 1930s. In the meadows by the river stands Pławianka, a white poplar 41.5 metres tall, the tallest poplar known in Poland. She is named after Pławo, the village that was here before the town. She is about 185 years old, and the meadows around her are public, so you can walk up to her.",
+  "meta_description": "The Pławianka Poplar in Stalowa Wola: 41.5 metres, the tallest poplar known in Poland, alone in a meadow.",
+  "question_meta": "Stalowa Wola's famous tree is Pławianka, a white poplar 41.5 metres tall by the river San.",
+  "question_answer": "The remarkable tree of Stalowa Wola is Pławianka, a white poplar on the Błonia meadows by the river San. She is 41.5 metres tall, 7.48 metres around and about 185 years old.",
+  "question_context": "White poplars belong on river land like this, where the San used to flood every spring. Pławianka is one of the last big ones, and there are other white and black poplars around her. Four of them were made natural monuments by the city council on 29 July 2020, on the proposal of the tree expert Ernest Rudnicki. Pławianka is by far the best known. She has one trunk that splits higher up into two leading limbs, and the shape is narrow and regular, with no sign of damage on the trunk. She is a female tree, so in early summer she lets go of white fluff. In 2018 she had a full treatment and her health is described as very good. At 41.5 metres she is one of the tallest broadleaved trees in Poland that does not stand in a forest, and she is the fourth thickest white poplar in the country. The meadows are public and free, and the tree is easy to spot from a distance, because nothing around it comes close to that height. Late in the day the low sun lights up the whole crown.",
+  "faq": [
+    {
+      "q": "How tall is the Pławianka Poplar?",
+      "a": "41.5 metres, the tallest poplar known in Poland."
+    },
+    {
+      "q": "Where does the name come from?",
+      "a": "From Pławo, the village that stood here before Stalowa Wola was built."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. She stands on the public meadows by the river San."
+    }
+  ],
+  "trees": [
+    {
+      "id": "slw_001",
+      "name": "The Pławianka Poplar",
+      "species": "White Poplar (Populus alba)",
+      "age_estimate": "about 185 years",
+      "age_min": 160,
+      "age_max": 200,
+      "age_basis": "source",
+      "girth_cm": 748,
+      "height_m": 41.5,
+      "location": {
+        "address": "Błonia meadows by the San, Stalowa Wola",
+        "latitude": 50.589102,
+        "longitude": 22.067042,
+        "neighbourhood": "Błonia"
+      },
+      "story": "At 41.5 metres, this is the tallest poplar known in Poland. It stands on its own in the meadows along the river San, narrow and straight, with a trunk 7.48 metres around. It is named after Pławo, the village that was here before Stalowa Wola was built. The city protected it in 2020, together with three other poplars on the same meadows.",
+      "how_to_recognise": "You can recognise it by its height. It stands alone in the meadow and rises far above the other poplars by the river.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Topola_P%C5%82awianka",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1818011.2163"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1818011.2163"
+      },
+      "access": "Free, on the public meadows by the river.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Age and height as given for 2026. Photographed 3 June 2020.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Topola_P%C5%82awianka_Stalowa_Wola.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Piotr Bednarek, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Topola_P%C5%82awianka_Stalowa_Wola.jpg",
+        "status": "approved",
+        "width": 2949,
+        "height": 2949,
+        "taken_month": 6
+      }
+    }
+  ]
+}

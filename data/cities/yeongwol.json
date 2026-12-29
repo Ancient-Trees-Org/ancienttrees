@@ -1,0 +1,76 @@
+{
+  "city": "Yeongwol",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Yeongwol is a county in the mountains of Gangwon, in the north-east of South Korea. A short ferry ride takes you to Cheongnyeongpo, where the deposed boy king Danjong was sent into exile in the 15th century. The pine he is said to have sat in is still there. It is called Gwaneum, 30 metres tall and thought to be about 600 years old. The site is closed on Mondays.",
+  "meta_description": "The Gwaneum Pine of Cheongnyeongpo in Yeongwol, South Korea, where the exiled boy king Danjong is said to have sat in the fork.",
+  "hero_tree_id": "ygw_001",
+  "oldest_tree_id": "ygw_001",
+  "question_meta": "The oldest known tree in Yeongwol is the Gwaneum Pine at Cheongnyeongpo, thought to be about 600 years old and tied to the exiled King Danjong.",
+  "question_answer": "The famous old tree of Yeongwol is the Gwaneum Pine, a red pine of about 600 years inside the Cheongnyeongpo historic site. You reach it by a ferry that takes about a minute.",
+  "question_context": "Danjong was still a boy when he lost his throne, and Cheongnyeongpo is where he was held. The river did the work of a wall, and you still need a boat to get in. The pine is Natural Monument No. 349. Its trunk is 5.5 metres round and divides in two at a height of 1.6 metres, and that fork is the place where the young king is said to have passed his days. The name is made of two characters, one for watching and one for sound, because the tree saw him and heard him. In the village they say that the bark goes black when something bad is about to happen to the country. A film about Danjong came out in 2026, and it brought crowds to the site. The gate is open from 9:00 to 18:00, with last entry at 17:00. It is closed on Mondays, or on the next weekday when Monday is a holiday. A ticket costs 3,000 won for adults, 2,500 for young people, 2,000 for children and 1,000 for seniors.",
+  "faq": [
+    {
+      "q": "How old is the Gwaneum Pine?",
+      "a": "It is thought to be about 600 years old."
+    },
+    {
+      "q": "How do you get there?",
+      "a": "By a ferry across the river to Cheongnyeongpo. The crossing takes about a minute."
+    },
+    {
+      "q": "When is it open?",
+      "a": "From 9:00 to 18:00, with last entry at 17:00. It is closed on Mondays, or on the next weekday if Monday is a holiday."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "3,000 won for adults, 2,500 for young people, 2,000 for children and 1,000 for seniors."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ygw_001",
+      "name": "The Gwaneum Pine of Cheongnyeongpo",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 600 years",
+      "age_min": 500,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 550,
+      "height_m": 30,
+      "location": {
+        "address": "San 67-1 Gwangcheon-ri, Nam-myeon, Yeongwol, Gangwon",
+        "latitude": 37.175162,
+        "longitude": 128.443734,
+        "neighbourhood": "Cheongnyeongpo"
+      },
+      "story": "A deposed boy king is said to have spent his exile sitting in the fork of this pine. Danjong lost his throne in the 1450s and was sent to Cheongnyeongpo, a place you still reach by ferry.\n\nThe name Gwaneum comes from that story. The tree saw his misery, gwan, and heard his sad voice, eum. Villagers also say that the bark turns black when the country is in trouble.\n\nIt is a red pine, 30 metres tall and 5.5 metres round, and is thought to be about 600 years old. At 1.6 metres the trunk divides in two. One stem goes straight up and the other leans a little to the west.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.5 metres round, which divides in two at 1.6 metres, one stem upright and the other leaning slightly west. It stands inside the Cheongnyeongpo site, across the river by ferry.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203490000",
+        "https://www.khan.co.kr/article/202603141200005",
+        "https://m.seoul.co.kr/news/2026/03/07/20260307801003",
+        "https://info.koreacharts.com/tour/250293/contents.html"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 349 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203490000"
+      },
+      "access": "Ticketed, reached only by a short ferry across the river. 09:00 to 18:00, last entry 17:00, closed Mondays (the next weekday if Monday is a holiday). Adults 3,000 won.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: Kyunghyang 2026-03-14 and Seoul Shinmun 2026-03-07 describe it; crowds after the 2026 film about King Danjong (The King's Warden). Register: 30 m, girth 5.5 m, splits in two at 1.6 m, one stem leaning west. Cheongnyeongpo is where the deposed boy king Danjong was exiled in 1456. Legend: Danjong sat in the fork of the two stems; name means it watched (gwan) his misery and heard (eum) his sad voice. Legend: bark turns black when the nation faces trouble. Pin: register only; ko.wikipedia (rounded to seconds) is about 75 m off; one large pine inside a walled-in-by-river historic site. Hours from a tourism aggregator, not the county page.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/260801_Yeongwol_Real_rism_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Real rism / Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:260801_Yeongwol_Real_rism_09.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 6000,
+        "taken_month": 8,
+        "people_shown": false
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

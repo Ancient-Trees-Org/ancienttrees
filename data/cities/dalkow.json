@@ -1,0 +1,62 @@
+{
+  "hero_tree_id": "dlw_001",
+  "oldest_tree_id": "dlw_001",
+  "city": "Dalków",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Dalków is a small village in the hills between Głogów and Polkowice. In the park of its 16th-century palace stands the European Tree of the Year 2025, a copper beech known as the Heart of the Dalków Hills. Visitors leave their wishes in the hollow of the trunk. It is 4.5 metres around and about 30 metres tall, with red leaves that are brightest in spring.",
+  "meta_description": "The Heart of the Dalków Hills: a copper beech of around 300 years and European Tree of the Year 2025.",
+  "question_meta": "Dalków's famous tree is a copper beech, the European Tree of the Year 2025.",
+  "question_answer": "The remarkable tree of Dalków is the Heart of the Dalków Hills, a copper beech of around 300 years in the palace park. It was European Tree of the Year in 2025, with 147,553 votes.",
+  "question_context": "It was the fourth Polish winner in a row, after the oak Dunin, the oak Fabrykant in Łódź and the beech in Wojsławice. The vote was not close. The tree in second place, a banyan in Portugal, had 43,427 votes. At home it was much tighter. In the Polish round of 2024 the beech had 10,521 votes and the runner-up, a plane tree in Targoszyn, had 10,127. The beech was entered by the foundation that looks after the palace, which calls it the heart of the hills for three reasons. It stands in the middle of them, its leaves are red, and the village comes together under it. There have been concerts, reading clubs and Mass under the branches, and more than 5,000 people have taken part in workshops about gardening and forests here. The tree is 4.5 metres around and about 30 metres tall. The colour is strongest in spring, when the new leaves come out. It is a rural place, about an hour and a half by car from Wrocław, and the palace was being restored in 2024, so check whether the park is open before you go.",
+  "faq": [
+    {
+      "q": "Which prize did this beech win?",
+      "a": "European Tree of the Year 2025, with 147,553 votes, and Poland's Tree of the Year 2024."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Around 300 years."
+    },
+    {
+      "q": "Why do people put beech husks in the tree?",
+      "a": "They write a wish on the husk and drop it in the hollow. The story says the tree makes wishes come true."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dlw_001",
+      "name": "The Heart of the Dalków Hills",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "age_estimate": "around 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "age_basis": "source",
+      "girth_cm": 450,
+      "height_m": 30,
+      "location": {
+        "address": "palace park, Dalków, Gaworzyce",
+        "latitude": 51.662565,
+        "longitude": 15.88631,
+        "neighbourhood": "Dalków"
+      },
+      "story": "Europe voted this copper beech its Tree of the Year in 2025, with 147,553 votes. Visitors write a wish on a beech husk and drop it into the hollow in the trunk. The tree is called the Heart because it stands in the middle of the Dalków Hills, because its leaves are red, and because the village meets under it for concerts, reading clubs and Mass. It is around 300 years old and 4.5 metres around, in the park of a 16th-century palace.",
+      "how_to_recognise": "You can recognise it by the dark red leaves from spring to autumn and the hollow in the trunk.",
+      "verified_sources": [
+        "https://www.treeoftheyear.org/previous-years/2025/heart-of-the-dalkowski-hills",
+        "https://klubgaja.pl/serce-wzgorz-dalkowskich-zostalo-drzewem-roku-2024/"
+      ],
+      "access": "In the palace park. The palace itself was being restored in 2024, so check before a long trip.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node with this name, 10 m from the position the European contest publishes.",
+      "curation_status": "flagged",
+      "verify_notes": "Klub Gaja, 2024: girth 450 cm, about 30 m, a natural monument.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "gfn_001",
+  "oldest_tree_id": "gfn_001",
+  "city": "Gryfino",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "South of Szczecin, in a pine wood near Gryfino, more than fifty trees grow the wrong way. They leave the ground sideways, bend like a hook and then go straight up. Nobody wrote down who did this or why. It is called Krzywy Las, the Crooked Forest. The pines were probably planted in 1934, when this was still Germany, and a red walking trail passes through.",
+  "meta_description": "The Crooked Forest near Gryfino: more than fifty pines that bend like hooks just above the ground.",
+  "question_meta": "Gryfino's famous trees are the bent pines of Krzywy Las, the Crooked Forest.",
+  "question_answer": "The remarkable trees of Gryfino are the pines of Krzywy Las, the Crooked Forest, in Nowe Czarnowo. More than fifty Scots pines bend almost flat just above the ground and then grow straight up.",
+  "question_context": "The wood is small, about a third of a hectare, near a housing estate and the Dolna Odra power station. The bend starts about twenty centimetres above the ground, and in some trees the curve reaches three metres up. The pines are only eleven or twelve metres tall. They were planted in the 1930s, probably in 1934, when this was Germany. The people who worked here then have left, and that is why there is so much guessing. The best known explanation is that the trees were bent on purpose, to get curved wood for furniture, boats or sledges. A German professor thinks the young trees were cut for Christmas when they were six to ten years old, and that the lowest branch, which was left, took over and grew up. Since 2020 the municipality, the foresters and the energy company PGE have worked on the place together, so that it can handle the many visitors. In 2021 the foresters planted a thousand young pines close by, which will be shaped the same way. The wood is free to visit and a red walking trail passes through it.",
+  "faq": [
+    {
+      "q": "Why are the trees crooked?",
+      "a": "Most likely people bent them on purpose for curved wood. Nobody wrote it down, so it is not certain."
+    },
+    {
+      "q": "How old are the pines?",
+      "a": "About 90 years. They were probably planted in 1934."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. The red walking trail from Szczecin Klucz passes through."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gfn_001",
+      "name": "The Crooked Forest (Krzywy Las)",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "about 90 years",
+      "age_min": 85,
+      "age_max": 95,
+      "age_basis": "source",
+      "height_m": 12,
+      "location": {
+        "address": "Nowe Czarnowo, Gryfino",
+        "latitude": 53.213911,
+        "longitude": 14.475322,
+        "neighbourhood": "Nowe Czarnowo"
+      },
+      "story": "More than fifty pines in this wood leave the ground sideways, bend like a hook and only then grow up. They were probably planted in 1934. The usual explanation is that people shaped them on purpose, for furniture, boats or sledges. Another is that somebody cut the young trees for Christmas and left the lowest branch, which then grew into the new trunk. Foresters planted a thousand young pines close by in 2021 to keep the crooked wood going.",
+      "how_to_recognise": "You can recognise it by the trunks, which bend almost flat just above the ground before they turn up. The pines around them grow straight.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Krzywy_Las_%28pomnik_przyrody%29",
+        "https://krzywylas.pl/"
+      ],
+      "access": "Free. The red walking trail from Szczecin Klucz to Mieszkowice passes through.",
+      "location_precision": "confirmed",
+      "pin_source": "The middle of the small wood, a third of a hectare, matching the marked path.",
+      "curation_status": "flagged",
+      "verify_notes": "Photographed 16 August 2026, standing and green. One small ensemble that is itself the destination.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/20260816_Krzywy_Las_Nowe_Czarnowo_anagoria_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Anagoria, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:20260816_Krzywy_Las_Nowe_Czarnowo_anagoria_09.jpg",
+        "status": "approved",
+        "width": 9000,
+        "height": 12000,
+        "taken_month": 8
+      }
+    }
+  ]
+}

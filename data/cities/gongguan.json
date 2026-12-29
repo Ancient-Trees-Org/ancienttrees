@@ -1,0 +1,62 @@
+{
+  "city": "Gongguan",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "In the village of Hegang, in Gongguan, a camphor and a bishop wood have grown together at the foot. People call them a married couple and put them at about 800 and 500 years. In 2000 a typhoon broke the camphor's main trunk, but the two still grow through each other's branches. They stand beside a small earth god temple in an open village park.",
+  "meta_description": "The Couple Trees of Hegang in Gongguan, Miaoli: a camphor and a bishop wood grown together beside a small temple.",
+  "question_meta": "The remarkable trees of Gongguan are the Couple Trees of Hegang, a camphor and a bishop wood joined at the base.",
+  "question_answer": "The trees to see in Gongguan are the Couple Trees of Hegang, a camphor of about 800 years and a bishop wood of about 500, joined at the base beside the Shipu earth god temple. Visiting is free.",
+  "question_context": "In 2000 a typhoon broke the camphor's main trunk. The paving around the trees has since been changed so that rain can reach the roots, and the old village washing place by the temple was kept. The county keeps the pair as number 13 on its list of protected trees.\n\nTwo old trees have leaned on each other here for so long that their feet have joined. One is a camphor put at about 800 years, the other a bishop wood put at about 500, and Hegang calls them a married couple. Typhoon Xangsane snapped the camphor's main trunk before dawn on 1 November 2000. The wreckage blocked the road and missed both the temple and the house next to it. The two are lower than they were, 10 and 13 metres when last reported, and still grow through each other's branches. In 2020 the county treated the bishop wood for an attack of thrips.",
+  "oldest_tree_id": "ggu_001",
+  "faq": [
+    {
+      "q": "Is it one tree or two?",
+      "a": "Two, of different species. Their bases have joined and their branches cross."
+    },
+    {
+      "q": "Is there an entrance fee?",
+      "a": "No. The trees stand in a small open park beside the temple."
+    }
+  ],
+  "hero_tree_id": "ggu_001",
+  "trees": [
+    {
+      "id": "ggu_001",
+      "name": "The Couple Trees of Hegang",
+      "species": "Camphor Tree (Cinnamomum camphora) and Bishop Wood (Bischofia javanica)",
+      "age_estimate": "roughly 500 and 800 years",
+      "age_min": 500,
+      "age_max": 800,
+      "girth_cm": 750,
+      "height_m": 13,
+      "location": {
+        "address": "Shipu, Hegang, Gongguan Township, Miaoli County, Taiwan",
+        "latitude": 24.526906,
+        "longitude": 120.828344,
+        "neighbourhood": "Hegang"
+      },
+      "story": "Two old trees have leaned on each other here for so long that their feet have joined. One is a camphor put at about 800 years, the other a bishop wood put at about 500, and Hegang calls them a married couple. Typhoon Xangsane snapped the camphor's main trunk before dawn on 1 November 2000. The wreckage blocked the road and missed both the temple and the house next to it. The two are lower than they were, 10 and 13 metres when last reported, and still grow through each other's branches. In 2020 the county treated the bishop wood for an attack of thrips.",
+      "how_to_recognise": "You can recognise it by two trunks joined at the base, camphor and bishop wood, with branches crossing, beside the little Shipu earth god temple.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/鶴岡千年鶼鰈老樹",
+        "https://news.ltn.com.tw/news/society/paper/201890",
+        "https://www.chinatimes.com/realtimenews/20200812007198-260421"
+      ],
+      "access": "Free. A small paved park around the temple in Hegang village.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E9%B6%BC%E9%B0%88%E8%80%81%E6%A8%B9%E4%B8%80%E6%99%AF1.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%B6%BC%E9%B0%88%E8%80%81%E6%A8%B9%E4%B8%80%E6%99%AF1.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 11
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Girth of 7.5 m is the bishop wood's, reported in 1992. Protected tree number 13 of Miaoli County (China Times 2020). Ages are press estimates.",
+      "curation_status": "flagged"
+    }
+  ]
+}

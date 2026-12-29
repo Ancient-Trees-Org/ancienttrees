@@ -48,6 +48,14 @@ struct PlaceAnswerTests {
         var wide = place("Wiltshire", kind: "c"); wide.zoom = 9
         #expect(wide.span == EmptyPlace.spanMetres * 4)
     }
+    // The map's empty card (Hidde, 2026-12-29: "alleen als het obviciously niks heeft").
+    @Test func theMapAsksOnlyWhereThereIsPlainlyNothing() {
+        #expect(EmptyPlace.asks(nearestKm: 27, searching: false))
+        #expect(EmptyPlace.asks(nearestKm: 5, searching: false))
+        #expect(!EmptyPlace.asks(nearestKm: 1.2, searching: false))
+        #expect(!EmptyPlace.asks(nearestKm: 300, searching: true))
+        #expect(!EmptyPlace.asks(nearestKm: nil, searching: false))
+    }
     @Test func theServersRowReads() throws {
         let json = #"[{"kind":"t","name":"Akron","region":"Ohio","country":"United States","lat":41.08,"lng":-81.51,"zoom":11,"how":"area"}]"#
         let got = try JSONDecoder().decode([RealPlace].self, from: Data(json.utf8))

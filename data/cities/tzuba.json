@@ -1,0 +1,101 @@
+{
+  "city": "Tzuba",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "West of Jerusalem, at the foot of Mount Tzuba, two famous old trees stand a few steps apart. One is an oak that grew in the cemetery of the village of Suba and was never cut because it was holy. Its limbs now rest on poles. The other is an olive whose trunk has worn away to a hollow shell. A marked path leads here from Kibbutz Tzuba and goes on up the hill to the ruins of a Crusader castle, with a view over the Judean Hills.",
+  "meta_description": "The holy oak and the hollow olive of Tzuba in the Jerusalem Hills, Israel, two old trees a few steps apart.",
+  "question_meta": "The holy oak and the hollow olive of Tzuba in the Jerusalem Hills, Israel, two old trees a few steps apart.",
+  "question_answer": "The remarkable trees of Tzuba are a Palestine oak that was holy to the village of Suba and a hollow olive a few steps away. Both stand at the foot of Mount Tzuba, west of Jerusalem.",
+  "question_context": "Palestine oaks mostly grow as shrubs here, because goats and woodcutters kept them low for centuries. The ones that became real trees nearly always stood by a grave or a shrine, where cutting was not allowed. The oak of Tzuba is a clear example. The foresters of the Jewish National Fund look after it and put up a sign. The hill above is a national park without a gate or facilities, and there are open pits among the walls, so keep children close. Walk round both trees slowly. At the oak you can follow each heavy limb out to the pole that carries it. At the olive the light falls through the trunk, and it is hard to tell where one stem ends and the next begins. A photograph of February shows the ground between them green with new growth. The Israel National Trail, which runs the length of the country, passes through the park. About 500 metres away is the spring of Ein Tzuba, reached through a long low tunnel cut in the rock.",
+  "faq": [
+    {
+      "q": "Where are the old trees of Tzuba?",
+      "a": "At the foot of Mount Tzuba beside Kibbutz Tzuba, on the green-marked path."
+    },
+    {
+      "q": "How old are they?",
+      "a": "The oak is estimated at 500 to 1,200 years, the olive at 500 to 800."
+    },
+    {
+      "q": "Is it free?",
+      "a": "Yes, the path and the hill are open."
+    }
+  ],
+  "hero_tree_id": "tzb_001",
+  "oldest_tree_id": "tzb_001",
+  "trees": [
+    {
+      "id": "tzb_001",
+      "name": "The Holy Oak of Tzuba",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "age_estimate": "hundreds of years, with estimates from 500 to 1,200",
+      "age_min": 500,
+      "age_max": 1200,
+      "age_basis": "source",
+      "location": {
+        "address": "Foot of Mount Tzuba, beside Kibbutz Tzuba, Jerusalem Hills",
+        "latitude": 31.7831423,
+        "longitude": 35.1264937,
+        "neighbourhood": "Mount Tzuba"
+      },
+      "story": "Foresters set the heaviest limbs of this oak on old electricity poles to keep them from breaking off. It grew in the Muslim cemetery of the village of Suba, and because it was holy nobody cut it. That is how one of the largest oaks of the Judean Hills came through, while most of its kind are cut and grazed down to shrubs. The French traveller Victor Guérin already wrote about it as a huge and very old tree.",
+      "how_to_recognise": "You can recognise it by the poles that hold up its heavy limbs, and by the wooden sign in Hebrew beside it. It stands in woodland at the foot of the hill with the castle ruin.",
+      "verified_sources": [
+        "https://he.wikipedia.org/wiki/הר_צובה",
+        "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל",
+        "https://commons.wikimedia.org/wiki/File:Mapeak_העצים_העתיקים_3.jpeg"
+      ],
+      "access": "Free, on foot by the green-marked path from Kibbutz Tzuba. The ground is rough. The castle ruin on the hill above has open pits and loose walls, so take care there.",
+      "best_time": "year-round",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap point for the old trees, with photographs taken there on 15 February 2026",
+      "verify_notes": "The KKL sign at the tree, photographed 15 February 2026: hundreds of years old, among the largest of the Judean Hills, survived because it was holy, remains of a Muslim cemetery around it. Hebrew Wikipedia: 500 to 1,200 years. Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF) lists it. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tzb_002",
+      "name": "The Hollow Olive of Tzuba",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "500 to 800 years, by estimate",
+      "age_min": 500,
+      "age_max": 800,
+      "age_basis": "source",
+      "location": {
+        "address": "Foot of Mount Tzuba, beside Kibbutz Tzuba, Jerusalem Hills",
+        "latitude": 31.7831423,
+        "longitude": 35.1264937,
+        "neighbourhood": "Mount Tzuba"
+      },
+      "story": "The heart of this olive rotted away long ago. What stands is a shell of knotted wood with holes right through it, and leafy branches still grow from its rim. It is thought to be 500 to 800 years old. The holy oak of Tzuba is a few steps away, so you see two of the best-known old trees in the country in one stop.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, a shell of twisted wood with gaps you can see daylight through. It stands close to the oak with the poles under its limbs.",
+      "verified_sources": [
+        "https://he.wikipedia.org/wiki/הר_צובה",
+        "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל",
+        "https://commons.wikimedia.org/wiki/File:Mapeak_העצים_העתיקים_2.jpeg"
+      ],
+      "access": "Free, on foot by the green-marked path from Kibbutz Tzuba. The ground is rough.",
+      "best_time": "year-round",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap point for the old trees, with photographs taken there on 15 February 2026",
+      "verify_notes": "Alive and in leaf on photographs of 1 September 2024 and 15 February 2026. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Mapeak_%D7%94%D7%A2%D7%A6%D7%99%D7%9D_%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_2.jpeg",
+        "license": "Public domain",
+        "attribution": "zstadler, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mapeak_%D7%94%D7%A2%D7%A6%D7%99%D7%9D_%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_2.jpeg",
+        "status": "approved",
+        "width": 729,
+        "height": 1600,
+        "taken_month": 2,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

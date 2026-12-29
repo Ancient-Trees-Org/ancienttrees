@@ -3924,3 +3924,12 @@ Own research opened in Canada on 2026-12-11 (Hidde: "ja open canada"). One verdi
 **Where the BC export lives**: bigtrees.forestry.ubc.ca sits behind a browser-verification gate, which we do not pass. The registry's own export is republished by a third-party map at ngottlieb.github.io/bc-bigtree-registry (data/BCBT_Mar_24_2026.csv). It is kept in out/tmp only and is never committed.
 
 **Counts in the BC export by place**: 45 points within 30 km of Vancouver (19 in Stanley Park, including BC's top three bigleaf maples), 260 near Victoria (Garry oaks in Oaklands and North Park, old Douglas-firs in Francis/King and Thetis Lake parks, Royal Roads), 108 around Port Renfrew and 15 around Tofino. Ownership classes: 590 parks, 432 provincial land, 79 municipal, 166 private. Private land and tree farm licences never become candidates without evidence of public access.
+
+## Taiwan: the protected-tree registers of Taipei and Taoyuan, open (2026-12-29, VERDICT: usable, Open Government Data License 1.0, compatible with CC BY 4.0)
+
+data.gov.tw/license, translated: agencies "license users to use the data without limit of purpose, time or territory", derivative products and services included, and the terms are "compatible with Creative Commons Attribution 4.0 International". Name the source.
+
+- **Taipei**, data.gov.tw/dataset/121274: 3,874 trees with species, girth, address and a point of four decimals (about 10 metres). Two girths are plainly broken (227 and 173 metres). Refreshed October 2026.
+- **Taoyuan**, data.gov.tw/dataset/26129: 595 trees with species, height, girth and a point. Refreshed December 2026.
+- Same licence, download did not answer on 2026-12-29: Hsinchu City (67542), Penghu (113048), Chiayi County (133889). Taichung and Kaohsiung have lists without points or taken offline.
+- Used for single trees on 2026-12-29 (tpe_005, tyn_001). Not imported: both are lists of protected trees, most of them ordinary street and park trees, so a girth cut comes first.

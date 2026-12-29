@@ -1,0 +1,71 @@
+{
+  "hero_tree_id": "kdn_001",
+  "oldest_tree_id": "kdn_001",
+  "city": "Kadyny",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Kadyny lies on the Vistula Lagoon, between Elbląg and Frombork. At the edge of the village stands an oak of about 720 years with a hollow that once held eleven soldiers. The last German emperor had a guard in uniform look after it. Today it carries the name of the knight Jan Bażyński. Other oaks of 300 to 350 years stand close by.",
+  "meta_description": "The Bażyński Oak in Kadyny: about 720 years old, ten metres around, and once guarded for the German emperor.",
+  "question_meta": "Kadyny's famous tree is the Bażyński Oak, about 720 years old, at the edge of the village.",
+  "question_answer": "The remarkable tree of Kadyny is the Bażyński Oak, a pedunculate oak of about 720 years and ten metres around. It stands beside road 503 between Elbląg and Frombork, inside a low fence.",
+  "question_context": "The oak has changed its name with every owner. A hundred years ago Germans called it the thousand-year oak of Germany, and from 1898 it was the royal oak, because Emperor Wilhelm II owned the estate in Kadyny. He had a lodge built for a watchman, and he walked here with Empress Augusta Victoria. After the war it became the Kadyny Oak, then the Oak of the Rebirth of Poland, and finally the Bażyński Oak, after a knight and politician who owned Kadyny in the 15th century. Close to it stand other old oaks, 300 to 350 years old. The legend says six of them are the sons of Princess Kadyna, who founded the village. Several of these oaks are protected as well, so it is worth walking on past the big one. The tree is not in good health. The hollow is deep and parts of the trunk and the crown are gone. In the summer of 2019 it still carried a green crown. There is a board of the state forests beside it, and the village is on the road along the lagoon.",
+  "faq": [
+    {
+      "q": "How old is the Bażyński Oak?",
+      "a": "About 720 years, which makes it one of the oldest oaks in Poland."
+    },
+    {
+      "q": "Why is it called that?",
+      "a": "After Jan Bażyński, a knight who once owned Kadyny. Before that it had several other names."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands beside road 503, inside a low fence."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kdn_001",
+      "name": "The Bażyński Oak (Dąb Bażyńskiego)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 720 years",
+      "age_min": 650,
+      "age_max": 750,
+      "age_basis": "source",
+      "girth_cm": 1003,
+      "height_m": 21,
+      "location": {
+        "address": "road 503, Kadyny, Tolkmicko",
+        "latitude": 54.295826,
+        "longitude": 19.487414,
+        "neighbourhood": "Kadyny"
+      },
+      "story": "A century ago eleven soldiers stood inside this oak at once. The hollow is still there, at the foot of a trunk ten metres around. The last German emperor, Wilhelm II, owned the estate in Kadyny and had a lodge built for a guard in uniform to watch over the tree.\n\nThe Germans called it the thousand-year oak. It is really about 720. Since the war it carries the name of Jan Bażyński, a knight who once owned Kadyny and helped to bring this part of Prussia under the Polish king.",
+      "how_to_recognise": "You can recognise it by the trunk, ten metres around with a doorway of a hollow at the foot, inside a low wooden fence at the edge of the village.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Ba%C5%BCy%C5%84skiego",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=200",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2804093.1941"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2804093.1941"
+      },
+      "access": "Free, beside road 503 at the edge of the village. The tree is fenced.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node with this name, 5 m from the state register point.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 1003 cm (2015). Photographed in leaf 16 August 2019; the volunteer register entry was updated in August 2023.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Baysen-Eiche_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Schorle, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Baysen-Eiche_03.jpg",
+        "status": "approved",
+        "width": 5184,
+        "height": 3456,
+        "taken_month": 8
+      }
+    }
+  ]
+}

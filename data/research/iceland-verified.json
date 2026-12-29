@@ -1,0 +1,399 @@
+[
+  {
+    "id": "sfs_001",
+    "slug": "selfoss",
+    "name": "The Spruce of Jóruklettur",
+    "species": "Sitka Spruce (Picea sitchensis)",
+    "age_estimate": "about 57 years",
+    "age_min": 50,
+    "age_max": 65,
+    "location": {
+      "address": "North bank of the Ölfusá, above the bridge, Selfoss",
+      "latitude": 63.9402,
+      "longitude": -21.0014,
+      "neighbourhood": "Selfoss"
+    },
+    "story": "Nobody knows how this spruce got onto its rock. It stands alone on Jóruklettur, a small holm in the middle of the Ölfusá, one of Iceland's great rivers, and nobody has ever said they planted it. When it became Iceland's Tree of the Year in 2025, two foresters had to be taken out to it in survival suits, in the rescue team's rubber boat. They measured 9.7 metres and took two cores. Neither reached the centre of the trunk, so the age is an estimate, from about 1969.",
+    "how_to_recognise": "You can recognise it by where it is, the only tree on the small rock in the middle of the river. Look from the path on the north bank or from the bridge, a couple of hundred metres downstream.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2025/12/TA2025.pdf",
+      "https://www.skog.is/2025-sitka-spruce/"
+    ],
+    "access": "Free, at any time, from the bridge or the path along the north bank. The tree is on a rock in a strong river and cannot be reached.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "Height 9.7 m, diameter at breast height 37.5 cm (the English page says radius, the Icelandic article says thvermal: diameter), dated by Olafur Eggertsson to about 1969. PIN: the pin is the viewing place on the north-bank path, about 65 m from the tree. The association's own map link (63.940969,-20.993724) falls on the bare tip of another islet about 350 m upstream; aerial imagery (Esri World Imagery, read 2026-12-29) shows one tree on the south-west tip of the small rock at 63.93975,-21.00052, where OpenStreetMap has a tree node (12961060626). Alive September 2025.",
+    "height_m": 9.7,
+    "girth_cm": 118,
+    "pin_source": {
+      "kind": "viewing place",
+      "ref": "path on the north bank; the tree itself is OpenStreetMap node 12961060626",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": "kbk_001",
+    "slug": "kirkjubaejarklaustur",
+    "name": "The Tallest Tree in Iceland",
+    "species": "Sitka Spruce (Picea sitchensis)",
+    "age_estimate": "about 80 years",
+    "age_min": 77,
+    "age_max": 82,
+    "location": {
+      "address": "The wood beside Systrafoss waterfall, Kirkjubæjarklaustur",
+      "latitude": 63.786842,
+      "longitude": -18.060311,
+      "neighbourhood": "Kirkjubæjarklaustur"
+    },
+    "story": "In September 2022 Iceland's prime minister, Katrín Jakobsdóttir, helped measure this spruce, and it came out at 30.15 metres. It was the first tree in Iceland known to pass thirty metres in modern times. It was not meant to grow here. The spruces were on their way to Skaftafell, further east, but the rivers in between could not be crossed and they stayed at Kirkjubæjarklaustur. This one was planted in 1949, on the steep slope beside the Systrafoss waterfall. It was the country's Tree of the Year in 2022.",
+    "how_to_recognise": "You can recognise it by the information sign beside it, which gives its height, and by the straight trunk about half a metre thick. It stands along the forest path beside the Systrafoss waterfall.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2023/01/TA2022.pdf",
+      "https://www.skog.is/2022-sitka-spruce/",
+      "https://south.is/en/place/systrastapi-and-systra-waterfall"
+    ],
+    "access": "Free. A marked forest path with steps runs through the wood beside the waterfall.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "30.15 m and 49.3 cm diameter at breast height, 12 September 2022. Planted 1949. Position is the association's published coordinate, 63.786842,-18.060311, kept approximate because many spruces stand together on the slope. No later measurement found, so the superlative is as of 2022.",
+    "height_m": 30.15,
+    "girth_cm": 155,
+    "pin_source": {
+      "kind": "published coordinate",
+      "ref": "https://goo.gl/maps/EAv7mQB7qGqDAkMy8 (Icelandic Forestry Association)",
+      "date": "2022-09-12"
+    }
+  },
+  {
+    "id": "orf_001",
+    "slug": "oraefi",
+    "name": "The Rowan of Sandfell",
+    "species": "Rowan (Sorbus aucuparia)",
+    "age_estimate": "about 103 years",
+    "age_min": 102,
+    "age_max": 106,
+    "location": {
+      "address": "Sandfell, off the ring road, Öræfi",
+      "latitude": 63.943775,
+      "longitude": -16.791435,
+      "neighbourhood": "Öræfi"
+    },
+    "story": "The farm has gone and its tree is still here. Þorbjörg Oddbergsdóttir, sister-in-law of the priest at Sandfell, planted this rowan in 1923, the year his younger son was born. A friend had sent it to her from Egilsstaðir. Sandfell was abandoned in 1947 and the farmhouse was pulled down in 1974. The rowan now stands alone in the grass below the mountain, on seven trunks, and can be seen from the ring road. It was almost twelve metres high when it became Iceland's Tree of the Year in 2015.",
+    "how_to_recognise": "You can recognise it by standing alone, the only tree in the grass at the old farm of Sandfell, with seven trunks rising from one base.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2019/02/ta2015.pdf",
+      "https://www.skog.is/2015-rowan/",
+      "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell/destination-sandfell"
+    ],
+    "access": "Free. A short gravel road leads from the ring road to Sandfell, where a hiking route to Hvannadalshnúkur begins.",
+    "location_precision": "confirmed",
+    "curation_status": "ai_generated",
+    "verify_notes": "11.98 m, seven trunks of 90 to 150 cm round, measured 26 September 2015. State-owned land. PIN: the association's marker (63.9437433,-16.7915014) lands within about 5 m of the only crown in the field on Esri World Imagery (read 2026-12-29); pin set on that crown.",
+    "height_m": 11.98,
+    "pin_source": {
+      "kind": "aerial imagery",
+      "ref": "Esri World Imagery, the only crown at the Sandfell farm site; Icelandic Forestry Association marker within 5 m",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": "sys_001",
+    "slug": "seydisfjordur",
+    "name": "The Spruce That Survived the Landslide",
+    "species": "Sitka Spruce (Picea sitchensis)",
+    "age_estimate": "about 51 years",
+    "age_min": 50,
+    "age_max": 55,
+    "location": {
+      "address": "Hafnargata, near the site of the house Sandfell, Seyðisfjörður",
+      "latitude": 65.264686,
+      "longitude": -13.992435,
+      "neighbourhood": "Seyðisfjörður"
+    },
+    "story": "On 18 December 2020 a landslide came down on Seyðisfjörður and destroyed ten or eleven houses. One of them was Sandfell, a stone house on Hafnargata. The mud passed on both sides of the spruce beside it and left the tree standing. People here have gathered around it since. On the first anniversary they hung it with lights and with the pictures and names of the houses that were lost. The people who lived at Sandfell had planted it in 1975. It was Iceland's Tree of the Year in 2023.",
+    "how_to_recognise": "You can recognise it by standing by itself on the open slope above Hafnargata where the landslide came down, a single spruce about eleven metres high.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2023/12/TA2023.pdf",
+      "https://www.skog.is/2023-sitka-spruce-picea-sitchensis-in-seydisfjordur-e-iceland/"
+    ],
+    "access": "Free, seen from Hafnargata.",
+    "location_precision": "confirmed",
+    "curation_status": "ai_generated",
+    "verify_notes": "10.9 m, 90.5 cm round, September 2023. The Icelandic article says 10 to 11 houses were destroyed. The house is given as Hafnargata 32 (article) and 34 (English page). PIN: the association's marker, 65.264686,-13.992435, falls on a single conifer and its shadow in the slide area on Esri World Imagery (read 2026-12-29).",
+    "height_m": 10.9,
+    "girth_cm": 91,
+    "pin_source": {
+      "kind": "published coordinate",
+      "ref": "https://maps.app.goo.gl/cDmGz3Q1oDr91qFZ8 (Icelandic Forestry Association), checked on Esri World Imagery",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": "sys_002",
+    "slug": "seydisfjordur",
+    "name": "The Twisted Larch of Seyðisfjörður",
+    "species": "European Larch (Larix decidua)",
+    "age_estimate": "about 110 years",
+    "age_min": 100,
+    "age_max": 125,
+    "location": {
+      "address": "Hafnargata 48, Seyðisfjörður",
+      "latitude": 65.266496,
+      "longitude": -13.990676,
+      "neighbourhood": "Seyðisfjörður"
+    },
+    "story": "This larch is wider than it is tall. The trunk splits in two a metre above the ground, both halves twist, and one long branch reaches far out to the side. The Icelandic Forestry Association, which named it Tree of the Year in 2004, says no other larch in the country has a wider trunk. A core put its age at about ninety years then. Where it came from is still argued over. It may have arrived from Norway or Denmark, or from larch sown at Hallormsstaður in 1903.",
+    "how_to_recognise": "You can recognise it by the trunk, which splits in two about a metre up, with both halves twisting and one long branch reaching sideways. It stands at Hafnargata 48.",
+    "verified_sources": [
+      "https://www.skog.is/2004-european-larch/",
+      "https://commons.wikimedia.org/wiki/File:Tr%C3%A9_%C3%A1rsins_2004.jpg"
+    ],
+    "access": "In a garden at Hafnargata 48. Look at it from the street.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "Core sample in 2004: about 90 years. Alive in the April 2022 photograph (bare, a deciduous conifer, fine twigs whole). Pin approximate, at the address (OpenStreetMap address node 6326066094 within 12 m)."
+  },
+  {
+    "id": "hfj_001",
+    "slug": "hafnarfjordur",
+    "name": "The Beech of Hellisgerði",
+    "species": "European Beech (Fagus sylvatica)",
+    "age_estimate": "about 100 years",
+    "age_min": 99,
+    "age_max": 105,
+    "location": {
+      "address": "Hellisgerði park, near Skúlaskeið, Hafnarfjörður",
+      "latitude": 64.071612,
+      "longitude": -21.959565,
+      "neighbourhood": "Hafnarfjörður"
+    },
+    "story": "Beech wants a longer, warmer summer than Iceland has to give, and very few grow here. This one has managed among the lava rocks of Hellisgerði, a park the town's Magni society began in 1922. A newspaper report of August 1929 already lists beech among its trees and says they had grown there for two years, which puts the planting in 1927. It was 9.05 metres high when it became Iceland's Tree of the Year in 2017. There are four old beeches in the park, and this is the one at the north-western end.",
+    "how_to_recognise": "You can recognise it by the small sign in front of it, at the north-western end of the park beside Skúlaskeið, with the lava rocks behind.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2019/02/ta2017.pdf",
+      "https://www.skog.is/2017-european-beech/"
+    ],
+    "access": "Free, a public park in the centre of town.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "9.05 m, 1.3 m round (2017). Planting year derived in the article from Ragnar Asgeirsson in Timinn, 3 August 1929. Pin is the association's marker 64.0716118,-21.9595654, kept approximate because four old beeches stand in the park.",
+    "height_m": 9.05,
+    "girth_cm": 130,
+    "pin_source": {
+      "kind": "published coordinate",
+      "ref": "https://goo.gl/maps/4vAnNdPQrKxpi7i59 (Icelandic Forestry Association)",
+      "date": "2017-07-29"
+    }
+  },
+  {
+    "id": "dyr_001",
+    "slug": "dyrafjordur",
+    "name": "The Larch of Skrúður",
+    "species": "European Larch (Larix decidua)",
+    "age_estimate": "about 118 years",
+    "age_min": 116,
+    "age_max": 126,
+    "location": {
+      "address": "Skrúður garden, Núpur, Dýrafjörður",
+      "latitude": 65.92885,
+      "longitude": -23.5731,
+      "neighbourhood": "Núpur"
+    },
+    "story": "Goats got into the garden when this larch was young and ate the top out of it. A lower branch took over, and the trunk has had a twist in it ever since. The garden is Skrúður, laid out by the priest Sigtryggur Guðlaugsson to teach the pupils of his school at Núpur how to grow things, and opened in 1909. He sheltered his trees through the winter storms, and the larch was probably planted between 1908 and 1910. By 1995 it was 10.55 metres high and two metres round. It was Iceland's Tree of the Year in 1996.",
+    "how_to_recognise": "You can recognise it by the twist in the trunk, about two metres round, where a side branch took over from the lost top. It stands in the walled garden of Skrúður.",
+    "verified_sources": [
+      "https://www.skog.is/1996-european-larch/",
+      "https://www.skog.is/wp-content/uploads/2019/02/ta1996.pdf",
+      "https://www.westfjords.is/en/place/skrudur"
+    ],
+    "access": "In the walled garden of Skrúður, beside road 624 on the north side of Dýrafjörður. No opening hours are published.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "8 m in 1966, 9.55 m in 1985, 10.55 m and 2 m round at 1 m in 1995. Garden protected by the minister in October 2023. Alive in the photograph of 1 July 2020. Pin approximate, set inside the walled garden as seen on Esri World Imagery; the association's map view centres just outside the wall.",
+    "height_m": 10.55,
+    "girth_cm": 200,
+    "pin_source": {
+      "kind": "site",
+      "ref": "the walled garden of Skrúður, Esri World Imagery",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": "hal_001",
+    "slug": "hallormsstadur",
+    "name": "The Siberian Pine of Mörkin",
+    "species": "Siberian Pine (Pinus sibirica)",
+    "age_estimate": "about 120 years",
+    "age_min": 112,
+    "age_max": 120,
+    "location": {
+      "address": "Mörkin arboretum, Hallormsstaður",
+      "latitude": 65.091901,
+      "longitude": -14.755955,
+      "neighbourhood": "Hallormsstaður"
+    },
+    "story": "In the spring of 1906 foresters sowed 25 kilos of Siberian pine seed in the birch scrub at Hallormsstaður, about four thousand seeds to the kilo. Then, it seems, the wood mice ate most of it. A few years later small pines began to come up here and there. In 1995 somebody counted them all and got to 87. This is one of them, never planted, growing where its seed was dropped. It was 13.2 metres high when it became Iceland's Tree of the Year in 2007.",
+    "how_to_recognise": "You can recognise it by its dense dark cone of long needles, reaching almost to the ground, and by the thick bare foot of the trunk. It stands in the Mörkin arboretum.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2019/02/ta2007.pdf",
+      "https://www.skog.is/2007-siberian-pine/",
+      "https://www.east.is/en/place/arboretum-in-hallormsstadar-forest"
+    ],
+    "access": "In the arboretum at Mörkin, part of Hallormsstaður forest, with paths and a parking place.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "13.2 m, 50 cm diameter, August 2007. Age counted from the sowing of 1906; the seedlings appeared over some years. The mice are 'talid er vist' (held to be certain) in the article. Pin is the centre of the association's map view, in the arboretum: approximate.",
+    "height_m": 13.2,
+    "girth_cm": 157
+  },
+  {
+    "id": "aku_001",
+    "slug": "akureyri",
+    "name": "The Weeping Birch of the Museum Garden",
+    "species": "Downy Birch (Betula pubescens)",
+    "age_estimate": "up to 120 years",
+    "age_min": 100,
+    "age_max": 126,
+    "location": {
+      "address": "The main gate of the museum garden, Aðalstræti, Akureyri",
+      "latitude": 65.66684,
+      "longitude": -18.08561,
+      "neighbourhood": "Innbærinn"
+    },
+    "story": "Downy birch does not normally weep, and this one does. Its branches hang like a silver birch's, but the hairs on its twigs show what it is. It stands at the main gate of the garden beside Akureyri Museum, where the town's first tree nursery was started in 1899. It was probably planted around 1900. The local forestry society measured it at twelve metres in the winter of 2024. The trunk goes up straight for about three and a half metres, then forks, and thrushes nest in the fork almost every spring.",
+    "how_to_recognise": "You can recognise it by the hanging branches and by the single straight trunk that forks about three and a half metres up. It stands at the main gate of the museum garden.",
+    "verified_sources": [
+      "https://www.kjarnaskogur.is/post/slutbirki-i-minjasafnsgardi",
+      "https://www.kjarnaskogur.is/post/minjasafnsbirki-afhjupa%C3%B0",
+      "https://www.skog.is/wp-content/uploads/2019/02/ta1997.pdf"
+    ],
+    "access": "In the garden beside Akureyri Museum. The tree stands right at the main gate.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "12 m, winter 2024 (Skograektarfelag Eyfirdinga). 'Allt ad 120 ara'. Taller trees stand further in: a birch of 15.1 m (2012) and a rowan of 14.3 m (2000). Article updated March 2026, a second one November 2026. Pin approximate, on the paved path into the garden (OpenStreetMap way 608752117).",
+    "height_m": 12,
+    "location_site": {
+      "name": "the main gate of the museum garden",
+      "radius_m": 50
+    },
+    "pin_source": {
+      "kind": "site",
+      "ref": "garden entrance, OpenStreetMap way 608752117",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "id": "aku_002",
+    "slug": "akureyri",
+    "name": "The Larches of Aðalstræti 52",
+    "species": "Siberian Larch (Larix sibirica)",
+    "age_estimate": "about 130 years",
+    "age_min": 120,
+    "age_max": 140,
+    "location": {
+      "address": "Aðalstræti 52, Akureyri",
+      "latitude": 65.667422,
+      "longitude": -18.085616,
+      "neighbourhood": "Innbærinn"
+    },
+    "story": "These two may be the oldest larches in Iceland. They grow beside the house of Jón Chr. Stephánsson, a carpenter, photographer and town councillor who planted trees in his own garden, and who was put in charge of Akureyri's first tree nursery in 1899 because he knew how. A photograph of 1912 shows larches about two metres high here. They were probably sown some years before 1900. One is tall and the other is broad, with a wide, heavy crown that frost has cut back again and again. The broad one was last measured at 15.3 metres. Together they were Iceland's Tree of the Year in 1997.",
+    "how_to_recognise": "You can recognise them as the two big larches beside the old house at Aðalstræti 52, one tall and one broad with a much thicker trunk. They stand a few steps from the museum garden.",
+    "verified_sources": [
+      "https://www.kjarnaskogur.is/post/lerki-adalstraeti-52",
+      "https://www.skog.is/wp-content/uploads/2019/02/ta1997.pdf",
+      "https://www.skog.is/1997-larch/"
+    ],
+    "access": "In a private garden. Look from the street, Aðalstræti, and do not go in.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "Older text calls them Russian larch (Larix sukaczewii), now folded into L. sibirica, as the forestry society says. The '190 cm' given as the diameter at breast height is physically a circumference and is left out of the text. 13.8 m in 2005, 15.3 m at the society's latest measurement. Pin approximate, at the house."
+  },
+  {
+    "id": "aku_003",
+    "slug": "akureyri",
+    "name": "The Grey Poplar of Brekkugata",
+    "species": "Grey Poplar (Populus x canescens)",
+    "age_estimate": "about 91 years",
+    "age_min": 88,
+    "age_max": 95,
+    "location": {
+      "address": "Brekkugata 8, Akureyri",
+      "latitude": 65.683376,
+      "longitude": -18.092925,
+      "neighbourhood": "Miðbær"
+    },
+    "story": "Axel Kristjánsson went to the 1912 Olympics in Stockholm to show the world Icelandic wrestling. Later he became a merchant and bought this house in Akureyri, which turned out to be so badly built that putting it right cost about as much as buying it. His daughter thinks the poplar was planted when that work was finished, in 1934 or 1935. Only a handful of full-grown grey poplars stand in Iceland. This one was 13.55 metres high and 2.3 metres round when it became Tree of the Year in 2012.",
+    "how_to_recognise": "You can recognise it by the rough, deeply grooved bark and the thick trunk, 2.3 metres round. It stands in front of Brekkugata 8, close to the pavement.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2019/02/ta2012.pdf",
+      "https://www.skog.is/2012-grey-poplar/",
+      "https://www.kjarnaskogur.is/post/graospin-vid-brekkugotu-8"
+    ],
+    "access": "In a front garden, close to the pavement. Look from the street.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "13.55 m, 2.3 m round, 2012. The forestry society's page was updated March 2026. Pin approximate, at the address (OpenStreetMap node 13411491663).",
+    "height_m": 13.55,
+    "girth_cm": 230
+  },
+  {
+    "id": "rey_005",
+    "slug": "reykjavik",
+    "name": "The Poplar of Hákot",
+    "species": "Black Cottonwood (Populus trichocarpa)",
+    "age_estimate": "about 72 years",
+    "age_min": 70,
+    "age_max": 75,
+    "location": {
+      "address": "Garðastræti 11a (Hákot), Reykjavik",
+      "latitude": 64.148749,
+      "longitude": -21.943385,
+      "neighbourhood": "Grjótaþorp"
+    },
+    "story": "One morning in July 1986 the woman who lived at Hákot woke late and saw that builders had cut down every tree next door except this poplar. She ran out in her nightdress shouting stop. They gave her three hours to reach the city's head gardener. At noon she heard a thud. They had dug the tree up with its roots and dropped it on her plot. The gardener arrived just then and made them plant it properly, and she watered it until the frost came in November. It was some thirty years old at the time. In 2016 it stood 17.5 metres high and was Iceland's Tree of the Year.",
+    "how_to_recognise": "You can recognise it as the tall poplar beside the little white house Hákot, behind a low dark fence, towering over the roofs of Grjótaþorp.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2019/02/ta2016.pdf",
+      "https://www.skog.is/2016-black-cottonwood/",
+      "https://heidmork.is/borgartre-og-tre-arsins-i-reykjavik/"
+    ],
+    "access": "In a private garden. Look over the fence from the lane.",
+    "location_precision": "confirmed",
+    "curation_status": "ai_generated",
+    "verify_notes": "17.5 m, 180 cm at breast height, 2016. Told by the owner herself in the 2016 article; no name on the page. Planted between 1952 and 1956 most likely. Pin: the association's marker (64.1487552,-21.943396) and the GPS of the Commons photograph (64.148743,-21.943376) agree within 2 m.",
+    "height_m": 17.5,
+    "girth_cm": 180,
+    "pin_source": {
+      "kind": "photograph GPS",
+      "ref": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg",
+      "date": "2017-08-07"
+    }
+  },
+  {
+    "id": "rey_006",
+    "slug": "reykjavik",
+    "name": "The Crown Prince's Ash",
+    "species": "European Ash (Fraxinus excelsior)",
+    "age_estimate": "about 60 years",
+    "age_min": 59,
+    "age_max": 64,
+    "location": {
+      "address": "Mógilsá forestry research station, below Mount Esja, Reykjavik",
+      "latitude": 64.2089,
+      "longitude": -21.7057,
+      "neighbourhood": "Mógilsá, Esja"
+    },
+    "story": "Harald of Norway planted this ash in 1967, when he was still crown prince. He had come to open the forestry research station at Mógilsá, built with money the Norwegian people gave Iceland in thanks for its help during the war. Ash is fussy about warmth and shelter and is not common here, but this one has reached 15.1 metres. King Harald died on 28 August 2026. Less than a month later the ash was named Iceland's Tree of the Year in his memory.",
+    "how_to_recognise": "You can recognise it by the sign put up beside it in September 2026, which names it as Tree of the Year. It stands by the research station at Mógilsá.",
+    "verified_sources": [
+      "https://www.skog.is/wp-content/uploads/2026/12/TA2026.pdf",
+      "https://island.is/s/land-og-skogur/frett/konunglegur-askur"
+    ],
+    "access": "Free, in the national forest at Mógilsá, about 20 kilometres from the centre of Reykjavik, near the car parks for the walk up Esja.",
+    "location_precision": "approximate",
+    "curation_status": "ai_generated",
+    "verify_notes": "15.1 m, about 30 cm diameter, 22 September 2026. The station opened on 15 August 1967. The gift was handed over by King Olaf V in 1961. Pin approximate, at the station; no published position for the tree.",
+    "height_m": 15.1,
+    "girth_cm": 94
+  }
+]

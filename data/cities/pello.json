@@ -1,0 +1,55 @@
+{
+  "city": "Pello",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Pello lies in Lapland, on the river that forms the border with Sweden. At Lankojärvi, east of the village, a nature trail named after the skier Eero Mäntyranta climbs past a very old pine that is said to have come through five forest fires. The pine is the first stop, so you do not have to walk the whole trail to see it. Walking it is free.",
+  "meta_description": "A very old pine beside Eeronpolku, a nature trail in Pello in Finnish Lapland, is said to have survived five forest fires.",
+  "hero_tree_id": "pll_001",
+  "oldest_tree_id": "pll_001",
+  "question_meta": "Pello's most remarkable old tree is the pine on Eeronpolku, which is said to have survived at least five forest fires.",
+  "question_answer": "The most remarkable old tree in Pello is the pine at the first stop of Eeronpolku, a free nature trail at Lankojärvi.",
+  "question_context": "The trail is one and a half to two kilometres long and starts at a small parking place on Rovaniementie. It is not maintained in winter. Eero Mäntyranta, who won seven Olympic medals, was born in Pello.\n\nThe village says this pine has lived through at least five forest fires. It is taller than everything around it, and signs along the trail put its age at about 770 years, though nobody seems to have published a count of the rings.\n\nIt stands just north of the Arctic Circle, at the first stop of Eeronpolku. The trail is named after Eero Mäntyranta, the cross-country skier who came from here and won Olympic gold.\n\nYou can recognise it by its tall, leaning trunk, far thicker than the young pines around it. It stands beside the first information board, a short walk uphill from the parking place.\n\nFree marked nature trail (about 1.6 to 2 km), small parking area at the trailhead for 5-6 cars; not maintained in winter; bus stop about 2 km away.",
+  "faq": [
+    {
+      "q": "How old is the pine on Eeronpolku?",
+      "a": "About 770 years according to the trail, but we have found no published dating, so take it as a story."
+    },
+    {
+      "q": "How far is it from the parking place?",
+      "a": "It is the first stop, a short walk uphill."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pll_001",
+      "name": "Eero's Path Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "said to be about 770 years",
+      "age_min": 400,
+      "age_max": 770,
+      "location": {
+        "address": "Eeronpolku, parking at Rovaniementie 222, 95770 Lankojärvi, Pello",
+        "latitude": 66.7383713,
+        "longitude": 24.4268116,
+        "neighbourhood": "Pallistajavaara, Lankojärvi"
+      },
+      "story": "The village says this pine has lived through at least five forest fires. It is taller than everything around it, and signs along the trail put its age at about 770 years, though nobody seems to have published a count of the rings.\n\nIt stands just north of the Arctic Circle, at the first stop of Eeronpolku. The trail is named after Eero Mäntyranta, the cross-country skier who came from here and won Olympic gold.",
+      "how_to_recognise": "You can recognise it by its tall, leaning trunk, far thicker than the young pines around it. It stands beside the first information board, a short walk uphill from the parking place.",
+      "verified_sources": [
+        "https://travelpello.fi/en/attraction/nature-trail-eeros-path-eeronpolku/",
+        "https://retkipaikka.fi/eeron-polku-pellossa/",
+        "https://luontopolkumies.blogspot.com/2025/01/eeron-polku-pellossa.html"
+      ],
+      "access": "Free marked nature trail (about 1.6 to 2 km), small parking area at the trailhead for 5-6 cars; not maintained in winter; bus stop about 2 km away.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "verify_notes": "Flagged: the age of about 770 is repeated by the local tourism site and online sources, with no dating study found; do not state it as fact. Stands above the other trees, said to have survived at least five forest fires (travelpello). First stop on the trail, at the first information board, shortly after the climb starts through pine heath. Pin is the trail point retkipaikka publishes (start/parking), not the trunk. Trail tells of Olympic skier Eero Mäntyranta. Alive: visited 10.9.2024 (retkipaikka, luontopolkumies). No girth or height.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

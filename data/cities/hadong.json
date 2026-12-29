@@ -1,0 +1,64 @@
+{
+  "city": "Hadong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Hadong is a county in the south of South Korea. On the hillside behind Daechuk village, a pine sits astride a large flat rock and looks out over the Agyang plain. This is the Munam Pine, 13 metres high and 3.7 metres round. Poets are said to have held their gatherings here, and a local society looks after the tree. The Korean tourist board says it is about 600 years old. The national register gives no age. We have found no ticket or opening hours.",
+  "meta_description": "The Munam Pine in Hadong, South Korea, sits astride a big flat rock above the Agyang plain, where poets once held their gatherings.",
+  "hero_tree_id": "hdg_001",
+  "oldest_tree_id": "hdg_001",
+  "question_meta": "The oldest mapped tree in Hadong, South Korea, is the Munam Pine, said to be about 600 years old, sitting on a flat rock above the plain.",
+  "question_answer": "The oldest tree we have mapped in Hadong is the Munam Pine in Agyang-myeon, which the Korean tourist board puts at about 600 years. The national register does not give an age.",
+  "question_context": "What makes the Munam Pine unusual is where it grows. It is a red pine, a common tree all over Korea, but this one sits on top of a big flat rock with its trunk astride it. The heritage service named that odd position, together with the shape of the tree, when it made the pine a Natural Monument in 2008. From the rock you look over the fields of Agyang, and a pavilion called Munamjeong stands at the entrance. The view and the tree drew poets, who are said to have held their gatherings here since long ago. The people of the area formed their own society, the Munamsong-gye, to protect the pine. In November 2026 some of its needles and branches had turned brown, and the county had it examined. The test found no trace of the worm that causes pine wilt disease. Drought and heat are the suspected causes. The pine stands behind Daechuk village in Chukji-ri, on an open hillside. The tree lives on that rock, so stay off its roots and look at it from beside the rock.",
+  "faq": [
+    {
+      "q": "How old is the Munam Pine?",
+      "a": "The Korean tourist board says about 600 years. The national heritage register gives no age, so take that figure with some care."
+    },
+    {
+      "q": "Where does it stand?",
+      "a": "On the hillside behind Daechuk village in Agyang-myeon, Hadong, above the Agyang plain."
+    },
+    {
+      "q": "Is the pine healthy?",
+      "a": "In November 2026 some leaves and branches had turned brown. A test found no pine wilt disease, and drought and heat are suspected."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hdg_001",
+      "name": "The Munam Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "said to be about 600 years",
+      "age_basis": "source",
+      "girth_cm": 370,
+      "height_m": 13,
+      "location": {
+        "address": "91 Daechuk-gil, Agyang-myeon, Hadong",
+        "latitude": 35.138007,
+        "longitude": 127.707748,
+        "neighbourhood": "Daechuk village, Chukji-ri, Agyang-myeon"
+      },
+      "story": "This pine sits astride a great flat rock, as if it had climbed up for the view over the Agyang plain. Poets are said to have come here since long ago to hold poetry gatherings, and local people formed a society to look after the tree. The Korean tourist board says it is about 600 years old, but the national register gives no age. In November 2026 the county examined some browning leaves and branches. It found no pine wilt disease, and suspects drought and heat.",
+      "how_to_recognise": "You can recognise it by the big flat rock it sits astride. It stands on the hillside behind Daechuk village, above the Agyang plain, with the Munamjeong pavilion at the entrance.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804910000",
+        "https://view.asiae.co.kr/article/2026111015292882513",
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=70748f29-04f8-4c9d-9957-e1db7f36146b"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 491 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804910000"
+      },
+      "access": "Free, on the open hillside behind Daechuk village.",
+      "location_precision": "approximate",
+      "verify_notes": "Pine sitting astride a big flat rock, looking over the Agyang plain; Munamjeong pavilion at the entrance. Poets held poetry meetings there; a local society (Munamsong-gye) protects it. Age: register gives none; visitkorea says about 600 years. Alive: November 2026, county inspected browning of some leaves and branches; test found no pine wilt nematode, drought and heat stress suspected. 2025 wildfire: reports name Okjong-myeon, not Agyang. Pin: register coordinate only.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

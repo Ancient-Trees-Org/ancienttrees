@@ -1,0 +1,56 @@
+{
+  "city": "Hämeenlinna",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Hämeenlinna lies about an hour north of Helsinki. At Pikku-Parola, on the edge of the fields outside the town, stands a low and very wide pine that kings and tsars are said to have picnicked under. It is called Keisarinmänty, the Emperor's Pine. It is about 400 years old, and there is no sign to it. Getting there takes a little looking around, because no path is marked either.",
+  "meta_description": "The Emperor's Pine at Hämeenlinna is about 400 years old. Kings and tsars are said to have eaten in its shade.",
+  "hero_tree_id": "hml_001",
+  "oldest_tree_id": "hml_001",
+  "question_meta": "Hämeenlinna's most remarkable old tree is the Emperor's Pine at Pikku-Parola, about 400 years old and called Finland's thickest forest pine.",
+  "question_answer": "The most remarkable old tree in Hämeenlinna is the Emperor's Pine, a Scots pine of about 400 years at Pikku-Parola. You can see it for free.",
+  "question_context": "The pine has been protected since the late 1950s. In November 2026 the Finnish broadcaster Yle found it still full of life. An electricity substation and industrial plots are being built about a hundred metres away, but the tree itself lies outside the plan. The Parolannummi military area begins right beside it, so stay on the side of the fields.\n\nThree rulers are said to have eaten in the shade of this pine, and each visit gave it a new name. It was the King's Pine after Gustav III of Sweden, who inspected his troops on the field beside it in 1783. It became the Dragoon's Pine when a soldier was said to have hidden his unit's flag in a hollow during the war of 1808. The present name dates from 1863, when a great party was held at its foot for Tsar Alexander II.\n\nIt is about 400 years old and is called the thickest forest pine in Finland, close to five metres round. It is only eleven and a half metres high, with a crown wider than the tree is tall.",
+  "faq": [
+    {
+      "q": "Is there a path to the Emperor's Pine?",
+      "a": "No. There are no signs and no marked path. It stands beside an old field track, right next to a military area that you may not enter."
+    },
+    {
+      "q": "How big is it?",
+      "a": "Close to five metres round, but only about eleven and a half metres high."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hml_001",
+      "name": "The Emperor's Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "roughly 400 years",
+      "age_min": 300,
+      "age_max": 450,
+      "girth_cm": 496,
+      "height_m": 11.5,
+      "location": {
+        "address": "Pikku-Parola, off Varikontie, Hämeenlinna",
+        "latitude": 61.0156711,
+        "longitude": 24.391871,
+        "neighbourhood": "Pikku-Parola"
+      },
+      "story": "Three rulers are said to have eaten in the shade of this pine, and each visit gave it a new name. It was the King's Pine after Gustav III of Sweden, who inspected his troops on the field beside it in 1783. It became the Dragoon's Pine when a soldier was said to have hidden his unit's flag in a hollow during the war of 1808. The present name dates from 1863, when a great party was held at its foot for Tsar Alexander II.\n\nIt is about 400 years old and is called the thickest forest pine in Finland, close to five metres round. It is only eleven and a half metres high, with a crown wider than the tree is tall.",
+      "how_to_recognise": "You can recognise it by its shape: low and very wide, with a trunk that forks about a metre above the ground and branches that reach almost down to the grass. It stands at the edge of the fields at Pikku-Parola.",
+      "verified_sources": [
+        "https://yle.fi/a/74-20245886",
+        "https://fi.wikipedia.org/wiki/Keisarinm%C3%A4nty"
+      ],
+      "access": "Free. Stands by an old field track at the edge of farmland, right against the Parolannummi military area (do not enter; rifle fire may be heard). No signs or marked path (Yle, Nov 2026). The service roads from the north are private.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "The living tree is the one of the stories: Yle (10.11.2026) reports it alive ('still full of life'), about 400 years, standing in place since before Gustav III ate in its shade in 1783. Named when Alexander II came in 1863 and a large celebration was held at its foot, J.V. Snellman among the guests (Yle). fi.wikipedia adds Alexander I 1819 and dates Alexander II's visit 29 July 1863; earlier names King's Pine and Dragoon's Pine (a dragoon is said to have hidden his unit's flag in a hollow in 1808, tradition). Yle calls it Finland's thickest 400-year-old forest pine, girth nearly 5.5 m (wikipedia 548 cm); Dendrological Society measured 496 cm at 0.7 m (recorded), crown 17-20 m, height 11.5 m. Recognise: low squat pine, trunk forks about 1 m up, branches reach almost to the ground, plated bark. Protected 1957 (wikipedia, DS, OSM) vs 1959 by Hämeenlinna lyceum boys (Yle). In 2026 an electricity substation and industrial lots are being built about 100 m away; the tree itself is outside the plan. Pin: OSM natural=tree node 5401664657, matches Wikidata.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

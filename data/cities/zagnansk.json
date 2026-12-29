@@ -1,0 +1,73 @@
+{
+  "hero_tree_id": "zgn_001",
+  "oldest_tree_id": "zgn_001",
+  "city": "Zagnańsk",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Zagnańsk, a village north of Kielce, is where Poland's most famous oak lives. Bartek stands beside the road to Samsonów, almost ten metres around, with steel props under its limbs. A study published in 1992 gave it 654 years. In 1934 a jury called it the grandest tree in the country, and people have been coming to see it ever since.",
+  "meta_description": "The Bartek Oak near Zagnańsk: about 690 years old, almost ten metres around and the most famous oak in Poland.",
+  "question_meta": "Zagnańsk's famous tree is Bartek, an oak of about 690 years beside the road to Samsonów.",
+  "question_answer": "The remarkable tree of Zagnańsk is the Bartek Oak, a pedunculate oak of about 690 years, 9.85 metres around. It stands beside road 750 in Bartków, between Zagnańsk and Samsonów.",
+  "question_context": "Before the war people believed Bartek was 1,200 years old. Cezary Pacyniak, who studied the oldest trees of Poland, put it at 654 years in a book from 1992, which makes it about 690 today. In 1829 the oak had fourteen main limbs, and in 2008 there were eight left. A fire in nearby buildings damaged it in 1906. In 1920 the trunk was filled with cement, which was taken out again in 1978. Lightning struck in 1991 and the tree has had a lightning conductor since. The first props were made of wood, and steel ones replaced them in 1997. A storm on 4 June 2025 broke off another limb on the south-east side. The state forest service looks after the oak together with scientists and has fitted a watering system for dry summers. A stone on the east side of the tree remembers a gathering of riflemen from 1933. A new building with a restaurant and a terrace that looks out on the crown went up beside the tree in 2026. There is parking at the site and the oak itself stands behind a fence.",
+  "faq": [
+    {
+      "q": "How old is the Bartek Oak?",
+      "a": "About 690 years. A study published in 1992 gave it 654 years at that time."
+    },
+    {
+      "q": "Is Bartek still alive?",
+      "a": "Yes. It is weak and partly hollow, and foresters have given it steel props and a watering system."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands beside road 750, behind a low fence, with parking close by."
+    }
+  ],
+  "trees": [
+    {
+      "id": "zgn_001",
+      "name": "The Bartek Oak (Dąb Bartek)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 690 years",
+      "age_min": 650,
+      "age_max": 720,
+      "age_basis": "source",
+      "girth_cm": 985,
+      "height_m": 28.5,
+      "location": {
+        "address": "road 750 between Zagnańsk and Samsonów, Bartków",
+        "latitude": 50.987633,
+        "longitude": 20.6501,
+        "neighbourhood": "Bartków"
+      },
+      "story": "Bartek is the most famous oak in Poland. In the 1930s people thought it was 1,200 years old. A study published in 1992 made it 654 then, so it is about 690 now. In 1934 a jury led by Professor Władysław Szafer called it the grandest tree in the country.\n\nThe trunk is 9.85 metres around, but the healthy wood in it is in many places only five centimetres thick. Lightning struck in 1991, a storm broke off a limb in June 2025, and steel props hold up the rest. Foresters have now fitted a watering system to help it through dry summers. Legend says King Jan III Sobieski hid a Turkish sabre from the battle of Vienna in the hollow.",
+      "how_to_recognise": "You can recognise it by the green steel props under its limbs and the fence around it. It stands beside road 750.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Bartek",
+        "https://www.lasy.gov.pl/pl/informacje/aktualnosci/dab-bartek-z-nowym-systemem-nawadniania",
+        "https://kielce.eska.pl/zagnansk-zmienia-oblicze-sprawdz-co-powstalo-tuz-obok-najslynniejszego-debu-w-polsce-29-07-aa-eh5d-NKsC-1wVL.html",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=48",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2604192.1"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2604192.1"
+      },
+      "access": "Free, beside road 750, with parking. The tree is fenced.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point, matching geotagged photographs of the tree.",
+      "curation_status": "flagged",
+      "verify_notes": "Age: Pacyniak 1992, 654 years. State forests report the watering system finished (October 2026). Photograph 1 May 2025, before the oak was in leaf.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2025_D%C4%85b_Bartek_16.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Zala, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2025_D%C4%85b_Bartek_16.jpg",
+        "status": "approved",
+        "width": 3072,
+        "height": 4096,
+        "taken_month": 5
+      }
+    }
+  ]
+}
