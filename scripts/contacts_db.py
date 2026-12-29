@@ -282,7 +282,7 @@ def build():
 
     # An organisation is one contact, whatever address we found for it: a second
     # address of a domain or site we already wrote to is not a fresh one
-    # (an address at uv.es after 24cicbotanic@uv.es, jirka@ after an address at turistika.cz, 2026-10-20).
+    # (two at one university, two at one tourism office, 2026-10-20).
     touched = [r for r in db.values() if r["status"] not in ("ready", "no_address")]
     domains = {r["email"].split("@")[-1] for r in touched} - FREEMAIL
     sites = {(r.get("org") or "").lower() for r in touched} | {(r.get("source_url") or "").lower() for r in touched}
