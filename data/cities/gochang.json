@@ -83,6 +83,105 @@
           "height": 800
         }
       ]
+    },
+    {
+      "id": "gcg_002",
+      "name": "The Sudong-ri Hackberry",
+      "species": "Chinese Hackberry (Celtis sinensis)",
+      "age_estimate": "about 400 years",
+      "age_min": 400,
+      "age_max": 430,
+      "age_basis": "source",
+      "girth_cm": 685,
+      "height_m": 12,
+      "location": {
+        "address": "446 Sudong-ri, Buan-myeon, Gochang, North Jeolla",
+        "latitude": 35.53682,
+        "longitude": 126.66175,
+        "neighbourhood": "Sudong-ri"
+      },
+      "story": "Boats used to be tied to this hackberry. The sea came up to its foot until the flats in front of the village were turned into farmland, and now it looks out over fields.\n\nIt is 6.85 metres round and only 12 metres tall, about 400 years old. On the August full moon the village of Daedong held its rite here, with a tug of war.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.85 metres round, under a low and very wide crown. It stands on a slope at the edge of the fields of Sudong-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504940000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 494 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504940000"
+      },
+      "access": "Free, always open. At the edge of the fields.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Munhwa Ilbo travel piece 2025-06-19, which gives 400 years. Pin moved about 20 m from the register point to the crown on aerial imagery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gcg_002-the-sudong-ri-hackberry.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504940000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630818.jpg",
+        "status": "approved",
+        "width": 1450,
+        "height": 913,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gcg_002-the-sudong-ri-hackberry-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504940000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630817.jpg",
+          "status": "approved",
+          "width": 1166,
+          "height": 834,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gcg_003",
+      "name": "The Gochang County Hall Chinaberry",
+      "species": "Chinaberry (Melia azedarach)",
+      "age_estimate": "not documented",
+      "girth_cm": 450,
+      "height_m": 20.2,
+      "location": {
+        "address": "245 Jungang-ro, Gochang-eup, Gochang, North Jeolla",
+        "latitude": 35.435375,
+        "longitude": 126.702192,
+        "neighbourhood": "Gochang County Hall"
+      },
+      "story": "The county hall of Gochang has a natural monument in its car park. It is a chinaberry, 20.2 metres tall and 4.5 metres round, one of the largest in the country.\n\nChinaberries belong in the warm south, and this is far north for an old one. In the second half of May it is covered in small purple flowers, and you can smell them in the street.",
+      "how_to_recognise": "You can recognise it by its wide, flat crown above the parked cars. It stands by the road in front of the county hall of Gochang.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363505030000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 503 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363505030000"
+      },
+      "access": "Free, always open. In front of the county hall.",
+      "best_time": {
+        "months": [
+          5
+        ],
+        "kind": "flowers",
+        "label": "late May, when the purple flowers are out"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: News1 2026-05-22, in full flower. The register calls it the largest of its kind. OpenStreetMap has a tree 13 m from the register point, Korean Wikipedia is 55 m off.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gcg_003-the-gochang-county-hall-chinaberry.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363505030000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630837.jpg",
+        "status": "approved",
+        "width": 891,
+        "height": 590,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

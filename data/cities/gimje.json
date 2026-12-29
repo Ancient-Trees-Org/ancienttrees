@@ -1,0 +1,81 @@
+{
+  "city": "Gimje",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gimje lies in the widest rice plain of South Korea, not far from Jeonju. At the edge of the village of Haengchon-ri stands a zelkova with a trunk 9.8 metres round, on a tree of only 16.5 metres. It is about 600 years old. Every year at the first full moon the village ties a rope to it for a tug of war. In 2026 the city bought the farmland next to it to protect the roots. You can visit it for free.",
+  "meta_description": "The zelkova of Haengchon-ri in Gimje, South Korea, about 600 years old and 9.8 metres round, where the village holds a tug of war.",
+  "hero_tree_id": "gje_001",
+  "oldest_tree_id": "gje_001",
+  "question_meta": "The oldest mapped tree in Gimje, South Korea, is the zelkova of Haengchon-ri, estimated at about 600 years.",
+  "question_answer": "The oldest tree we have mapped in Gimje is the zelkova of Haengchon-ri, estimated at about 600 years when it was protected in 1982. It is free to visit.",
+  "question_context": "Most old zelkovas are broad, and this one is mainly thick. The trunk measures 9.8 metres round and spreads at the foot into ridges that run out over the ground. There is a hole in it, two metres wide. A pavilion stands next to the tree. A holy man named Baepung is said to have come past one day and given the spot a name, Iksantae, and people later changed it to Banwoltae, the terrace of the half moon. On the first full moon of the lunar year a straw rope is tied to the tree and the village pulls. It is meant to bring luck for the harvest. The fields came close to the trunk, and farm machines had trouble getting past it. In the autumn of 2026 the city of Gimje solved an argument of ten years by buying the land beside the tree. That gives the roots more room. The village lies about half an hour by car from Jeonju, so the two go well together in one day.",
+  "faq": [
+    {
+      "q": "How old is the zelkova of Haengchon-ri?",
+      "a": "About 600 years, an estimate from when it was protected in 1982."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "9.8 metres round at chest height, on a tree 16.5 metres tall."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands in the open at the edge of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gje_001",
+      "name": "The Haengchon-ri Zelkova",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 650,
+      "age_basis": "source",
+      "girth_cm": 980,
+      "height_m": 16.5,
+      "location": {
+        "address": "89 Haengchon 2-gil, Bongnam-myeon, Gimje, North Jeolla",
+        "latitude": 35.730015,
+        "longitude": 126.96583,
+        "neighbourhood": "Haengchon-ri"
+      },
+      "story": "Every year at the first full moon the village ties a thick rope to this zelkova and holds a tug of war.\n\nThe trunk is 9.8 metres round, on a tree of only 16.5 metres, with a hole two metres wide at the foot. A small rock used to lie next to it, and people said that if it had been any higher the village would have produced a traitor. The rock is gone.\n\nThe tree was estimated at about 600 years when it was protected in 1982. In the autumn of 2026 the city bought the farmland beside it to give the roots more room.",
+      "how_to_recognise": "You can recognise it by the trunk, 9.8 metres round, spreading at the foot into thick ridges. It stands at the edge of the village of Haengchon-ri, with a pavilion next to it.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502800000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 280 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502800000"
+      },
+      "access": "Free, always open. At the edge of the village.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Kyunghyang 2026-10-05 and Yonhap 2026-10-06 (land bought to protect it). Register and OpenStreetMap are 6 m apart.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gje_001-the-haengchon-ri-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502800000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630697.jpg",
+        "status": "approved",
+        "width": 584,
+        "height": 800,
+        "season_seen": "turning"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gje_001-the-haengchon-ri-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502800000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630693.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 600
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -65,6 +65,41 @@
       "curation_status": "flagged",
       "verify_notes": "Girth 8.5 m per sv.wikipedia; the 1940 decision PDF could not be read (binary), so the figure is single-sourced and its measuring date is unknown. Pin: Commons photo geotag (57.798259, 13.234968) and komoot highlight (57.798301, 13.235016) agree within about 5 m. Svenska kyrkan page says the tree is thought to descend from late medieval times. ALIVE NOT CONFIRMED by a dated recent observation (komoot lists it with 5.0 from 7 ratings, undated). Flagged. Write pass 2026-12-11: the late-medieval line is stated as the Church of Sweden page's belief, not as an age; age fields stay empty; the story asks readers whether it still stands. 'West of Ulricehamn' is read from the pin. The Svenska kyrkan page is named in these notes but its URL is not in verified_sources; a merge may want to add it.",
       "how_to_recognise": "You can recognise it by the trunk, about 8.5 metres round. It stands beside the road at Trogared chapel, looking out over Lake Tolken."
+    },
+    {
+      "id": "ulh_002",
+      "name": "The Oak of Näsboholm",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 780,
+      "location": {
+        "address": "road junction at Näsboholm, Marbäck, Ulricehamn",
+        "latitude": 57.720221,
+        "longitude": 13.40168,
+        "neighbourhood": "Marbäck"
+      },
+      "story": "At 7.8 metres round, this is one of the stoutest oaks in the county's lists. There is a hole at the foot of the trunk. It has been protected since 2000 and stands at a fork in the road by Näsboholm.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.8 metres round, with a hole at the foot. It stands right at the fork in the road.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+        "https://www.inaturalist.org/observations/85769597"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2040212",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands on open ground beside a public road, so you can always see it.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstO.25, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstO.25, 780 cm, last visit 2005-03-15. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: An oak was photographed 2 m from the county's point on 2021-07-05 (iNaturalist 85769597, 9 m accuracy). Large crown at the fork.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
     }
   ]
 }

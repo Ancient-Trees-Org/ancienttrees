@@ -87,6 +87,68 @@
           "season_seen": "green"
         }
       ]
+    },
+    {
+      "id": "gms_002",
+      "name": "The Yogwang-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 1,000 years",
+      "age_min": 1000,
+      "age_max": 1100,
+      "age_basis": "source",
+      "girth_cm": 1320,
+      "height_m": 24.3,
+      "location": {
+        "address": "329-8 Yogwang-ri, Chubu-myeon, Geumsan, South Chungcheong",
+        "latitude": 36.212235,
+        "longitude": 127.492548,
+        "neighbourhood": "Yogwang-ri"
+      },
+      "story": "When two limbs of this ginkgo broke off, the wood kept the village in dining tables for three years. There was enough left for 37 coffins, which were shared out among the families.\n\nThe trunk is 13.2 metres round and hollow like a cave. The tree is 24.3 metres tall and was estimated at about 1,000 years. Five hundred years ago a governor of the Oh family built a pavilion under it, and there is a six-sided one there today.\n\nPeople used to say that a slow child who stood under it for an hour at night would come home clever.",
+      "how_to_recognise": "You can recognise it by the trunk, 13.2 metres round and hollow, in the middle of a round lawn. A six-sided pavilion stands beside it.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363400840000",
+        "https://ko.wikipedia.org/wiki/금산_요광리_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 84 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363400840000"
+      },
+      "access": "Free, always open. On a lawn beside the village.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: dated features 2025-11-15 and 2025-06-27. Register, Korean Wikipedia (30 m) and aerial imagery agree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gms_002-the-yogwang-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363400840000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2025022010312200.JPG",
+        "status": "approved",
+        "width": 1600,
+        "height": 1067,
+        "season_seen": "turning"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gms_002-the-yogwang-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363400840000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630479.jpg",
+          "status": "approved",
+          "width": 750,
+          "height": 627,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
     }
   ]
 }

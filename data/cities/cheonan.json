@@ -1,0 +1,69 @@
+{
+  "city": "Cheonan",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Cheonan is a city south of Seoul, known all over South Korea for its walnut cakes. The walnut has a tree of its own here. At the temple of Gwangdeoksa, in the hills south of the city, stands one of about 400 years, 18.2 metres tall. By local tradition this is where the first walnuts in the country were planted, brought by a man named Yu Cheong-sin. A stone beside the tree says so. The temple grounds are free to enter.",
+  "meta_description": "The Gwangdeoksa walnut in Cheonan, South Korea, about 400 years old, at the temple where Korea's first walnuts are said to have been planted.",
+  "hero_tree_id": "cna_001",
+  "oldest_tree_id": "cna_001",
+  "question_meta": "The oldest mapped tree in Cheonan, South Korea, is the walnut of Gwangdeoksa temple, estimated at about 400 years.",
+  "question_answer": "The oldest tree we have mapped in Cheonan is the walnut of Gwangdeoksa temple, estimated at about 400 years. Newspapers often say 700, after the legend.",
+  "question_context": "The two ages belong to two different things. The legend is about Yu Cheong-sin, who is said to have come home from China with a walnut tree and seeds some 700 years ago. The heritage register estimated the tree that stands here now at about 400 years. So it may be a descendant of the first ones, but nobody has shown that. It parts into two trunks 60 centimetres above the ground, 2.75 and 1.84 metres round, and is 18.2 metres tall. Walnuts do not often get this old. In October 2026 the news was that young trees will be grown from it, so that its line goes on if the old one dies. The temple lies in the hills of Gwangdeok-myeon, in the south of Cheonan, and the tree stands in front of its pavilion. The inscribed stone for Yu Cheong-sin is three metres away. Walnuts came to Korea from China.",
+  "faq": [
+    {
+      "q": "How old is the walnut tree?",
+      "a": "About 400 years, according to the national heritage register. The story of the first walnut goes back about 700 years."
+    },
+    {
+      "q": "Is the temple free to enter?",
+      "a": "Yes, the grounds of Gwangdeoksa are free to visit."
+    },
+    {
+      "q": "Why is Cheonan known for walnuts?",
+      "a": "By tradition Yu Cheong-sin planted the first walnuts in Korea here, and walnut cakes are the city's best-known snack."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cna_001",
+      "name": "The Gwangdeoksa Walnut",
+      "species": "Common Walnut (Juglans regia)",
+      "age_estimate": "about 400 years",
+      "age_min": 400,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 275,
+      "height_m": 18.2,
+      "location": {
+        "address": "30 Gwangdeoksa-gil, Gwangdeok-myeon, Cheonan, South Chungcheong",
+        "latitude": 36.67561,
+        "longitude": 127.042297,
+        "neighbourhood": "Gwangdeoksa temple"
+      },
+      "story": "The village here says that every walnut in Korea began at this temple. A stone three metres from the tree honours Yu Cheong-sin, the man who is said to have brought the walnut to the country, and people call this the place where it was first planted.\n\nThe tree itself was estimated at about 400 years. It is 18.2 metres tall and splits into two trunks at knee height, 2.75 and 1.84 metres round. In the autumn of 2026 work began on growing young trees from it.",
+      "how_to_recognise": "You can recognise it by the two trunks that part 60 centimetres above the ground in a wide V. It stands in front of the pavilion of Gwangdeoksa temple, three metres from an inscribed stone.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403980000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 398 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403980000"
+      },
+      "access": "Free, during the day. In the grounds of Gwangdeoksa temple.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: Yonhap News TV 2026-10-12 and Segye 2026-10-13 (successor trees). The press says 700 years, after the legend; the register estimates 400. Pin is the register's, beside the front pavilion; the crown cannot be told apart on aerial imagery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cna_001-the-gwangdeoksa-walnut.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403980000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630589.jpg",
+        "status": "approved",
+        "width": 600,
+        "height": 800,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

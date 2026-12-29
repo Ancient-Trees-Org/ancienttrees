@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: a good location is enough, also in a dense wood
+
+The Swedish register trial had dropped 21 trees because they stand in closed wood and no aerial photograph shows the trunk. Hidde: "Maakt een dicht bos heel erg uit? Ik bedoel, als een boom 6 meter optrek is, dan zie je hem echt wel staan in een dicht bos", and what counts is "Of de locatie gewoon goed is. En mocht je het met me eens zijn, onthoud dit dan als regel." Agreed: a surveyor's own point is a good location. Nine of the 21 were staged after all. `check_a_wood_is_no_reason()` in preflight refuses a lead of 6 metres round or more, with a position, whose reason is the wood.
+
 ## 2026-12-29: every register the world search found gets its own run, and we ask for the closed ones
 
 Hidde, on the table of overlooked registers: "alle nieuwe registers die je hebt gevonden hierboven, allemaal, zou je daar voor allemaal 1 aparte chat kunnen beginnen. Waar je dus kwalitatief met een nieuwe hoop bomen komt", with "elk land tot minstens 100 bomen" as the direction, good trees only. On a register without exact points (Buenos Aires): "Ook al weet je niet de precieze plek, zeg gewoon dat je niet de precieze plek weet", so `location_precision` says it. Opened: Latvia, Bulgaria, Belgium, France, Colombia, Argentina, Switzerland, Australia, New Caledonia, United Kingdom; each closes after its run. For the registers that need permission he said to check twice whether that is really so and then: "stuur maar gewoon een mail, dat kun je wel".

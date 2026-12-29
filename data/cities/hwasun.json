@@ -1,0 +1,90 @@
+{
+  "city": "Hwasun",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Hwasun is a county just east of the city of Gwangju, in the south-west of South Korea. In the village of Yasa-ri stands a ginkgo 11 metres round, about 500 years old. Thick pegs of wood hang down from its branches. The village says that it cries before a war. In December 2026 it was in the news, because a dam nearby may be raised and people worry about the tree. It is free to visit, in a yard among the houses.",
+  "meta_description": "The ginkgo of Yasa-ri in Hwasun, South Korea, near Gwangju, about 500 years old, 11 metres round and said to cry before a war.",
+  "hero_tree_id": "hws_001",
+  "oldest_tree_id": "hws_001",
+  "question_meta": "The oldest mapped tree in Hwasun, South Korea, is the ginkgo of Yasa-ri, estimated at about 500 years.",
+  "question_answer": "The oldest tree we have mapped in Hwasun is the ginkgo of Yasa-ri, estimated at about 500 years when it was protected in 1982. It is free to visit.",
+  "question_context": "The ginkgo is as old as the village. People settled in Yasa-ri during the reign of King Seongjong, who ruled from 1469 to 1494, and they are said to have planted the tree then. It is 20 metres tall and 11 metres round. Pegs hang from the branches, some short and blunt. Koreans call them yuju, and they grow mostly on very old ginkgos. The village treated the tree as a holy one. When the country did well it was silent, and when war or bad luck was coming it made a crying sound. On the first full moon of the year there was a rite for a good harvest. In 2026 the future of the valley came up. There is a plan to raise the Dongbok dam, to bring water to new chip factories, and newspapers asked what would happen to the cliffs of Hwasun and to this ginkgo. That was in early December. From Gwangju it is less than an hour by car.",
+  "faq": [
+    {
+      "q": "How old is the ginkgo of Yasa-ri?",
+      "a": "About 500 years. It is said to have been planted when the village was founded in the late 15th century."
+    },
+    {
+      "q": "What are the pegs on its branches?",
+      "a": "They are outgrowths that grow mostly on very old ginkgos. Koreans call them yuju."
+    },
+    {
+      "q": "Is the tree in danger?",
+      "a": "A plan to raise the Dongbok dam was in the news in December 2026, and people worry about the tree. It is still standing."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hws_001",
+      "name": "The Yasa-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 1100,
+      "height_m": 20,
+      "location": {
+        "address": "182-1 Yasa-ri, Iseo-myeon, Hwasun, South Jeolla",
+        "latitude": 35.110725,
+        "longitude": 127.07785,
+        "neighbourhood": "Yasa-ri"
+      },
+      "story": "The villagers of Yasa-ri say that this ginkgo cries before a war and is calm when the country is doing well.\n\nIt is 11 metres round and 20 metres tall. From the branches hang thick wooden pegs that point at the ground, a thing that only old ginkgos do. It was planted when the village was founded, in the reign of King Seongjong at the end of the 15th century, and stands in the corner of a yard among the houses.\n\nIn December 2026 its future was in the news, because a dam nearby may be raised to supply water for new chip factories.",
+      "how_to_recognise": "You can recognise it by the trunk, 11 metres round, and by the thick pegs of wood that hang down from the branches. It stands among the houses of Yasa-ri, with flat stones around its foot.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603030000",
+        "https://ko.wikipedia.org/wiki/화순_야사리_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 303 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603030000"
+      },
+      "access": "Free, always open. Among the houses, so please keep to the tree.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Yonhap 2026-12-04 on the Dongbok dam. The age was estimated at designation in 1982. Register, Korean Wikipedia (14 m) and aerial imagery agree. The register says it stands in the corner of a house yard.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hws_001-the-yasa-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603030000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631143.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600,
+        "season_seen": "turning"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hws_001-the-yasa-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603030000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631146.jpg",
+          "status": "approved",
+          "width": 550,
+          "height": 800,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

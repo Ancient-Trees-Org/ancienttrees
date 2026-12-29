@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "hvk_001",
+  "oldest_tree_id": "hvk_001",
+  "city": "Herrevadskloster",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The county has measured 850 old trees around the former monastery of Herrevad, and this oak, 8.7 metres round, is the thickest we found on its list. Do not mix it up with the famous Snapphaneeken. That oak, where partisans were hanged in the 1670s, died and is now a stump beside the road to Broröd. Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room.",
+  "meta_description": "The Great Oak of Herrevadskloster, 8.70 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Herrevadskloster: The Great Oak of Herrevadskloster.",
+  "question_answer": "In Herrevadskloster we map The Great Oak of Herrevadskloster, 8.70 metres round. It stands here: Herrevadskloster nature reserve, Klippan.",
+  "question_context": "The Great Oak of Herrevadskloster was 8.70 metres round when the county measured it in January 2008. The nature reserve protects the whole area, this tree included. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room. The nearest other trees on our map are The Oak of Lillasäte in Ormanäs, about 23 km away in a straight line, and The Great Oak of Maglö in Hässleholm, about 24 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+    {
+      "q": "Can you visit it?",
+      "a": "Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Herrevadskloster?",
+      "a": "You can recognise it by the trunk, 8.70 metres round, far thicker than the trees around it. It stands in the wooded pasture, about 100 metres from the path."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "8.70 metres round, measured by the county in January 2008."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hvk_001",
+      "name": "The Great Oak of Herrevadskloster",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 870,
+      "location": {
+        "address": "Herrevadskloster nature reserve, Klippan",
+        "latitude": 56.093309,
+        "longitude": 13.246398,
+        "neighbourhood": "Herrevadskloster"
+      },
+      "story": "The county has measured 850 old trees around the former monastery of Herrevad, and this oak, 8.7 metres round, is the thickest we found on its list. Do not mix it up with the famous Snapphaneeken. That oak, where partisans were hanged in the 1670s, died and is now a stump beside the road to Broröd.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.70 metres round, far thicker than the trees around it. It stands in the wooded pasture, about 100 metres from the path.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+        "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/klippan/herrevadskloster.html"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Skåne tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+      },
+      "access": "Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstM.36113, Länsstyrelsen Skåne tree inventory",
+      "verify_notes": "Register LstM.36113, 870 cm, January 2008. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "lck_001",
+  "oldest_tree_id": "lck_001",
+  "city": "Läckö",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "At 9.3 metres round, this is one of the stoutest oaks in the lists of seven Swedish counties, and you pass it on the way to Läckö Castle. It has been protected since 1938. In 2006 the county found that the crown had clearly declined and that there was a hole at the foot of the trunk. It stands on open ground beside a public road, so you can always see it.",
+  "meta_description": "The Great Oak of Läckö: At 9.3 metres round, this is one of the stoutest oaks in the lists of seven Swedish counties, and you pass it on the way to Läckö.",
+  "question_meta": "The remarkable tree we map in Läckö: The Great Oak of Läckö.",
+  "question_answer": "In Läckö we map The Great Oak of Läckö. road 2581, Torsängen, near Läckö Castle, 9.30 metres round.",
+  "question_context": "The Great Oak of Läckö was 9.30 metres round when it was measured in 2006. It has been a protected natural monument since 1938, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. It stands on open ground beside a public road, so you can always see it. The nearest other trees on our map are The Great Oak of Tunhem in Västra Tunhem, about 56 km away in a straight line, and The Great Elm of Baldersnäs in Baldersnäs, about 63 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit The Great Oak of Läckö?",
+      "a": "It stands on open ground beside a public road, so you can always see it."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Läckö?",
+      "a": "You can recognise it by the enormous trunk, 9.3 metres round, with a hole at the foot. It stands about ten metres from the road."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Great Oak of Läckö was 9.30 metres round when it was measured in 2006."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lck_001",
+      "name": "The Great Oak of Läckö",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 930,
+      "location": {
+        "address": "road 2581, Torsängen, near Läckö Castle",
+        "latitude": 58.622152,
+        "longitude": 13.149334,
+        "neighbourhood": "Torsängen"
+      },
+      "story": "At 9.3 metres round, this is one of the stoutest oaks in the lists of seven Swedish counties, and you pass it on the way to Läckö Castle. It has been protected since 1938. In 2006 the county found that the crown had clearly declined and that there was a hole at the foot of the trunk.",
+      "how_to_recognise": "You can recognise it by the enormous trunk, 9.3 metres round, with a hole at the foot. It stands about ten metres from the road.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2040276",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands on open ground beside a public road, so you can always see it.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstO.7, Länsstyrelsen Västra Götaland tree inventory",
+      "verify_notes": "Register LstO.7, 930 cm, last visit 2006-12-18. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Large crown with its shadow at the roadside. Declining in 2006 (20 to 50 per cent of the crown alive), no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
