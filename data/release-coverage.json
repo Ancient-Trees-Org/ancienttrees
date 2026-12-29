@@ -30,8 +30,6 @@
   "elsewhere": {},
   "open": [
    "activity-empty",
-   "activity-follow",
-   "activity-follow-open",
    "activity-row",
    "add-extra-photo",
    "add-extra-photo-",
@@ -144,7 +142,6 @@
    "people-sheet",
    "people-suggested",
    "people-suggested-more",
-   "person-avatar",
    "person-block",
    "person-followers",
    "person-following",

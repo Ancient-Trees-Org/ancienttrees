@@ -68,13 +68,15 @@ final class ActivityStore {
 
     #if DEBUG
     /// -activity-demo: a row of every kind, for a screenshot and ActivityWalk.
-    private static let demo: [Row]? = {
+    fileprivate static let demo: [Row]? = {
         guard ProcessInfo.processInfo.arguments.contains("-activity-demo") else { return nil }
         let at = { (h: Double) in ISO8601DateFormatter().string(from: Date().addingTimeInterval(-h * 3600)) }
         func row(_ kind: String, _ tree: String?, _ h: Double, _ names: [String], new: Bool) -> Row {
             Row(kind: kind, photo_id: kind == "heart" ? "demo-\(h)" : nil, tree_id: tree, hearts: names.count, latest_at: at(h),
                 names: names, avatars: names.map { _ in "" }, is_new: new, user_id: kind == "follow" ? "demo" : nil,
-                following: false, tree_name: tree == "demo" ? "The Oak Nobody Heard Of" : nil)
+                following: false, tree_name: tree == "demo" ? "The Oak Nobody Heard Of" : nil,
+                // A tree this phone has not heard of opens through its link, as the server sends it.
+                tree_url: tree == "demo" ? "/london#tree=lon_001" : nil)
         }
         return [row("tree", "ath_004", 1, [], new: true), row("tree", "demo", 1, [], new: true),
                 row("follow", nil, 30, ["Sanne"], new: false), row("heart", "ath_004", 50, ["Sanne"], new: false),
@@ -242,6 +244,8 @@ struct ActivityView: View {
         }
         .padding(.horizontal, 16).padding(.vertical, 6)
         .background(r.is_new ? Brand.moss.opacity(0.08) : .clear)
+        // A container: without this the row's name replaced both buttons' own (2026-12-29).
+        .accessibilityElement(children: .contain)
         .accessibilityIdentifier("activity-row")
     }
 
@@ -249,6 +253,9 @@ struct ActivityView: View {
         guard let other = r.user_id, let me = account.session?.userId else { return }
         let was = r.following ?? false
         store.setFollowing(!was, for: other)
+        #if DEBUG
+        if ActivityStore.demo != nil { return }   // that follower is on no server
+        #endif
         Task {
             guard let t = await account.freshToken() else { store.setFollowing(was, for: other); return }
             let ok = was
