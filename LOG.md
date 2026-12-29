@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 session with Hidde: "No trees mapped here yet" no longer comes up on the way to a searched place
+
+- **Both apps, in their next build**: the list under the map stays on the place you searched until the map is there. The rising sheet cut the move short, and where the map stood at that moment was taken for where it was.
+- **Website and both apps**: the grey card with Add a tree stands only where there is plainly nothing, no tree of ours in view and none within 5 km. Closer by you see just the nearest tree.
+- Tests: MapOnTheWayTests (iPhone), PlaceAnswerTests on both phones, the empty card's walk in pagecheck.py.
+
 ## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1
 
 - **Version 1.1.1 stands as a draft in App Store Connect**, with Korean as its tenth language (name, subtitle, keywords, description) and What's new in all ten. Read back from Apple: every field equals drafts/app-store-metadata-1.1.1.md. No build attached, nothing submitted.
