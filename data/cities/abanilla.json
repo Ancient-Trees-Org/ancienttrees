@@ -1,0 +1,63 @@
+{
+  "city": "Abanilla",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Abanilla lies in the dry east of Murcia, where the river Chícamo runs through palm groves and pale, eroded badlands. The town is known for its old olives, and there is a signed walk among them just outside the centre. The thickest on the region's list of monumental trees stands further out, near El Salado. It is the olive of Zurca, more than seven metres round and only four metres high.",
+  "meta_description": "The Olive of Zurca in Abanilla, Spain: 7.25 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Olive of Zurca in Abanilla, Spain: 7.25 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Abanilla is the Olive of Zurca, 7.25 metres round.",
+  "question_context": "The olive of Zurca stands alone on cleared ground, close to a dirt track, and you need a car or a bicycle to reach it. For more old olives, Abanilla has a route of about two and a half kilometres through a grove that farmers have pruned and kept for generations. The two go well together. Another good walk follows the river Chícamo from the hamlet of Mahoya, past date palms, almonds and more olives. Olives do well here because they can live on very little rain, and because water from the Chícamo has been led to the fields for centuries. We found no age for the olive of Zurca. If you know more about its history, or about who looks after the ground around it, tell us. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Olive of Zurca?",
+      "a": "Free to see. About 35 metres from a dirt track near El Salado, outside Abanilla. It stands on farmland. Look at it from the track and keep off the crops."
+    },
+    {
+      "q": "How big is the Olive of Zurca?",
+      "a": "The region's tree law of 2016 lists it at 7.25 metres round and 4 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "abn_001",
+  "trees": [
+    {
+      "id": "abn_001",
+      "name": "The Olive of Zurca",
+      "species": "Olive (Olea europaea)",
+      "story": "Around this olive the ground is almost bare. It stands at the edge of dry badlands south-east of Abanilla, with a trunk 7.25 metres round and a crown only four metres high.",
+      "how_to_recognise": "You can recognise it as the widest tree on a cleared patch of pale earth, with a trunk 7.25 metres round.",
+      "access": "Free to see. About 35 metres from a dirt track near El Salado, outside Abanilla. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Abanilla, Murcia, Spain",
+        "latitude": 38.243282,
+        "longitude": -1.054941,
+        "neighbourhood": "Abanilla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 725,
+      "height_m": 4.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 134, \"Olivera de Zurca\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}

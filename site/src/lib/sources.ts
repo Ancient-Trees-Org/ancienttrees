@@ -108,6 +108,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "poland-gdos-pomniki-przyrody": { name: "Pomniki przyrody, natural monuments of Poland", attribution: "GDOŚ (Generalna Dyrekcja Ochrony Środowiska)", licence: "CC0 1.0" },
   "portland-heritage-trees": { name: "Heritage Trees of Portland, Oregon", licence: "CC BY-SA" },
   "portugal-icnf": { name: "Arvoredo de Interesse Público", attribution: "ICNF", licence: "CC BY 4.0" },
+  "murcia-ley-14-2016": { name: "Catálogo de árboles monumentales, Ley 14/2016, anexo I", attribution: "Región de Murcia (BOE)", licence: "Official text, no copyright" },
   "provence-dreal-arbres-remarquables": { name: "Arbres remarquables en Provence-Alpes-Côte d'Azur", attribution: "DREAL Provence-Alpes-Côte d'Azur", licence: "Licence Ouverte 2.0 (Etalab)" },
   "puglia-alberi-monumentali": { name: "Alberi monumentali della Puglia", licence: "CC BY 4.0" },
   "quebec-city-arbres-remarquables": { name: "Arbres potentiellement remarquables, Québec", licence: "CC BY 4.0" },

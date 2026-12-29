@@ -1,0 +1,175 @@
+{
+  "city": "Lorca",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Lorca is one of the largest municipalities in Spain, and it runs from cold high plains to a dry coast. The town itself has few great trees. They are at the edges. In the far north the village of Avilés has a plane tree so big that people call it the fat plane. Near the coast grow the thickest carobs of the region, and on the plain below the town the thickest stone pine.",
+  "meta_description": "The Fat Plane of Avilés in Lorca, Spain: 5.75 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Fat Plane of Avilés in Lorca, Spain: 5.75 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Lorca is the Fat Plane of Avilés, 5.75 metres round.",
+  "question_context": "Distances are long here, so choose one side for a day. Avilés lies far north of the town, up on the plains, and there you only have to walk to the church, because the planes stand in the streambed opposite. The poplar of El Hortillo asks for more. You leave the road west of Lorca and walk up a dry streambed for about two and a half kilometres. Do not go when rain is forecast. These streambeds fill within minutes, and the half-buried trunk shows how high the gravel can come. The stone pine stands in flat farmland at Altobordo, south of the town. The carob is in the coastal hills towards Águilas, near two more trees that we list under that town. The town council made its own survey of old trees, and it is the best source we found for their stories. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Fat Plane of Avilés?",
+      "a": "Free. In the streambed opposite the church of Avilés, a village in the north of Lorca."
+    },
+    {
+      "q": "How big is the Fat Plane of Avilés?",
+      "a": "The region's tree law of 2016 lists it at 5.75 metres round and 33.3 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "lrc_001",
+  "trees": [
+    {
+      "id": "lrc_001",
+      "name": "The Fat Plane of Avilés",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "The village of Avilés calls it the Plátano Gordo, the fat plane. It grows in the dry streambed opposite the church, with its roots in the water below, and shepherds used to rest their flocks under it. It was planted around 1900. At 5.75 metres round and 33.3 metres tall it is the thickest and tallest plane in Murcia's tree law.",
+      "how_to_recognise": "You can recognise it as the largest of the planes in the streambed, 5.75 metres round. The first great arm leaves the trunk about four metres up.",
+      "access": "Free. In the streambed opposite the church of Avilés, a village in the north of Lorca.",
+      "location": {
+        "address": "Lorca, Murcia, Spain",
+        "latitude": 37.905083,
+        "longitude": -1.797911,
+        "neighbourhood": "Lorca"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://urbanismo.lorca.es/pdf/documentos/TOMO%20XIII%20CATALOGO%20DE%20ARBOLES%20MONUMENTALES.pdf",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 110,
+      "age_max": 140,
+      "age_estimate": "planted around 1900",
+      "age_basis": "source",
+      "girth_cm": 575,
+      "height_m": 33.3,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 201, \"Plátano de Avilés I\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "lrc_002",
+      "name": "The Carob of Viguegicos",
+      "species": "Carob (Ceratonia siliqua)",
+      "story": "On an empty hillside near the coast, Murcia's tree law counts a carob 11.7 metres round, the largest girth of any tree in it. The next is its neighbour, at 11 metres. This one is only 5.5 metres tall. The list does not say whether that takes in several stems, as it easily can with an old carob.",
+      "how_to_recognise": "You can recognise it as the largest dark crown on a bare slope, low and wide. A second big carob stands about 40 metres to the west.",
+      "access": "Free. On open hillside in the Cañada de Ugéjar, near a footpath, in the coastal hills of Lorca.",
+      "location": {
+        "address": "Lorca, Murcia, Spain",
+        "latitude": 37.56991,
+        "longitude": -1.497716,
+        "neighbourhood": "Lorca"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 5.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 27, \"Garrofero de Viguegicos II\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "lrc_003",
+      "name": "The Stone Pine of Casa de Peseta",
+      "species": "Stone Pine (Pinus pinea)",
+      "story": "The thickest stone pine in Murcia's tree law, 4.7 metres round and 23 metres tall. It stands alone on the flat farmland of Altobordo, with a crown about 30 metres across.",
+      "how_to_recognise": "You can recognise it from the road as the one huge umbrella-shaped crown in the open field, on a trunk 4.7 metres round.",
+      "access": "Free to see. In a field at Altobordo, south of Lorca, near farm buildings. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Lorca, Murcia, Spain",
+        "latitude": 37.578244,
+        "longitude": -1.694447,
+        "neighbourhood": "Lorca"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 470,
+      "height_m": 23.1,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 178, \"Pino de la Casa de Peseta\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "lrc_004",
+      "name": "The Poplar of El Hortillo",
+      "species": "Lombardy Poplar (Populus nigra 'Italica')",
+      "story": "Floods have half buried this Lombardy poplar, and it kept growing. Lorca's own tree survey found a willow and several elms rooted in its hollow trunk. That survey measured 5.2 metres round and the law's list 6.1.",
+      "how_to_recognise": "You can recognise it by the hollow, half-buried trunk, five to six metres round. It stands on the left bank of the streambed as you walk up. A second old poplar stands about 100 metres further.",
+      "access": "Free. In the streambed of the Rambla del Hortillo, in the Sierra de la Torrecilla west of Lorca, about 2.5 kilometres on foot from the track.",
+      "location": {
+        "address": "Lorca, Murcia, Spain",
+        "latitude": 37.673565,
+        "longitude": -1.838486,
+        "neighbourhood": "Lorca"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. The point lies in closed streamside wood, so the aerial photograph does not show which crown it is.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://urbanismo.lorca.es/pdf/documentos/TOMO%20XIII%20CATALOGO%20DE%20ARBOLES%20MONUMENTALES.pdf",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 610,
+      "height_m": 29.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 226, \"Chopo del Hortillo I\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ],
+  "oldest_tree_id": "lrc_001"
+}
