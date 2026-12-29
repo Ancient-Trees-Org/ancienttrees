@@ -1,0 +1,58 @@
+{
+  "city": "Novigrad",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Novigrad is a small walled harbour town on the west coast of Istria, called Cittanova in Italian. Where the street called Gradska vrata, the town gate, leads into the old town, one hackberry fills the whole space between the houses. It is 22 metres tall and 4.2 metres round, and cafés have put their tables beneath and beside it. By local tradition it is only about 80 years old.",
+  "meta_description": "The great hackberry at the entrance to the old town of Novigrad, Istria: 22 metres tall, 4.2 metres round and said to be only 80 years old.",
+  "question_meta": "The great hackberry at the entrance to the old town of Novigrad, Istria: 22 metres tall, 4.2 metres round and said to be only 80 years old.",
+  "question_answer": "The great tree of Novigrad is the hackberry at the entrance to the old town. Local tradition makes it about 80 years old, young for a trunk 4.2 metres round.",
+  "question_context": "The hackberry stands in the street, so there is nothing to look for: you walk past it on the way into the old town. Hackberries grow well in towns on this coast, because they stand heat, stone and dry summers. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "Where is the great tree of Novigrad?",
+      "a": "In the street Gradska vrata, at the entrance to the old town."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "A Mediterranean hackberry, called ladonja in Istria."
+    }
+  ],
+  "hero_tree_id": "nvq_001",
+  "trees": [
+    {
+      "id": "nvq_001",
+      "name": "The Hackberry of Novigrad",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "At the gate of the old town of Novigrad, cars drive round a hackberry 22 metres tall. The trunk is 4.2 metres round, as thick as trees elsewhere in Istria that are said to be centuries old. Here they say it is 80.",
+      "how_to_recognise": "You can recognise it as the one big tree in the street, with a round crown 18 metres wide. It stands where Ulica Gradska vrata enters the old town.",
+      "access": "Free, always open: in the street at the entrance to the old town.",
+      "location": {
+        "address": "Novigrad, Croatia",
+        "latitude": 45.315486,
+        "longitude": 13.560942,
+        "neighbourhood": "Novigrad"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 9 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 80,
+      "age_max": 80,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 71, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "about 80 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 420,
+      "height_m": 22.0
+    }
+  ],
+  "oldest_tree_id": "nvq_001"
+}

@@ -1,0 +1,57 @@
+{
+  "city": "Slatina",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Slatina is a small town in Slavonia, in the north of Croatia near the river Drava. In its park stands a giant sequoia, a tree from the mountains of California, planted around 1890. It is 32.5 metres tall and protected as a natural monument, the only sequoia in the country with that status. The town has built a visitor centre and a playground around it, and in 2021 it was Croatia's Tree of the Year.",
+  "meta_description": "The giant sequoia of Slatina, Croatia: 32.5 metres tall, planted around 1890 and Croatia's Tree of the Year 2021.",
+  "question_meta": "The giant sequoia of Slatina, Croatia: 32.5 metres tall, planted around 1890 and Croatia's Tree of the Year 2021.",
+  "question_answer": "The great tree of Slatina is its giant sequoia, planted around 1890 and so about 136 years old. It stands in the park of EPIcentar Sequoia.",
+  "question_context": "In 2022 the sequoia stood for Croatia in the European Tree of the Year, and came eleventh with 26,225 votes. It is the reason the town made a new park, with a playground, a gazebo and a centre that tells about sequoias. Croatia protects single trees as natural monuments, and the state's register holds only about fifty entries for trees in the whole country. The entries give a name, a place and a date of protection, but no size and no age. Numbers on this page therefore come from the sources named with the tree, and where those disagree we say so. Ages of old trees are rarely measured. Most are handed down, or estimated from the trunk. Many old trees rot from the inside, so even a drill cannot always tell their years. A tape round the trunk at chest height and a new photograph help more than a guess at the age. If you visit, tell us how the tree looks today and what the sign beside it says, if there is one.",
+  "faq": [
+    {
+      "q": "How tall is the sequoia of Slatina?",
+      "a": "It is 32.5 metres tall, according to the county's tourist board."
+    },
+    {
+      "q": "Can you visit the sequoia?",
+      "a": "Yes. It stands in the park at Šetalište Julija Burgera 10."
+    }
+  ],
+  "hero_tree_id": "stq_001",
+  "trees": [
+    {
+      "id": "stq_001",
+      "name": "The Giant Sequoia of Slatina",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "A tree from California is the pride of a small town in Slavonia. The giant sequoia of Slatina was planted around 1890, when noble families wanted the newest trees in their parks; the Schaumburg-Lippes brought this one. It is 32.5 metres tall and the only protected sequoia in Croatia. In 2021 it was the country's Tree of the Year.",
+      "how_to_recognise": "You can recognise it by the straight, red-brown trunk and the narrow crown, 32.5 metres high. It stands in the park with the playground at the sequoia centre.",
+      "access": "Free to see: in the park of EPIcentar Sequoia, Šetalište Julija Burgera 10. The visitor centre keeps its own hours.",
+      "location": {
+        "address": "Slatina, Croatia",
+        "latitude": 45.700355,
+        "longitude": 17.704266,
+        "neighbourhood": "Slatina"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The tree's own node on OpenStreetMap.",
+      "verified_sources": [
+        "https://www.slavonija-podravina.hr/en/slatina-mammoth-sequoia-gigantea-and-sequoia-slatina-epicentre/",
+        "https://www.treeoftheyear.org/previous-years/2022/The-giant-sequoia-from-Slatina"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 134,
+      "age_max": 138,
+      "verify_notes": "Outside the Istrian catalogue; from its own sources. No visit report of 2026 found.",
+      "age_estimate": "planted around 1890",
+      "age_basis": "source",
+      "height_m": 32.5
+    }
+  ],
+  "oldest_tree_id": "stq_001"
+}

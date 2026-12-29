@@ -3523,13 +3523,15 @@
       "lng": 17.703969,
       "gps_as_published": "N 45°42'1.15'', E 17°42'14.29''",
       "source_url": "https://www.treeoftheyear.org/previous-years/2022/The-giant-sequoia-from-Slatina",
-      "status": "lead",
+      "status": "published",
       "nearest_published": {
         "id": "gst_001",
         "name": "Gupčeva lipa",
         "place": "Gornja Stubica",
         "km": 134.43
-      }
+      },
+      "mapped_as": "stq_001",
+      "mapped_by": "session 2026-12-29"
     },
     {
       "name": "The Giant Sequoia of the Collège Notre Dame de Bonlieu",
@@ -4026,13 +4028,15 @@
       "lng": 15.098928,
       "gps_as_published": "N 45°9'36.21'', E 15°5'56.14''",
       "source_url": "https://www.treeoftheyear.org/previous-years/2023/the-oak-from-dreznica-field",
-      "status": "lead",
+      "status": "published",
       "nearest_published": {
         "id": "prs_001",
         "name": "Jela Car",
         "place": "Perušić",
         "km": 48.31
-      }
+      },
+      "mapped_as": "ogq_001",
+      "mapped_by": "session 2026-12-29"
     },
     {
       "name": "The Heart of the Garden",

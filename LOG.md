@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-29 session: Istria, 36 old trees, and six more elsewhere in Croatia
+
+- **In the app after the next deploy, no web pages.** 42 new trees: 36 in Istria (34 in nine new places, two more in Pula) and one each in Slatina, Visoko, Nedelišće, Drežnica, Stubičke Toplice and Vrbovsko.
+- **The source**: the catalogue of great trees by the institute in Poreč, whose tables are CC BY. The trees are in Table S2, not S1. The names and ages come from its online catalogue, which states no licence, so only facts were taken.
+- **Ages**: not one is measured. Where a story gives an age it says it is local tradition. The 2,000 years told for the oak of Rogovići is only questioned in the story.
+- **Weak spots**: nobody has been on the spot, and none of the 42 has a photograph. The Istrian trees were measured in autumn 2022 and stood in the catalogue in May 2026. Three Istrian pins are approximate (Banki, Kosinožići pine, Rogovići) and both yews outside Istria. Access was read from maps and pictures; for the chestnut of Heki, Baredine and Stara Barbariga the owner is unknown and `access` says so. The plane of Nedelišće has its age from a search summary only.
+- **Also changed**: the hackberry of Medulin and the olive of Brijuni now carry their girths, and Pula's text no longer says there is no tree in Pula itself.
+- **Not looked at fully**: free photographs. Wikimedia refused most of the lookups, so that search still has to be done.
+- Left lying, with the reason: data/leads/_istria-register.json (35). Dedek, the oak of Maksimir in Zagreb, is on hold: it is reported fallen in May 2026.
+
 ## 2026-12-29 session: New Caledonia, our first 25 trees there
 
 - **In the app after the next deploy, no web pages.** 22 trees in Nouméa, picked from the 144 in the city's town plan, and three outside it: the Grand Kaori of about 1,000 years in the Rivière Bleue park (Yaté), the banyan that holds a prison wall in Prony, and the cathedral banyan of Farino.

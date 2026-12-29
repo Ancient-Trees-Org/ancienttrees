@@ -1,0 +1,266 @@
+{
+  "city": "Pazin",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Pazin lies in the middle of Istria, on the edge of a deep gorge, with hill villages all round it. The great trees stand in those villages. In Heki there is a chestnut of more than ten metres round, the thickest tree in Istria's catalogue. Gologorički Dol has an oak with a crown 36 metres wide, and Kašćerga a protected cypress among the graves. You need a car or a bicycle to get from one to the next.",
+  "meta_description": "The great trees around Pazin, Istria: the ten-metre chestnut of Heki, the wide oak of Gologorički Dol and the churchyard cypress of Kašćerga.",
+  "question_meta": "The great trees around Pazin, Istria: the ten-metre chestnut of Heki, the wide oak of Gologorički Dol and the churchyard cypress of Kašćerga.",
+  "question_answer": "The oldest tree near Pazin is probably the chestnut of Heki. It is 10.3 metres round, and local tradition gives it 700 to 900 years. Nobody has dated it.",
+  "question_context": "All of these trees stand in hamlets around Pazin, none in the town itself. The chestnut of Heki, the oak of Gologorički Dol and the Turkey oak of Mandalenčići are the three heaviest. The easiest to reach is the plane of Cerovlje, which grows in front of the railway station. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "What is the thickest tree in Istria?",
+      "a": "The chestnut of Heki, near Pazin, is the thickest in the Istrian catalogue, at 10.3 metres round."
+    },
+    {
+      "q": "Which old tree near Pazin can I reach by train?",
+      "a": "The plane of Cerovlje stands on the forecourt of Cerovlje railway station."
+    }
+  ],
+  "hero_tree_id": "pzi_001",
+  "trees": [
+    {
+      "id": "pzi_001",
+      "name": "The Chestnut of Heki",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "story": "When biologists came to measure this chestnut in 2022, they found a hen sitting on her eggs inside it. It is 10.3 metres round, the thickest tree in the catalogue of Istria's great trees, and only nine metres tall. People in the hamlet of Heki say it is 700 to 900 years old. Nobody has dated it.",
+      "how_to_recognise": "You can recognise it by the enormous, broken trunk under a low crown, more than ten metres round. It stands on the grass by the road through Heki.",
+      "access": "On a lawn beside the road through Heki. We do not know who owns the grass; the tree is seen from the road.",
+      "location": {
+        "address": "Heki, Croatia",
+        "latitude": 45.216252,
+        "longitude": 13.89046,
+        "neighbourhood": "Heki"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 56, health: good). The age is oral tradition written down by the catalogue, not a measurement. No age_min or age_max on purpose: the figure is a tradition or legend without a basis.",
+      "age_estimate": "700 to 900 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 1030,
+      "height_m": 9.0
+    },
+    {
+      "id": "pzi_002",
+      "name": "The Oak of Gologorički Dol",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "The crown of this downy oak reaches 36 metres across, wider than the tree is tall. Its trunk is six metres round, which it shares with the oak of Labin as the thickest oaks in the 2022 survey of Istria. In the village they give it 400 to 500 years.",
+      "how_to_recognise": "You can recognise it by the single straight trunk, six metres round, that splits into a fan of heavy limbs. It stands on open ground between the houses and the lane at Šepčići.",
+      "access": "Beside the lane at Šepčići, in Gologorički Dol. Houses stand close by, so keep to the lane and the open ground.",
+      "location": {
+        "address": "Gologorički Dol, Croatia",
+        "latitude": 45.242601,
+        "longitude": 14.041553,
+        "neighbourhood": "Gologorički Dol"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 400,
+      "age_max": 500,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 12, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "400 to 500 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 600,
+      "height_m": 20.0
+    },
+    {
+      "id": "pzi_003",
+      "name": "The Turkey Oak of Mandalenčići",
+      "species": "Turkey Oak (Quercus cerris)",
+      "story": "At 4.9 metres round this is the thickest Turkey oak in the catalogue of Istria's great trees; the next one measures 3.6. It is 24 metres tall and stands among the farmhouses of Mandalenčići, near Gračišće. Local people say it is more than 400 years old.",
+      "how_to_recognise": "You can recognise it by the deeply furrowed trunk, 4.9 metres round, with old sawn limbs high up. It stands where the lanes meet between the houses.",
+      "access": "Between the houses of Mandalenčići, beside the lane. Look at it from the lane.",
+      "location": {
+        "address": "Mandalenčići, Gračišće, Croatia",
+        "latitude": 45.198116,
+        "longitude": 13.981754,
+        "neighbourhood": "Mandalenčići, Gračišće"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 12 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 400,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 8, health: good). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "more than 400 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 490,
+      "height_m": 24.0
+    },
+    {
+      "id": "pzi_004",
+      "name": "The Station Plane of Cerovlje",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "story": "The railway station at Cerovlje has a plane tree taller than its own building. It is an oriental plane, 25 metres high and 5.05 metres round, and its crown hangs over the forecourt.",
+      "how_to_recognise": "You can recognise it by the pale, flaking trunk, about five metres round. It stands in front of the stone station building at Cerovlje.",
+      "access": "Free, always open: on the forecourt of Cerovlje railway station.",
+      "location": {
+        "address": "Cerovlje, Croatia",
+        "latitude": 45.276551,
+        "longitude": 14.013338,
+        "neighbourhood": "Cerovlje"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 11 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 11, health: excellent).",
+      "girth_cm": 505,
+      "height_m": 25.0,
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "October into November, when the crown turns copper"
+      }
+    },
+    {
+      "id": "pzi_005",
+      "name": "The Oak of Banki",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "The hamlet of Banki, near Tinjan, lives beside a downy oak five metres round. Its crown is 21 metres wide and nearly touches the roofs beside it. The survey of 2022 found it in excellent health.",
+      "how_to_recognise": "You can recognise it by the round, even crown over a trunk five metres round, with a ring of stones at its foot. It stands between the houses of Banki.",
+      "access": "In the hamlet of Banki, near the lanes. Keep to the lanes.",
+      "location": {
+        "address": "Banki, Tinjan, Croatia",
+        "latitude": 45.221461,
+        "longitude": 13.800932,
+        "neighbourhood": "Banki, Tinjan"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed by eye on a crown on the state's aerial photograph of 2022/23, 27 m from the catalogue's point. Which crown it is, is not certain.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 2, health: excellent).",
+      "girth_cm": 500,
+      "height_m": 15.0
+    },
+    {
+      "id": "pzi_006",
+      "name": "The Hackberry of Pamići",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "For centuries the heart of an Istrian village was a tree with a seat under it. Pamići still has both. Its hackberry is 4.2 metres round and about 20 metres tall, with a bench beside the trunk.",
+      "how_to_recognise": "You can recognise it by the smooth grey trunk, swollen at the foot, with a bench beside it. It stands on the grass at the edge of the yard in Pamići.",
+      "access": "On the grass at the edge of the hamlet of Pamići, near Žminj. Houses stand right beside it, so look from the lane.",
+      "location": {
+        "address": "Pamići, Žminj, Croatia",
+        "latitude": 45.161153,
+        "longitude": 13.877454,
+        "neighbourhood": "Pamići, Žminj"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 21 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 5, health: excellent).",
+      "girth_cm": 420,
+      "height_m": 20.0
+    },
+    {
+      "id": "pzi_007",
+      "name": "The Churchyard Cypress of Kašćerga",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "story": "Croatia has protected this single cypress by law since 1972. It stands among the gravestones beside the church of St Mark in Kašćerga, with the hills of central Istria behind it. It is only 8.5 metres tall and wider than it is high, which is rare for a cypress. The trunk is 2.45 metres round.",
+      "how_to_recognise": "You can recognise it by its shape: a broad, bushy cypress about as wide as it is tall. It stands among old gravestones beside St Mark's church.",
+      "access": "In the churchyard of St Mark in Kašćerga. A place of burial, so walk quietly.",
+      "location": {
+        "address": "Kašćerga, Croatia",
+        "latitude": 45.302998,
+        "longitude": 13.900621,
+        "neighbourhood": "Kašćerga"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 4 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef",
+        "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 36, health: excellent).",
+      "girth_cm": 245,
+      "height_m": 8.5,
+      "official_register": {
+        "name": "Registar zaštićenih područja, Croatia: KAŠĆERGA - ČEMPRES",
+        "url": "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      }
+    }
+  ]
+}
