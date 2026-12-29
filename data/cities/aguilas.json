@@ -130,6 +130,86 @@
           "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-28: The council's plaque at the fig's foot (Ayuntamiento de Águilas): Ficus macrophylla, popular name Ficus centenario, planted in 1915. A sign photograph, so it goes in the gallery behind the lead. Species seen: the plaque names Ficus macrophylla, Moreton Bay fig. Fits the description: the plaque names the tree as the Ficus centenario of this square, the name our page carries. Beside the photographs on the page: the new photograph shows only the plaque lying on the sandy bed, no trunk; the bed's sand matches the raised sandy bed under the fig on the page.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
+    },
+    {
+      "id": "agu_002",
+      "name": "The Carob of El Talayón",
+      "species": "Carob (Ceratonia siliqua)",
+      "story": "Carobs grow wide rather than high. This one did both. Murcia's tree law gives it 18 metres, about twice the usual height of the carobs on its list, on a trunk 9.1 metres round. It stands in a dry valley in the hills north of Cabo Cope.",
+      "how_to_recognise": "You can recognise it as the largest crown in the valley floor, on a trunk 9.1 metres round. It stands beside the track.",
+      "access": "Free. In the Barranco del Talayón, in the hills between Águilas and the coast of Calnegre. A footpath passes about ten metres away.",
+      "location": {
+        "address": "Águilas, Murcia, Spain",
+        "latitude": 37.555148,
+        "longitude": -1.527107,
+        "neighbourhood": "Águilas"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 910,
+      "height_m": 18.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 29, \"Garrofero del Talayón\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "agu_003",
+      "name": "The Almond of Cuesta de Gos",
+      "species": "Almond (Prunus dulcis)",
+      "story": "Almonds rarely grow thick. This one, in a dry field at Cuesta de Gos, is 3.9 metres round and 7.5 metres tall, the thickest in Murcia's tree law.",
+      "how_to_recognise": "You can recognise it by the trunk, 3.9 metres round, far thicker than the other almonds in the field.",
+      "access": "Free to see. In a field about 50 metres from a farm track at Cuesta de Gos, near the RM-D13. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Águilas, Murcia, Spain",
+        "latitude": 37.498566,
+        "longitude": -1.536579,
+        "neighbourhood": "Águilas"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 390,
+      "height_m": 7.5,
+      "best_time": {
+        "months": [
+          1,
+          2
+        ],
+        "kind": "flowers",
+        "label": "late January and February, when almonds blossom on bare branches"
+      },
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 236, \"Almendro de la Cuesta de Gos\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
     }
   ],
   "question_meta": "The Centenary Fig of Plaza de España in Águilas, a Moreton Bay fig planted in 1915: its history, where it stands and how to find it.",

@@ -1,0 +1,99 @@
+{
+  "city": "Cehegín",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Cehegín is an old hill town in the north-west of Murcia, between Bullas and Caravaca. The land around it is dry, with almonds, olives and vines, and big trees are rare enough to be landmarks. Two of them are on the region's list of monumental trees. One is the thickest eucalyptus of all, almost nine metres round, beside a farm pond. The other is a holm oak that an orchard was planted around.",
+  "meta_description": "The Eucalyptus of Ruipérez in Cehegín, Spain: 8.9 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Eucalyptus of Ruipérez in Cehegín, Spain: 8.9 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Cehegín is the Eucalyptus of Ruipérez, 8.9 metres round.",
+  "question_context": "The two trees are in opposite directions, so this is a trip by car. The eucalyptus of Ruipérez stands east of the town, near the road RM-B26 and close to the border with Mula. Eucalyptus came to Spain from Australia in the nineteenth century, and it was often planted beside water. This one stands at a farm pond, and the pond is private. The holm oak of La Atalaya stands south of the town, on a small island of grass between rows of orchard trees. Holm oaks, called carrascas here, once covered much of these hills. Single ones were kept in the fields for their shade and their acorns. Both trees can be seen from farm tracks. Do not walk into the crops, and leave gates as you find them. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Eucalyptus of Ruipérez?",
+      "a": "Free to see. Next to a farm pond about 60 metres from the RM-B26. The land around it is farmed, so look from the track."
+    },
+    {
+      "q": "How big is the Eucalyptus of Ruipérez?",
+      "a": "The region's tree law of 2016 lists it at 8.9 metres round and 27 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "ceh_001",
+  "trees": [
+    {
+      "id": "ceh_001",
+      "name": "The Eucalyptus of Ruipérez",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "story": "The thickest eucalyptus in Murcia's tree law, 8.9 metres round and 27 metres tall. It stands beside a farm pond in the dry country east of Cehegín.",
+      "how_to_recognise": "You can recognise it by the enormous trunk, 8.9 metres round. It stands at the corner of a farm pond.",
+      "access": "Free to see. Next to a farm pond about 60 metres from the RM-B26. The land around it is farmed, so look from the track.",
+      "location": {
+        "address": "Cehegín, Murcia, Spain",
+        "latitude": 38.103012,
+        "longitude": -1.628262,
+        "neighbourhood": "Cehegín"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 890,
+      "height_m": 27.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 73, \"Eucalipto de Ruipérez\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "ceh_002",
+      "name": "The Holm Oak of La Atalaya",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "The orchard was laid out around this tree. It is a holm oak five metres round and 14 metres tall, on a small island of grass among rows of young trees.",
+      "how_to_recognise": "You can recognise it as the one great dark crown on a patch of grass between the orchard rows, on a trunk five metres round.",
+      "access": "Free to see. Farm tracks through the orchards at La Atalaya pass close by. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Cehegín, Murcia, Spain",
+        "latitude": 37.978302,
+        "longitude": -1.798892,
+        "neighbourhood": "Cehegín"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 500,
+      "height_m": 14.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 263, \"Carrasca de la Atalaya\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}

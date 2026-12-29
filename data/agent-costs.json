@@ -17967,6 +17967,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write",
+      "target": "murcia register",
+      "tokens": 380000,
+      "trees": 51,
+      "note": "Estimate; the session was summarised halfway, so there is no exact count. No agents. About 7,500 a tree. No photographs. Looking at about 105 aerial images and the 13 new place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
       "target": "wallonia",
       "tokens": 420000,
       "trees": 42,
