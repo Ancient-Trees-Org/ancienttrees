@@ -4579,6 +4579,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NajevskaLipa1.JPG?width=1280": {
+   "base": "crk_001-the-najevnik-lime",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crh_001-the-crowhurst-yew.jpg": {
    "base": "crh_001-the-crowhurst-yew",
    "widths": [
@@ -6929,6 +6935,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/02/Big_tree.jpg": {
    "base": "gis_001-the-big-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Javor_nad_mojsko_drago_1.jpg?width=1280": {
+   "base": "gtj_001-the-sycamore-above-mojska-draga",
    "widths": [
     500
    ]
@@ -11382,6 +11394,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Maribor%2C_Stara_trta_%283%29.jpg?width=1280": {
+   "base": "mbo_001-the-old-vine-of-maribor",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mbw_001-the-market-bosworth-yew.jpg": {
    "base": "mbw_001-the-market-bosworth-yew",
    "widths": [
@@ -13312,6 +13330,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleonov_hrast_1.jpg?width=1280": {
+   "base": "olk_001-napoleon-s-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/obc_001-the-fairchild-oak-0adac3f1.jpg": {
    "base": "obc_001-the-fairchild-oak-0adac3f1",
    "widths": [
@@ -14273,6 +14297,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/pmc_001-pepper-tree-of-eighth-street.jpg": {
+   "base": "pmc_001-pepper-tree-of-eighth-street",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pbo_001-giant-sequoia-of-the-orton-hall-avenue.jpg": {
    "base": "pbo_001-giant-sequoia-of-the-orton-hall-avenue",
    "widths": [
@@ -14721,6 +14751,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/89/Platan_javorolist%C3%BD%2C_park_Jezerka%2C_Nusle.jpg": {
    "base": "prg_021-the-plane-of-jezerka-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Erazmova_lipa_v_Predjami_1.jpg?width=1280": {
+   "base": "pdj_001-the-lime-of-erasmus",
    "widths": [
     500
    ]
@@ -16600,6 +16636,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Strane%2C_najstarej%C5%A1a_Tisa_v_Sloveniji.jpg?width=1280": {
+   "base": "snx_001-the-yew-of-strane",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/629757452/medium.jpg": {
    "base": "stg_001-the-ginkgos-of-place-de-la-r-publique",
    "widths": [
@@ -17911,6 +17953,12 @@
     500
    ]
   },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Hrast-Trdkova.JPG?width=1280": {
+   "base": "tdk_001-the-sessile-oak-of-trdkova",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f9/275%2C_Lipsk%C3%A9ho_lipy_-_lipy_z_dia%C4%BEky_2.jpg": {
    "base": "tst_001-lipsk-s-lindens",
    "widths": [
@@ -18937,6 +18985,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lodewijkslinde_bij_Kasteel_Vorden.jpg": {
    "base": "vrd_001-the-lodewijkslinde-of-vorden",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Vrba_lipa.JPG?width=1280": {
+   "base": "vbz_001-the-village-lime-of-vrba",
    "widths": [
     500
    ]
@@ -20077,54 +20131,6 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0d/D%C4%85b_Franciszek%2C_Park_%C5%BBywiecki%2C_%C5%BBywiec_01.jpg": {
    "base": "zyw_001-d-b-franciszek-the-franciszek-oak",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/NajevskaLipa1.JPG?width=1280": {
-   "base": "crk_001-the-najevnik-lime",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Javor_nad_mojsko_drago_1.jpg?width=1280": {
-   "base": "gtj_001-the-sycamore-above-mojska-draga",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Maribor%2C_Stara_trta_%283%29.jpg?width=1280": {
-   "base": "mbo_001-the-old-vine-of-maribor",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleonov_hrast_1.jpg?width=1280": {
-   "base": "olk_001-napoleon-s-oak",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Erazmova_lipa_v_Predjami_1.jpg?width=1280": {
-   "base": "pdj_001-the-lime-of-erasmus",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Strane%2C_najstarej%C5%A1a_Tisa_v_Sloveniji.jpg?width=1280": {
-   "base": "snx_001-the-yew-of-strane",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Hrast-Trdkova.JPG?width=1280": {
-   "base": "tdk_001-the-sessile-oak-of-trdkova",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Vrba_lipa.JPG?width=1280": {
-   "base": "vbz_001-the-village-lime-of-vrba",
    "widths": [
     500
    ]
