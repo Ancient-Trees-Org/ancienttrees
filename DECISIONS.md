@@ -4,6 +4,10 @@
 
 Hidde, on the list of 37 with how sure we were of each: "Alle 37 erin". That includes the seven with thin proof that they still stand (Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo, Yakusho-ji); their pages say no recent photograph was found. App first, and Japan is not open for more.
 
+## 2026-12-29: every register the world search found gets its own run, and we ask for the closed ones
+
+Hidde, on the table of overlooked registers: "alle nieuwe registers die je hebt gevonden hierboven, allemaal, zou je daar voor allemaal 1 aparte chat kunnen beginnen. Waar je dus kwalitatief met een nieuwe hoop bomen komt", with "elk land tot minstens 100 bomen" as the direction, good trees only. On a register without exact points (Buenos Aires): "Ook al weet je niet de precieze plek, zeg gewoon dat je niet de precieze plek weet", so `location_precision` says it. Opened: Latvia, Bulgaria, Belgium, France, Colombia, Argentina, Switzerland, Australia, New Caledonia, United Kingdom; each closes after its run. For the registers that need permission he said to check twice whether that is really so and then: "stuur maar gewoon een mail, dat kun je wel".
+
 ## 2026-12-29: Norway and South Korea once more, from their national registers
 
 Hidde: "ja start noorwegen en zuid-korea", on the proposal to pick the best trees out of the two registers that are national and open. Norway stood at 47 trees and South Korea at 67. About 300k tokens each, app first, and both close again after their run.
