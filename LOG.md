@@ -9,6 +9,15 @@
 - **Short of the aim** of about 8 each, on purpose: Leeds has 4, because the old oaks of Harewood, Roundhay and Temple Newsam have no spot anybody wrote down. Birmingham has 6 and Manchester 7.
 - **Not certain:** the last proof that the Elmdon chestnut lives is a photograph of November 2020. That the oak photographed in Moseley Bog is the 300-year-old one the Wildlife Trust names is likely, not stated. Titles were written by AI and not read by native speakers.
 - What was left out waits with its reason in data/leads/ (birmingham-uk, leeds, liverpool, manchester). The United Kingdom is closed again in findable.py. No press work, no mails. About 420k tokens by estimate, over the 350k asked for.
+## 2026-12-29 session: Bern, Lucerne and Lugano, 15 new trees in the app
+
+- **New in the app**: Bern is new with 5 trees, Lugano new with 4, Lucerne from 1 to 7. Titles are in nine languages. They are app first, so no web page.
+- **The three best**: the elm of the Vögeligärtli in Lucerne (33 metres tall and 5 round, near the station, after eight large elms died there in 2022), the weeping beech of Dreilindenpark in Lucerne (wider than it is tall), the four planes of Parco Ciani in Lugano that hang out over the lake.
+- **Why December found nothing**: it concluded Bern and Lucerne had no public tree list. Both cities publish theirs as open data, and tree surveyors measured the big trees of Lugano in 2012 with GPS points. 13 of the 15 pins are confirmed on the aerial photograph of 2024.
+- **No photographs.** One plane in Parco Ciani has a usable picture, but its GPS is 26 metres from ours, so it may be the tree beside it. All 15 wait for readers.
+- **Thin**: the California bay at Villa Saroli was last recorded in 2012, and its story says so. Lucerne's measurements are from June 2021, because the city's download did not answer.
+- **Left out**: the thickest tree in Switzerland (14.48 metres, in Lucerne), because nobody says where it stands; a poplar of 8.25 metres and four sequoias in Lucerne, between private gardens; several oaks in Bern whose exact trunk we cannot point out; the big sequoia on Lugano's lakefront, no exact spot. All are in data/leads. Bern stopped at 5, not 8, and Winterthur was not started.
+- Switzerland is closed again for own research. About 560k tokens, over the 300k asked for.
 
 ## 2026-12-29 session: South Africa, 24 new trees in the app
 

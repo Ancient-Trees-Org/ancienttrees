@@ -15,6 +15,25 @@
   {
    "name": "Brusino-Arsizio chestnuts (Gigante del Grotto dell'Alpe, 10.66 m girth per Azione 2026-05-07, 12 m tall)",
    "reason": "In WSL overview PDF (2 trees, scheda numbers in out/tmp/wsl.txt). Outside the 30-minute public-transport radius (ferry plus bus), so not Lugano; could seed a Brusino or Monte San Giorgio lead."
+  },
+  {
+   "name": "Eucalyptus of Villa Heleneum",
+   "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+   "latitude": 46.000682,
+   "longitude": 8.983201,
+   "register_girth_cm": 230,
+   "reason": "Pro Arbora 2012, 16 m; no sign of life since and small for its kind."
+  },
+  {
+   "name": "Chestnut, box elder and plane of Parco Ciani",
+   "latitude": 46.005233,
+   "longitude": 8.957149,
+   "reason": "Pro Arbora 2012: chestnut 325 cm, box elder 325 cm (46.004691, 8.957105), plane 473 cm (46.003344, 8.960279); lesser neighbours of the published ones."
+  },
+  {
+   "name": "Giant sequoia on the lakefront towards Paradiso",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "reason": "ticino.ch calls it the most majestic tree of the city, after the Washington monument near the former Villa Tanzina. No point or size found and not made out on the aerial photograph."
   }
  ],
  "blocked": [
@@ -23,5 +42,5 @@
    "reason": "Chestnuts felled late 2024 (old and dying, replaced by 58 silver lindens); spruce cut end of September 2025 (tio.ch)."
   }
  ],
- "notes": "Verify pass 2026-12-10: no cantonal open list of monumental trees found beyond the WSL chestnut census; Parco Ciani and Parco San Michele pages (patrimonio.luganocultura.ch) name no individual trees. 0 trees verified."
+ "notes": "Verify pass 2026-12-10: no cantonal open list of monumental trees found beyond the WSL chestnut census; Parco Ciani and Parco San Michele pages (patrimonio.luganocultura.ch) name no individual trees. 0 trees verified. 2026-12-29: Pro Arbora (proarbora.it, schede-como 225 to 234) measured ten trees or groups in Lugano on 24-07-2012 with GPS points; four published, lgn_001 to lgn_004. Its horse chestnut (380 cm) shares the point of the great plane, so its place is unclear."
 }
