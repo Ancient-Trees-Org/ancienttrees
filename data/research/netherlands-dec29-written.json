@@ -1,0 +1,1118 @@
+[
+ {
+  "slug": "mantinge",
+  "id": "mtg_001",
+  "name": "The Old Pine of Mantingerzand",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "roughly 180 years",
+  "age_min": 176,
+  "age_max": 186,
+  "age_basis": "source",
+  "girth_cm": 254,
+  "height_m": 7,
+  "location": {
+   "address": "Mantingerzand nature reserve, Mantinge",
+   "latitude": 52.789255,
+   "longitude": 6.614864,
+   "neighbourhood": "Midden-Drenthe, Drenthe"
+  },
+  "location_site": null,
+  "story": "A magazine already called this pine De Oude Den, the old pine, a hundred years ago. It seeded itself in drifting sand that was never farmed, and Natuurmonumenten bought the ground in 1920.\n\nWind has broken its branches again and again, and each time a side branch took over and grew towards the light. That is where the crooked shape comes from. It is only about seven metres high, and was probably growing here by the 1840s.",
+  "how_to_recognise": "You can recognise it by its crooked branches and low crown, about seven metres high on a trunk 2.54 metres round. It stands beside a path among the dips and ridges of the Mantingerzand.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694841&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694841&outFields=*&f=json"
+  },
+  "access": "Free. A path in the nature reserve passes close to the tree.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1694841, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1694841, status 3 (monumental, not dead). Last inspected 2026-10-06, condition: Redelijk. Planted band 1840-1850. Visitable: ja, owner category overig."
+ },
+ {
+  "slug": "roden",
+  "id": "rdx_001",
+  "name": "The Wodan Oak of Mensinge",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 230 to 300 years",
+  "age_min": 230,
+  "age_max": 300,
+  "age_basis": "source",
+  "girth_cm": 527,
+  "height_m": 19,
+  "location": {
+   "address": "Mensingeweg, on the road towards Lieveren, edge of the Mensingebos, Roden",
+   "latitude": 53.124732,
+   "longitude": 6.444266,
+   "neighbourhood": "Noordenveld, Drenthe"
+  },
+  "location_site": null,
+  "story": "One of the lowest branches of this oak is thicker than many tree trunks and reaches across the whole road. The forestry service calls it the thickest oak in Drenthe, at 5.27 metres round, and people here know it as the Wodan Oak or simply De Dikke Boom, the fat tree.\n\nIts wide crown shows that it grew up in the open and not in a wood. It once belonged to the manor of Mensinge and is thought to be close to 300 years old. In 2024 the crown was carefully made smaller to take weight off it, and in August 2026 the register's inspector found it responding well.",
+  "how_to_recognise": "You can recognise it by the low branch that spans the road and by the trunk, 5.27 metres round. It stands at the edge of the Mensingebos, between the footpath and the road to Lieveren.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688104&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688104&outFields=*&f=json"
+  },
+  "access": "Free. The tree stands between the footpath and the road.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1688104, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1688104, status 3 (monumental, not dead). Last inspected 2026-08-05, condition: Redelijk. Planted band 1750-1800. Visitable: ja, owner category staatsbosbeheer."
+ },
+ {
+  "slug": "almere",
+  "id": "alm_001",
+  "name": "The Homerus Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "roughly 100 to 115 years",
+  "age_min": 100,
+  "age_max": 116,
+  "age_basis": "source",
+  "girth_cm": 350,
+  "height_m": 19,
+  "location": {
+   "address": "Homerusplein, Almere Poort, Almere",
+   "latitude": 52.356904,
+   "longitude": 5.153646,
+   "neighbourhood": "Almere Poort, Flevoland"
+  },
+  "location_site": null,
+  "story": "The oldest tree in Almere is older than the city, and older than the land under it. This plane stood for about eighty years on the market square of Valkenswaard in Brabant, in front of the church. The story goes that the priest saved it from being cut for firewood in the war.\n\nWhen that square was rebuilt in 2004 the tree had to go. It spent ten years at a nursery in Sint-Oedenrode and was brought here by special transport in December 2014.",
+  "how_to_recognise": "You can recognise it by its size: it is by far the largest tree on the Homerusplein, 19 metres high with a trunk 3.5 metres round.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696903&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696903&outFields=*&f=json"
+  },
+  "access": "Free, on a public square.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1696903, status 3 (monumental, not dead). Last inspected 2025-08-03, condition: Goed. Planted band 1910-1920. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "dokkum",
+  "id": "dok_001",
+  "name": "The Mulberry of the Grote Kerk",
+  "species": "Black Mulberry (Morus nigra)",
+  "age_estimate": "roughly 275 to 325 years",
+  "age_min": 276,
+  "age_max": 326,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Kerkstraat, south wall of the Grote or Sint-Martinuskerk, Dokkum",
+   "latitude": 53.326596,
+   "longitude": 5.998156,
+   "neighbourhood": "Noardeast-Fryslân, Friesland"
+  },
+  "location_site": null,
+  "story": "This black mulberry against the south wall of Dokkum's great church was planted between 1700 and 1750 and still carries plenty of fruit. In the 1970s it threatened to tear itself apart, so in 1981 it was given props and steel ties, which have held ever since.\n\nThe church behind it dates from around 1590 and stands on foundations that go back to the tenth century.",
+  "how_to_recognise": "You can recognise it by the props and steel ties that hold up its old limbs. It stands close against the south wall of the Sint-Martinuskerk, on the Kerkstraat side.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678502&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678502&outFields=*&f=json"
+  },
+  "access": "Free, beside the street along the church.",
+  "best_time": {
+   "months": [
+    8
+   ],
+   "kind": "fruit",
+   "label": "August, when the mulberries ripen"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1678502, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1678502, status 3 (monumental, not dead). Last inspected 2024-06-22, condition: Redelijk. Planted band 1700-1750. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "appelscha",
+  "id": "aps_001",
+  "name": "The Buried Oak of the Bosberg",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 275 to 325 years",
+  "age_min": 276,
+  "age_max": 326,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": 30,
+  "location": {
+   "address": "Top of the Bosberg, Bosberg 2a, Appelscha",
+   "latitude": 52.951207,
+   "longitude": 6.341513,
+   "neighbourhood": "Ooststellingwerf, Friesland"
+  },
+  "location_site": null,
+  "story": "The story in Appelscha was always that the oaks leaning away from each other on top of the Bosberg were one giant tree, buried by the sand. In 2015 the DNA was tested, and the two stems turned out to be identical.\n\nThe Bosberg is a drift dune twenty metres high, and the stems meet somewhere deep inside it. A tree is already mentioned at this spot on maps from 1767. Storm Eunice hit the oak hard in February 2022 and broke out the southern part, but two stems still stand.",
+  "how_to_recognise": "You can recognise it by two oak stems that lean away from each other at the very top of the Bosberg, beside the lookout tower. They are thin for their age because the real trunk is under the sand.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696447&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696447&outFields=*&f=json"
+  },
+  "access": "Free. Paths and steps climb the hill from the car park.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1696447, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1696447, status 3 (monumental, not dead). Last inspected 2022-09-19, condition: Matig. Planted band 1700-1750. Visitable: ja, owner category staatsbosbeheer."
+ },
+ {
+  "slug": "oentsjerk",
+  "id": "ojk_001",
+  "name": "The Oak at the Horse Grave",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 200 years",
+  "age_min": 196,
+  "age_max": 206,
+  "age_basis": "source",
+  "girth_cm": 372,
+  "height_m": 22,
+  "location": {
+   "address": "Heemstrapark, north side, Rengersweg 64, Oentsjerk",
+   "latitude": 53.253084,
+   "longitude": 5.896759,
+   "neighbourhood": "Tytsjerksteradiel, Friesland"
+  },
+  "location_site": null,
+  "story": "Next to this oak lies a horse. It carried Colonel Willem Hendrik Heemstra across the Berezina when Napoleon's army fled Russia, and he gave it a grave in his park in Friesland to thank it for his life.\n\nThe oak dates from about the same time and may have been planted with the grave. It is 3.72 metres round, with a crown that has grown to one side.",
+  "how_to_recognise": "You can recognise it by the horse's grave beside it and by its crown, which has grown to one side. It stands on the north side of the Heemstrapark.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695182&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695182&outFields=*&f=json"
+  },
+  "access": "Free, beside a path in the park.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1695182, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1695182, status 3 (monumental, not dead). Last inspected 2025-04-16, condition: Redelijk. Planted band 1820-1830. Visitable: ja, owner category publiekrechtelijke organisatie."
+ },
+ {
+  "slug": "oentsjerk",
+  "id": "ojk_002",
+  "name": "The Oak of Stania State",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 275 to 325 years",
+  "age_min": 276,
+  "age_max": 326,
+  "age_basis": "source",
+  "girth_cm": 443,
+  "height_m": 20,
+  "location": {
+   "address": "Stania State estate, Rengersweg 98b, Oentsjerk",
+   "latitude": 53.257143,
+   "longitude": 5.898843,
+   "neighbourhood": "Tytsjerksteradiel, Friesland"
+  },
+  "location_site": null,
+  "story": "This may be the oldest oak in Friesland, planted between 1700 and 1750 by the national register's estimate. It was already well grown when Lucas Pieters Roodbaard redrew the park around it in the nineteenth century, with its curved ponds and winding paths.\n\nThe trunk is 4.43 metres round. The oak at the horse grave is about five hundred metres to the south.",
+  "how_to_recognise": "You can recognise it by the heavy trunk, 4.43 metres round. It stands to the right of the country house as you face it, beside the pond and the footpath.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682959&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682959&outFields=*&f=json"
+  },
+  "access": "Free, beside a footpath on the estate.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1682959, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1682959, status 3 (monumental, not dead). Last inspected 2025-04-16, condition: Redelijk. Planted band 1700-1750. Visitable: ja, owner category staatsbosbeheer."
+ },
+ {
+  "slug": "barneveld",
+  "id": "bvd_001",
+  "name": "The Minister's Cypress",
+  "species": "Bald Cypress (Taxodium distichum)",
+  "age_estimate": "roughly 225 to 275 years",
+  "age_min": 226,
+  "age_max": 276,
+  "age_basis": "source",
+  "girth_cm": 512,
+  "height_m": 23,
+  "location": {
+   "address": "Nieuwe Markt, by the car park of the Veluwehal, Barneveld",
+   "latitude": 52.14166,
+   "longitude": 5.584928,
+   "neighbourhood": "Barneveld, Gelderland"
+  },
+  "location_site": null,
+  "story": "The oldest bald cypress in the Netherlands, by the national register's account, stands next to a car park. In the 1790s this was probably the garden of the minister Jacobus Mensinga, and a mayor of Barneveld later wrote that Mensinga had planted it with, among other things, cedars. That name was then also used for bald cypresses, which is why the tree is dated to about 1793.\n\nIt is 5.12 metres round and 23 metres high, and was in good health at its check in August 2025.",
+  "how_to_recognise": "You can recognise it by its soft needles, which turn rust brown and fall in autumn, and by the trunk, 5.12 metres round. It stands on the grass between the Veluwehal and the car park.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682661&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682661&outFields=*&f=json"
+  },
+  "access": "Free, on a lawn beside the car park.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "November, when the needles turn rust brown"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1682661, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1682661, status 3 (monumental, not dead). Last inspected 2025-08-06, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "beltrum",
+  "id": "blr_001",
+  "name": "The Chestnut of Beltrum",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "about 173 years",
+  "age_min": 173,
+  "age_max": 173,
+  "age_basis": "source",
+  "girth_cm": 709,
+  "height_m": 17,
+  "location": {
+   "address": "By the Catholic church, corner of Dorpsstraat and Meester Nelissenstraat, Beltrum",
+   "latitude": 52.067099,
+   "longitude": 6.563097,
+   "neighbourhood": "Berkelland, Gelderland"
+  },
+  "location_site": null,
+  "story": "In 2008 this sweet chestnut won a contest for the tree with the X factor, and the mayor came to hand over the prize, with music. It was planted in 1853, when the parish garden was laid out shortly after the church was built.\n\nIt is now 7.09 metres round, which is a great deal for a tree of that age. The square was closed to cars around 2007 and a bench was built round the trunk. Its neighbour, a copper beech just as old, was felled in 2018.",
+  "how_to_recognise": "You can recognise it by the bench built all the way round its trunk, which is 7.09 metres round. It stands on the square in front of the Catholic church.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684328&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684328&outFields=*&f=json"
+  },
+  "access": "Free, on the church square.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1684328, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1684328, status 3 (monumental, not dead). Last inspected 2025-01-08, condition: Goed. Planted band 1850-1860. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "vorden",
+  "id": "vrd_002",
+  "name": "The Giant Oak of Vorden",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 250 to 260 years",
+  "age_min": 250,
+  "age_max": 260,
+  "age_basis": "source",
+  "girth_cm": 730,
+  "height_m": 24,
+  "location": {
+   "address": "In the meadow by Kasteel Vorden, Vorden",
+   "latitude": 52.101365,
+   "longitude": 6.327173,
+   "neighbourhood": "Bronckhorst, Gelderland"
+  },
+  "location_site": null,
+  "story": "When a huge branch broke off this oak in August 2008, somebody counted the rings: 211 of them, two metres out from the trunk. So that branch alone began in 1797, and the oak itself is thought to have sprouted around 1770.\n\nIt was 5.45 metres round in 1934 and is 7.30 metres now. When the estate was sold in 1975 the meadow went to the farmer, but the foundation Geldersch Landschap bought the small patch the oak stands on.",
+  "how_to_recognise": "You can recognise it by its place: a single huge oak, 24 metres high, alone in the middle of the meadow near Kasteel Vorden.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680575&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680575&outFields=*&f=json"
+  },
+  "access": "The oak stands alone in a farmed meadow. See it from the edge of the field and stay out of the crop.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1680575, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1680575, status 3 (monumental, not dead). Last inspected 2025-12-04, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category natuurbeschermingsorganisatie."
+ },
+ {
+  "slug": "hemmen",
+  "id": "hmm_001",
+  "name": "The Knobbly Plane of Hemmen",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "roughly 225 to 275 years",
+  "age_min": 226,
+  "age_max": 276,
+  "age_basis": "source",
+  "girth_cm": 833,
+  "height_m": 33,
+  "location": {
+   "address": "Castle park, east side of the pond, Hemmen",
+   "latitude": 51.934601,
+   "longitude": 5.697573,
+   "neighbourhood": "Overbetuwe, Gelderland"
+  },
+  "location_site": null,
+  "story": "No plane with a single trunk in the Netherlands is thicker than this one, according to the national register: 8.33 metres round, partly thanks to an enormous knob on the trunk. It is 33 metres high and hollow, and in August 2026 its inspector still called its condition excellent.\n\nThe country house it belonged to was built in 1757, after fire took the old castle, and the plane probably dates from the same period. That house was destroyed in the Second World War. The tree was spared.",
+  "how_to_recognise": "You can recognise it by the enormous knob on its trunk, which is 8.33 metres round. It stands on the east side of the pond. The park's other famous plane, the Kabouterboom, is an oriental plane and very hollow.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686784&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686784&outFields=*&f=json"
+  },
+  "access": "Free, in the old castle park. A footpath runs nearby.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1686784, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1686784, status 3 (monumental, not dead). Last inspected 2026-08-06, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category stichting."
+ },
+ {
+  "slug": "bergharen",
+  "id": "bgh_001",
+  "name": "The Holy Lime of Bergharen",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "roughly 325 to 425 years",
+  "age_min": 326,
+  "age_max": 426,
+  "age_basis": "source",
+  "girth_cm": 523,
+  "height_m": 22,
+  "location": {
+   "address": "Kapelberg, by the chapel of Mary, Bergharen",
+   "latitude": 51.855648,
+   "longitude": 5.675403,
+   "neighbourhood": "Wijchen, Gelderland"
+  },
+  "location_site": null,
+  "story": "This lime blew over in 1964 and simply grew back from its own stump. It is known as the holy lime, or Heilig Bumke, and stands beside the chapel of Mary on the Kapelberg, where people have tied ribbons to the trees.\n\nThe national register dates the original tree to the seventeenth century. What stands here today is 22 metres high and in good health.",
+  "how_to_recognise": "You can recognise it by its base, where the new tree has grown up out of the old stump. It stands on the Kapelberg, on the wooded side of the chapel of Mary.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1677841&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1677841&outFields=*&f=json"
+  },
+  "access": "Free, on the wooded hill beside the chapel. A track leads up to it.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1677841, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1677841, status 3 (monumental, not dead). Last inspected 2026-05-19, condition: Goed. Planted band 1600-1700. Visitable: ja, owner category religieuze instantie."
+ },
+ {
+  "slug": "slochteren",
+  "id": "slx_001",
+  "name": "The Twin Oak of the Fraeylemaborg",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 225 to 275 years",
+  "age_min": 226,
+  "age_max": 276,
+  "age_basis": "source",
+  "girth_cm": 650,
+  "height_m": 20,
+  "location": {
+   "address": "South side of the Fraeylemaborg estate, Hoofdweg 30, Slochteren",
+   "latitude": 53.214655,
+   "longitude": 6.809423,
+   "neighbourhood": "Midden-Groningen, Groningen"
+  },
+  "location_site": null,
+  "story": "The thickest oak in the province of Groningen is really two. Both were planted at the same time, so close together that they grew into one trunk, now 6.5 metres round.\n\nThey date from the eighteenth century and stand in the park of the Fraeylemaborg, a manor house that is more than seven hundred years old. About ten metres up is an old wound where woodpeckers have made their holes. Around 2024 a heavy limb came down on a calm sunny day, but the oak is still in good condition.",
+  "how_to_recognise": "You can recognise it by its double trunk, two oaks grown into one, 6.5 metres round. It stands on the south side of the park, beside the path.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1689478&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1689478&outFields=*&f=json"
+  },
+  "access": "Free, beside a path in the park of the Fraeylemaborg.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1689478, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1689478, status 3 (monumental, not dead). Last inspected 2026-05-16, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category stichting."
+ },
+ {
+  "slug": "heiligerlee",
+  "id": "hgl_001",
+  "name": "The Poplar of the Battlefield",
+  "species": "Canadian Poplar (Populus x canadensis)",
+  "age_estimate": "about 153 years, by local account",
+  "age_min": 150,
+  "age_max": 156,
+  "age_basis": "source",
+  "girth_cm": 651,
+  "height_m": 33,
+  "location": {
+   "address": "Graaf Adolf van Nassaupark, Provincialeweg, Heiligerlee",
+   "latitude": 53.1567,
+   "longitude": 7.002537,
+   "neighbourhood": "Oldambt, Groningen"
+  },
+  "location_site": null,
+  "story": "This poplar stands where the Dutch war of independence began. The Battle of Heiligerlee was fought in 1568, and Count Adolf of Nassau died in it. The monument to him went up in 1873, and local people say the poplar was planted at the same time.\n\nThat makes it very old for a poplar. It is 33 metres high and at its last measurement was 6.51 metres round. The register has never been sure whether it is a Canadian or a true black poplar.",
+  "how_to_recognise": "You can recognise it by its height, 33 metres, and a trunk about 6.5 metres round. It stands beside the path in the park of the Graaf Adolf monument.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686433&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686433&outFields=*&f=json"
+  },
+  "access": "Free, beside a path in the park.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1686433, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1686433, status 3 (monumental, not dead). Last inspected 2026-09-22, condition: Matig. Planted band 1870-1880. Visitable: ja, owner category overige staat."
+ },
+ {
+  "slug": "oude-pekela",
+  "id": "odp_001",
+  "name": "The Beech That Ate a Grave",
+  "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+  "age_estimate": "roughly 180 years",
+  "age_min": 176,
+  "age_max": 186,
+  "age_basis": "source",
+  "girth_cm": 322,
+  "height_m": 10,
+  "location": {
+   "address": "Beside the Wedderwegkerk, Hendrik Westerstraat 114, Oude Pekela",
+   "latitude": 53.102299,
+   "longitude": 7.011071,
+   "neighbourhood": "Pekela, Groningen"
+  },
+  "location_site": {
+   "name": "Churchyard of the Wedderwegkerk",
+   "radius_m": 30
+  },
+  "story": "This weeping beech is swallowing a grave. It was planted beside a row of tombs from the 1840s, and its trunk has grown round the headstone and the iron fence until most of both has disappeared into the wood.\n\nIt stands on the oldest part of the churchyard of the Wedderwegkerk, a church from 1683, and is 3.22 metres round.",
+  "how_to_recognise": "You can recognise it by the iron fence and the gravestone that run straight into its trunk. It stands on the south side of the church.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685184&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685184&outFields=*&f=json"
+  },
+  "access": "Free, in the old churchyard beside the church.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1685184, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1685184, status 3 (monumental, not dead). Last inspected 2024-07-23, condition: Goed. Planted band 1840-1850. Visitable: ja, owner category religieuze instantie."
+ },
+ {
+  "slug": "niebert",
+  "id": "nbt_001",
+  "name": "The Beech of the Iwema Steenhuis",
+  "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+  "age_estimate": "roughly 210 years",
+  "age_min": 206,
+  "age_max": 216,
+  "age_basis": "source",
+  "girth_cm": 670,
+  "height_m": 23,
+  "location": {
+   "address": "Garden of the Iwema Steenhuis, Het Pad 15, Niebert",
+   "latitude": 53.156386,
+   "longitude": 6.326661,
+   "neighbourhood": "Westerkwartier, Groningen"
+  },
+  "location_site": null,
+  "story": "There were once about 160 stone tower houses in the province of Groningen, and this beech stands in the garden of the only one left, built around 1400. Two or three young beeches were probably put in one hole, between 1810 and 1820, to get a thick tree quickly. It worked, because the trunk is now 6.7 metres round.\n\nFungi are now hollowing it out and the decline has been speeding up since 2019. The trunk is so thick that it may take years yet.",
+  "how_to_recognise": "You can recognise it by its dark red leaves and a trunk 6.7 metres round. It fills the middle of the garden with old fruit trees beside the Iwema Steenhuis.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688362&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688362&outFields=*&f=json"
+  },
+  "access": "Free, in the garden of the Iwema Steenhuis. The house itself is lived in and not open.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1688362, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1688362, status 3 (monumental, not dead). Last inspected 2025-09-27, condition: Redelijk. Planted band 1810-1820. Visitable: ja, owner category natuurbeschermingsorganisatie."
+ },
+ {
+  "slug": "blijham",
+  "id": "blj_001",
+  "name": "The Silver Lime of Blijham",
+  "species": "Silver Lime (Tilia tomentosa)",
+  "age_estimate": "roughly 225 to 275 years",
+  "age_min": 226,
+  "age_max": 276,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": 15,
+  "location": {
+   "address": "By the churchyard, Oosteinde 31, Blijham",
+   "latitude": 53.110472,
+   "longitude": 7.086841,
+   "neighbourhood": "Westerwolde, Groningen"
+  },
+  "location_site": null,
+  "story": "On the night of 29 September 1941 a bomber crashed and exploded beside the church of Blijham. The church tower burned out and the whole crew died. Their grave is here, and so is the lime.\n\nIt was struck by lightning in 1955, a storm in 2013 tore out a large part of the trunk, and another heavy piece came down in 2026. New wood is growing inside the hollow trunk, where bees have nested. Before the latest damage it was close to seven metres round, one of the thickest silver limes in the country. It was probably planted in the late eighteenth century.",
+  "how_to_recognise": "You can recognise it by the torn, hollow trunk with new wood growing inside it, and by leaves that are silvery white underneath. It stands beside the churchyard, near the pond.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1679751&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1679751&outFields=*&f=json"
+  },
+  "access": "Free, beside a path at the churchyard.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1679751, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1679751, status 3 (monumental, not dead). Last inspected 2026-07-23, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category publiekrechtelijke organisatie."
+ },
+ {
+  "slug": "libeek",
+  "id": "lib_001",
+  "name": "The Huuskesboom",
+  "species": "Common Lime (Tilia x europaea)",
+  "age_estimate": "roughly 225 to 275 years",
+  "age_min": 226,
+  "age_max": 276,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Groeneweg, at the crossing of dirt roads on the Belgian border, Libeek",
+   "latitude": 50.782841,
+   "longitude": 5.769242,
+   "neighbourhood": "Eijsden-Margraten, Limburg"
+  },
+  "location_site": null,
+  "story": "People once nailed the clothes of the sick to this lime in the hope that they would get better, so the story goes. It stands alone at a crossing of dirt roads, right on the border between the Netherlands and Belgium.\n\nIt was planted as a boundary tree, in the eighteenth century according to the Dutch register, where the land of Dalhem met the land of Valkenburg. The name comes from a little house, a huuske, that used to stand here. The heritage inventory on the Belgian side lists it too.",
+  "how_to_recognise": "You can recognise it by its place: a single large lime where dirt roads meet in the open fields, exactly on the border.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684374&outFields=*&f=json",
+   "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/132382"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684374&outFields=*&f=json"
+  },
+  "access": "Free, at a crossing of public dirt roads.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1684374, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1684374, status 3 (monumental, not dead). Last inspected 2023-05-13, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "horn",
+  "id": "hnx_001",
+  "name": "The Sleeping Hornbeam",
+  "species": "Hornbeam (Carpinus betulus)",
+  "age_estimate": "roughly 180 years",
+  "age_min": 176,
+  "age_max": 186,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Park of Kasteel Horn, Kasteelstraat 15, Horn",
+   "latitude": 51.208019,
+   "longitude": 5.953706,
+   "neighbourhood": "Leudal, Limburg"
+  },
+  "location_site": null,
+  "story": "From a distance you would take it for a bush. This hornbeam has two trunks and lies on its side as if it has gone to sleep, and nobody knows how that happened. It is nearly 200 years old, and several of its limbs now rest on props.\n\nIt lies in the park of Kasteel Horn, a ring-shaped castle from the thirteenth century that has belonged to the same family since 1798.",
+  "how_to_recognise": "You can recognise it by its two trunks lying almost flat, with props under the limbs. From a distance it looks like a large bush.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694274&outFields=*&f=json",
+   "https://vvvmiddenlimburg.nl/en/locatie/kasteel-horn"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694274&outFields=*&f=json"
+  },
+  "access": "Free. The castle is private, but its park is open to walkers from sunrise to sunset.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1694274, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1694274, status 3 (monumental, not dead). Last inspected 2021-06-21, condition: Goed. Planted band 1840-1850. Visitable: ja, owner category onbekend."
+ },
+ {
+  "slug": "vijlen",
+  "id": "vjl_001",
+  "name": "The Hopsetere Lime",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "roughly 325 to 425 years",
+  "age_min": 326,
+  "age_max": 426,
+  "age_basis": "source",
+  "girth_cm": 548,
+  "height_m": 18,
+  "location": {
+   "address": "Vijlenberg, opposite number 6, Vijlen",
+   "latitude": 50.782924,
+   "longitude": 5.965478,
+   "neighbourhood": "Vaals, Limburg"
+  },
+  "location_site": null,
+  "story": "This lime is already marked on a map of 1805 and is probably from the seventeenth century. It is completely hollow. The thick side branches grow out flat, which suggests it was once trimmed into tiers, perhaps as a landmark for travellers.\n\nThe house behind it was built in 1904 for Schone Anna, the mistress of Prince Hendrik, the husband of Queen Wilhelmina. The name Hopsetere is a worn-down form of Hebscheid, an estate near Aachen.",
+  "how_to_recognise": "You can recognise it by the thick side branches that grow out flat from a hollow trunk, 5.48 metres round. It stands beside the road on the Vijlenberg.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686962&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686962&outFields=*&f=json"
+  },
+  "access": "Free, beside the public road.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1686962, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1686962, status 3 (monumental, not dead). Last inspected 2022-04-11, condition: Goed. Planted band 1600-1700. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "vijlen",
+  "id": "vjl_002",
+  "name": "The Hollow Lime of Bellet",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "roughly 325 to 425 years",
+  "age_min": 326,
+  "age_max": 426,
+  "age_basis": "source",
+  "girth_cm": 502,
+  "height_m": 7,
+  "location": {
+   "address": "Cottessen 10, corner of the Belleterweg, Vijlen",
+   "latitude": 50.762528,
+   "longitude": 5.938177,
+   "neighbourhood": "Cottessen, Vaals, Limburg"
+  },
+  "location_site": null,
+  "story": "You can see right into this lime. The trunk is 5.02 metres round and so hollow that little more than the shell is left, but it still comes into leaf every year on a crown only seven metres high.\n\nIt is one of a few old limes around Vijlen, probably from the seventeenth century. They were long said to mark the border with the Austrian Netherlands. There was never a border here, and it was more likely a landmark to find your way by.",
+  "how_to_recognise": "You can recognise it by the open, hollow trunk and the low pollarded crown, about seven metres high. It stands at the corner of Cottessen and the Belleterweg.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1683950&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1683950&outFields=*&f=json"
+  },
+  "access": "Free, beside the public road.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1683950, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1683950, status 3 (monumental, not dead). Last inspected 2026-05-17, condition: Redelijk. Planted band 1600-1700. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "houthem",
+  "id": "htm_001",
+  "name": "The Hollow Oak of the Elsenweg",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 275 to 325 years",
+  "age_min": 276,
+  "age_max": 326,
+  "age_basis": "source",
+  "girth_cm": 455,
+  "height_m": 16,
+  "location": {
+   "address": "Elsenweg, footpath through the fields north of the Kloosterbos, Houthem",
+   "latitude": 50.882936,
+   "longitude": 5.805839,
+   "neighbourhood": "Valkenburg aan de Geul, Limburg"
+  },
+  "location_site": null,
+  "story": "A mapmaker working for Napoleon used this oak as his main point of reference when he drew the first land registry map of the area. A farmer had planted it as a landmark along the Elsenweg, a footpath that is centuries old.\n\nLightning has struck it many times, blackened it and taken away part of the trunk, and it has been hollow for decades. Local tradition makes it a descendant of the hollow oak in which Saint Gerlach is said to have spent his last years. In May 2025 it was back in leaf.",
+  "how_to_recognise": "You can recognise it by its hollow trunk, blackened by lightning. It stands alone on the field edge beside the Elsenweg footpath.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695291&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695291&outFields=*&f=json"
+  },
+  "access": "Free, beside a public footpath through the fields.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1695291, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1695291, status 3 (monumental, not dead). Last inspected 2025-05-30, condition: Matig. Planted band 1700-1750. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "venlo",
+  "id": "vnl_008",
+  "name": "The Lime That Moved",
+  "species": "Common Lime (Tilia x europaea)",
+  "age_estimate": "roughly 150 years",
+  "age_min": 146,
+  "age_max": 156,
+  "age_basis": "source",
+  "girth_cm": 421,
+  "height_m": 21,
+  "location": {
+   "address": "Beside the Greenport Bikeway, near the Mary Kingsleystraat, Venlo",
+   "latitude": 51.408615,
+   "longitude": 6.080289,
+   "neighbourhood": "Venlo, Limburg"
+  },
+  "location_site": null,
+  "story": "On 9 March 2018 a crane lifted this lime, almost a hundred tonnes with its roots, and put it down about sixty metres further on. It was in the way of a new railway yard, and the preparations had started in the autumn of 2016.\n\nIt had been a boundary tree beside a farm, and was about 150 years old when it moved. The farm is gone.",
+  "how_to_recognise": "You can recognise it by its partly hollow trunk, just over four metres round. It is the big old lime in the grass between the Greenport Bikeway and the railway.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685470&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685470&outFields=*&f=json"
+  },
+  "access": "Free, a few steps from the cycle path.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1685470, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1685470, status 3 (monumental, not dead). Last inspected 2026-08-29, condition: Matig. Planted band 1870-1880. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "sprang-capelle",
+  "id": "kpv_001",
+  "name": "The Willow of the Kapelsche Veer",
+  "species": "Golden Weeping Willow (Salix x sepulcralis)",
+  "age_estimate": "roughly 120 years",
+  "age_min": 116,
+  "age_max": 126,
+  "age_basis": "source",
+  "girth_cm": 545,
+  "height_m": 10,
+  "location": {
+   "address": "Veerweg, by the war memorial at the Kapelsche Veer, Sprang-Capelle",
+   "latitude": 51.714053,
+   "longitude": 4.983207,
+   "neighbourhood": "Waalwijk, North Brabant"
+  },
+  "location_site": null,
+  "story": "This was the only willow left standing after the battle for the Kapelsche Veer. In the winter of 1944 to 1945 about a thousand Allied and German soldiers fell here in the fight for a ferry crossing.\n\nThe holes the war left in its trunk were repaired. It is now 5.45 metres round, one of the thickest weeping willows in the province, and stands beside the memorial.",
+  "how_to_recognise": "You can recognise it by its hanging yellow twigs and thick trunk, 5.45 metres round. It is the largest of the willows beside the war memorial.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681362&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681362&outFields=*&f=json"
+  },
+  "access": "Free, beside the war memorial on the Veerweg.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1681362, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1681362, status 3 (monumental, not dead). Last inspected 2025-08-15, condition: Goed. Planted band 1900-1910. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "westwoud",
+  "id": "wwd_001",
+  "name": "The Lumpy Plane of the Heathen Churchyard",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "roughly 225 to 275 years",
+  "age_min": 226,
+  "age_max": 276,
+  "age_basis": "source",
+  "girth_cm": 660,
+  "height_m": 16,
+  "location": {
+   "address": "Old cemetery, Laantje, Westwoud",
+   "latitude": 52.687598,
+   "longitude": 5.128316,
+   "neighbourhood": "Drechterland, North Holland"
+  },
+  "location_site": null,
+  "story": "The old cemetery of Westwoud is called the Heidense Kerkhof, the heathen churchyard, after the village's first church. The thickest plane in North Holland stands on it, 6.6 metres round and covered in lumps.\n\nIt may have been planted in 1775. Cables hold up some of the branches, and in March 2025 it was in good condition.",
+  "how_to_recognise": "You can recognise it by the lumps all over its trunk, which is 6.6 metres round. From the gate you pass two large beeches first; the plane is further in, on the higher ground.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682385&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682385&outFields=*&f=json"
+  },
+  "access": "Free, in the old cemetery.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1682385, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1682385, status 3 (monumental, not dead). Last inspected 2025-03-21, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "s-graveland",
+  "id": "sgv_001",
+  "name": "The Seven Provinces Lime",
+  "species": "Common Lime (Tilia x europaea)",
+  "age_estimate": "about 302 years",
+  "age_min": 302,
+  "age_max": 302,
+  "age_basis": "source",
+  "girth_cm": 614,
+  "height_m": null,
+  "location": {
+   "address": "In front of the Stofbergen farm, Hilverbeek estate, 's-Graveland",
+   "latitude": 52.241634,
+   "longitude": 5.137181,
+   "neighbourhood": "Wijdemeren, North Holland"
+  },
+  "location_site": null,
+  "story": "A poem from 1783 already describes this lime, with its seven trunks reaching for the clouds in front of the farmhouse. People named it after the seven provinces that made up the Dutch Republic.\n\nIt goes back to 1724, on an estate where the farmhouse dates from 1636. Either somebody planted seven limes together, or one tree broke off and seven stems came up from the stump. Nobody knows which.",
+  "how_to_recognise": "You can recognise it by its seven trunks, which split just above the ground. It stands in front of the Stofbergen farmhouse.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681714&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681714&outFields=*&f=json"
+  },
+  "access": "Free, beside a public path on the Hilverbeek estate. The farmhouse behind it is private.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1681714, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1681714, status 3 (monumental, not dead). Last inspected 2026-09-09, condition: None. Planted band 1700-1750. Visitable: ja, owner category natuurbeschermingsorganisatie."
+ },
+ {
+  "slug": "breklenkamp",
+  "id": "bkx_001",
+  "name": "The Oak Through the Roof",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 210 years",
+  "age_min": 206,
+  "age_max": 216,
+  "age_basis": "source",
+  "girth_cm": 455,
+  "height_m": 25,
+  "location": {
+   "address": "By the bakhoes of Erve Scholten, Jonkershoesweg 4, Breklenkamp",
+   "latitude": 52.438847,
+   "longitude": 6.967702,
+   "neighbourhood": "Dinkelland, Overijssel"
+  },
+  "location_site": null,
+  "story": "This oak grows straight through the roof of a pigsty. Around 1900 a farmer called Scholten asked the baroness of Twickel if he could extend his bakehouse, which dates from 1738. She refused, because an oak would have to be cut down for it. He was allowed to build around the tree.\n\nSo the roof tiles were laid round the trunk, and there was room for three or four pigs. The oak has since survived lightning as well. In October 2025 a heavy limb broke out high in the crown.",
+  "how_to_recognise": "You can recognise it at once: the trunk comes up through the tiled roof of the old bakehouse, the bakhoes.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688367&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688367&outFields=*&f=json"
+  },
+  "access": "Free. The oak is on a farmyard of the Twickel estate where visitors are welcome. People live there, so keep to the tree.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1688367, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1688367, status 3 (monumental, not dead). Last inspected 2025-10-30, condition: Matig. Planted band 1810-1820. Visitable: ja, owner category stichting."
+ },
+ {
+  "slug": "overberg",
+  "id": "obg_001",
+  "name": "The Notice Lime of Overberg",
+  "species": "Common Lime (Tilia x europaea)",
+  "age_estimate": "roughly 325 to 425 years",
+  "age_min": 326,
+  "age_max": 426,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": 8,
+  "location": {
+   "address": "Haarweg 16, Overberg",
+   "latitude": 52.040652,
+   "longitude": 5.489832,
+   "neighbourhood": "Utrechtse Heuvelrug, Utrecht"
+  },
+  "location_site": null,
+  "story": "For as long as anyone can remember, this lime was the village notice board of Overberg. The old trunk was full of rusty nails and pins from all the posters.\n\nIt is probably from the seventeenth century. A lime expert found that it is the same old variety as the famous lime of Sambeek. Pieces of the old bark are still there, and new stems are now growing up around them.",
+  "how_to_recognise": "You can recognise it by the pieces of old trunk with young stems growing up around them, about eight metres high. It stands at the T-junction by Haarweg 16.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682707&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682707&outFields=*&f=json"
+  },
+  "access": "Free, beside the public road.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1682707, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1682707, status 3 (monumental, not dead). Last inspected 2024-08-08, condition: Redelijk. Planted band 1600-1700. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "vianen",
+  "id": "vnn_001",
+  "name": "The Sea Captain's Beech",
+  "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+  "age_estimate": "just under 200 years",
+  "age_min": 190,
+  "age_max": 200,
+  "age_basis": "source",
+  "girth_cm": 745,
+  "height_m": 22,
+  "location": {
+   "address": "General cemetery, Sparrendreef, Vianen",
+   "latitude": 51.986776,
+   "longitude": 5.086962,
+   "neighbourhood": "Vijfheerenlanden, Utrecht"
+  },
+  "location_site": null,
+  "story": "A sea captain lies under this beech. J. Carpentier died on 11 October 1829 and was buried here with his wife, and the tree planted on their grave is slowly growing over it. People call it the Capitein ter Zee.\n\nIt is 7.45 metres round, one of the thickest beeches in the Netherlands, and its crown is 32 metres across.",
+  "how_to_recognise": "You can recognise it by the dark red crown, 32 metres across, over the old graves. The trunk is 7.45 metres round and has the captain's grave at its foot.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678090&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678090&outFields=*&f=json"
+  },
+  "access": "Free, in the general cemetery.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1678090, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1678090, status 3 (monumental, not dead). Last inspected 2025-05-07, condition: Goed. Planted band 1820-1830. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "goes",
+  "id": "gsz_001",
+  "name": "The Music School Beech",
+  "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+  "age_estimate": "roughly 190 years",
+  "age_min": 186,
+  "age_max": 196,
+  "age_basis": "source",
+  "girth_cm": 569,
+  "height_m": 16,
+  "location": {
+   "address": "In front of the former music school, Van de Spiegelstraat 8, Goes",
+   "latitude": 51.501563,
+   "longitude": 3.889232,
+   "neighbourhood": "Goes, Zeeland"
+  },
+  "location_site": null,
+  "story": "In 2006 the farewell party for this beech had already been planned. A fungus had been found in its roots and the felling permit was out, but people in Goes objected, and together with the town and tree specialists they came up with a rescue plan. The crown was cut back and secured.\n\nTwenty years later it is still growing, now 5.69 metres round. Generations of children walked past it on the way to their first music lesson. The school has since closed and the beech has stayed.",
+  "how_to_recognise": "You can recognise it by its broad dark red crown and the low fence around it. It stands in front of the former music school in the Van de Spiegelstraat.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686521&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686521&outFields=*&f=json"
+  },
+  "access": "Free to see from the street. A low fence protects the roots.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1686521, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1686521, status 3 (monumental, not dead). Last inspected 2025-08-05, condition: Redelijk. Planted band 1830-1840. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "sint-jansteen",
+  "id": "sjt_001",
+  "name": "The Beech with Its Own Street",
+  "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+  "age_estimate": "roughly 190 years",
+  "age_min": 186,
+  "age_max": 196,
+  "age_basis": "source",
+  "girth_cm": 430,
+  "height_m": 16,
+  "location": {
+   "address": "Rond den Boom, Sint Jansteen",
+   "latitude": 51.263422,
+   "longitude": 4.052103,
+   "neighbourhood": "Hulst, Zeeland"
+  },
+  "location_site": null,
+  "story": "When new homes were planned here, the residents asked for the beech to stay, and the homes were built around it. The street is called Rond den Boom, around the tree.\n\nIt stood in the garden of the priest's house, next to a convent and a girls' school. In the 1930s the local drama club performed its plays around the trunk, with the permission of the bishop of Breda. The beech is close to 200 years old and 4.3 metres round.",
+  "how_to_recognise": "You can recognise it by its place: one great copper beech in the middle of the houses, with the street running around it.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688760&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688760&outFields=*&f=json"
+  },
+  "access": "Free, in the middle of a residential street with footpaths around it.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1688760, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1688760, status 3 (monumental, not dead). Last inspected 2024-02-22, condition: None. Planted band 1830-1840. Visitable: ja, owner category gemeente."
+ },
+ {
+  "slug": "the-hague",
+  "id": "hag_034",
+  "name": "The Pear of the Heilige Geesthofje",
+  "species": "European Pear (Pyrus communis)",
+  "age_estimate": "roughly 380 years",
+  "age_min": 379,
+  "age_max": 388,
+  "age_basis": "source",
+  "girth_cm": 400,
+  "height_m": 8,
+  "location": {
+   "address": "Courtyard of the Heilige Geesthofje, Paviljoensgracht 125, The Hague",
+   "latitude": 52.073258,
+   "longitude": 4.31285,
+   "neighbourhood": "Centrum"
+  },
+  "location_site": {
+   "name": "Heilige Geesthofje",
+   "radius_m": 30
+  },
+  "story": "The philosopher Spinoza lived almost opposite this pear tree. It was planted in 1647 in the courtyard of the Heilige Geesthofje, almshouses for poor women founded in 1616, and it still bears fruit. The city's own visitor site makes it a little older and says 1638.\n\nIt is thought to be the oldest pear tree in the Netherlands. The variety is called the Juttepeer.",
+  "how_to_recognise": "You can recognise it by the thick old trunk under a low crown, only about eight metres high. It stands near the middle of the courtyard garden.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694719&outFields=*&f=json",
+   "https://denhaag.com/en/heilige-geest-courtyard"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694719&outFields=*&f=json"
+  },
+  "access": "Free. The courtyard is listed as open on weekdays from 9 to 12. People live around it, so keep quiet.",
+  "best_time": {
+   "months": [
+    4
+   ],
+   "kind": "flowers",
+   "label": "April, when the pear is in blossom"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Register coordinate, LRMB nr 1694719, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+  "verify_notes": "LRMB nr 1694719, status 3 (monumental, not dead). Last inspected 2023-10-19, condition: Matig. Planted band 1600-1700. Visitable: ja, owner category stichting."
+ },
+ {
+  "slug": "den-ham",
+  "id": "dhg_001",
+  "name": "The Lying Oak of the Piloersemaborg",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 150 years",
+  "age_min": 146,
+  "age_max": 156,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": 12,
+  "location": {
+   "address": "South-west side of the Piloersemaborg moat, Sietse Veldstraweg 25, Den Ham",
+   "latitude": 53.275803,
+   "longitude": 6.416258,
+   "neighbourhood": "Westerkwartier, Groningen"
+  },
+  "location_site": null,
+  "story": "This oak fell over long ago and carried on. Part of its crown was pressed into the ground and died, and the rest now leans on it, kept alive by the roots that held. Some of it hangs out over the moat of the Piloersemaborg.\n\nIn 2021 it was Groningen's candidate for Tree of the Year and came eighth in the country.",
+  "how_to_recognise": "You can recognise it by its trunk lying on its side with branches growing up from it, partly over the water. It is on the south-west side of the moat, seen from the public path.",
+  "verified_sources": [
+   "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694805&outFields=*&f=json"
+  ],
+  "official_register": {
+   "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+   "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694805&outFields=*&f=json"
+  },
+  "access": "Free to see from the public path around the moat. The inner grounds are for guests only.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "Register coordinate, LRMB nr 1694805, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+  "verify_notes": "LRMB nr 1694805, status 3 (monumental, not dead). Last inspected 2021-07-22, condition: Goed. Planted band 1870-1880. Visitable: ja, owner category stichting."
+ }
+]

@@ -1,0 +1,61 @@
+{
+  "city": "Westwoud",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The old cemetery of Westwoud is called the Heidense Kerkhof, the heathen churchyard, after the village's first church. The thickest plane in North Holland stands on it, 6.6 metres round and covered in lumps. It may have been planted in 1775. Cables hold up some of the branches, and in March 2025 it was in good condition. Free, in the old cemetery.",
+  "meta_description": "The Lumpy Plane of the Heathen Churchyard in Westwoud: a london plane, roughly 225 to 275 years old.",
+  "question_meta": "The Lumpy Plane of the Heathen Churchyard in Westwoud: a london plane, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Westwoud is the Lumpy Plane of the Heathen Churchyard. It is a london plane, roughly 225 to 275 years old.",
+  "question_context": "The Lumpy Plane of the Heathen Churchyard stands at this address: Old cemetery, Laantje, Westwoud. Free, in the old cemetery. The London plane is a cross between the oriental plane and the American sycamore. It sheds its bark in flakes, which leaves pale patches on the trunk, and its seed balls hang on through the winter. It copes well with hard pruning and paved squares, which is why so many Dutch towns have one. An inspector last visited the Lumpy Plane of the Heathen Churchyard in March 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "wwd_001",
+  "faq": [
+    {
+      "q": "Can you visit the Lumpy Plane of the Heathen Churchyard?",
+      "a": "Free, in the old cemetery."
+    },
+    {
+      "q": "How do you recognise the Lumpy Plane of the Heathen Churchyard?",
+      "a": "You can recognise it by the lumps all over its trunk, which is 6.6 metres round. From the gate you pass two large beeches first; the plane is further in, on the higher ground."
+    }
+  ],
+  "hero_tree_id": "wwd_001",
+  "trees": [
+    {
+      "id": "wwd_001",
+      "name": "The Lumpy Plane of the Heathen Churchyard",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "roughly 225 to 275 years",
+      "age_min": 226,
+      "age_max": 276,
+      "age_basis": "source",
+      "girth_cm": 660,
+      "height_m": 16,
+      "location": {
+        "address": "Old cemetery, Laantje, Westwoud",
+        "latitude": 52.687598,
+        "longitude": 5.128316,
+        "neighbourhood": "Drechterland, North Holland"
+      },
+      "story": "The old cemetery of Westwoud is called the Heidense Kerkhof, the heathen churchyard, after the village's first church. The thickest plane in North Holland stands on it, 6.6 metres round and covered in lumps.\n\nIt may have been planted in 1775. Cables hold up some of the branches, and in March 2025 it was in good condition.",
+      "how_to_recognise": "You can recognise it by the lumps all over its trunk, which is 6.6 metres round. From the gate you pass two large beeches first; the plane is further in, on the higher ground.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682385&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682385&outFields=*&f=json"
+      },
+      "access": "Free, in the old cemetery.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1682385, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1682385, status 3 (monumental, not dead). Last inspected 2025-03-21, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

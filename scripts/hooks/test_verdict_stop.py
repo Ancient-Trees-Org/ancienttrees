@@ -7,7 +7,7 @@ import verdict_stop as v
 
 ROW = {"id": "lead:tip-1", "tree": "A plane", "city": "X", "verdict": "hold", "shown": ["2026-11-26"]}
 MSGS = [("u1", "dd"), ("u2", "deze is doorgestuurd")]
-SHOWN = "ran python3 scripts/inspect_readers.py"
+SHOWN = "python3 scripts/inspect_readers.py"
 
 # He wrote something new after seeing the list: the turn is held, with the id.
 r = v.decide({}, SHOWN, MSGS, [ROW], "")
@@ -50,4 +50,21 @@ os.unlink(f.name)
 # A worktree reads and marks in the main checkout.
 assert v.main_checkout("/r/.claude/worktrees/x") == "/r"
 assert v.main_checkout("/r") == "/r"
-print("verdict_stop: 17 cases ok")
+# SEARCHING THE FILE IS NOT RUNNING IT, AND ONLY HIS OWN MESSAGES COUNT (2026-12-29:
+# a session that had grepped the script was held twice, the second time because the
+# summary of its own long conversation named the trees).
+for ran in ("python3 scripts/inspect_readers.py --open", "cd /r && python3 scripts/show_digest.py",
+            "git pull; /usr/bin/python3 -u /r/scripts/inspect_readers.py", "X=1 python3 scripts/show_digest.py | tail -3"):
+    assert v.RAN.search(ran), ran
+for not_ran in ('grep -n "rest/v1" scripts/inbox.py scripts/inspect_readers.py | head', "sed -n 1,20p scripts/show_digest.py",
+                "    if 'inspect_readers.py' in l: print(l)", "python3 scripts/hooks/test_verdict_stop.py"):
+    assert not v.RAN.search(not_ran), not_ran
+with tempfile.NamedTemporaryFile("w", suffix=".jsonl", delete=False) as f:
+    for e in ({"uuid": "a", "origin": {"kind": "human"}, "message": {"content": "klaar?"}},
+              {"uuid": "b", "isCompactSummary": True, "message": {"content": "the Copenhagen cycad"}},
+              {"uuid": "c", "origin": {"kind": "task-notification"}, "message": {"content": "Copenhagen done"}},
+              {"uuid": "d", "message": {"content": "an older transcript, no origin"}}):
+        f.write(json.dumps(dict(e, type="user")) + "\n")
+assert [u for u, _ in v.human_messages(f.name)] == ["a", "d"]
+os.unlink(f.name)
+print("verdict_stop: 26 cases ok")

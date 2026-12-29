@@ -1,0 +1,618 @@
+{
+ "mantinge": {
+  "city": "Mantinge",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A magazine already called this pine De Oude Den, the old pine, a hundred years ago. It seeded itself in drifting sand that was never farmed, and Natuurmonumenten bought the ground in 1920. Wind has broken its branches again and again, and each time a side branch took over and grew towards the light. That is where the crooked shape comes from.",
+  "meta_description": "The Old Pine of Mantingerzand in Mantinge: a scots pine, roughly 180 years old.",
+  "question_meta": "The Old Pine of Mantingerzand in Mantinge: a scots pine, roughly 180 years old.",
+  "question_answer": "The oldest tree on our map in Mantinge is the Old Pine of Mantingerzand. It is a scots pine, roughly 180 years old.",
+  "question_context": "The Old Pine of Mantingerzand stands at this address: Mantingerzand nature reserve, Mantinge. Free. A path in the nature reserve passes close to the tree. The Scots pine is the only pine native to the Netherlands. The upper part of its trunk is orange. In a dense wood it grows tall and straight, but a pine that seeds itself on open sand stays low and wide, and the Dutch call such a tree a vliegden. An inspector last visited the Old Pine of Mantingerzand in October 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "mtg_001",
+  "faq": [
+   {
+    "q": "Can you visit the Old Pine of Mantingerzand?",
+    "a": "Free. A path in the nature reserve passes close to the tree."
+   },
+   {
+    "q": "How do you recognise the Old Pine of Mantingerzand?",
+    "a": "You can recognise it by its crooked branches and low crown, about seven metres high on a trunk 2.54 metres round. It stands beside a path among the dips and ridges of the Mantingerzand."
+   }
+  ],
+  "hero_tree_id": "mtg_001"
+ },
+ "roden": {
+  "city": "Roden",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "One of the lowest branches of this oak is thicker than many tree trunks and reaches across the whole road. The forestry service calls it the thickest oak in Drenthe, at 5.27 metres round, and people here know it as the Wodan Oak or simply De Dikke Boom, the fat tree. Its wide crown shows that it grew up in the open and not in a wood.",
+  "meta_description": "The Wodan Oak of Mensinge in Roden: a pedunculate oak, roughly 230 to 300 years old.",
+  "question_meta": "The Wodan Oak of Mensinge in Roden: a pedunculate oak, roughly 230 to 300 years old.",
+  "question_answer": "The oldest tree on our map in Roden is the Wodan Oak of Mensinge. It is a pedunculate oak, roughly 230 to 300 years old.",
+  "question_context": "The Wodan Oak of Mensinge stands at this address: Mensingeweg, on the road towards Lieveren, edge of the Mensingebos, Roden. Free. The tree stands between the footpath and the road. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Wodan Oak of Mensinge in August 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "rdx_001",
+  "faq": [
+   {
+    "q": "Can you visit the Wodan Oak of Mensinge?",
+    "a": "Free. The tree stands between the footpath and the road."
+   },
+   {
+    "q": "How do you recognise the Wodan Oak of Mensinge?",
+    "a": "You can recognise it by the low branch that spans the road and by the trunk, 5.27 metres round. It stands at the edge of the Mensingebos, between the footpath and the road to Lieveren."
+   }
+  ],
+  "hero_tree_id": "rdx_001"
+ },
+ "almere": {
+  "city": "Almere",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The oldest tree in Almere is older than the city, and older than the land under it. This plane stood for about eighty years on the market square of Valkenswaard in Brabant, in front of the church. The story goes that the priest saved it from being cut for firewood in the war. When that square was rebuilt in 2004 the tree had to go.",
+  "meta_description": "The Homerus Plane in Almere: a london plane, roughly 100 to 115 years old.",
+  "question_meta": "The Homerus Plane in Almere: a london plane, roughly 100 to 115 years old.",
+  "question_answer": "The oldest tree on our map in Almere is the Homerus Plane. It is a london plane, roughly 100 to 115 years old.",
+  "question_context": "The Homerus Plane stands at this address: Homerusplein, Almere Poort, Almere. Free, on a public square. The London plane is a cross between the oriental plane and the American sycamore. It sheds its bark in flakes, which leaves pale patches on the trunk, and its seed balls hang on through the winter. It copes well with hard pruning and paved squares, which is why so many Dutch towns have one. An inspector last visited the Homerus Plane in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "alm_001",
+  "faq": [
+   {
+    "q": "Can you visit the Homerus Plane?",
+    "a": "Free, on a public square."
+   },
+   {
+    "q": "How do you recognise the Homerus Plane?",
+    "a": "You can recognise it by its size: it is by far the largest tree on the Homerusplein, 19 metres high with a trunk 3.5 metres round."
+   }
+  ],
+  "hero_tree_id": "alm_001"
+ },
+ "dokkum": {
+  "city": "Dokkum",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This black mulberry against the south wall of Dokkum's great church was planted between 1700 and 1750 and still carries plenty of fruit. In the 1970s it threatened to tear itself apart, so in 1981 it was given props and steel ties, which have held ever since. The church behind it dates from around 1590 and stands on foundations that go back to the tenth century.",
+  "meta_description": "The Mulberry of the Grote Kerk in Dokkum: a black mulberry, roughly 275 to 325 years old.",
+  "question_meta": "The Mulberry of the Grote Kerk in Dokkum: a black mulberry, roughly 275 to 325 years old.",
+  "question_answer": "The oldest tree on our map in Dokkum is the Mulberry of the Grote Kerk. It is a black mulberry, roughly 275 to 325 years old.",
+  "question_context": "The Mulberry of the Grote Kerk stands at this address: Kerkstraat, south wall of the Grote or Sint-Martinuskerk, Dokkum. Free, beside the street along the church. The black mulberry comes from western Asia and has been grown in Europe for its fruit since Roman times. The berries ripen in late summer and stain everything they touch. Old mulberries tend to lean, split and sprawl, and many are held up by props. An inspector last visited the Mulberry of the Grote Kerk in June 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "dok_001",
+  "faq": [
+   {
+    "q": "Can you visit the Mulberry of the Grote Kerk?",
+    "a": "Free, beside the street along the church."
+   },
+   {
+    "q": "How do you recognise the Mulberry of the Grote Kerk?",
+    "a": "You can recognise it by the props and steel ties that hold up its old limbs. It stands close against the south wall of the Sint-Martinuskerk, on the Kerkstraat side."
+   }
+  ],
+  "hero_tree_id": "dok_001"
+ },
+ "appelscha": {
+  "city": "Appelscha",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The story in Appelscha was always that the oaks leaning away from each other on top of the Bosberg were one giant tree, buried by the sand. In 2015 the DNA was tested, and the two stems turned out to be identical. The Bosberg is a drift dune twenty metres high, and the stems meet somewhere deep inside it. A tree is already mentioned at this spot on maps from 1767.",
+  "meta_description": "The Buried Oak of the Bosberg in Appelscha: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_meta": "The Buried Oak of the Bosberg in Appelscha: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_answer": "The oldest tree on our map in Appelscha is the Buried Oak of the Bosberg. It is a pedunculate oak, roughly 275 to 325 years old.",
+  "question_context": "The Buried Oak of the Bosberg stands at this address: Top of the Bosberg, Bosberg 2a, Appelscha. Free. Paths and steps climb the hill from the car park. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Buried Oak of the Bosberg in September 2022. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "aps_001",
+  "faq": [
+   {
+    "q": "Can you visit the Buried Oak of the Bosberg?",
+    "a": "Free. Paths and steps climb the hill from the car park."
+   },
+   {
+    "q": "How do you recognise the Buried Oak of the Bosberg?",
+    "a": "You can recognise it by two oak stems that lean away from each other at the very top of the Bosberg, beside the lookout tower. They are thin for their age because the real trunk is under the sand."
+   }
+  ],
+  "hero_tree_id": "aps_001"
+ },
+ "oentsjerk": {
+  "city": "Oentsjerk",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Two oaks stand about five hundred metres apart in the estate parks of Oentsjerk: one beside the grave of a horse that saved its rider at the Berezina, the other perhaps the oldest oak in Friesland. Next to this oak lies a horse. It carried Colonel Willem Hendrik Heemstra across the Berezina when Napoleon's army fled Russia, and he gave it a grave in his park in Friesland to thank it for his life.",
+  "meta_description": "The Oak at the Horse Grave in Oentsjerk: a pedunculate oak, roughly 200 years old.",
+  "question_meta": "The Oak at the Horse Grave in Oentsjerk: a pedunculate oak, roughly 200 years old.",
+  "question_answer": "The oldest tree on our map in Oentsjerk is the Oak of Stania State. It is a pedunculate oak, roughly 275 to 325 years old.",
+  "question_context": "The Oak at the Horse Grave stands at this address: Heemstrapark, north side, Rengersweg 64, Oentsjerk. Free, beside a path in the park. You can recognise it by the heavy trunk, 4.43 metres round. It stands to the right of the country house as you face it, beside the pond and the footpath. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Oak at the Horse Grave in April 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "ojk_002",
+  "faq": [
+   {
+    "q": "Can you visit the Oak at the Horse Grave?",
+    "a": "Free, beside a path in the park."
+   },
+   {
+    "q": "How do you recognise the Oak at the Horse Grave?",
+    "a": "You can recognise it by the horse's grave beside it and by its crown, which has grown to one side. It stands on the north side of the Heemstrapark."
+   }
+  ],
+  "hero_tree_id": "ojk_001"
+ },
+ "barneveld": {
+  "city": "Barneveld",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The oldest bald cypress in the Netherlands, by the national register's account, stands next to a car park. In the 1790s this was probably the garden of the minister Jacobus Mensinga, and a mayor of Barneveld later wrote that Mensinga had planted it with, among other things, cedars. That name was then also used for bald cypresses, which is why the tree is dated to about 1793.",
+  "meta_description": "The Minister's Cypress in Barneveld: a bald cypress, roughly 225 to 275 years old.",
+  "question_meta": "The Minister's Cypress in Barneveld: a bald cypress, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Barneveld is the Minister's Cypress. It is a bald cypress, roughly 225 to 275 years old.",
+  "question_context": "The Minister's Cypress stands at this address: Nieuwe Markt, by the car park of the Veluwehal, Barneveld. Free, on a lawn beside the car park. The bald cypress comes from the swamps of the south-eastern United States. It is a conifer that drops its needles in winter, after they have turned rust brown. In wet ground it can push up woody knees from its roots. An inspector last visited the Minister's Cypress in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "bvd_001",
+  "faq": [
+   {
+    "q": "Can you visit the Minister's Cypress?",
+    "a": "Free, on a lawn beside the car park."
+   },
+   {
+    "q": "How do you recognise the Minister's Cypress?",
+    "a": "You can recognise it by its soft needles, which turn rust brown and fall in autumn, and by the trunk, 5.12 metres round. It stands on the grass between the Veluwehal and the car park."
+   }
+  ],
+  "hero_tree_id": "bvd_001"
+ },
+ "beltrum": {
+  "city": "Beltrum",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "In 2008 this sweet chestnut won a contest for the tree with the X factor, and the mayor came to hand over the prize, with music. It was planted in 1853, when the parish garden was laid out shortly after the church was built. It is now 7.09 metres round, which is a great deal for a tree of that age.",
+  "meta_description": "The Chestnut of Beltrum in Beltrum: a sweet chestnut, about 173 years old.",
+  "question_meta": "The Chestnut of Beltrum in Beltrum: a sweet chestnut, about 173 years old.",
+  "question_answer": "The oldest tree on our map in Beltrum is the Chestnut of Beltrum. It is a sweet chestnut, about 173 years old.",
+  "question_context": "The Chestnut of Beltrum stands at this address: By the Catholic church, corner of Dorpsstraat and Meester Nelissenstraat, Beltrum. Free, on the church square. The sweet chestnut comes from southern Europe and has long been planted in the Netherlands. It flowers in early summer, and the nuts fall in October in very prickly husks. The bark of an old one often twists around the trunk in long ridges. An inspector last visited the Chestnut of Beltrum in January 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "blr_001",
+  "faq": [
+   {
+    "q": "Can you visit the Chestnut of Beltrum?",
+    "a": "Free, on the church square."
+   },
+   {
+    "q": "How do you recognise the Chestnut of Beltrum?",
+    "a": "You can recognise it by the bench built all the way round its trunk, which is 7.09 metres round. It stands on the square in front of the Catholic church."
+   }
+  ],
+  "hero_tree_id": "blr_001"
+ },
+ "hemmen": {
+  "city": "Hemmen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "No plane with a single trunk in the Netherlands is thicker than this one, according to the national register: 8.33 metres round, partly thanks to an enormous knob on the trunk. It is 33 metres high and hollow, and in August 2026 its inspector still called its condition excellent. The country house it belonged to was built in 1757, after fire took the old castle, and the plane probably dates from the same period.",
+  "meta_description": "The Knobbly Plane of Hemmen in Hemmen: a london plane, roughly 225 to 275 years old.",
+  "question_meta": "The Knobbly Plane of Hemmen in Hemmen: a london plane, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Hemmen is the Knobbly Plane of Hemmen. It is a london plane, roughly 225 to 275 years old.",
+  "question_context": "The Knobbly Plane of Hemmen stands at this address: Castle park, east side of the pond, Hemmen. Free, in the old castle park. A footpath runs nearby. The London plane is a cross between the oriental plane and the American sycamore. It sheds its bark in flakes, which leaves pale patches on the trunk, and its seed balls hang on through the winter. It copes well with hard pruning and paved squares, which is why so many Dutch towns have one. An inspector last visited the Knobbly Plane of Hemmen in August 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "hmm_001",
+  "faq": [
+   {
+    "q": "Can you visit the Knobbly Plane of Hemmen?",
+    "a": "Free, in the old castle park. A footpath runs nearby."
+   },
+   {
+    "q": "How do you recognise the Knobbly Plane of Hemmen?",
+    "a": "You can recognise it by the enormous knob on its trunk, which is 8.33 metres round. It stands on the east side of the pond. The park's other famous plane, the Kabouterboom, is an oriental plane and very hollow."
+   }
+  ],
+  "hero_tree_id": "hmm_001"
+ },
+ "bergharen": {
+  "city": "Bergharen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This lime blew over in 1964 and simply grew back from its own stump. It is known as the holy lime, or Heilig Bumke, and stands beside the chapel of Mary on the Kapelberg, where people have tied ribbons to the trees. The national register dates the original tree to the seventeenth century. What stands here today is 22 metres high and in good health.",
+  "meta_description": "The Holy Lime of Bergharen in Bergharen: a small-leaved lime, roughly 325 to 425 years old.",
+  "question_meta": "The Holy Lime of Bergharen in Bergharen: a small-leaved lime, roughly 325 to 425 years old.",
+  "question_answer": "The oldest tree on our map in Bergharen is the Holy Lime of Bergharen. It is a small-leaved lime, roughly 325 to 425 years old.",
+  "question_context": "The Holy Lime of Bergharen stands at this address: Kapelberg, by the chapel of Mary, Bergharen. Free, on the wooded hill beside the chapel. A track leads up to it. The small-leaved lime has small heart-shaped leaves with tufts of rust-coloured hair underneath. It flowers in early July. A lime sprouts easily from its base, so a trunk that falls does not have to be the end of the tree. An inspector last visited the Holy Lime of Bergharen in May 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "bgh_001",
+  "faq": [
+   {
+    "q": "Can you visit the Holy Lime of Bergharen?",
+    "a": "Free, on the wooded hill beside the chapel. A track leads up to it."
+   },
+   {
+    "q": "How do you recognise the Holy Lime of Bergharen?",
+    "a": "You can recognise it by its base, where the new tree has grown up out of the old stump. It stands on the Kapelberg, on the wooded side of the chapel of Mary."
+   }
+  ],
+  "hero_tree_id": "bgh_001"
+ },
+ "slochteren": {
+  "city": "Slochteren",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The thickest oak in the province of Groningen is really two. Both were planted at the same time, so close together that they grew into one trunk, now 6.5 metres round. They date from the eighteenth century and stand in the park of the Fraeylemaborg, a manor house that is more than seven hundred years old. About ten metres up is an old wound where woodpeckers have made their holes.",
+  "meta_description": "The Twin Oak of the Fraeylemaborg in Slochteren: a pedunculate oak, roughly 225 to 275 years old.",
+  "question_meta": "The Twin Oak of the Fraeylemaborg in Slochteren: a pedunculate oak, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Slochteren is the Twin Oak of the Fraeylemaborg. It is a pedunculate oak, roughly 225 to 275 years old.",
+  "question_context": "The Twin Oak of the Fraeylemaborg stands at this address: South side of the Fraeylemaborg estate, Hoofdweg 30, Slochteren. Free, beside a path in the park of the Fraeylemaborg. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Twin Oak of the Fraeylemaborg in May 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "slx_001",
+  "faq": [
+   {
+    "q": "Can you visit the Twin Oak of the Fraeylemaborg?",
+    "a": "Free, beside a path in the park of the Fraeylemaborg."
+   },
+   {
+    "q": "How do you recognise the Twin Oak of the Fraeylemaborg?",
+    "a": "You can recognise it by its double trunk, two oaks grown into one, 6.5 metres round. It stands on the south side of the park, beside the path."
+   }
+  ],
+  "hero_tree_id": "slx_001"
+ },
+ "heiligerlee": {
+  "city": "Heiligerlee",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This poplar stands where the Dutch war of independence began. The Battle of Heiligerlee was fought in 1568, and Count Adolf of Nassau died in it. The monument to him went up in 1873, and local people say the poplar was planted at the same time. That makes it very old for a poplar. It is 33 metres high and at its last measurement was 6.51 metres round.",
+  "meta_description": "The Poplar of the Battlefield in Heiligerlee: a canadian poplar, about 153 years, by local account old.",
+  "question_meta": "The Poplar of the Battlefield in Heiligerlee: a canadian poplar, about 153 years, by local account old.",
+  "question_answer": "The oldest tree on our map in Heiligerlee is the Poplar of the Battlefield. It is a canadian poplar, about 153 years, by local account old.",
+  "question_context": "The Poplar of the Battlefield stands at this address: Graaf Adolf van Nassaupark, Provincialeweg, Heiligerlee. Free, beside a path in the park. The Canadian poplar is a cross between the European black poplar and an American one. It was planted all over the Netherlands for its wood, mostly to be cut after a few decades. Poplars grow fast and do not usually get old, so one from the nineteenth century is rare. An inspector last visited the Poplar of the Battlefield in September 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "hgl_001",
+  "faq": [
+   {
+    "q": "Can you visit the Poplar of the Battlefield?",
+    "a": "Free, beside a path in the park."
+   },
+   {
+    "q": "How do you recognise the Poplar of the Battlefield?",
+    "a": "You can recognise it by its height, 33 metres, and a trunk about 6.5 metres round. It stands beside the path in the park of the Graaf Adolf monument."
+   }
+  ],
+  "hero_tree_id": "hgl_001"
+ },
+ "oude-pekela": {
+  "city": "Oude Pekela",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This weeping beech is swallowing a grave. It was planted beside a row of tombs from the 1840s, and its trunk has grown round the headstone and the iron fence until most of both has disappeared into the wood. It stands on the oldest part of the churchyard of the Wedderwegkerk, a church from 1683, and is 3.22 metres round.",
+  "meta_description": "The Beech That Ate a Grave in Oude Pekela: a weeping beech, roughly 180 years old.",
+  "question_meta": "The Beech That Ate a Grave in Oude Pekela: a weeping beech, roughly 180 years old.",
+  "question_answer": "The oldest tree on our map in Oude Pekela is the Beech That Ate a Grave. It is a weeping beech, roughly 180 years old.",
+  "question_context": "The Beech That Ate a Grave stands at this address: Beside the Wedderwegkerk, Hendrik Westerstraat 114, Oude Pekela. Free, in the old churchyard beside the church. A weeping beech is an ordinary beech whose branches grow down instead of up. They are grown by grafting, and were often planted in churchyards. In summer the leaves can hide the trunk completely, and in winter you can see how the branches bend. An inspector last visited the Beech That Ate a Grave in July 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "odp_001",
+  "faq": [
+   {
+    "q": "Can you visit the Beech That Ate a Grave?",
+    "a": "Free, in the old churchyard beside the church."
+   },
+   {
+    "q": "How do you recognise the Beech That Ate a Grave?",
+    "a": "You can recognise it by the iron fence and the gravestone that run straight into its trunk. It stands on the south side of the church."
+   }
+  ],
+  "hero_tree_id": "odp_001"
+ },
+ "niebert": {
+  "city": "Niebert",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "There were once about 160 stone tower houses in the province of Groningen, and this beech stands in the garden of the only one left, built around 1400. Two or three young beeches were probably put in one hole, between 1810 and 1820, to get a thick tree quickly. It worked, because the trunk is now 6.7 metres round. Fungi are now hollowing it out and the decline has been speeding up since 2019.",
+  "meta_description": "The Beech of the Iwema Steenhuis in Niebert: a copper beech, roughly 210 years old.",
+  "question_meta": "The Beech of the Iwema Steenhuis in Niebert: a copper beech, roughly 210 years old.",
+  "question_answer": "The oldest tree on our map in Niebert is the Beech of the Iwema Steenhuis. It is a copper beech, roughly 210 years old.",
+  "question_context": "The Beech of the Iwema Steenhuis stands at this address: Garden of the Iwema Steenhuis, Het Pad 15, Niebert. Free, in the garden of the Iwema Steenhuis. The house itself is lived in and not open. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Beech of the Iwema Steenhuis in September 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "nbt_001",
+  "faq": [
+   {
+    "q": "Can you visit the Beech of the Iwema Steenhuis?",
+    "a": "Free, in the garden of the Iwema Steenhuis. The house itself is lived in and not open."
+   },
+   {
+    "q": "How do you recognise the Beech of the Iwema Steenhuis?",
+    "a": "You can recognise it by its dark red leaves and a trunk 6.7 metres round. It fills the middle of the garden with old fruit trees beside the Iwema Steenhuis."
+   }
+  ],
+  "hero_tree_id": "nbt_001"
+ },
+ "blijham": {
+  "city": "Blijham",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "On the night of 29 September 1941 a bomber crashed and exploded beside the church of Blijham. The church tower burned out and the whole crew died. Their grave is here, and so is the lime. It was struck by lightning in 1955, a storm in 2013 tore out a large part of the trunk, and another heavy piece came down in 2026.",
+  "meta_description": "The Silver Lime of Blijham in Blijham: a silver lime, roughly 225 to 275 years old.",
+  "question_meta": "The Silver Lime of Blijham in Blijham: a silver lime, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Blijham is the Silver Lime of Blijham. It is a silver lime, roughly 225 to 275 years old.",
+  "question_context": "The Silver Lime of Blijham stands at this address: By the churchyard, Oosteinde 31, Blijham. Free, beside a path at the churchyard. The silver lime comes from south-eastern Europe. The underside of its leaves is covered in white felt, so the whole crown flickers when the wind turns them over. It flowers later than other limes, in July. An inspector last visited the Silver Lime of Blijham in July 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "blj_001",
+  "faq": [
+   {
+    "q": "Can you visit the Silver Lime of Blijham?",
+    "a": "Free, beside a path at the churchyard."
+   },
+   {
+    "q": "How do you recognise the Silver Lime of Blijham?",
+    "a": "You can recognise it by the torn, hollow trunk with new wood growing inside it, and by leaves that are silvery white underneath. It stands beside the churchyard, near the pond."
+   }
+  ],
+  "hero_tree_id": "blj_001"
+ },
+ "libeek": {
+  "city": "Libeek",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "People once nailed the clothes of the sick to this lime in the hope that they would get better, so the story goes. It stands alone at a crossing of dirt roads, right on the border between the Netherlands and Belgium. It was planted as a boundary tree, in the eighteenth century according to the Dutch register, where the land of Dalhem met the land of Valkenburg.",
+  "meta_description": "The Huuskesboom in Libeek: a common lime, roughly 225 to 275 years old.",
+  "question_meta": "The Huuskesboom in Libeek: a common lime, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Libeek is the Huuskesboom. It is a common lime, roughly 225 to 275 years old.",
+  "question_context": "The Huuskesboom stands at this address: Groeneweg, at the crossing of dirt roads on the Belgian border, Libeek. Free, at a crossing of public dirt roads. The common lime is a natural cross between the large-leaved and the small-leaved lime. Its flowers smell strongly in early summer and draw bees. A lime sprouts easily from its base and from old wood, so it can recover from damage that would finish other trees. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Huuskesboom in May 2023. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "lib_001",
+  "faq": [
+   {
+    "q": "Can you visit the Huuskesboom?",
+    "a": "Free, at a crossing of public dirt roads."
+   },
+   {
+    "q": "How do you recognise the Huuskesboom?",
+    "a": "You can recognise it by its place: a single large lime where dirt roads meet in the open fields, exactly on the border."
+   }
+  ],
+  "hero_tree_id": "lib_001"
+ },
+ "horn": {
+  "city": "Horn",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "From a distance you would take it for a bush. This hornbeam has two trunks and lies on its side as if it has gone to sleep, and nobody knows how that happened. It is nearly 200 years old, and several of its limbs now rest on props. It lies in the park of Kasteel Horn, a ring-shaped castle from the thirteenth century that has belonged to the same family since 1798.",
+  "meta_description": "The Sleeping Hornbeam in Horn: a hornbeam, roughly 180 years old.",
+  "question_meta": "The Sleeping Hornbeam in Horn: a hornbeam, roughly 180 years old.",
+  "question_answer": "The oldest tree on our map in Horn is the Sleeping Hornbeam. It is a hornbeam, roughly 180 years old.",
+  "question_context": "The Sleeping Hornbeam stands at this address: Park of Kasteel Horn, Kasteelstraat 15, Horn. Free. The castle is private, but its park is open to walkers from sunrise to sunset. The hornbeam looks a little like a beech, but its trunk is ridged like a muscle and its leaves have a finely toothed edge. It is best known as a hedge. The wood is very hard and was used for tools and mill gears. An inspector last visited the Sleeping Hornbeam in June 2021. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "hnx_001",
+  "faq": [
+   {
+    "q": "Can you visit the Sleeping Hornbeam?",
+    "a": "Free. The castle is private, but its park is open to walkers from sunrise to sunset."
+   },
+   {
+    "q": "How do you recognise the Sleeping Hornbeam?",
+    "a": "You can recognise it by its two trunks lying almost flat, with props under the limbs. From a distance it looks like a large bush."
+   }
+  ],
+  "hero_tree_id": "hnx_001"
+ },
+ "vijlen": {
+  "city": "Vijlen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Around Vijlen, in the hills of South Limburg, two hollow limes from the seventeenth century still stand beside the road. One is already on a map of 1805. This lime is already marked on a map of 1805 and is probably from the seventeenth century. It is completely hollow. The thick side branches grow out flat, which suggests it was once trimmed into tiers, perhaps as a landmark for travellers.",
+  "meta_description": "The Hopsetere Lime in Vijlen: a large-leaved lime, roughly 325 to 425 years old.",
+  "question_meta": "The Hopsetere Lime in Vijlen: a large-leaved lime, roughly 325 to 425 years old.",
+  "question_answer": "The oldest tree on our map in Vijlen is the Hopsetere Lime. It is a large-leaved lime, roughly 325 to 425 years old.",
+  "question_context": "The Hopsetere Lime stands at this address: Vijlenberg, opposite number 6, Vijlen. Free, beside the public road. You can recognise it by the open, hollow trunk and the low pollarded crown, about seven metres high. It stands at the corner of Cottessen and the Belleterweg. The large-leaved lime has soft hairs under its leaves and flowers a little earlier than other limes, in June. In South Limburg old limes often stood at crossings and farms, many of them with a crucifix on the trunk. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Hopsetere Lime in April 2022. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "vjl_001",
+  "faq": [
+   {
+    "q": "Can you visit the Hopsetere Lime?",
+    "a": "Free, beside the public road."
+   },
+   {
+    "q": "How do you recognise the Hopsetere Lime?",
+    "a": "You can recognise it by the thick side branches that grow out flat from a hollow trunk, 5.48 metres round. It stands beside the road on the Vijlenberg."
+   }
+  ],
+  "hero_tree_id": "vjl_001"
+ },
+ "houthem": {
+  "city": "Houthem",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A mapmaker working for Napoleon used this oak as his main point of reference when he drew the first land registry map of the area. A farmer had planted it as a landmark along the Elsenweg, a footpath that is centuries old. Lightning has struck it many times, blackened it and taken away part of the trunk, and it has been hollow for decades.",
+  "meta_description": "The Hollow Oak of the Elsenweg in Houthem: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_meta": "The Hollow Oak of the Elsenweg in Houthem: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_answer": "The oldest tree on our map in Houthem is the Hollow Oak of the Elsenweg. It is a pedunculate oak, roughly 275 to 325 years old.",
+  "question_context": "The Hollow Oak of the Elsenweg stands at this address: Elsenweg, footpath through the fields north of the Kloosterbos, Houthem. Free, beside a public footpath through the fields. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Hollow Oak of the Elsenweg in May 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "htm_001",
+  "faq": [
+   {
+    "q": "Can you visit the Hollow Oak of the Elsenweg?",
+    "a": "Free, beside a public footpath through the fields."
+   },
+   {
+    "q": "How do you recognise the Hollow Oak of the Elsenweg?",
+    "a": "You can recognise it by its hollow trunk, blackened by lightning. It stands alone on the field edge beside the Elsenweg footpath."
+   }
+  ],
+  "hero_tree_id": "htm_001"
+ },
+ "sprang-capelle": {
+  "city": "Sprang-Capelle",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This was the only willow left standing after the battle for the Kapelsche Veer. In the winter of 1944 to 1945 about a thousand Allied and German soldiers fell here in the fight for a ferry crossing. The holes the war left in its trunk were repaired. It is now 5.45 metres round, one of the thickest weeping willows in the province, and stands beside the memorial.",
+  "meta_description": "The Willow of the Kapelsche Veer in Sprang-Capelle: a golden weeping willow, roughly 120 years old.",
+  "question_meta": "The Willow of the Kapelsche Veer in Sprang-Capelle: a golden weeping willow, roughly 120 years old.",
+  "question_answer": "The oldest tree on our map in Sprang-Capelle is the Willow of the Kapelsche Veer. It is a golden weeping willow, roughly 120 years old.",
+  "question_context": "The Willow of the Kapelsche Veer stands at this address: Veerweg, by the war memorial at the Kapelsche Veer, Sprang-Capelle. Free, beside the war memorial on the Veerweg. The golden weeping willow is a cross between the white willow and a weeping willow from China. Its hanging twigs turn bright yellow towards spring. Willows grow quickly and break easily, and they rarely reach a hundred years. An inspector last visited the Willow of the Kapelsche Veer in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "kpv_001",
+  "faq": [
+   {
+    "q": "Can you visit the Willow of the Kapelsche Veer?",
+    "a": "Free, beside the war memorial on the Veerweg."
+   },
+   {
+    "q": "How do you recognise the Willow of the Kapelsche Veer?",
+    "a": "You can recognise it by its hanging yellow twigs and thick trunk, 5.45 metres round. It is the largest of the willows beside the war memorial."
+   }
+  ],
+  "hero_tree_id": "kpv_001"
+ },
+ "westwoud": {
+  "city": "Westwoud",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The old cemetery of Westwoud is called the Heidense Kerkhof, the heathen churchyard, after the village's first church. The thickest plane in North Holland stands on it, 6.6 metres round and covered in lumps. It may have been planted in 1775. Cables hold up some of the branches, and in March 2025 it was in good condition. Free, in the old cemetery.",
+  "meta_description": "The Lumpy Plane of the Heathen Churchyard in Westwoud: a london plane, roughly 225 to 275 years old.",
+  "question_meta": "The Lumpy Plane of the Heathen Churchyard in Westwoud: a london plane, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Westwoud is the Lumpy Plane of the Heathen Churchyard. It is a london plane, roughly 225 to 275 years old.",
+  "question_context": "The Lumpy Plane of the Heathen Churchyard stands at this address: Old cemetery, Laantje, Westwoud. Free, in the old cemetery. The London plane is a cross between the oriental plane and the American sycamore. It sheds its bark in flakes, which leaves pale patches on the trunk, and its seed balls hang on through the winter. It copes well with hard pruning and paved squares, which is why so many Dutch towns have one. An inspector last visited the Lumpy Plane of the Heathen Churchyard in March 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "wwd_001",
+  "faq": [
+   {
+    "q": "Can you visit the Lumpy Plane of the Heathen Churchyard?",
+    "a": "Free, in the old cemetery."
+   },
+   {
+    "q": "How do you recognise the Lumpy Plane of the Heathen Churchyard?",
+    "a": "You can recognise it by the lumps all over its trunk, which is 6.6 metres round. From the gate you pass two large beeches first; the plane is further in, on the higher ground."
+   }
+  ],
+  "hero_tree_id": "wwd_001"
+ },
+ "s-graveland": {
+  "city": "'s-Graveland",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A poem from 1783 already describes this lime, with its seven trunks reaching for the clouds in front of the farmhouse. People named it after the seven provinces that made up the Dutch Republic. It goes back to 1724, on an estate where the farmhouse dates from 1636. Either somebody planted seven limes together, or one tree broke off and seven stems came up from the stump.",
+  "meta_description": "The Seven Provinces Lime in 's-Graveland: a common lime, about 302 years old.",
+  "question_meta": "The Seven Provinces Lime in 's-Graveland: a common lime, about 302 years old.",
+  "question_answer": "The oldest tree on our map in 's-Graveland is the Seven Provinces Lime. It is a common lime, about 302 years old.",
+  "question_context": "The Seven Provinces Lime stands at this address: In front of the Stofbergen farm, Hilverbeek estate, 's-Graveland. Free, beside a public path on the Hilverbeek estate. The farmhouse behind it is private. The common lime is a natural cross between the large-leaved and the small-leaved lime. Its flowers smell strongly in early summer and draw bees. A lime sprouts easily from its base and from old wood, so it can recover from damage that would finish other trees. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Seven Provinces Lime in September 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "sgv_001",
+  "faq": [
+   {
+    "q": "Can you visit the Seven Provinces Lime?",
+    "a": "Free, beside a public path on the Hilverbeek estate. The farmhouse behind it is private."
+   },
+   {
+    "q": "How do you recognise the Seven Provinces Lime?",
+    "a": "You can recognise it by its seven trunks, which split just above the ground. It stands in front of the Stofbergen farmhouse."
+   }
+  ],
+  "hero_tree_id": "sgv_001"
+ },
+ "breklenkamp": {
+  "city": "Breklenkamp",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This oak grows straight through the roof of a pigsty. Around 1900 a farmer called Scholten asked the baroness of Twickel if he could extend his bakehouse, which dates from 1738. She refused, because an oak would have to be cut down for it. He was allowed to build around the tree. So the roof tiles were laid round the trunk, and there was room for three or four pigs.",
+  "meta_description": "The Oak Through the Roof in Breklenkamp: a pedunculate oak, roughly 210 years old.",
+  "question_meta": "The Oak Through the Roof in Breklenkamp: a pedunculate oak, roughly 210 years old.",
+  "question_answer": "The oldest tree on our map in Breklenkamp is the Oak Through the Roof. It is a pedunculate oak, roughly 210 years old.",
+  "question_context": "The Oak Through the Roof stands at this address: By the bakhoes of Erve Scholten, Jonkershoesweg 4, Breklenkamp. Free. The oak is on a farmyard of the Twickel estate where visitors are welcome. People live there, so keep to the tree. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Oak Through the Roof in October 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "bkx_001",
+  "faq": [
+   {
+    "q": "Can you visit the Oak Through the Roof?",
+    "a": "Free. The oak is on a farmyard of the Twickel estate where visitors are welcome. People live there, so keep to the tree."
+   },
+   {
+    "q": "How do you recognise the Oak Through the Roof?",
+    "a": "You can recognise it at once: the trunk comes up through the tiled roof of the old bakehouse, the bakhoes."
+   }
+  ],
+  "hero_tree_id": "bkx_001"
+ },
+ "overberg": {
+  "city": "Overberg",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "For as long as anyone can remember, this lime was the village notice board of Overberg. The old trunk was full of rusty nails and pins from all the posters. It is probably from the seventeenth century. A lime expert found that it is the same old variety as the famous lime of Sambeek. Pieces of the old bark are still there, and new stems are now growing up around them.",
+  "meta_description": "The Notice Lime of Overberg in Overberg: a common lime, roughly 325 to 425 years old.",
+  "question_meta": "The Notice Lime of Overberg in Overberg: a common lime, roughly 325 to 425 years old.",
+  "question_answer": "The oldest tree on our map in Overberg is the Notice Lime of Overberg. It is a common lime, roughly 325 to 425 years old.",
+  "question_context": "The Notice Lime of Overberg stands at this address: Haarweg 16, Overberg. Free, beside the public road. The common lime is a natural cross between the large-leaved and the small-leaved lime. Its flowers smell strongly in early summer and draw bees. A lime sprouts easily from its base and from old wood, so it can recover from damage that would finish other trees. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Notice Lime of Overberg in August 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "obg_001",
+  "faq": [
+   {
+    "q": "Can you visit the Notice Lime of Overberg?",
+    "a": "Free, beside the public road."
+   },
+   {
+    "q": "How do you recognise the Notice Lime of Overberg?",
+    "a": "You can recognise it by the pieces of old trunk with young stems growing up around them, about eight metres high. It stands at the T-junction by Haarweg 16."
+   }
+  ],
+  "hero_tree_id": "obg_001"
+ },
+ "vianen": {
+  "city": "Vianen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A sea captain lies under this beech. J. Carpentier died on 11 October 1829 and was buried here with his wife, and the tree planted on their grave is slowly growing over it. People call it the Capitein ter Zee. It is 7.45 metres round, one of the thickest beeches in the Netherlands, and its crown is 32 metres across.",
+  "meta_description": "The Sea Captain's Beech in Vianen: a copper beech, just under 200 years old.",
+  "question_meta": "The Sea Captain's Beech in Vianen: a copper beech, just under 200 years old.",
+  "question_answer": "The oldest tree on our map in Vianen is the Sea Captain's Beech. It is a copper beech, just under 200 years old.",
+  "question_context": "The Sea Captain's Beech stands at this address: General cemetery, Sparrendreef, Vianen. Free, in the general cemetery. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Sea Captain's Beech in May 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "vnn_001",
+  "faq": [
+   {
+    "q": "Can you visit the Sea Captain's Beech?",
+    "a": "Free, in the general cemetery."
+   },
+   {
+    "q": "How do you recognise the Sea Captain's Beech?",
+    "a": "You can recognise it by the dark red crown, 32 metres across, over the old graves. The trunk is 7.45 metres round and has the captain's grave at its foot."
+   }
+  ],
+  "hero_tree_id": "vnn_001"
+ },
+ "goes": {
+  "city": "Goes",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "In 2006 the farewell party for this beech had already been planned. A fungus had been found in its roots and the felling permit was out, but people in Goes objected, and together with the town and tree specialists they came up with a rescue plan. The crown was cut back and secured. Twenty years later it is still growing, now 5.69 metres round.",
+  "meta_description": "The Music School Beech in Goes: a copper beech, roughly 190 years old.",
+  "question_meta": "The Music School Beech in Goes: a copper beech, roughly 190 years old.",
+  "question_answer": "The oldest tree on our map in Goes is the Music School Beech. It is a copper beech, roughly 190 years old.",
+  "question_context": "The Music School Beech stands at this address: In front of the former music school, Van de Spiegelstraat 8, Goes. Free to see from the street. A low fence protects the roots. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Music School Beech in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "gsz_001",
+  "faq": [
+   {
+    "q": "Can you visit the Music School Beech?",
+    "a": "Free to see from the street. A low fence protects the roots."
+   },
+   {
+    "q": "How do you recognise the Music School Beech?",
+    "a": "You can recognise it by its broad dark red crown and the low fence around it. It stands in front of the former music school in the Van de Spiegelstraat."
+   }
+  ],
+  "hero_tree_id": "gsz_001"
+ },
+ "sint-jansteen": {
+  "city": "Sint Jansteen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "When new homes were planned here, the residents asked for the beech to stay, and the homes were built around it. The street is called Rond den Boom, around the tree. It stood in the garden of the priest's house, next to a convent and a girls' school. In the 1930s the local drama club performed its plays around the trunk, with the permission of the bishop of Breda.",
+  "meta_description": "The Beech with Its Own Street in Sint Jansteen: a copper beech, roughly 190 years old.",
+  "question_meta": "The Beech with Its Own Street in Sint Jansteen: a copper beech, roughly 190 years old.",
+  "question_answer": "The oldest tree on our map in Sint Jansteen is the Beech with Its Own Street. It is a copper beech, roughly 190 years old.",
+  "question_context": "The Beech with Its Own Street stands at this address: Rond den Boom, Sint Jansteen. Free, in the middle of a residential street with footpaths around it. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Beech with Its Own Street in February 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "sjt_001",
+  "faq": [
+   {
+    "q": "Can you visit the Beech with Its Own Street?",
+    "a": "Free, in the middle of a residential street with footpaths around it."
+   },
+   {
+    "q": "How do you recognise the Beech with Its Own Street?",
+    "a": "You can recognise it by its place: one great copper beech in the middle of the houses, with the street running around it."
+   }
+  ],
+  "hero_tree_id": "sjt_001"
+ },
+ "den-ham": {
+  "city": "Den Ham",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This oak fell over long ago and carried on. Part of its crown was pressed into the ground and died, and the rest now leans on it, kept alive by the roots that held. Some of it hangs out over the moat of the Piloersemaborg. In 2021 it was Groningen's candidate for Tree of the Year and came eighth in the country.",
+  "meta_description": "The Lying Oak of the Piloersemaborg in Den Ham: a pedunculate oak, roughly 150 years old.",
+  "question_meta": "The Lying Oak of the Piloersemaborg in Den Ham: a pedunculate oak, roughly 150 years old.",
+  "question_answer": "The oldest tree on our map in Den Ham is the Lying Oak of the Piloersemaborg. It is a pedunculate oak, roughly 150 years old.",
+  "question_context": "The Lying Oak of the Piloersemaborg stands at this address: South-west side of the Piloersemaborg moat, Sietse Veldstraweg 25, Den Ham. Free to see from the public path around the moat. The inner grounds are for guests only. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Lying Oak of the Piloersemaborg in July 2021. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "dhg_001",
+  "faq": [
+   {
+    "q": "Can you visit the Lying Oak of the Piloersemaborg?",
+    "a": "Free to see from the public path around the moat. The inner grounds are for guests only."
+   },
+   {
+    "q": "How do you recognise the Lying Oak of the Piloersemaborg?",
+    "a": "You can recognise it by its trunk lying on its side with branches growing up from it, partly over the water. It is on the south-west side of the moat, seen from the public path."
+   }
+  ],
+  "hero_tree_id": "dhg_001"
+ }
+}

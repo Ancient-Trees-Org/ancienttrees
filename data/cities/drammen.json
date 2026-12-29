@@ -1,0 +1,132 @@
+{
+  "city": "Drammen",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "The old trees of Drammen are spread over three very different places. Five thick elms share a lawn beside Bragernes church in the centre. A protected oak, 5.50 metres around, stands by the road at Skalstad, up at Konnerud. And in Svelvik, down the fjord, one big oak grows in the middle of the churchyard. All are free to see.",
+  "meta_description": "Old trees in Drammen: five thick elms by Bragernes church, the protected Skalstad Oak and the churchyard oak of Svelvik.",
+  "hero_tree_id": "drm_001",
+  "oldest_tree_id": "drm_001",
+  "question_meta": "The Skalstad Oak, 5.50 metres around and protected since 1967, is one of Drammen's most remarkable old trees.",
+  "question_answer": "The thickest old tree we list in Drammen is the Skalstad Oak at Konnerud, 5.50 metres around and protected since 1967. The easiest to reach are the five old elms beside Bragernes church, in the centre. None of them has a published age.",
+  "question_context": "The elms of Bragernes were pollarded long ago, which means their tops were cut back so that they grew many new branches. You can still see it in their shape. They are between 3.80 and 4.50 metres around.\n\nSvelvik lies further down the Drammensfjord and joined the municipality in 2020. Its oak has some of the deepest bark in the survey, with furrows of up to ten centimetres.\n\nThe Skalstad Oak is the only one of the three with legal protection of its own. It was protected on 26 June 1967. Young trees have grown up around it since, only a few metres from the road.\n\nThe surveyor in Svelvik thought the oak there was a sessile oak, which carries its acorns without a stalk. The other old oak on this list is a pedunculate oak, with acorns on long stalks. Look up in September and you can check for yourself.",
+  "faq": [
+    {
+      "q": "Which of these trees is in the centre?",
+      "a": "The five elms, on the lawn beside Bragernes church."
+    },
+    {
+      "q": "How old are they?",
+      "a": "Nobody has published an age for any of them."
+    }
+  ],
+  "trees": [
+    {
+      "id": "drm_001",
+      "name": "The Skalstad Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 550,
+      "location": {
+        "address": "Stubberudveien, Skalstad, Konnerud",
+        "latitude": 59.725418,
+        "longitude": 10.127089,
+        "neighbourhood": "Konnerud"
+      },
+      "story": "Young wood has grown up around this oak, but the trunk gives it away. At its narrowest it is 5.50 metres around. It was protected on 26 June 1967 and grows a few metres from the road at the Skalstad junction.",
+      "how_to_recognise": "You can recognise it by the thick trunk among much thinner trees. It stands a few metres from Stubberudveien, at the Skalstad junction west of Konnerud.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00076882",
+        "https://commons.wikimedia.org/wiki/File:Skalstad_naturminne_i_Drammen.jpg"
+      ],
+      "access": "Free to see from the road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00076882, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "550 cm at the narrowest point below chest height. Protected 26 June 1967 (caption of the Commons photograph of 2022). Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Skalstad_naturminne_i_Drammen.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "TigerfraMars, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Skalstad_naturminne_i_Drammen.jpg",
+        "status": "approved",
+        "width": 811,
+        "height": 999
+      }
+    },
+    {
+      "id": "drm_002",
+      "name": "The Elms of Bragernes Church",
+      "species": "Wych Elm (Ulmus glabra)",
+      "girth_cm": 450,
+      "location": {
+        "address": "Bragernes kirke, Drammen",
+        "latitude": 59.746378,
+        "longitude": 10.205699,
+        "neighbourhood": "Bragernes"
+      },
+      "story": "Five old elms stand together on one lawn below Bragernes church, in the middle of Drammen. They are between 3.80 and 4.50 metres around and were pollarded many years ago. At least one is hollow.",
+      "how_to_recognise": "You can recognise it by the five thick, once pollarded elms on one lawn. They stand in the park south-west of Bragernes church.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00116524"
+      ],
+      "access": "Free. In the park beside the church.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00116524, centre of the registered group; crowns seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed about 2015: five elms, 380 to 450 cm, vital, at least one hollow. Imagery of May 2025 shows green crowns on the lawn, though the number still standing cannot be counted from above.",
+      "location_site": "Bragernes Church",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "drm_003",
+      "name": "The Svelvik Church Oak",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 430,
+      "location": {
+        "address": "Svelvik kirke, Svelvik",
+        "latitude": 59.613329,
+        "longitude": 10.405936,
+        "neighbourhood": "Svelvik"
+      },
+      "story": "You could lose a finger in the bark of this oak, with furrows up to ten centimetres deep. It grows in the middle of Svelvik's churchyard and is 4.30 metres around. The surveyor thought it was a sessile oak but did not call it certain.",
+      "how_to_recognise": "You can recognise it at once, the only big tree in the middle of the churchyard. The furrows in its bark are up to ten centimetres deep.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00117323"
+      ],
+      "access": "Free. In the churchyard.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00117323, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "430 cm, bark furrows 10 cm, vital, 'assumed' sessile oak. Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+      "location_site": "Svelvik Church",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}
