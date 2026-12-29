@@ -1,0 +1,62 @@
+{
+  "city": "Monteu Roero",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Monteu Roero is a hill village in the Roero, across the Tanaro from the Langhe. A six-kilometre loop from the village square leads through the woods to the Castagna Granda, a chestnut 9.70 metres round that is estimated to be about 400 years old. The tree stands in a clearing among other old chestnuts. The walk is easy and fit for families.",
+  "meta_description": "The Castagna Granda of Monteu Roero in Piedmont, a chestnut 9.70 metres round on its own signposted walk.",
+  "question_meta": "The Castagna Granda of Monteu Roero in Piedmont, a chestnut 9.70 metres round on its own signposted walk.",
+  "question_answer": "The tree to see in Monteu Roero is the Castagna Granda, a chestnut 9.70 metres round and about 400 years old by estimate. A signposted loop of about six kilometres starts on Piazza Roma.",
+  "question_context": "The walk leaves the village along Via Umberto I and turns off towards San Grato. At Cascina Avaj the road becomes a dirt track and drops into a clearing of old chestnuts. The way back passes oaks and Scots pines. The path is described as easy and fit for families.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "How big is the Castagna Granda?",
+      "a": "It is 9.70 metres round in the region's register. Hiking sites give up to 10.50 metres."
+    },
+    {
+      "q": "How long is the walk?",
+      "a": "About six kilometres, as a loop from Piazza Roma."
+    }
+  ],
+  "hero_tree_id": "mrr_001",
+  "oldest_tree_id": "mrr_001",
+  "trees": [
+    {
+      "id": "mrr_001",
+      "name": "The Castagna Granda of Monteu Roero",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "estimated at about 400 years",
+      "age_min": 350,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 970,
+      "height_m": 19,
+      "location": {
+        "address": "Sentiero della Castagna Granda, 12046 Monteu Roero (CN), Italy",
+        "latitude": 44.79301,
+        "longitude": 7.91747,
+        "neighbourhood": "Roero"
+      },
+      "story": "Monteu Roero named a whole walk after this chestnut. The Castagna Granda, the big chestnut, is 9.70 metres round in Piedmont's register of monumental trees and is estimated to be about 400 years old. It stands in a clearing among other old chestnuts, on a six-kilometre loop that starts at the village square.",
+      "how_to_recognise": "You can recognise it by the trunk, 9.70 metres round, far thicker than the old chestnuts around it. It stands in the clearing below Cascina Avaj, on the signposted Castagna Granda path.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://www.visitlmr.it/en/itineraries/outdoor-and-nature/trekking/roero/the-castagna-granda-path-monteu-roero"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/F654/CN/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free. On the signposted Castagna Granda path, a loop of about 6 km from Piazza Roma in Monteu Roero. The ground is privately owned.",
+      "location_precision": "approximate",
+      "pin_source": "Register point, the same as the OpenStreetMap tree node. The aerial photograph shows closed woodland, so the single crown cannot be told apart.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Register: owner private, but the tourist board sends walkers to it. Hiking sites give 10.50 m; the register figure is used.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

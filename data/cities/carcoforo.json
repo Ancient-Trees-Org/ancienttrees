@@ -1,0 +1,68 @@
+{
+  "city": "Carcoforo",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Carcoforo is a mountain village at the end of a side valley of the Valsesia. Just above the last houses stands a hollow ash, the Frasso del Vote, where farmers once kept count of their manure. In winter they piled baskets of manure under it, and in spring each took back as many as he had left. The ash is 5.40 metres round and stands beside path 122.",
+  "meta_description": "The Frasso del Vote of Carcoforo, a hollow ash 5.40 metres round where farmers counted their manure.",
+  "question_meta": "The Frasso del Vote of Carcoforo, a hollow ash 5.40 metres round where farmers counted their manure.",
+  "question_answer": "The tree to see in Carcoforo is the Frasso del Vote, a hollow ash 5.40 metres round beside path 122.",
+  "question_context": "The village is known for its old mountain houses. Path 122 leaves it in the direction of I Glac and passes the ash almost at once. The tree stands at 1,340 metres and belongs to the municipality. A second tree in Carcoforo, a larch 4.60 metres round, is on the region's list too.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "What does Frasso del Vote mean?",
+      "a": "The ash of the baskets. A vota was a basket of manure."
+    },
+    {
+      "q": "How far is the walk?",
+      "a": "The tree stands just outside the village on path 122."
+    }
+  ],
+  "hero_tree_id": "ccf_001",
+  "oldest_tree_id": "ccf_001",
+  "trees": [
+    {
+      "id": "ccf_001",
+      "name": "The Frasso del Vote of Carcoforo",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "over 200 years",
+      "age_min": 200,
+      "age_basis": "source",
+      "girth_cm": 540,
+      "height_m": 21,
+      "location": {
+        "address": "Path 122, 13026 Carcoforo (VC), Italy",
+        "latitude": 45.91073,
+        "longitude": 8.04931,
+        "neighbourhood": "Val Sesia"
+      },
+      "story": "Farmers used this ash as an account book. In winter each of them piled baskets of manure under it, away from the houses, and in spring took back exactly as many to spread on the fields higher up. A basket was a vota, and the tree became the Frasso del Vote. The trunk is 5.40 metres round and completely hollow.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, 5.40 metres round. It stands on a grassy slope beside path 122, just above the last houses of Carcoforo.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://piemonteitalia.eu/it/natura/alberi-monumentali/frassino-di-carcoforo",
+        "https://commons.wikimedia.org/wiki/File:Carcoforo_Frasso_del_Vote.jpg"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/B752/VC/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free. Beside path 122, just outside the village towards I Glac.",
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carcoforo_Frasso_del_Vote.jpg?width=1280",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Francoerbi",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Carcoforo_Frasso_del_Vote.jpg",
+        "status": "approved",
+        "width": 3447,
+        "height": 4398,
+        "season_seen": "green",
+        "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree in leaf on its slope, hollow trunk in view, September 2020"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 13 September 2020, 14 metres from the register point.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Story from Piemonte Italia. Owner: the municipality.",
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}
