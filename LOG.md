@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1
+
+- **Version 1.1.1 stands as a draft in App Store Connect**, with Korean as its tenth language (name, subtitle, keywords, description) and What's new in all ten. Read back from Apple: every field equals drafts/app-store-metadata-1.1.1.md. No build attached, nothing submitted.
+- The first What's new was odd (Hidde: "rare text zeg") and promised the first tree that opens by itself, which only new people see. Rewritten; the pair is in PRODUCT_COPY.md.
+- No Korean speaker has read the text. The store pictures are English there, as in every other language.
+- Google Play has no Korean text yet: it is written in drafts/play-store-listing.md and waits for Hidde. Gallup Korea 2026: 81% Galaxy, 19% iPhone; in their twenties 53% iPhone.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
