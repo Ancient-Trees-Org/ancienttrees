@@ -110,7 +110,7 @@
 
 - **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
 - **Four are free after all**, so nobody is asked: Murcia (about 330 trees, printed in the law itself), Haut-Rhin (137, French law lets anyone use what a public body publishes; facts only, never its photographs), Recife (54) and Istria (64).
-- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **No mail has gone out.** One short mail each, signed Ancient Trees, is written and checked; the app's own safety check did not let the session mark them as approved by Hidde, so they wait for his yes.
+- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **One short mail each went out the same afternoon**, signed Ancient Trees, on Hidde's word ("stuur die vijf toestemmingsmails maar"). No register is used before its owner says yes.
 - Not read: Quito's own sites and Peru's open data portal, which refuse us.
 - Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
 
