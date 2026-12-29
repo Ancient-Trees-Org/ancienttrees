@@ -1,0 +1,60 @@
+{
+  "city": "Ludza",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ludza, among its lakes in the east of Latvia, is one of the country's oldest towns. At the hamlet of Barisi, in the parish of Cibla, grows an elm almost seven metres round. That makes it one of the thickest elms on Latvia's register. A country track passes seven metres from the trunk, so you can walk right up to it. Few visitors come this far east.",
+  "meta_description": "A white elm almost seven metres round at Barisi, near Ludza.",
+  "question_meta": "A white elm almost seven metres round at Barisi, near Ludza.",
+  "question_answer": "The Barisi Elm is almost seven metres round and stands beside a country track.",
+  "question_context": "It is a European white elm, a species of river valleys and damp ground. We found no age and no story for it. In figures, the Barisi Elm measures 6.90 metres round and 21 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Where is the Barisi Elm?",
+      "a": "At the hamlet of Barisi in the parish of Cibla, seven metres from a track."
+    }
+  ],
+  "hero_tree_id": "ldz_001",
+  "trees": [
+    {
+      "id": "ldz_001",
+      "name": "The Barisi Elm",
+      "species": "European White Elm (Ulmus laevis)",
+      "age_estimate": "not documented",
+      "girth_cm": 690,
+      "height_m": 21,
+      "location": {
+        "address": "Barisi, Cibla parish, Ludza, Latvia",
+        "latitude": 56.480658,
+        "longitude": 27.963454,
+        "neighbourhood": "Barisi"
+      },
+      "story": "In the far east of Latvia, not far from Russia, grows a European white elm almost seven metres round. A track passes seven metres from its trunk.",
+      "how_to_recognise": "You can recognise it by its thick, uneven trunk beside the track. It stands at the hamlet of Barisi in the parish of Cibla.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34878)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34878",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, seven metres from a country track.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 34878, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-10. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "city": "Ape",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ape is a small town by the Estonian border. On a meadow of the river Vaidava grows the thickest white willow in Latvia, with 28 stems from one base. Further south, before the bridge at Vireši, stands a great wild apple. The willow is reached by a path through the meadow, the apple by a path near the river bank. End of May is the best time for the apple.",
+  "meta_description": "Latvia's thickest white willow near Ape and a wild apple by the Gauja.",
+  "question_meta": "Latvia's thickest white willow near Ape and a wild apple by the Gauja.",
+  "question_answer": "The Dzenīši Willow, near Ape, is the thickest white willow in Latvia.",
+  "question_context": "A path leads through the meadow to the willow. Vireši is about 20 kilometres away and the apple stands close to the bridge over the Gauja. End of May is the time for its blossom. In figures, the Dzenīši Willow measures 10.55 metres round and 21 metres tall. The Wild Apple of Vireši measures 2.91 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "How old is the Dzenīši Willow?",
+      "a": "About 145 years. A farmer planted it around 1880 to mark the edge of his land."
+    }
+  ],
+  "hero_tree_id": "ape_001",
+  "trees": [
+    {
+      "id": "ape_001",
+      "name": "The Dzenīši Willow",
+      "species": "White Willow (Salix alba)",
+      "age_estimate": "about 145 years (planted around 1880)",
+      "age_min": 140,
+      "age_max": 150,
+      "age_basis": "Sources: https://lv.wikipedia.org/wiki/Dzen%C4%AB%C5%A1u_v%C4%ABtols",
+      "girth_cm": 1055,
+      "height_m": 21,
+      "location": {
+        "address": "Dzenīši, Ape parish, Latvia",
+        "latitude": 57.543036,
+        "longitude": 26.71612,
+        "neighbourhood": "Dzenīši"
+      },
+      "story": "A farmer planted this white willow around 1880 to mark where his land ended. It became the thickest white willow in Latvia. The trunk breaks into 28 stems, some of them fallen, on a river meadow by the Vaidava.",
+      "how_to_recognise": "You can recognise it by its ball of many stems from one enormous base. It stands beside an old river arm in the meadow.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34069)",
+        "https://lv.wikipedia.org/wiki/Dzen%C4%AB%C5%A1u_v%C4%ABtols"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34069",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on a path through the river meadow near Ape.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 34069, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2023-05-11. Access read from the map and the sources; nobody has been on the spot.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ape_002",
+      "name": "The Wild Apple of Vireši",
+      "species": "Wild Apple Tree (Malus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 291,
+      "location": {
+        "address": "Bridge over the Gauja, Vireši, Latvia",
+        "latitude": 57.453255,
+        "longitude": 26.342864,
+        "neighbourhood": "Bridge over the Gauja"
+      },
+      "story": "At the end of May this wild apple turns white with blossom, just before the bridge over the Gauja at Vireši. It is almost three metres round, very thick for an apple tree.",
+      "how_to_recognise": "You can recognise it by its thick twisted trunk and low crown. It stands beside a path near the bridge.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 312068)",
+        "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 312068",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, two metres from a path by the river.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 312068, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-09. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

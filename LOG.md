@@ -8,6 +8,15 @@
 - Not published because they are gone: the Collectors' ombú (felled in 2018, still on the city's list), the second fig of Plaza Dante and the 400-year-old olive of Aimogasta.
 - Left out, with the reason per tree: data/leads/buenosaires.json and _famous-argentina.json. The large photograph copies still have to be made by photos.yml.
 
+## 2026-12-29 session: Latvia, 80 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Latvia goes from 9 trees to 89: 77 in 31 new places and 3 more in Riga. From the national register of protected trees (CC0). The best: the Senči Oak of Kaive (10.5 metres round, the thickest tree in the Baltic states), Rieteklis's Juniper near Valmiera and Glück's Oaks in Alūksne (1685 and 1689).
+- **Sign of life**: the live register marks dead, fallen and cancelled trees, and none of the 80 is one of those. For all 80 the crown was looked at on an aerial photograph. Seven of those are from 2017 to 2019, two carry no date here (the Staiši Oak and the Fairytale Oak of Blome), the rest are from 2020 to 2025.
+- **Eight have a photograph**, all CC BY-SA 4.0 and looked at. The rest have none.
+- **Weak spots**: nobody has been on the spot. The register has no owner field, so access was read from roads, paths and tourist sites. 23 say in `access` that you see them from the road. Many have little story beyond their size.
+- **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
+- Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
+
 ## 2026-12-29 reader judge: one more Demo test upload turned away, nothing from readers
 
 - **No product change.** The only queued photograph (22467d6a, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It came from the test phone's Amsterdam point, 358 km from the tree, and showed the same Japanese shrine camphor picture as before. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
@@ -109,7 +118,7 @@
 
 - **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
 - **Four are free after all**, so nobody is asked: Murcia (about 330 trees, printed in the law itself), Haut-Rhin (137, French law lets anyone use what a public body publishes; facts only, never its photographs), Recife (54) and Istria (64).
-- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **No mail has gone out.** One short mail each, signed Ancient Trees, is written and checked; the app's own safety check did not let the session mark them as approved by Hidde, so they wait for his yes.
+- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **One short mail each went out the same afternoon**, signed Ancient Trees, on Hidde's word ("stuur die vijf toestemmingsmails maar"). No register is used before its owner says yes.
 - Not read: Quito's own sites and Peru's open data portal, which refuse us.
 - Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
 

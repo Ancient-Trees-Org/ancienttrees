@@ -17999,6 +17999,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write+photo",
+      "target": "latvia register",
+      "tokens": 500000,
+      "trees": 80,
+      "note": "Estimate, over the budget of 400k; the session was summarised halfway, so there is no exact count. No agents. About 6,300 a tree. 80 trees in 32 places, eight with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
       "target": "buenos-aires+argentina",
       "tokens": 450000,
       "trees": 40,
