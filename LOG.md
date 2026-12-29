@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 session with Hidde: where the registers have photographs we may use
+
+- **Nothing changed in the product.** Every register we hold was checked for photographs of our trees without one. Only Hauts-de-Seine has them free, and those were placed today.
+- Paris, Brussels, Ballarat and Rouen link to a photograph for up to 92 of our trees, but nothing found says the pictures are free. The Bomenstichting could be the largest: about 500 of our Dutch trees. Each needs one mail; none was written or sent.
+- **New rule (Hidde)**: a free licence is added to the list without asking him.
+
 ## 2026-12-29 session: sixteen trees beside Paris get their photograph
 
 - **Sixteen of the 37 trees of Hauts-de-Seine now show a photograph**, from the department's own register, among them Joséphine's Cedar of Marengo and the great plane of Villeneuve-l'Étang. With the bamboo-leaved oak that makes 17 of 37. The credit names the department and links the register and its licence.

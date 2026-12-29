@@ -4058,3 +4058,12 @@ Read or searched by name, no usable register found:
 Shared one search with their neighbours, nothing found, so a weak no: Bosnia and Herzegovina, Montenegro, North Macedonia, Albania, Kosovo; Georgia, Armenia, Azerbaijan, Kazakhstan; Lebanon, Iran, Pakistan, Nepal, Bhutan; Namibia, Botswana, Kenya, Uganda, Tanzania, Ghana, Madagascar; Morocco, Algeria, Tunisia, Senegal, Benin; Malaysia, Indonesia, Sri Lanka.
 
 Not reached: **Malta** (portal behind a bot check), Venezuela, Costa Rica, Cuba and Paraguay (portal or search gave no answer), and every country named nowhere in this file. For those only the world catalogues were searched, and they gave nothing. The full list is in the "World search 2026-12-29" row of data/register-scouting.json.
+
+## Photographs inside the registers we hold, looked for on 2026-12-29
+
+Every register in data/registers was matched (25 metres) against our trees without a photograph, and its source was asked for a photo field; a few sources did not answer. Some 53 tree datasets on the OpenDataSoft catalogue were looked at as well. Hidde wants this route only, as in South Korea: the keeper's own photograph of exactly that tree.
+
+- **Free and used**: Hauts-de-Seine. The file sits in the dataset, so the licence covers it.
+- **Not proven free.** The open dataset holds only a link, the picture stands on another site, and no sentence was found that covers it. One mail each could open them; the numbers are our trees within reach without a photograph, before looking at any picture: Paris (up to 40, capgeo.sig.paris.fr; the dataset is ODbL, which covers a database), Brussels (up to 21, sites.heritage.brussels), Ballarat (20, ballarat.vic.gov.au; CC BY 3.0 AU), the Rouen forests (11, taken by the ONF).
+- **Needs a yes**: the Bomenstichting. About 500 of our Dutch trees without a photograph lie on its register, and its inspection layer holds photographs by volunteers. How many of the 500 have one was not counted.
+- **No**: Italy (MASAF says its gallery is outside the licence), Japan (the agency excludes images), Haut-Rhin, Noumea and the Istrian catalogue.
