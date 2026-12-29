@@ -28,8 +28,8 @@ EMAIL = re.compile(
     r"[A-Za-z0-9_][\w.%+'\-]*@(?:[A-Za-z0-9](?:[A-Za-z0-9\-]*[A-Za-z0-9])?\.)+"
     r"(?!(?:png|jpe?g|webp|svg|js|mjs|css|ts|json|py|swift|kt|yml)\b)[A-Za-z]{2,}")
 # Ours, and GitHub's own machine addresses: no person behind them.
-OPEN = ("@ancienttrees.app", "@users.noreply.github.com")
-OPEN_WHOLE = ("git@github.com", "noreply@anthropic.com")
+OPEN = ("@ancienttrees.app", "@users.noreply.github.com", "@github.com")
+OPEN_WHOLE = ("noreply@anthropic.com",)
 
 
 def code(address, key=None):

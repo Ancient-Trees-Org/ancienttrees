@@ -4327,7 +4327,7 @@ ids appended to `data/submissions-processed.json`.
 
 ## Lisbon, 2026-09-04: +2 from getLISBON's own writing
 
-getLISBON (contact@getlisbon.com) replied to batch-006 suggesting two jacarandas
+getLISBON (an address at getlisbon.com) replied to batch-006 suggesting two jacarandas
 at the Jardim Botanico da Ajuda, and proposed a mutual link. Researched from
 their two published articles rather than by asking them questions.
 

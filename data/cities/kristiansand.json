@@ -1,0 +1,60 @@
+{
+  "city": "Kristiansand",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Kristiansand has a park that is named after its oaks. Egelunden, in the Grim neighbourhood, lies between the railway and the houses and is full of thick, hollow trees with a ball field in the middle. The two we point to are both 4.60 metres around, one with two stems and one with three. It is free to walk in.",
+  "meta_description": "Egelunden in Kristiansand is a small park full of thick, hollow oaks. Two of the thickest are 4.60 metres around.",
+  "hero_tree_id": "krd_001",
+  "oldest_tree_id": "krd_001",
+  "question_meta": "The oaks of Egelunden, up to 4.60 metres around, are Kristiansand's most remarkable old trees on our map.",
+  "question_answer": "The most remarkable old trees we know in Kristiansand are the oaks of Egelunden, a small park in Grim. Two of the thickest are 4.60 metres around. Nobody has published their age.",
+  "question_context": "The survey of the city's old oaks found many in this one park, thick and hollow and close together. That matters for the beetles and fungi that live in old oak wood, because they do not travel far. On the other side of the road the park goes on and slowly turns into woodland.\n\nRavnedalen, a well-known park of the city, is close by along Ravnedalsveien.\n\nThe two trees we point to are easy to tell apart. One splits into two stems and has two small holes down by the roots. The other splits into three, and it was measured just below the point where they part, with some rot beginning between two of them. The surveyor judged both to be healthy.\n\nThe railway forms the southern edge of the park and houses the northern one. The city has many more old oaks, among them trees at Kongsgård, at Gimle and by the lake Gillsvann, most of them a little thinner than these two.",
+  "faq": [
+    {
+      "q": "Where is Egelunden?",
+      "a": "In Grim, on Ravnedalsveien, beside the railway."
+    },
+    {
+      "q": "How old are the oaks?",
+      "a": "Nobody has published an age for them."
+    }
+  ],
+  "trees": [
+    {
+      "id": "krd_001",
+      "name": "The Oaks of Egelunden",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 460,
+      "location": {
+        "address": "Egelunden, Grim, Kristiansand",
+        "latitude": 58.151196,
+        "longitude": 7.971516,
+        "neighbourhood": "Grim"
+      },
+      "story": "Egelunden means the oak grove, and the name still fits. This corner of Kristiansand is a small park full of thick and hollow oaks, with a ball field in the middle. Two of the thickest are 4.60 metres around. One has two stems and the other three.",
+      "how_to_recognise": "You can recognise it by the double trunk, 4.60 metres round, with two small holes near the roots. It stands in Egelunden, between the railway and the houses.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00076744",
+        "https://faktaark.naturbase.no/?id=BN00076759"
+      ],
+      "access": "Free. In a public park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00076744, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "460 cm, double-stemmed, healthy; second oak BN00076759 460 cm, triple-stemmed. Aerial imagery (Esri World Imagery) of August 2023 shows a green crown at the point.",
+      "location_site": "Egelunden",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

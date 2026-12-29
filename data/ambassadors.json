@@ -338,7 +338,7 @@
       "profile_public": true
     },
     {
-      "user_id": "032767ea-3b0b-45c3-8bea-48d74fe01551",
+      "user_id": "p_d00d72ab54e49aca19cb8386",
       "place_slug": "dresden",
       "place_name": "Dresden",
       "public": false,
@@ -363,7 +363,7 @@
       "profile_public": true
     },
     {
-      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
+      "user_id": "p_0ddef0e98eb66d46e84f8d2c",
       "place_slug": "glasgow",
       "place_name": "Glasgow",
       "public": false,
@@ -742,7 +742,7 @@
         "7ea8d1fadf5ba64fec89846ed3c3fd45f7aba5a4bb014d95d401746757b532e0",
         "af89cba69db03b1b3fd8a466e3c9d6e9b19de15cde35d4ae5ec6ea18dfbfd1d7"
       ],
-      "linked_user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b"
+      "linked_user_id": "p_742e4f4b38d1bead996f5a7d"
     },
     {
       "user_id": null,
@@ -793,7 +793,7 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     },
     {
       "user_id": null,
@@ -807,7 +807,7 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     },
     {
       "user_id": null,
@@ -821,7 +821,7 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     },
     {
       "user_id": null,
@@ -835,12 +835,12 @@
         "11436afb3867d653a0218f1bce28edba36a86adf1d73e049a7f80e3fafd4f4c7",
         "d0d5f4d550bf47fc7d6c7e9177154f818710ed85da74fdde106bc915f0544096"
       ],
-      "linked_user_id": "2051f812-2587-48cf-a163-0b4cc408a2f0"
+      "linked_user_id": "p_d9b2a1d66fd1f88e2711c9a1"
     }
   ],
   "invited": [
     {
-      "user_id": "daa8cd52-0000-0000-0000-000000000000",
+      "user_id": "p_95a544dc0149d2691022c232",
       "place_slug": "*",
       "place_name": "*",
       "date": "2026-10-02",
@@ -5327,6 +5327,16 @@
       "date": "2026-12-29",
       "trees": [
         "The Pepper Tree of Eighth Street"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_1914fcf0f90ea6968f3cfe0c",
+      "place_slug": "karystos",
+      "place_name": "Karystos",
+      "date": "2026-12-29",
+      "trees": [
+        "The Dead Chestnut of Mount Ochi"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
