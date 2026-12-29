@@ -1,12 +1,5 @@
 # LOG
 
-## 2026-12-29 session: 31 trees from the Spanish and Portuguese registers are in the app
-
-- **New in the app: 16 trees in Castile and León and 15 in Portugal**, on Hidde's "Publish all 31". App first: no web page until a reader adds something. None has a photograph.
-- Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
-- Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
-- Spain and Portugal stay closed for new searching; placing these did not need them open.
-
 ## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
 
 - Hidde: "de reprompted hook aan het einde is volgens mij een dikke error". It was, twice over. The check (scripts/hooks/verdict_stop.py) took a search through a script for having shown him the trees, and took the summary of a long conversation for a message of his, so it asked about three trees again.
@@ -25,11 +18,29 @@
 - **First look from outside: clean.** 38 tables, 7 buckets, 148 photographs, 62 logs, 12 workflow files.
 - An ambassador without a public profile now stands in data/ambassadors.json as a code. Three old mail scripts with addresses in them are gone; their batches are in the private store.
 - **Not certain**: `git pull` in the reader judge's step "Readers' words become their note" sometimes fails on a missing password. It did so before this work and was not looked into.
+## 2026-12-29 session: 31 trees from the Spanish and Portuguese registers are in the app
+
+- **New in the app: 16 trees in Castile and León and 15 in Portugal**, on Hidde's "Publish all 31". App first: no web page until a reader adds something. None has a photograph.
+- Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
+- Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
+- Spain and Portugal stay closed for new searching; placing these did not need them open.
+
 ## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
 
 - Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.
 - Checked with the sender's own gate: each list goes on its day, no address was mailed before, no dead link.
 - Taiwan was to have five to eight: the other English titles publish no editorial address, or refused our fetch.
+
+## 2026-12-29 session: 25 trees picked from Norway's national register
+
+- **New in the app: 25 trees in 16 places**, Norway from 47 to 72. Oslo 3 (now 13), Horten 3, Moss 3, Drammen 3, Skien 2, and one each in Kvam, Leikanger, Stavern, Kristiansand, Risør, Sandefjord, Bjørnafjorden, Gran, Vardø, Ringerike and Holmsbu.
+- **The best three**: the Berge Oak in Hardanger, 10.6 metres round with a rowan growing in it; the gallows pine near Hønefoss, which lost its iron collar in the winter of 2026; and the oak of Holmsbu that a colony of painters put on canvas and the village saved.
+- **Seven have a photograph** (Oslo 3, Drammen, Stavern, Vardø, Hønefoss). The register's own photographs state no licence. Nothing usable was found for this morning's 17; the search failed for four of them (the Jutul Pine and three in Stavanger).
+- **Life checks**: nearly all rest on aerial photographs of 2023 to 2025. Weakest: the Holdhus Alder (last seen 2015, closed wood from above) and the Huvik Oak (bare crown in April 2025). Nobody checked whether the Gannestad park is always open.
+- **Left out, 18 kept as leads**: on farms without a view shown (Nes on Jeløy 7.14 m, Rød 7.2 m), probably gone (Slagen church, Arenfeldts vei), or too ordinary. The Veholt oak is dead.
+- The register holds 20,571 old trees; about 190 more or less fit what we look for (four metres round, top grade, near a church, park, school or path). Kept in data/research/norway-register-shortlist.json.
+- **Live on Hidde's yes** ("Zet ze live"), after he saw the list. The national list (20,808 records, no dots shown) is saved in data/registers/norway-naturbase-large-trees.json.
+- App first, no web page. Norway is closed again for our own research.
 
 ## 2026-12-29 session: which tree registers really need permission
 
@@ -39,6 +50,12 @@
 - Not read: Quito's own sites and Peru's open data portal, which refuse us.
 - Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
 
+## 2026-12-29 session: 33 trees from the Dutch national register are live, app first
+
+- **New: 33 Dutch trees**, 28 of the places new, chosen for a story to tell: the oak through the roof in Breklenkamp, the beech that swallowed a grave in Oude Pekela, the buried oak of Appelscha. No photographs yet. Hidde saw the list first: "ja zet de 33 bomen live".
+- **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
+- **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
+- **The register marks its dead trees** in a status number our file never explained. It does now.
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.

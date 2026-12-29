@@ -1,0 +1,66 @@
+{
+  "city": "Ringerike",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Ringerike lies north-west of Oslo, around Hønefoss. On the heath of Tanbergmoen, once the drill ground and the place of execution of the district, stands a small crooked pine called Galgefurua, the gallows pine. An iron collar hung in it until the winter of 2026. Whether anyone was ever hanged from it is doubtful, but the executions on the heath were real.",
+  "meta_description": "Galgefurua near Hønefoss is a crooked pine at an old place of execution. An iron collar hung in it until 2026.",
+  "hero_tree_id": "rgk_001",
+  "oldest_tree_id": "rgk_001",
+  "question_meta": "Galgefurua, the gallows pine of Tanbergmoen, is Ringerike's most storied tree. It was put at about 190 years old in 1998.",
+  "question_answer": "The most remarkable old tree we know in Ringerike is Galgefurua, the gallows pine of Tanbergmoen near Hønefoss. Tradition gives it 400 years, but in 1998 it was estimated at about 190, which makes it about 220 now.",
+  "question_context": "The place of execution moved to Tanbergmoen in 1710. The last time it was used was 13 August 1805, when Peder Walberg was beheaded for the murder of a woman and her six-year-old son. A crowd came, and many climbed into the trees nearby to see it.\n\nThe pine is only seven metres high. Lightning may have stopped it from growing normally. Other crooked pines nearby are bigger and probably older, but none of them carried a collar.\n\nThe collar was forged by hand and fixed to the branch with home-made nails, about four metres above the ground. Over the years the wood grew around it. The local historian Olav Skard described it in 2001 and wrote that the pine ought to be protected.\n\nAfter the executions ended, the heath stayed a drill ground until the summer of 1868, and the pine is also known locally as the signal pine.",
+  "faq": [
+    {
+      "q": "Where is the iron collar now?",
+      "a": "The branch broke in the winter of 2026, and the Ringerike museum took it in."
+    },
+    {
+      "q": "Was anyone hanged from the tree?",
+      "a": "That is doubtful. The execution of 1805 was a beheading, and the pine may be too young."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rgk_001",
+      "name": "Galgefurua, the Gallows Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "about 220 years",
+      "age_min": 200,
+      "age_max": 240,
+      "age_basis": "source",
+      "height_m": 7,
+      "location": {
+        "address": "Tandbergmoveien, Tanbergmoen, Hønefoss",
+        "latitude": 60.14529,
+        "longitude": 10.27567,
+        "neighbourhood": "Tanbergmoen"
+      },
+      "story": "Until the winter of 2026 a hand-forged iron collar hung in this pine. Then the branch snapped, and the Ringerike museum took it in to dry. The place of execution for the district was moved to this heath in 1710, and in 1805 a murderer was beheaded here while people climbed the trees to watch. Tradition says the pine was the gallows. In 1998 it was put at only about 190 years old, so the real one may have been another tree. It is seven metres high and thoroughly crooked.",
+      "how_to_recognise": "You can recognise it by the dense, crooked crown, only about seven metres high. It stands by the fence of a house on Tanbergmoen, beside the old drill ground.",
+      "verified_sources": [
+        "https://www.heftet-ringerike.com/images/heftene/2001_heftet.pdf",
+        "https://no.wikipedia.org/wiki/Galgefurua"
+      ],
+      "access": "Beside a private house. Look from the open ground and do not enter the garden.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "photo GPS",
+        "ref": "Geotag of File:Galgefurua, Ringerike.jpg, 27 November 2020",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Olav Skard in Heftet Ringerike 2001: 7 m high, trunk about 0.8 m across, collar in a branch 4 m up, executions, 1710. no.wikipedia: about 190 years in 1998 (Riksantikvaren); the branch with the collar was reported broken on 1 February 2026 (Ringerikes Blad) and taken to the museum. The tree itself was not reported fallen.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Galgefurua%2C_Ringerike.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Ssu, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Galgefurua,_Ringerike.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 11,
+        "taken_month_basis": "file date 2020-11-27"
+      }
+    }
+  ]
+}

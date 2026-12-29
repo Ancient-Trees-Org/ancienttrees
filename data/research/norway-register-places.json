@@ -1,0 +1,244 @@
+{
+ "moss": {
+  "city": "Moss",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Moss lies on the east side of the Oslofjord, and the island of Jeløy is part of the town. Its big old oaks stand where people pass every day: in a park, beside a church and right on the pavement. Three of them are about six metres around. All three are free to see, and two are on Jeløy, a few hundred metres apart.",
+  "meta_description": "Three old oaks about six metres around in Moss, Norway: in Melløsparken, by Jeløy church and on the pavement of Helgerødgata.",
+  "hero_tree_id": "mss_001",
+  "oldest_tree_id": "mss_002",
+  "question_meta": "The oak of Melløsparken is described as one of the oldest trees in Moss. It is 5.96 metres around.",
+  "question_answer": "The county's oak survey calls the oak in Melløsparken one of the oldest trees in Moss. It is 5.96 metres around. The thickest of the three we list stands by Jeløy church, at 6.08 metres. Nobody has published an age for any of them.",
+  "question_context": "The oaks were measured by students from the university at Ås, for the county and the local farming office. They walked from tree to tree with a tape and a form that asked for the girth, the bark, the lichen and the hollows. The oak on Helgerødgata came out hollow, painted on and marked by fire, and still healthy.\n\nThe two on Jeløy are easy to combine. From Jeløy church it is a few hundred metres south to Helgerødgata. Melløsparken is on the mainland side of the town.\n\nTwo of the three were still sound when they were measured, without a visible hole. The smaller oak by Jeløy church, 5.43 metres around, has cables in its crown to hold the branches. The oak in Melløsparken had been pruned long ago, the ones by the church more recently.\n\nThere is a fourth old oak in the centre of Moss with a different story. Minneeika, the memorial oak by the town tower, was planted on 17 May 1914 to mark a hundred years of the Norwegian constitution.",
+  "faq": [
+   {
+    "q": "Can you walk past the oaks of Jeløy?",
+    "a": "Yes. The church and Helgerødgata lie a few hundred metres apart."
+   },
+   {
+    "q": "How old are the oaks?",
+    "a": "Nobody has published an age for any of the three."
+   }
+  ]
+ },
+ "bjornafjorden": {
+  "city": "Bjørnafjorden",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Bjørnafjorden lies south-east of Bergen, around the fjord of the same name. In the birch woods between Holdhus and Rennesvik grows a black alder that has been cut down to a stump several times and came back with up to ten trunks. It is more than eight metres around and has been protected since 1934. A small path leads to it.",
+  "meta_description": "The Holdhus Alder in Bjørnafjorden is 8.28 metres around, with up to ten trunks on one mossy base. Protected since 1934.",
+  "hero_tree_id": "bjf_001",
+  "oldest_tree_id": "bjf_001",
+  "question_meta": "The Holdhus Alder, protected since 1934, is the remarkable old tree of Bjørnafjorden. It measured 8.28 metres around in 2015.",
+  "question_answer": "The most remarkable old tree we know in Bjørnafjorden is the alder of Holdhus. It measured 8.28 metres around at chest height in 2015, counted around all its trunks, and it has been protected since 1934.",
+  "question_context": "Between 1920 and 1954 Norway protected a series of single trees under its first nature law, and this alder is one of them. Most of the others in the region are oaks and yews. The wood around it was probably grazed in the past, and perhaps mown.\n\nCutting an alder to a stump does not kill it. It grows new stems from the base, and after a few rounds the base itself becomes the monument. This one is crooked, full of small holes and covered in moss.\n\nThe oldest sign on the tree shows how long people have cared about it. It was fixed to the trunk after 1934, and the alder has since grown over it until almost nothing can be seen. A new sign hangs on one of the younger stems.\n\nThe tape gave 8.28 metres in 2015, but that number needs a note. It was taken at chest height, around all the stems together, and the base below is narrower.",
+  "faq": [
+   {
+    "q": "How do you get to the alder?",
+    "a": "On foot. A simple path branches off the path between Holdhus and Rennesvik."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age. The register only says that it bears the marks of great age."
+   }
+  ]
+ },
+ "gran": {
+  "city": "Gran",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Gran lies in Hadeland, north of Oslo. Above a field at Klæstad, near Grymyr, stands an oak with a branch that leaves the trunk just a metre above the ground. It is hollow and almost six metres around, big for an oak this far inland. A walking path passes it, with a board about large trees. Nobody has counted its rings, because the middle of the trunk is gone.",
+  "meta_description": "The Klæstad Oak in Gran is 5.95 metres around and hollow, with branches reaching twelve metres out. A path passes it.",
+  "hero_tree_id": "gkl_001",
+  "oldest_tree_id": "gkl_001",
+  "question_meta": "The Klæstad Oak is Gran's most remarkable old tree, 5.95 metres around and hollow.",
+  "question_answer": "The most remarkable old tree we know in Gran is the Klæstad Oak near Grymyr. It is 5.95 metres around and hollow, and a survey of 2019 calls it the second largest oak known in Innlandet.",
+  "question_context": "The story of the oak follows the story of the farm. Klæstad moved to its present place around 1760, after the village road was given a new route. The oak and a second one nearby were probably planted on the edge of the old farmyard, and they stayed where they were.\n\nMeasuring it is not an exact science. The ground slopes and the trunk is covered in bumps, so the tape went round at 30 centimetres on the upper side and 80 on the lower.\n\nThe hollow inside is at least a metre and a half high, with two openings. The branches reach up to twelve metres from the trunk, in several directions, and one of them leaves it only a metre above the ground. That is the shape of an oak that grew up in the open, without neighbours.\n\nThe surveyor who came in 2019 gave it national value, the highest grade in the survey. The board beside the path explains more about big trees and oaks.",
+  "faq": [
+   {
+    "q": "Can you visit the oak?",
+    "a": "Yes. A walking path passes it, with an information board."
+   },
+   {
+    "q": "How old is it?",
+    "a": "It is not dated. The survey thinks it was planted before the farm moved around 1760."
+   }
+  ]
+ },
+ "skien": {
+  "city": "Skien",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Skien has two protected oaks that inspectors called magnificent when they visited in 2022. One stands alone in farmland beside a riding arena at Melfall. The other has a car park around it at Klyve. They lie about ten kilometres apart, and you can see both from the side of the road. A third, the old oak of Veholt, was found dead the same year.",
+  "meta_description": "Two protected oaks in Skien, Norway: the wide Melfald Oak in open farmland and the Dyrendal Oak beside a car park at Klyve.",
+  "hero_tree_id": "skn_002",
+  "oldest_tree_id": "skn_002",
+  "question_meta": "The Melfald Oak, 4.90 metres around, is one of two protected oaks in Skien that were called magnificent in 2022.",
+  "question_answer": "The most remarkable old trees we know in Skien are the Melfald Oak and the Dyrendal Oak. Both are protected. The Melfald Oak was measured at 4.90 metres around in 2010. Nobody has published an age for either.",
+  "question_context": "In 2022 all protected trees in the region were inspected for health. Not every visit ended well. The famous oak of Veholt, also in Skien and once one of the largest in the country, was found dead, with its great pieces held together by wire. The oaks of Melfall and Klyve were called magnificent the same year.\n\nThe Dyrendal Oak was protected in 1968. The Melfald Oak stands on the boundary between two farms.\n\nSkien had more trees like these, and the inspectors saw most of them on the same round. The oak at Borgestad, by the entrance to the estate, splits into three stems a metre and a half above the ground.\n\nThe papers of the Melfald Oak contain a practical detail. The local power company kept the right to trim it, because a power line ran past. The line was a low-voltage one that crossed the field, and the clause is still in the register today.",
+  "faq": [
+   {
+    "q": "Is the Veholt Oak still alive?",
+    "a": "No. The inspection of 2022 found it dead."
+   },
+   {
+    "q": "Can you walk up to the oaks?",
+    "a": "You can see both from the roadside. The Melfald Oak stands on farmland, so stay off the crops."
+   }
+  ]
+ },
+ "drammen": {
+  "city": "Drammen",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "The old trees of Drammen are spread over three very different places. Five thick elms share a lawn beside Bragernes church in the centre. A protected oak, 5.50 metres around, stands by the road at Skalstad, up at Konnerud. And in Svelvik, down the fjord, one big oak grows in the middle of the churchyard. All are free to see.",
+  "meta_description": "Old trees in Drammen: five thick elms by Bragernes church, the protected Skalstad Oak and the churchyard oak of Svelvik.",
+  "hero_tree_id": "drm_001",
+  "oldest_tree_id": "drm_001",
+  "question_meta": "The Skalstad Oak, 5.50 metres around and protected since 1967, is one of Drammen's most remarkable old trees.",
+  "question_answer": "The thickest old tree we list in Drammen is the Skalstad Oak at Konnerud, 5.50 metres around and protected since 1967. The easiest to reach are the five old elms beside Bragernes church, in the centre. None of them has a published age.",
+  "question_context": "The elms of Bragernes were pollarded long ago, which means their tops were cut back so that they grew many new branches. You can still see it in their shape. They are between 3.80 and 4.50 metres around.\n\nSvelvik lies further down the Drammensfjord and joined the municipality in 2020. Its oak has some of the deepest bark in the survey, with furrows of up to ten centimetres.\n\nThe Skalstad Oak is the only one of the three with legal protection of its own. It was protected on 26 June 1967. Young trees have grown up around it since, only a few metres from the road.\n\nThe surveyor in Svelvik thought the oak there was a sessile oak, which carries its acorns without a stalk. The other old oak on this list is a pedunculate oak, with acorns on long stalks. Look up in September and you can check for yourself.",
+  "faq": [
+   {
+    "q": "Which of these trees is in the centre?",
+    "a": "The five elms, on the lawn beside Bragernes church."
+   },
+   {
+    "q": "How old are they?",
+    "a": "Nobody has published an age for any of them."
+   }
+  ]
+ },
+ "kristiansand": {
+  "city": "Kristiansand",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Kristiansand has a park that is named after its oaks. Egelunden, in the Grim neighbourhood, lies between the railway and the houses and is full of thick, hollow trees with a ball field in the middle. The two we point to are both 4.60 metres around, one with two stems and one with three. It is free to walk in.",
+  "meta_description": "Egelunden in Kristiansand is a small park full of thick, hollow oaks. Two of the thickest are 4.60 metres around.",
+  "hero_tree_id": "krd_001",
+  "oldest_tree_id": "krd_001",
+  "question_meta": "The oaks of Egelunden, up to 4.60 metres around, are Kristiansand's most remarkable old trees on our map.",
+  "question_answer": "The most remarkable old trees we know in Kristiansand are the oaks of Egelunden, a small park in Grim. Two of the thickest are 4.60 metres around. Nobody has published their age.",
+  "question_context": "The survey of the city's old oaks found many in this one park, thick and hollow and close together. That matters for the beetles and fungi that live in old oak wood, because they do not travel far. On the other side of the road the park goes on and slowly turns into woodland.\n\nRavnedalen, a well-known park of the city, is close by along Ravnedalsveien.\n\nThe two trees we point to are easy to tell apart. One splits into two stems and has two small holes down by the roots. The other splits into three, and it was measured just below the point where they part, with some rot beginning between two of them. The surveyor judged both to be healthy.\n\nThe railway forms the southern edge of the park and houses the northern one. The city has many more old oaks, among them trees at Kongsgård, at Gimle and by the lake Gillsvann, most of them a little thinner than these two.",
+  "faq": [
+   {
+    "q": "Where is Egelunden?",
+    "a": "In Grim, on Ravnedalsveien, beside the railway."
+   },
+   {
+    "q": "How old are the oaks?",
+    "a": "Nobody has published an age for them."
+   }
+  ]
+ },
+ "risor": {
+  "city": "Risør",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Risør is a white wooden town on the south coast of Norway. In its cemetery, close to the centre, stands a wych elm 4.60 metres around. Part of the trunk is bare dead wood, and the people who look after the cemetery have pruned the tree to keep it standing. You can walk up to it for free. It lost some bark, but not its crown.",
+  "meta_description": "The old elm in Risør's cemetery is 4.60 metres around. Part of its trunk is bare wood, and the keepers look after it.",
+  "hero_tree_id": "rsr_001",
+  "oldest_tree_id": "rsr_001",
+  "question_meta": "The churchyard elm, 4.60 metres around, is the remarkable old tree of Risør.",
+  "question_answer": "The most remarkable old tree we know in Risør is the wych elm in the town cemetery. It measured 4.60 metres around in 2014. Nobody has published its age.",
+  "question_context": "The elm was measured in September 2014, during a survey of nature in the municipality. The surveyor noted the bark coming off, dead wood showing, and a trunk that is probably hollow. He also noted who was taking care of it, the caretakers of the cemetery, who had pruned it in the years before.\n\nAerial photographs from July 2025 still show a green crown in the same place.\n\nAn elm of this size is worth a second look for another reason. The famous elm of Løve near Larvik, once 5.10 metres around, was reported dead in August 2025, most likely of elm disease.\n\nThe municipality has another group of old elms at Løebakken, a farm inland from the town. The thickest of them was measured at 5.70 metres, but those trees stand on farmland, while anyone can walk into the cemetery and stand under this one, right in the town.",
+  "faq": [
+   {
+    "q": "Where does the elm stand?",
+    "a": "In the cemetery at Krags gate, near the centre of Risør."
+   },
+   {
+    "q": "Is it alive?",
+    "a": "It had a green crown on aerial photographs from July 2025."
+   }
+  ]
+ },
+ "sandefjord": {
+  "city": "Sandefjord",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Sandefjord has an oak that children use as a playhouse. Huvikeika stands in a housing estate where three roads meet, on the way to the Vesterøya peninsula. It is hollow, 5.70 metres around, and has a low, broad crown. It is free to see from the road. Two smaller oaks stand nearby. Children know it from the inside, because the hollow is big enough to play in.",
+  "meta_description": "Huvikeika in Sandefjord is a hollow oak 5.70 metres around, standing where three roads meet in a housing estate.",
+  "hero_tree_id": "sdf_001",
+  "oldest_tree_id": "sdf_001",
+  "question_meta": "The Huvik Oak, or Huvikeika, is Sandefjord's most remarkable old tree on our map, 5.70 metres around.",
+  "question_answer": "The most remarkable old tree we know in Sandefjord is Huvikeika, a hollow oak at the start of the Vesterøya peninsula. It is 5.70 metres around. Nobody has published its age.",
+  "question_context": "The hollow of an old oak usually fills with loose, rotten wood, and rare beetles live in it. In this one the floor is packed hard, because children play in it. The surveyor who came in 2010 wrote that down without complaint, and noted some rubbish too.\n\nTwo smaller oaks grow within about fifty metres.\n\nThe surveyor measured the openings as well. They are more than thirty centimetres wide, and the hollow does not reach the ground. The bark has cracks deeper than three centimetres, which is where lichens like to settle. A birch was growing towards the crown at the time and threatened to push into it.\n\nThe oak was described as vital and very large. It stands at the northern end of Vesterøya, one of the two long peninsulas south of the town, so you pass close to it on the way to the coast on that side of the fjord.",
+  "faq": [
+   {
+    "q": "Where is Huvikeika?",
+    "a": "At the junction of Kirkeveien, Øvre Huvikveien and Ferjeveien."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age."
+   }
+  ]
+ },
+ "vardo": {
+  "city": "Vardø",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Vardø is an island town in the far north-east of Norway, too cold and windy for trees. The exception is a rowan at the fortress, named Rogna, which is wrapped up every winter and unpacked by kindergarten children in June. In fact it is three small trees. The first was planted in the 1950s, beside the house of the commander.",
+  "meta_description": "In Vardø, Norway, a rowan at the fortress is wrapped up every winter. Kindergarten children unpack it again in June.",
+  "hero_tree_id": "vdo_001",
+  "oldest_tree_id": "vdo_001",
+  "question_meta": "Vardø's best known tree is Rogna, a rowan at the fortress that is wrapped up every winter.",
+  "question_answer": "The tree to see in Vardø is Rogna, the rowan of Vardøhus Fortress. It is not old. The first one was planted in the 1950s. It is known because it stands where no tree grows by itself, and it only survives because people wrap it up every winter.",
+  "question_context": "Two things make Vardø hard for a tree. The summers are too short and cool, and the wind carries salt from the sea. The wrapping helps against both the cold and the salt.\n\nThe house behind the rowan was built in 1737 for the commander of the fortress and is one of the oldest in Vardø. The unpacking in June has become an official ceremony at the start of the summer season.\n\nThe fortress around it is the northernmost in the world. The eight-sided walls date from the 1730s, but the first fortress in Vardø was built around 1300, on the orders of King Håkon V.\n\nThe tree has been replaced and added to over the years, which is why the plants you see are still slim. The tallest in our photograph from August 2020 only reaches the top of the window behind it. Come for the story, and for the idea that a whole town looks after a rowan that would go unnoticed further south.",
+  "faq": [
+   {
+    "q": "When can you see it without its wrapping?",
+    "a": "From June, when it is unpacked, until it is wrapped again for the winter."
+   },
+   {
+    "q": "Is it the original tree?",
+    "a": "Not all of it. Today there are three small trees, and the first was planted in the 1950s."
+   }
+  ]
+ },
+ "ringerike": {
+  "city": "Ringerike",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Ringerike lies north-west of Oslo, around Hønefoss. On the heath of Tanbergmoen, once the drill ground and the place of execution of the district, stands a small crooked pine called Galgefurua, the gallows pine. An iron collar hung in it until the winter of 2026. Whether anyone was ever hanged from it is doubtful, but the executions on the heath were real.",
+  "meta_description": "Galgefurua near Hønefoss is a crooked pine at an old place of execution. An iron collar hung in it until 2026.",
+  "hero_tree_id": "rgk_001",
+  "oldest_tree_id": "rgk_001",
+  "question_meta": "Galgefurua, the gallows pine of Tanbergmoen, is Ringerike's most storied tree. It was put at about 190 years old in 1998.",
+  "question_answer": "The most remarkable old tree we know in Ringerike is Galgefurua, the gallows pine of Tanbergmoen near Hønefoss. Tradition gives it 400 years, but in 1998 it was estimated at about 190, which makes it about 220 now.",
+  "question_context": "The place of execution moved to Tanbergmoen in 1710. The last time it was used was 13 August 1805, when Peder Walberg was beheaded for the murder of a woman and her six-year-old son. A crowd came, and many climbed into the trees nearby to see it.\n\nThe pine is only seven metres high. Lightning may have stopped it from growing normally. Other crooked pines nearby are bigger and probably older, but none of them carried a collar.\n\nThe collar was forged by hand and fixed to the branch with home-made nails, about four metres above the ground. Over the years the wood grew around it. The local historian Olav Skard described it in 2001 and wrote that the pine ought to be protected.\n\nAfter the executions ended, the heath stayed a drill ground until the summer of 1868, and the pine is also known locally as the signal pine.",
+  "faq": [
+   {
+    "q": "Where is the iron collar now?",
+    "a": "The branch broke in the winter of 2026, and the Ringerike museum took it in."
+   },
+   {
+    "q": "Was anyone hanged from the tree?",
+    "a": "That is doubtful. The execution of 1805 was a beheading, and the pine may be too young."
+   }
+  ]
+ },
+ "asker": {
+  "city": "Asker",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Asker stretches from the edge of Oslo down to Holmsbu on the Drammensfjord. In Holmsbu, beside the art museum, stands an oak that a whole colony of painters put on canvas. When a returned emigrant wanted to fell it for his view, the village rose up, and it has been protected since 1958. It is free to visit. The beach at Støa lies just below it.",
+  "meta_description": "The oak of Holmsbu, in Asker, was painted by Henrik Sørensen and his friends, and saved when an owner wanted it felled.",
+  "hero_tree_id": "ask_001",
+  "oldest_tree_id": "ask_001",
+  "question_meta": "The Painters' Oak of Holmsbu is Asker's most remarkable old tree on our map, put at 300 to 500 years.",
+  "question_answer": "The most remarkable old tree we know in Asker is the oak of Holmsbu, beside the art museum. Sources put it at more than 300 years or at 400 to 500, and it has been protected since 1958.",
+  "question_context": "From 1911 on, painters spent their summers in Holmsbu. Henrik Sørensen had his summer house at Støa, close to the oak, and more than forty artists worked in the area over fifty years. The museum on the slope opened to show their pictures, so you can look at the oak in paint and then walk out to the real one.\n\nIn 2024 sculptures were placed beside it for an exhibition.\n\nThe tree has a second name in Norwegian, the Sørensen oak, after the painter who used it most. He painted it more than once, and so did others in the colony. The first of them to find Holmsbu was Oluf Wold-Torne, who invited his friends Thorvald Erichsen and Henrik Sørensen to come and see it.\n\nThe register describes the oak as a beautiful old tree with a large, wide crown. The beach below it is secured as public ground as well, so the tree, the shore and the museum can be seen in one visit.",
+  "faq": [
+   {
+    "q": "Do you need a ticket to see the oak?",
+    "a": "No. It stands beside the car park, outside the museum."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Sources disagree. One says more than 300 years, another 400 to 500."
+   }
+  ]
+ }
+}
