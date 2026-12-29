@@ -1,0 +1,324 @@
+{
+  "city": "Poreč",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Poreč is known for its basilica and its beaches. The old trees are a few kilometres inland and up the coast. Mugeba has more than 300 hackberries, and the thickest is hollow from the ground to the first limbs. In Veleniki they tell that a swallow brought their oak from Africa. Near the Baredine cave grows a wild pear that biologists are studying for the life it holds, and in Vrsar two mulberries stand at a restaurant.",
+  "meta_description": "Old trees near Poreč, Istria: the hollow hackberry of Mugeba, the swallow's oak of Veleniki, the wild pear of Baredine and the mulberries of Vrsar.",
+  "question_meta": "Old trees near Poreč, Istria: the hollow hackberry of Mugeba, the swallow's oak of Veleniki, the wild pear of Baredine and the mulberries of Vrsar.",
+  "question_answer": "No tree near Poreč has been dated. Village tradition gives the hollow hackberry of Mugeba 700 years, and the catalogue gives the oak of Rogovići near Tar about 2,000 without saying why.",
+  "question_context": "The trees lie spread over the villages between Tar, Višnjan and Vrsar. Stari Červar and St Ana's church are close together, and so are the two trees of Kosinožići. The pine of Kosinožići stands in a garden, so look at it from the road. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "Where is the hollow hackberry of Mugeba?",
+      "a": "Beside a lane in the village of Mugeba, just south of Poreč. The trunk is 4.4 metres round."
+    },
+    {
+      "q": "Is there an old tree near the Baredine cave?",
+      "a": "Yes, a wild pear 2.7 metres round, at a field edge about 350 metres from the cave."
+    }
+  ],
+  "hero_tree_id": "pqr_005",
+  "trees": [
+    {
+      "id": "pqr_001",
+      "name": "The Oak of St Ana, Červar",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "Beside the small church of St Ana near Červar, a downy oak spreads 28 metres wide over a stone table. The trunk is 4.1 metres round. Together with the old cedars across the path it is protected as a monument of park architecture.",
+      "how_to_recognise": "You can recognise it by the wide, flat crown over a stone table and seats. It stands beside the gravel path near St Ana's church.",
+      "access": "Free, always open: on the grass beside the church of St Ana.",
+      "location": {
+        "address": "Červar, Croatia",
+        "latitude": 45.269165,
+        "longitude": 13.592772,
+        "neighbourhood": "Červar"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 22, health: excellent).",
+      "girth_cm": 410,
+      "height_m": 17.0,
+      "location_site": {
+        "name": "St Ana's church, Červar",
+        "radius_m": 50
+      }
+    },
+    {
+      "id": "pqr_002",
+      "name": "The Holm Oak of Stari Červar",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "This holm oak keeps its dark leaves all winter, on the corner of the road at Stari Červar. It is 3.9 metres round and 13 metres tall, and the 2022 survey found it in excellent health.",
+      "how_to_recognise": "You can recognise it by the dense evergreen crown, 16 metres wide. It stands at the corner of the road beside the houses of Stari Červar.",
+      "access": "Beside the road at Stari Červar. Free to see at any time.",
+      "location": {
+        "address": "Stari Červar, Croatia",
+        "latitude": 45.2633,
+        "longitude": 13.593506,
+        "neighbourhood": "Stari Červar"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 20, health: excellent).",
+      "girth_cm": 390,
+      "height_m": 13.0
+    },
+    {
+      "id": "pqr_003",
+      "name": "The Aleppo Pine of Kosinožići",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "The thickest Aleppo pine in Istria's catalogue leans over a bend in the road at Kosinožići. It is 4.8 metres round and 18 metres tall. Local people say it is about 300 years old.",
+      "how_to_recognise": "You can recognise it by the twisted limbs and the thick, furrowed trunk behind a low wall, with a tall cypress beside it. It stands on the bend of the road.",
+      "access": "In a private garden, clearly seen from the road. Stay on the road and do not go in.",
+      "location": {
+        "address": "Kosinožići, Croatia",
+        "latitude": 45.244585,
+        "longitude": 13.660991,
+        "neighbourhood": "Kosinožići"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed by eye on a crown on the state's aerial photograph of 2022/23, 16 m from the catalogue's point. Which crown it is, is not certain.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": 300,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 46, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "about 300 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 480,
+      "height_m": 18.0
+    },
+    {
+      "id": "pqr_004",
+      "name": "The Hackberry of Kosinožići",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "The road at Kosinožići passes right against the foot of this hackberry. The trunk is 4.1 metres round, and its fluted base has pushed its way to the edge of the asphalt.",
+      "how_to_recognise": "You can recognise it by the grey, fluted trunk that widens at the base like a skirt. It stands on the verge, right against the road.",
+      "access": "Free, always open: on the verge of the road in Kosinožići. Mind the traffic.",
+      "location": {
+        "address": "Kosinožići, Croatia",
+        "latitude": 45.239272,
+        "longitude": 13.645635,
+        "neighbourhood": "Kosinožići"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 3 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 43, health: excellent).",
+      "girth_cm": 410,
+      "height_m": 15.0
+    },
+    {
+      "id": "pqr_005",
+      "name": "The Hollow Hackberry of Mugeba",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "Mugeba has more than 300 hackberries, and this is the thickest. The trunk is 4.4 metres round and split open from the ground to the first limbs. In the village they say it is 700 years old. Nobody has dated it.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, open like a tent at the bottom. It stands beside the lane between the houses of Mugeba.",
+      "access": "Free, always open: beside a lane in the village of Mugeba.",
+      "location": {
+        "address": "Mugeba, Croatia",
+        "latitude": 45.192337,
+        "longitude": 13.620733,
+        "neighbourhood": "Mugeba"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 14 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 18, health: good). The age is oral tradition written down by the catalogue, not a measurement. No age_min or age_max on purpose: the figure is a tradition or legend without a basis.",
+      "age_estimate": "700 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 440,
+      "height_m": 9.0
+    },
+    {
+      "id": "pqr_006",
+      "name": "The Swallow's Oak of Veleniki",
+      "species": "Turkey Oak (Quercus cerris)",
+      "story": "A swallow on its way from Africa dropped an acorn here, and this oak grew from it. That is the story they tell in Veleniki, where the tree's outline is the badge of the local bocce club. It is a Turkey oak, 3.36 metres round, and by local tradition about 300 years old.",
+      "how_to_recognise": "You can recognise it by the tall, straight trunk that rises above the young wood around it. It stands on a low rise at the edge of the trees.",
+      "access": "In a wood near Veleniki, with a footpath about 35 metres away. The last steps are through undergrowth.",
+      "location": {
+        "address": "Veleniki, Croatia",
+        "latitude": 45.226163,
+        "longitude": 13.649615,
+        "neighbourhood": "Veleniki"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": 300,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 16, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "about 300 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 336,
+      "height_m": 25.0
+    },
+    {
+      "id": "pqr_007",
+      "name": "The Wild Pear of Baredine",
+      "species": "Wild Pear (Pyrus pyraster)",
+      "story": "In 2026 biologists took samples from the leaves, the trunk, the soil and even the air around this wild pear, to find out from traces of DNA who lives in it. It is one of five old fruit trees in Istria chosen for the study. The trunk is 2.7 metres round, very thick for a wild pear. It grows a few hundred metres from the Baredine show cave.",
+      "how_to_recognise": "You can recognise it by the tall, untidy crown, 12 metres high, at the edge of the fields. The trunk is 2.7 metres round.",
+      "access": "At a field edge near Gedići, about 350 metres from the Baredine cave. We do not know who owns the ground, so keep to the edge of the field.",
+      "location": {
+        "address": "Gedići, Croatia",
+        "latitude": 45.271345,
+        "longitude": 13.65782,
+        "neighbourhood": "Gedići"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef",
+        "https://www.novilist.hr/?p=1712063"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 47, health: good).",
+      "girth_cm": 270,
+      "height_m": 12.0
+    },
+    {
+      "id": "pqr_008",
+      "name": "The Oak of Rogovići, Tar",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "Somebody has hung a swing from this old hollow oak. The trunk is 5.5 metres round, knotted all the way up. The catalogue of Istria's great trees writes that it is about 2,000 years old. It does not say how anyone knows, and a thicker oak in the same list is put at 400 to 500.",
+      "how_to_recognise": "You can recognise it by the swollen, hollow trunk under a surprisingly small crown. It stands on the grass beside a dirt lane in Rogovići.",
+      "access": "On the grass beside a lane in Rogovići, near Tar, next to a house. Look at it from the lane. The point on the map marks the hamlet, not the trunk.",
+      "location": {
+        "address": "Rogovići, Tar, Croatia",
+        "latitude": 45.312806,
+        "longitude": 13.652845,
+        "neighbourhood": "Rogovići, Tar"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The catalogue's point, which marks the hamlet: no crown near it could be matched to the tree.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 61, health: good).",
+      "girth_cm": 550,
+      "height_m": 15.0
+    },
+    {
+      "id": "pqr_009",
+      "name": "The Mulberry Couple of Vrsar",
+      "species": "White Mulberry (Morus alba)",
+      "story": "One of these two white mulberries is male and the other female, and a restaurant has one of them on its terrace. The female stands outside, 2.35 metres round. The male, two metres round, stands inside on the terrace. Both are more than 150 years old by local tradition.",
+      "how_to_recognise": "You can recognise them by the thick, short trunks and the low roof of leaves. They stand at the restaurant Vrsaranka, one in front and one on the terrace.",
+      "access": "At the restaurant Vrsaranka in Vrsar. The female tree is seen from outside; the male stands on the restaurant's terrace.",
+      "location": {
+        "address": "Vrsar, Croatia",
+        "latitude": 45.153342,
+        "longitude": 13.61414,
+        "neighbourhood": "Vrsar"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 1, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "more than 150 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 235,
+      "height_m": 5.0
+    }
+  ]
+}

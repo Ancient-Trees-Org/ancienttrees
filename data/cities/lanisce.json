@@ -1,0 +1,156 @@
+{
+  "city": "Lanišće",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Lanišće is the municipality of Ćićarija, the high and empty northeast of Istria on the border with Slovenia. Its villages gathered round lime trees, and several of those trees are still there. The lime of Slum, split wide open beside the church, is 7.1 metres round. Vodice has two pairs of great limes, one at the church and one above a meadow, and in Dane a lime stands alone over the road.",
+  "meta_description": "The great limes of Ćićarija, Istria: the split lime of Slum, 7.1 metres round, the church limes and twin limes of Vodice, and the lime of Dane.",
+  "question_meta": "The great limes of Ćićarija, Istria: the split lime of Slum, 7.1 metres round, the church limes and twin limes of Vodice, and the lime of Dane.",
+  "question_answer": "The oldest tree in Ćićarija is by local tradition the lime of Slum, said to be about 500 years old. It is 7.1 metres round and stands beside the church of St Matthew.",
+  "question_context": "Slum, Dane and Vodice lie along the road through Ćićarija, so you can see all the limes in one trip. All of them stand on open ground beside a church, a road or a meadow. The best season is early summer, when limes flower. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "Where is the lime of Slum?",
+      "a": "On the green beside St Matthew's church in the village of Slum, in the municipality of Lanišće."
+    },
+    {
+      "q": "Why are there so many limes in this part of Istria?",
+      "a": "The people who settled here were Slavs, for whom the lime was a holy tree, write the biologists who made the Istrian catalogue."
+    }
+  ],
+  "hero_tree_id": "lnq_001",
+  "trees": [
+    {
+      "id": "lnq_001",
+      "name": "The Lime of Slum",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "The trunk of this lime has split so far apart that it looks like two trees leaning away from each other. Measured round the whole, it is 7.1 metres, the thickest lime in Istria's catalogue. It stands in a ring of stones beside the church of St Matthew in Slum. People there say it is about 500 years old.",
+      "how_to_recognise": "You can recognise it by the open, divided trunk in a low ring of stones, with two pollarded crowns above it. It stands on the grass beside the church.",
+      "access": "Free, always open: on the green beside St Matthew's church in Slum.",
+      "location": {
+        "address": "Slum, Croatia",
+        "latitude": 45.439058,
+        "longitude": 14.00159,
+        "neighbourhood": "Slum"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 10 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 500,
+      "age_max": 500,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 54, health: good). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "about 500 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 710,
+      "height_m": 10.0
+    },
+    {
+      "id": "lnq_002",
+      "name": "The Church Limes of Vodice",
+      "species": "Lime (Tilia sp.)",
+      "story": "In the northeast of Istria the village tree is a lime, a tree the Slavs held sacred. Vodice has two great ones beside the church of St Martin, 5.3 and 4.72 metres round. A playground lies under the first, and a wooden bench is set against the roots of the second.",
+      "how_to_recognise": "You can recognise them by their size: the thicker one carries ivy high up its trunk, the taller one stands on spreading, mossy roots. Both are beside St Martin's church.",
+      "access": "Free, always open: on the green with the playground beside St Martin's church in Vodice.",
+      "location": {
+        "address": "Vodice, Croatia",
+        "latitude": 45.484503,
+        "longitude": 14.051999,
+        "neighbourhood": "Vodice"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 51, health: excellent).",
+      "girth_cm": 530,
+      "height_m": 15.0
+    },
+    {
+      "id": "lnq_003",
+      "name": "The Twin Limes of Vodice",
+      "species": "Lime (Tilia sp.)",
+      "story": "One of these two limes is 30 metres tall, the tallest tree in the catalogue of Istria's great trees. Its crown is 32 metres wide and its trunk 4.8 metres round. The second, close beside it, measures 3.9 metres. In Vodice they say both are more than 300 years old.",
+      "how_to_recognise": "You can recognise them by the shared dome of their crowns at the top of a meadow. The thicker trunk is 4.8 metres round, the other 3.9.",
+      "access": "At the edge of the wood above a meadow in Vodice, a few metres from a track.",
+      "location": {
+        "address": "Vodice, Croatia",
+        "latitude": 45.485021,
+        "longitude": 14.055839,
+        "neighbourhood": "Vodice"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 53, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "more than 300 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 480,
+      "height_m": 30.0
+    },
+    {
+      "id": "lnq_004",
+      "name": "The Roadside Lime of Dane",
+      "species": "Lime (Tilia sp.)",
+      "story": "The road into Dane bends past a lime that stands alone on a grassy bank. It is 4.25 metres round, and the crown is as wide as the tree is tall, about 20 metres both ways.",
+      "how_to_recognise": "You can recognise it by the wide, even crown standing free on a grass bank. It is right above the road, by the old houses of Dane.",
+      "access": "Free, always open: on the grass bank beside the road in Dane.",
+      "location": {
+        "address": "Dane, Croatia",
+        "latitude": 45.470781,
+        "longitude": 14.039353,
+        "neighbourhood": "Dane"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 50, health: excellent).",
+      "girth_cm": 425,
+      "height_m": 20.0
+    }
+  ],
+  "oldest_tree_id": "lnq_001"
+}

@@ -1,0 +1,42 @@
+pzi_001|De kastanje van Heki|Die Kastanie von Heki|Le châtaignier de Heki|El castaño de Heki|Il castagno di Heki|O castanheiro de Heki|ヘキのクリの木|헤키의 밤나무
+pzi_002|De eik van Gologorički Dol|Die Eiche von Gologorički Dol|Le chêne de Gologorički Dol|El roble de Gologorički Dol|La roverella di Gologorički Dol|O carvalho de Gologorički Dol|ゴロゴリチュキ・ドルのオーク|골로고리치키돌의 참나무
+pzi_003|De moseik van Mandalenčići|Die Zerreiche von Mandalenčići|Le chêne chevelu de Mandalenčići|El roble cabelludo de Mandalenčići|Il cerro di Mandalenčići|O carvalho-turco de Mandalenčići|マンダレンチチのトルコオーク|만달렌치치의 터키참나무
+pzi_004|De stationsplataan van Cerovlje|Die Bahnhofsplatane von Cerovlje|Le platane de la gare de Cerovlje|El plátano de la estación de Cerovlje|Il platano della stazione di Cerovlje|O plátano da estação de Cerovlje|ツェロヴリェ駅のプラタナス|체로블레역의 플라타너스
+pzi_005|De eik van Banki|Die Eiche von Banki|Le chêne de Banki|El roble de Banki|La roverella di Banki|O carvalho de Banki|バンキのオーク|반키의 참나무
+pzi_006|De netelboom van Pamići|Der Zürgelbaum von Pamići|Le micocoulier de Pamići|El almez de Pamići|Il bagolaro di Pamići|O lódão de Pamići|パミチのエノキ|파미치의 팽나무
+pzi_007|De kerkhofcipres van Kašćerga|Die Friedhofszypresse von Kašćerga|Le cyprès du cimetière de Kašćerga|El ciprés del cementerio de Kašćerga|Il cipresso del cimitero di Kašćerga|O cipreste do cemitério de Kašćerga|カシュチェルガ教会墓地のイトスギ|카슈체르가 교회 묘지의 사이프러스
+mvq_001|De parasoldennen van Karojba|Die Pinien von Karojba|Les pins parasols de Karojba|Los pinos piñoneros de Karojba|I pini domestici di Karojba|Os pinheiros-mansos de Karojba|カロイバのカサマツ|카로이바의 우산소나무
+mvq_002|De es van Livade|Die Esche von Livade|Le frêne de Livade|El fresno de Livade|Il frassino di Livade|O freixo de Livade|リヴァデのトネリコ|리바데의 물푸레나무
+mvq_003|De holle eik van Vrnjak|Die hohle Eiche von Vrnjak|Le chêne creux de Vrnjak|El roble hueco de Vrnjak|La roverella cava di Vrnjak|O carvalho oco de Vrnjak|ヴルニャクの空洞のオーク|브르냐크의 속 빈 참나무
+mvq_004|De eik van Tićan|Die Eiche von Tićan|Le chêne de Tićan|El roble de Tićan|La roverella di Tićan|O carvalho de Tićan|ティチャンのオーク|티찬의 참나무
+lnq_001|De linde van Slum|Die Linde von Slum|Le tilleul de Slum|El tilo de Slum|Il tiglio di Slum|A tília de Slum|スルムのボダイジュ|슬룸의 피나무
+lnq_002|De kerklinden van Vodice|Die Kirchenlinden von Vodice|Les tilleuls de l'église de Vodice|Los tilos de la iglesia de Vodice|I tigli della chiesa di Vodice|As tílias da igreja de Vodice|ヴォディツェ教会のボダイジュ|보디체 교회의 피나무들
+lnq_003|De tweelinglinden van Vodice|Die Zwillingslinden von Vodice|Les tilleuls jumeaux de Vodice|Los tilos gemelos de Vodice|I tigli gemelli di Vodice|As tílias gémeas de Vodice|ヴォディツェの双子のボダイジュ|보디체의 쌍둥이 피나무
+lnq_004|De linde langs de weg in Dane|Die Linde an der Straße in Dane|Le tilleul du bord de route à Dane|El tilo junto a la carretera de Dane|Il tiglio lungo la strada a Dane|A tília à beira da estrada em Dane|ダネの道端のボダイジュ|다네의 길가 피나무
+pqr_001|De eik van Sint-Ana, Červar|Die Eiche von St. Ana, Červar|Le chêne de Sainte-Ana, Červar|El roble de Santa Ana, Červar|La roverella di Sant'Anna, Červar|O carvalho de Santa Ana, Červar|チェルヴァル、聖アナ教会のオーク|체르바르 성 아나 교회의 참나무
+pqr_002|De steeneik van Stari Červar|Die Steineiche von Stari Červar|Le chêne vert de Stari Červar|La encina de Stari Červar|Il leccio di Stari Červar|A azinheira de Stari Červar|スタリ・チェルヴァルのセイヨウヒイラギガシ|스타리체르바르의 털가시나무
+pqr_003|De aleppoden van Kosinožići|Die Aleppo-Kiefer von Kosinožići|Le pin d'Alep de Kosinožići|El pino carrasco de Kosinožići|Il pino d'Aleppo di Kosinožići|O pinheiro-de-alepo de Kosinožići|コシノジチのアレッポマツ|코시노지치의 알레포소나무
+pqr_004|De netelboom van Kosinožići|Der Zürgelbaum von Kosinožići|Le micocoulier de Kosinožići|El almez de Kosinožići|Il bagolaro di Kosinožići|O lódão de Kosinožići|コシノジチのエノキ|코시노지치의 팽나무
+pqr_005|De holle netelboom van Mugeba|Der hohle Zürgelbaum von Mugeba|Le micocoulier creux de Mugeba|El almez hueco de Mugeba|Il bagolaro cavo di Mugeba|O lódão oco de Mugeba|ムゲバの空洞のエノキ|무게바의 속 빈 팽나무
+pqr_006|De zwaluweik van Veleniki|Die Schwalbeneiche von Veleniki|Le chêne de l'hirondelle de Veleniki|El roble de la golondrina de Veleniki|Il cerro della rondine di Veleniki|O carvalho da andorinha de Veleniki|ヴェレニキのツバメのオーク|벨레니키의 제비 참나무
+pqr_007|De wilde peer van Baredine|Die Wildbirne von Baredine|Le poirier sauvage de Baredine|El peral silvestre de Baredine|Il pero selvatico di Baredine|A pereira-brava de Baredine|バレディネの野生のナシの木|바레디네의 야생 배나무
+pqr_008|De eik van Rogovići, Tar|Die Eiche von Rogovići, Tar|Le chêne de Rogovići, Tar|El roble de Rogovići, Tar|La roverella di Rogovići, Tar|O carvalho de Rogovići, Tar|タル、ロゴヴィチのオーク|타르 로고비치의 참나무
+pqr_009|Het moerbeipaar van Vrsar|Das Maulbeerpaar von Vrsar|Le couple de mûriers de Vrsar|La pareja de moreras de Vrsar|La coppia di gelsi di Vrsar|O casal de amoreiras de Vrsar|ヴルサルの夫婦のクワの木|브르사르의 부부 뽕나무
+umq_001|De eik bij de afslag naar Crveni Vrh|Die Eiche am Abzweig nach Crveni Vrh|Le chêne du carrefour de Crveni Vrh|El roble del desvío a Crveni Vrh|Il rovere del bivio per Crveni Vrh|O carvalho do desvio para Crveni Vrh|ツルヴェニ・ヴルフ分かれ道のオーク|츠르베니브르흐 갈림길의 참나무
+umq_002|De kruipende den van Umag|Die kauernde Kiefer von Umag|Le pin couché d'Umag|El pino agazapado de Umag|Il pino accovacciato di Umago|O pinheiro agachado de Umag|ウマグのうずくまる松|우마그의 웅크린 소나무
+nvq_001|De netelboom van Novigrad|Der Zürgelbaum von Novigrad|Le micocoulier de Novigrad|El almez de Novigrad|Il bagolaro di Cittanova|O lódão de Novigrad|ノヴィグラードのエノキ|노비그라드의 팽나무
+rvq_001|De eik van Rovinjsko Selo|Die Eiche von Rovinjsko Selo|Le chêne de Rovinjsko Selo|El roble de Rovinjsko Selo|La roverella di Rovinjsko Selo|O carvalho de Rovinjsko Selo|ロヴィンスコ・セロのオーク|로빈스코셀로의 참나무
+rvq_002|De netelboom van Kanfanar|Der Zürgelbaum von Kanfanar|Le micocoulier de Kanfanar|El almez de Kanfanar|Il bagolaro di Kanfanar|O lódão de Kanfanar|カンファナルのエノキ|칸파나르의 팽나무
+lbq_001|De eik van Katuri, Labin|Die Eiche von Katuri, Labin|Le chêne de Katuri, Labin|El roble de Katuri, Labin|La roverella di Katuri, Albona|O carvalho de Katuri, Labin|ラビン、カトゥリのオーク|라빈 카투리의 참나무
+lbq_002|De netelboom van Skitača|Der Zürgelbaum von Skitača|Le micocoulier de Skitača|El almez de Skitača|Il bagolaro di Skitača|O lódão de Skitača|スキタチャのエノキ|스키타차의 팽나무
+vdq_001|De steeneik van Mandriol|Die Steineiche von Mandriol|Le chêne vert de Mandriol|La encina de Mandriol|Il leccio di Mandriol|A azinheira de Mandriol|マンドリオルのセイヨウヒイラギガシ|만드리올의 털가시나무
+vdq_002|De kolonistennetelboom van Peroj|Der Siedler-Zürgelbaum von Peroj|Le micocoulier des colons de Peroj|El almez de los colonos de Peroj|Il bagolaro dei coloni di Peroi|O lódão dos colonos de Peroj|ペロイの入植者のエノキ|페로이 정착민의 팽나무
+vdq_003|De steeneik van Stara Barbariga|Die Steineiche von Stara Barbariga|Le chêne vert de Stara Barbariga|La encina de Stara Barbariga|Il leccio di Stara Barbariga|A azinheira de Stara Barbariga|スタラ・バルバリガのセイヨウヒイラギガシ|스타라바르바리가의 털가시나무
+pul_003|De plataan van de Kandlerstraat|Die Platane der Kandlerstraße|Le platane de la rue Kandler|El plátano de la calle Kandler|Il platano di via Kandler|O plátano da rua Kandler|カンドレル通りのプラタナス|칸들러 거리의 플라타너스
+pul_004|De Franse esdoorn van Prodol|Der Französische Ahorn von Prodol|L'érable de Montpellier de Prodol|El arce de Montpellier de Prodol|L'acero minore di Prodol|O bordo-de-montpellier de Prodol|プロドルのモンペリエカエデ|프로돌의 몽펠리에단풍나무
+stq_001|De mammoetboom van Slatina|Der Riesenmammutbaum von Slatina|Le séquoia géant de Slatina|La secuoya gigante de Slatina|La sequoia gigante di Slatina|A sequoia-gigante de Slatina|スラティナのジャイアントセコイア|슬라티나의 자이언트세쿼이아
+vvq_001|De linde van Béla, Visoko|Die Béla-Linde, Visoko|Le tilleul de Béla, Visoko|El tilo de Béla, Visoko|Il tiglio di Béla, Visoko|A tília de Béla, Visoko|ヴィソコ、ベーラ王のボダイジュ|비소코 벨러 왕의 피나무
+ndq_001|De plataan van Nedelišće|Die Platane von Nedelišće|Le platane de Nedelišće|El plátano de Nedelišće|Il platano di Nedelišće|O plátano de Nedelišće|ネデリシュチェのプラタナス|네델리슈체의 플라타너스
+ogq_001|De eik in het water van Drežnica|Die überflutete Eiche von Drežnica|Le chêne inondé de Drežnica|El roble inundado de Drežnica|La farnia sommersa di Drežnica|O carvalho inundado de Drežnica|ドレジュニツァの水に沈むオーク|드레주니차의 물에 잠기는 참나무
+mdq_001|De taxus van de Horvattrappen|Die Eibe an der Horvat-Treppe|L'if des marches de Horvat|El tejo de los escalones de Horvat|Il tasso dei gradini di Horvat|O teixo dos degraus de Horvat|ホルヴァトの階段のイチイ|호르바트 계단의 주목
+vbq_001|De oude taxus van Međedi|Die alte Eibe von Međedi|Le vieil if de Međedi|El viejo tejo de Međedi|Il vecchio tasso di Međedi|O velho teixo de Međedi|メジェディの古いイチイ|메제디의 오래된 주목

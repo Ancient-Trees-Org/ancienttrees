@@ -1,0 +1,124 @@
+{
+  "city": "Vodnjan",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Vodnjan is a stone town just north of Pula, among olive groves. The great trees are in the villages between the town and the sea. In Peroj, where settlers from Montenegro came in 1657, a hackberry stands on a terrace in the middle of the village. Mandriol has the thickest holm oak in Istria's catalogue, and at Stara Barbariga another holm oak makes a green dome down to the ground.",
+  "meta_description": "Great trees near Vodnjan, Istria: the holm oaks of Mandriol and Stara Barbariga, and the settlers' hackberry in the middle of Peroj.",
+  "question_meta": "Great trees near Vodnjan, Istria: the holm oaks of Mandriol and Stara Barbariga, and the settlers' hackberry in the middle of Peroj.",
+  "question_answer": "The oldest tree near Vodnjan is by local tradition the holm oak of Stara Barbariga, said to be about 500 years old. It is 3.4 metres round. Nobody has dated it.",
+  "question_context": "Peroj, Mandriol and Barbariga follow each other along the coast northwest of Vodnjan, so the three make a short drive or a bicycle ride. The hackberry of Peroj is the easiest, in the village centre. The holm oak of Stara Barbariga stands in open country. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "Where is the thickest holm oak in Istria?",
+      "a": "The thickest in the Istrian catalogue stands on a corner in Mandriol, near Peroj. It is 4.5 metres round."
+    },
+    {
+      "q": "What is the story of the tree of Peroj?",
+      "a": "The village tells that settlers from Montenegro planted a tree in the centre as a monument to their identity."
+    }
+  ],
+  "hero_tree_id": "vdq_002",
+  "trees": [
+    {
+      "id": "vdq_001",
+      "name": "The Holm Oak of Mandriol",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "The thickest holm oak in the catalogue of Istria's great trees stands on a corner in Mandriol. It is 4.5 metres round and 25 metres tall, on roots that spill over the ground. A tall hackberry, three metres round, stands further down the same lane.",
+      "how_to_recognise": "You can recognise it by the dark evergreen crown and the trunk that opens into many upright limbs. It stands on bare ground beside the lane.",
+      "access": "Beside the lane in Mandriol, next to houses. Look at it from the lane.",
+      "location": {
+        "address": "Mandriol, Croatia",
+        "latitude": 44.999627,
+        "longitude": 13.767512,
+        "neighbourhood": "Mandriol"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 15 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 3, health: excellent).",
+      "girth_cm": 450,
+      "height_m": 25.0
+    },
+    {
+      "id": "vdq_002",
+      "name": "The Settlers' Hackberry of Peroj",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "Families from Montenegro were settled in Peroj in 1657. The village tells that they planted a tree in the middle as a monument to who they were. The hackberry there today is 3.1 metres round, and people still meet under it. Its age is given only as more than a hundred years.",
+      "how_to_recognise": "You can recognise it by the grey trunk on a raised terrace with stone walls and steps, with smaller hackberries around it. It stands in the middle of the village.",
+      "access": "Free, always open: on the terrace in the centre of Peroj.",
+      "location": {
+        "address": "Peroj, Croatia",
+        "latitude": 44.951457,
+        "longitude": 13.797993,
+        "neighbourhood": "Peroj"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 100,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 9, health: good). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "more than 100 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 310,
+      "height_m": 27.0
+    },
+    {
+      "id": "vdq_003",
+      "name": "The Holm Oak of Stara Barbariga",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "From outside this holm oak is a green hill that reaches the ground. Inside, a trunk 3.4 metres round carries heavy, winding limbs. It is 20 metres tall, and local people say it is about 500 years old.",
+      "how_to_recognise": "You can recognise it by the closed, dome-shaped crown that comes down almost to the grass. It stands among scrub and olive groves at old Barbariga.",
+      "access": "In open country at Stara Barbariga, about 40 metres from a dirt track. We do not know who owns the ground.",
+      "location": {
+        "address": "Stara Barbariga, Croatia",
+        "latitude": 44.99014,
+        "longitude": 13.74468,
+        "neighbourhood": "Stara Barbariga"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 8 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 500,
+      "age_max": 500,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 7, health: good). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "about 500 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 340,
+      "height_m": 20.0
+    }
+  ],
+  "oldest_tree_id": "vdq_003"
+}

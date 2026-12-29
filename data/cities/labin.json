@@ -1,0 +1,88 @@
+{
+  "city": "Labin",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Labin is an old mining town on a hill above the east coast of Istria. On its edge, at Katuri, a country lane runs under a downy oak six metres round, one of the two thickest in Istria. To the south the road ends on the high ground at Skitača, a village with eight inhabitants at the last census. A hackberry with an iron band round its trunk stands there beside the church of St Lucy.",
+  "meta_description": "Great trees near Labin, Istria: the six-metre downy oak of Katuri and the iron-banded hackberry beside the church in Skitača.",
+  "question_meta": "Great trees near Labin, Istria: the six-metre downy oak of Katuri and the iron-banded hackberry beside the church in Skitača.",
+  "question_answer": "Neither of the great trees near Labin has been dated. The thickest is the downy oak of Katuri, six metres round, and no age has been handed down for it.",
+  "question_context": "The oak of Katuri stands on the edge of Labin, beside a lane. Skitača is a longer drive to the south, on the peninsula above the bay of Raša. Hikers start from there, and there is a place to park beside the hackberry. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "Where is the great oak of Labin?",
+      "a": "At Katuri, on the edge of the town, where a lane forks on the grass."
+    },
+    {
+      "q": "Why does the hackberry of Skitača have an iron band?",
+      "a": "We do not know. The band runs round the trunk below the first limbs, and we have found no text that explains it."
+    }
+  ],
+  "hero_tree_id": "lbq_001",
+  "trees": [
+    {
+      "id": "lbq_001",
+      "name": "The Oak of Katuri, Labin",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "Six metres round, and still in excellent health when it was measured in 2022: this downy oak shares the title of thickest oak in Istria's catalogue with one in Gologorički Dol. It is about 25 metres tall. A country lane at Katuri, just outside Labin, runs right under its branches.",
+      "how_to_recognise": "You can recognise it by the short, massive trunk and the round crown, 25 metres wide. It stands on the grass where the lane forks.",
+      "access": "Free to see at any time: beside a lane at Katuri, on the edge of Labin.",
+      "location": {
+        "address": "Katuri, Labin, Croatia",
+        "latitude": 45.107134,
+        "longitude": 14.128992,
+        "neighbourhood": "Katuri, Labin"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 5 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 37, health: excellent).",
+      "girth_cm": 600,
+      "height_m": 25.0
+    },
+    {
+      "id": "lbq_002",
+      "name": "The Hackberry of Skitača",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "Eight people lived in Skitača at the census of 2021, and they share a hackberry 3.8 metres round. It stands in a ring of stones by the church of St Lucy, with an iron band round its trunk.",
+      "how_to_recognise": "You can recognise it by the iron band round the trunk and the ring of stones at its foot. It stands beside an information board near St Lucy's church.",
+      "access": "Free, always open: by the church and the car park of Skitača.",
+      "location": {
+        "address": "Skitača, Croatia",
+        "latitude": 44.9832,
+        "longitude": 14.145025,
+        "neighbourhood": "Skitača"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 6 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef",
+        "https://hr.wikipedia.org/wiki/Skita%C4%8Da"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 35, health: good).",
+      "girth_cm": 380,
+      "height_m": 9.0
+    }
+  ]
+}

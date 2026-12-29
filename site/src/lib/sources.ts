@@ -76,6 +76,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "canada-capital-ncc-remarkable-trees": { name: "A Living Legacy: Remarkable Trees of Canada's Capital", attribution: "National Capital Commission / Commission de la capitale nationale", licence: "Open Government Licence - Canada 2.0" },
   "castilla-leon-arboles-notables": { name: "Árboles Notables de Castilla y León", attribution: "Junta de Castilla y León, freely available at https://idecyl.jcyl.es", licence: "Free use with attribution" },
   "christchurch-district-plan-trees": { name: "Significant trees, Christchurch District Plan", attribution: "Christchurch City Council", licence: "CC BY 4.0" },
+  "croatia-istria-super-trees": { name: "Catalogue of super-trees in Istria", attribution: "Sladonja, Damijanić, Uzelac and Poljuha, Institute of Agriculture and Tourism, Poreč", licence: "CC BY 4.0" },
   "croatia-spomenici-prirode": { name: "Registar zaštićenih područja, natural monuments of Croatia", licence: "No restrictions stated" },
   "cyprus-forests": { name: "Μεμονωμένα δέντρα μνημεία της φύσης, trees protected as natural monuments", attribution: "Department of Forests, Republic of Cyprus, via data.gov.cy", licence: "CC BY 4.0" },
   "czech-aopk-pamatne-stromy": { name: "Památné stromy, memorial trees of the Czech Republic", attribution: "AOPK ČR, Nature Conservation Agency of the Czech Republic", licence: "CC BY 4.0" },
