@@ -749,6 +749,24 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/241881514/large.jpeg": {
+   "base": "akl_009-the-cork-oak-of-albert-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/61861779/large.jpeg": {
+   "base": "akl_013-the-bald-cypress-of-myers-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/418741527/large.jpeg": {
+   "base": "akl_014-the-moreton-bay-fig-of-auckland-domain",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/aug_001-ginkgo-of-old-government-house.jpg": {
    "base": "aug_001-ginkgo-of-old-government-house",
    "widths": [
@@ -18189,6 +18207,12 @@
     1280
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/378892825/large.jpeg": {
+   "base": "upp_002-the-great-spruce-of-stadsskogen",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/06/Oude_Uithoflindeboom%2C_Toulouselaan_43%2C_Utrecht%2C_27_januari_2025_06.jpg": {
    "base": "utr_001-the-uithof-linden",
    "widths": [
@@ -19315,6 +19339,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/73708283/large.jpeg": {
    "base": "wlg_001-the-bucket-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wellington_Botanic_Garden_P%C5%8Dhutukawa.jpg": {
+   "base": "wlg_006-the-p-hutukawa-by-the-soundshell",
    "widths": [
     500
    ]

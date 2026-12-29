@@ -2,10 +2,10 @@
   "city": "Malmö",
   "country": "Sweden",
   "status": "needs_curation",
-  "intro": "Malmö is Sweden's third city, at the southern tip of the country across the Öresund from Copenhagen. In Magistratsparken, a small city park in Rådmansvången, grows a weeping beech whose hanging branches have built a three-peaked green dome on the lawn, the trunk only visible from underneath. A visitor sent us its photograph and calls it majestic. We do not yet know its age or girth.",
-  "meta_description": "The weeping beech in Magistratsparken, Malmö: a green dome of hanging branches a visitor photographed, where it grows and what we know.",
+  "intro": "Malmö measures its trees, tens of thousands of them, and publishes the list. The great plane in Raoul Wallenbergs park, once called the largest in Sweden, now has a trunk about 6.25 metres round. Kungsparken, the oldest park, still has the bald cypresses and yews of its first planting around 1870. In Magistratsparken a weeping beech has built a green dome on the lawn, and at Torup, east of the city, stands an oak dated to about 1750.",
+  "meta_description": "Old trees in Malmö: a plane once called the largest in Sweden, the bald cypresses of Kungsparken, a domed weeping beech and the oak of Torup.",
   "hero_tree_id": "mlm_001",
-  "oldest_tree_id": "mlm_001",
+  "oldest_tree_id": "mlm_007",
   "trees": [
     {
       "id": "mlm_001",
@@ -52,23 +52,261 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-15, through the website); viewed and approved on 2026-11-22: the whole weeping beech on a park lawn, its hanging branches in a three-peaked green dome, the short dark trunk visible underneath, a gravel path, benches and apartment blocks around it, summer daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "green"
       }
+    },
+    {
+      "id": "mlm_002",
+      "name": "The Great Plane of Raoul Wallenbergs Park",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 165 years",
+      "age_min": 160,
+      "age_max": 170,
+      "age_basis": "source",
+      "girth_cm": 625,
+      "location": {
+        "address": "Raoul Wallenbergs park, Lilla Nygatan, Malmö",
+        "latitude": 55.601928,
+        "longitude": 13.002408,
+        "neighbourhood": "Gamla Staden"
+      },
+      "story": "A 2003 book on the giant trees of Skåne called this the largest plane in Sweden, at 5.36 metres round. Ten years later a student with a tape measure got more than 5.7. The city's own inventory of 2023 gives a trunk almost two metres across, which works out at about 6.25 metres round.\n\nThe city dates it to about 1860. The crown is 34 metres wide and covers a good part of this small park beside the canal. Malmö has another plane with an even wider base, out in Limhamn, though that one splits into several stems near the ground.",
+      "how_to_recognise": "You can recognise it by the single trunk, about 6.25 metres round, under a crown 34 metres wide. It stands on the lawn beside the path in the small park between Lilla Nygatan and the canal.",
+      "verified_sources": [
+        "https://stud.epsilon.slu.se/6301/1/ingemansson_k_131125.pdf",
+        "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+        "https://www.inaturalist.org/observations/186994334"
+      ],
+      "official_register": {
+        "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+        "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+      },
+      "access": "Free, in an open city park in the old town.",
+      "location_precision": "confirmed",
+      "pin_source": "Malmö city tree inventory (CC0), object 173938, read 2026-12-29; the city measures the position of each tree it manages",
+      "verify_notes": "Diameter 199 cm (2023-06-26), planting year 1860, crown 34.1 m, vitality 2, type 'särskilt skyddsvärda'. Girth is computed from the diameter. SLU thesis p.53 cites Billqvist & Blomberg 2003:131. A 2023 iNaturalist photograph shows a single trunk in leaf.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mlm_003",
+      "name": "The Bald Cypresses of Kungsparken",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "about 155 years",
+      "age_min": 150,
+      "age_max": 160,
+      "age_basis": "source",
+      "girth_cm": 581,
+      "location": {
+        "address": "Kungsparken, Malmö",
+        "latitude": 55.60364,
+        "longitude": 12.99212,
+        "neighbourhood": "Kungsparken"
+      },
+      "story": "Three bald cypresses, trees from the swamps of the American South, have stood within a few metres of each other in Malmö's oldest park since about 1870. The park was laid out in 1869 and opened in 1872, and it was meant to resemble a botanical garden.\n\nThe thickest of the three has a trunk 1.85 metres across by the city's measurement, about 5.8 metres round, and the second is nearly as big. The city lists all three among its specially protected trees. Bald cypresses are conifers that drop their needles in winter.",
+      "how_to_recognise": "You can recognise them by their number, three conifers within a few metres of each other, and by the soft flat needles that fall in autumn. The thickest trunk is about 5.8 metres round.",
+      "verified_sources": [
+        "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+        "https://malmo.se/Uppleva-och-gora/Natur-och-parker/Parker-i-Malmo/Kungsparken.html",
+        "https://stud.epsilon.slu.se/6301/1/ingemansson_k_131125.pdf",
+        "https://www.inaturalist.org/observations/239605343"
+      ],
+      "official_register": {
+        "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+        "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+      },
+      "access": "Free, in an open city park.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, before the needles fall"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Malmö city tree inventory (CC0), object 174770, with 174769 and 174771 beside it, read 2026-12-29; the city measures the position of each tree it manages",
+      "verify_notes": "Diameters 185, 178 and 124 cm (2024), planting year 1870 for all three, vitality 2, 'särskilt skyddsvärda'. girth_cm is the thickest, computed from the diameter. iNaturalist 2024 within 9 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mlm_004",
+      "name": "The Old Yew of Kungsparken",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "about 155 years",
+      "age_min": 150,
+      "age_max": 160,
+      "age_basis": "source",
+      "location": {
+        "address": "Kungsparken, near Kommendantstigen, Malmö",
+        "latitude": 55.604789,
+        "longitude": 12.992032,
+        "neighbourhood": "Kungsparken"
+      },
+      "story": "Yews grow slowly, and this one has built a base two metres across by the city's measurement. The city dates it to about 1870, when Kungsparken, Malmö's oldest park, was being planted. A second yew of the same age and nearly the same size stands about 40 metres away.\n\nThe bald cypresses of the same planting are a little over a hundred metres to the south.",
+      "how_to_recognise": "You can recognise it by the dark evergreen needles and a base two metres across. It stands in the northern part of the park, near Kommendantstigen; its twin is about 40 metres to the north-west.",
+      "verified_sources": [
+        "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+        "https://malmo.se/Uppleva-och-gora/Natur-och-parker/Parker-i-Malmo/Kungsparken.html"
+      ],
+      "official_register": {
+        "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+        "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+      },
+      "access": "Free, in an open city park.",
+      "location_precision": "confirmed",
+      "pin_source": "Malmö city tree inventory (CC0), object 170530, read 2026-12-29; the city measures the position of each tree it manages",
+      "verify_notes": "Diameter 200 cm (2013), planting year 1870, vitality 1; twin 168627 with 186 cm. No girth given: whether it is one stem or several is not recorded.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mlm_005",
+      "name": "The Great Wingnut of Kronborg",
+      "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+      "age_estimate": "about 100 years",
+      "age_min": 97,
+      "age_max": 99,
+      "age_basis": "source",
+      "location": {
+        "address": "By Roskildevägen, Kronborg, Malmö",
+        "latitude": 55.593645,
+        "longitude": 12.992878,
+        "neighbourhood": "Kronborg"
+      },
+      "story": "No tree in Malmö's inventory has a wider base than this Caucasian wingnut, 3.6 metres across. The city dates it to 1928, so it has done that in about a century. Its crown is 24 metres wide.\n\nIn summer long green strings of winged seeds hang from the branches, which is where the name comes from.",
+      "how_to_recognise": "You can recognise it by the long green strings of seeds that hang from it in summer and by a base 3.6 metres across, the widest in the city's inventory. It stands by Roskildevägen.",
+      "verified_sources": [
+        "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+        "https://www.inaturalist.org/observations/300348976",
+        "https://www.inaturalist.org/observations/240172807"
+      ],
+      "official_register": {
+        "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+        "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+      },
+      "access": "Free, on open city ground.",
+      "best_time": {
+        "months": [
+          7,
+          8
+        ],
+        "kind": "fruit",
+        "label": "July and August, when the strings of winged seeds hang down"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Malmö city tree inventory (CC0), object 174853, read 2026-12-29; the city measures the position of each tree it manages; iNaturalist sightings of 2023 to 2025 fall within 20 m",
+      "verify_notes": "Diameter 360 cm (2013), the largest of 72,518 measured, planting year 1928, vitality 2. No girth given: a figure like this is probably several stems measured together. Seen alive in July 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mlm_006",
+      "name": "The Many-Stemmed Plane of Limhamn",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 145 years",
+      "age_min": 140,
+      "age_max": 150,
+      "age_basis": "source",
+      "location": {
+        "address": "By Kalkbrottsgatan, Limhamn, Malmö",
+        "latitude": 55.571043,
+        "longitude": 12.922297,
+        "neighbourhood": "Limhamn"
+      },
+      "story": "This plane opens near the ground into a fan of heavy stems, and below the split the city measured 2.55 metres across. That makes its base wider than the plane in Raoul Wallenbergs park, which a 2003 book called the largest in Sweden and which has one single trunk.\n\nThe crown is more than 35 metres wide. The city dates the tree to about 1880, rates its health as good and lists it among its specially protected trees.",
+      "how_to_recognise": "You can recognise it by the fan of thick stems rising from one base 2.55 metres across, under a crown 35 metres wide. It stands on grass by Kalkbrottsgatan.",
+      "verified_sources": [
+        "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+        "https://www.inaturalist.org/observations/369833569",
+        "https://stud.epsilon.slu.se/6301/1/ingemansson_k_131125.pdf"
+      ],
+      "official_register": {
+        "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+        "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+      },
+      "access": "Free, on open grass managed by the city.",
+      "location_precision": "confirmed",
+      "pin_source": "Malmö city tree inventory (CC0), object 175925, read 2026-12-29; the city measures the position of each tree it manages; an iNaturalist sighting of June 2026 falls within 15 m",
+      "verify_notes": "Diameter 255 cm (2024-04-24), planting year 1880, crown 35.2 m, vitality 1, 'särskilt skyddsvärda'. The 2026 photograph shows several stems from a common base, in leaf. No girth given because of the split.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mlm_007",
+      "name": "The Great Oak of Torup",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 275 years",
+      "age_min": 250,
+      "age_max": 300,
+      "age_basis": "source",
+      "girth_cm": 707,
+      "location": {
+        "address": "Torupsvägen, Torup, Bara, Svedala, about 15 km east of central Malmö",
+        "latitude": 55.567873,
+        "longitude": 13.211422,
+        "neighbourhood": "Torup"
+      },
+      "story": "The city of Malmö's inventory holds tens of thousands of trees, and the oldest date in it belongs to this oak at Torup, about 15 kilometres east of the centre. The city puts it at about 1750 and its trunk at 2.25 metres across, about seven metres round.\n\nIt does not stand alone. More than ten other oaks dated between 1770 and 1800 grow within about 200 metres.",
+      "how_to_recognise": "You can recognise it by the trunk, about seven metres round, clearly thicker than the other old oaks near it. It stands by Torupsvägen in Torup.",
+      "verified_sources": [
+        "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+      ],
+      "official_register": {
+        "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+        "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+      },
+      "access": "Free, on ground managed by the city of Malmö, about 15 km east of the centre.",
+      "location_precision": "confirmed",
+      "pin_source": "Malmö city tree inventory (CC0), object 243283, read 2026-12-29; the city measures the position of each tree it manages",
+      "verify_notes": "Diameter 225 cm (2024-08-19), planting year 1750 (an estimate by the city), crown 23 m, vitality 2. Girth computed from the diameter. Neighbours 243277 to 243296, planting years 1770 to 1800.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
     }
   ],
-  "question_meta": "The weeping beech in Magistratsparken, Malmö: a green dome of hanging branches a visitor photographed, where it grows and what we know.",
-  "question_answer": "The Weeping Beech of Magistratsparken grows in Magistratsparken, a small public park in Rådmansvången, Malmö. Its age is not recorded.",
-  "question_context": "A visitor sent us this tree from Magistratsparken in Malmö with two words for it: majestic Hängbok, the Swedish name for the weeping beech, Fagus sylvatica 'Pendula'. That is the form of the common European beech whose branches turn down instead of up, and in the visitor's photograph it has grown into a single green mass on the lawn. The crown rises in three peaks and from every limb the branches hang straight down to just above the grass, so that the trunk, short and dark, only shows from underneath. Benches line the gravel path along the edge of the crown. Magistratsparken is a small city park in Rådmansvången, close to Malmö Konsthall and the city theatre, free to walk into. We have no record of when the beech was planted, of its girth or of its age, and we do not guess one. If you have measured it, or know its story, tell us on the tree's page and we will add it with your figures.",
+  "question_meta": "The great oak at Torup, dated by the city to about 1750, is the oldest tree in Malmö's own inventory.",
+  "question_answer": "The oldest tree in Malmö's own inventory is an oak at Torup, about 15 kilometres east of the centre, which the city dates to about 1750. In the city itself the great plane of Raoul Wallenbergs park, from about 1860, is the oldest on this page.",
+  "question_context": "The dates and sizes on this page come mostly from the inventory the city of Malmö keeps of the trees it looks after. A planting year in it can be an estimate, certainly for a tree as old as the Torup oak. In the city the oldest plantings are in Kungsparken, laid out in 1869, where three bald cypresses and two big yews remain from about 1870. The plane in Raoul Wallenbergs park is a few years older and less than a kilometre away, so the plane, the cypresses and the yews make one short walk. The weeping beech in Magistratsparken and the wide wingnut by Roskildevägen are about a kilometre further south, and near each other. The many-stemmed plane in Limhamn is on the west side of the city. Nobody has recorded an age for the weeping beech, which a visitor sent us. For the oak, count on a trip out of the city.",
   "faq": [
     {
-      "q": "Where is the weeping beech in Malmö?",
-      "a": "In Magistratsparken, a small public park in Rådmansvången, close to Malmö Konsthall."
+      "q": "Is the plane in Raoul Wallenbergs park the largest in Sweden?",
+      "a": "A 2003 book on the giant trees of Skåne said so. A plane in Limhamn has a wider base, but it splits into several stems near the ground."
     },
     {
-      "q": "Can I visit The Weeping Beech of Magistratsparken?",
-      "a": "Yes. It grows in a public city park and costs nothing to see."
+      "q": "Which old trees in Malmö can I see in one walk?",
+      "a": "The plane in Raoul Wallenbergs park and the bald cypresses and yew of Kungsparken, all close to the old town."
     },
     {
-      "q": "How old is the weeping beech in Magistratsparken?",
-      "a": "We do not know. No age or girth is recorded for it yet; if you know, tell us on the tree's page."
+      "q": "Do these trees cost anything to visit?",
+      "a": "No. They all stand in open parks or on open ground."
     }
   ]
 }

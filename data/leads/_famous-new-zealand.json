@@ -190,10 +190,14 @@
       "lat": -41.2780807,
       "lng": 174.7773467,
       "place": "Wellington (Parliament grounds)",
-      "status": "lead",
+      "status": "published",
       "reason": "the 1920 Prince of Wales planting, the 1869 Duke of Edinburgh pine and the post-fire state appear only in the off-limits notable trees register; non-register sources only say pohutukawa on the lawn were set alight in March 2022 (ODT, Te Papa Q&A) and the Wellington heritage page dates the Norfolk pines to the early 1900s, contradicting 1869. iNaturalist 2026-03-10 shows a pohutukawa alive at -41.27833,174.77750 (9 m) but not tied to this tree. No independent source for the story or that it survived.",
       "found": "2026-12-15",
-      "rechecked": "2026-12-15 write pass: skipped for the reason above (not publishable as it stands)."
+      "rechecked": "2026-12-29: published as two trees. Second source is OpenStreetMap, which names both. The register entries of August and September 2024 cite the newspapers of 1869 and 1920 and explain the early 1900s date: that is a second, younger Norfolk pine.",
+      "tree_ids": [
+        "wlg_003",
+        "wlg_004"
+      ]
     },
     {
       "name": "Tangi te Korowhiti",
@@ -382,6 +386,56 @@
       "found": "2026-12-15",
       "tree_id": "wtg_001",
       "published_as": "wtg_001 (2026-12-15, approximate pin with a recognition line, no photograph yet)"
+    },
+    {
+      "name": "Mountain ash of Central Park, Wellington",
+      "species": "Mountain Ash (Eucalyptus regnans)",
+      "lat": -41.301513,
+      "lng": 174.765597,
+      "place": "Brooklyn, Wellington",
+      "reason": "57 m in 2016, the tallest recorded in Wellington by the tree register (WTR/1383), deep in the gully. One source, no sign of life since 2016. If it is confirmed, the page of Moko (mko_001) must stop saying it is the tallest tree in Wellington.",
+      "status": "lead",
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Sitka spruce of Wellington Botanic Garden",
+      "species": "Sitka Spruce (Picea sitchensis)",
+      "lat": -41.281539,
+      "lng": 174.765873,
+      "place": "Kelburn, Wellington",
+      "reason": "39.5 m, 4.3 m round in 2011 (WTR/0152), but the canopy was very sparse then and nothing newer was found. Needs a sign of life.",
+      "status": "lead",
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Windsor and Boscobel oaks of Old Government House",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": -36.8494,
+      "lng": 174.7702,
+      "place": "Auckland CBD",
+      "reason": "The University of Auckland says two oaks at the northwestern corner of the lawn were probably grown from acorns of Windsor and the Royal Oak at Boscobel. Good story, no exact pin: the point is the corner, not a trunk.",
+      "status": "lead",
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Moreton Bay fig of Glendowie",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "lat": null,
+      "lng": null,
+      "place": "Glendowie, Auckland",
+      "reason": "Champion score 542 in the tree register (AR/0682). Not looked into: it stands far from the central walk, and access was not checked.",
+      "status": "lead",
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Kauri planted for the royal visit of 1901, Fraser Park",
+      "species": "Queensland Kauri (Agathis robusta)",
+      "lat": -36.851838,
+      "lng": 174.778053,
+      "place": "Parnell, Auckland",
+      "reason": "Planted June 1901 by the mayor of Parnell (AR/1539, seen in 2026). One source, 3.8 m round: a modest tree.",
+      "status": "lead",
+      "found": "2026-12-29"
     }
   ]
 }
