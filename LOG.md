@@ -7,7 +7,7 @@
 - **For apps already installed**: a notification about several trees now opens the first of them instead of a list without trees.
 - **"Like" everywhere** (Hidde): "Sanne liked your photo of X", "2 likes", "See who liked it", in every language, on web, iPhone, Android and in the weekly mail. The heart stays as the icon.
 - One face in Activity now stands at the same left edge in every row.
-- **Waits for Hidde**: paste supabase/activity-trees.sql once. Until then Activity works as before, without the tree rows.
+- supabase/activity-trees.sql is pasted (Hidde, 2026-12-29: "Success"). Not yet seen with a real account: the tree rows on the website after the deploy.
 
 ## 2026-12-29 reader judge: first photographs for the Canterbury baobab plane and the Rome magnolia
 
