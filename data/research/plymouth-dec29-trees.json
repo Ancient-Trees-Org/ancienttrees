@@ -299,8 +299,8 @@
    "https://www.openstreetmap.org/way/502885178"
   ],
   "location_precision": "approximate",
-  "pin_source": "The council's point (2011). An iNaturalist photograph of a huge oak trunk, GPS accurate to 6 metres, was taken 16 metres away on 21 June 2026.",
-  "verify_notes": "Register row 7: The Widey Oak, 7 m at 1.5 m, pollard, ancient, age estimate 560, 16 Aug 2011. The 2026 photograph (CC BY) shows a very thick oak trunk in leaf at the same spot; it is most likely this tree, not proven. Trunk shot, so not used as its photograph.",
+  "pin_source": "The council's own point from its 2011 survey.",
+  "verify_notes": "Register row 7: The Widey Oak, 7 m at 1.5 m, pollard, ancient, age estimate 560, 16 Aug 2011. An iNaturalist photograph of 21 June 2026 (CC BY), taken 16 metres from the council's point, shows a very thick oak trunk in leaf. Most likely this tree, not proven, so the pin stays approximate. Trunk shot, so not used as its photograph.",
   "official_register": {
    "name": "Plymouth City Council, Ancient trees survey",
    "url": "https://plymouth.thedata.place/dataset/ancient-trees"

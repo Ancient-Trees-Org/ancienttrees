@@ -98,8 +98,8 @@ T = [
          "The council's surveyors put this oak at about 560 years, the highest age they gave any tree in Plymouth. That is a guess from its girth, seven metres in 2011. It is an old pollard with big hollows at the foot and in the branches, and it stands in a small wood behind a school.",
          "You can recognise it by the huge trunk, seven metres round, with ivy and tufts of young twigs. It stands about 80 metres from Widey Lane, in the north of the wood.",
          "Free. Public wood with footpaths.", [REG["url"], INAT % 373871738, "https://www.openstreetmap.org/way/502885178"], "approximate",
-         "The council's point (2011). An iNaturalist photograph of a huge oak trunk, GPS accurate to 6 metres, was taken 16 metres away on 21 June 2026.",
-         "Register row 7: The Widey Oak, 7 m at 1.5 m, pollard, ancient, age estimate 560, 16 Aug 2011. The 2026 photograph (CC BY) shows a very thick oak trunk in leaf at the same spot; it is most likely this tree, not proven. Trunk shot, so not used as its photograph.",
+         "The council's own point from its 2011 survey.",
+         "Register row 7: The Widey Oak, 7 m at 1.5 m, pollard, ancient, age estimate 560, 16 Aug 2011. An iNaturalist photograph of 21 June 2026 (CC BY), taken 16 metres from the council's point, shows a very thick oak trunk in leaf. Most likely this tree, not proven, so the pin stays approximate. Trunk shot, so not used as its photograph.",
          700, ("roughly 400 to 600 years", 400, 600)),
     tree(10, "The Copleston Oak", "Pedunculate Oak (Quercus robur)", 50.427216, -4.15245,
          "Outside St Mary's churchyard, Tamerton Foliot, Plymouth", "Tamerton Foliot",
@@ -155,11 +155,11 @@ for t in T:
 
 P = {"plymouth": {
     "city": "Plymouth", "country": "United Kingdom", "status": "needs_curation",
-    "intro": "Seven of these trees stand at Saltram, a National Trust estate on the edge of the city. One is the oak that carried the treehouse in Sense and Sensibility. In Tamerton Foliot a hollow oak is tied to a murder at the church gate, and beside the hospital grows a pear so rare that it carries the city's name.",
+    "intro": "Seven of these trees stand at Saltram, a National Trust estate on the edge of the city. One is the oak that carried the treehouse in Sense and Sensibility. In Tamerton Foliot a hollow oak is tied to a murder at the church gate, and beside the hospital grows a wild pear, one of the rarest trees in Britain, that carries the city's name.",
     "meta_description": "Old trees in Plymouth, England: the treehouse oak of Saltram, a twisted chestnut, the hollow Copleston Oak and the rare Plymouth pear.",
     "question_meta": "The Widey Oak, in a small wood off Widey Lane, is probably the oldest tree we know in Plymouth. The council's surveyors put it at about 560 years.",
     "question_answer": "Probably the Widey Oak, in a small wood off Widey Lane. The council's surveyors put it at about 560 years in 2011, going by its girth of seven metres. The Copleston Oak in Tamerton Foliot may be nearly as old.",
-    "question_context": "No old tree in Plymouth has been dated from its rings. The city had its ancient trees surveyed between 2010 and 2013, and most ages come from that survey, worked out from how thick the trunk was. That goes wrong at times. A Lucombe oak in Manadon was put at 390 years, although the first Lucombe oaks were raised in Exeter in the 18th century. For the Copleston Oak there are three answers: the plaque says 16th century, others say 17th, and the survey says over 500 years. The National Trust gives its treehouse oak at Saltram over 400 years on one page and 350 on another. The seven trees at Saltram can be seen in one visit. Three of them are in the garden, which has an entry fee.",
+    "question_context": "No old tree in Plymouth has been dated from its rings. The city had its ancient trees surveyed between 2010 and 2013, and most ages come from that survey, worked out from how thick the trunk was. That goes wrong at times. A Lucombe oak in Manadon was put at 390 years, although the first Lucombe oaks were raised in Exeter in the 18th century. For the Copleston Oak there are three answers: the plaque says 16th century, others say 17th, and the survey says over 500 years. The National Trust gives its treehouse oak at Saltram over 400 years on one page and 350 on another. The seven trees at Saltram can be seen in one visit. Three of them are in the garden, which has an entry fee, and the other four stand in the park around it. In Tamerton Foliot, in the north of the city, the Copleston Oak and the great plane are about 250 metres apart.",
     "hero_tree_id": "ply_001", "oldest_tree_id": "ply_009",
     "faq": [
         {"q": "Which tree at Saltram was in Sense and Sensibility?", "a": "The big oak at the far end of the lime avenue, in the garden. A treehouse was built in its branches for the 1995 film."},
