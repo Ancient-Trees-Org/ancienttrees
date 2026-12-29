@@ -199,7 +199,8 @@
       "lng": null,
       "source": "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
       "note": "Candidate for Portuguese Tree of the Year 2027 (vote open until 2027-01-21), per florestas.pt, 2026-12-23. 21 m tall, about 6 m round at breast height; bought in the 1940s by the priest José do Espírito Santo to save it from felling for charcoal. The article's age (\"cerca de meio século\") cannot be right for that story. ICNF KNJ1/360 (Q. faginea, Demó, S. Mamede, Batalha) gives 2.84 m, so it may be another tree: settle before using its coordinate.",
-      "status": "lead"
+      "status": "published",
+      "tree_id": "rdf_001"
     },
     {
       "name": "Cedro Gigante da Casa de Mateus",
@@ -209,7 +210,8 @@
       "lng": null,
       "source": "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
       "note": "Candidate for Portuguese Tree of the Year 2027 (vote open until 2027-01-21), per florestas.pt, 2026-12-23. 44 m tall, planted in 1870 for the romantic garden. Needs a coordinate.",
-      "status": "lead"
+      "status": "published",
+      "tree_id": "vlr_001"
     },
     {
       "name": "Tulipeiro da Casa de Lamas",
@@ -219,7 +221,8 @@
       "lng": null,
       "source": "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
       "note": "Candidate for Portuguese Tree of the Year 2027 (vote open until 2027-01-21), per florestas.pt, 2026-12-23. About 150 years, over 30 m tall, beside a 16th-century manor that is now the Casa da Cultura; classified in 2026, so not in our copy of the ICNF register. Needs a coordinate.",
-      "status": "lead"
+      "status": "published",
+      "tree_id": "vdm_001"
     },
     {
       "name": "Oliveira Milenar de Monsaraz",
@@ -229,7 +232,8 @@
       "lng": null,
       "source": "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
       "note": "Candidate for Portuguese Tree of the Year 2027 (vote open until 2027-01-21), per florestas.pt, 2026-12-23. Thought to be about 3,000 years old, among other ancient olives; was at risk of being removed. Needs a coordinate.",
-      "status": "lead"
+      "status": "published",
+      "tree_id": "msz_001"
     },
     {
       "name": "Pinheiro do Penedo João Pires",
@@ -239,7 +243,8 @@
       "lng": null,
       "source": "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
       "note": "Candidate for Portuguese Tree of the Year 2027 (vote open until 2027-01-21), per florestas.pt, 2026-12-23. About 150 years, growing on a granite boulder with almost no soil. Needs a coordinate.",
-      "status": "lead"
+      "status": "published",
+      "tree_id": "mqt_001"
     },
     {
       "name": "Sobreiro do Rei",
@@ -249,7 +254,8 @@
       "lng": -9.294166464,
       "source": "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
       "note": "Candidate for Portuguese Tree of the Year 2027 (vote open until 2027-01-21), per florestas.pt, 2026-12-23. 387 years by the article, older than the Tapada; survived the 2003 fire, not stripped since the 1940s. ICNF KNJ1/354 (classified 2000): 4.8 m round, 26 m tall, measured 2000; the coordinate is the register's.",
-      "status": "lead"
+      "status": "published",
+      "tree_id": "maf_001"
     },
     {
       "name": "Tília-prateada da Igreja de Santa Maria",
@@ -259,7 +265,8 @@
       "lng": -7.349199989,
       "source": "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
       "note": "Candidate for Portuguese Tree of the Year 2027 (vote open until 2027-01-21), per florestas.pt, 2026-12-23. About 28 m tall, over a century old. ICNF KNJ1/439 (classified 2004): 3.78 m round, 22 m tall, measured 2015; the coordinate is the register's.",
-      "status": "lead"
+      "status": "published",
+      "tree_id": "tco_001"
     }
   ],
   "blocked": [

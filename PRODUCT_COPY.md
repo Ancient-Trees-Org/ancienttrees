@@ -158,6 +158,15 @@ Hidde, 2026-12-16, on the line under Sources on the tree page: "the sentence und
 
 The first sentence was a fragment that said "Sources" again. One plain sentence: how it was made and from what, visitors included.
 
+## What's new tells somebody who already has the app
+
+Hidde, 2026-12-29, on the text for iPhone 1.1.1: "rare text zeg".
+
+> bad **The best old tree near you opens by itself, with how far it is. Tap a photo and that same photo opens large.**
+> good **There are two new trees on the opening screen: an old yew in England and a great plane tree in Berlin.**
+
+The bad one tells how the software behaves, a repaired fault as if it were news, and a feature only new people see. Name what an existing user will notice, as you would tell a friend, in two or three sentences. Two true lines beat five.
+
 ## Before it ships
 
 `python3 scripts/copycheck.py` greps every user-facing string for these tics.

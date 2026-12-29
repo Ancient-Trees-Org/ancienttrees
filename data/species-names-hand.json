@@ -1,5 +1,5 @@
 {
- "_note": "The name a phone prints for a species in an app language without translated pages, keyed by the full Latin as our city files write it. Read by scripts/species_names.py before Wikipedia's title. Korean: written by Claude, 2026-12-24, no native speaker has read it. The other languages: common species whose everyday name was on file but never printed, chosen by Claude, 2026-12-29, only where a phone showed the Latin; no native speaker has read them.",
+ "_note": "The name a phone prints for a species in an app language without translated pages, keyed by the full Latin as our city files write it. Read by scripts/species_names.py before Wikipedia's title. Korean: written by Claude, 2026-12-24, no native speaker has read it. Other languages (2026-12-29): only corrections of a name our pages or Wikipedia got wrong, a fruit or a plural for the tree; a name here wins. Also 2026-12-29: everyday names of common species, chosen by Claude, only where a phone showed the Latin; no native speaker has read them.",
  "names": {
   "ko": {
    "Platanus x acerifolia": "단풍버즘나무",
@@ -94,9 +94,23 @@
    "Morus sp.": "뽕나무",
    "Fraxinus sp.": "물푸레나무",
    "Magnolia sp.": "목련",
-   "Eucalyptus sp.": "유칼립투스"
+   "Eucalyptus sp.": "유칼립투스",
+   "Cocos nucifera": "코코야자",
+   "Cupressus macrocarpa": "몬터레이사이프러스",
+   "Ficus racemosa": "우담화나무",
+   "Pinus longaeva": "브리슬콘소나무"
   },
   "nl": {
+   "Malus domestica": "Appelboom",
+   "Schinus terebinthifolius": "Braziliaanse peperboom",
+   "Cocos nucifera": "Kokospalm",
+   "Chamaerops humilis": "Europese dwergpalm",
+   "Pseudolarix amabilis": "Chinese goudlariks",
+   "Pinus eldarica": "Eldarica-den",
+   "Pinus bungeana": "Bunges den",
+   "Artocarpus heterophyllus": "Jackfruitboom",
+   "Taxodium mucronatum": "Mexicaanse moerascipres",
+   "Elaeagnus angustifolia": "Smalbladige olijfwilg",
    "Ulmus americana": "Amerikaanse iep",
    "Cercidiphyllum japonicum": "Katsuraboom",
    "Quercus pubescens": "Donzige eik",
@@ -107,11 +121,31 @@
    "Ficus sp.": "Vijg"
   },
   "de": {
+   "Malus domestica": "Apfelbaum",
+   "Fagus sp.": "Buche",
+   "Catalpa sp.": "Trompetenbaum",
+   "Cedrus sp.": "Zeder",
+   "Cupressus sp.": "Zypresse",
+   "Ulmus sp.": "Ulme",
+   "Eucalyptus sp.": "Eukalyptus",
+   "Vitis sp.": "Weinrebe",
+   "Celtis sp.": "Zürgelbaum",
+   "Crataegus sp.": "Weißdorn",
+   "Stewartia sp.": "Scheinkamelie",
+   "Salix sp.": "Weide",
+   "Yucca sp.": "Palmlilie",
+   "Pinus eldarica": "Eldarica-Kiefer",
+   "Quercus petraea var. laciniata": "Schlitzblättrige Traubeneiche",
+   "Jacaranda mimosifolia": "Jacaranda",
    "Tilia x europaea": "Holländische Linde",
    "Quercus pubescens": "Flaumeiche",
    "Carya illinoinensis": "Pekannussbaum"
   },
   "fr": {
+   "Malus domestica": "Pommier",
+   "Cocos nucifera": "Cocotier",
+   "Pinus eldarica": "Pin d'Eldar",
+   "Jacaranda mimosifolia": "Jacaranda",
    "Ficus macrophylla": "Figuier de la baie de Moreton",
    "Tilia sp.": "Tilleul",
    "Tilia x europaea": "Tilleul commun",
@@ -140,6 +174,10 @@
    "Eucalyptus globulus": "Gommier bleu"
   },
   "es": {
+   "Malus domestica": "Manzano",
+   "Cocos nucifera": "Cocotero",
+   "Diospyros virginiana": "Caqui de Virginia",
+   "Fraxinus pennsylvanica": "Fresno rojo americano",
    "Fagus sylvatica": "Haya común",
    "Tilia platyphyllos": "Tilo de hoja grande",
    "Fagus sylvatica f. purpurea": "Haya púrpura",
@@ -188,6 +226,7 @@
    "Ceiba pentandra": "Ceiba"
   },
   "it": {
+   "Malus domestica": "Melo",
    "Sequoiadendron giganteum": "Sequoia gigante",
    "Fagus sylvatica": "Faggio",
    "Tilia platyphyllos": "Tiglio nostrano",
@@ -228,6 +267,14 @@
    "Pyrus communis": "Pero comune"
   },
   "pt": {
+   "Malus domestica": "Macieira",
+   "Citrus aurantium": "Laranjeira-azeda",
+   "Chamaerops humilis": "Palmeira-anã",
+   "Artocarpus heterophyllus": "Jaqueira",
+   "Sorbus domestica": "Sorveira",
+   "Tamarindus indica": "Tamarindeiro",
+   "Catalpa bignonioides": "Catalpa",
+   "Quercus canariensis": "Carvalho-argelino",
    "Sequoiadendron giganteum": "Sequoia-gigante",
    "Fagus sylvatica": "Faia-europeia",
    "Tilia platyphyllos": "Tília-de-folhas-grandes",
@@ -262,6 +309,12 @@
    "Quercus alba": "Carvalho-branco-americano"
   },
   "ja": {
+   "Cocos nucifera": "ココヤシ",
+   "Catalpa sp.": "キササゲ属",
+   "Ficus racemosa": "ウドンゲノキ",
+   "Fraxinus americana": "アメリカトネリコ",
+   "Populus nigra": "クロポプラ",
+   "Brachychiton rupestris": "ボトルツリー",
    "Platanus x acerifolia": "モミジバスズカケノキ",
    "Ficus macrophylla": "オオバゴムノキ",
    "Tilia x europaea": "セイヨウシナノキ",

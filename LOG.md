@@ -1,5 +1,29 @@
 # LOG
 
+## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
+
+- **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
+- **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
+- **The iPhone gets the names in 1.1.1 too** (Hidde: rather everything in, then one release). Branch place-names-apps is merged, so the check of last night no longer covers what goes out; a new one is needed.
+- **The feed printed trees' English titles on both phones** while Discover had them translated: the server sends a post's English title. Both feeds now take the reader's own title from the catalogue (`postTitle`), with a test on each phone, and qa refuses the old line.
+- **Every other spot was walked for English** (Hidde: "zijn er nog andere vertaal plekken die we over het hoofd hebben gezien"). App texts are complete in all languages on both phones, tree titles too. Fixed on Android: a recent search printed the tree and the species in English, and Japanese times read "2h". 182 everyday species names added in seven languages where phones showed the Latin (data/species-names-hand.json; no native speaker has read them); that is data, so installed apps get it as well.
+- Still English, on purpose or open: notifications (`push_langs` is English only, Hidde's choice of 2026-12-21), the story line under a post in the feed's list view, American states, and places we know no other name for.
+
+## 2026-12-29 session: every tree title proofread in eight languages (Hidde: "Ja, doe maar")
+
+- **What changed in the product:** about 13,000 of the 45,900 translated tree titles are corrected: Dutch 803, German 444, French 432, Spanish 425, Italian 645, Portuguese 775, Japanese 4,728, Korean 4,737. Both apps read them from the feed, so no new build is needed.
+- **What was wrong:** another tree than the Latin says (a sweet chestnut for a horse chestnut, a common fig for a Moreton Bay fig, cedar for Cryptomeria and Thuja), literal lines ("De kampioens-Mexicaanse plataan", "(nummer twee)"), English place names left in, lost accents (Güell, Náměstí), and Japanese and Korean titles with names in Latin letters. The same place is now spelled one way per language.
+- **Species names the apps print:** about 50 corrected through data/species-names-hand.json, which now wins over our pages and Wikipedia: Kokosnoot for a coconut palm, Appel for an apple tree, German plurals, "Olijfwilg, waarschijnlijk smalbladige olijfwilg".
+- **App strings, with the next build:** the last "Bewaar" is "Opslaan", Portuguese "você" is "tu", Spanish "viejo" is "antiguo".
+- **Not certain:** proofread by AI, no native speaker has read them. Small Dutch, Polish, Baltic and Scandinavian names in Japanese and Korean are transliterated from knowledge, not looked up. Shrine characters that a search did not confirm (hir_022, hir_033) went back to katakana. War_001's notification line waits because its story changed; that was so before.
+
+## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1
+
+- **Version 1.1.1 stands as a draft in App Store Connect**, with Korean as its tenth language (name, subtitle, keywords, description) and What's new in all ten. Read back from Apple: every field equals drafts/app-store-metadata-1.1.1.md. No build attached, nothing submitted.
+- The first What's new was odd (Hidde: "rare text zeg") and promised the first tree that opens by itself, which only new people see. Rewritten; the pair is in PRODUCT_COPY.md.
+- No Korean speaker has read the text. The store pictures are English there, as in every other language.
+- Google Play has no Korean text yet: it is written in drafts/play-store-listing.md and waits for Hidde. Gallup Korea 2026: 81% Galaxy, 19% iPhone; in their twenties 53% iPhone.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
@@ -13,15 +37,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session: seven Portuguese trees live from a tip by mail
 
-## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
-
-- **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
-- **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
-- **The iPhone gets the names in 1.1.1 too** (Hidde: rather everything in, then one release). Branch place-names-apps is merged, so the check of last night no longer covers what goes out; a new one is needed.
-- **The feed printed trees' English titles on both phones** while Discover had them translated: the server sends a post's English title. Both feeds now take the reader's own title from the catalogue (`postTitle`), with a test on each phone, and qa refuses the old line.
-- **Every other spot was walked for English** (Hidde: "zijn er nog andere vertaal plekken die we over het hoofd hebben gezien"). App texts are complete in all languages on both phones, tree titles too. Fixed on Android: a recent search printed the tree and the species in English, and Japanese times read "2h". 182 everyday species names added in seven languages where phones showed the Latin (data/species-names-hand.json; no native speaker has read them); that is data, so installed apps get it as well.
-- Still English, on purpose or open: notifications (`push_langs` is English only, Hidde's choice of 2026-12-21), the story line under a post in the feed's list view, American states, and places we know no other name for.
+- **New on the map**: the King's Cork Oak in Mafra (maf_001), the Silver Lime of Trancoso (tco_001), the Giant Cedar of Casa de Mateus (vlr_001, with a CC0 photograph), the Carvalho do Padre Zé near Batalha (rdf_001), the Ancient Olive of Monsaraz (msz_001), the Pine of Penedo João Pires in Mesquitela (mqt_001) and the Tulip Tree of Casa de Lamas in Vieira do Minho (vdm_001).
+- A reader sent the ten candidates for Portuguese Tree of the Year 2027; three were already ours. The contest's own pages give a GPS position per tree, by its owner or municipality, and recent photographs. Six still need a photograph of their own: the contest's are not free to use.
+- The Batalha oak was held up by a slip in the article ("half a century"); the parish says 467 years. The olive's 3,000 years is the municipality's figure and is written that way.
 
 ## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
 

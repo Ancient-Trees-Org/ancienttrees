@@ -247,8 +247,8 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
   },
   nl: {
     title: "Je bomen op elk apparaat",
-    sub: "Met een account houd je wat je verzamelt en bewaart.",
-    subNamed: "Log in om %s te bewaren. Met een account houd je wat je verzamelt, op elk apparaat dat je gebruikt.",
+    sub: "Met een account houd je wat je verzamelt en opslaat.",
+    subNamed: "Log in om %s op te slaan. Met een account houd je wat je verzamelt, op elk apparaat dat je gebruikt.",
     titleFeedback: "Log in om je mening te geven",
     titleExpired: "Die link is verlopen",
     subExpired: "Een inloglink werkt één keer en maar kort. Je kunt hieronder een nieuwe aanvragen.",

@@ -1,0 +1,60 @@
+{
+  "city": "Vieira do Minho",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Vieira do Minho is a small town in the hills of northern Portugal, east of Braga and close to the Peneda-Gerês national park. In the middle of it stands Casa de Lamas, a manor house from the 16th century that is now the town's cultural centre. The tulip tree beside the house is about 150 years old, more than 30 metres tall, and has a crown that covers about 500 square metres.",
+  "meta_description": "The tulip tree of Casa de Lamas in Vieira do Minho, Portugal: about 150 years old, with a crown of about 500 square metres.",
+  "question_meta": "The tulip tree of Casa de Lamas in Vieira do Minho, Portugal: about 150 years old, with a crown of about 500 square metres.",
+  "question_answer": "The Tulip Tree of Casa de Lamas is a tulip tree (Liriodendron tulipifera) about 150 years old and more than 30 metres tall, in the middle of Vieira do Minho, east of Braga.",
+  "question_context": "Casa de Lamas dates from the 16th century and was a noble family's manor before it became the cultural centre of Vieira do Minho. The tulip tree was planted in its garden more than a hundred years ago, and the town puts its age at about 150 years. It is more than 30 metres tall and its crown covers about 500 square metres. Tulip trees come from the east of North America and were brought to Europe in the 17th century. They are named after their yellow-green flowers, which look like tulips and open high in the crown in early summer. In 2026 the tree was classified as a tree of public interest, the protection Portugal gives to its most remarkable trees, at the request of the municipality. The municipality also put it forward for Portugal's Tree of the Year 2027, where it is one of two tulip trees among the ten candidates. The other one stands in the garden of the Biscainhos palace in Braga. The winner is announced on 12 February 2027.",
+  "hero_tree_id": "vdm_001",
+  "oldest_tree_id": "vdm_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "Beside Casa de Lamas, the cultural centre in the middle of Vieira do Minho, Braga district."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the middle of Vieira do Minho, beside the cultural centre in Casa de Lamas. You can see it from the open ground around the manor."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vdm_001",
+      "name": "The Tulip Tree of Casa de Lamas",
+      "species": "Tulip Tree (Liriodendron tulipifera)",
+      "location": {
+        "address": "Casa de Lamas, Rua Doutor António do Ribeiro, Vieira do Minho, Braga",
+        "latitude": 41.63283,
+        "longitude": -8.14087,
+        "neighbourhood": "Vieira do Minho"
+      },
+      "story": "The crown of this tulip tree covers about 500 square metres, roughly two tennis courts. It is about 150 years old and more than 30 metres tall, and it stands beside Casa de Lamas, a 16th-century manor house that is now the town's cultural centre. In 2026 it was protected as a tree of public interest, at the town's own request. Tulip trees come from the east of North America.",
+      "how_to_recognise": "You can recognise it as the biggest tree beside Casa de Lamas, more than 30 metres tall. It stands behind the low stone wall of the manor garden.",
+      "verified_sources": [
+        "https://arvoredoanoportugal.pt/detalhe-da-arvore?year=2027&treeId=85&showRestricted=false",
+        "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/"
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-28"
+      },
+      "verify_notes": "2026-12-29 session: tipped by mail (2026-12-28, a link to the ten candidates for Portuguese Tree of the Year 2027). Read: the contest's own page for this tree, with its GPS position and 2026 photographs (looked at, alive, not used: all rights with their makers), and florestas.pt of 2026-12-23. About 150 years, over 30 m, crown about 500 m2, protected in 2026 (Despacho 10340/2026, linked by florestas.pt, not readable by us): both sources. The contest's written GPS (41 37 57.2 N, 8 08 27.2 W) falls at the edge of the house; its map link has a typing error in the longitude. The pin is on the one crown of that size in Esri imagery, about 27 m across, 30 m north, which fits the contest's photographs of the tree behind the garden wall with the manor on its south side.",
+      "access": "In the middle of Vieira do Minho, beside the cultural centre in Casa de Lamas. You can see it from the open ground around the manor.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "The one crown of about 500 m2 beside the manor in Esri World Imagery, 30 m from the GPS the municipality published",
+      "age_estimate": "about 150 years",
+      "age_min": 130,
+      "age_max": 170,
+      "age_basis": "source",
+      "height_m": 30
+    }
+  ]
+}
