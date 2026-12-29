@@ -34,6 +34,48 @@
       "by": "session-3b9df754",
       "claimed_at": "2026-12-29T10:23:04+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "Seoul",
+      "kind": "verify",
+      "by": "session-3d27c6fe",
+      "claimed_at": "2026-12-29T10:23:23+00:00",
+      "trees_at_claim": 9
+    },
+    {
+      "target": "Busan",
+      "kind": "verify",
+      "by": "session-3d27c6fe",
+      "claimed_at": "2026-12-29T10:23:24+00:00",
+      "trees_at_claim": 3
+    },
+    {
+      "target": "Incheon",
+      "kind": "verify",
+      "by": "session-3d27c6fe",
+      "claimed_at": "2026-12-29T10:23:31+00:00",
+      "trees_at_claim": 1
+    },
+    {
+      "target": "Daejeon",
+      "kind": "verify",
+      "by": "session-3d27c6fe",
+      "claimed_at": "2026-12-29T10:23:33+00:00",
+      "trees_at_claim": 1
+    },
+    {
+      "target": "Gwangju",
+      "kind": "verify",
+      "by": "session-3d27c6fe",
+      "claimed_at": "2026-12-29T10:23:34+00:00",
+      "trees_at_claim": 1
+    },
+    {
+      "target": "Daegu",
+      "kind": "verify",
+      "by": "session-3d27c6fe",
+      "claimed_at": "2026-12-29T10:24:31+00:00",
+      "trees_at_claim": null
     }
   ]
 }
