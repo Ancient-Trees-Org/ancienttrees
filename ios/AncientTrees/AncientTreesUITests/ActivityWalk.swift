@@ -18,7 +18,7 @@ final class ActivityWalk: XCTestCase {
         expectation(for: NSPredicate(format: "label == 'Following'"), evaluatedWith: follow)
         waitForExpectations(timeout: 5)
         app.buttons["activity-follow-open"].firstMatch.tap()
-        XCTAssertTrue(app.descendants(matching: .any)["person-avatar"].firstMatch.waitForExistence(timeout: 15), "the follower's words opened no page")
+        XCTAssertTrue(app.buttons["person-profile-more"].firstMatch.waitForExistence(timeout: 15), "the follower's words opened no page")
     }
 
     func testANewTreeHasItsRowAndOpens() {
