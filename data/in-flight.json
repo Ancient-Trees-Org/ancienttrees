@@ -13,6 +13,13 @@
       "by": "session-83677408",
       "claimed_at": "2026-12-29T14:57:06+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "Murcia register",
+      "kind": "verify",
+      "by": "session murcia",
+      "claimed_at": "2026-12-29T15:09:25+00:00",
+      "trees_at_claim": null
     }
   ]
 }
