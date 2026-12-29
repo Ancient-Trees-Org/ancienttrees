@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Japan's giant-tree database, crawled by prefecture.
 
+DEAD since December 2026: the site moved. Use scripts/jp_kyoju_layer.py.
+
 `kyoju.biodic.go.jp`, the 巨樹・巨木林データベース: every tree in Japan over
 300 cm girth. Licence PDL 1.0, proven 2026-08-04 in OPEN_DATA_SURVEY.md.
 

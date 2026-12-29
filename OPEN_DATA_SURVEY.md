@@ -472,6 +472,8 @@ Spain has no national register; every autonomous community keeps its own, and th
 
 ## Japan: the Environment Ministry giant-tree database (scouted 2026-08-04, VERDICT: usable with one real caveat)
 
+**Moved, found 2026-12-29.** kyoju.biodic.go.jp now redirects to an ArcGIS portal, so `scripts/jp_kyoju.py` reads nothing any more. Use `scripts/jp_kyoju_layer.py`: one public layer, 78,724 rows, of which 68,765 are the ministry's own (`admin`) and only those are read. Nearly all of them have no coordinates, so a position still has to come from somewhere else.
+
 **Corrected 2026-09-08: the detail page carries far more than the result list, and we had only ever read the list.** Hunting a veteran cedar at Todai-ji for Hidde, who was standing in front of it. The list gives species, girth and health. Each record's own page gives, in a plain th/td table: 樹齢（推定） an age band, 樹高 a height, 名称（施設名） the shrine, temple or forest the tree stands in, 所有者・管理者区分 an owner category, 視認性 how far away it is visible from, 解説板等 whether there is an interpretive sign, and 位置の公表について with a reason-for-withholding beside it.
 
 Measured on Nara city's 136 ministry records: **123 carry an age band and 134 a height**, and 67 of them read 300年以上. That is not a detail. An age and a place name are most of what turns a lead into a publishable tree, and this database was recorded here as girth-and-species-only, so every Japanese leads file we hold (Hiroshima, Sapporo, Kobe, Nagoya, Kamakura, Nikko, Kagoshima) is missing both. `scripts/jp_kyoju.py --detail` reads them at one throttled fetch per tree; re-running it over those prefectures is cheap and compounds.

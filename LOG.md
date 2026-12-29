@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-29 session: 37 Japanese trees ready for Hidde to look at, nothing published
+
+- **Nothing changed on the product.** 37 trees in 35 places are written and staged, 34 of the places new. Miyagi and Tochigi had no tree at all, most of the other prefectures one or two. They wait for his yes.
+- 23 pins fall on the crown in an aerial photograph, 14 are approximate. For 7 the proof that the tree still stands is thin: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji. Each of those pages says so.
+- 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
+- The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
+- To publish: scripts/build_japan_kyoju_2026_12_29.py says how. Japan is not open for our own research in findable.py yet.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.

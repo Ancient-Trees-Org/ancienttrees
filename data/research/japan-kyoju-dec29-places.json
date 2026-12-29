@@ -1,0 +1,588 @@
+{
+ "fukaura": {
+  "city": "Fukaura",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Fukaura lies along the Sea of Japan in Aomori, on the JR Gono Line. Its ginkgo at Kitakanegasawa was ranked the thickest in Japan in a national survey, and the town lights it up every November. The tree is about ten minutes on foot from Kitakanegasawa Station, so you can come for it by train. It is one tree with many trunks, and it is so wide that you may take it for a small wood.",
+  "meta_description": "Fukaura lies along the Sea of Japan in Aomori, on the JR Gono Line. The Great Ginkgo of Kitakanegasawa, 22 metres round.",
+  "question_meta": "In Fukaura it is the Great Ginkgo of Kitakanegasawa, 22 metres round. The age given for it is over 1000 years, by the usual account.",
+  "question_answer": "In Fukaura it is the Great Ginkgo of Kitakanegasawa, 22 metres round. The age given for it is over 1000 years, by the usual account.",
+  "question_context": "Mothers who had no milk used to come here to touch the hanging growths. Come in the middle or at the end of November, when the leaves are gold and the town lights them up in the evening. The line along the coast has few trains, so look up the one back before you walk up. The growths that hang from old ginkgos are called chichi in Japanese, which means breasts. They grow down from the branches, and in many places mothers prayed to such a tree for milk. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Great Ginkgo of Kitakanegasawa?",
+    "a": "You can recognise it by its many trunks rising from one base, with thick growths hanging down between them. It stands alone on the slope between the railway and the national road. Free, always open. About 10 minutes on foot from Kitakanegasawa Station on the JR Gono Line."
+   }
+  ],
+  "oldest_tree_id": "fky_001"
+ },
+ "towada": {
+  "city": "Towada",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Towada is the town on the way to Lake Towada, in Aomori. On the road to the lake stands the ginkgo of Horyo, about 14 metres round, which came back after a typhoon in 2016. Six stems leave the trunk a few metres above the ground, and a small shrine stands at its foot. The tree is right beside National Route 102, so most people see it on the way to the lake.",
+  "meta_description": "Towada is the town on the way to Lake Towada, in Aomori. The Ginkgo of Horyo, 14.5 metres round.",
+  "question_meta": "In Towada it is the Ginkgo of Horyo, 14.5 metres round. The age given for it is roughly 1000 years, by the prefecture's estimate.",
+  "question_answer": "In Towada it is the Ginkgo of Horyo, 14.5 metres round. The age given for it is roughly 1000 years, by the prefecture's estimate.",
+  "question_context": "The ginkgo stands on the north side of the road, on a slope. A temple called Zensho-ji is said to have stood here once, and the tree is what is left of it. The snow comes early in these hills, and in some years the leaves fall while they are still green. The typhoon of 2016 did a lot of damage, but the prefecture says that the tree has recovered. Ginkgos came to Japan from China, and temples and shrines planted them. The species has separate male and female trees. In autumn the whole crown turns one clear yellow, and most of the leaves come down within a short time. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown.",
+  "faq": [
+   {
+    "q": "How do I find the Ginkgo of Horyo?",
+    "a": "You can recognise it by the six stems that leave the trunk two to three metres up. It stands on the slope on the north side of National Route 102, with a small shrine at its foot. Free, always open. Beside National Route 102 between Towada and Lake Towada."
+   }
+  ],
+  "oldest_tree_id": "twa_001"
+ },
+ "noshiro": {
+  "city": "Noshiro",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In Futatsui, a village in the east of Noshiro, three protected ginkgos stand around one small shrine. The biggest was visited for generations by mothers who had too little milk. A post beside the path tells you which one is the milk ginkgo. The other two stand a few steps further on and are joined by a single branch near the ground, so take the time to see all three.",
+  "meta_description": "In Futatsui, a village in the east of Noshiro, three protected ginkgos stand around one small shrine. The Milk Ginkgo of Ichosan Shrine, 8.4 metres round.",
+  "question_meta": "In Noshiro it is the Milk Ginkgo of Ichosan Shrine, 8.4 metres round. The age given for it is over 300 years.",
+  "question_answer": "In Noshiro it is the Milk Ginkgo of Ichosan Shrine, 8.4 metres round. The age given for it is over 300 years.",
+  "question_context": "A mother would write her wish on paper, tie it to the tree and hang up a small white cloth bag. The wife of the lord of Akita is said to have asked for milk here too. When it worked, the shrine was allowed to use the crest of the family. The survey author who measured these trees came back in May 2024 and saw the ginkgo standing. Old ginkgos send up new stems from the base, which is why a very old one often looks like several trees standing close together. The leaves turn clear yellow in autumn and then fall almost all at once. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2022 it falls on the crown.",
+  "faq": [
+   {
+    "q": "How do I find the Milk Ginkgo of Ichosan Shrine?",
+    "a": "You can recognise it by the post that names it the milk ginkgo. It is the largest ginkgo of the shrine, on the small path that goes down to the left just before the worship hall. Free, open shrine grounds."
+   }
+  ],
+  "oldest_tree_id": "nsr_001"
+ },
+ "sendai": {
+  "city": "Sendai",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Two kilometres east of Sendai Station a whole neighbourhood is named after one tree, the milk ginkgo of Nigatake. It is about eight metres round and stands behind a small shrine. The name of the neighbourhood, Ichocho, means ginkgo town. You can walk there from Miyaginohara Station in about five minutes, and the best view is from the side of Miyagino Hachiman Shrine.",
+  "meta_description": "Two kilometres east of Sendai Station a whole neighbourhood is named after one tree, the milk ginkgo of Nigatake.",
+  "question_meta": "In Sendai it is the Milk Ginkgo of Nigatake, 7.8 metres round. The age given for it is roughly 1000 years, by the prefecture's estimate.",
+  "question_answer": "In Sendai it is the Milk Ginkgo of Nigatake, 7.8 metres round. The age given for it is roughly 1000 years, by the prefecture's estimate.",
+  "question_context": "The trunk stands on private ground, so look at it from the shrine and stay outside the stone fence. The city looks after the tree. It is female, and people prayed for milk at the small shrine under it, to a figure they called the old woman of the ginkgo. The age of about a thousand years is the estimate of the prefecture. The growths that hang from old ginkgos are called chichi in Japanese, which means breasts. They grow down from the branches, and in many places mothers prayed to such a tree for milk. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Milk Ginkgo of Nigatake?",
+    "a": "You can recognise it by the thick growths that hang from its branches. It stands inside a stone fence, right behind Miyagino Hachiman Shrine. Free. Look from the side of Miyagino Hachiman Shrine: the tree is privately owned. About 5 minutes on foot from Miyaginohara Station on the JR Senseki Line."
+   }
+  ],
+  "oldest_tree_id": "sdi_001"
+ },
+ "nasushiobara": {
+  "city": "Nasushiobara",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "The hot spring village of Shiobara lies in the hills of Nasushiobara, in Tochigi. At its shrine two huge cedars grow from one root, with branches that point down. The larger one is 10.7 metres round and the other 7.5. They stand near a clear pond with a red bridge, in front of the shrine, and you can walk up to them for free.",
+  "meta_description": "The hot spring village of Shiobara lies in the hills of Nasushiobara, in Tochigi. The Upside-down Cedars of Shiobara, 10.7 metres round.",
+  "question_meta": "In Nasushiobara it is the Upside-down Cedars of Shiobara, 10.7 metres round. The age given for it is over 900 years, by legend.",
+  "question_answer": "In Nasushiobara it is the Upside-down Cedars of Shiobara, 10.7 metres round. The age given for it is over 900 years, by legend.",
+  "question_context": "The legend says that the warrior Minamoto no Yoshiie stopped here in 1062 on his way to a war in the north, prayed for victory and planted the trees. That would make them more than 900 years old. Nobody has counted their rings, so take it as a story. The village around the shrine is known for its hot springs, and the two are easy to combine. The Japanese cedar, sugi, grows only in Japan by nature and is the tree that people planted at shrines and temples. It keeps its needles all year, so you can visit in any season. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+   {
+    "q": "How do I find the Upside-down Cedars of Shiobara?",
+    "a": "You can recognise them by the lower branches, which slope down towards the ground, and by the two trunks that touch at the root. They stand near the clear pond with the red bridge in front of the shrine. Free, open shrine grounds in the hot spring village of Shiobara."
+   }
+  ],
+  "oldest_tree_id": "nso_001"
+ },
+ "utsunomiya": {
+  "city": "Utsunomiya",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "About half of central Utsunomiya burned in July 1945. A ginkgo on the old castle wall burned with it and came back into leaf the next spring. It stands on a raised bank at the corner of a busy crossing in the centre, about 33 metres high. The bank is the last piece of the castle's earth wall in this spot.",
+  "meta_description": "About half of central Utsunomiya burned in July 1945. The Great Ginkgo of Asahimachi, 6.2 metres round.",
+  "question_meta": "In Utsunomiya it is the Great Ginkgo of Asahimachi, 6.2 metres round. The age given for it is roughly 400 years.",
+  "question_answer": "In Utsunomiya it is the Great Ginkgo of Asahimachi, 6.2 metres round. The age given for it is roughly 400 years.",
+  "question_context": "The air raid was in the night of 12 July 1945. The ginkgo was black afterwards. When green leaves came out the next spring, it became the sign that the city would recover too. It turns yellow in the first half of November, and you can come at any hour, because it stands on a street corner. Ginkgos came to Japan from China, and temples and shrines planted them. The species has separate male and female trees. In autumn the whole crown turns one clear yellow, and most of the leaves come down within a short time. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2023 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Great Ginkgo of Asahimachi?",
+    "a": "You can recognise it by the raised bank it stands on, the last piece of the castle's earth wall here. It is at the northwest corner of the crossing on Icho-dori. Free, always open, on a street corner in the city centre."
+   }
+  ],
+  "oldest_tree_id": "uts_001"
+ },
+ "ashikaga": {
+  "city": "Ashikaga",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Ashikaga in Tochigi gave its name to a line of shoguns. Their family temple, Banna-ji, is in the middle of town, with a double ginkgo in front of the pagoda. The temple began as the private chapel in the family's own house. The ginkgo is two trunks that grew into one, 8.5 metres round, with a single round crown above them.",
+  "meta_description": "Ashikaga in Tochigi gave its name to a line of shoguns. The Great Ginkgo of Banna-ji, 8.5 metres round.",
+  "question_meta": "In Ashikaga it is the Great Ginkgo of Banna-ji, 8.5 metres round. The age given for it is roughly 550 years.",
+  "question_answer": "In Ashikaga it is the Great Ginkgo of Banna-ji, 8.5 metres round. The age given for it is roughly 550 years.",
+  "question_context": "You can walk in for free, and the tree is easy to find in front of the small two-storey pagoda. The age of about 550 years is an estimate. The last ten days of November are the best time, when the crown and the ground below it are both yellow. The temple is in the middle of the old town, so a visit fits in a walk through the streets around it. Old ginkgos send up new stems from the base, which is why a very old one often looks like several trees standing close together. The leaves turn clear yellow in autumn and then fall almost all at once. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown.",
+  "faq": [
+   {
+    "q": "How do I find the Great Ginkgo of Banna-ji?",
+    "a": "You can recognise it by the double trunk under a single round crown. It stands in front of the small two-storey pagoda in the temple grounds. Free, open temple grounds in the centre of Ashikaga."
+   }
+  ],
+  "oldest_tree_id": "ask_001"
+ },
+ "hanno": {
+  "city": "Hanno",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Hanno is where the hills begin west of Tokyo. High above the valley, on the path to the temple of Takayama Fudo, stands a ginkgo ten metres round. Thick growths hang from its branches, and it stands on such a steep slope that you first see it from below. You get there on foot along the hiking route from Nishi-Agano Station.",
+  "meta_description": "Hanno is where the hills begin west of Tokyo. The Great Ginkgo of Takayama Fudo, 10 metres round.",
+  "question_meta": "In Hanno it is the Great Ginkgo of Takayama Fudo, 10 metres round. The age given for it is roughly 800 years.",
+  "question_answer": "In Hanno it is the Great Ginkgo of Takayama Fudo, 10 metres round. The age given for it is roughly 800 years.",
+  "question_context": "The temple used to have a larger hall higher on the mountain. It burned down in the sixteenth century, and the new one was built further down. The ginkgo stands beside the path between the main temple building and the Fudo hall. It turns gold in late November. This is a walk in the hills, so wear good shoes and keep an eye on the time in autumn, when it gets dark early. The growths that hang from old ginkgos are called chichi in Japanese, which means breasts. They grow down from the branches, and in many places mothers prayed to such a tree for milk. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+   {
+    "q": "How do I find the Great Ginkgo of Takayama Fudo?",
+    "a": "You can recognise it by the growths hanging from its branches and by the steep slope it stands on, beside the path from the main temple building up to the Fudo hall. Free. A mountain temple on the hiking route from Nishi-Agano Station on the Seibu Line."
+   }
+  ],
+  "oldest_tree_id": "hnn_001"
+ },
+ "kamogawa": {
+  "city": "Kamogawa",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Above the fishing town of Kamogawa in Chiba is Seicho-ji, the temple where Nichiren became a monk. The cedar in its grounds is about 15 metres round. Nichiren entered this temple as a boy of twelve in 1233. People call the tree the thousand year cedar, though the estimates of its age run from 400 years to 800. It stands behind a fence, in grounds that are free to enter.",
+  "meta_description": "Above the fishing town of Kamogawa in Chiba is Seicho-ji, the temple where Nichiren became a monk. The Thousand Year Cedar of Seicho-ji, 15.1 metres round.",
+  "question_meta": "In Kamogawa it is the Thousand Year Cedar of Seicho-ji, 15.1 metres round. The age given for it is between 400 and 800 years.",
+  "question_answer": "In Kamogawa it is the Thousand Year Cedar of Seicho-ji, 15.1 metres round. The age given for it is between 400 and 800 years.",
+  "question_context": "When the cedar was protected in 1924 the trunk was about 12 metres round, and in 2000 it was about 15. Part of that difference is where they held the tape, because the second time was a little lower down and this trunk widens sharply near the ground. It is about 47 metres high, so step back to see the top. Sugi is an evergreen, and it is a relative of the American redwoods rather than a true cedar. The bark is reddish and comes off in long strips. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+   {
+    "q": "How do I find the Thousand Year Cedar of Seicho-ji?",
+    "a": "You can recognise it by the trunk, about 15 metres round, which widens sharply near the ground. It stands behind a fence in the temple grounds. Free, open temple grounds on Mount Kiyosumi."
+   }
+  ],
+  "oldest_tree_id": "kgw_001"
+ },
+ "katori": {
+  "city": "Katori",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In Fuma, in the south of Katori, a great bay tree is a national monument under the name of another tree, the camphor. One main limb runs level with the ground and rests on props of stone and wood. The tree is about 8.5 metres round, and a smaller one next to it is called its child. The shrine grounds are free to enter.",
+  "meta_description": "In Fuma, in the south of Katori, a great bay tree is a national monument under the name of another tree, the camphor.",
+  "question_meta": "In Katori it is the Great Bay Tree of Fuma, 8.5 metres round. The age given for it is 1300 to 1500 years, by one estimate.",
+  "question_answer": "In Katori it is the Great Bay Tree of Fuma, 8.5 metres round. The age given for it is 1300 to 1500 years, by one estimate.",
+  "question_context": "Everybody here called it the great camphor, and under that name it was protected. A survey in 1969 showed that it is a Japanese bay tree. The official name was never changed. Look at the roots as well, which are full of knots and spread out over the ground in front of the shrine building. The Japanese bay tree, tabunoki, is an evergreen of the coast and belongs to the same family as the camphor, which helps to explain the mistake. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2024 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+   {
+    "q": "How do I find the Great Bay Tree of Fuma?",
+    "a": "You can recognise it by the long limb that runs level with the ground on props, and by the knotted roots. It stands to the front right of the shrine building. Free, open shrine grounds."
+   }
+  ],
+  "oldest_tree_id": "ktr_001"
+ },
+ "chiba": {
+  "city": "Chiba",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Chiba-dera is an old pilgrims' temple in the city of Chiba, a short walk from the station that carries its name. Its ginkgo is about eight metres round. The temple is stop 29 on the pilgrimage of the 33 Kannon temples of the old east of Japan. The ginkgo stands in the open space between the gate and the main hall, and the grounds are free.",
+  "meta_description": "Chiba-dera is an old pilgrims' temple in the city of Chiba, a short walk from the station that carries its name. The Ginkgo of Chiba-dera, 8 metres round.",
+  "question_meta": "In Chiba it is the Ginkgo of Chiba-dera, 8 metres round. The age given for it is over 1000 years, by temple tradition.",
+  "question_answer": "In Chiba it is the Ginkgo of Chiba-dera, 8 metres round. The age given for it is over 1000 years, by temple tradition.",
+  "question_context": "The temple says that the priest Gyoki planted the tree in 709, the year that it gives for its own beginning. That is a tradition and not a measured age. The ginkgo is still growing strongly. You can reach it by train: Chibadera Station on the Keisei Line is about 500 metres away. Ginkgos came to Japan from China, and temples and shrines planted them. The species has separate male and female trees. In autumn the whole crown turns one clear yellow, and most of the leaves come down within a short time. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2026 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Ginkgo of Chiba-dera?",
+    "a": "You can recognise it by its size: eight metres round and the biggest ginkgo in the grounds. It stands in the open area between the gate and the main hall. Free, open temple grounds. About 500 metres from Chibadera Station on the Keisei Line."
+   }
+  ],
+  "oldest_tree_id": "chb_001"
+ },
+ "minamiuonuma": {
+  "city": "Minamiuonuma",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Minamiuonuma is rice country in the mountains of Niigata. On a hill above the fields stands the temple of Yakusho-ji, with a katsura 13.5 metres round that grew back after a fire. It is a ring of stems from one base. The story of the fire is a strange one: a bird is said to have picked up a pilgrim's burning candle and dropped it on the thatched roof.",
+  "meta_description": "Minamiuonuma is rice country in the mountains of Niigata. The Great Katsura of Yakusho-ji, 13.5 metres round.",
+  "question_meta": "In Minamiuonuma it is the Great Katsura of Yakusho-ji, 13.5 metres round. The age given for it is roughly 250 years by one account, 2000 by another.",
+  "question_answer": "In Minamiuonuma it is the Great Katsura of Yakusho-ji, 13.5 metres round. The age given for it is roughly 250 years by one account, 2000 by another.",
+  "question_context": "That was in 1780. The temple was lost and the katsura burned with it. The people cut what was left of the trunk and used the wood under the floor of the new hall. The tree of today is said to have come up from the old root. This is why one account gives it 250 years and another 2000. It stands just before the top of the stone steps. The katsura is a tree of mountain streams. It loves to send up new stems from its base, so an old one is often a ring of trunks. In autumn the fallen leaves smell of caramel. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2022 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+   {
+    "q": "How do I find the Great Katsura of Yakusho-ji?",
+    "a": "You can recognise it by the crowd of stems from one base, 13.5 metres round together. It stands on the slope to the right, just before the top of the stone steps to the temple. Free, open temple grounds with a car park."
+   }
+  ],
+  "oldest_tree_id": "muo_001"
+ },
+ "hakusan": {
+  "city": "Hakusan",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In Yoshino, in the valley of the Tedori river in Hakusan, one cedar stands alone in a park, round like a bowl of rice. Its branches come down almost to the grass, and that shape gave it its name, the cedar of the rice offering. It has a wide lawn to itself, so you can see all of it at once and walk around it for free.",
+  "meta_description": "In Yoshino, in the valley of the Tedori river in Hakusan, one cedar stands alone in a park, round like a bowl of rice.",
+  "question_meta": "In Hakusan it is the Rice Offering Cedar of Yoshino, 7.2 metres round. The age given for it is roughly 700 years, by legend.",
+  "question_answer": "In Hakusan it is the Rice Offering Cedar of Yoshino, 7.2 metres round. The age given for it is roughly 700 years, by legend.",
+  "question_context": "The story begins with the monk Daichi, who left this valley in 1330. He stuck his walking stick of cedar in the ground and said that if it took root, the faith would grow with it. That would make the tree about 700 years old. It is 24 metres high and 7.2 metres round. The Japanese cedar, sugi, grows only in Japan by nature and is the tree that people planted at shrines and temples. It keeps its needles all year, so you can visit in any season. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2022 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Rice Offering Cedar of Yoshino?",
+    "a": "You can recognise it by its shape, a low round dome with branches almost down to the grass. It stands alone in the open lawn of the park at Yoshino. Free, in an open public park."
+   }
+  ],
+  "oldest_tree_id": "hks_001"
+ },
+ "ono-fukui": {
+  "city": "Ono",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Ono is a small castle town in the mountains of Fukui. South of it, at the temple of Senpuku-ji, a white wall makes room for a zelkova 11 metres round. The wall stops on one side of the trunk and goes on behind it. The tree is only about eight metres high, because its main trunk broke off, and a small roof now covers the break.",
+  "meta_description": "Ono is a small castle town in the mountains of Fukui. The Great Zelkova of Senpuku-ji, 11.2 metres round.",
+  "question_meta": "In Ono it is the Great Zelkova of Senpuku-ji, 11.2 metres round. The age given for it is over 300 years.",
+  "question_answer": "In Ono it is the Great Zelkova of Senpuku-ji, 11.2 metres round. The age given for it is over 300 years.",
+  "question_context": "In 2024 the city's council for cultural property wrote that the tree needed treatment, and an expert of the national agency for culture came to look at it. The work goes on, and the hard soil around the roots comes first. Please stay off the roots. You can see the tree from outside, because it stands in the line of the wall. The zelkova is related to the elms and is planted all over Japan. It loses its leaves in winter, and then you see best how the trunk is broken. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Great Zelkova of Senpuku-ji?",
+    "a": "You can recognise it by the small roof on top of its broken trunk. It stands in a gap in the white temple wall, at the edge of the rice fields. Free. It stands in the line of the temple wall and can be seen from outside."
+   }
+  ],
+  "oldest_tree_id": "onf_001"
+ },
+ "nachikatsuura": {
+  "city": "Nachikatsuura",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Nachikatsuura has the great waterfall of Nachi, and next to it the shrine of Kumano Nachi Taisha. In the shrine's courtyard stands a camphor you can walk through. People go in at the foot of the trunk and climb out higher up. It stands at the edge of the courtyard, in front of the prayer hall, and is said to have been planted by Taira no Shigemori in the twelfth century.",
+  "meta_description": "Nachikatsuura has the great waterfall of Nachi, and next to it the shrine of Kumano Nachi Taisha. The Camphor of Nachi, 8.3 metres round.",
+  "question_meta": "In Nachikatsuura it is the Camphor of Nachi, 8.3 metres round. The age given for it is roughly 850 years, by tradition.",
+  "question_answer": "In Nachikatsuura it is the Camphor of Nachi, 8.3 metres round. The age given for it is roughly 850 years, by tradition.",
+  "question_context": "To go through the tree you buy a prayer stick, write your wish on it and carry it with you. The way in is under a small shrine gate at the foot of the trunk. Coming out at the top stands for being born again. The shrine is one of the three great shrines of Kumano, and pilgrims have been walking to it for centuries. The courtyard itself is free to enter. Camphor trees like the warm south and west of Japan and keep their leaves in winter. The old leaves fall in spring, when the new ones come out. The leaves smell of camphor when you crush one that has fallen. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2024 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+   {
+    "q": "How do I find the Camphor of Nachi?",
+    "a": "You can recognise it by the little shrine gate at the foot of the trunk, where people go inside. It stands at the edge of the courtyard in front of the prayer hall. The shrine grounds are free to enter. Going through the trunk takes a small offering for a prayer stick."
+   }
+  ],
+  "oldest_tree_id": "nck_001"
+ },
+ "tanabe": {
+  "city": "Tanabe",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Tanabe is where the Nakahechi, the best known route of the Kumano Kodo, begins. At Nonaka the path passes old cedars whose branches all point one way. The cedars line the stone steps up to a small shrine, Tsugizakura-oji. You can stop there on the walk itself, or come by road and climb the steps. It is free and always open.",
+  "meta_description": "Tanabe is where the Nakahechi, the best known route of the Kumano Kodo, begins. The One-sided Cedars of Nonaka, 7.5 metres round.",
+  "question_meta": "In Tanabe it is the One-sided Cedars of Nonaka, 7.5 metres round. The age given for it is roughly 800 years, by tradition.",
+  "question_answer": "In Tanabe it is the One-sided Cedars of Nonaka, 7.5 metres round. The age given for it is roughly 800 years, by tradition.",
+  "question_context": "Pilgrims saw a sign in it: the branches point southeast, towards Nachi, where they were going. The real reason is the light and the shape of the hill. Early in the twentieth century many shrine woods in Kumano were cut down. The naturalist Minakata Kumagusu fought against it, and these cedars were saved. The largest is about 7.5 metres round and they are said to be 800 years old. Sugi is an evergreen, and it is a relative of the American redwoods rather than a true cedar. The bark is reddish and comes off in long strips. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2023 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+   {
+    "q": "How do I find the One-sided Cedars of Nonaka?",
+    "a": "You can recognise them by the branches, which all grow to one side. They stand around Tsugizakura-oji, a small shrine on the Kumano Kodo. Free, always open. On the Nakahechi route of the Kumano Kodo."
+   }
+  ],
+  "oldest_tree_id": "tnb_001"
+ },
+ "katsuragi-wakayama": {
+  "city": "Katsuragi",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Katsuragi lies on the Kino river in Wakayama. Next to a primary school in Kaseda stands a camphor 14 metres round, the last thing left of a large temple. Its single round crown covers the whole plot. The pupils of the school sing about the tree in their school song. You can visit for free, but the lanes around it are narrow, so leave a car further away.",
+  "meta_description": "Katsuragi lies on the Kino river in Wakayama. The Camphor of Jugosha, 14 metres round.",
+  "question_meta": "In Katsuragi it is the Camphor of Jugosha, 14 metres round. The age given for it is over 600 years.",
+  "question_answer": "In Katsuragi it is the Camphor of Jugosha, 14 metres round. The age given for it is over 600 years.",
+  "question_context": "The words of the school song are by the poet Sato Haruo. Of the temple that the tree once belonged to, only one small hall is left beside it. It is said to be more than 600 years old. The crown was full and round in the aerial photograph from 2024. Keep to the side of the small hall, because the ground to the south belongs to the school. The camphor is an evergreen of the warm coast. In spring the fresh leaves are light green, sometimes reddish, while the old ones drop. The wood was once used to make camphor. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2024 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Camphor of Jugosha?",
+    "a": "You can recognise it by the single round crown that fills the plot. It stands directly north of Kaseda Primary School, beside a small temple hall. Free. The lanes around it are narrow."
+   }
+  ],
+  "oldest_tree_id": "zyg_001"
+ },
+ "kotoura": {
+  "city": "Kotoura",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Kotoura is on the coast of Tottori, below Mount Daisen. Inland, at Miyaba, a chinquapin 11 metres round leans out over a flight of stone steps. It is much wider than it is high, with heavy limbs that reach far out over the slope. A car park with a sign lies below the steps, on prefectural road 238, and the tree is free to visit at any time.",
+  "meta_description": "Kotoura is on the coast of Tottori, below Mount Daisen. The Great Chinquapin of Hoki, 11.4 metres round.",
+  "question_meta": "In Kotoura it is the Great Chinquapin of Hoki, 11.4 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_answer": "In Kotoura it is the Great Chinquapin of Hoki, 11.4 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_context": "For a long time this one and another near Matsue were counted as the largest chinquapins in Japan. Then people found bigger wild ones on the islands south of Tokyo. Its age, about a thousand years, is a tradition. A second flight of steps runs right beside the trunk, so you can look at it from below and from close by. Please stay off the roots. The Japanese chinquapin is an evergreen relative of the oaks and the chestnuts. It has small nuts that people can eat, and it flowers in early summer with a strong smell. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2024 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+   {
+    "q": "How do I find the Great Chinquapin of Hoki?",
+    "a": "You can recognise it by the way it leans downhill with long level limbs. It stands at the top of the stone steps, and a second flight of steps runs right beside it. Free, always open. A signposted car park lies below the steps, on prefectural road 238."
+   }
+  ],
+  "oldest_tree_id": "kto_001"
+ },
+ "matsue": {
+  "city": "Matsue",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "South of Matsue, in the valley of Yakumo, a village shrine keeps one of the largest chinquapins measured in Japan. It is 11.4 metres round and about 20 metres high. The shrine itself is very old and is named in a description of the province from the year 733. The grounds are free, with a large car park on the road.",
+  "meta_description": "South of Matsue, in the valley of Yakumo, a village shrine keeps one of the largest chinquapins measured in Japan.",
+  "question_meta": "In Matsue it is the Chinquapin of Shitabi Shrine, 11.4 metres round. Nobody has put an age to it.",
+  "question_answer": "In Matsue it is the Chinquapin of Shitabi Shrine, 11.4 metres round. Nobody has put an age to it.",
+  "question_context": "You cannot see the tree well from the road, so look for the car park and the board with information. There are two large chinquapins here. The one along the entrance path comes first, and many visitors think that it is the one they came for. Walk on to the shrine building and look to the right. Nobody has written down how old the tree is. The Japanese chinquapin is an evergreen relative of the oaks and the chestnuts. It has small nuts that people can eat, and it flowers in early summer with a strong smell. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+   {
+    "q": "How do I find the Chinquapin of Shitabi Shrine?",
+    "a": "You can recognise it by the trunk, 11.4 metres round. Facing the shrine building, it stands a little apart on the right. The chinquapin along the entrance path is a different tree. Free, open shrine grounds with a large car park on the road."
+   }
+  ],
+  "oldest_tree_id": "mts_001"
+ },
+ "izumo": {
+  "city": "Izumo",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Almost everyone in Izumo comes for the great shrine. Two hundred metres east of it, beside a tiny shrine, stands a muku tree with roots like walls. The trunk is 5.6 metres round, but the roots spread out so high and wide that it looks far bigger. It is free, it is always open, and from the great shrine it takes only a few minutes to walk here.",
+  "meta_description": "Almost everyone in Izumo comes for the great shrine. The Muku Tree of Inochinushi Shrine, 5.6 metres round.",
+  "question_meta": "In Izumo it is the Muku Tree of Inochinushi Shrine, 5.6 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_answer": "In Izumo it is the Muku Tree of Inochinushi Shrine, 5.6 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_context": "The small shrine is called Inochinushi, and the name has to do with life. In the old stories its god brought Okuninushi, the god of Izumo, back to life after his brothers had nearly killed him. The tree stands right in front of it. It is said to be a thousand years old. Come here after the great shrine, because the two belong together. The muku tree is related to the elms and the hackberries. It loses its leaves in winter, and its small dark fruits are sweet and loved by birds. The rough leaves were once used for polishing wood. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2023 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Muku Tree of Inochinushi Shrine?",
+    "a": "You can recognise it by the wide, high roots around the trunk. It stands in front of the small Inochinushi Shrine, about 200 metres east of Izumo Taisha. Free, always open."
+   }
+  ],
+  "oldest_tree_id": "izm_001"
+ },
+ "maniwa": {
+  "city": "Maniwa",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Maniwa is in the hills of northern Okayama. On a hilltop at Bessho one old cherry stands alone, and in early April people come from all over Japan to see it. It is said to be named after the emperor Go-Daigo, who admired it in 1332 on his way into exile. A path goes around the hill, so you can see the tree from every side, and a younger cherry stands ready to follow it.",
+  "meta_description": "Maniwa is in the hills of northern Okayama. The Daigo Cherry, 7.1 metres round.",
+  "question_meta": "In Maniwa it is the Daigo Cherry, 7.1 metres round. The age given for it is between 700 and 1000 years, by tradition.",
+  "question_answer": "In Maniwa it is the Daigo Cherry, 7.1 metres round. The age given for it is between 700 and 1000 years, by tradition.",
+  "question_context": "While it blooms there are stalls with local food, and the tree is lit until nine in the evening. The festival was held again in 2026. The date depends on the flowers, so check the city's website before you go. The car parks cost money in that time and the road becomes one way. From Mimasaka-Ochiai Station it is about 40 minutes by taxi. The Edo-higan is a wild cherry with small pale flowers that open before the leaves. It can grow very old for a cherry, and many of the famous old cherries belong to it. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2023 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Daigo Cherry?",
+    "a": "You can recognise it by its place, alone on top of a small round hill with a path around it. A younger cherry, planted as its successor, stands nearby. Free. A mountain village; expect traffic when it blooms."
+   }
+  ],
+  "oldest_tree_id": "mnj_001"
+ },
+ "tsuyama": {
+  "city": "Tsuyama",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Tsuyama is an old castle town in Okayama. On the approach to Takano Shrine stands what is said to be the last tree of a wood named in Japan's oldest poems. Several trunks rise from one base, together 12 metres round. It stands beside the road near the start of the long way up to the shrine, about ten minutes on foot from Innosho Station.",
+  "meta_description": "Tsuyama is an old castle town in Okayama. The Muku Tree of Unade Wood, 12 metres round.",
+  "question_meta": "In Tsuyama it is the Muku Tree of Unade Wood, 12 metres round. The age given for it is roughly 700 years.",
+  "question_answer": "In Tsuyama it is the Muku Tree of Unade Wood, 12 metres round. The age given for it is roughly 700 years.",
+  "question_context": "The wood was called Unade, and it is named in the Manyoshu, a collection of poems from the eighth century. In the wars of the sixteenth century the Ukita clan needed timber for a fort and cut the wood down. The story is that one muku tree was left, and that would make this one about 700 years old. It is about 13 metres high now, so it is wider than you expect and lower. The muku tree is related to the elms and the hackberries. It loses its leaves in winter, and its small dark fruits are sweet and loved by birds. The rough leaves were once used for polishing wood. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown.",
+  "faq": [
+   {
+    "q": "How do I find the Muku Tree of Unade Wood?",
+    "a": "You can recognise it by the several trunks that rise from one base. It stands near the start of the long approach to Takano Shrine, beside the road. Free, always open. The shrine is about 10 minutes on foot from Innosho Station."
+   }
+  ],
+  "oldest_tree_id": "tsy_001"
+ },
+ "yamaguchi": {
+  "city": "Yamaguchi",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In the hills just outside Yamaguchi lies Ryuzo-ji, an old temple with a ginkgo about 45 metres high. The valley is narrow and the ginkgo stands far above the maples around it. In mid to late November the ground below is yellow from edge to edge. The temple asks a small fee to come in. The trunk is about 6.7 metres round.",
+  "meta_description": "In the hills just outside Yamaguchi lies Ryuzo-ji, an old temple with a ginkgo about 45 metres high. The Great Ginkgo of Ryuzo-ji, 6.7 metres round.",
+  "question_meta": "In Yamaguchi it is the Great Ginkgo of Ryuzo-ji, 6.7 metres round. The age given for it is roughly 900 years.",
+  "question_answer": "In Yamaguchi it is the Great Ginkgo of Ryuzo-ji, 6.7 metres round. The age given for it is roughly 900 years.",
+  "question_context": "Temple legend says that En no Gyoja planted it, a hermit of the mountains who lived 1300 years ago. There were probably no ginkgos in Japan yet in his time, and most people put the tree at about 900 years. What you notice first is the height, so stand back near the gate to see the top. Old ginkgos send up new stems from the base, which is why a very old one often looks like several trees standing close together. The leaves turn clear yellow in autumn and then fall almost all at once. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Great Ginkgo of Ryuzo-ji?",
+    "a": "You can recognise it by its height, about 45 metres, for a trunk under seven metres round. It stands in the grounds of Ryuzo-ji. Open temple grounds. Ask the temple whether there is an entry fee."
+   }
+  ],
+  "oldest_tree_id": "ygc_001"
+ },
+ "kamiita": {
+  "city": "Kamiita",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Kamiita lies on the plain of the Yoshino river in Tokushima. One of its village shrines is named after the growths on its ginkgo, a tree about 17 metres round. The shrine is called Nyuho, a name made of the words for milk and protection. It is a tree that has been through a lot: lightning, two fires and a typhoon. The shrine grounds are open and free.",
+  "meta_description": "Kamiita lies on the plain of the Yoshino river in Tokushima. The Ginkgo of Nyuho Shrine, 17.2 metres round.",
+  "question_meta": "In Kamiita it is the Ginkgo of Nyuho Shrine, 17.2 metres round. The age given for it is between 800 and 1000 years.",
+  "question_answer": "In Kamiita it is the Ginkgo of Nyuho Shrine, 17.2 metres round. The age given for it is between 800 and 1000 years.",
+  "question_context": "Lightning hollowed the trunk twice. In 1807 and in 1872 houses nearby burned, and the fire reached the ginkgo. In 2004 a typhoon broke off part of a trunk. It is still a wide cluster of stems, and it is said to be between 800 and 1000 years old. You find it at the back of the shrine, on the north side. The growths that gave the shrine its name hang down between the stems. The growths that hang from old ginkgos are called chichi in Japanese, which means breasts. They grow down from the branches, and in many places mothers prayed to such a tree for milk. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown.",
+  "faq": [
+   {
+    "q": "How do I find the Ginkgo of Nyuho Shrine?",
+    "a": "You can recognise it by the wide cluster of trunks and the growths hanging from them. It is the large tree at the back, north side of the shrine. Free, open shrine grounds."
+   }
+  ],
+  "oldest_tree_id": "kmi_001"
+ },
+ "shodoshima": {
+  "city": "Shodoshima",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Shodoshima is an island in the Seto Inland Sea with olives, a pilgrimage of 88 temples and two trees that look like small woods: a juniper at Hosho-in and a cycad at Seigan-ji. The juniper is 16.9 metres round at the base and splits into three great limbs. The cycad is about six metres round and five metres high, and it stands close to the harbour of Futaomote.",
+  "meta_description": "Two old trees on an island in the Seto Inland Sea: The Juniper of Hosho-in, 16.9 metres round.",
+  "question_meta": "Two trees: the Juniper of Hosho-in and the Cycad of Seigan-ji. You can walk up to both of them.",
+  "question_answer": "Two trees: the Juniper of Hosho-in and the Cycad of Seigan-ji. You can walk up to both of them.",
+  "question_context": "Legend says that the emperor Ojin planted the juniper, more than 1500 years ago. In August 2025 the island celebrated that it had been a special natural monument for 70 years, and every December the people of the area hang a new straw rope on it. The cycad is on the other side of the island, at stop 31 of the pilgrimage. It is a female plant and has been a national monument since 1924. This is a Chinese juniper, a slow evergreen with twisted wood that is often planted at temples. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. Both pins were measured at the trees and fall on their crowns in aerial photographs. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Juniper of Hosho-in?",
+    "a": "You can recognise it by the three great limbs that split near the ground, and by the thick straw rope. It stands in the grounds of Hosho-in, beside the temple buildings. Open temple grounds on the island of Shodoshima."
+   },
+   {
+    "q": "How do I find the Cycad of Seigan-ji?",
+    "a": "You can recognise it by the many trunks that all come out of one base. It fills the middle of the small temple yard, in front of the hall. Free, open temple grounds about 200 metres from the harbour of Futaomote."
+   }
+  ],
+  "oldest_tree_id": "sds_001"
+ },
+ "zentsuji": {
+  "city": "Zentsuji",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Zentsuji is named after the temple where Kobo Daishi was born. Two camphors stand in its grounds, and the larger is by the south gate. The one by the gate is 12.4 metres round and about 29 metres high. The other stands further on, behind the small shrine of Gosha Myojin. The grounds are open and free, and this is temple 75 of the Shikoku pilgrimage.",
+  "meta_description": "Zentsuji is named after the temple where Kobo Daishi was born. The Great Camphor at the South Gate of Zentsu-ji, 12.4 metres round.",
+  "question_meta": "In Zentsuji it is the Great Camphor at the South Gate of Zentsu-ji, 12.4 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_answer": "In Zentsuji it is the Great Camphor at the South Gate of Zentsu-ji, 12.4 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_context": "Kobo Daishi was born here in 774. He founded Shingon, one of the large schools of Buddhism in Japan, and pilgrims walk around Shikoku in his footsteps. The temple says that both camphors were already growing when he was a child. That is a tradition, and nobody has measured their age. Camphor trees like the warm south and west of Japan and keep their leaves in winter. The old leaves fall in spring, when the new ones come out. The leaves smell of camphor when you crush one that has fallen. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Great Camphor at the South Gate of Zentsu-ji?",
+    "a": "You can recognise it by the trunk, 12.4 metres round, close to the south gate. The second great camphor stands further on, behind the Gosha Myojin shrine. Free, open temple grounds. Zentsu-ji is temple 75 of the Shikoku pilgrimage."
+   }
+  ],
+  "oldest_tree_id": "znt_001"
+ },
+ "shishijima": {
+  "city": "Shishijima",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Shishijima is an island of less than one square kilometre, 20 minutes by ferry from Mitoyo in Kagawa. Fewer than twenty people live here, with a camphor said to be 1200 years old. It stands in a clearing halfway up the hill, 12 metres round, with limbs that run out low over the slope. From the harbour it is about 20 minutes uphill along a path with signs.",
+  "meta_description": "Shishijima is an island of less than one square kilometre, 20 minutes by ferry from Mitoyo in Kagawa. The Great Camphor of Shishijima, 12 metres round.",
+  "question_meta": "In Shishijima it is the Great Camphor of Shishijima, 12 metres round. The age given for it is roughly 1200 years, by tradition.",
+  "question_answer": "In Shishijima it is the Great Camphor of Shishijima, 12 metres round. The age given for it is roughly 1200 years, by tradition.",
+  "question_context": "The ferry leaves from Miyanoshita harbour in Takuma. There are only a few a day, so look up the last one back before you go. Take water with you. The tree has been a natural monument of the prefecture since 1970. Fewer than twenty people live on the island, so do not count on a shop. The camphor is an evergreen of the warm coast. In spring the fresh leaves are light green, sometimes reddish, while the old ones drop. The wood was once used to make camphor. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Great Camphor of Shishijima?",
+    "a": "You can recognise it by the huge limbs that run out low over the slope. It stands halfway up the island, along the signposted path. Free. About 20 minutes by ferry from Miyanoshita harbour in Takuma, then 20 minutes uphill. There are few ferries, so check the last one back."
+   }
+  ],
+  "oldest_tree_id": "ssk_001"
+ },
+ "susaki": {
+  "city": "Susaki",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Susaki is a harbour town on the coast of Kochi. Near the small port of Nomi, beside a shrine, stands a camphor 17 metres round. The main trunk was lost long ago. From a distance the rest looks like several trees, and close up it is one, covered with ferns and other plants. The shrine grounds are open and free.",
+  "meta_description": "Susaki is a harbour town on the coast of Kochi. The Camphor of Otani, 17.1 metres round.",
+  "question_meta": "In Susaki it is the Camphor of Otani, 17.1 metres round. The age given for it is roughly 2000 years, by tradition.",
+  "question_answer": "In Susaki it is the Camphor of Otani, 17.1 metres round. The age given for it is roughly 2000 years, by tradition.",
+  "question_context": "The shrine is called Suga and it stands at the foot of the hill, about 300 metres north of the harbour. People say that the tree is about 2000 years old. That is a tradition, and with the middle of the trunk gone nobody can count its rings. Up close the old wood looks more like rock. Camphor trees like the warm south and west of Japan and keep their leaves in winter. The old leaves fall in spring, when the new ones come out. The leaves smell of camphor when you crush one that has fallen. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2024 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Camphor of Otani?",
+    "a": "You can recognise it by the trunk, 17 metres round and covered in other plants. It stands in the grounds of Suga Shrine, at the foot of the hill about 300 metres north of the harbour. Free, open shrine grounds."
+   }
+  ],
+  "oldest_tree_id": "sus_001"
+ },
+ "niyodogawa": {
+  "city": "Niyodogawa",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Niyodogawa is a mountain town in Kochi along the Niyodo river. In the village of Choja a broken old ginkgo stands above the rice terraces. It once stood 40 metres high on three trunks. Now it is about 15 metres high, and every trunk ends where it broke. You can visit for free at any time, and there is a car park right below it.",
+  "meta_description": "Niyodogawa is a mountain town in Kochi along the Niyodo river. The Great Ginkgo of Choja, 11 metres round.",
+  "question_meta": "In Niyodogawa it is the Great Ginkgo of Choja, 11 metres round. The age given for it is roughly 1200 years, by tradition.",
+  "question_answer": "In Niyodogawa it is the Great Ginkgo of Choja, 11 metres round. The age given for it is roughly 1200 years, by tradition.",
+  "question_context": "In 1816 the head of the village cut one trunk to pay for a new temple hall. Fire took the top in 1913, a storm broke the second trunk two years later, and a typhoon damaged the crown again in 1970. It turns gold at the end of November and the beginning of December, with the terraces of the village below. Ginkgos came to Japan from China, and temples and shrines planted them. The species has separate male and female trees. In autumn the whole crown turns one clear yellow, and most of the leaves come down within a short time. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2022 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+   {
+    "q": "How do I find the Great Ginkgo of Choja?",
+    "a": "You can recognise it by the short, thick trunks that all end broken off. It stands beside a small wooden hall, the Juo-do, on the bend of the road above the village. Free, always open. There is a car park right below the tree."
+   }
+  ],
+  "oldest_tree_id": "nyd_001"
+ },
+ "isahaya": {
+  "city": "Isahaya",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Isahaya lies between Nagasaki and the Ariake sea. A bus line ends at its great cedar, and in the hills of Konagai grows a wild ogatama magnolia nine metres round. The cedar is ten metres round and 31 metres high, and is the last of a pair. The ogatama has a gap in the middle, where the main stem was cut. Both stand beside a road and are free to see.",
+  "meta_description": "Isahaya lies between Nagasaki and the Ariake sea. The Great Cedar of Meotogi, 10 metres round.",
+  "question_meta": "Two trees: the Great Cedar of Meotogi and the Ogatama of Konagai. You can walk up to both of them.",
+  "question_answer": "Two trees: the Great Cedar of Meotogi and the Ogatama of Konagai. You can walk up to both of them.",
+  "question_context": "The hamlet of the cedar is called Meotogi, which means the husband and wife trees. Nobody knows when the other one died. The ogatama is something else: people plant this tree at shrines, because its branches were offered to the gods, but this one seeded itself. A sign says that it was cut twice, and that one felling gave nearly all the timber for a house. The two are far apart, so you need a car or a bus for each. The Japanese cedar, sugi, grows only in Japan by nature and is the tree that people planted at shrines and temples. It keeps its needles all year, so you can visit in any season. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. Both pins were measured at the trees and fall on their crowns in aerial photographs.",
+  "faq": [
+   {
+    "q": "How do I find the Great Cedar of Meotogi?",
+    "a": "You can recognise it by its height, 31 metres, above the houses. It stands beside the road, next to the last stop of the bus line, Meotogi. Free, always open, beside the road at the end of the bus line."
+   },
+   {
+    "q": "How do I find the Ogatama of Konagai?",
+    "a": "You can recognise it by the gap in the middle of the trunk, where the main stem was cut. It stands on a slope beside the road. Free, always open, beside the road."
+   }
+  ],
+  "oldest_tree_id": "iss_001"
+ },
+ "oita": {
+  "city": "Oita",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "On a wooded hill west of the centre of Oita stands Yusuhara Hachimangu, a shrine that began, by its own legend, with a camphor. The camphor is 18.5 metres round by the prefecture's figure. You climb a flight of stone steps, and the tree stands on the left, just before the carved south gate. The grounds are open and free.",
+  "meta_description": "On a wooded hill west of the centre of Oita stands Yusuhara Hachimangu, a shrine that began, by its own legend, with a camphor.",
+  "question_meta": "In Oita it is the Camphor of Yusuhara Hachimangu, 18.5 metres round. The age given for it is 3000 years, by legend.",
+  "question_answer": "In Oita it is the Camphor of Yusuhara Hachimangu, 18.5 metres round. The age given for it is 3000 years, by legend.",
+  "question_context": "In 830, the legend says, a white banner flew here from the great shrine at Usa and came down in this tree, and so the shrine was built beside it. In January 1811 the map maker Ino Tadataka passed by on his long walk around Japan and wrote the size of the camphor in his diary. The age of 3000 years is a legend too. The trunk is hollow and much wider at the foot. The camphor is an evergreen of the warm coast. In spring the fresh leaves are light green, sometimes reddish, while the old ones drop. The wood was once used to make camphor. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+   {
+    "q": "How do I find the Camphor of Yusuhara Hachimangu?",
+    "a": "You can recognise it by its trunk, about 18.5 metres round. Climbing the stone steps, it stands on the left just before the carved south gate. Free, open shrine grounds, up a flight of stone steps."
+   }
+  ],
+  "oldest_tree_id": "oit_001"
+ },
+ "yufuin": {
+  "city": "Yufuin",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Yufuin is a hot spring town below Mount Yufu in Oita. Half an hour on foot from the station, in the woods, is a cedar with a room inside. The room is as big as three tatami mats, and a figure of a god stands in it behind a wooden grille. The cedar is about 11 metres round and 38 metres high, beside the small shrine of Ogosha.",
+  "meta_description": "Yufuin is a hot spring town below Mount Yufu in Oita. The Great Cedar of Ogosha, 10.9 metres round.",
+  "question_meta": "In Yufuin it is the Great Cedar of Ogosha, 10.9 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_answer": "In Yufuin it is the Great Cedar of Ogosha, 10.9 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_context": "The opening is at the back of the trunk, so walk around the tree to find it. From the station it is 25 to 30 minutes on foot. Please stay off the roots. Somebody photographed the tree on 10 May 2025 and it was standing well. It is said to be more than 1000 years old. Sugi is an evergreen, and it is a relative of the American redwoods rather than a true cedar. The bark is reddish and comes off in long strips. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2018 other crowns stand close to it, so look around you when you arrive. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Great Cedar of Ogosha?",
+    "a": "You can recognise it by the grille over the opening at the back of the trunk. It stands beside the main building of Ogosha Shrine, on the left as you face it. Free, always open. About 25 to 30 minutes on foot from Yufuin Station. Please stay off the roots."
+   }
+  ],
+  "oldest_tree_id": "yfu_001"
+ },
+ "hiji": {
+  "city": "Hiji",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Hiji is a small castle town on Beppu Bay. At the family temple of its lords grows a cycad that is said to have been smuggled out of a castle. The temple is called Shooku-ji and it charges a small entry fee. The cycad fills the garden in front of the main hall, 11.5 metres round at the base and 4.5 metres high, with props under its trunks.",
+  "meta_description": "Hiji is a small castle town on Beppu Bay. The Cycad of Shooku-ji, 11.5 metres round.",
+  "question_meta": "In Hiji it is the Cycad of Shooku-ji, 11.5 metres round. The age given for it is over 600 years.",
+  "question_answer": "In Hiji it is the Cycad of Shooku-ji, 11.5 metres round. The age given for it is over 600 years.",
+  "question_context": "The temple's own leaflet tells the story. The lord of Hiji, Kinoshita Toshiharu, had to look after the empty castle of Funai for a year in the 1650s. When he went home with 1400 men, he had the great cycad wrapped in straw matting and called it a dead horse. He planted it at his family's temple. The sign beside it says that the plant is more than 600 years old. A cycad looks like a palm but is no relation of one. It belongs to a much older group of plants, grows very slowly, and has separate male and female plants. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+   {
+    "q": "How do I find the Cycad of Shooku-ji?",
+    "a": "You can recognise it by the mass of trunks on props, 11.5 metres round at the base. It fills the garden in front of the main hall. Paid entry to the temple grounds."
+   }
+  ],
+  "oldest_tree_id": "hji_001"
+ },
+ "ikata": {
+  "city": "Ikata",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Ikata runs along the thin Sadamisaki peninsula, the most westerly point of Shikoku. By the ferry harbour of Misaki stand fig trees of a kind that needs the warmth of the south. Six of them stood here when they were protected in 1921. Those that are left stand in a row beside the coast road, with their roots over a stone wall. They are free to see, just northwest of the ferry terminal.",
+  "meta_description": "Ikata runs along the thin Sadamisaki peninsula, the most westerly point of Shikoku. The Akou Trees of Misaki, 7 metres round.",
+  "question_meta": "In Ikata it is the Akou Trees of Misaki, 7 metres round. The age given for it is 300 to 600 years, depending on the source.",
+  "question_answer": "In Ikata it is the Akou Trees of Misaki, 7 metres round. The age given for it is 300 to 600 years, depending on the source.",
+  "question_context": "This is close to the northern edge of where the akou can live. The largest is about seven metres round and 14 metres high. The sources do not agree on the age, and give anything from 300 to 600 years. If you are waiting for the ferry to Kyushu, you have time to walk over and see how the roots hold the wall. The akou is a fig that drops roots from its branches and trunk. The small figs grow straight on the wood, and the tree can shed its leaves and grow new ones at almost any time of year. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2023 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+   {
+    "q": "How do I find the Akou Trees of Misaki?",
+    "a": "You can recognise them by the row they stand in, evergreen crowns side by side along prefectural road 256, just northwest of the ferry terminal. Free, always open. Beside the harbour where the ferry leaves for Kyushu."
+   }
+  ],
+  "oldest_tree_id": "ikt_001"
+ }
+}
