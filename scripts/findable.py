@@ -184,7 +184,9 @@ OWN_RESEARCH_PAUSED = True
 # Mexico's big cities done and closed the same day: 42 to 57 trees.
 # Israel's big cities done and closed the same day: 16 to 29 trees.
 # South Korea closed again the same day: 23 trees in five cities.
-RESEARCH_OPEN_COUNTRIES = {"Poland"}
+# Slovenia, and the big cities of the other six, opened on 2026-12-29 (Hidde: "ik
+# zou slovenie doen en dan de lege steden die je net noemt"). Close when run.
+RESEARCH_OPEN_COUNTRIES = {"Canada", "New Zealand", "Norway", "Poland", "Slovenia", "Sweden", "Switzerland", "United Kingdom"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 
