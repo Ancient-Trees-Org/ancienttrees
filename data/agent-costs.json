@@ -18102,6 +18102,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "plymouth register",
+      "tokens": 330000,
+      "trees": 15,
+      "note": "An estimate, one session with two small web-fetch agents. About 22,000 a tree, over the 15k target: a small register from 2011 with no sign of life, so each tree needed its own dated photograph or aerial picture. iNaturalist gave the most, search summaries the least."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write",
       "target": "istria register",
       "tokens": 450000,

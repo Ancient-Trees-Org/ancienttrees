@@ -10,6 +10,16 @@
 - **Not looked at fully**: free photographs. Wikimedia refused most of the lookups, so that search still has to be done.
 - Left lying, with the reason: data/leads/_istria-register.json (35). Dedek, the oak of Maksimir in Zagreb, is on hold: it is reported fallen in May 2026.
 
+## 2026-12-29 session: Plymouth in England, 15 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Plymouth is new on the map with 15 trees: 14 from the city's survey of 153 ancient trees (Open Government Licence) and the cypress beside the Belvedere on the Hoe.
+- **The best**: the oak at Saltram that carried the treehouse in Sense and Sensibility, the twisted sweet chestnut in the same garden, and the Copleston Oak in Tamerton Foliot, tied to a murder.
+- **Two have a photograph**, both from iNaturalist (CC BY 4.0) and looked at.
+- **Sign of life**: the survey is from 2010 to 2013. Eight have a dated photograph, visit or article from 2023 to 2026. Of the Widey Oak there is a photograph of 2026 that is most likely the same trunk, not proven. For six there is only a crown standing on satellite pictures of 2024: the Turkey oak, the seven-metre oak, the Lucombe oak of Manadon, the Tamerton plane, Ham Green and Littlewood Close.
+- **The survey is wrong in places**: its points in Saltram's garden are about 250 metres off, so those pins come from photographs with GPS. It gives a Lucombe oak 390 years, older than the kind itself.
+- **Two pins are on the path**, because the oak stands in a grazed field: ply_006 and ply_007.
+- **Left out**, with the reason per tree in data/leads/plymouth.json. The best is a hollow Lucombe oak of 6.15 metres in Widey Woods without a recent sign of life. Two seem to be gone, a cedar and the Monterey pine at Saltram.
+
 ## 2026-12-29 session: our first trees in Colombia, 28 of them
 
 - **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.

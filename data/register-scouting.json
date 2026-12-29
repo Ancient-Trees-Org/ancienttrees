@@ -1342,8 +1342,8 @@
   {
    "place": "Plymouth",
    "country": "United Kingdom",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 153 ancient trees, OGL, girth, access and life, surveyed 2011."
+   "status": "imported",
+   "note": "PICKED 2026-12-29: 14 trees from it live in data/cities/plymouth.json, plus the Belvedere cypress. 153 trees, OGL v3, surveyed 2010 to 2013. Garden points at Saltram are about 250 m off. Good ones left without a sign of life: data/leads/plymouth.json."
   },
   {
    "place": "Turkey",
