@@ -9,6 +9,14 @@
 - **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
 - Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
 
+## 2026-12-29 session: Provence and the southern Alps, 66 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 66 trees in 20 places, all new on the map: 29 in the Hautes-Alpes (Gap, Guillestre, Briançon, Veynes, Orpierre, Saint-Firmin, La Grave), 18 in the Vaucluse, 12 in the Alpes-de-Haute-Provence, 5 in the Alpes-Maritimes and 2 in the Bouches-du-Rhône. Every kind Hidde's list asked for: planes, oaks, larches, chestnuts, one olive.
+- **Sign of life**: each was looked at on the French aerial photograph, some on a street photograph as well. 31 pins say approximate, mostly in mountain woods where one crown cannot be told from the next. The register itself is from 2003 to 2012.
+- **The register covers half the region.** It has the departments 04, 05 and 84 and little else, so the famous ones on the coast (the olive of Roquebrune, the elm of Gorbio, the ash of Vence, the plane of Lamanon, the pine of Miramas) come from their own sources. Nothing in the Var could be verified.
+- **Two have a photograph** (Roquebrune, Lamanon), both public domain and looked at.
+- **Held back**: the magnolia of 1780 at Brantes (visits by appointment only) and the cedar in the courtyard at Buoux (one has to ask), with 31 others and their reasons in data/leads/_provence-register.json.
+- **Weak spots**: the juniper of Saint-Crépin broke in 2017 and what stands is a hiker's report; whether the black locust still lives in the plane of Cadenet is not checked.
 ## 2026-12-29 reader judge: a carob above Lobres, and first photographs for a Hong Kong banyan and a Rome cork oak
 
 - **New tree and place**: the Carob of Camino del Arco (molvizar/mol_001), a big old carob whose twisted trunk grows against a small whitewashed building above Lobres, Molvízar, on Granada's Costa Tropical. Pinned on the photograph's GPS fix, all three of the reader's photographs on the page, access "seen from the track". No register or article found for it.

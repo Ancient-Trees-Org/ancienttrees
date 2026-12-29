@@ -1,0 +1,174 @@
+{
+  "city": "Carpentras",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The plain around Carpentras is orchards, vines and small canals, and its great trees stand beside the road. Two huge planes lean over the lanes at Serres and outside Pernes-les-Fontaines, and a dark cypress marks a crossing between the fields. High above, where the road climbs to the Albion plateau, an old almond with a trunk like a twisted rope still flowers at the entrance to Saint-Christol.",
+  "meta_description": "Roadside giants around Carpentras: the planes of Serres and Pernes-les-Fontaines, a cypress at a crossing and the old almond of Saint-Christol.",
+  "question_meta": "Nobody has dated the old trees around Carpentras. The almond of Saint-Christol is remarkable for how old an almond can look.",
+  "question_answer": "We have found no dates for the old trees around Carpentras. The almond of Saint-Christol, 3.42 metres round, is the most unusual, because almond trees rarely grow old enough to become that thick.",
+  "question_context": "Planes in the south of France are under threat. A fungus called canker stain, which came to Europe with American wood in the Second World War, has killed tens of thousands of them, and whole avenues along canals have been felled. The survey noted a suspicion of it at the plane of Serres, and it has since proved wrong or slow, because the tree was in full leaf on a street photograph from September 2026. That is good news for one of the tallest planes in the area. The fungus travels in wounds and on tools, so never cut or scratch a plane here. The cypress on the Chemin de la Tarlette stands on private land at the corner of a public road, and you can see all of it from there. Saint-Christol is a good hour's drive to the east and much higher, so its almond flowers weeks after the ones in the plain. It is worth combining with the lavender in July, although the tree itself is best in blossom.",
+  "faq": [
+    {
+      "q": "What is wrong with the plane trees in Provence?",
+      "a": "Many are dying of canker stain, a fungus that spreads through wounds and cutting tools. The planes on this page were still standing when we last checked."
+    },
+    {
+      "q": "When does the almond of Saint-Christol flower?",
+      "a": "Probably in March or early April. At about 850 metres it is later than the almonds in the plain."
+    },
+    {
+      "q": "Can I see the cypress of Pernes-les-Fontaines?",
+      "a": "Yes, from the road. It stands on the corner of a crossing on the Chemin de la Tarlette."
+    }
+  ],
+  "hero_tree_id": "cpx_004",
+  "trees": [
+    {
+      "id": "cpx_001",
+      "name": "The Plane of Serres",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "A roadside plane in the hamlet of Serres, 5.65 metres round and 34 metres high. The fungus that is killing planes across the south was suspected here when it was surveyed. In September 2026 the tree was in full leaf.",
+      "how_to_recognise": "You can recognise it as the very tall plane whose crown reaches over the road in the hamlet.",
+      "access": "Free, on the roadside in the hamlet of Serres, north of Carpentras.",
+      "location": {
+        "address": "Carpentras, France",
+        "latitude": 44.083383,
+        "longitude": 5.070061,
+        "neighbourhood": "Carpentras"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 565,
+      "height_m": 34.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-031-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "cpx_002",
+      "name": "The Plane of Pernes-les-Fontaines",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "This plane stands on the verge outside Pernes-les-Fontaines with its crown right over the road. It is 6.5 metres round and 26 metres high, and ivy covers much of the trunk.",
+      "how_to_recognise": "You can recognise it by the ivy on its trunk and the crown that covers the road, in open fields at Les Molières.",
+      "access": "Free, on the verge of a country road.",
+      "location": {
+        "address": "Pernes-les-Fontaines, France",
+        "latitude": 44.004309,
+        "longitude": 5.063252,
+        "neighbourhood": "Pernes-les-Fontaines"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 650,
+      "height_m": 26.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-088-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "cpx_003",
+      "name": "The Cypress of the Chemin de la Tarlette",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "story": "One dark cypress marks a crossing of small roads between the orchards of Pernes-les-Fontaines. Its trunk and the stems pressed against it are 7.3 metres round together, and it is 18 metres high.",
+      "how_to_recognise": "You can recognise it as the single dark cypress on the corner of the crossing, with many stems pressed together.",
+      "access": "On the edge of a private field, seen from the public road.",
+      "location": {
+        "address": "Pernes-les-Fontaines, France",
+        "latitude": 44.014465,
+        "longitude": 5.071361,
+        "neighbourhood": "Pernes-les-Fontaines"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 18.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-088-03",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "cpx_004",
+      "name": "The Almond of Saint-Christol",
+      "species": "Almond (Prunus dulcis)",
+      "story": "Almond trees rarely grow old, and this one at Saint-Christol has reached 3.42 metres round. The trunk is twisted like a rope and full of holes. It grows about 850 metres up on the Albion plateau.",
+      "how_to_recognise": "You can recognise it by its twisted, hollow trunk. It stands in the small green at the northern entrance to the village.",
+      "access": "Free, at the northern entrance to the village.",
+      "location": {
+        "address": "Saint-Christol, France",
+        "latitude": 44.030497,
+        "longitude": 5.492228,
+        "neighbourhood": "Saint-Christol"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 342,
+      "height_m": 9.0,
+      "best_time": {
+        "months": [
+          3,
+          4
+        ],
+        "kind": "flowers",
+        "label": "March or early April, when it blossoms"
+      },
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-107-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

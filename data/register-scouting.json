@@ -1294,8 +1294,8 @@
   {
    "place": "Provence-Alpes-Cote d'Azur",
    "country": "France",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". DREAL list on data.gouv.fr 673788602681d108c1c2538a, Licence Ouverte 2.0, 2,058 trees with girth, condition, owner, story; 277 of 5 m or more. Never copy the observers."
+   "status": "imported",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". DREAL list on data.gouv.fr 673788602681d108c1c2538a, Licence Ouverte 2.0, 2,058 trees with girth, condition, owner, story; 277 of 5 m or more. Never copy the observers. IMPORTED 2026-12-29 as provence-dreal-arbres-remarquables.json (no dots, no observers, no owners). 66 trees picked and published app first in 20 places. In practice it covers only the departments 04, 05 and 84 plus Antibes; the Var and the Bouches-du-Rhône have next to nothing. Left over with reasons: data/leads/_provence-register.json."
   },
   {
    "place": "Hauts-de-Seine",

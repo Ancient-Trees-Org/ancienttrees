@@ -1,0 +1,166 @@
+{
+  "city": "Pertuis",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "South of the Luberon, around Pertuis, the great trees stand in the middle of village life. At Grambois a downy oak covers one side of the boules ground, at Villelaure a cedar has a crown wider than the tree is high, and in front of the church of Cadenet a second tree grows inside a plane. A holm oak at Cabrières-d'Aigues holds on to the top of a wall by the road.",
+  "meta_description": "Village trees south of the Luberon: the downy oak of Grambois, the wide cedar of Villelaure and a plane at Cadenet with another tree inside it.",
+  "question_meta": "The oldest is probably the downy oak of Grambois, thought to be the last tree of an oak wood felled in the late eighteenth century.",
+  "question_answer": "The downy oak of Grambois is probably the oldest tree around Pertuis. It is thought to be the last tree of an oak wood that was felled at the end of the eighteenth century, which would make it well over 230 years old. Nobody has counted its rings.",
+  "question_context": "All four trees can be reached by car and seen within a day, and none of them asks for more than a few steps. The oak of Grambois is the star. It has room on every side, and its crown measured 23 metres across. The story about the oak wood of the Roquesante family was written down in the regional survey as a possibility, so we give it as one. About the cedar of Villelaure our sources disagree. The survey calls it an Atlas cedar of 5.35 metres round, while a regional travel site makes it a cedar of Lebanon and gives nine metres. We follow the survey, because it measured the tree at a fixed height. The black locust in the plane of Cadenet was there when the survey came by, and we have not been able to check from a photograph that it is still alive. If you go and see feathery leaves among the broad ones, that is the lodger. The holm oak stands right on the D189, so stop a little way off and walk back.",
+  "faq": [
+    {
+      "q": "Where is the great oak of Grambois?",
+      "a": "Beside the boules ground of the village. It covers one whole side of it."
+    },
+    {
+      "q": "Which cedar in Villelaure is the famous one?",
+      "a": "The widest one in the village park. Its crown is about 28 metres across."
+    },
+    {
+      "q": "Can one tree really grow inside another?",
+      "a": "Yes. A seed can germinate in rotted wood at the top of an old trunk. At Cadenet a black locust did that in a plane."
+    }
+  ],
+  "hero_tree_id": "ptx_001",
+  "trees": [
+    {
+      "id": "ptx_001",
+      "name": "The Oak of Grambois",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "The village of Grambois plays boules under this downy oak. It may be the last tree of an oak wood that belonged to the Roquesante family and was felled at the end of the eighteenth century. It is 5.65 metres round and about 18 metres high, with a crown 23 metres wide.",
+      "how_to_recognise": "You can recognise it by the cracked grey bark and the crown that covers one side of the boules ground.",
+      "access": "Free, beside the village boules ground.",
+      "location": {
+        "address": "Grambois, France",
+        "latitude": 43.762242,
+        "longitude": 5.590595,
+        "neighbourhood": "Grambois"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 565,
+      "height_m": 18.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-052-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "ptx_002",
+      "name": "The Cedar of Villelaure",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "story": "The crown of the Villelaure cedar is 28 metres across, wider than the tree is high. It has been free to spread in the village park and is 5.35 metres round.",
+      "how_to_recognise": "You can recognise it as by far the widest of the cedars in the park.",
+      "access": "Free, in the village park.",
+      "location": {
+        "address": "Villelaure, France",
+        "latitude": 43.710451,
+        "longitude": 5.436905,
+        "neighbourhood": "Villelaure"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a",
+        "https://www.provence7.com/portails/nature-en-provence/forets-de-provence/arbres-remarquables-en-provence/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 535,
+      "height_m": 24.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-147-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "ptx_003",
+      "name": "The Holm Oak of Cabrières-d'Aigues",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "A holm oak grips the top of a roadside wall at the entrance to Cabrières-d'Aigues. It divides into two upright trunks just above the ground and is 3.75 metres round.",
+      "how_to_recognise": "You can recognise it by the two trunks that part 60 centimetres above the ground. It stands on the wall beside the D189, above an orchard.",
+      "access": "Free, on the roadside at the entrance to the village.",
+      "location": {
+        "address": "Cabrières-d'Aigues, France",
+        "latitude": 43.784408,
+        "longitude": 5.494759,
+        "neighbourhood": "Cabrières-d'Aigues"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 375,
+      "height_m": 11.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-024-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "ptx_004",
+      "name": "The Plane of Cadenet",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "There is a second tree inside this plane. A black locust took root in the hollow at the top of the trunk, and one of its branches comes out through the side of the plane.",
+      "how_to_recognise": "You can recognise it by the feathery leaves of the locust that grow out of the plane's own trunk. It stands in front of the church of Cadenet.",
+      "access": "Free, in front of the village church.",
+      "location": {
+        "address": "Cadenet, France",
+        "latitude": 43.736667,
+        "longitude": 5.375089,
+        "neighbourhood": "Cadenet"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-026-04",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

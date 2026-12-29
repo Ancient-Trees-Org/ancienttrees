@@ -1,0 +1,271 @@
+{
+  "city": "Gap",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The old trees around Gap stand on passes, by chapels and at the edge of ski runs. A row of ash trees follows the Route Napoléon over the Col Bayard, eleven limes stand before the hilltop chapel of Saint-Maurice at Valserres, and below the peak of Céüze grows a silver fir with twelve trunks. In the grounds of Charance, just above the town, stands the largest Spanish fir that the regional survey knows in the Hautes-Alpes.",
+  "meta_description": "Old trees around Gap in the French Alps: a silver fir with twelve trunks at Céüze, the ashes of the Col Bayard and a Spanish fir at Charance.",
+  "question_meta": "No tree around Gap has a dated age. The twelve-trunked silver fir of Céüze and the hollow beech of La Crotte look the oldest.",
+  "question_answer": "Nobody has dated the old trees around Gap. By their size the oldest are probably the hollow beech at the chapel of La Crotte, 6.1 metres round, and the silver fir of Céüze, which has twelve trunks on a base of 5.1 metres.",
+  "question_context": "The measurements on this page come from a survey of remarkable trees that the regional environment office published as open data. Most of the trees in it were visited between 2003 and 2012, so the figures are a little behind the trees themselves. The survey gives almost no ages here, and we have not filled them in. The Spanish fir of Charance is the easiest one to reach, since the estate is a public park above the town. The ashes of the Col Bayard and the ash of La Bâtie-Vieille can be seen from the road. For the limes of Saint-Maurice you climb a small hill to the chapel. The two silver firs and the beech of La Crotte ask for a mountain walk, and their pins are approximate, because in a closed forest one crown cannot be told from the next on an aerial photograph. Use the description of the trunk when you get close. We left out the sequoias listed inside Gap itself, because we could no longer find them on the aerial photograph.",
+  "faq": [
+    {
+      "q": "Which old tree is closest to Gap?",
+      "a": "The Spanish fir of Charance. It stands in the public estate of Charance on the hillside above the town, at the start of the squirrel trail."
+    },
+    {
+      "q": "Is there an old tree at Céüze?",
+      "a": "Yes, a silver fir with twelve trunks. It stands beside the path along the Sapie ski lift, a short walk from the ski station."
+    },
+    {
+      "q": "How old are the ashes at the Col Bayard?",
+      "a": "We have found no planting date. There are eighteen in the row and the thickest is 4.52 metres round."
+    }
+  ],
+  "hero_tree_id": "gap_005",
+  "trees": [
+    {
+      "id": "gap_001",
+      "name": "The Ash of the Col Bayard",
+      "species": "European Ash (Fraxinus excelsior)",
+      "story": "Eighteen ash trees line the old Route Napoléon over the Col Bayard, and this is the thickest of them, 4.52 metres round and about 25 metres high in the regional survey. The road crosses the pass just north of Gap.",
+      "how_to_recognise": "You can recognise it as the thickest ash in the row beside the N85 at the Col Bayard, on the side of the open meadows.",
+      "access": "Free, on the verge of a main road. Traffic is fast here.",
+      "location": {
+        "address": "Gap, France",
+        "latitude": 44.611552,
+        "longitude": 6.080632,
+        "neighbourhood": "Gap"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 452,
+      "height_m": 25.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-061-13",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "gap_002",
+      "name": "The Spanish Fir of Charance",
+      "species": "Spanish Fir (Abies pinsapo)",
+      "story": "This is the largest Spanish fir the regional survey knows in the Hautes-Alpes, 4.41 metres round and 29 metres high. One heavy branch has turned upward like a horn and formed a second top. The species comes from the mountains of Andalusia.",
+      "how_to_recognise": "You can recognise it by the heavy branch that rises like a horn beside the main top. It stands at the edge of a meadow opposite the château of Charance, behind the lake, where the squirrel trail starts.",
+      "access": "Free, in the public estate of Charance above Gap.",
+      "location": {
+        "address": "Gap, France",
+        "latitude": 44.577398,
+        "longitude": 6.052396,
+        "neighbourhood": "Gap"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 441,
+      "height_m": 29.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-061-04",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "gap_003",
+      "name": "The Ash of La Bâtie-Vieille",
+      "species": "European Ash (Fraxinus excelsior)",
+      "story": "A wide ash with a very short trunk, 5.48 metres round, on the bank just below the old stone tower of La Bâtie-Vieille. It has lost limbs, and its crown still spreads over the lane.",
+      "how_to_recognise": "You can recognise it by its short, thick trunk. It stands on the bank above the lane at the entrance to the village, right under the old tower.",
+      "access": "Free to see from the village lane.",
+      "location": {
+        "address": "La Bâtie-Vieille, France",
+        "latitude": 44.554699,
+        "longitude": 6.160495,
+        "neighbourhood": "La Bâtie-Vieille"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 548,
+      "height_m": 16.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-018-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "gap_004",
+      "name": "The Limes of Saint-Maurice at Valserres",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "Eleven large-leaved limes stand in front of the chapel of Saint-Maurice on its hill, the remains of rows planted there long ago. The thickest is 4.82 metres round and some reach 23 metres.",
+      "how_to_recognise": "You can recognise them by the small chapel of Saint-Maurice behind them. The thickest trunk measured 4.82 metres round.",
+      "access": "Free, beside a hilltop chapel above Valserres.",
+      "location": {
+        "address": "Valserres, France",
+        "latitude": 44.47703,
+        "longitude": 6.14487,
+        "neighbourhood": "Valserres"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 482,
+      "height_m": 23.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-176-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "gap_005",
+      "name": "The Fir of Twelve Lives at Céüze",
+      "species": "Silver Fir (Abies alba)",
+      "story": "The old people of Manteyer called it the tree with twelve lives. Two metres above the ground this silver fir splits into twelve trunks, some of them grown together again for much of their height. It is 5.1 metres round and about 30 metres high.",
+      "how_to_recognise": "You can recognise it by its twelve trunks, which part two metres up. It stands on the left where the path along the Sapie ski lift leaves the wood, partly hidden by its own low branches.",
+      "access": "Free, a short walk from the ski station of Céüze.",
+      "location": {
+        "address": "Manteyer, France",
+        "latitude": 44.518599,
+        "longitude": 5.931396,
+        "neighbourhood": "Manteyer"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 510,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-075-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "gap_006",
+      "name": "The Beech of La Crotte",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "An old beech whose massive base divides into two trunks, 6.1 metres round together. One part has died and the inside is hollow, and earth has washed away from the roots above the stream.",
+      "how_to_recognise": "You can recognise it by the double trunk with bare roots. It stands at the lower edge of the meadow by the chapel of La Crotte, above the torrent.",
+      "access": "Free, on foot, near the chapel of La Crotte above La Roche-des-Arnauds.",
+      "location": {
+        "address": "La Roche-des-Arnauds, France",
+        "latitude": 44.618678,
+        "longitude": 5.972606,
+        "neighbourhood": "La Roche-des-Arnauds"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 20.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-123-11",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "gap_007",
+      "name": "The Fir of the Cabane des Pierres",
+      "species": "Silver Fir (Abies alba)",
+      "story": "Around 1900 the state foresters photographed this silver fir standing alone in a field of loose stones. The forest has since closed in around it. It has grown to 4.93 metres round and about 38 metres high, and its branches still hang down over the trunk.",
+      "how_to_recognise": "You can recognise it by the low branches that hang over the trunk and hide it. It stands beside the path just before the hut called Cabane des Pierres.",
+      "access": "Free, on foot, beside the path to the Cabane des Pierres above Poligny.",
+      "location": {
+        "address": "Poligny, France",
+        "latitude": 44.669414,
+        "longitude": 6.016095,
+        "neighbourhood": "Poligny"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 493,
+      "height_m": 38.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-104-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}
