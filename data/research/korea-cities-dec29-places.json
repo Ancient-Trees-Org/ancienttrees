@@ -1,0 +1,86 @@
+{
+ "daegu": {
+  "city": "Daegu",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Daegu is a large city in the south-east of South Korea. A ginkgo at Beomeo crossing was moved twice to save it from roads and building work. Another, 8.8 metres round, stands in front of the Confucian academy Dodong Seowon. On a cliff on the other side of the city grow 700 arborvitae, the first natural monument the country named. All three are free to see.",
+  "meta_description": "Old trees in Daegu, South Korea: the ginkgo that was moved twice, the great ginkgo of Dodong Seowon and the arborvitae cliff of Dodong.",
+  "question_meta": "The oldest tree we have mapped in Daegu is the Beomeo ginkgo, over 500 years old and planted in 1468 by tradition.",
+  "question_answer": "The oldest tree we have mapped in Daegu is the ginkgo at Beomeo crossing. By tradition it was planted in 1468, which makes it over 500 years old, and it has been moved twice.",
+  "question_context": "The date comes from tradition, not from a measurement. The ginkgo stood in the village of Sang-dong until 1981, then in a school yard, and since 2001 beside the crossing. The thickest is the ginkgo of Dodong Seowon, 8.8 metres round and about 400 years old. It is said to have been planted when the academy was rebuilt in the early 1600s. The arborvitae cliff is in another Dodong, in the north-east of the city, about 35 kilometres from the academy. No age is recorded for its trees. They are small, 5 to 7 metres, and stand on bare rock.",
+  "hero_tree_id": "dgu_003",
+  "oldest_tree_id": "dgu_002",
+  "faq": [
+   {
+    "q": "How old is the Beomeo ginkgo?",
+    "a": "Over 500 years. By tradition it was planted in 1468."
+   },
+   {
+    "q": "Can I walk up to the trees on the Dodong cliff?",
+    "a": "No, the cliff is closed without a permit. You see it well from the road across the stream."
+   },
+   {
+    "q": "Are the two Dodongs the same place?",
+    "a": "No. Dodong Seowon, with the great ginkgo, is by the Nakdong river in the south-west. The arborvitae cliff is in the north-east of the city."
+   }
+  ]
+ },
+ "seoul": {
+  "question_answer": "Two of Seoul's trees are said to be close to 890 years old. One is the Seocho Millennium Juniper, on the central island of the road in front of the Supreme Court, about 890 years by the district's count and 830 in the city's list. The other is the group of ginkgos at Siheung-dong in Geumcheon-gu, nearly 880 by local tradition. Neither figure comes from a scientific survey. The most rigorously documented ancient tree is the 750-year-old Chinese juniper inside Changdeokgung Palace, formally listed as a National Natural Monument.",
+  "question_meta": "Seoul's oldest trees: a juniper by the Supreme Court and the Siheung ginkgos, both put at almost 890 years. The best documented is 750 years old.",
+  "question_context": "Ask several sources what Seoul's oldest tree is and the answers will not agree, and that disagreement is itself the honest story. The district of Seocho counts about 890 years for the juniper at Seocho Station, where the city's own list says 830. The ginkgos at Siheung-dong's Ginkgo Tree Intersection come next, close to 880 years, tied to a royal way-station where King Jeongjo stopped en route to his father's tomb in the late 1700s. Sources disagree on whether two or three trees stand there, and the age itself rests on oral tradition and protected-tree registration, not a forestry survey. Banghak-dong's ginkgo in Dobong-gu was Seoul's very first officially protected tree, registered in 1968 at a believed age of 830, but a 2013 scientific survey by the National Institute of Forest Science placed its real age closer to 550, a genuine and unresolved discrepancy. That leaves Changdeokgung Palace's Chinese juniper as the most defensible answer for anyone who wants a number they can trust: a National Natural Monument, formally surveyed, consistently dated at roughly 750 years across every source checked, and older than the palace built up around it.",
+  "faq": [
+   {
+    "q": "Can you visit Seoul's ancient trees for free?",
+    "a": "Most of them, yes. Only Changdeokgung Palace charges admission, around KRW 3,000. Its 750-year-old juniper and the eight pagoda trees behind the main gate stand inside the palace grounds. The others are seen from public streets, temple courtyards or park paths at no cost."
+   },
+   {
+    "q": "Why are so many of Seoul's oldest trees ginkgos?",
+    "a": "Ginkgo biloba resists fire, disease and insect damage unusually well, which is why Confucian academies and palace grounds across Korea planted them beside wooden buildings for centuries. That resilience is a large part of why so many of the survivors that reached 400, 500 or more years old happen to be ginkgos."
+   },
+   {
+    "q": "Is the Sillim-dong oak really 1,000 years old?",
+    "a": "Almost certainly not. The tree is tied to a legend about the 11th century general Gang Gam-chan planting his walking stick, but a Cultural Heritage Administration survey before its 1982 designation put its actual age at roughly 250 years, meaning today's tree is most likely a younger successor near the spot the legend describes."
+   }
+  ]
+ },
+ "busan": {
+  "intro": "The Busanjin Crape Myrtles in Yangjeong-dong are counted as one monument, a pair whose original trunks rotted away long ago; what stands now is a cluster of stems that grew on from the old rootstock. The Suyeong Fortress Gomsol, a coastal black pine inside the walls of a seventeenth-century naval garrison, is where local tradition says sailors once prayed for a safe return. A muku tree on the slope below it is believed to hold a grandmother's spirit. Up the coast in Gijang, six black pines on a hill above the harbour share one crown. All of them are free to visit.",
+  "meta_description": "Old trees in Busan: six pines with one crown above Jukseong harbour, the Busanjin Crape Myrtles, the Suyeong Fortress pine. Free to visit.",
+  "hero_tree_id": "bsn_004",
+  "faq": [
+   {
+    "q": "How old are the Busanjin Crape Myrtles?",
+    "a": "By family tradition, roughly 800 years when South Korea listed them in 1965, and nearer 860 now; the date comes from the clan's own genealogy rather than a measurement."
+   },
+   {
+    "q": "What is the Suyeong Fortress Gomsol?",
+    "a": "A coastal black pine, Natural Monument No. 270, standing inside the walls of a seventeenth-century naval garrison in Busan; local tradition says sailors prayed to it for a safe return."
+   },
+   {
+    "q": "Can you visit these trees for free?",
+    "a": "Yes. The crape myrtles stand at Jeongmyosa shrine in Hwaji Park, the pine and the muku tree in Suyeong Historic Park, and the Jukseong-ri pines on an open hill above the harbour in Gijang. None of them has a ticket."
+   },
+   {
+    "q": "Was the Suyeong pine alive during the Imjin War?",
+    "a": "Almost certainly not. At roughly 400 years old it grew up after the 1590s war the fortress commemorates, not during it."
+   }
+  ]
+ },
+ "incheon": {
+  "intro": "Incheon is a port city on the west coast of South Korea, next to Seoul, and its old trees stand far apart. In the city there is a five-stemmed ginkgo at Manuigol in Jangsu-dong and a great pagoda tree among the flats of Sinhyeon-dong. Two zelkovas stand at a temple on the airport island. On Ganghwa a thorny orange is left from the island's defences, and a small hornbeam grows on a stone altar at the top of a mountain.",
+  "meta_description": "Old trees in Incheon, South Korea: the Jangsu-dong ginkgo, the pagoda tree of Sinhyeon-dong and a hornbeam on a mountain altar on Ganghwa.",
+  "question_meta": "By tradition the oldest trees we have mapped in Incheon are the Yonggungsa zelkovas, about 1,300 years. The best-known is the Jangsu-dong ginkgo.",
+  "question_answer": "By tradition the oldest trees we have mapped in Incheon are the two zelkovas of Yonggungsa temple on Yeongjong island, put at about 1,300 years. Nobody has proved that age. The best-known is the Jangsu-dong ginkgo by the east gate of Incheon Grand Park, for which the heritage register gives no age.",
+  "question_context": "The Jangsu-dong ginkgo became Natural Monument No. 562 in 2021. The register says that nothing is known about where it came from, only that it has been held sacred for a very long time. Villagers brought offerings when a family had bad luck or when an illness went round. Out of that grew a yearly rite for a good harvest and a quiet year, held for about 200 years now, with a meal that the neighbours share. There was a strict rule as well. Nobody was to take a leaf or a branch into the house. And there is a story that explains why the village had many old people and few famous ones, because the spirit of the tree kept that energy for itself. The shape is what sets it apart from other ginkgos. Five stems of about equal size rise from one base, and the branches droop. The register calls it very healthy. Paid public car parks are close by, and the busiest weeks are late October to early November, when the leaves turn yellow. On 5 November 2026 nearly all of them had.",
+  "oldest_tree_id": "inc_005"
+ },
+ "gwangju": {
+  "intro": "Gwangju is a large city in the south-west of South Korea. On its edge, in the village of Chunghyo, three great willows stand together on the green, opposite the Gwangju Lake eco park. There were once five of them, with a pine and a plum. They are said to be about 400 years old, and legend ties them to the birth of General Kim Deok-ryeong. The green is free and always open. In the south of the city stands the ginkgo of Chilseok-dong, about 650 years old, where the village holds its rite at the first full moon of the year.",
+  "meta_description": "Old trees in Gwangju, South Korea: the three great willows of Chunghyo-dong, the 650-year ginkgo of Chilseok-dong and a holly of 400 years.",
+  "question_meta": "The oldest tree we have mapped in Gwangju is the Chilseok-dong ginkgo, about 650 years old, where the village holds a rite every year.",
+  "question_answer": "The oldest tree we have mapped in Gwangju is the ginkgo of Chilseok-dong in Nam-gu, thought to be about 650 years old. The best-known are the three willows of Chunghyo-dong in Buk-gu, said to be about 400. All are free and always open.",
+  "question_context": "The village of Chunghyo planted its willows as a grove to protect itself, and it remembers what was in it, one pine, one plum and five willows. That was in the late 1500s, according to the village's own history. The pine, the plum and two of the willows are gone. The three that are left are Natural Monument No. 539, and the heritage register says that they compare well in age and size with the other protected willows of their kind. They are between 10 and 17 metres tall and 7.7 to 8.5 metres round, and the one furthest in is the biggest. They are also called the Kim Deok-ryeong trees. According to legend they were planted when the general was born. The register gives no age, and the figure of 400 years comes from other sources. The species is a willow with broad leaves, and the young ones are red when they open, with shoots like pink candles. The trees still have a place in village life. In November 2026 a ceremony was held under them. There is parking beside the green.",
+  "oldest_tree_id": "gwj_002"
+ }
+}

@@ -9402,6 +9402,39 @@
 "ja": "水営のおばあさんムクノキ",
 "ko": "부산 좌수영성지 푸조나무"
 },
+"bsn_004": {
+"en": "The Jukseong-ri Pines",
+"nl": "De dennen van Jukseong-ri",
+"de": "Die Kiefern von Jukseong-ri",
+"fr": "Les pins de Jukseong-ri",
+"es": "Los pinos de Jukseong-ri",
+"it": "I pini di Jukseong-ri",
+"pt": "Os pinheiros de Jukseong-ri",
+"ja": "竹城里のクロマツ",
+"ko": "죽성리 해송"
+},
+"bsn_005": {
+"en": "The Dongbu-ri Pagoda Tree",
+"nl": "De honingboom van Dongbu-ri",
+"de": "Der Schnurbaum von Dongbu-ri",
+"fr": "Le sophora de Dongbu-ri",
+"es": "La sófora de Dongbu-ri",
+"it": "La sofora di Dongbu-ri",
+"pt": "A sófora de Dongbu-ri",
+"ja": "東部里のエンジュ",
+"ko": "동부리 회화나무"
+},
+"bsn_006": {
+"en": "The Beomeosa Ginkgo",
+"nl": "De ginkgo van Beomeosa",
+"de": "Der Ginkgo von Beomeosa",
+"fr": "Le ginkgo de Beomeosa",
+"es": "El ginkgo de Beomeosa",
+"it": "Il ginkgo di Beomeosa",
+"pt": "O ginkgo de Beomeosa",
+"ja": "梵魚寺のイチョウ",
+"ko": "범어사 은행나무"
+},
 "bsv_001": {
 "en": "The Weeping Willow of Via Dante Alighieri",
 "nl": "De treurwilg van de Via Dante Alighieri",
@@ -15495,6 +15528,39 @@
 "pt": "Adam, o ginkgo de Daruvar",
 "ja": "ダルヴァルのイチョウ、アダム",
 "ko": "다루바르 은행나무 아담"
+},
+"dgu_001": {
+"en": "The Dodong Seowon Ginkgo",
+"nl": "De ginkgo van Dodong Seowon",
+"de": "Der Ginkgo von Dodong Seowon",
+"fr": "Le ginkgo de Dodong Seowon",
+"es": "El ginkgo de Dodong Seowon",
+"it": "Il ginkgo di Dodong Seowon",
+"pt": "O ginkgo de Dodong Seowon",
+"ja": "道東書院のイチョウ",
+"ko": "도동서원 은행나무"
+},
+"dgu_002": {
+"en": "The Beomeo Ginkgo",
+"nl": "De ginkgo van Beomeo",
+"de": "Der Ginkgo von Beomeo",
+"fr": "Le ginkgo de Beomeo",
+"es": "El ginkgo de Beomeo",
+"it": "Il ginkgo di Beomeo",
+"pt": "O ginkgo de Beomeo",
+"ja": "泛魚交差点のイチョウ",
+"ko": "범어네거리 은행나무"
+},
+"dgu_003": {
+"en": "The Dodong Arborvitae Cliff",
+"nl": "De levensboomrots van Dodong",
+"de": "Der Lebensbaumfelsen von Dodong",
+"fr": "La falaise aux thuyas de Dodong",
+"es": "El acantilado de las tuyas de Dodong",
+"it": "La rupe delle tuie di Dodong",
+"pt": "A falésia das tuias de Dodong",
+"ja": "道洞のコノテガシワの崖",
+"ko": "도동 측백나무 숲"
 },
 "dhn_001": {
 "en": "The Ancient Olives of Deir Hanna",
@@ -22657,6 +22723,39 @@
 "ja": "忠孝洞のヤナギ",
 "ko": "충효동 왕버들 군"
 },
+"gwj_002": {
+"en": "The Chilseok-dong Ginkgo",
+"nl": "De ginkgo van Chilseok-dong",
+"de": "Der Ginkgo von Chilseok-dong",
+"fr": "Le ginkgo de Chilseok-dong",
+"es": "El ginkgo de Chilseok-dong",
+"it": "Il ginkgo di Chilseok-dong",
+"pt": "O ginkgo de Chilseok-dong",
+"ja": "漆石洞のイチョウ",
+"ko": "칠석동 은행나무"
+},
+"gwj_003": {
+"en": "The Yangnim Holly",
+"nl": "De hulst van Yangnim-dong",
+"de": "Die Stechpalme von Yangnim-dong",
+"fr": "Le houx de Yangnim-dong",
+"es": "El acebo de Yangnim-dong",
+"it": "L'agrifoglio di Yangnim-dong",
+"pt": "O azevinho de Yangnim-dong",
+"ja": "楊林洞のヒイラギモチ",
+"ko": "양림동 호랑가시나무"
+},
+"gwj_004": {
+"en": "The Drum Willow of Wonsan-dong",
+"nl": "De trommelwilg van Wonsan-dong",
+"de": "Die Trommelweide von Wonsan-dong",
+"fr": "Le saule au tambour de Wonsan-dong",
+"es": "El sauce del tambor de Wonsan-dong",
+"it": "Il salice del tamburo di Wonsan-dong",
+"pt": "O salgueiro do tambor de Wonsan-dong",
+"ja": "院山洞の掛鼓亭樹（アカメヤナギ）",
+"ko": "원산동 괘고정수"
+},
 "gwy_001": {
 "en": "The Gwytherin Yews",
 "nl": "De taxussen van Gwytherin",
@@ -26880,6 +26979,61 @@
 "pt": "O ginkgo de Jangsu-dong",
 "ja": "長寿洞のイチョウ",
 "ko": "장수동 은행나무"
+},
+"inc_002": {
+"en": "The Sinhyeon-dong Pagoda Tree",
+"nl": "De honingboom van Sinhyeon-dong",
+"de": "Der Schnurbaum von Sinhyeon-dong",
+"fr": "Le sophora de Sinhyeon-dong",
+"es": "La sófora de Sinhyeon-dong",
+"it": "La sofora di Sinhyeon-dong",
+"pt": "A sófora de Sinhyeon-dong",
+"ja": "新峴洞のエンジュ",
+"ko": "신현동 회화나무"
+},
+"inc_003": {
+"en": "The Gapgot Trifoliate Orange",
+"nl": "De driebladige citroen van Gapgot",
+"de": "Die Dreiblättrige Orange von Gapgot",
+"fr": "L'oranger trifolié de Gapgot",
+"es": "El naranjo trifoliado de Gapgot",
+"it": "L'arancio trifogliato di Gapgot",
+"pt": "A laranjeira-trifoliada de Gapgot",
+"ja": "甲串里のカラタチ",
+"ko": "갑곶리 탱자나무"
+},
+"inc_004": {
+"en": "The Chamseongdan Hornbeam",
+"nl": "De haagbeuk van Chamseongdan",
+"de": "Die Hainbuche von Chamseongdan",
+"fr": "Le charme de Chamseongdan",
+"es": "El carpe de Chamseongdan",
+"it": "Il carpino di Chamseongdan",
+"pt": "O carpino de Chamseongdan",
+"ja": "塹星壇のイワシデ",
+"ko": "참성단 소사나무"
+},
+"inc_005": {
+"en": "The Yonggungsa Zelkovas",
+"nl": "De zelkova's van Yonggungsa",
+"de": "Die Zelkoven von Yonggungsa",
+"fr": "Les zelkovas de Yonggungsa",
+"es": "Las zelkovas de Yonggungsa",
+"it": "Le zelkove di Yonggungsa",
+"pt": "As zelkovas de Yonggungsa",
+"ja": "龍宮寺のケヤキ",
+"ko": "용궁사 느티나무"
+},
+"inc_006": {
+"en": "The Bomunsa Juniper",
+"nl": "De jeneverbes van Bomunsa",
+"de": "Der Wacholder von Bomunsa",
+"fr": "Le genévrier de Bomunsa",
+"es": "El enebro de Bomunsa",
+"it": "Il ginepro di Bomunsa",
+"pt": "O zimbro de Bomunsa",
+"ja": "普門寺のビャクシン",
+"ko": "보문사 향나무"
 },
 "ind_001": {
 "en": "The Kile Oak",
@@ -51265,6 +51419,105 @@
 "pt": "O pinheiro-de-bunge de Susong-dong",
 "ja": "寿松洞のシロマツ",
 "ko": "수송동 백송"
+},
+"seo_011": {
+"en": "The Seocho Millennium Juniper",
+"nl": "De duizendjarige jeneverbes van Seocho",
+"de": "Der tausendjährige Wacholder von Seocho",
+"fr": "Le genévrier millénaire de Seocho",
+"es": "El enebro milenario de Seocho",
+"it": "Il ginepro millenario di Seocho",
+"pt": "O zimbro milenar de Seocho",
+"ja": "瑞草の千年香（ビャクシン）",
+"ko": "서초 천년향"
+},
+"seo_012": {
+"en": "The Canadian Embassy Pagoda Tree",
+"nl": "De honingboom bij de Canadese ambassade",
+"de": "Der Schnurbaum an der kanadischen Botschaft",
+"fr": "Le sophora de l'ambassade du Canada",
+"es": "La sófora de la embajada de Canadá",
+"it": "La sofora dell'ambasciata canadese",
+"pt": "A sófora da embaixada do Canadá",
+"ja": "カナダ大使館前のエンジュ",
+"ko": "캐나다대사관 앞 회화나무"
+},
+"seo_013": {
+"en": "The Baejae Juniper",
+"nl": "De jeneverbes van Baejae",
+"de": "Der Wacholder von Baejae",
+"fr": "Le genévrier de Baejae",
+"es": "El enebro de Baejae",
+"it": "Il ginepro di Baejae",
+"pt": "O zimbro de Baejae",
+"ja": "培材学堂のビャクシン",
+"ko": "배재학당 향나무"
+},
+"seo_014": {
+"en": "The Hoehyeon-dong Ginkgos",
+"nl": "De ginkgo's van Hoehyeon-dong",
+"de": "Die Ginkgos von Hoehyeon-dong",
+"fr": "Les ginkgos de Hoehyeon-dong",
+"es": "Los ginkgos de Hoehyeon-dong",
+"it": "I ginkgo di Hoehyeon-dong",
+"pt": "Os ginkgos de Hoehyeon-dong",
+"ja": "会賢洞のイチョウ",
+"ko": "회현동 은행나무"
+},
+"seo_015": {
+"en": "The Yejang-dong Zelkova",
+"nl": "De zelkova van Yejang-dong",
+"de": "Die Zelkove von Yejang-dong",
+"fr": "Le zelkova de Yejang-dong",
+"es": "La zelkova de Yejang-dong",
+"it": "La zelkova di Yejang-dong",
+"pt": "A zelkova de Yejang-dong",
+"ja": "芸場洞のケヤキ",
+"ko": "예장동 느티나무"
+},
+"seo_016": {
+"en": "The Seonnongdan Juniper",
+"nl": "De jeneverbes van Seonnongdan",
+"de": "Der Wacholder von Seonnongdan",
+"fr": "Le genévrier de Seonnongdan",
+"es": "El enebro de Seonnongdan",
+"it": "Il ginepro di Seonnongdan",
+"pt": "O zimbro de Seonnongdan",
+"ja": "先農壇のビャクシン",
+"ko": "선농단 향나무"
+},
+"seo_017": {
+"en": "The Pagoda Trees of Donhwamun",
+"nl": "De honingbomen van Donhwamun",
+"de": "Die Schnurbäume am Donhwamun",
+"fr": "Les sophoras de Donhwamun",
+"es": "Las sóforas de Donhwamun",
+"it": "Le sofore di Donhwamun",
+"pt": "As sóforas de Donhwamun",
+"ja": "敦化門のエンジュ",
+"ko": "돈화문 회화나무"
+},
+"seo_018": {
+"en": "The Grandmother and Grandfather Zelkovas of Munjeong-dong",
+"nl": "De grootmoeder- en grootvaderzelkova van Munjeong-dong",
+"de": "Großmutter- und Großvater-Zelkove von Munjeong-dong",
+"fr": "Les zelkovas grand-mère et grand-père de Munjeong-dong",
+"es": "Las zelkovas abuela y abuelo de Munjeong-dong",
+"it": "Le zelkove nonna e nonno di Munjeong-dong",
+"pt": "As zelkovas avó e avô de Munjeong-dong",
+"ja": "文井洞のおばあさんケヤキとおじいさんケヤキ",
+"ko": "문정동 할머니·할아버지 느티나무"
+},
+"seo_019": {
+"en": "The Simwonjeong Zelkova",
+"nl": "De zelkova van Simwonjeong",
+"de": "Die Zelkove von Simwonjeong",
+"fr": "Le zelkova de Simwonjeong",
+"es": "La zelkova de Simwonjeong",
+"it": "La zelkova di Simwonjeong",
+"pt": "A zelkova de Simwonjeong",
+"ja": "心遠亭のケヤキ",
+"ko": "심원정 느티나무"
 },
 "seq_001": {
 "en": "General Sherman Tree",

@@ -15187,6 +15187,14 @@
         "tokens": 370000,
         "trees": 25,
         "note": "One session, no agents: 7 in Wroclaw, 1 in Łódź, 17 single trees in 17 new places, 8 photographs. The session's own estimate, about 15k a tree."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "south korea big cities (seoul+busan+daegu+incheon+gwangju, daejeon none)",
+        "tokens": 340000,
+        "trees": 23,
+        "note": "One session, no agents. Over the 250k it was given: finding pins and licences took most. 13 trees got KHS photographs, 3 of them older trees of ours. The session's own estimate, about 15k a tree."
       }
     ]
   },

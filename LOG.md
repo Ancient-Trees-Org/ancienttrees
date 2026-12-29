@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-29 session: the big cities of South Korea, 23 new trees in the app
+
+- **New in the app**: Seoul from 9 to 18 trees, Busan from 3 to 6, Incheon from 1 to 6, Gwangju from 1 to 4, and Daegu is new with 3. Titles are in eight languages. They are app first, so no web page.
+- **The three best**: the Jukseong-ri pines in Busan (six pines under one crown, on a hill above a harbour), the Seocho juniper in Seoul (about 890 years by the district's count, on an island in the road before the Supreme Court), the Chamseongdan hornbeam in Incheon (alone on a stone altar on a mountain top).
+- **Photographs**: 10 of the 23 have one, all from the Korea Heritage Service (KOGL Type 1). Three trees we already had got their first: the palace juniper in Seoul, the crape myrtles and the Suyeong pine in Busan.
+- **Repaired**: the pin of the Suyeong pine stood about 130 m off.
+- **Short of the aim**: Daejeon got nothing new and Daegu has 3, not 4, because the other good trees there have no sure spot. Seven of the nine new Seoul trees have no photograph we may use.
+- **Not certain**: the Beomeosa ginkgo rests on one visitor's page and the map. The pins of the Beomeo ginkgo (up to 80 m), the Dodong Seowon ginkgo and the Simwonjeong zelkova are approximate. The drum willow in Gwangju looks hard pruned from the air. For about ten trees the register is the newest sign of life.
+- 17 leads with their reason in data/leads/_famous-south-korea.json. South Korea is closed again in findable.py. No press work, no mails. It cost about 340k tokens, over the 250k planned.
+
 ## 2026-12-29 session with Hidde: a second full read of the tree titles
 
 - **What changed in the apps:** about 1,020 tree titles corrected across the eight languages, after a second reader went through all 5,886 trees, this time place by place. Titles still in Czech, Finnish, Dutch or French are translated, a fruit or nut is a tree again (vijg, Kirsche), accents are back on Polish, Catalan and Czech names, and a park has one name within its place. Dutch still had a "kankereik".

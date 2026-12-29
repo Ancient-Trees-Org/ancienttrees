@@ -1,0 +1,167 @@
+{
+  "city": "Daegu",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Daegu is a large city in the south-east of South Korea. A ginkgo at Beomeo crossing was moved twice to save it from roads and building work. Another, 8.8 metres round, stands in front of the Confucian academy Dodong Seowon. On a cliff on the other side of the city grow 700 arborvitae, the first natural monument the country named. All three are free to see.",
+  "meta_description": "Old trees in Daegu, South Korea: the ginkgo that was moved twice, the great ginkgo of Dodong Seowon and the arborvitae cliff of Dodong.",
+  "question_meta": "The oldest tree we have mapped in Daegu is the Beomeo ginkgo, over 500 years old and planted in 1468 by tradition.",
+  "question_answer": "The oldest tree we have mapped in Daegu is the ginkgo at Beomeo crossing. By tradition it was planted in 1468, which makes it over 500 years old, and it has been moved twice.",
+  "question_context": "The date comes from tradition, not from a measurement. The ginkgo stood in the village of Sang-dong until 1981, then in a school yard, and since 2001 beside the crossing. The thickest is the ginkgo of Dodong Seowon, 8.8 metres round and about 400 years old. It is said to have been planted when the academy was rebuilt in the early 1600s. The arborvitae cliff is in another Dodong, in the north-east of the city, about 35 kilometres from the academy. No age is recorded for its trees. They are small, 5 to 7 metres, and stand on bare rock.",
+  "hero_tree_id": "dgu_003",
+  "oldest_tree_id": "dgu_002",
+  "faq": [
+    {
+      "q": "How old is the Beomeo ginkgo?",
+      "a": "Over 500 years. By tradition it was planted in 1468."
+    },
+    {
+      "q": "Can I walk up to the trees on the Dodong cliff?",
+      "a": "No, the cliff is closed without a permit. You see it well from the road across the stream."
+    },
+    {
+      "q": "Are the two Dodongs the same place?",
+      "a": "No. Dodong Seowon, with the great ginkgo, is by the Nakdong river in the south-west. The arborvitae cliff is in the north-east of the city."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dgu_001",
+      "name": "The Dodong Seowon Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 400 years",
+      "age_min": 400,
+      "age_max": 425,
+      "age_basis": "source",
+      "girth_cm": 880,
+      "height_m": 25,
+      "location": {
+        "address": "1 Dodongseowon-ro, Guji-myeon, Dalseong-gun, Daegu",
+        "latitude": 35.7012,
+        "longitude": 128.3717,
+        "neighbourhood": "Dodong Seowon, by the Nakdong river"
+      },
+      "story": "The scholar Jeong Gu is said to have planted this ginkgo when he rebuilt the academy behind it, in the first years of the 1600s. It carries the name of the man the academy honours, Kim Goeng-pil.\n\nThe trunk is 8.8 metres round and the tree about 25 metres tall. Dodong Seowon, a Confucian academy by the Nakdong river, is a World Heritage site.",
+      "how_to_recognise": "You can recognise it by its size, a single ginkgo 8.8 metres round and about 25 metres tall. It stands on the open ground in front of the gate of Dodong Seowon.",
+      "verified_sources": [
+        "https://www.segye.com/newsView/20210718503753",
+        "https://dalseong.daegu.kr/tong2022/061819.html",
+        "https://www.imaeil.com/page/view/2024121208593106758"
+      ],
+      "access": "Free. In front of the academy gate, outside the walls.",
+      "location_precision": "approximate",
+      "verify_notes": "Pin read from the aerial, on the large crown in front of the gate; not from a register. Sources of 2021, 2022 and December 2024.",
+      "location_site": {
+        "name": "The forecourt of Dodong Seowon",
+        "radius_m": 40
+      },
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, when the leaves turn yellow"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "dgu_002",
+      "name": "The Beomeo Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "over 500 years, planted in 1468 by tradition",
+      "age_min": 500,
+      "age_max": 558,
+      "age_basis": "source",
+      "location": {
+        "address": "Beomeo crossing, by the Grand Hotel, Suseong-gu, Daegu",
+        "latitude": 35.8583,
+        "longitude": 128.6255,
+        "neighbourhood": "Beomeo crossing"
+      },
+      "story": "This ginkgo has moved house twice. It stood in the village of Sang-dong, where it was planted in 1468 by tradition. In 1981 a road was coming, and villagers protested and children put their arms around the trunk. It went to the yard of a girls' school.\n\nThen the school left. On 1 April 2001 a crane lifted the tree again and brought it here, to one of the busiest crossings in Daegu. Many thought it would not live. The next spring it had leaves.",
+      "how_to_recognise": "You can recognise it by its age among young street trees, one thick old ginkgo beside a wide road. It stands at Beomeo crossing, by the Grand Hotel.",
+      "verified_sources": [
+        "https://www.kbmaeil.com/article/20250817500168",
+        "https://www.imaeil.com/page/view/2002070100034394086"
+      ],
+      "access": "Free, always open, beside the road.",
+      "location_precision": "approximate",
+      "verify_notes": "Pin set between the hotel and the crossing, up to about 80 m off; the aerial did not single it out. Alive: article of August 2025.",
+      "location_site": {
+        "name": "Beomeo crossing, by the Grand Hotel",
+        "radius_m": 50
+      },
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, when the leaves turn yellow"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "dgu_003",
+      "name": "The Dodong Arborvitae Cliff",
+      "species": "Chinese Arborvitae (Platycladus orientalis)",
+      "age_estimate": "not documented",
+      "height_m": 7,
+      "location": {
+        "address": "San 180, Dodong, Dong-gu, Daegu",
+        "latitude": 35.918222,
+        "longitude": 128.663619,
+        "neighbourhood": "Dodong, on the north-east side of the city"
+      },
+      "story": "The woods around this cliff were cut down long ago, and the 700 trees on it were left, because nobody could reach them. They are arborvitae of 5 to 7 metres, rooted in cracks in the rock.\n\nBotanists used to think that the species grew wild only in China. In 1962 this cliff became number 1 on South Korea's list of natural monuments. Nobody may go in without a permit, and you see it whole from the other side of the stream.",
+      "how_to_recognise": "You can recognise it by the steep rock face covered in small dark evergreens from bottom to top, about 700 of them. It rises straight from the stream at Dodong, opposite the road.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362200010000"
+      ],
+      "access": "Free to look at from the road across the stream. The cliff itself is closed; entry needs a permit from the heritage service.",
+      "location_precision": "approximate",
+      "verify_notes": "A stand of about 700 trees, not one tree. The pin is the heritage register's point for the site. No age in the register.",
+      "official_register": {
+        "name": "Natural Monument No. 1 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362200010000"
+      },
+      "location_site": {
+        "name": "The arborvitae cliff of Dodong",
+        "radius_m": 50
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dgu_003-the-dodong-arborvitae-cliff.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362200010000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629576.jpg",
+        "status": "approved",
+        "width": 900,
+        "height": 675
+      },
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/dgu_003-the-dodong-arborvitae-cliff-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362200010000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2025021109530600.JPG",
+          "status": "approved",
+          "width": 1600,
+          "height": 1200
+        }
+      ]
+    }
+  ]
+}
