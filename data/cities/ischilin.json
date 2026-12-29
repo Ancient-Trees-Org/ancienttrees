@@ -1,0 +1,60 @@
+{
+  "city": "Ischilín",
+  "country": "Argentina",
+  "status": "needs_curation",
+  "intro": "Ischilín is a small village of adobe houses in the north of Córdoba, on the old royal road to Peru. In the middle of its square stands an algarrobo that is a national historic monument. Soldiers of the wars of independence are said to have rested below it.",
+  "meta_description": "The historic algarrobo of Ischilín, Córdoba, a tree of more than 400 years in the village square on the old royal road to Peru.",
+  "question_meta": "The old tree of Ischilín is the algarrobo in the village square, said to be more than 400 years old.",
+  "question_answer": "The old tree of Ischilín is the algarrobo in the village square, said to be more than 400 years old. It is a national historic monument.",
+  "question_context": "The village lies about 130 kilometres from the city of Córdoba, and the last part of the road is not paved. Around the square are the church of Nuestra Señora del Rosario, from 1706, an old tavern and houses of adobe, some of them open to visitors. The Camino Real between Buenos Aires and Upper Peru passed here. That is how the troops of Lamadrid and Paz came to rest under the tree, or so the story goes. Eight kilometres away, in Loza Corral, is the house of the painter Fernando Fader, which is now a museum.",
+  "faq": [
+    {
+      "q": "Where is the algarrobo of Ischilín?",
+      "a": "In the middle of the village square, in front of the old church."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It is said to be more than 400 years old. Some accounts go up to 700."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes, the square is always open."
+    }
+  ],
+  "hero_tree_id": "isc_001",
+  "oldest_tree_id": "isc_001",
+  "trees": [
+    {
+      "id": "isc_001",
+      "name": "The Algarrobo of Ischilín",
+      "species": "White Algarrobo (Neltuma alba)",
+      "age_estimate": "more than 400 years, by local account",
+      "age_min": 400,
+      "age_max": 700,
+      "age_basis": "source",
+      "location": {
+        "address": "Main square, Ischilín, Córdoba",
+        "latitude": -30.580213,
+        "longitude": -64.364633,
+        "neighbourhood": "Village square"
+      },
+      "story": "The Camino Real, the royal road from Buenos Aires to Upper Peru, ran through this village. The troops of the generals Lamadrid and Paz are said to have rested under this tree on their way north. It still stands in the square, opposite a church from 1706. The tree itself is a national historic monument, and people say it is more than 400 years old.",
+      "how_to_recognise": "You can recognise it by its dark twisted trunk and its broad open crown. It stands alone on the grass of the village square, in front of the old church.",
+      "verified_sources": [
+        "https://www.cadena3.com/noticia/turismo/la-historia-del-arbol-que-tiene-mas-de-400-anos-y-se-puede-visitar-en-cordoba_356639",
+        "https://www.inaturalist.org/observations/202638877"
+      ],
+      "access": "Free, in the open village square. The last part of the way is a dirt road.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 12 March 2024, accurate to 3 metres",
+      "verify_notes": "In leaf on 12 March 2024 (iNaturalist). Cadena 3, 2023: more than 400 years; other accounts say 700.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

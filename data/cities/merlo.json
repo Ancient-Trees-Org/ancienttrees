@@ -1,0 +1,66 @@
+{
+  "city": "Merlo",
+  "country": "Argentina",
+  "status": "needs_curation",
+  "intro": "North of the centre of Merlo, in Piedra Blanca, stands an algarrobo with limbs so heavy that some of them lie on the ground. It is called the grandfather, and it is thought to be at least 800 years old. The poet Antonio Esteban Agüero was born close by and wrote about it.",
+  "meta_description": "The Algarrobo Abuelo of Merlo, San Luis: a white algarrobo thought to be at least 800 years old, with branches that rest on the ground.",
+  "question_meta": "The oldest tree in Merlo is the Algarrobo Abuelo in Piedra Blanca, put at 800 to 1,200 years.",
+  "question_answer": "The oldest tree in Merlo is the Algarrobo Abuelo, a white algarrobo in Piedra Blanca Abajo. Local estimates go from 800 to 1,200 years.",
+  "question_context": "Piedra Blanca was the first settlement here, from before the town itself. It lies north of the centre, against the border with Córdoba, at the foot of the Comechingones hills. The local bus marked Piedra Blanca passes the tree. The algarrobo has its own small park with a craft market. Its sweet pods were ground into flour and made into bread and drinks for centuries. The house of the poet Agüero is now a museum, four blocks from the main square. The old school in Piedra Blanca is a museum too, called Lolma, which means algarrobo wood in the language of the people who lived here first.",
+  "faq": [
+    {
+      "q": "How old is the Algarrobo Abuelo?",
+      "a": "Estimates go from 800 to 1,200 years. No count of its rings has been found."
+    },
+    {
+      "q": "Do you pay to see it?",
+      "a": "Yes, a small entrance fee. There is a craft market beside the tree."
+    },
+    {
+      "q": "How do you get there?",
+      "a": "Go north from the centre of Merlo by car, or take the local bus marked Piedra Blanca."
+    }
+  ],
+  "hero_tree_id": "mlo_001",
+  "oldest_tree_id": "mlo_001",
+  "trees": [
+    {
+      "id": "mlo_001",
+      "name": "The Algarrobo Abuelo",
+      "species": "White Algarrobo (Neltuma alba)",
+      "age_estimate": "800 to 1,200 years, by local estimates",
+      "age_min": 800,
+      "age_max": 1200,
+      "age_basis": "source",
+      "location": {
+        "address": "Piedra Blanca Abajo, Villa de Merlo, San Luis",
+        "latitude": -32.319853,
+        "longitude": -65.045366,
+        "neighbourhood": "Piedra Blanca"
+      },
+      "story": "Some of the branches of this tree have become so heavy that they lie on the ground. There are five of them, each as thick as a tree. People put its age at anything from 800 to 1,200 years. The poet Antonio Esteban Agüero was born in this village in 1917, and the tree was one of his great loves. In 1953 he published a whole book of poems about trees.",
+      "how_to_recognise": "You can recognise it by its huge limbs, some of them resting on the grass, inside a low ring of stone. It stands in its own small park in Piedra Blanca Abajo.",
+      "verified_sources": [
+        "https://www.interpatagonia.com/merlo/piedra-blanca-algarrobo-abuelo-villa-de-merlo.html",
+        "https://www.inaturalist.org/observations/201461645",
+        "https://commons.wikimedia.org/wiki/File:Algarrobo_Abuelo_por_D2000.JPG"
+      ],
+      "access": "You pay a small entrance fee. There is a craft market beside it. Check the opening hours before you go.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 5 March 2024, accurate to 4 metres",
+      "verify_notes": "Photographed alive on 20 August 2023 and 5 March 2024 (iNaturalist). The age is an estimate that differs by source.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Algarrobo_Abuelo_por_D2000.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Diegazo2000, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Algarrobo_Abuelo_por_D2000.JPG",
+        "status": "approved",
+        "width": 4288,
+        "height": 3216,
+        "taken_month": 1,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

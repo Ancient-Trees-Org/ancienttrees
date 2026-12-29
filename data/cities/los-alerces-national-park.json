@@ -1,0 +1,71 @@
+{
+  "city": "Los Alerces National Park",
+  "country": "Argentina",
+  "status": "needs_curation",
+  "intro": "At the far end of Lake Menéndez, where only a boat can take you, stands a forest of alerces. One of them is called the grandfather and is about 2,600 years old. The boat passes a glacier on the way.",
+  "meta_description": "The Alerce Abuelo in Los Alerces National Park, Chubut: a Patagonian cypress of about 2,600 years that you reach by boat over Lake Menéndez.",
+  "question_meta": "The famous old tree of Los Alerces National Park is the Alerce Abuelo, about 2,600 years old.",
+  "question_answer": "The famous old tree of Los Alerces National Park is the Alerce Abuelo, a Patagonian cypress of about 2,600 years and 57 metres high.",
+  "question_context": "The park lies in the Andes of Chubut, near Esquel, and was made in 1937 to protect these trees. Since 2017 it has been a World Heritage Site. People used to split the wood of the alerce into roof shingles, and many of the old ones were cut for that. To visit the grandfather you first cross the Arrayanes river on a hanging footbridge and walk to Puerto Chucao. The boat goes from there to Puerto Sagrario. The path leads past Lago Cisne and through wet forest with ferns and coihues. Only about 12,000 of the 250,000 visitors a year make this trip.",
+  "faq": [
+    {
+      "q": "How do you get to the Alerce Abuelo?",
+      "a": "By boat from Puerto Chucao to Puerto Sagrario, and then on foot along a path of about 2.5 kilometres. The trip takes about five hours."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 2,600 years, according to the national park."
+    },
+    {
+      "q": "Can you go on your own?",
+      "a": "No, you need the boat trip. Book it before you go."
+    }
+  ],
+  "hero_tree_id": "alb_001",
+  "oldest_tree_id": "alb_001",
+  "trees": [
+    {
+      "id": "alb_001",
+      "name": "The Alerce Abuelo",
+      "species": "Patagonian Cypress (Fitzroya cupressoides)",
+      "age_estimate": "about 2,600 years",
+      "age_min": 2500,
+      "age_max": 2650,
+      "age_basis": "source",
+      "height_m": 57,
+      "location": {
+        "address": "Alerzal Milenario, Lake Menéndez, Los Alerces National Park, Chubut",
+        "latitude": -42.6111,
+        "longitude": -71.891,
+        "neighbourhood": "Lake Menéndez"
+      },
+      "story": "This tree adds only about a millimetre a year, and it has been doing that for some 2,600 years. It is 57 metres high. The Mapuche call the species lahuán, and this one is known as the grandfather. You can only get there by boat over Lake Menéndez, and before you may walk the path from the landing you go through a disinfection, to keep plant diseases out. We have no exact measurement of the spot, so the pin marks the end of the path. There are other old alerces along the way, and a glacier in view from the boat.",
+      "how_to_recognise": "You can recognise it by its huge red-brown trunk, nearly three metres across, with deep ridges. It stands behind a wooden fence with a sign, near the end of the path.",
+      "verified_sources": [
+        "https://www.argentina.gob.ar/node/154134",
+        "https://www.canal26.com/planeta/2026/02/07/el-imponente-arbol-argentino-que-tiene-60-metros-de-altura-y-mas-de-2600-anos-donde-se-encuentra-y-como-visitarlo/",
+        "https://www.rionegro.com.ar/?p=3909510",
+        "https://www.inaturalist.org/observations/105406300"
+      ],
+      "access": "By boat trip only, from Puerto Chucao to Puerto Sagrario, and then a path of about 2.5 kilometres. The whole trip takes about five hours. Book before you go. The national park charges an entrance fee.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Alerzal Milenario",
+        "radius_m": 50
+      },
+      "official_register": {
+        "name": "Parque Nacional Los Alerces, Administración de Parques Nacionales",
+        "url": "https://www.argentina.gob.ar/node/154134"
+      },
+      "pin_source": "GPS of photographs taken along the path on 21 January 2022; none is certain to be at the tree itself",
+      "verify_notes": "The park: about 2,620 years and 60 m; Río Negro: 57 m high, 2.8 m across; Canal 26 (February 2026): 2.6 m across.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

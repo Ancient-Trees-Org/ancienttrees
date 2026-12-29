@@ -1,0 +1,61 @@
+{
+  "city": "Purmamarca",
+  "country": "Argentina",
+  "status": "needs_curation",
+  "intro": "Purmamarca lies below the Hill of Seven Colours, at 2,275 metres. Most people come for the hill. Beside the white church on the square grows an old algarrobo that has its own mark on the plan of the village, and people say it is about 700 years old.",
+  "meta_description": "The historic algarrobo of Purmamarca, Jujuy, beside the white church of Santa Rosa de Lima and below the Hill of Seven Colours.",
+  "question_meta": "The old tree of Purmamarca is the algarrobo beside the church, said to be about 700 years old.",
+  "question_answer": "The old tree of Purmamarca is the Algarrobo Histórico, beside the church of Santa Rosa de Lima. It is said to be about 700 years old.",
+  "question_context": "The village is a national historic place. The Spanish laid it out in the 16th century, probably where an older settlement already stood, and the church and the square set the pattern for the streets. The church has the date 1648 above its door, and the building of today is from about 1778. There is a craft market on the square every day. Come early or late in the day, when it is quieter and the low sun brings out the colours of the hill. The feast of Santa Rosa is on 30 August.",
+  "faq": [
+    {
+      "q": "Where is the old algarrobo of Purmamarca?",
+      "a": "Right beside the church of Santa Rosa de Lima, on the village square."
+    },
+    {
+      "q": "How old is it?",
+      "a": "People say about 700 years, but no count has been found."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes, it stands in the middle of the village."
+    }
+  ],
+  "hero_tree_id": "pmm_001",
+  "oldest_tree_id": "pmm_001",
+  "trees": [
+    {
+      "id": "pmm_001",
+      "name": "The Algarrobo of Purmamarca",
+      "species": "White Algarrobo (Neltuma alba)",
+      "age_estimate": "about 700 years, by local account",
+      "age_min": 400,
+      "age_max": 700,
+      "age_basis": "source",
+      "location": {
+        "address": "Beside the church of Santa Rosa de Lima, Purmamarca, Jujuy",
+        "latitude": -23.747053,
+        "longitude": -65.499405,
+        "neighbourhood": "Beside the church"
+      },
+      "story": "On the official plan of Purmamarca this tree has its own mark, Algarrobo Histórico. It grows beside the white church of Santa Rosa de Lima, where the date 1648 is carved in the wood above the door. People say the tree is about 700 years old, which would make it far older than the village the Spanish laid out here.",
+      "how_to_recognise": "You can recognise it by its thick twisted trunk behind a low fence, and its wide feathery crown. It stands next to the white church on the square.",
+      "verified_sources": [
+        "https://www.interpatagonia.com/purmamarca/purmamarca-a-pie-plaza-cabildo-y-pueblo-historico.html",
+        "https://www.interpatagonia.com/purmamarca/iglesia-santa-rosa-de-lima-de-purmamarca.html",
+        "https://www.inaturalist.org/observations/249342163"
+      ],
+      "access": "Free, beside the church in the middle of the village.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 5 October 2024, with a second one 13 metres away",
+      "verify_notes": "In full leaf on 5 October 2024 (iNaturalist). Ages of 620 and 700 years are repeated by travel guides, no count found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
