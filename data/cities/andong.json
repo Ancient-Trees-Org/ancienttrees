@@ -1,0 +1,118 @@
+{
+  "city": "Andong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Andong is a city in the east of South Korea. When the Imha dam was about to flood Yonggye-ri, the village ginkgo was raised 15 metres where it stood, and it now grows on an artificial island behind a bridge. It is thought to be about 700 years old. North of the city, in Sasin-ri, a zelkova more than ten metres round is the guardian of its village, and people gather under it at the first full moon. Both trees are free to visit at any time.",
+  "meta_description": "The Andong ginkgo that was raised 15 metres to save it from a dam, and the zelkova that guards the village of Sasin-ri, South Korea.",
+  "hero_tree_id": "adn_001",
+  "oldest_tree_id": "adn_001",
+  "question_meta": "The oldest mapped tree in Andong, South Korea, is the Yonggye-ri ginkgo, about 700 years old and raised 15 metres when a dam was built.",
+  "question_answer": "The oldest tree we have mapped in Andong is the Yonggye-ri ginkgo, estimated at about 700 years. It stands on an artificial island in Gilan-myeon, because the ground under it was raised by 15 metres when the Imha dam was built.",
+  "question_context": "The ginkgo once stood in the yard of Yonggye primary school. The plan for the Imha dam would have put it under water, and instead of moving the tree, the builders raised the ground beneath it by 15 metres. The work was done in stages in the early 1990s, on a tree of about 500 tonnes. The village around it has gone, but descendants of Tak Sun-chang, who is said to have formed a society to protect the ginkgo about four centuries ago, still hold a rite for it every year. The national register gives it 31 metres high and 13.67 metres round. Other accounts give larger figures. The zelkova of Sasin-ri, in Nokjeon-myeon, still has its village around it. It is 29.7 metres high and 10.1 metres round, and the register estimates it at about 600 years, where a regional newspaper says about 700. Both have been declared Natural Monuments, the ginkgo in 1966 and the zelkova in 1982. For the ginkgo you park by the road and cross the bridge. The zelkova has parking.",
+  "faq": [
+    {
+      "q": "Why does the Yonggye-ri ginkgo stand on an island?",
+      "a": "The Imha dam would have flooded it, so the ground under the tree was raised by 15 metres. The water came around it, and a bridge now leads to the tree."
+    },
+    {
+      "q": "How old is the Yonggye-ri ginkgo?",
+      "a": "About 700 years, according to the estimate in the national heritage register."
+    },
+    {
+      "q": "When is the best time to see the ginkgo?",
+      "a": "In November, when the leaves turn gold."
+    },
+    {
+      "q": "Do the trees have opening hours?",
+      "a": "No. The ginkgo and the Sasin-ri zelkova are both free and open at all times."
+    }
+  ],
+  "trees": [
+    {
+      "id": "adn_001",
+      "name": "The Yonggye-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 700 years",
+      "age_min": 600,
+      "age_max": 800,
+      "age_basis": "source",
+      "girth_cm": 1367,
+      "height_m": 31,
+      "location": {
+        "address": "744 Yonggye-ri, Gilan-myeon, Andong",
+        "latitude": 36.489793,
+        "longitude": 128.925092,
+        "neighbourhood": "Yonggye-ri, Gilan-myeon"
+      },
+      "story": "When a dam was about to drown this ginkgo, the engineers left it where it stood and raised the ground beneath it by 15 metres. It had grown in the yard of Yonggye primary school. The Imha dam was going to flood the site, so in the early 1990s a tree of about 500 tonnes was lifted in stages on a growing mound of earth. The village is gone. The ginkgo now stands on an artificial island, and you reach it by a bridge.\n\nIt is thought to be about 700 years old, and people have organised themselves around it before. The story goes that Tak Sun-chang, a military commander under King Seonjo, who reigned from 1567 to 1608, formed a ginkgo society with his friends to protect it, and that they met under it every July. His descendants still hold a rite for the tree each year. The register gives it 13.67 metres round and 31 metres high; other accounts make it larger.",
+      "how_to_recognise": "You can recognise it by its trunk, more than 13 metres round. It stands on an artificial island at Yonggye-ri, across a bridge from the road.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363701750000",
+        "https://kbmaeil.com/article/20250428500382",
+        "https://www.ktriptips.com/kor/tourspot/795174",
+        "https://news-wa.com/article/travel/tour-korea/2026/10/30/20261030500011",
+        "https://kbmaeil.com/article/20261018500092"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 175 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363701750000"
+      },
+      "access": "Free, open at all times; park by the road and cross a bridge to the artificial island.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, when the ginkgo turns gold"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "Stood in the Yonggye primary schoolyard; the Imha dam would have drowned it, so it was raised on 15 m of earth where it stood and now sits on an artificial island. Legend (register): Tak Sun-chang, a military commander under King Seonjo (1567-1608), formed a ginkgo society with friends to protect it; they met under it every July; his descendants still hold a yearly rite. The village itself is gone. 2025 wildfire: the fire reached Gilan-myeon in March 2025; no report of damage to this ginkgo was found; a Kyongbuk Daily column of 30 April 2025 describes it as standing sound, and October 2026 travel coverage shows it. Girth conflict: register 13.67 m, Kyongbuk Daily and Korean Wikipedia about 14 to 15 m and height 37 to 47 m. Pin: register coordinate; Korean Wikipedia's is about 195 m away, so approximate.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "adn_002",
+      "name": "The Sasin-ri Zelkova",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 600 years",
+      "age_min": 500,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 1010,
+      "height_m": 29.7,
+      "location": {
+        "address": "257-6 Sasin-ri, Nokjeon-myeon, Andong",
+        "latitude": 36.697107,
+        "longitude": 128.771795,
+        "neighbourhood": "Sasin-ri, Nokjeon-myeon"
+      },
+      "story": "On the first full moon of the year the whole village is said to gather under this zelkova to ask for luck and a good harvest. The people of Sasin-ri regard it as their guardian. The national register puts it at about 600 years old, a regional newspaper at about 700, and the trunk is just over ten metres round.",
+      "how_to_recognise": "You can recognise it by its trunk, 10.1 metres round, and its height of nearly 30 metres. It stands in the village of Sasin-ri, in Nokjeon-myeon north of Andong.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702750000",
+        "https://ko.wikipedia.org/wiki/%EC%95%88%EB%8F%99_%EC%82%AC%EC%8B%A0%EB%A6%AC_%EB%8A%90%ED%8B%B0%EB%82%98%EB%AC%B4",
+        "https://www.kbmaeil.com/article/202407170399932",
+        "https://www.ktriptips.com/kor/tourspot/794882"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 275 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702750000"
+      },
+      "access": "Free, open at all times, parking.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive sign is thin: newest article on the tree is Kyongbuk Daily July 2024 (says about 700 years, about 30 m, waist over 10 m); tourism page last modified April 2026. No 2025 fire damage reported for it (a different zelkova at Gwangyeon-ri, Iljik-myeon burned). Village guardian; legend/custom: on the first full moon the whole village gathers under it to ask for luck and a good harvest. Pin: register and Korean Wikipedia about 45 m apart.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

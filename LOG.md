@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-29 session: 31 old trees in South Korea, before its press mails (Hidde: "Ja, doe de run")
+
+- **What changed in the product:** South Korea goes from 13 trees in 4 places to 44 in 27, from Sokcho to Jeju. All 31 new ones are national Natural Monuments. App and map first, no web pages of their own (Google recovery mode).
+- **The ones to see:** the Wonju ginkgo (15.7 m round), the pine with a minister's rank and its wife, the Andong ginkgo raised 15 metres out of a reservoir, the hackberry from Extraordinary Attorney Woo, the eight pines of Sancheondan on Jeju.
+- **Two fell off:** the Ballyong pine in Icheon (pine wilt disease, city closed the access, retry when it reopens) and the Daechi-ri zelkova in Damyang (in a school yard, no word that anybody may enter). Both in data/leads.
+- **Source:** the Korea Heritage Service's search service is open without an account, so the old block is lifted in data/register-scouting.json, with the addresses. It holds more trees for a later run.
+- **Photographs:** 6 of the 31 have one. The heritage service has its own of nearly every tree under KOGL Type 1, a licence not on our list: Hidde's call.
+- **Not certain:** no dated 2025 or 2026 report on health for Andong's Sasin-ri zelkova, the Nine Pine and the three on Jeju; the register lists them as standing. The Daejeon zelkova's pin is approximate. Titles in eight languages were read by no native speaker.
+- Own research in South Korea is closed again in scripts/findable.py.
+
 ## 2026-12-29 session: Mexico run, 24 new trees (Hidde: "do a mexico run")
 
 - **What changed in the product:** Mexico went from 18 to 42 trees on the map and in the apps, in 23 places instead of 7. 21 have a photograph (11 of the 24 new ones, all openly licensed and looked at). No web pages: app first. All 24 have their title in eight languages.

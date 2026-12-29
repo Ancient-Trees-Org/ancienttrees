@@ -1,0 +1,67 @@
+{
+  "city": "Gwangju",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gwangju is a large city in the south-west of South Korea. On its edge, in the village of Chunghyo, three great willows stand together on the green, opposite the Gwangju Lake eco park. There were once five of them, with a pine and a plum. They are said to be about 400 years old, and legend ties them to the birth of General Kim Deok-ryeong. The green is free and always open.",
+  "meta_description": "The three great willows of Chunghyo-dong in Gwangju, South Korea, about 400 years old and named after General Kim Deok-ryeong.",
+  "hero_tree_id": "gwj_001",
+  "oldest_tree_id": "gwj_001",
+  "question_meta": "The remarkable old trees of Gwangju are the three willows of Chunghyo-dong, said to be about 400 years old and up to 8.5 metres round.",
+  "question_answer": "The best-known old trees we have mapped in Gwangju are the three willows of Chunghyo-dong in Buk-gu, said to be about 400 years old. They stand together on a village green that is free and always open.",
+  "question_context": "The village planted them as a grove to protect itself, and it remembers what was in it, one pine, one plum and five willows. That was in the late 1500s, according to the village's own history. The pine, the plum and two of the willows are gone. The three that are left are Natural Monument No. 539, and the heritage register says that they compare well in age and size with the other protected willows of their kind. They are between 10 and 17 metres tall and 7.7 to 8.5 metres round, and the one furthest in is the biggest. They are also called the Kim Deok-ryeong trees. According to legend they were planted when the general was born. The register gives no age, and the figure of 400 years comes from other sources. The species is a willow with broad leaves, and the young ones are red when they open, with shoots like pink candles. The trees still have a place in village life. In November 2026 a ceremony was held under them. There is parking beside the green.",
+  "faq": [
+    {
+      "q": "How old are the Chunghyo-dong willows?",
+      "a": "They are said to be about 400 years old. The village's own history says they were planted in the late 1500s."
+    },
+    {
+      "q": "Why are they called the Kim Deok-ryeong trees?",
+      "a": "Because legend says they were planted when General Kim Deok-ryeong was born."
+    },
+    {
+      "q": "Where are they?",
+      "a": "On the green by the road in Chunghyo village, Buk-gu, opposite the Gwangju Lake eco park. It is free and always open."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gwj_001",
+      "name": "The Chunghyo-dong Willows",
+      "species": "Giant Pussy Willow (Salix chaenomeloides)",
+      "age_estimate": "about 400 years",
+      "age_min": 350,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 850,
+      "height_m": 17,
+      "location": {
+        "address": "911 Chunghyo-dong, Buk-gu, Gwangju",
+        "latitude": 35.184749,
+        "longitude": 127.001045,
+        "neighbourhood": "Chunghyo village, opposite the Gwangju Lake eco park"
+      },
+      "story": "There used to be seven trees here, and the village of Chunghyo knew them as one pine, one plum and five willows. Three willows are left. By the village's own history they were planted in the late 1500s, and they are usually said to be about 400 years old.\n\nLegend links them to General Kim Deok-ryeong. They are said to have been planted when he was born, and they are still called the Kim Deok-ryeong trees.\n\nThe willows are between 10 and 17 metres tall and 7.7 to 8.5 metres round. The innermost one is the largest. The new leaves of this species come out red.",
+      "how_to_recognise": "You can recognise them by their number and size, three willows together, each more than 7.5 metres round. They stand on the green by the road in Chunghyo village, opposite the Gwangju Lake eco park.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362405390000",
+        "https://www.kairnews.com/news/558111",
+        "https://www.ktriptips.com/kor/tourspot/127325",
+        "https://ko.wikipedia.org/wiki/광주_충효동_왕버들_군"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 539 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362405390000"
+      },
+      "access": "Free, always open, roadside village green; parking.",
+      "location_precision": "confirmed",
+      "verify_notes": "Ensemble of three willows, one stand. Height 10 to 17 m, girth 7.7 to 8.5 m; the inner tree (No. 3) is largest. Alive: ceremony under them 2026-11-16. Village history: planted in the late 1500s as one pine, one plum and five willows (\"one pine, one plum, five willows\"); only three willows remain. Legend: planted when General Kim Deok-ryeong was born, so called the Kim Deok-ryeong trees. Age 400 is from encyclopaedia/travel pages via search, the register gives none. Pin: register and Korean Wikipedia about 20 m apart.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
