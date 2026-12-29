@@ -1,0 +1,102 @@
+{
+  "hero_tree_id": "ova_001",
+  "oldest_tree_id": "ova_001",
+  "city": "Ostrava",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Ostrava was a city of coal and steel, and it has more green than you would expect. In the park of Třebovice, in the west of the city, stands an ash 7.5 metres round, the thickest of all the single ashes on the national list. In nearby Poruba a dawn redwood grows on a square, a tree that science first knew only as a fossil. Both are free to walk up to.",
+  "meta_description": "Ostrava's big trees: the thickest ash on the Czech list, in Třebovice Park, and a dawn redwood on a square in Poruba.",
+  "question_meta": "The remarkable trees of Ostrava: the Ash of Třebovice Park and the Dawn Redwood of Poruba.",
+  "question_answer": "The remarkable trees of Ostrava are the Ash of Třebovice Park and the Dawn Redwood of Poruba. The Ash of Třebovice Park is 7.5 metres round. The Dawn Redwood of Poruba is 3.9 metres round.",
+  "question_context": "The two trees are both in the west of the city. The ash has no published age, and neither its height nor its story is written down anywhere we looked. The dawn redwood is thought to be over 50 years old. It has been protected since 1999, very early for a tree that young. Look for it on Náměstí Jana Nerudy. Both crowns show on the state's aerial photographs of 2024 and 2025. The spots on our map come from the national list. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Ash of Třebovice Park?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "Can I visit the Ash of Třebovice Park?",
+      "a": "Free, in a public park beside a footpath."
+    },
+    {
+      "q": "How old is the Dawn Redwood of Poruba?",
+      "a": "Over 50 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "Can I visit the Dawn Redwood of Poruba?",
+      "a": "Free, on a public square."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ova_001",
+      "name": "The Ash of Třebovice Park",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 750,
+      "location": {
+        "address": "Třebovice Park, Ostrava",
+        "latitude": 49.837047,
+        "longitude": 18.195027,
+        "neighbourhood": "Třebovice"
+      },
+      "story": "Among the 139 single ashes measured for the Czech list of memorial trees, none is thicker than this one. It is 7.5 metres round and stands beside a path in the park of Třebovice, in the west of Ostrava. We found no recent photograph from the ground. From the air there was a crown at this spot in May 2024.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.5 metres round, the thickest in the park. It stands right beside the footpath.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100168&outFields=*&f=html"
+      },
+      "access": "Free, in a public park beside a footpath.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 100168), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Counted in our copy of the register, fetched August 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100168&outFields=*&f=html"
+      ]
+    },
+    {
+      "id": "ova_002",
+      "name": "The Dawn Redwood of Poruba",
+      "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+      "age_estimate": "over 50 years",
+      "age_min": 50,
+      "age_max": 75,
+      "girth_cm": 390,
+      "height_m": 23,
+      "location": {
+        "address": "Náměstí Jana Nerudy, Poruba, Ostrava",
+        "latitude": 49.828766,
+        "longitude": 18.16624,
+        "neighbourhood": "Poruba"
+      },
+      "story": "The dawn redwood was known only as a fossil until living trees turned up in China in the 1940s. This one grows on a square in Poruba, and in 1999 it was already listed as a memorial tree. It is 3.9 metres round, a narrow green pyramid in summer that drops its needles in autumn.",
+      "how_to_recognise": "You can recognise it by the narrow pointed crown and, in winter, by its bare twigs, rare for a conifer. It stands on the lawns of Náměstí Jana Nerudy.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100161&outFields=*&f=html"
+      },
+      "access": "Free, on a public square.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100161), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Register 390 cm; Wikipedia about 320 cm and over 23 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Porubsk%C3%A1_metasekvoje",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100161&outFields=*&f=html"
+      ]
+    }
+  ]
+}

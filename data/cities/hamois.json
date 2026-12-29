@@ -1,0 +1,62 @@
+{
+  "city": "Hamois",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Hamois lies in the Condroz, in the valley of the Bocq. Beside a farm road among the fields stands a lime that was planted for the French Revolution. It was put there by order of the new government. It has a bench, and a view over the land. It was 3.42 metres round in 1999. The road is quiet and open on both sides.",
+  "meta_description": "The Revolution Lime of Hamois in Wallonia, Belgium: 3.42 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Revolution Lime of Hamois in Wallonia, Belgium: 3.42 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Hamois is the Revolution Lime of Hamois, a trunk 3.42 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "Liberty trees were planted all over this country after the French armies came in the 1790s, and most were soon cut down again. This one stands far from the village square, which may have helped. A storm in 2010 broke part of the crown, and it has closed again since. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Revolution Lime of Hamois?",
+      "a": "Free, at all times, on Rue Pire Fosse, a farm road."
+    },
+    {
+      "q": "How thick is the Revolution Lime of Hamois?",
+      "a": "It was 3.42 metres round when Wallonia's register last measured it, in 1999."
+    }
+  ],
+  "hero_tree_id": "hmo_001",
+  "oldest_tree_id": "hmo_001",
+  "trees": [
+    {
+      "id": "hmo_001",
+      "name": "The Revolution Lime of Hamois",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 342,
+      "height_m": 17,
+      "location": {
+        "address": "Rue Pire Fosse, Hamois",
+        "latitude": 50.332851,
+        "longitude": 5.155455,
+        "neighbourhood": "Hamois"
+      },
+      "story": "A villager planted this lime to mark the year 1789, by order of the French revolutionary government. A storm damaged it in 2010. There is a bench beside it, among the fields, and in 1999 it was 3.42 metres round.",
+      "how_to_recognise": "You can recognise it by the bench. It is the large tree beside the farm track, with open fields around it.",
+      "access": "Free, at all times, on Rue Pire Fosse, a farm road.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6938&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6938&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 74, tree 1, last measured 1999. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "age_estimate": "planted soon after 1789",
+      "age_min": 225,
+      "age_max": 237,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

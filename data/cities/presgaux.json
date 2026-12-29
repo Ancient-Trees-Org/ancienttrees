@@ -1,0 +1,62 @@
+{
+  "city": "Presgaux",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Presgaux is a village in the commune of Couvin, near the French border. Its small square has the name of a chapel, Notre-Dame de Messine, that was built in 1671. The oak on the green is said to be from the same year. It is low, broad and more than five metres round. A photograph of 1900 shows it already.",
+  "meta_description": "The Oak of Notre-Dame de Messine, near Presgaux in Wallonia, Belgium: 5.22 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Oak of Notre-Dame de Messine, near Presgaux in Wallonia, Belgium: 5.22 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Presgaux is the Oak of Notre-Dame de Messine, a trunk 5.22 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The oak was 3.90 metres round in 1900, when it was photographed, 5.07 in 1993 and 5.22 in 2007. An oak of 1671 could well have that size. The chapel, the oak and the houses stand close together, so everything can be seen at once. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Oak of Notre-Dame de Messine?",
+      "a": "Free. On Place Notre-Dame de Messine in Presgaux."
+    },
+    {
+      "q": "How thick is the Oak of Notre-Dame de Messine?",
+      "a": "It was 5.22 metres round when Wallonia's register last measured it, in 2007."
+    }
+  ],
+  "hero_tree_id": "pgx_001",
+  "oldest_tree_id": "pgx_001",
+  "trees": [
+    {
+      "id": "pgx_001",
+      "name": "The Oak of Notre-Dame de Messine",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 522,
+      "height_m": 12,
+      "location": {
+        "address": "Place Notre-Dame de Messine, Presgaux",
+        "latitude": 50.024602,
+        "longitude": 4.419406,
+        "neighbourhood": "Presgaux"
+      },
+      "story": "This oak is said to be as old as the chapel beside it, which is from 1671. It is only twelve metres high, on a trunk of 5.22 metres round. There is a photograph of it from 1900, when it was 3.90. The square around it has the name of the chapel, Notre-Dame de Messine.",
+      "how_to_recognise": "You can recognise it by the low crown on a very thick trunk. It is the tree on the green in the middle of the square.",
+      "access": "Free. On Place Notre-Dame de Messine in Presgaux.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15392&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15392&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 47, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "age_estimate": "from 1671, by the register",
+      "age_min": 340,
+      "age_max": 360,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
