@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: photographs under the French state's open licence may be used
+
+The register of Hauts-de-Seine carries 639 photographs under Licence Ouverte (Etalab), which our closed list did not name. The licence covers what is in the dataset, allows commercial use and asks for the source and the date of its last update. Asked "May we use the photographs from this register, with the department credited?", Hidde: "Yes, use them". The list in rules/photos.md now names the licence, for a photograph that is itself part of the licensed dataset. Every one is still looked at.
+
 ## 2026-12-29: the tests grow with the app
 
 Hidde, before a night's check of the iPhone: "het product verandert de hele tijd door. En ik vraag me af of die testketen automatisch wordt bijgewerkt", then "op een manier dat als de app zich uitbreidt, dat de tests vanzelf meegaan", and on the proposal: "Ja, bouw het". The check named its walks by hand: five were missing that day, the day after two others were added, and four iPhone pages were in no button test. Now the check finds its own walks, and a push that adds a page, a control or a test class outside it is refused unless data/release-coverage.json gives the reason. What was untested when this began stands there as `open` and may only shrink. Not solved by it: a control that keeps its name and does something new. The night reads those changes itself, which stays a judgement.

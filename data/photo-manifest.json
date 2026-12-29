@@ -449,6 +449,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/aty_001-the-himalayan-cedar-of-antony.jpg": {
+   "base": "aty_001-the-himalayan-cedar-of-antony",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ant_001-the-copper-beech-of-sint-willibrorduskerk.jpg": {
    "base": "ant_001-the-copper-beech-of-sint-willibrorduskerk",
    "widths": [
@@ -619,6 +625,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/14/Ficus_sycomorus_in_Ashkelon%2C_19_January_2026_41.jpg": {
    "base": "akq_001-the-lady-of-the-sycamore",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/asn_001-the-six-planes-of-asni-res.jpg": {
+   "base": "asn_001-the-six-planes-of-asni-res",
    "widths": [
     500
    ]
@@ -2260,6 +2272,48 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/blb_001-the-lime-of-the-grande-pelouse.jpg": {
+   "base": "blb_001-the-lime-of-the-grande-pelouse",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/blb_002-the-catalpa-of-the-rothschild-park.jpg": {
+   "base": "blb_002-the-catalpa-of-the-rothschild-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/blb_003-the-oriental-plane-of-the-rothschild-park.jpg": {
+   "base": "blb_003-the-oriental-plane-of-the-rothschild-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x1.jpg": {
+   "base": "bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bmh_001-irish-yew-of-west-cliff-baptist-church.jpg": {
+   "base": "bmh_001-irish-yew-of-west-cliff-baptist-church",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x2.jpg": {
+   "base": "bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bmh_002-monkey-puzzle-of-west-cliff-baptist-church.jpg": {
+   "base": "bmh_002-monkey-puzzle-of-west-cliff-baptist-church",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bow_001-the-bowthorpe-oak.jpg": {
    "base": "bow_001-the-bowthorpe-oak",
    "widths": [
@@ -3120,6 +3174,24 @@
   },
   "https://ancienttrees.app/photos/cam_013-great-plane-of-girton.jpg": {
    "base": "cam_013-great-plane-of-girton",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cam_014-field-oak-of-stow-cum-quy.jpg": {
+   "base": "cam_014-field-oak-of-stow-cum-quy",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cam_014-the-field-oak-of-stow-cum-quy-b4c6d931-x1.jpg": {
+   "base": "cam_014-the-field-oak-of-stow-cum-quy-b4c6d931-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cne_001-cypress-in-the-wall.jpg": {
+   "base": "cne_001-cypress-in-the-wall",
    "widths": [
     500
    ]
@@ -5061,6 +5133,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dck_001-sycamore-on-the-potomac.jpg": {
+   "base": "dck_001-sycamore-on-the-potomac",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dck_001-the-sycamore-on-the-potomac-at-dickerson-a46be0d0-x2.jpg": {
+   "base": "dck_001-the-sycamore-on-the-potomac-at-dickerson-a46be0d0-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/dvn_001-giant-chestnut-of-mont-mourex.jpg": {
    "base": "dvn_001-giant-chestnut-of-mont-mourex",
    "widths": [
@@ -6102,6 +6186,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/fxr_001-the-phillyrea-of-fontenay-aux-roses.jpg": {
+   "base": "fxr_001-the-phillyrea-of-fontenay-aux-roses",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/fod_001-monkey-puzzles-of-the-cyril-hart-arboretum.jpg": {
    "base": "fod_001-monkey-puzzles-of-the-cyril-hart-arboretum",
    "widths": [
@@ -6679,6 +6769,12 @@
   },
   "https://ancienttrees.app/photos/gnn_001-the-jangdeok-ri-ginkgo-second.jpg": {
    "base": "gnn_001-the-jangdeok-ri-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gch_001-the-bald-cypress-of-garches.jpg": {
+   "base": "gch_001-the-bald-cypress-of-garches",
    "widths": [
     500
    ]
@@ -8973,6 +9069,12 @@
   },
   "https://ancienttrees.app/photos/kys_001-the-dead-chestnut-of-mount-ochi-5126ec15.jpg": {
    "base": "kys_001-the-dead-chestnut-of-mount-ochi-5126ec15",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kys_001-the-dead-chestnut-of-mount-ochi-5126ec15-x1.jpg": {
+   "base": "kys_001-the-dead-chestnut-of-mount-ochi-5126ec15-x1",
    "widths": [
     500
    ]
@@ -11892,6 +11994,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mrn_001-the-great-plane-of-villeneuve-l-tang.jpg": {
+   "base": "mrn_001-the-great-plane-of-villeneuve-l-tang",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/Albero_del_capitano.png": {
    "base": "mfr_001-albero-del-capitano",
    "widths": [
@@ -13018,6 +13126,12 @@
   },
   "https://ancienttrees.app/photos/nmw_002-the-jirisan-thousand-year-pine-second.jpg": {
    "base": "nmw_002-the-jirisan-thousand-year-pine-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nnt_001-the-california-nutmeg-of-nanterre.jpg": {
+   "base": "nnt_001-the-california-nutmeg-of-nanterre",
    "widths": [
     500
    ]
@@ -15433,6 +15547,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/pux_001-the-black-poplar-of-the-le-de-puteaux.jpg": {
+   "base": "pux_001-the-black-poplar-of-the-le-de-puteaux",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/qtn_001-the-giant-sequoia-by-queenstown-gardens.jpg": {
    "base": "qtn_001-the-giant-sequoia-by-queenstown-gardens",
    "widths": [
@@ -15918,6 +16038,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rml_001-the-cedar-of-marengo.jpg": {
+   "base": "rml_001-the-cedar-of-marengo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rml_002-the-straight-oak-of-malmaison-forest.jpg": {
+   "base": "rml_002-the-straight-oak-of-malmaison-forest",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/rkm_001-rumskullaeken-the-kvill-oak.jpg": {
    "base": "rkm_001-rumskullaeken-the-kvill-oak",
    "widths": [
@@ -16034,6 +16166,18 @@
   },
   "https://ancienttrees.app/photos/sgl_001-the-sagole-baobab.jpg": {
    "base": "sgl_001-the-sagole-baobab",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/scl_001-the-cedar-of-the-trocad-ro-garden.jpg": {
+   "base": "scl_001-the-cedar-of-the-trocad-ro-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/scl_002-the-oak-of-the-jardin-du-piqueur.jpg": {
+   "base": "scl_002-the-oak-of-the-jardin-du-piqueur",
    "widths": [
     500
    ]
@@ -16810,6 +16954,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/svr_001-the-empress-tree-of-s-vres.jpg": {
+   "base": "svr_001-the-empress-tree-of-s-vres",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/28/Tr%C3%A9_%C3%A1rsins_2004.jpg": {
    "base": "sys_002-the-twisted-larch-of-sey-isfj-r-ur",
    "widths": [
@@ -17476,6 +17626,12 @@
   },
   "https://ancienttrees.app/photos/snd_001-the-sunderland-buttonball-tree-9689a5aa-x3.jpg": {
    "base": "snd_001-the-sunderland-buttonball-tree-9689a5aa-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sns_001-the-planes-of-the-american-cemetery.jpg": {
+   "base": "sns_001-the-planes-of-the-american-cemetery",
    "widths": [
     500
    ]

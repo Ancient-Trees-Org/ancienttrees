@@ -53,10 +53,17 @@
       "age_min": null,
       "age_max": null,
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/svr_001-the-empress-tree-of-s-vres.jpg",
+        "license": "Licence Ouverte 1.0",
+        "attribution": "Département des Hauts-de-Seine, 2026-09-28",
+        "attribution_url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare"
       },
       "curation_status": "flagged"
     }

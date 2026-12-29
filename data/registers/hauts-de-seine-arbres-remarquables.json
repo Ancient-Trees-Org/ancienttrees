@@ -3,7 +3,7 @@
  "endpoint": "https://opendata.hauts-de-seine.fr/api/explore/v2.1/catalog/datasets/fr-229200506-arbres-remarquables/exports/json",
  "dataset_page": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
  "licence": "Licence Ouverte (Etalab) v1.0",
- "licence_proof": "Dataset metadata names Licence Ouverte v1.0: reuse free, also commercial, with source and date of last update named. The 639 photographs are a field of the same dataset, so the licence covers them, but rules/photos.md does not list this licence: none are used until Hidde says yes.",
+ "licence_proof": "Dataset metadata names Licence Ouverte v1.0: reuse free, also commercial, with source and date of last update named. The 639 photographs are a field of the same dataset, so the licence covers them. Hidde said yes on 2026-12-29: credit the department and the date of the last update.",
  "designation": "Arbre remarquable (department register)",
  "country": "France",
  "attribution": "Département des Hauts-de-Seine",

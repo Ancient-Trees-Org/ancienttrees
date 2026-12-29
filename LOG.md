@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session: sixteen trees beside Paris get their photograph
+
+- **Sixteen of the 37 trees of Hauts-de-Seine now show a photograph**, from the department's own register, among them Joséphine's Cedar of Marengo and the great plane of Villeneuve-l'Étang. With the bamboo-leaved oak that makes 17 of 37. The credit names the department and links the register and its licence.
+- Hidde said yes to the French state's open licence (Licence Ouverte), so it stands in rules/photos.md for a photograph that is part of the licensed dataset.
+- **Two were left off**: the Greek fir of Sceaux is a dark silhouette, the tall plane of Suresnes hides behind leaves. At Asnières the frame is cut to the tree, because a person beside it was blurred out.
+- The photographs are from 2013 and 2014. The other nineteen trees have none in the register.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:

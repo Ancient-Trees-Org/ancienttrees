@@ -54,10 +54,16 @@
       "pin_source": "The department's register point, taken from an aerial map. The only matching crown stands a few metres north of the point on the IGN aerial photograph of August 2024.",
       "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register gives the genus only.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/fxr_001-the-phillyrea-of-fontenay-aux-roses.jpg",
+        "license": "Licence Ouverte 1.0",
+        "attribution": "Département des Hauts-de-Seine, 2026-09-28",
+        "attribution_url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1200,
+        "height": 1600,
+        "season_seen": "green"
       },
       "curation_status": "flagged"
     }
