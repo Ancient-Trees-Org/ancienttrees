@@ -1277,7 +1277,7 @@
    "place": "Latvia",
    "country": "Latvia",
    "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". data.gov.lv aizsargajamie-koki, CC0 1.0, 26,323 trees with girth and exact points; 684 of 6 m or more. No life or owner field. Not imported."
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". data.gov.lv aizsargajamie-koki, CC0 1.0, 26,323 trees with girth and exact points; 684 of 6 m or more. USED 2026-12-29: 80 trees picked and written, not imported as a file. Correction: the live register (ozols.gov.lv map service) does carry a category for dead, fallen and cancelled trees; there is no owner field. Left lying, with reasons: data/leads/_latvia-register.json."
   },
   {
    "place": "Bulgaria",

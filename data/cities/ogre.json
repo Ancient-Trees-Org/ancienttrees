@@ -1,0 +1,143 @@
+{
+  "city": "Ogre",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ogre lies along the river Daugava, east of Riga. In Ogresgals, just outside the town, stand two European white elms of six and a half and almost seven metres round. South of the Daugava, at Birzgale, an oak of eight metres round stands beside the road. The oak is easy to spot from the road, and the taller of the two elms has a street named after its kind.",
+  "meta_description": "Two giant elms and an oak eight metres round near Ogre.",
+  "question_meta": "Two giant elms and an oak eight metres round near Ogre.",
+  "question_answer": "The Zāģeri Elm in Ogresgals is almost seven metres round and 31 metres tall.",
+  "question_context": "All three are seen from the road. The Zāģeri Elm stands between gardens in a street named after the great elms. In figures, the Zāģeri Elm measures 6.95 metres round and 31 metres tall. The Vecogre Elm measures 6.52 metres round and 25 metres tall. The Gāguļi Oak measures 8.04 metres round and 20 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "What kind of elms are these?",
+      "a": "European white elms, Ulmus laevis, a species that grows along rivers."
+    }
+  ],
+  "hero_tree_id": "ogr_001",
+  "trees": [
+    {
+      "id": "ogr_001",
+      "name": "The Zāģeri Elm",
+      "species": "European White Elm (Ulmus laevis)",
+      "age_estimate": "not documented",
+      "girth_cm": 695,
+      "height_m": 31,
+      "location": {
+        "address": "Dārziņu Dižvīksnu iela, Ogresgals, Latvia",
+        "latitude": 56.822767,
+        "longitude": 24.677421,
+        "neighbourhood": "Dārziņu Dižvīksnu iela"
+      },
+      "story": "A street in Ogresgals is named after this tree, Dārziņu Dižvīksnu iela, the street of the great elms. It is a European white elm almost seven metres round and 31 metres tall.",
+      "how_to_recognise": "You can recognise it by the wide ridges at the foot of its trunk. It stands about 30 metres from the street.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 105983)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 105983",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from Dārziņu Dižvīksnu iela. There are gardens around it.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 105983, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ogr_002",
+      "name": "The Vecogre Elm",
+      "species": "European White Elm (Ulmus laevis)",
+      "age_estimate": "not documented",
+      "girth_cm": 652,
+      "height_m": 25,
+      "location": {
+        "address": "Road V967, Ogresgals parish, Latvia",
+        "latitude": 56.798979,
+        "longitude": 24.748054,
+        "neighbourhood": "Road V967"
+      },
+      "story": "This European white elm near the river Ogre is six and a half metres round and 25 metres tall. It has outlived the elm disease that felled most of the big elms of Europe.",
+      "how_to_recognise": "You can recognise it by its broad, ridged trunk. It stands about 20 metres from the road along the river, in the parish of Ogresgals.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 105976)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 105976",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the road V967, about 20 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 105976, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ogr_003",
+      "name": "The Gāguļi Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 804,
+      "height_m": 20,
+      "location": {
+        "address": "Gāguļi, Birzgale parish, Latvia",
+        "latitude": 56.564681,
+        "longitude": 24.733986,
+        "neighbourhood": "Gāguļi"
+      },
+      "story": "You can see this oak from the road through Birzgale, 17 metres from the verge. It is eight metres round and 20 metres tall.",
+      "how_to_recognise": "You can recognise it by its massive trunk close to the road. It stands at the hamlet of Gāguļi.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 370067)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 370067",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the road between Birzgale and Valle.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 370067, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2021-06-17. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

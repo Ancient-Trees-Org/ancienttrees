@@ -1,0 +1,60 @@
+{
+  "city": "Skrīveri",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Skrīveri lies on the Daugava, between Riga and Aizkraukle. In the woods nearby grows Big Andrew, an oak of more than six metres round with a man's name. Most great trees in Latvia are named after a farm. This one is named after a person, and it takes only a short walk along a forest path to see it. It stands among much thinner trees.",
+  "meta_description": "Big Andrew, a great oak in the woods near Skrīveri.",
+  "question_meta": "Big Andrew, a great oak in the woods near Skrīveri.",
+  "question_answer": "Big Andrew, in Latvian Lielais Andrejs, is more than six metres round.",
+  "question_context": "A forest path passes about 15 metres from the oak. We found no source that says who Andrew was. In figures, Big Andrew measures 6.15 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Who was Andrew?",
+      "a": "We do not know. The name is on the map and in the register, without a story."
+    }
+  ],
+  "hero_tree_id": "skv_001",
+  "trees": [
+    {
+      "id": "skv_001",
+      "name": "Big Andrew, the Oak of Skrīveri",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 615,
+      "location": {
+        "address": "Forest near Skrīveri, Skrīveri parish, Latvia",
+        "latitude": 56.630922,
+        "longitude": 25.094829,
+        "neighbourhood": "Forest near Skrīveri"
+      },
+      "story": "This oak has a man's name, Lielais Andrejs, Big Andrew. It is more than six metres round and grows in the woods near Skrīveri, a few steps from a forest path.",
+      "how_to_recognise": "You can recognise it by its trunk, far thicker than the trees around it. It stands about 15 metres from the forest path.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 821567)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 821567",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on foot along a forest path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 821567, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-24. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

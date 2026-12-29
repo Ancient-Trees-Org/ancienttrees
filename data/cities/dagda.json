@@ -1,0 +1,59 @@
+{
+  "city": "Dagda",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Dagda lies in the lake district of Latgale, in the south-east of Latvia. Near the hamlet of Murāni, in the parish of Andrupene, a lime of almost eight metres round stands beside a country road. It is one of the four thickest limes in Latvia's register, and it was only entered there in 2025. You see it from the road, eleven metres away.",
+  "meta_description": "A lime almost eight metres round near Dagda, in Latgale.",
+  "question_meta": "A lime almost eight metres round near Dagda, in Latgale.",
+  "question_answer": "The Lime of Murāni is one of the four thickest limes on Latvia's register.",
+  "question_context": "It was entered in the register in April 2025, so it is a recent find. The entry asks for care of the crown. In figures, the Lime of Murāni measures 7.87 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "How thick is the Lime of Murāni?",
+      "a": "Almost eight metres round, measured for the register in 2025."
+    }
+  ],
+  "hero_tree_id": "dgd_001",
+  "trees": [
+    {
+      "id": "dgd_001",
+      "name": "The Lime of Murāni",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 787,
+      "location": {
+        "address": "Murāni, Andrupene parish, Latvia",
+        "latitude": 56.122213,
+        "longitude": 27.452758,
+        "neighbourhood": "Murāni"
+      },
+      "story": "This lime near the hamlet of Murāni is almost eight metres round, one of the four thickest limes on Latvia's register. It stands beside a country road in the lake district of Latgale.",
+      "how_to_recognise": "You can recognise it by its enormous, broad trunk. It stands eleven metres from the country road.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1337711)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1337711",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the country road, eleven metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1337711, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2019-06-07. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
