@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "knr_001",
+  "oldest_tree_id": "knr_001",
+  "city": "Kamenna Riksa",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Kamenna Riksa is a village about 16 kilometres west of Montana. It lies in the foothills of the western Balkan range. The old tree here is the Turkey Oak of Kamenna Riksa, a Turkey oak 5.3 metres round and 15 metres tall. The state register puts it at about 423 years. Bulgaria protects it as an ancient tree, under number 1941. Its crown shows clearly on an aerial photograph of August 2023.",
+  "meta_description": "The Turkey Oak of Kamenna Riksa: 5.3 metres round and 15 metres tall, about 423 years old by the state register. In Kamenna Riksa, Bulgaria.",
+  "question_meta": "The old tree of Kamenna Riksa is the Turkey Oak of Kamenna Riksa, 5.3 metres round and 15 metres tall.",
+  "question_answer": "The old tree of Kamenna Riksa is the Turkey Oak of Kamenna Riksa, a Turkey oak 5.3 metres round and 15 metres tall. Free, beside a farm track.",
+  "question_context": "The Turkey Oak of Kamenna Riksa is number 1941 on the state register of ancient trees. It was put at 400 years old when it was protected, and the register has added the years since, which makes about 423 now. Its size on that register is 5.3 metres round and 15 metres tall. On the aerial photograph of August 2023 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Turkey Oak of Kamenna Riksa?",
+      "a": "About 423 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.3 metres round and 15 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside a farm track."
+    }
+  ],
+  "trees": [
+    {
+      "id": "knr_001",
+      "name": "The Turkey Oak of Kamenna Riksa",
+      "species": "Turkey Oak (Quercus cerris)",
+      "age_estimate": "about 423 years, by the state register",
+      "age_min": 423,
+      "age_max": 423,
+      "age_basis": "source",
+      "girth_cm": 530,
+      "height_m": 15,
+      "location": {
+        "address": "Kamenna Riksa, Bulgaria",
+        "latitude": 43.442272,
+        "longitude": 23.033827,
+        "neighbourhood": "Kamenna Riksa"
+      },
+      "story": "A Turkey oak of 5.3 metres round that was put at 400 years old when it was protected in 2003. It stands beside a farm track, where the wood stops and the open fields begin.",
+      "how_to_recognise": "You can recognise it by the dark crown that leans out of the wood towards the track.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1941"
+      },
+      "access": "Free, beside a farm track.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1941, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2023 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2023. Not struck off the state register when read on 2026-12-29. Register no. 1941: put at 400 years when protected, 423 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1941",
+        "https://www.wikidata.org/wiki/Q106524265"
+      ]
+    }
+  ]
+}

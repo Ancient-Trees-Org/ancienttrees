@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "zlt_001",
+  "oldest_tree_id": "zlt_001",
+  "city": "Zlatolist",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Zlatolist is a village about 14 kilometres south-east of Sandanski. It is known for the healer Stoyna, who lived in its church. The plane in the churchyard of Saint George is the tree people come for. A sign beside it says it is about 1,300 years old. One of its limbs is so long and heavy that it rests on the ground.",
+  "meta_description": "The Plane of Zlatolist: about 1,300 years old by the sign beside it, in the churchyard of Saint George.",
+  "question_meta": "The old tree of Zlatolist is the Plane of Zlatolist.",
+  "question_answer": "The old tree of Zlatolist is the Plane of Zlatolist, an oriental plane. Free, in the churchyard of Saint George.",
+  "question_context": "The Plane of Zlatolist is not on the part of the state register we could read, so what we know comes from other sources, named with the tree. The spot on our map comes from OpenStreetMap, and a wide crown stands there on the aerial photograph. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order. Plane trees and oaks lead the list of the thickest.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Zlatolist?",
+      "a": "The sign beside it says about 1,300 years. No measurement of its age is known to us."
+    },
+    {
+      "q": "How big is it?",
+      "a": "No size is recorded. One of its limbs is so long that it rests on the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the churchyard of Saint George."
+    }
+  ],
+  "trees": [
+    {
+      "id": "zlt_001",
+      "name": "The Plane of Zlatolist",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 1,300 years, says the sign beside it",
+      "location": {
+        "address": "Zlatolist, Bulgaria",
+        "latitude": 41.49915,
+        "longitude": 23.41592,
+        "neighbourhood": "Zlatolist"
+      },
+      "story": "A sign asks visitors not to scratch this plane, because the bark works no wonders. Pilgrims come to the church of Saint George for Prepodobna Stoyna, a blind healer who lived upstairs in it from 1913 until she died in 1933. They stop at the tree as well. The sign beside it gives it about 1,300 years.",
+      "how_to_recognise": "You can recognise it by the huge low limb that rests on the ground. It stands in the churchyard of Saint George.",
+      "access": "Free, in the churchyard of Saint George.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node; a wide crown stands at the point on Esri World Imagery.",
+      "curation_status": "flagged",
+      "verify_notes": "",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D0%B8%D1%8F%D1%82_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_2024-10-19-03.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Мико",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D0%B8%D1%8F%D1%82_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_2024-10-19-03.jpg",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 10
+      },
+      "verified_sources": [
+        "https://vagabond.bg/index.php/mystic-power-zlatolist-3424",
+        "https://commons.wikimedia.org/wiki/File:%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D0%B8%D1%8F%D1%82_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_2024-10-19-03.jpg"
+      ]
+    }
+  ]
+}

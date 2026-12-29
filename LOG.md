@@ -1,12 +1,13 @@
 # LOG
 
-## 2026-12-29 session: the region of Murcia in Spain, 51 old trees
+## 2026-12-29 session: Bulgaria, 94 new trees in the app
 
-- **In the app after the next deploy, no web pages.** 51 trees: 49 in 13 new places (Moratalla, Caravaca de la Cruz, Murcia, the Ricote Valley, Lorca, Sierra Espuña, Cieza, Mula, Calasparra, Cartagena, Cehegín, Jumilla, Abanilla) and two more in Águilas. 50 come from the list of monumental trees in the region's own tree law (Ley 14/2016), one from other sources, the fig of Plaza Santo Domingo.
-- **The best**: the Olivera Gorda in Ricote, where the donkeys could not move Saint Sebastian; the Fat Plane of Avilés, 33 metres tall in a dry streambed; the Pine of the Eagles near Mula, the thickest Aleppo pine in the law, alone among the almonds.
-- **Sign of life**: about 105 trees were looked at on aerial photographs. For the 50 law trees that went in, those photographs are from June or July 2025. At least a dozen others turned out to be dead or gone and were left out.
-- **Weak spots**: the update of the list from June 2020 was not read, because the official site asks for a bot check and we do not pass those. A tree the region removed then can still be among ours. Nobody has been on the spot. The law has no access field, so access was read from maps and aerial photographs. The fig of Santo Domingo has no news after 2017. Ten pins are approximate. No tree has a photograph. The girths are the law's and at least ten years old.
-- Left out, with the reason: data/leads/_murcia-register.json. The best of them is the wild olive of Ríos in Abarán, which has no exact pin. About 220 rows of the law were never judged; all 324 are in data/registers/murcia-ley-14-2016.json.
+- **In the app after the next deploy, no web pages.** Bulgaria goes from 11 to 105 trees, in 78 new places and Sofia. They come from the state register of ancient trees: 28 kinds, among them planes, oaks, ashes, elms, poplars, pines, two walnuts, a date-plum in a monastery and the three sequoias of Yuchbunar.
+- **The best three:** the plane on the square of Dzhigurovo (14.5 metres round on the register), the Tsar's Oak of Tulovo (8.6 metres), and the plane of Zlatolist, with a limb that rests on the ground.
+- **Sign of life:** read on the register (trees struck off are left out) and looked up on aerial photographs. The register alone is no proof: two oaks at Nasalevtsi burnt in July 2025 and Wikidata still has them as standing.
+- **Weak spots:** where trees stand close together the pin is approximate, and says so. Ages are the register's estimates. 78 of the 94 have no photograph. Nobody of ours has stood at any of them.
+- **The famous plane of Belashtitsa (13.7 metres) is not in.** The state struck it off on 30 September 2026 and we found no reason. Its neighbour is in.
+- Left lying, with the reason: data/leads/_bulgaria-register.json (124, of which about 80 are ready to look at for a second run).
 
 ## 2026-12-29 reader judge: the Painswick yews have their first photograph
 
@@ -37,6 +38,14 @@
 
 - Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
 - The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
+
+## 2026-12-29 session: the region of Murcia in Spain, 51 old trees
+
+- **In the app after the next deploy, no web pages.** 51 trees: 49 in 13 new places (Moratalla, Caravaca de la Cruz, Murcia, the Ricote Valley, Lorca, Sierra Espuña, Cieza, Mula, Calasparra, Cartagena, Cehegín, Jumilla, Abanilla) and two more in Águilas. 50 come from the list of monumental trees in the region's own tree law (Ley 14/2016), one from other sources, the fig of Plaza Santo Domingo.
+- **The best**: the Olivera Gorda in Ricote, where the donkeys could not move Saint Sebastian; the Fat Plane of Avilés, 33 metres tall in a dry streambed; the Pine of the Eagles near Mula, the thickest Aleppo pine in the law, alone among the almonds.
+- **Sign of life**: about 105 trees were looked at on aerial photographs. For the 50 law trees that went in, those photographs are from June or July 2025. At least a dozen others turned out to be dead or gone and were left out.
+- **Weak spots**: the update of the list from June 2020 was not read, because the official site asks for a bot check and we do not pass those. A tree the region removed then can still be among ours. Nobody has been on the spot. The law has no access field, so access was read from maps and aerial photographs. The fig of Santo Domingo has no news after 2017. Ten pins are approximate. No tree has a photograph. The girths are the law's and at least ten years old.
+- Left out, with the reason: data/leads/_murcia-register.json. The best of them is the wild olive of Ríos in Abarán, which has no exact pin. About 220 rows of the law were never judged; all 324 are in data/registers/murcia-ley-14-2016.json.
 
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 

@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "eru_001",
+  "oldest_tree_id": "eru_001",
+  "city": "Erul",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Erul is a village about 34 kilometres north-west of Pernik. It lies high in the hills between Tran and Breznik. Its old tree is the Beech of Erul, a European beech 5.5 metres round and 21 metres tall. It is about 314 years old, by the state register. It is number 2088 on Bulgaria's state register of ancient trees. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Beech of Erul: 5.5 metres round and 21 metres tall, about 314 years old by the state register. In Erul, Bulgaria.",
+  "question_meta": "The old tree of Erul is the Beech of Erul, 5.5 metres round and 21 metres tall.",
+  "question_answer": "The old tree of Erul is the Beech of Erul, a European beech 5.5 metres round and 21 metres tall. Free, at the edge of the wood, about fifty metres from the village lane.",
+  "question_context": "The Beech of Erul is number 2088 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 314 now. Its size on that register is 5.5 metres round and 21 metres tall. We looked at an aerial photograph of August 2020, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Beech of Erul?",
+      "a": "About 314 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.5 metres round and 21 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the edge of the wood, about fifty metres from the village lane."
+    }
+  ],
+  "trees": [
+    {
+      "id": "eru_001",
+      "name": "The Beech of Erul",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "about 314 years, by the state register",
+      "age_min": 314,
+      "age_max": 314,
+      "age_basis": "source",
+      "girth_cm": 550,
+      "height_m": 21,
+      "location": {
+        "address": "Erul, Bulgaria",
+        "latitude": 42.722259,
+        "longitude": 22.654859,
+        "neighbourhood": "Erul"
+      },
+      "story": "A beech 5.5 metres round, more than most beeches ever reach. It was protected in 2012 at about 300 years old, together with an ash of almost four metres round that stands at the same spot.",
+      "how_to_recognise": "You can recognise it by the smooth grey trunk, 5.5 metres round. It stands at the edge of the wood, just below a house with a red roof.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2088"
+      },
+      "access": "Free, at the edge of the wood, about fifty metres from the village lane.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2088, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of August 2020. Not struck off the state register when read on 2026-12-29. Register no. 2088: put at 300 years when protected, 314 now. Wikidata lists it as Fagus orientalis, the register says only beech.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2088",
+        "https://www.wikidata.org/wiki/Q106523832"
+      ]
+    }
+  ]
+}

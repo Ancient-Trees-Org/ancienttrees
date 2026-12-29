@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "szz_001",
+  "oldest_tree_id": "szz_001",
+  "city": "Staro Zhelezare",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Staro Zhelezare is a village about 34 kilometres north of Plovdiv. It was founded in the 17th century. The old tree here is the Oak of Staro Zhelezare, a pedunculate oak 5.5 metres round and 30 metres tall. The state register puts it at about 501 years. Bulgaria protects it as an ancient tree, under number 2388. Its crown shows clearly on an aerial photograph of June 2025.",
+  "meta_description": "The Oak of Staro Zhelezare: 5.5 metres round and 30 metres tall, about 501 years old by the state register. In Staro Zhelezare, Bulgaria.",
+  "question_meta": "The old tree of Staro Zhelezare is the Oak of Staro Zhelezare, 5.5 metres round and 30 metres tall.",
+  "question_answer": "The old tree of Staro Zhelezare is the Oak of Staro Zhelezare, a pedunculate oak 5.5 metres round and 30 metres tall. Free, right beside the road.",
+  "question_context": "The Oak of Staro Zhelezare is number 2388 on the state register of ancient trees. It was put at 500 years old when it was protected, and the register has added the years since, which makes about 501 now. Its size on that register is 5.5 metres round and 30 metres tall. On the aerial photograph of June 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Staro Zhelezare?",
+      "a": "About 501 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.5 metres round and 30 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, right beside the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "szz_001",
+      "name": "The Oak of Staro Zhelezare",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 501 years, by the state register",
+      "age_min": 501,
+      "age_max": 501,
+      "age_basis": "source",
+      "girth_cm": 550,
+      "height_m": 30,
+      "location": {
+        "address": "Staro Zhelezare, Bulgaria",
+        "latitude": 42.446919,
+        "longitude": 24.641233,
+        "neighbourhood": "Staro Zhelezare"
+      },
+      "story": "The oak is older than the village. Staro Zhelezare was founded in the 17th century, and the ministry that protected the tree in 2025 puts it at about 500 years. It is 30 metres tall and 6.7 metres round at the base, in good health, and its crown reaches out over the road.",
+      "how_to_recognise": "You can recognise it by the great round crown hanging over the road outside the village.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2388"
+      },
+      "access": "Free, right beside the road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2388, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 2388: put at 500 years when protected, 501 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2388",
+        "https://www.wikidata.org/wiki/Q139816768",
+        "https://www.moew.government.bg/en/a-500-year-old-oak-tree-in-staro-zhelezare-now-has-the-status-of-a-protected-century-old-tree/"
+      ]
+    }
+  ]
+}

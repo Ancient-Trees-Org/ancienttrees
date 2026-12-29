@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "dvq_001",
+  "oldest_tree_id": "dvq_001",
+  "city": "Dolna Vrabcha",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Dolna Vrabcha is a village about 26 kilometres west of Pernik. Its old tree is Grandpa Tonev's Oak, a sessile oak 3 metres round and 7 metres tall. It is about 667 years old, by the state register. It is number 179 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of July 2015. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "Grandpa Tonev's Oak: 3 metres round and 7 metres tall, about 667 years old by the state register. In Dolna Vrabcha, Bulgaria.",
+  "question_meta": "The old tree of Dolna Vrabcha is Grandpa Tonev's Oak, 3 metres round and 7 metres tall.",
+  "question_answer": "The old tree of Dolna Vrabcha is Grandpa Tonev's Oak, a sessile oak 3 metres round and 7 metres tall. Free, about thirty metres below the village road.",
+  "question_context": "Grandpa Tonev's Oak is number 179 on the state register of ancient trees. It was put at 600 years old when it was protected, and the register has added the years since, which makes about 667 now. Its size on that register is 3 metres round and 7 metres tall. On the aerial photograph of July 2015 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is Grandpa Tonev's Oak?",
+      "a": "About 667 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3 metres round and 7 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, about thirty metres below the village road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dvq_001",
+      "name": "Grandpa Tonev's Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 667 years, by the state register",
+      "age_min": 667,
+      "age_max": 667,
+      "age_basis": "source",
+      "girth_cm": 300,
+      "height_m": 7,
+      "location": {
+        "address": "Dolna Vrabcha, Bulgaria",
+        "latitude": 42.567489,
+        "longitude": 22.725039,
+        "neighbourhood": "Dolna Vrabcha"
+      },
+      "story": "Dyado Toneviya dab, Grandpa Tonev's oak, is only seven metres tall. It is three metres round, and the state register puts it at more than 600 years. That is a great deal for a trunk of that size, though oaks on poor hill ground do grow slowly.",
+      "how_to_recognise": "You can recognise it by its low crown, seven metres high, at the edge of the wood just below the road.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=179"
+      },
+      "access": "Free, about thirty metres below the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 179, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2015 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2015. Not struck off the state register when read on 2026-12-29. Register no. 179: put at 600 years when protected, 667 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=179",
+        "https://www.wikidata.org/wiki/Q106523387"
+      ]
+    }
+  ]
+}

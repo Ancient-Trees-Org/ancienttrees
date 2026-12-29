@@ -37,9 +37,10 @@
         "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree,_Gotse_Delchev_Iz2.jpg",
         "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree,_Gotse_Delchev_Iz3.jpg"
       ],
-      "status": "lead",
+      "status": "published",
       "species": "Plane (Platanus sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
+      "species_basis": "genus read from the tree's own name; ask the reader which species",
+      "tree_id": "gcd_001"
     },
     {
       "name": "Granit Oak",
@@ -62,9 +63,10 @@
         "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree_Melnik_2024-01.jpg",
         "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree_Melnik_2024-02.jpg"
       ],
-      "status": "lead",
+      "status": "published",
       "species": "Plane (Platanus sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
+      "species_basis": "genus read from the tree's own name; ask the reader which species",
+      "tree_id": "mnk_001"
     },
     {
       "name": "Elm in Sliven",
@@ -87,9 +89,10 @@
         "https://commons.wikimedia.org/wiki/File:Old_Platanus_in_Smolyan_01.jpg",
         "https://commons.wikimedia.org/wiki/File:Old_Platanus_in_Smolyan_02.jpg"
       ],
-      "status": "lead",
+      "status": "published",
       "species": "Plane (Platanus sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
+      "species_basis": "genus read from the tree's own name; ask the reader which species",
+      "tree_id": "sml_001"
     },
     {
       "name": "Staretsat",
@@ -111,9 +114,10 @@
         "https://commons.wikimedia.org/wiki/File:Yuchbunar.jpg",
         "https://commons.wikimedia.org/wiki/File:Yuchbunar_6.jpg"
       ],
-      "status": "lead",
+      "status": "published",
       "species": "Giant Sequoia (Sequoiadendron sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
+      "species_basis": "genus read from the tree's own name; ask the reader which species",
+      "tree_id": "bgs_001"
     },
     {
       "name": "Zlatolist Plane Tree",
@@ -149,9 +153,10 @@
         "https://commons.wikimedia.org/wiki/File:Yuchbunar.jpg",
         "https://commons.wikimedia.org/wiki/File:Yuchbunar_6.jpg"
       ],
-      "status": "lead",
+      "status": "published",
       "species": "Giant Sequoia (Sequoiadendron sp.)",
-      "species_basis": "genus read from the tree's own name; ask the reader which species"
+      "species_basis": "genus read from the tree's own name; ask the reader which species",
+      "tree_id": "bgs_001"
     }
   ]
 }
