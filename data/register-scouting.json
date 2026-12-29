@@ -1272,6 +1272,222 @@
    "country": "Finland",
    "status": "found",
    "note": "FOUND 2026-12-29. City of Espoo natural monuments, WFS https://kartat.espoo.fi/teklaogcweb/wfs.ashx layer GIS:Luonnonmuistomerkit, CC BY 4.0 per the avoindata.fi listing \"Espoon luontoaineistot\": 48 trees or groups with a point per tree, girth, age and health, decisions up to 2026. Kept in data/research/espoo-natural-monuments.json, nine published after an OSM check for a street or path. Not imported as dots. Tampere (opendata.navici.com, no DNS that day) and Oulu (e-kartta.ouka.fi, timed out) publish the same kind of list, CC BY 4.0: try again."
+  },
+  {
+   "place": "Latvia",
+   "country": "Latvia",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". data.gov.lv aizsargajamie-koki, CC0 1.0, 26,323 trees with girth and exact points; 684 of 6 m or more. No life or owner field. Not imported."
+  },
+  {
+   "place": "Bulgaria",
+   "country": "Bulgaria",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Official register eea.government.bg/v-trees, 2,143 trees; values with girth and points through Wikidata, CC0. 1,775 with a point and not marked gone, 131 of 5 m or more. The register site itself states no reuse terms."
+  },
+  {
+   "place": "Wallonia",
+   "country": "Belgium",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". AHREM, CC BY 4.0, 20,245 trees. DOMAINE decoded from Namur remarks: P public (6,985), V private. 182 public trees of 5 m or more. Some points random inside the address."
+  },
+  {
+   "place": "Provence-Alpes-Cote d'Azur",
+   "country": "France",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". DREAL list on data.gouv.fr 673788602681d108c1c2538a, Licence Ouverte 2.0, 2,058 trees with girth, condition, owner, story; 277 of 5 m or more. Never copy the observers."
+  },
+  {
+   "place": "Hauts-de-Seine",
+   "country": "France",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Licence Ouverte, 1,127 trees with girth, height, year, photographs; private gardens left out. 103 of 5 m or more."
+  },
+  {
+   "place": "Ille-et-Vilaine",
+   "country": "France",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". MCE inventory, ODbL, 207 trees with girth and story, 48 of 5 m or more."
+  },
+  {
+   "place": "Bogota",
+   "country": "Colombia",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Botanical garden layer, CC BY 4.0, 214 trees with height, exact points, alive flag. More than half palms."
+  },
+  {
+   "place": "Buenos Aires",
+   "country": "Argentina",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". City PDF, site licence CC BY 2.5 AR, about 130 lines, no points."
+  },
+  {
+   "place": "Fribourg",
+   "country": "Switzerland",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 60 spectacular forest trees, open use, exact points, a fact sheet each (not opened)."
+  },
+  {
+   "place": "Noumea",
+   "country": "New Caledonia",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 144 described trees, use allowed with source and date, no girth."
+  },
+  {
+   "place": "Ballarat",
+   "country": "Australia",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Exceptional Tree Register, CC BY 3.0, 150 rows with significance statement and private flag."
+  },
+  {
+   "place": "Plymouth",
+   "country": "United Kingdom",
+   "status": "found",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 153 ancient trees, OGL, girth, access and life, surveyed 2011."
+  },
+  {
+   "place": "Turkey",
+   "country": "Turkey",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". anitagaclar.gov.tr, about 900 trees with age, girth and point, no reuse terms found. Ask the Ministry of Environment."
+  },
+  {
+   "place": "Peru",
+   "country": "Peru",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". serfor.gob.pe/arbolespatrimoniales, 228 trees, no terms found. Ask SERFOR."
+  },
+  {
+   "place": "Murcia",
+   "country": "Spain",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 162 trees with girth and condition on ArcGIS, no licence. Ask the region."
+  },
+  {
+   "place": "Haut-Rhin",
+   "country": "France",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 137 trees with fact sheets, no licence. Ask the Collectivite europeenne d'Alsace."
+  },
+  {
+   "place": "Istria",
+   "country": "Croatia",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Survey with girth and points in a CC BY article (10.3389/fenvs.2023.1154101); open Supplementary Table S1 first."
+  },
+  {
+   "place": "Exmoor and Dartmoor",
+   "country": "United Kingdom",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Veteran tree surveys with girth; licence unclear or view-only. Ask the park authorities."
+  },
+  {
+   "place": "Recife",
+   "country": "Brazil",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". List of protected trees, ODbL by a search summary; portal timed out, licence not read."
+  },
+  {
+   "place": "Quito",
+   "country": "Ecuador",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 304 to 464 heritage trees, 2013 catalogue with girth and coordinates, no open file. Ask the city."
+  },
+  {
+   "place": "La Rioja",
+   "country": "Spain",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". CC BY 4.0 by data.europa.eu, file behind a bot check, not read."
+  },
+  {
+   "place": "Jura",
+   "country": "Switzerland",
+   "status": "stalled",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Attribution licence, download returned a web page, not read."
+  },
+  {
+   "place": "Romania",
+   "country": "Romania",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 2023 law orders a national catalogue, not found online. Look again in 2027."
+  },
+  {
+   "place": "Zimbabwe",
+   "country": "Zimbabwe",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Printed book only."
+  },
+  {
+   "place": "Vietnam",
+   "country": "Vietnam",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". About 970 heritage trees in news, no list with points."
+  },
+  {
+   "place": "Philippines",
+   "country": "Philippines",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Metro Manila names in news only."
+  },
+  {
+   "place": "India",
+   "country": "India",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". No state list with points found; Nashik report did not download."
+  },
+  {
+   "place": "Serbia",
+   "country": "Serbia",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Table of botanical monuments, file no longer opens."
+  },
+  {
+   "place": "Greece",
+   "country": "Greece",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Decrees tree by tree; two local layers CC BY not opened."
+  },
+  {
+   "place": "Denmark",
+   "country": "Denmark",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". No central list; the society register is old."
+  },
+  {
+   "place": "Moldova",
+   "country": "Moldova",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 109 in Wikidata, 3 with a size."
+  },
+  {
+   "place": "Belarus",
+   "country": "Belarus",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". No open data found."
+  },
+  {
+   "place": "Chile",
+   "country": "Chile",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". No register found."
+  },
+  {
+   "place": "Uruguay",
+   "country": "Uruguay",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Street trees only."
+  },
+  {
+   "place": "Uzbekistan",
+   "country": "Uzbekistan",
+   "status": "empty",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Uses monumentaltrees.com, off limits."
+  },
+  {
+   "place": "World search 2026-12-29",
+   "country": "World",
+   "status": "unscouted",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". WEAK NO, one search shared with neighbours, nothing found: Bosnia and Herzegovina, Montenegro, North Macedonia, Albania, Kosovo, Georgia, Armenia, Azerbaijan, Kazakhstan, Lebanon, Iran, Pakistan, Nepal, Bhutan, Namibia, Botswana, Kenya, Uganda, Tanzania, Ghana, Madagascar, Morocco, Algeria, Tunisia, Senegal, Benin, Malaysia, Indonesia, Sri Lanka. NOT REACHED, only the world catalogues (data.europa.eu, ArcGIS Online, GBIF, Zenodo) searched, nothing found: Afghanistan, Andorra, Angola, Antigua and Barbuda, Bahamas, Bahrain, Bangladesh, Barbados, Belize, Bolivia, Brunei, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, Comoros, Congo, Costa Rica, Cote d'Ivoire, Cuba, Djibouti, Dominica, Dominican Republic, DR Congo, Egypt, El Salvador, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Fiji, Gabon, Gambia, Grenada, Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, Iraq, Jamaica, Jordan, Kiribati, Kuwait, Kyrgyzstan, Laos, Lesotho, Liberia, Libya, Liechtenstein, Malawi, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Micronesia, Monaco, Mongolia, Mozambique, Myanmar, Nauru, Nicaragua, Niger, Nigeria, North Korea, Oman, Palau, Palestine, Panama, Papua New Guinea, Paraguay, Qatar, Russia, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Seychelles, Sierra Leone, Solomon Islands, Somalia, South Sudan, Sudan, Suriname, Syria, Tajikistan, Timor-Leste, Togo, Tonga, Trinidad and Tobago, Turkmenistan, Tuvalu, Vanuatu, Vatican City, Venezuela, Yemen, Zambia."
   }
  ],
  "out_of_focus": {

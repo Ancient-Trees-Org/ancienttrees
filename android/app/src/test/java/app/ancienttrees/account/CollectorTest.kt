@@ -22,6 +22,16 @@ class CollectorTest {
         assertEquals("2025-11-10T12:00:00Z", r.getString("taken_at"))
     }
 
+    // 2026-12-29: an age longer than the table takes made the database refuse the whole tree.
+    // Counted as Postgres counts, so an emoji is one and is never cut in half.
+    @Test fun aLongAgeIsCutToWhatTheTableTakes() {
+        val r = Collector.row("u1", "ID-1", null, "The cypresses", 45.97, 13.54, null, noon, age = "\uD83C\uDF33".repeat(61))
+        assertEquals(true, Collector.fit(r))
+        assertEquals("\uD83C\uDF33".repeat(60), r.getString("age"))
+        assertEquals("The cypresses", r.getString("name"))
+        assertEquals(false, Collector.fit(r))
+    }
+
     // Reader judge, 2026-12-13: a gallery photo with a cleared GPS block (0,0) went out as a
     // photo fix and the reader's tree landed in the Atlantic (sighting 3b94cd2e).
     @Test fun aClearedGpsBlockIsNoPlace() {
