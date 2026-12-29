@@ -101,7 +101,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-28 session: Android build 19, not sent to Google yet
 
 - **A sign-in link no longer opens a second copy of the app when what opened it closes itself at once.** Build 17 repaired the ordinary case; the full check of build 18 went red once in 106 walks and that was this gap, made to fail every time and then fixed (OneWindow.kt, a second walk in OneWindowWalk).
-- **Build 19 is build 18 plus only this.** Build 18 was uploaded as a draft and taken out again, nothing was sent. The draft in Google Play holds the release notes. For Hidde: Android build 19 can go out, the online check is green: drag `ancient-trees-0.1.1-19.aab` into that draft in Google Play, then 20%.
+- **Build 19 is build 18 plus only this.** Build 18 was uploaded as a draft and taken out again, nothing was sent. The draft in Google Play holds the release notes. For Hidde: Android build 19 can go out, the online check is green: drag `ancient-trees-0.1.1-19.aab` into the release that stands ready in Google Play, then 20%.
 - Place names in the reader's language are not in build 19; they come in the version after it.
 - New from visitors: his SQL is in, the list from the server holds no known sign photograph, and the app data on the site has the fix.
 
