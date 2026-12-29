@@ -39,6 +39,10 @@ concurrency:
   group: data-digest
   cancel-in-progress: false
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   # A scheduled knock whose day is already in DATA.md does nothing at all, so
   # the extra crons never rerun the watchdog or recommit the side files.

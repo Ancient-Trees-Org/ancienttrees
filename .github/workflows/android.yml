@@ -32,6 +32,10 @@ concurrency:
   group: android-${{ github.ref }}-${{ github.event_name == 'schedule' && 'daily' || 'push' }}
   cancel-in-progress: ${{ github.event_name != 'schedule' }}
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   build:
     if: github.event_name != 'schedule'

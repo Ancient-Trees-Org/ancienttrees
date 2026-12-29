@@ -27,6 +27,10 @@ concurrency:
   group: smoke-${{ github.event_name == 'schedule' && 'scheduled' || 'push' }}
   cancel-in-progress: ${{ github.event_name != 'schedule' }}
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   smoke:
     # Not on the night run's own pushes (2026-10-09, same reason as

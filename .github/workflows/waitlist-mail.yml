@@ -32,6 +32,10 @@ concurrency:
   group: waitlist-mail
   cancel-in-progress: false
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   send:
     runs-on: ubuntu-latest

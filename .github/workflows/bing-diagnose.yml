@@ -9,6 +9,10 @@ on:
 permissions:
   contents: read
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   diagnose:
     runs-on: ubuntu-latest
