@@ -5,27 +5,28 @@
     <string name="activity_new_label">Aktivität, neu</string>
     <string name="activity_day_new">Neu</string>
     <string name="activity_day_earlier">Früher</string>
-    <string name="activity_empty">Noch nichts. Wenn jemand einem deiner Fotos ein Herz gibt oder dir folgt, siehst du es hier.</string>
+    <string name="activity_empty">Noch nichts. Likes, neue Follower und Bäume, die du hinzugefügt hast, siehst du hier.</string>
     <string name="activity_followed">**%1$s** folgt dir jetzt.</string>
+    <string name="activity_tree_live">Dein Baum **%1$s** ist auf der Karte.</string>
     <string name="activity_a_tree">ein Baum</string>
-    <string name="activity_heart_one">**%1$s** hat deinem Foto von **%2$s** ein Herz gegeben.</string>
-    <string name="activity_heart_two">**%1$s** und **%2$s** haben deinem Foto von **%3$s** ein Herz gegeben.</string>
+    <string name="activity_heart_one">**%1$s** mag dein Foto von **%2$s**.</string>
+    <string name="activity_heart_two">**%1$s** und **%2$s** mögen dein Foto von **%3$s**.</string>
     <plurals name="activity_heart_many">
-        <item quantity="one">**%1$s** und **%2$d weitere Person** haben deinem Foto von **%3$s** ein Herz gegeben.</item>
-        <item quantity="other">**%1$s** und **%2$d weitere** haben deinem Foto von **%3$s** ein Herz gegeben.</item>
+        <item quantity="one">**%1$s** und **%2$d weitere Person** mögen dein Foto von **%3$s**.</item>
+        <item quantity="other">**%1$s** und **%2$d weitere** mögen dein Foto von **%3$s**.</item>
     </plurals>
-    <string name="likes_you_liked">Du hast diesem Foto ein Herz gegeben</string>
-    <string name="likes_note_like">Dieser Notiz ein Herz geben</string>
-    <string name="likes_note_you_liked">Du hast dieser Notiz ein Herz gegeben</string>
-    <string name="likes_like">Dieses Foto mit einem Herz bedenken</string>
+    <string name="likes_you_liked">Dir gefällt dieses Foto</string>
+    <string name="likes_note_like">Diese Notiz liken</string>
+    <string name="likes_note_you_liked">Dir gefällt diese Notiz</string>
+    <string name="likes_like">Dieses Foto liken</string>
     <string name="likes_you">Du</string>
     <plurals name="likes_hearts">
-        <item quantity="one">%1$d Herz</item>
-        <item quantity="other">%1$d Herzen</item>
+        <item quantity="one">%1$d Like</item>
+        <item quantity="other">%1$d Likes</item>
     </plurals>
     <plurals name="likes_see_who">
-        <item quantity="one">%1$d Herz. Sieh, wer ein Herz gegeben hat</item>
-        <item quantity="other">%1$d Herzen. Sieh, wer ein Herz gegeben hat</item>
+        <item quantity="one">%1$d Like. Sieh dir an, wem das gefällt</item>
+        <item quantity="other">%1$d Likes. Sieh dir an, wem das gefällt</item>
     </plurals>
     <string name="search_lane_top">Top-Ergebnisse</string>
     <string name="search_lane_places">Orte</string>

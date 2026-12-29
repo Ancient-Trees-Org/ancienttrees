@@ -1,0 +1,68 @@
+{
+  "city": "Barneveld",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The oldest bald cypress in the Netherlands, by the national register's account, stands next to a car park. In the 1790s this was probably the garden of the minister Jacobus Mensinga, and a mayor of Barneveld later wrote that Mensinga had planted it with, among other things, cedars. That name was then also used for bald cypresses, which is why the tree is dated to about 1793.",
+  "meta_description": "The Minister's Cypress in Barneveld: a bald cypress, roughly 225 to 275 years old.",
+  "question_meta": "The Minister's Cypress in Barneveld: a bald cypress, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Barneveld is the Minister's Cypress. It is a bald cypress, roughly 225 to 275 years old.",
+  "question_context": "The Minister's Cypress stands at this address: Nieuwe Markt, by the car park of the Veluwehal, Barneveld. Free, on a lawn beside the car park. The bald cypress comes from the swamps of the south-eastern United States. It is a conifer that drops its needles in winter, after they have turned rust brown. In wet ground it can push up woody knees from its roots. An inspector last visited the Minister's Cypress in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "bvd_001",
+  "faq": [
+    {
+      "q": "Can you visit the Minister's Cypress?",
+      "a": "Free, on a lawn beside the car park."
+    },
+    {
+      "q": "How do you recognise the Minister's Cypress?",
+      "a": "You can recognise it by its soft needles, which turn rust brown and fall in autumn, and by the trunk, 5.12 metres round. It stands on the grass between the Veluwehal and the car park."
+    }
+  ],
+  "hero_tree_id": "bvd_001",
+  "trees": [
+    {
+      "id": "bvd_001",
+      "name": "The Minister's Cypress",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "roughly 225 to 275 years",
+      "age_min": 226,
+      "age_max": 276,
+      "age_basis": "source",
+      "girth_cm": 512,
+      "height_m": 23,
+      "location": {
+        "address": "Nieuwe Markt, by the car park of the Veluwehal, Barneveld",
+        "latitude": 52.14166,
+        "longitude": 5.584928,
+        "neighbourhood": "Barneveld, Gelderland"
+      },
+      "story": "The oldest bald cypress in the Netherlands, by the national register's account, stands next to a car park. In the 1790s this was probably the garden of the minister Jacobus Mensinga, and a mayor of Barneveld later wrote that Mensinga had planted it with, among other things, cedars. That name was then also used for bald cypresses, which is why the tree is dated to about 1793.\n\nIt is 5.12 metres round and 23 metres high, and was in good health at its check in August 2025.",
+      "how_to_recognise": "You can recognise it by its soft needles, which turn rust brown and fall in autumn, and by the trunk, 5.12 metres round. It stands on the grass between the Veluwehal and the car park.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682661&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682661&outFields=*&f=json"
+      },
+      "access": "Free, on a lawn beside the car park.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, when the needles turn rust brown"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1682661, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1682661, status 3 (monumental, not dead). Last inspected 2025-08-06, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

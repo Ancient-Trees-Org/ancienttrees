@@ -1,10 +1,30 @@
 # LOG
 
-## 2026-12-29 session: 33 trees from the Dutch national register are ready, none is live
+## 2026-12-29 session: 33 trees from the Dutch national register are live, app first
 
-- **Nothing changed on the product.** 33 trees in 31 places wait for Hidde's look (data/research/netherlands-dec29-notes.md), app first, without photographs. Preflight passed with them in place, then they were taken out again.
+- **New: 33 Dutch trees**, 28 of the places new, chosen for a story to tell: the oak through the roof in Breklenkamp, the beech that swallowed a grave in Oude Pekela, the buried oak of Appelscha. No photographs yet. Hidde saw the list first: "ja zet de 33 bomen live".
+- **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
+- **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
 - **The register marks its dead trees** in a status number our file never explained. It does now.
-- **A mail to the national Bomenstichting** about the use of the register waits as a draft. They were asked once before, on 16 August, and no answer is on record.
+
+## 2026-12-29 session: Activity shows your new trees, and "like" instead of "give a heart"
+
+- **Found by a reader**: "2 trees you added are on the map" opened Activity, and Activity had no trees in it. With Activity already open the tap looked like it did nothing.
+- **In the next app builds and on the website**: Activity has a row per tree, "Your tree X is on the map", with its photograph; a tap opens the tree. Activity refreshes when the app comes back with it open, and a tap no longer puts a second Activity over the first.
+- **For apps already installed**: a notification about several trees now opens the first of them instead of a list without trees.
+- **"Like" everywhere** (Hidde): "Sanne liked your photo of X", "2 likes", "See who liked it", in every language, on web, iPhone, Android and in the weekly mail. The heart stays as the icon.
+- One face in Activity now stands at the same left edge in every row.
+- **Waits for Hidde**: paste supabase/activity-trees.sql once. Until then Activity works as before, without the tree rows.
+
+## 2026-12-29 reader judge: first photographs for the Canterbury baobab plane and the Rome magnolia
+
+- **Two trees that had no photograph now have one, from readers in the app.** The Cathedral Precincts Baobab Plane in Canterbury (cbt_003): the swollen trunk in winter, with the Cathedral's "The Plane Tree" board at its foot. Its approximate pin moved 70 m to the photograph's GPS and is now confirmed. The Magnolia of Via Corsini in Rome (rom_017): the whole evergreen crown over the street. Its confirmed pin stays.
+- The Cathedral's board is copied into cbt_003's `verify_notes` and named as a source. It says at least three of the city's seven baobab planes were planted in the early 1800s by William Masters, but not which three, so the story is unchanged.
+- **Mails not sent yet**: this session had no mail credentials. The photo-live mail for both readers waits in data/photo-live-mailed.json (the Canterbury reader is also inside the 7-day gap). The next run with credentials sends them. The apps' status was written back to Supabase.
+- One new note, on the Petaluma pepper tree ("Heritage Tree"), was read and marked seen. It is the claim the session above already checked against the city's register, so nothing changed.
+- The 12 leads in data/leads/_sightings.json marked `lead` with no hold are all `mine` (our own account's photographs), which a run never publishes. They were left as they are.
+- The Petaluma tree's titles are now in the app's eight languages.
+- Empty: copyright notices, reports, note checks, readers' edits, feedback. reader_backlog `--unjudged` showed 0 at the start and the end.
 
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 

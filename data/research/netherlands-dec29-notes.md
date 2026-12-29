@@ -1,9 +1,7 @@
-# The best of the Dutch national register (2026-12-29), staged, not published
+# The best of the Dutch national register (2026-12-29), live on 2026-12-29
 
 33 trees in netherlands-dec29-written.json, 28 new places in -places.json, titles in -titles.json.
-Hidde sees the list first. After his yes: `python3 scripts/build_netherlands_2026_12_29.py`, then
-`python3 scripts/tree_titles.py --apply data/research/netherlands-dec29-titles.json`, then preflight.
-If Venlo gained a tree meanwhile, vnl_008 needs the next free number in both files.
+Hidde saw the list and said yes. Merged by scripts/build_netherlands_2026_12_29.py.
 
 ## How they were chosen
 16,094 rows; 1,649 single, open to visitors, not private, with a history and 60 m from ours; 1,433 of

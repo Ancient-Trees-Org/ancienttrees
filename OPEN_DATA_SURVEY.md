@@ -453,8 +453,8 @@ exists and costs nothing: we are already corresponding with Bomenstichting
 Amsterdam, who wrote in this week to correct two of our own pages. Ask them.
 Until an answer arrives this stays a lead list, exactly as before.
 
-**2026-12-29:** the national Bomenstichting was asked on 2026-08-16 and no answer is on
-record. A new, shorter question waits for Hidde in drafts/bomenstichting-register-2026-12-29.md.
+**2026-12-29, settled:** the register is used with the Bomenstichting named as source, as its
+catalogue asks and as RULINGS.md records since 2026-08-18; the "do not import" above is history.
 The live layer also gives girth, height, species and `Laatste_waarneming` per tree, and
 its inspection layer the condition on that date, which is a life check for nearly every row.
 

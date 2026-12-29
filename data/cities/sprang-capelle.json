@@ -1,0 +1,61 @@
+{
+  "city": "Sprang-Capelle",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This was the only willow left standing after the battle for the Kapelsche Veer. In the winter of 1944 to 1945 about a thousand Allied and German soldiers fell here in the fight for a ferry crossing. The holes the war left in its trunk were repaired. It is now 5.45 metres round, one of the thickest weeping willows in the province, and stands beside the memorial.",
+  "meta_description": "The Willow of the Kapelsche Veer in Sprang-Capelle: a golden weeping willow, roughly 120 years old.",
+  "question_meta": "The Willow of the Kapelsche Veer in Sprang-Capelle: a golden weeping willow, roughly 120 years old.",
+  "question_answer": "The oldest tree on our map in Sprang-Capelle is the Willow of the Kapelsche Veer. It is a golden weeping willow, roughly 120 years old.",
+  "question_context": "The Willow of the Kapelsche Veer stands at this address: Veerweg, by the war memorial at the Kapelsche Veer, Sprang-Capelle. Free, beside the war memorial on the Veerweg. The golden weeping willow is a cross between the white willow and a weeping willow from China. Its hanging twigs turn bright yellow towards spring. Willows grow quickly and break easily, and they rarely reach a hundred years. An inspector last visited the Willow of the Kapelsche Veer in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "kpv_001",
+  "faq": [
+    {
+      "q": "Can you visit the Willow of the Kapelsche Veer?",
+      "a": "Free, beside the war memorial on the Veerweg."
+    },
+    {
+      "q": "How do you recognise the Willow of the Kapelsche Veer?",
+      "a": "You can recognise it by its hanging yellow twigs and thick trunk, 5.45 metres round. It is the largest of the willows beside the war memorial."
+    }
+  ],
+  "hero_tree_id": "kpv_001",
+  "trees": [
+    {
+      "id": "kpv_001",
+      "name": "The Willow of the Kapelsche Veer",
+      "species": "Golden Weeping Willow (Salix x sepulcralis)",
+      "age_estimate": "roughly 120 years",
+      "age_min": 116,
+      "age_max": 126,
+      "age_basis": "source",
+      "girth_cm": 545,
+      "height_m": 10,
+      "location": {
+        "address": "Veerweg, by the war memorial at the Kapelsche Veer, Sprang-Capelle",
+        "latitude": 51.714053,
+        "longitude": 4.983207,
+        "neighbourhood": "Waalwijk, North Brabant"
+      },
+      "story": "This was the only willow left standing after the battle for the Kapelsche Veer. In the winter of 1944 to 1945 about a thousand Allied and German soldiers fell here in the fight for a ferry crossing.\n\nThe holes the war left in its trunk were repaired. It is now 5.45 metres round, one of the thickest weeping willows in the province, and stands beside the memorial.",
+      "how_to_recognise": "You can recognise it by its hanging yellow twigs and thick trunk, 5.45 metres round. It is the largest of the willows beside the war memorial.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681362&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681362&outFields=*&f=json"
+      },
+      "access": "Free, beside the war memorial on the Veerweg.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1681362, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1681362, status 3 (monumental, not dead). Last inspected 2025-08-15, condition: Goed. Planted band 1900-1910. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

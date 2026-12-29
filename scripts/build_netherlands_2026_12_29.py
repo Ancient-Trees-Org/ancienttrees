@@ -2,8 +2,7 @@
 
     python3 scripts/build_netherlands_2026_12_29.py [--check]
 
-STAGED, NOT RUN: Hidde sees the list first (2026-12-29). After his yes: run this,
-then tree_titles.py --apply data/research/netherlands-dec29-titles.json.
+Hidde saw the list and said yes (2026-12-29). The titles go in through tree_titles.py.
 Reads data/research/netherlands-dec29-written.json and -places.json. APP FIRST
 (findable.py). Re-runnable: a tree already in its place is left alone.
 """

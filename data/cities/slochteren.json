@@ -1,0 +1,61 @@
+{
+  "city": "Slochteren",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The thickest oak in the province of Groningen is really two. Both were planted at the same time, so close together that they grew into one trunk, now 6.5 metres round. They date from the eighteenth century and stand in the park of the Fraeylemaborg, a manor house that is more than seven hundred years old. About ten metres up is an old wound where woodpeckers have made their holes.",
+  "meta_description": "The Twin Oak of the Fraeylemaborg in Slochteren: a pedunculate oak, roughly 225 to 275 years old.",
+  "question_meta": "The Twin Oak of the Fraeylemaborg in Slochteren: a pedunculate oak, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Slochteren is the Twin Oak of the Fraeylemaborg. It is a pedunculate oak, roughly 225 to 275 years old.",
+  "question_context": "The Twin Oak of the Fraeylemaborg stands at this address: South side of the Fraeylemaborg estate, Hoofdweg 30, Slochteren. Free, beside a path in the park of the Fraeylemaborg. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Twin Oak of the Fraeylemaborg in May 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "slx_001",
+  "faq": [
+    {
+      "q": "Can you visit the Twin Oak of the Fraeylemaborg?",
+      "a": "Free, beside a path in the park of the Fraeylemaborg."
+    },
+    {
+      "q": "How do you recognise the Twin Oak of the Fraeylemaborg?",
+      "a": "You can recognise it by its double trunk, two oaks grown into one, 6.5 metres round. It stands on the south side of the park, beside the path."
+    }
+  ],
+  "hero_tree_id": "slx_001",
+  "trees": [
+    {
+      "id": "slx_001",
+      "name": "The Twin Oak of the Fraeylemaborg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 225 to 275 years",
+      "age_min": 226,
+      "age_max": 276,
+      "age_basis": "source",
+      "girth_cm": 650,
+      "height_m": 20,
+      "location": {
+        "address": "South side of the Fraeylemaborg estate, Hoofdweg 30, Slochteren",
+        "latitude": 53.214655,
+        "longitude": 6.809423,
+        "neighbourhood": "Midden-Groningen, Groningen"
+      },
+      "story": "The thickest oak in the province of Groningen is really two. Both were planted at the same time, so close together that they grew into one trunk, now 6.5 metres round.\n\nThey date from the eighteenth century and stand in the park of the Fraeylemaborg, a manor house that is more than seven hundred years old. About ten metres up is an old wound where woodpeckers have made their holes. Around 2024 a heavy limb came down on a calm sunny day, but the oak is still in good condition.",
+      "how_to_recognise": "You can recognise it by its double trunk, two oaks grown into one, 6.5 metres round. It stands on the south side of the park, beside the path.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1689478&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1689478&outFields=*&f=json"
+      },
+      "access": "Free, beside a path in the park of the Fraeylemaborg.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1689478, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1689478, status 3 (monumental, not dead). Last inspected 2026-05-16, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category stichting.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -14,6 +14,22 @@ final class PushTests: XCTestCase {
         XCTAssertEqual(Push.route("/lisbon#tree=lis_044", lookup: lookup), .tree("lis_044"))
     }
 
+    /// Two trees in one notification: Activity lists both. An older sender sends no list.
+    func testSeveralNewTreesOpenTheListOfThem() {
+        XCTAssertEqual(Push.link(["link": "/lisbon#tree=lis_044", "list": "/activity"]), "/activity")
+        XCTAssertEqual(Push.link(["link": "/lisbon#tree=lis_044"]), "/lisbon#tree=lis_044")
+        XCTAssertEqual(Push.link([:]), "/activity")
+    }
+
+    /// The server's tree row is a tree, never "A visitor liked your photo".
+    func testATreeOfYoursIsItsOwnRow() throws {
+        let json = #"[{"kind":"tree","photo_id":null,"tree_id":"lis_044","hearts":0,"latest_at":"2026-12-29T12:00:00Z","names":[],"avatars":[],"is_new":true,"user_id":null,"following":null,"tree_name":"Old Oak","tree_url":"/lisbon#tree=lis_044","tree_photo":null}]"#
+        let r = try XCTUnwrap(JSONDecoder().decode([ActivityStore.Row].self, from: Data(json.utf8)).first)
+        XCTAssertTrue(r.isTree)
+        XCTAssertFalse(r.isFollow)
+        XCTAssertEqual([r.id, r.tree_name], ["t-lis_044", "Old Oak"])
+    }
+
     /// A tree the phone has not heard of is nil, never its city: the app then
     /// asks for the new list, and only then falls back to Activity.
     func testAnUnknownTreeIsNotItsCity() {

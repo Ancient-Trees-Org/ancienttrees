@@ -1,0 +1,61 @@
+{
+  "city": "Almere",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The oldest tree in Almere is older than the city, and older than the land under it. This plane stood for about eighty years on the market square of Valkenswaard in Brabant, in front of the church. The story goes that the priest saved it from being cut for firewood in the war. When that square was rebuilt in 2004 the tree had to go.",
+  "meta_description": "The Homerus Plane in Almere: a london plane, roughly 100 to 115 years old.",
+  "question_meta": "The Homerus Plane in Almere: a london plane, roughly 100 to 115 years old.",
+  "question_answer": "The oldest tree on our map in Almere is the Homerus Plane. It is a london plane, roughly 100 to 115 years old.",
+  "question_context": "The Homerus Plane stands at this address: Homerusplein, Almere Poort, Almere. Free, on a public square. The London plane is a cross between the oriental plane and the American sycamore. It sheds its bark in flakes, which leaves pale patches on the trunk, and its seed balls hang on through the winter. It copes well with hard pruning and paved squares, which is why so many Dutch towns have one. An inspector last visited the Homerus Plane in August 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "alm_001",
+  "faq": [
+    {
+      "q": "Can you visit the Homerus Plane?",
+      "a": "Free, on a public square."
+    },
+    {
+      "q": "How do you recognise the Homerus Plane?",
+      "a": "You can recognise it by its size: it is by far the largest tree on the Homerusplein, 19 metres high with a trunk 3.5 metres round."
+    }
+  ],
+  "hero_tree_id": "alm_001",
+  "trees": [
+    {
+      "id": "alm_001",
+      "name": "The Homerus Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "roughly 100 to 115 years",
+      "age_min": 100,
+      "age_max": 116,
+      "age_basis": "source",
+      "girth_cm": 350,
+      "height_m": 19,
+      "location": {
+        "address": "Homerusplein, Almere Poort, Almere",
+        "latitude": 52.356904,
+        "longitude": 5.153646,
+        "neighbourhood": "Almere Poort, Flevoland"
+      },
+      "story": "The oldest tree in Almere is older than the city, and older than the land under it. This plane stood for about eighty years on the market square of Valkenswaard in Brabant, in front of the church. The story goes that the priest saved it from being cut for firewood in the war.\n\nWhen that square was rebuilt in 2004 the tree had to go. It spent ten years at a nursery in Sint-Oedenrode and was brought here by special transport in December 2014.",
+      "how_to_recognise": "You can recognise it by its size: it is by far the largest tree on the Homerusplein, 19 metres high with a trunk 3.5 metres round.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696903&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696903&outFields=*&f=json"
+      },
+      "access": "Free, on a public square.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1696903, status 3 (monumental, not dead). Last inspected 2025-08-03, condition: Goed. Planted band 1910-1920. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
