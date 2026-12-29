@@ -242,6 +242,129 @@
         "name": "Rigas dizkoku datubaze (Riga City Council, locally significant protected trees, binding regulations No. 154), no. 1629",
         "url": null
       }
+    },
+    {
+      "id": "rig_006",
+      "name": "The Ozolaine Oak of Sarkandaugava",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 613,
+      "location": {
+        "address": "Sarkandaugava, Riga, Latvia",
+        "latitude": 56.986631,
+        "longitude": 24.135493,
+        "neighbourhood": "Sarkandaugava"
+      },
+      "story": "Between the blocks of flats of Sarkandaugava stands an oak more than six metres round. The grass around it is open to everybody.",
+      "how_to_recognise": "You can recognise it by its huge trunk on the grass between the flats. It stands a few steps from two footpaths.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1366280)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1366280",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on open grass beside the footpaths.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1366280, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "rig_007",
+      "name": "The Great Pine of Mežaparks",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 347,
+      "height_m": 28,
+      "location": {
+        "address": "Mežaparks, Riga, Latvia",
+        "latitude": 57.007117,
+        "longitude": 24.153933,
+        "neighbourhood": "Mežaparks"
+      },
+      "story": "Mežaparks is Riga's suburb in the pines, and this is its giant. It is three and a half metres round and 28 metres tall, and a woodland path runs right past it.",
+      "how_to_recognise": "You can recognise it by its trunk, much thicker than the pines around it. It stands beside a path in the Mežaparks woods.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 354667)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 354667",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, four metres from a woodland path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 354667, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "rig_008",
+      "name": "The Ginkgo by the City Canal",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "not documented",
+      "girth_cm": 291,
+      "location": {
+        "address": "City canal park, Raiņa bulvāris, Riga, Latvia",
+        "latitude": 56.950383,
+        "longitude": 24.114884,
+        "neighbourhood": "City canal park"
+      },
+      "story": "A ginkgo almost three metres round, in the park along Riga's city canal, a short walk from the National Opera. In autumn its fan-shaped leaves turn clear yellow.",
+      "how_to_recognise": "You can recognise it by its small fan-shaped leaves. It stands beside the path near the Timma footbridge over the canal.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1223263)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1223263",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside a path in the canal park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1223263, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

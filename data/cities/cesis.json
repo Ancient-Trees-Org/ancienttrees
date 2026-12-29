@@ -1,0 +1,184 @@
+{
+  "city": "Cēsis",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Cēsis is an old castle town at the edge of Gauja National Park. The mightiest tree of the park, the Kvēpene Oak, stands six kilometres away. Around the town also grow a pine that a Swedish king is said to have planted upside down, and great oaks at Ungurmuiža and Līgatne. All four stand in or near the hills of the national park, west and south of the town.",
+  "meta_description": "The mightiest oak of Gauja National Park and an upside-down pine near Cēsis.",
+  "question_meta": "The mightiest oak of Gauja National Park and an upside-down pine near Cēsis.",
+  "question_answer": "The Kvēpene Oak is the mightiest tree in Gauja National Park, with a crown of 28 by 30 metres.",
+  "question_context": "The oak and the castle hill of Kvēpene make one walk. The Swedish Pine of Āraiši stands beside a road, close to the windmill and the lake castle. Ungurmuiža is an old wooden manor with paths around it. In figures, the Kvēpene Oak measures 6.66 metres round. The Valdens Oak of Ungurmuiža measures 5.77 metres round. The Ķiguri Oak measures 6.87 metres round and 20 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+    {
+      "q": "What is the upside-down pine of Āraiši?",
+      "a": "A low pine with branches like roots. The story says Charles XII of Sweden planted it with its roots in the air."
+    }
+  ],
+  "hero_tree_id": "css_001",
+  "trees": [
+    {
+      "id": "css_001",
+      "name": "The Kvēpene Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 666,
+      "location": {
+        "address": "Kvēpene, Raiskums parish, Cēsis, Latvia",
+        "latitude": 57.276942,
+        "longitude": 25.18139,
+        "neighbourhood": "Kvēpene"
+      },
+      "story": "The mightiest tree in Gauja National Park, with a crown that spreads 28 by 30 metres. It took over that place when the older Kalnalkšņi oak died. Beside it rises the wooded castle hill of Kvēpene.",
+      "how_to_recognise": "You can recognise it by its huge, wide crown in the open. It stands beside the path at the Kvēpene castle hill.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1399695)",
+        "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE",
+        "https://lv.wikipedia.org/wiki/Kv%C4%93penes_di%C5%BEozols"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1399695",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on the path in Gauja National Park, about six kilometres from Cēsis.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1399695, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-09-10. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "css_002",
+      "name": "The Swedish Pine of Āraiši",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Āraiši, Drabeši parish, Cēsis, Latvia",
+        "latitude": 57.250144,
+        "longitude": 25.271707,
+        "neighbourhood": "Āraiši"
+      },
+      "story": "The story goes that Charles XII of Sweden planted this pine upside down, with its roots in the air. Its branches do look like a tangle of roots. The king really did pass through Āraiši in the summer of 1701.",
+      "how_to_recognise": "You can recognise it by its low, tangled crown that looks like roots. It stands beside the old road to Cēsis, about 150 metres north of the windmill.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1382078)",
+        "https://lv.wikipedia.org/wiki/%C4%80rai%C5%A1u_Zviedru_priede"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1382078",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside the road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1382078, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2021-06-18. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "css_003",
+      "name": "The Valdens Oak of Ungurmuiža",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 577,
+      "location": {
+        "address": "Ungurmuiža, Raiskums parish, Cēsis, Latvia",
+        "latitude": 57.362794,
+        "longitude": 25.090233,
+        "neighbourhood": "Ungurmuiža"
+      },
+      "story": "This oak stands among the old manor buildings of Ungurmuiža, close to the granary. It is almost six metres round, and the path runs right beside the trunk.",
+      "how_to_recognise": "You can recognise it by its thick trunk right on the path. It stands about 40 metres from the old granary.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1393994)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1393994",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "On the path through the manor grounds. Check the manor's opening hours before you go.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1393994, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-09-10. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "css_004",
+      "name": "The Ķiguri Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 687,
+      "height_m": 20,
+      "location": {
+        "address": "Ķiguri, Līgatne parish, Cēsis, Latvia",
+        "latitude": 57.136223,
+        "longitude": 25.086411,
+        "neighbourhood": "Ķiguri"
+      },
+      "story": "An oak nearly seven metres round in the hills east of Līgatne. A country track runs past it at eleven metres, and it stands 20 metres tall.",
+      "how_to_recognise": "You can recognise it by its broad trunk beside the track. It stands near the Ķiguri farm in the parish of Līgatne.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 954384)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 954384",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the country track, eleven metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 954384, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-09-10. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

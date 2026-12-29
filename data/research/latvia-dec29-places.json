@@ -1,0 +1,529 @@
+{
+ "tukums": {
+  "city": "Tukums",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "The thickest tree in Latvia and the Baltic states stands near Tukums, an oak at Kaive that is ten and a half metres round. The largest yew in the country grows beside the manor house of Zentene, and the thickest wild pear stands in the small town of Kandava. You need a car or a bicycle to see all three.",
+  "meta_description": "The thickest oak in the Baltic states, Latvia's largest yew and its thickest wild pear, near Tukums.",
+  "question_meta": "The thickest oak in the Baltic states, Latvia's largest yew and its thickest wild pear, near Tukums.",
+  "question_answer": "Start with the Senči Oak of Kaive, the thickest tree in Latvia and the Baltic states.",
+  "question_context": "Kaive lies north of Tukums, with a car park beside the oak. Zentene is a village with a manor park, further west. In Kandava the wild pear stands right beside a street. In figures, the Senči Oak of Kaive measures 10.53 metres round and 18.4 metres tall. The Great Yew of Zentene measures 2.90 metres round. The Wild Pear of Kandava measures 2.98 metres round and 9 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+   {
+    "q": "Where is the thickest tree in Latvia?",
+    "a": "At Kaive, in the parish of Sēme near Tukums. There is a car park and an information stand close to the oak."
+   }
+  ],
+  "hero_tree_id": "tkm_001"
+ },
+ "dundaga": {
+  "city": "Dundaga",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Dundaga is a village in the forests of northern Courland, with a castle in the middle. In the village stands the Money Oak. Out in the fields and woods grow an oak more than nine metres round and a lime of almost seven metres. Two of the three take a drive and a short walk, and the third stands beside a village footpath.",
+  "meta_description": "Three giants around Dundaga in Latvia, among them an oak 9.6 metres round.",
+  "question_meta": "Three giants around Dundaga in Latvia, among them an oak 9.6 metres round.",
+  "question_answer": "The Rīgzemji Oak, north of Dundaga, was the third thickest oak in Latvia in 2022.",
+  "question_context": "The Money Oak is a short walk through the village. The Rīgzemji Oak stands in the fields near the edge of the Slītere forest, and the lime grows in the woods to the south. In figures, the Rīgzemji Oak measures 9.64 metres round. The Grīvas Lime measures 6.90 metres round and 22 metres tall. The Money Oak of Dundaga measures 5.46 metres round and 21 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+   {
+    "q": "Can I walk to a great tree in Dundaga itself?",
+    "a": "Yes. The Money Oak stands beside a footpath in the village."
+   }
+  ],
+  "hero_tree_id": "dug_001"
+ },
+ "talsi": {
+  "city": "Talsi",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Talsi is a small town on hills around two lakes. Beside a road out of town stands a North American red oak, and an ash of almost six metres round grows towards Stende. Around the town lie a manor park with a great spruce and, near Sabile, the open-air art museum of Pedvāle with its beech. Four trees, four species, and no two of them in the same place.",
+  "meta_description": "A great beech, ash, red oak and spruce around Talsi in Latvia.",
+  "question_meta": "A great beech, ash, red oak and spruce around Talsi in Latvia.",
+  "question_answer": "The beech at Pedvāle, near Sabile, is 30 metres tall and more than five metres round.",
+  "question_context": "The red oak is the easiest to reach, right beside the road at Talsi. For the beech you drive to Pedvāle, across the river Abava from Sabile. The spruce stands in the park of the ruined manor of Īve. In figures, the Great Beech of Pedvāle measures 5.17 metres round and 30 metres tall. The Vīceži Ash measures 5.92 metres round and 23 metres tall. The Red Oak of Talsi measures 3.68 metres round and 26 metres tall. The Spruce of Īve measures 4.00 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "Which great tree is closest to Talsi?",
+    "a": "The red oak, on the road from Talsi towards Šķēde."
+   }
+  ],
+  "hero_tree_id": "tll_001"
+ },
+ "kuldiga": {
+  "city": "Kuldīga",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Kuldīga is known for its old town and its wide waterfall. In the country around it stand an oak of almost nine metres round, a wild apple of more than 300 years by one estimate, and a silver fir of 41 metres in the manor park of Īvande. The names of the oak and the apple come from the farms beside them, as with most great trees in Latvia.",
+  "meta_description": "An 8.7 metre oak, an ancient wild apple and a 41 metre silver fir near Kuldīga.",
+  "question_meta": "An 8.7 metre oak, an ancient wild apple and a 41 metre silver fir near Kuldīga.",
+  "question_answer": "The Upati Oak, in the parish of Pelči, is 8.7 metres round and still comes into leaf.",
+  "question_context": "All three stand outside the town. The silver fir is in a manor park with paths. The oak and the wild apple stand in open farmland and are seen from the lanes. In figures, the Upati Oak measures 8.70 metres round. The Wild Apple of Ciemgaļi measures 3.70 metres round and 12 metres tall. The Silver Fir of Īvande measures 4.77 metres round and 41 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+   {
+    "q": "What is the tallest great tree near Kuldīga?",
+    "a": "The silver fir of Īvande, 41 metres tall, planted around 1840."
+   }
+  ],
+  "hero_tree_id": "kld_001"
+ },
+ "ventspils": {
+  "city": "Ventspils",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ventspils is a port on the Baltic coast. In town you can walk past a Norway maple of almost six metres round and two great horse chestnuts. Inland stand a lime beside the church of Landze, a birch of rare size near Puze and the Aļļi Pine above the river Stende. The town trees are an easy walk, the others ask for a drive.",
+  "meta_description": "A giant maple, horse chestnut, lime, pine and birch in and around Ventspils.",
+  "question_meta": "A giant maple, horse chestnut, lime, pine and birch in and around Ventspils.",
+  "question_answer": "The maple near Jubilejas iela is almost six metres round and stands on public green in town.",
+  "question_context": "The maple and the horse chestnut are a few minutes apart on foot. For the lime, the birch and the pine you need a car. The pine takes a walk through the woods along the Stende. In figures, the Norway Maple of Ventspils measures 5.96 metres round and 19 metres tall. The Horse Chestnut of Kuldīgas iela measures 5.34 metres round and 18 metres tall. The Church Lime of Landze measures 7.35 metres round and 19 metres tall. The Aļļi Pine measures 4.50 metres round and 25.5 metres tall. The Birch of Puze measures 3.90 metres round and 23 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres.",
+  "faq": [
+   {
+    "q": "Which great trees can I walk to in Ventspils?",
+    "a": "The Norway maple near Jubilejas iela and the horse chestnut on Kuldīgas iela, close to each other."
+   }
+  ],
+  "hero_tree_id": "vnt_001"
+ },
+ "aizpute": {
+  "city": "Aizpute",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Aizpute is a small old town in Courland. The largest copper beech in Latvia grows here, in a courtyard beside a playground. In the country around it stand Charlotte's Oak at Vecpils and the ash of Bakūze manor. Each tells a different story, of a town, a farm and a manor. The hills around Aizpute are quiet farmland with small roads.",
+  "meta_description": "Latvia's largest copper beech, in a courtyard in Aizpute, and two giants nearby.",
+  "question_meta": "Latvia's largest copper beech, in a courtyard in Aizpute, and two giants nearby.",
+  "question_answer": "The copper beech at Jāņa iela 4 is the largest in Latvia, more than five metres round.",
+  "question_context": "The beech is in the town itself. Vecpils lies towards Durbe and Bakūze lies in the hills of Embūte, so you need a car for the other two. In figures, the Copper Beech of Aizpute measures 5.13 metres round and 17 metres tall. Charlotte's Oak of Vecpils measures 4.74 metres round and 25 metres tall. The Ash of Bakūze Manor measures 5.20 metres round and 28 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+   {
+    "q": "Where is Latvia's largest copper beech?",
+    "a": "In the courtyard at Jāņa iela 4 in Aizpute."
+   }
+  ],
+  "hero_tree_id": "azp_001"
+ },
+ "liepaja": {
+  "city": "Liepāja",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Liepāja is a city on the Baltic coast, between the sea and a lake. A Manchurian walnut from the far side of Asia grows on the green by the Rose Square. South-east of the city, the forest park of Kalēti has one of the thickest beeches in Latvia. One is a city tree beside a footpath, the other stands beside a trail in the woods.",
+  "meta_description": "A Manchurian walnut in the centre of Liepāja and a giant beech at Kalēti.",
+  "question_meta": "A Manchurian walnut in the centre of Liepāja and a giant beech at Kalēti.",
+  "question_answer": "The Manchurian walnut by the Rose Square is nearly 3.8 metres round.",
+  "question_context": "The walnut is in the centre, between footpaths. Kalēti is a village about 50 kilometres by road from the city, and a trail runs past the beech. In figures, the Manchurian Walnut of Liepāja measures 3.79 metres round and 18 metres tall. The Great Beech of Kalēti measures 5.07 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "What kind of walnut grows by the Rose Square?",
+    "a": "A Manchurian walnut, a species from north-east Asia."
+   }
+  ],
+  "hero_tree_id": "lpj_001"
+ },
+ "saldus": {
+  "city": "Saldus",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "In Saldus the path through Kalnsētas park runs along the Oak of Love. Outside the town stand the Sacrifice Oak on the nature trail of Satiķi and a tall silver maple in the manor park of Lielauce. Each of the three has a path beside it, which is rare for great trees in Latvia. Most of them stand on farms.",
+  "meta_description": "The Oak of Love in Saldus, the Sacrifice Oak of Satiķi and a great silver maple.",
+  "question_meta": "The Oak of Love in Saldus, the Sacrifice Oak of Satiķi and a great silver maple.",
+  "question_answer": "The Oak of Love stands right on the path in Kalnsētas park.",
+  "question_context": "All three stand beside a path that anyone may walk. Satiķi lies north of Saldus and Lielauce to the south-east. In figures, the Oak of Love in Saldus measures 5.24 metres round and 24 metres tall. The Sacrifice Oak of Satiķi measures 6.72 metres round. The Silver Maple of Lielauce measures 4.70 metres round and 28.6 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "Where is the Oak of Love in Saldus?",
+    "a": "In Kalnsētas park, right on the path."
+   }
+  ],
+  "hero_tree_id": "sld_001"
+ },
+ "jurmala": {
+  "city": "Jūrmala",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Jūrmala is Latvia's long seaside resort, west of Riga. In the park of its old spa, Ķemeri, grows a butternut from North America. Further along the coast a great pine stands between the houses of Bigauņciems. Both can be seen from a path or a road, and the beach is never far away. It makes an easy day out from Riga.",
+  "meta_description": "A butternut in the spa park of Ķemeri and a great pine on the coast.",
+  "question_meta": "A butternut in the spa park of Ķemeri and a great pine on the coast.",
+  "question_answer": "The butternut of Ķemeri is more than four metres round and stands in the spa park.",
+  "question_context": "Ķemeri has a railway station on the line from Riga, and the park is a walk away. Bigauņciems lies on the coast road just west of Jūrmala. In figures, the Butternut of Ķemeri measures 4.36 metres round. The Great Pine of Bigauņciems measures 3.50 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Where is the great butternut of Jūrmala?",
+    "a": "In the park at Ķemeri, near the old hotel."
+   }
+  ],
+  "hero_tree_id": "jrm_001"
+ },
+ "carnikava": {
+  "city": "Carnikava",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Carnikava lies on the coast north of Riga, where the river Gauja reaches the sea. A path here passes one of the thickest pines on Latvia's register, more than four and a half metres round. Most of the great pines of Latvia stand deep in the woods, so a giant with a path at its foot is good news for a walker. You can stand right beside the bark.",
+  "meta_description": "One of the thickest pines in Latvia, beside a path in Carnikava.",
+  "question_meta": "One of the thickest pines in Latvia, beside a path in Carnikava.",
+  "question_answer": "The great pine of Carnikava is more than four and a half metres round.",
+  "question_context": "The pine has no name in the register and we found no story about it. The trunk itself is the reason to go. The path passes two metres from it. In figures, the Great Pine of Carnikava measures 4.54 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Can I walk up to the pine of Carnikava?",
+    "a": "Yes, a public path passes two metres from the trunk."
+   }
+  ],
+  "hero_tree_id": "cvk_001"
+ },
+ "iecava": {
+  "city": "Iecava",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Iecava is a small town on the road from Riga to Bauska. Beside one of its streets stands an oak with two names, the French General's Oak and the Centre Oak. It is more than six metres round. You can touch its bark from the pavement. The old manor park of the town, laid out in the English style, is a short walk away and has more large trees.",
+  "meta_description": "The French General's Oak, beside a street in Iecava.",
+  "question_meta": "The French General's Oak, beside a street in Iecava.",
+  "question_answer": "The French General's Oak stands beside Edvarta Virzas iela and is more than six metres round.",
+  "question_context": "The first name is the one in the national register. The second comes from a council decision of 2016. We found no source that says which general is meant. The old manor park of Iecava, with more large trees, is a short walk away. In figures, the French General's Oak measures 6.12 metres round and 24 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "Who was the French general?",
+    "a": "The register gives only the name of the tree. We found no source that says which general is meant."
+   }
+  ],
+  "hero_tree_id": "iec_001"
+ },
+ "jelgava": {
+  "city": "Jelgava",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Jelgava lies in the flat, fertile south of Latvia. A great ash stands at the memorial museum of the painter Ģederts Eliass in Platone, and a crack willow of more than six metres round grows near Līvbērze. The land here is open and flat, so large trees show from far away. One belongs to a museum, the other to a country road.",
+  "meta_description": "The painter's ash in Platone and a giant willow at Līvbērze, near Jelgava.",
+  "question_meta": "The painter's ash in Platone and a giant willow at Līvbērze, near Jelgava.",
+  "question_answer": "The ash of the painter Ģederts Eliass is five and a half metres round.",
+  "question_context": "Platone lies south of Jelgava and Līvbērze to the north-west. The ash is on the grounds of a museum, so look up its opening hours first. In figures, Ģederts Eliass's Ash measures 5.53 metres round. The Willow of Līvbērze measures 6.23 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Can I visit the ash of Ģederts Eliass?",
+    "a": "Yes, it stands beside a path on the grounds of his memorial museum in Platone."
+   }
+  ],
+  "hero_tree_id": "jlg_001"
+ },
+ "sigulda": {
+  "city": "Sigulda",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Sigulda looks out over the wooded valley of the Gauja. In the old manor park of Krimulda grows a spruce of 45 metres, recorded as the tallest in the Baltic states. Near Allaži an oak of almost eight metres round stands beside the road. One is a forest giant that you find by looking up. The other you see from the car window.",
+  "meta_description": "The tallest spruce in the Baltic states and a 7.8 metre oak near Sigulda.",
+  "question_meta": "The tallest spruce in the Baltic states and a 7.8 metre oak near Sigulda.",
+  "question_answer": "The Spruce of Alciems, at Krimulda, is 45 metres tall, recorded as the tallest in the Baltic states.",
+  "question_context": "The spruce stands among other tall trees in the old park, so look up to find its top. The oak at Allaži is seen from the road. In figures, the Spruce of Alciems measures 4.40 metres round and 45 metres tall. The Černauskas Oak measures 7.77 metres round and 22 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "Where is the tallest spruce in the Baltic states?",
+    "a": "In the old manor park of Krimulda, near Sigulda."
+   }
+  ],
+  "hero_tree_id": "sga_001"
+ },
+ "cesis": {
+  "city": "Cēsis",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Cēsis is an old castle town at the edge of Gauja National Park. The mightiest tree of the park, the Kvēpene Oak, stands six kilometres away. Around the town also grow a pine that a Swedish king is said to have planted upside down, and great oaks at Ungurmuiža and Līgatne. All four stand in or near the hills of the national park, west and south of the town.",
+  "meta_description": "The mightiest oak of Gauja National Park and an upside-down pine near Cēsis.",
+  "question_meta": "The mightiest oak of Gauja National Park and an upside-down pine near Cēsis.",
+  "question_answer": "The Kvēpene Oak is the mightiest tree in Gauja National Park, with a crown of 28 by 30 metres.",
+  "question_context": "The oak and the castle hill of Kvēpene make one walk. The Swedish Pine of Āraiši stands beside a road, close to the windmill and the lake castle. Ungurmuiža is an old wooden manor with paths around it. In figures, the Kvēpene Oak measures 6.66 metres round. The Valdens Oak of Ungurmuiža measures 5.77 metres round. The Ķiguri Oak measures 6.87 metres round and 20 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+   {
+    "q": "What is the upside-down pine of Āraiši?",
+    "a": "A low pine with branches like roots. The story says Charles XII of Sweden planted it with its roots in the air."
+   }
+  ],
+  "hero_tree_id": "css_001"
+ },
+ "valmiera": {
+  "city": "Valmiera",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Around Valmiera grow the largest juniper and the largest Norway maple in Latvia. A pine at Vaidava is said to have been planted upside down by a Swedish king. In the woods near Ēvele stands the Staiši Oak, eight and a half metres round and still whole. Two of the four carry a story, about a poet and about a king.",
+  "meta_description": "Latvia's largest juniper and maple and a hidden giant oak, near Valmiera.",
+  "question_meta": "Latvia's largest juniper and maple and a hidden giant oak, near Valmiera.",
+  "question_answer": "Rieteklis's Juniper, near Valmiera, is the thickest juniper in Latvia.",
+  "question_context": "The juniper stands in a field just outside the city. The Staiši Oak lies far from any village and takes a walk through the woods. The maple stands at the edge of a private garden, so look at it from the lane. In figures, Rieteklis's Juniper measures 3.14 metres round and 8.5 metres tall. The Staiši Oak measures 8.43 metres round and 23 metres tall. The Rūtiņas Maple measures 6.60 metres round and 25 metres tall. The Swedish Pine of Vaidava measures 3.20 metres round and 8 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Who was Rieteklis?",
+    "a": "A Latvian poet, born on the farm beside the juniper. He loved to rest there."
+   }
+  ],
+  "hero_tree_id": "vlm_001"
+ },
+ "burtnieki": {
+  "city": "Burtnieki",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Burtnieki lies on a large lake north of Valmiera. The Dambji Oak stands on a slope with its roots bare as high as a person. A great lime grows by the old parsonage, and near Dikļi stand another lime and a thick pine. The four trees are close enough to see in one afternoon by car or by bicycle from the lake.",
+  "meta_description": "An oak with roots as high as a person, two great limes and a pine near Burtnieki.",
+  "question_meta": "An oak with roots as high as a person, two great limes and a pine near Burtnieki.",
+  "question_answer": "The Dambji Oak is 8.8 metres round and its bare roots run down the slope.",
+  "question_context": "The oak and the parsonage lime are both close to the village of Burtnieki. Dikļi is about 20 kilometres to the west, and the Budenbroka Pine stands at a road junction near it. In figures, the Dambji Oak measures 8.80 metres round and 22.6 metres tall. The Great Lime of Burtnieki measures 5.98 metres round and 20 metres tall. The Great Lime of Dikļi measures 6.58 metres round. The Budenbroka Pine measures 4.50 metres round and 19 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "What is special about the Dambji Oak?",
+    "a": "Its roots. On the low side of the slope they are bare as high as a person."
+   }
+  ],
+  "hero_tree_id": "btk_001"
+ },
+ "mazsalaca": {
+  "city": "Mazsalaca",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Mazsalaca is a small town on the river Salaca, near the Estonian border. The Werewolf Pine stands on the trail through its nature park. In the farmland around the town stand the Sacrifice Oak of Ceipi, a white willow at the very edge of the road and a great white poplar at Rūjiena. Only the pine asks for a walk. The others you see from the road.",
+  "meta_description": "The Werewolf Pine, a sacrifice oak and two giants by the road near Mazsalaca.",
+  "question_meta": "The Werewolf Pine, a sacrifice oak and two giants by the road near Mazsalaca.",
+  "question_answer": "The Werewolf Pine stands right on the Skaņaiskalns trail outside Mazsalaca.",
+  "question_context": "The pine is the one to walk to. The oak and the willow are seen from the road, and Rūjiena is the next town to the east. In figures, the Sacrifice Oak of Ceipi measures 7.42 metres round. The Werewolf Pine of Mazsalaca measures 3.30 metres round and 24.1 metres tall. The Roadside Willow of Vilpulka measures 8.50 metres round. The White Poplar of Rūjiena Manor measures 6.22 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+   {
+    "q": "Where is the Werewolf Pine?",
+    "a": "On the Skaņaiskalns trail in the nature park outside Mazsalaca."
+   }
+  ],
+  "hero_tree_id": "mzs_001"
+ },
+ "limbazi": {
+  "city": "Limbaži",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "South-west of Limbaži, on the bank of the river Aģe, stands an oak that came ninth in the European Tree of the Year in 2022. Around the town also grow a lime where the old gods were honoured and a great wych elm. The oak has a walking trail along the river, the elm a path, and the lime is seen from the road.",
+  "meta_description": "The Aģe Oak, a holy lime and a great elm around Limbaži.",
+  "question_meta": "The Aģe Oak, a holy lime and a great elm around Limbaži.",
+  "question_answer": "The Aģe Oak was found in the undergrowth in 1995 and now stands on a walking trail.",
+  "question_context": "The family that found the Aģe Oak also laid out the trail around it. The lime of Skomaki stands in farmland and is seen from the road. The elm is in the parish of Viļķene, to the north. In figures, the Aģe Oak measures 5.50 metres round and 16 metres tall. The Holy Lime of Skomaki measures 7.64 metres round. The Zaķi Elm measures 5.76 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+   {
+    "q": "How was the Aģe Oak found?",
+    "a": "A family got their farm back in 1995 and found the oak on the overgrown riverbank. They cleared the bushes in 2005."
+   }
+  ],
+  "hero_tree_id": "lbz_001"
+ },
+ "smiltene": {
+  "city": "Smiltene",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Smiltene is a town of great pines. One divides into three trunks, and a white pine from North America grows by the old manor. In the villages around it stand the oak with the widest crown in the Baltic states, an old sacrifice oak, the Fairytale Oak of Blome and a goat willow of rare size. Six great trees lie within one day's drive.",
+  "meta_description": "The widest oak in the Baltic states and a three-pronged pine around Smiltene.",
+  "question_meta": "The widest oak in the Baltic states and a three-pronged pine around Smiltene.",
+  "question_answer": "The Mēri Oak, near Smiltene, has the widest crown of any tree in the Baltic states.",
+  "question_context": "The two pines are in the town. Blome lies to the west, Bilska and Mēri to the east and north-east, and Drusti to the south, so a day by car takes in all six. In figures, the Three-Pronged Pine of Smiltene measures 4.74 metres round. The White Pine of Kalnamuiža measures 3.45 metres round and 15 metres tall. The Mēri Oak measures 5.88 metres round and 28 metres tall. The Sacrifice Oak of Kalnaegļi measures 5.72 metres round and 17 metres tall. The Fairytale Oak of Blome measures 5.56 metres round and 12 metres tall. The Goat Willow of Žīdakalns measures 5.44 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "How wide is the crown of the Mēri Oak?",
+    "a": "It measured 39 by 33.6 metres in June 2024."
+   }
+  ],
+  "hero_tree_id": "smt_001"
+ },
+ "aluksne": {
+  "city": "Alūksne",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "In Alūksne stand two oaks with a birthday. Pastor Ernst Glück planted them in 1685 and 1689, when he finished translating the Old and the New Testament into Latvian. A stone with both years lies beside them. Young oaks grown from their acorns now stand in towns all over Latvia, so many Latvians live near one of their children, planted in 2022 and 2023.",
+  "meta_description": "Glück's Oaks in Alūksne, planted in 1685 and 1689 for the Latvian Bible.",
+  "question_meta": "Glück's Oaks in Alūksne, planted in 1685 and 1689 for the Latvian Bible.",
+  "question_answer": "Glück's Oaks were planted in 1685 and 1689 to mark the first Bible in Latvian.",
+  "question_context": "Few old oaks in Latvia have a known planting year, and these two do. The memorial stone was placed in 1985, three hundred years after the first oak. In 2022 the pair came second in the vote for Latvia's Tree of the Year. In figures, the thicker of Glück's Oaks measure 5.44 metres round and 20 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "Why did Glück plant the oaks?",
+    "a": "To mark the end of his work on the Latvian Bible, one oak for each Testament."
+   }
+  ],
+  "hero_tree_id": "alx_001"
+ },
+ "ape": {
+  "city": "Ape",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ape is a small town by the Estonian border. On a meadow of the river Vaidava grows the thickest white willow in Latvia, with 28 stems from one base. Further south, before the bridge at Vireši, stands a great wild apple. The willow is reached by a path through the meadow, the apple by a path near the river bank. End of May is the best time for the apple.",
+  "meta_description": "Latvia's thickest white willow near Ape and a wild apple by the Gauja.",
+  "question_meta": "Latvia's thickest white willow near Ape and a wild apple by the Gauja.",
+  "question_answer": "The Dzenīši Willow, near Ape, is the thickest white willow in Latvia.",
+  "question_context": "A path leads through the meadow to the willow. Vireši is about 20 kilometres away and the apple stands close to the bridge over the Gauja. End of May is the time for its blossom. In figures, the Dzenīši Willow measures 10.55 metres round and 21 metres tall. The Wild Apple of Vireši measures 2.91 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "How old is the Dzenīši Willow?",
+    "a": "About 145 years. A farmer planted it around 1880 to mark the edge of his land."
+   }
+  ],
+  "hero_tree_id": "ape_001"
+ },
+ "valka": {
+  "city": "Valka",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Valka shares its streets with the Estonian town of Valga. On the road west to Rūjiena stands a white willow almost ten metres round, one of the thickest trees in Latvia. White willows grow fast and fall apart young, so a trunk like this is a rare sight. The crown above it is only 15 metres high, which makes the trunk look even wider.",
+  "meta_description": "A white willow almost ten metres round beside the road from Valka.",
+  "question_meta": "A white willow almost ten metres round beside the road from Valka.",
+  "question_answer": "The Naglas Willow, on the road to Rūjiena, is almost ten metres round.",
+  "question_context": "You see the willow from the road, near the farm of Jaunnaglas in the parish of Kārķi. The farm is private. In figures, the Naglas Willow measures 9.82 metres round and 15 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Where is the Naglas Willow?",
+    "a": "Beside the road from Valka to Rūjiena, in the parish of Kārķi."
+   }
+  ],
+  "hero_tree_id": "vka_001"
+ },
+ "gulbene": {
+  "city": "Gulbene",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "In the country around Gulbene stands the larch of Silmači, beside a farm museum where one of Latvia's best-known plays is still performed. In the parish of Beļava an oak of almost seven metres round stands alone in a field. The larch is the one to plan a trip around, the oak is a stop along the way, seen from the road.",
+  "meta_description": "The larch of Silmači and a great field oak near Gulbene.",
+  "question_meta": "The larch of Silmači and a great field oak near Gulbene.",
+  "question_answer": "The larch of Silmači is more than five metres round and stands beside the farm museum.",
+  "question_context": "Silmači lies near Druviena, to the south-west of Gulbene. The museum is about the play Tailors' Days at Silmači by Rūdolfs Blaumanis. The oak is seen from the road in Beļava. In figures, the Larch of Silmači measures 5.13 metres round. The Ozoli Oak measures 6.92 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "What is Silmači known for?",
+    "a": "For the play Tailors' Days at Silmači by Rūdolfs Blaumanis, still performed there in summer."
+   }
+  ],
+  "hero_tree_id": "glb_001"
+ },
+ "madona": {
+  "city": "Madona",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "South-west of Madona, in the village of Sauleskalns, stands an oak 6.7 metres round. It grows between a footpath and the main road, so you can see it without a detour. Many of Latvia's great oaks stand on farms, far from any path. This one stands in the village itself, beside a footpath that anyone may use, with houses around it.",
+  "meta_description": "A great oak in the village of Sauleskalns, near Madona.",
+  "question_meta": "A great oak in the village of Sauleskalns, near Madona.",
+  "question_answer": "The Great Oak of Sauleskalns is 6.7 metres round and stands in the village.",
+  "question_context": "The name Sauleskalns means hill of the sun. We found no age and no story for this oak. If you know one, tell us on its page. In figures, the Great Oak of Sauleskalns measures 6.70 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Where is the great oak near Madona?",
+    "a": "In the village of Sauleskalns, close to the footpath."
+   }
+  ],
+  "hero_tree_id": "mdn_001"
+ },
+ "zaube": {
+  "city": "Zaube",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "The village of Zaube has an oak that an artist drew in 1796. It stands on the lawn by the millpond, close to the castle ruins. A few kilometres away, in the woods by the river, grows the Griķi Oak, 8.4 metres round. Both are among the thickest oaks in Latvia. One is easy to visit, the other asks for a short walk.",
+  "meta_description": "Two oaks of more than eight metres round in and near Zaube.",
+  "question_meta": "Two oaks of more than eight metres round in and near Zaube.",
+  "question_answer": "The Jaunpils Oak stands on the lawn by the millpond and was drawn in 1796.",
+  "question_context": "The village was once called Jaunpils, and the oak kept that name. The lawn has benches, and a second old oak stands close by. The Griķi Oak is reached on foot from a country road. In figures, the Jaunpils Oak of Zaube measures 8.12 metres round. The Griķi Oak measures 8.40 metres round and 16 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "How do we know the oak of Zaube is old?",
+    "a": "A drawing from 1796 already shows it as a landmark."
+   }
+  ],
+  "hero_tree_id": "zbe_001"
+ },
+ "ogre": {
+  "city": "Ogre",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ogre lies along the river Daugava, east of Riga. In Ogresgals, just outside the town, stand two European white elms of six and a half and almost seven metres round. South of the Daugava, at Birzgale, an oak of eight metres round stands beside the road. The oak is easy to spot from the road, and the taller of the two elms has a street named after its kind.",
+  "meta_description": "Two giant elms and an oak eight metres round near Ogre.",
+  "question_meta": "Two giant elms and an oak eight metres round near Ogre.",
+  "question_answer": "The Zāģeri Elm in Ogresgals is almost seven metres round and 31 metres tall.",
+  "question_context": "All three are seen from the road. The Zāģeri Elm stands between gardens in a street named after the great elms. In figures, the Zāģeri Elm measures 6.95 metres round and 31 metres tall. The Vecogre Elm measures 6.52 metres round and 25 metres tall. The Gāguļi Oak measures 8.04 metres round and 20 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+   {
+    "q": "What kind of elms are these?",
+    "a": "European white elms, Ulmus laevis, a species that grows along rivers."
+   }
+  ],
+  "hero_tree_id": "ogr_001"
+ },
+ "skriveri": {
+  "city": "Skrīveri",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Skrīveri lies on the Daugava, between Riga and Aizkraukle. In the woods nearby grows Big Andrew, an oak of more than six metres round with a man's name. Most great trees in Latvia are named after a farm. This one is named after a person, and it takes only a short walk along a forest path to see it. It stands among much thinner trees.",
+  "meta_description": "Big Andrew, a great oak in the woods near Skrīveri.",
+  "question_meta": "Big Andrew, a great oak in the woods near Skrīveri.",
+  "question_answer": "Big Andrew, in Latvian Lielais Andrejs, is more than six metres round.",
+  "question_context": "A forest path passes about 15 metres from the oak. We found no source that says who Andrew was. In figures, Big Andrew measures 6.15 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Who was Andrew?",
+    "a": "We do not know. The name is on the map and in the register, without a story."
+   }
+  ],
+  "hero_tree_id": "skv_001"
+ },
+ "nereta": {
+  "city": "Nereta",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Nereta lies in the far south of Latvia, near Lithuania. Two giants stand here right beside the road, a white willow of more than eight metres round at Grīcgale and a white poplar of six metres at Zalve. Few people come here for trees, and yet you can see two giants, a willow and a poplar, without getting out of the car.",
+  "meta_description": "A giant willow and a white poplar by the road near Nereta.",
+  "question_meta": "A giant willow and a white poplar by the road near Nereta.",
+  "question_answer": "The willow of Grīcgale is more than eight metres round and stands eight metres from the road.",
+  "question_context": "You can see both trees without leaving the road. Neither has a known age. In figures, the Willow of Grīcgale measures 8.37 metres round. The White Poplar of Nokalni measures 6.09 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Can I see the trees near Nereta from the road?",
+    "a": "Yes, both stand within ten metres of it."
+   }
+  ],
+  "hero_tree_id": "nrl_001"
+ },
+ "jekabpils": {
+  "city": "Jēkabpils",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Jēkabpils lies on both banks of the Daugava. South of the town, beside a country road in the parish of Leimaņi, stands a lime of 6.4 metres round. The farm that gave the tree its name is called Putraimiņi, which sounds like groats in Latvian. The tree is 21 metres tall and has a dense crown, and you see it from the road.",
+  "meta_description": "A great lime by the road south of Jēkabpils.",
+  "question_meta": "A great lime by the road south of Jēkabpils.",
+  "question_answer": "The Putraimiņi Lime is 6.4 metres round and 21 metres tall.",
+  "question_context": "The tree is named after the farm it belongs to. In the register the crown was marked for care, to take weight off the top. In figures, the Putraimiņi Lime measures 6.40 metres round and 21 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Where is the great lime near Jēkabpils?",
+    "a": "In the parish of Leimaņi, about 20 metres from a country road."
+   }
+  ],
+  "hero_tree_id": "jkb_001"
+ },
+ "ludza": {
+  "city": "Ludza",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ludza, among its lakes in the east of Latvia, is one of the country's oldest towns. At the hamlet of Barisi, in the parish of Cibla, grows an elm almost seven metres round. That makes it one of the thickest elms on Latvia's register. A country track passes seven metres from the trunk, so you can walk right up to it. Few visitors come this far east.",
+  "meta_description": "A white elm almost seven metres round at Barisi, near Ludza.",
+  "question_meta": "A white elm almost seven metres round at Barisi, near Ludza.",
+  "question_answer": "The Barisi Elm is almost seven metres round and stands beside a country track.",
+  "question_context": "It is a European white elm, a species of river valleys and damp ground. We found no age and no story for it. In figures, the Barisi Elm measures 6.90 metres round and 21 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "Where is the Barisi Elm?",
+    "a": "At the hamlet of Barisi in the parish of Cibla, seven metres from a track."
+   }
+  ],
+  "hero_tree_id": "ldz_001"
+ },
+ "dagda": {
+  "city": "Dagda",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Dagda lies in the lake district of Latgale, in the south-east of Latvia. Near the hamlet of Murāni, in the parish of Andrupene, a lime of almost eight metres round stands beside a country road. It is one of the four thickest limes in Latvia's register, and it was only entered there in 2025. You see it from the road, eleven metres away.",
+  "meta_description": "A lime almost eight metres round near Dagda, in Latgale.",
+  "question_meta": "A lime almost eight metres round near Dagda, in Latgale.",
+  "question_answer": "The Lime of Murāni is one of the four thickest limes on Latvia's register.",
+  "question_context": "It was entered in the register in April 2025, so it is a recent find. The entry asks for care of the crown. In figures, the Lime of Murāni measures 7.87 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+   {
+    "q": "How thick is the Lime of Murāni?",
+    "a": "Almost eight metres round, measured for the register in 2025."
+   }
+  ],
+  "hero_tree_id": "dgd_001"
+ }
+}

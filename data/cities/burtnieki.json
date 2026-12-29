@@ -1,0 +1,187 @@
+{
+  "city": "Burtnieki",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Burtnieki lies on a large lake north of Valmiera. The Dambji Oak stands on a slope with its roots bare as high as a person. A great lime grows by the old parsonage, and near Dikļi stand another lime and a thick pine. The four trees are close enough to see in one afternoon by car or by bicycle from the lake.",
+  "meta_description": "An oak with roots as high as a person, two great limes and a pine near Burtnieki.",
+  "question_meta": "An oak with roots as high as a person, two great limes and a pine near Burtnieki.",
+  "question_answer": "The Dambji Oak is 8.8 metres round and its bare roots run down the slope.",
+  "question_context": "The oak and the parsonage lime are both close to the village of Burtnieki. Dikļi is about 20 kilometres to the west, and the Budenbroka Pine stands at a road junction near it. In figures, the Dambji Oak measures 8.80 metres round and 22.6 metres tall. The Great Lime of Burtnieki measures 5.98 metres round and 20 metres tall. The Great Lime of Dikļi measures 6.58 metres round. The Budenbroka Pine measures 4.50 metres round and 19 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "What is special about the Dambji Oak?",
+      "a": "Its roots. On the low side of the slope they are bare as high as a person."
+    }
+  ],
+  "hero_tree_id": "btk_001",
+  "trees": [
+    {
+      "id": "btk_001",
+      "name": "The Dambji Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 880,
+      "height_m": 22.6,
+      "location": {
+        "address": "Dambji, Burtnieki, Latvia",
+        "latitude": 57.709094,
+        "longitude": 25.307349,
+        "neighbourhood": "Dambji"
+      },
+      "story": "This oak stands on a slope, and on the low side its roots lie bare as high as a person. The trunk above them is 8.8 metres round. A path leads right up to it, near the lake of Burtnieki.",
+      "how_to_recognise": "You can recognise it by the great bare roots that run down the slope. It stands beside the path near the Dambji farm.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 33476)",
+        "https://www.wondermondo.com/10-largest-oaks-in-latvia/",
+        "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 33476",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside a path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 33476, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://www.wondermondo.com/wp-content/uploads/2022/12/Dambji-Oak.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gatis Pāvils, Wondermondo",
+        "attribution_url": "https://www.wondermondo.com/dambju-oak/",
+        "status": "approved",
+        "width": 1200,
+        "height": 800
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "btk_002",
+      "name": "The Great Lime of Burtnieki",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 598,
+      "height_m": 20,
+      "location": {
+        "address": "Mācītājmuiža, Burtnieki, Latvia",
+        "latitude": 57.718917,
+        "longitude": 25.299848,
+        "neighbourhood": "Mācītājmuiža"
+      },
+      "story": "By the old parsonage of Burtnieki stands a lime almost six metres round and 20 metres tall. The lake of Burtnieki lies just beyond the village.",
+      "how_to_recognise": "You can recognise it by its thick trunk and tall, rounded crown. It stands by the old parsonage, Mācītājmuiža.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35045)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35045",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on foot on the open grounds by the parsonage.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 35045, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "btk_003",
+      "name": "The Great Lime of Dikļi",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 658,
+      "location": {
+        "address": "Dikļi village, Latvia",
+        "latitude": 57.597956,
+        "longitude": 25.100942,
+        "neighbourhood": "Dikļi village"
+      },
+      "story": "More than six and a half metres round, this lime stands in the middle of the village of Dikļi. It has a footpath on one side and a street on the other.",
+      "how_to_recognise": "You can recognise it by its massive trunk close to the houses. It stands five metres from the village street.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1269169)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1269169",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside the footpath in the village.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1269169, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "btk_004",
+      "name": "The Budenbroka Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 450,
+      "height_m": 19,
+      "location": {
+        "address": "Budenbroka, Dikļi parish, Latvia",
+        "latitude": 57.62161,
+        "longitude": 25.079475,
+        "neighbourhood": "Budenbroka"
+      },
+      "story": "Where two country roads meet at the hamlet of Budenbroka stands a pine four and a half metres round. It is 19 metres tall and you see it as you drive up.",
+      "how_to_recognise": "You can recognise it by its thick trunk at the road junction. It stands about 12 metres from the road from Matīši.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35889)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35889",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside the road junction.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 35889, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "city": "Jūrmala",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Jūrmala is Latvia's long seaside resort, west of Riga. In the park of its old spa, Ķemeri, grows a butternut from North America. Further along the coast a great pine stands between the houses of Bigauņciems. Both can be seen from a path or a road, and the beach is never far away. It makes an easy day out from Riga.",
+  "meta_description": "A butternut in the spa park of Ķemeri and a great pine on the coast.",
+  "question_meta": "A butternut in the spa park of Ķemeri and a great pine on the coast.",
+  "question_answer": "The butternut of Ķemeri is more than four metres round and stands in the spa park.",
+  "question_context": "Ķemeri has a railway station on the line from Riga, and the park is a walk away. Bigauņciems lies on the coast road just west of Jūrmala. In figures, the Butternut of Ķemeri measures 4.36 metres round. The Great Pine of Bigauņciems measures 3.50 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Where is the great butternut of Jūrmala?",
+      "a": "In the park at Ķemeri, near the old hotel."
+    }
+  ],
+  "hero_tree_id": "jrm_001",
+  "trees": [
+    {
+      "id": "jrm_001",
+      "name": "The Butternut of Ķemeri",
+      "species": "Butternut (Juglans cinerea)",
+      "age_estimate": "not documented",
+      "girth_cm": 436,
+      "location": {
+        "address": "Ķemeri park, Ķemeri, Jūrmala, Latvia",
+        "latitude": 56.948539,
+        "longitude": 23.497433,
+        "neighbourhood": "Ķemeri park"
+      },
+      "story": "In the park of the old spa of Ķemeri grows a North American butternut, a cousin of the walnut. It is more than four metres round and stands between the paths, near the great white hotel.",
+      "how_to_recognise": "You can recognise it by its long feathered leaves and grey ridged bark. It stands in the park by the Ķemeri hotel.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 312864)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 312864",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, between the paths of Ķemeri park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 312864, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "jrm_002",
+      "name": "The Great Pine of Bigauņciems",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 350,
+      "location": {
+        "address": "Bigauņciems, Lapmežciems parish, Latvia",
+        "latitude": 56.985824,
+        "longitude": 23.537523,
+        "neighbourhood": "Bigauņciems"
+      },
+      "story": "A pine three and a half metres round in the fishing village of Bigauņciems, just behind the beach. You see it from the road that follows the coast.",
+      "how_to_recognise": "You can recognise it by its thick trunk between the houses. It stands about 20 metres from the main road along the coast.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1297439)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1297439",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the main road through the village. It stands between houses.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1297439, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-04-13. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

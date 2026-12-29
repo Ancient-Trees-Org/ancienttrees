@@ -9,6 +9,39 @@
 - **Held back**: the two flamboyants on the bend at Nouville, because no crown shows at their point from the air. 13 other leads with the reason in the same file.
 - **Weak spots**: the register gives no girths and hardly any ages. The harbour banyan's story comes from a city booklet that names the street, not the register number; its photograph matches.
 
+## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
+
+- Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
+- The reader of the Petaluma pepper tree wrote back to say thank you (feedback 3277). Filed `needs_hidde` for him to read; it asks nothing, so no reply was drafted.
+- The 12 leads in data/leads/_sightings.json still at `lead` are all our own account's photographs (`mine`), which are never auto-published, so no reader is waiting on them.
+
+## 2026-12-29 session: Latvia, 80 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Latvia goes from 9 trees to 89: 77 in 31 new places and 3 more in Riga. From the national register of protected trees (CC0). The best: the Senči Oak of Kaive (10.5 metres round, the thickest tree in the Baltic states), Rieteklis's Juniper near Valmiera and Glück's Oaks in Alūksne (1685 and 1689).
+- **Sign of life**: the live register marks dead, fallen and cancelled trees, and none of the 80 is one of those. For all 80 the crown was looked at on an aerial photograph. Seven of those are from 2017 to 2019, two carry no date here (the Staiši Oak and the Fairytale Oak of Blome), the rest are from 2020 to 2025.
+- **Eight have a photograph**, all CC BY-SA 4.0 and looked at. The rest have none.
+- **Weak spots**: nobody has been on the spot. The register has no owner field, so access was read from roads, paths and tourist sites. 23 say in `access` that you see them from the road. Many have little story beyond their size.
+- **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
+- Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
+
+## 2026-12-29 reader judge: one more Demo test upload turned away, nothing from readers
+
+- **No product change.** The only queued photograph (22467d6a, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It came from the test phone's Amsterdam point, 358 km from the tree, and showed the same Japanese shrine camphor picture as before. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
+- **For Hidde:** our app tests still send uploads to the live database, also after the iPhone fix. data/code-audit.json still has no BUG row for it.
+- No copyright notices, reports, note checks, readers' edits, new notes, feedback, tips or readers' words were waiting. The 12 leads in _sightings.json with no hold are all our own (`mine`), so this run did not judge them. reader_backlog --unjudged was empty at the start and at the end.
+
+## 2026-12-29 session: 28 more old trees in South Korea, picked from the national register
+
+- **What changed in the product:** South Korea goes from 67 to 95 mapped trees, and from 28 to 45 places. New on the map: Sejong, Cheongju, Cheonan, Goesan, Buyeo, Dangjin, Gimje, Jinan, Gurye, Hwasun, Yecheon, Uiryeong, Namhae, Hapcheon, Geochang, Gangneung, Seongju. A second or third tree in Geumsan, Gangjin, Gochang, Hamyang, Yeongwol and Cheongdo. App and map first, no web pages.
+- **The three best:** the pine Seoksongnyeong in Yecheon, which owns land and pays tax; the ginkgo of Yogwang-ri in Geumsan, 13.2 metres round; the ginkgo of Byeongyeong that Hendrick Hamel probably knew.
+- **Photographs:** 27 of the 28, all from the Korea Heritage Service (KOGL Type 1, code A), each one looked at. The Apgaksu ginkgo in Cheongju has none: the only free picture was taken at night.
+- **The thin big cities did not grow.** The register holds no usable trees left inside Daegu, Daejeon, Gwangju, Ulsan or Suwon. New ones stand near them: Sejong and Cheongju by Daejeon, Hwasun by Gwangju, Seongju and Cheongdo by Daegu.
+- **Left out:** ten trees, with the reason in data/leads/_famous-south-korea.json. Among them the 800-year nutmeg-yew of Bijarim on Jeju (no exact pin), the Haje hackberry in Gunsan (no pin, beside an air base) and the Haksaru zelkova in Hamyang (school yard).
+- **Not certain:** the Hapcheon pine was last in the news in February 2023, the Hamel ginkgo in August 2024. Five pins are approximate. Many of the heritage service's photographs carry no date and look old. The Japanese and Korean titles were not read by native speakers.
+- **The register:** about 190 tree entries are left, some 105 of them single trees or small groups. Our guess is that 60 to 80 would suit.
+- My first push of the claim dropped Norway's claim from data/in-flight.json for a minute or so; put back in the next commit.
+- South Korea is closed again in findable.py. No press work, no mails. It cost about 350k tokens, over the 300k planned.
+
 ## 2026-12-29 session: Provence and the southern Alps, 66 new trees in the app
 
 - **In the app after the next deploy, no web pages.** 66 trees in 20 places, all new on the map: 29 in the Hautes-Alpes (Gap, Guillestre, Briançon, Veynes, Orpierre, Saint-Firmin, La Grave), 18 in the Vaucluse, 12 in the Alpes-de-Haute-Provence, 5 in the Alpes-Maritimes and 2 in the Bouches-du-Rhône. Every kind Hidde's list asked for: planes, oaks, larches, chestnuts, one olive.
@@ -92,7 +125,7 @@
 
 - **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
 - **Four are free after all**, so nobody is asked: Murcia (about 330 trees, printed in the law itself), Haut-Rhin (137, French law lets anyone use what a public body publishes; facts only, never its photographs), Recife (54) and Istria (64).
-- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **No mail has gone out.** One short mail each, signed Ancient Trees, is written and checked; the app's own safety check did not let the session mark them as approved by Hidde, so they wait for his yes.
+- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **One short mail each went out the same afternoon**, signed Ancient Trees, on Hidde's word ("stuur die vijf toestemmingsmails maar"). No register is used before its owner says yes.
 - Not read: Quito's own sites and Peru's open data portal, which refuse us.
 - Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
 
