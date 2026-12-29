@@ -29,18 +29,25 @@
       "trees_at_claim": null
     },
     {
-      "target": "_famous-poland",
+      "target": "Oaxaca",
       "kind": "verify",
-      "by": "session-f79fbb8b",
-      "claimed_at": "2026-12-29T09:15:35+00:00",
+      "by": "session-8e2b99ab",
+      "claimed_at": "2026-12-29T09:05:22+00:00",
       "trees_at_claim": null
     },
     {
-      "target": "wroclaw",
+      "target": "Cuernavaca",
       "kind": "verify",
-      "by": "session-f79fbb8b",
-      "claimed_at": "2026-12-29T09:15:37+00:00",
-      "trees_at_claim": 5
+      "by": "session-8e2b99ab",
+      "claimed_at": "2026-12-29T09:05:52+00:00",
+      "trees_at_claim": null
+    },
+    {
+      "target": "Aguascalientes",
+      "kind": "verify",
+      "by": "session-8e2b99ab",
+      "claimed_at": "2026-12-29T09:06:09+00:00",
+      "trees_at_claim": null
     }
   ]
 }
