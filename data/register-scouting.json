@@ -1349,49 +1349,49 @@
    "place": "Turkey",
    "country": "Turkey",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". anitagaclar.gov.tr, about 900 trees with age, girth and point, no reuse terms found. Ask the Ministry of Environment."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: anitagaclar.gov.tr says all rights reserved. About 900 trees with age, girth and point. A permission mail is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Peru",
    "country": "Peru",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". serfor.gob.pe/arbolespatrimoniales, 228 trees, no terms found. Ask SERFOR."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: SERFOR's geoportal says all rights reserved. 253 rows on its map layer. A permission mail is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Murcia",
    "country": "Spain",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 162 trees with girth and condition on ArcGIS, no licence. Ask the region."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free: the catalogue is printed in the law (Ley 14/2016 annex I, BOE-A-2016-11095) with species, point, girth and height, updated in BORM 141 of 2020-06-20; laws and official acts carry no copyright (LPI art. 13). Not the ArcGIS layer. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Haut-Rhin",
    "country": "France",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 137 trees with fact sheets, no licence. Ask the Collectivite europeenne d'Alsace."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Istria",
    "country": "Croatia",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Survey with girth and points in a CC BY article (10.3389/fenvs.2023.1154101); open Supplementary Table S1 first."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free: CC BY article 10.3389/fenvs.2023.1154101, 64 trees with point, girth and age in Supplementary Table S1 (not opened yet). Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Exmoor and Dartmoor",
    "country": "United Kingdom",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Veteran tree surveys with girth; licence unclear or view-only. Ask the park authorities."
+   "note": "CHECKED TWICE 2026-12-29. Exmoor: permission needed, its terms name the OGL and then forbid commercial use. Dartmoor: probably free (CC BY on data.gov.uk, own agreement allows commercial use), but the set's metadata names an INSPIRE end user licence. A mail to each is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Recife",
    "country": "Brazil",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". List of protected trees, ODbL by a search summary; portal timed out, licence not read."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free: ODbL, read on the portal page archived 2026-02-10. 54 trees with points. The portal itself times out, files not opened. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Quito",
    "country": "Ecuador",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 304 to 464 heritage trees, 2013 catalogue with girth and coordinates, no open file. Ask the city."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: city sites refuse us, terms unread; the one copy found (2013 catalogue) is CC BY-NC-SA, non-commercial. A permission mail is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "La Rioja",
