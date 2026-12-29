@@ -1,0 +1,112 @@
+{
+  "city": "Stellenbosch",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "Stellenbosch has the tallest Norfolk Island pine in South Africa, by the national register, planted in 1826 by the wife of the magistrate. A river red gum of 1880 shades the market on the other side of the centre. They stand less than a kilometre apart, so both fit in one walk through the old town. Neither costs anything to see.",
+  "meta_description": "Stellenbosch's great trees: a Norfolk Island pine planted in 1826 and a river red gum over the market square.",
+  "question_meta": "Stellenbosch's trees to see are the Kweekskoolboom, a Norfolk Island pine of 1826, and the market gum of 1880.",
+  "question_answer": "The tree to see in Stellenbosch is the Kweekskoolboom, a Norfolk Island pine planted in 1826 in the garden of the Faculty of Theology. The champion tree register gives it 46 metres.",
+  "question_context": "The Norfolk Island pine is called the Kweekskoolboom, after the theological college whose garden it stands in. When it was planted the building was the drostdy, the magistrate's house. The register gives it 46 metres and Afrikaans Wikipedia 42. On 31 May 1928 a young man named Morison climbed it to raise the new national flag, and the crown was damaged.\n\nThe river red gum stands at the corner of Bird Street and Merriman Avenue, on the square of the Bergzicht market. It is 34.5 metres tall and 7.3 metres round. Its species follows rivers all over Australia, and here it is one of several very large ones planted around the town in the same years.\n\nStellenbosch has more champion trees than most South African cities. South Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. An oak of 1812 in Ryneveld Street is also on the list. A storm damaged many of the town's oaks in April 2024, and we have not been able to check that one since, so it is not on our map.",
+  "faq": [
+    {
+      "q": "Can I walk between them?",
+      "a": "Yes. They stand about 850 metres apart in the centre of town."
+    },
+    {
+      "q": "How old is the Kweekskoolboom?",
+      "a": "It was planted in 1826, so 200 years."
+    },
+    {
+      "q": "Is it free?",
+      "a": "Yes. The gum stands on a public square, and the crown of the Kweekskoolboom is seen from the street."
+    }
+  ],
+  "hero_tree_id": "sbs_001",
+  "oldest_tree_id": "sbs_001",
+  "trees": [
+    {
+      "id": "sbs_001",
+      "name": "The Kweekskoolboom",
+      "species": "Norfolk Island Pine (Araucaria heterophylla)",
+      "age_estimate": "planted in 1826",
+      "age_min": 200,
+      "age_max": 201,
+      "age_basis": "source",
+      "girth_cm": 598,
+      "height_m": 46,
+      "location": {
+        "address": "Faculty of Theology (Kweekskool), Dorp Street, Stellenbosch",
+        "latitude": -33.938653,
+        "longitude": 18.86438,
+        "neighbourhood": "Town centre"
+      },
+      "story": "In 1928 a young man climbed this tree to raise South Africa's new flag from the top, and damaged its crown doing it. The wife of the magistrate, D.J. van Ryneveld, had planted it in the garden of the old drostdy in 1826. The champion tree register calls it the tallest Norfolk Island pine in the country, at 46 metres. Its trunk is 5.98 metres round.",
+      "how_to_recognise": "You can recognise it as the tallest tree in the centre of Stellenbosch, a pointed Norfolk Island pine with a trunk 5.98 metres round. It stands in the garden of the Faculty of Theology.",
+      "verified_sources": [
+        "https://af.wikipedia.org/wiki/Kweekskoolboom",
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/396084867"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 20, Kweekskoolboom",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "In the garden of the university's Faculty of Theology, on Dorp Street. The crown is seen from the street.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2026-08-31 (iNaturalist 396084867, 3 m accuracy), 7 m from the register's coordinate.",
+      "verify_notes": "2026-12-29 South Africa run. Afrikaans Wikipedia gives 42 m, the register 46. Alive August 2026. Photographs found are non-commercial only. The climber: 'ene Morison', grandson of Ds. D.S. Botha, 31 May 1928.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sbs_002",
+      "name": "The Bergzicht Market Gum",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "age_estimate": "planted in 1880",
+      "age_min": 145,
+      "age_max": 147,
+      "age_basis": "source",
+      "girth_cm": 730,
+      "height_m": 34.5,
+      "location": {
+        "address": "Corner of Bird Street and Merriman Avenue, Stellenbosch",
+        "latitude": -33.93254,
+        "longitude": 18.858545,
+        "neighbourhood": "Bergzicht"
+      },
+      "story": "This river red gum gives shade to a whole open-air market. It was planted in 1880 and measured at 34.5 metres tall and 7.3 metres round, with a crown almost 36 metres wide. The species comes from Australia.",
+      "how_to_recognise": "You can recognise it by the wide crown over the market square, much the largest there. It stands at the corner of Bird Street and Merriman Avenue.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.birdsofeden.co.za/storage/media/2024/09/declared-list-champion-trees.pdf",
+        "https://www.inaturalist.org/observations/182241700",
+        "https://www.inaturalist.org/observations/11003332"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 21, Bergzicht Market Trees",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free, on a public square in the centre of town, day and night.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15506205/original.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tony Rebelo, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/11003332",
+        "status": "approved",
+        "width": 1844,
+        "height": 2048,
+        "taken_month": 8,
+        "taken_month_basis": "the observation's date, 2014-08-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2014-08-01 (iNaturalist 11003332), 13 m from the register's coordinate; seen again in August 2023 21 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 21 (50). Alive August 2023.",
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "city": "Hogsback",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "In the forest at Hogsback, in the mountains of the Eastern Cape, stands the Eastern Monarch. It is an Outeniqua yellowwood 38 metres tall and 8.5 metres round, and the sign at its foot puts it at about 800 years. The first 13 metres of trunk have no branches. The walk to it starts in the village, is free, and goes on to the waterfalls.",
+  "meta_description": "The Eastern Monarch of Hogsback, a yellowwood 38 metres tall on the forest path to the waterfalls.",
+  "question_meta": "Hogsback's tree to see is the Eastern Monarch, a yellowwood 38 metres tall and put at about 800 years.",
+  "question_answer": "The tree to see in Hogsback is the Eastern Monarch, an Outeniqua yellowwood 38 metres tall and 8.5 metres round, put at about 800 years.",
+  "question_context": "The sign at the tree calls it the Eastern Cape Monarch and gives its figures: 8.5 metres round at breast height, 2.71 metres through, 38 metres tall and about 800 years old. It asks visitors not to remove bark or carve in it. The national champion tree register measured 39.4 metres and calls it one of the largest trees in the Eastern Cape.\n\nIt stands in the Auckland Nature Reserve, beside the Tyume hiking trail. Most people start on Main Road in Hogsback and walk down through the forest. From the tree the path drops steeply to the Madonna and Child falls, and an easier one leads to the Swallowtail and Bridal Veil falls. Narina trogons and orange thrushes live around it.\n\nSouth Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. Hogsback has a second entry on the list, a grove of Californian redwoods planted almost a century ago. They are 55 metres tall, higher than the yellowwood, and a fraction of its age.",
+  "faq": [
+    {
+      "q": "How old is the Eastern Monarch?",
+      "a": "About 800 years, by the sign at the tree."
+    },
+    {
+      "q": "Is the walk free?",
+      "a": "Yes. It starts on Main Road in Hogsback. Parts of the path beyond the tree are steep."
+    },
+    {
+      "q": "How big is it?",
+      "a": "38 metres tall and 8.5 metres round."
+    }
+  ],
+  "hero_tree_id": "hgb_001",
+  "oldest_tree_id": "hgb_001",
+  "trees": [
+    {
+      "id": "hgb_001",
+      "name": "The Eastern Monarch",
+      "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+      "age_estimate": "about 800 years, by the sign",
+      "age_min": 700,
+      "age_max": 900,
+      "age_basis": "source",
+      "girth_cm": 850,
+      "height_m": 38,
+      "location": {
+        "address": "Auckland Nature Reserve, Hogsback, Eastern Cape",
+        "latitude": -32.60224,
+        "longitude": 26.94439,
+        "neighbourhood": "Hogsback"
+      },
+      "story": "The first 13 metres of this yellowwood have no branches at all. The sign at its foot gives a trunk 8.5 metres round, a height of 38 metres and an age of about 800 years. It is one of the largest trees in the Eastern Cape and stands on a forest path that goes on to the waterfalls of Hogsback.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.5 metres round, and the green Eastern Cape Monarch sign. It stands on the Big Tree trail near the village of Hogsback.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.sa-venues.com/things-to-do/easterncape/big-tree",
+        "https://www.inaturalist.org/observations/8285772",
+        "https://www.inaturalist.org/observations/341664635"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 27, Eastern Monarch",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free. A forest walk from Main Road in Hogsback; parts of the path beyond the tree are steep.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15399321/original.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nicola van Berkel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/10948792",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 3,
+        "taken_month_basis": "the observation's date, 2014-03-14"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS photographs taken at the tree in 2014 and 2017 (iNaturalist 10948792 and 8285772) lie within 5 m; seen again in February 2026.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 27: 39.4 m. Sign: 8.5 m, 38.0 m, bole 13.0 m, approx 800 years.",
+      "curation_status": "flagged"
+    }
+  ]
+}

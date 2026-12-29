@@ -205,6 +205,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/79667601/original.jpeg": {
+   "base": "abz_001-the-whispering-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/abh_001-the-bildeiche-of-albertshausen.jpg": {
    "base": "abh_001-the-bildeiche-of-albertshausen",
    "widths": [
@@ -3076,6 +3082,36 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/29257913/original.jpeg": {
+   "base": "cpt_002-the-norfolk-island-pine-of-arderne-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/29257828/original.jpeg": {
+   "base": "cpt_003-the-aleppo-pine-of-arderne-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/29257796/original.jpeg": {
+   "base": "cpt_004-the-queensland-kauri-of-arderne-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/718228199/original.jpg": {
+   "base": "cpt_006-the-rubber-fig-of-the-company-s-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/255612973/original.jpeg": {
+   "base": "cpt_008-the-fernwood-figs",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crd_004-the-blackfriars-champion-plane.jpg": {
    "base": "crd_004-the-blackfriars-champion-plane",
    "widths": [
@@ -4543,12 +4579,6 @@
     500
    ]
   },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/NajevskaLipa1.JPG?width=1280": {
-   "base": "crk_001-the-najevnik-lime",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/crh_001-the-crowhurst-yew.jpg": {
    "base": "crh_001-the-crowhurst-yew",
    "widths": [
@@ -5191,6 +5221,12 @@
   },
   "https://ancienttrees.app/photos/dnf_002-giant-sequoias-by-the-dunsfold-stones.jpg": {
    "base": "dnf_002-giant-sequoias-by-the-dunsfold-stones",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/335630939/original.jpeg": {
+   "base": "drb_001-the-banyan-of-durban-botanic-gardens",
    "widths": [
     500
    ]
@@ -6897,12 +6933,6 @@
     500
    ]
   },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Javor_nad_mojsko_drago_1.jpg?width=1280": {
-   "base": "gtj_001-the-sycamore-above-mojska-draga",
-   "widths": [
-    500
-   ]
-  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b8/2019_Gubec_linden_HR.jpg": {
    "base": "gst_001-gup-eva-lipa",
    "widths": [
@@ -7563,6 +7593,18 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/651198660/original.jpg": {
+   "base": "hkw_001-the-woodville-big-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15399321/original.jpg": {
+   "base": "hgb_001-the-eastern-monarch",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/hok_001-jindai-zakura-yamataka-jindai-zakura.jpg": {
    "base": "hok_001-jindai-zakura-yamataka-jindai-zakura",
    "widths": [
@@ -7793,6 +7835,12 @@
   },
   "https://ancienttrees.app/photos/hou_009-the-becks-prime-augusta-live-oaks.jpg": {
    "base": "hou_009-the-becks-prime-augusta-live-oaks",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/459920943/original.jpeg": {
+   "base": "hwk_001-the-blue-gum-of-the-houw-hoek-hotel",
    "widths": [
     500
    ]
@@ -8683,6 +8731,18 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15449304/original.jpg": {
+   "base": "kny_001-the-king-edward-vii-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15442113/original.jpg": {
+   "base": "kny_002-the-dalene-matthee-big-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4e/Yang_Na_Yai_Tree.jpg": {
    "base": "kpn_001-giant-yang-na-of-ban-nok-ko-pha-ngan",
    "widths": [
@@ -8885,6 +8945,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0f/2019_Kneeling_tree_PL.jpg": {
    "base": "krs_001-the-kneeling-tree-kl-cz-ce-drzewo",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/172686665/original.jpeg": {
+   "base": "krp_001-the-southernmost-baobab",
    "widths": [
     500
    ]
@@ -9511,6 +9577,12 @@
   },
   "https://ancienttrees.app/photos/lew_001-the-southover-grange-mulberry.jpg": {
    "base": "lew_001-the-southover-grange-mulberry",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/172740385/original.jpeg": {
+   "base": "lyd_001-the-leydsdorp-baobab",
    "widths": [
     500
    ]
@@ -11298,12 +11370,6 @@
     500
    ]
   },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Maribor%2C_Stara_trta_%283%29.jpg?width=1280": {
-   "base": "mbo_001-the-old-vine-of-maribor",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/mbw_001-the-market-bosworth-yew.jpg": {
    "base": "mbw_001-the-market-bosworth-yew",
    "widths": [
@@ -11944,6 +12010,12 @@
   },
   "https://ancienttrees.app/photos/mvv_001-the-canary-island-pine-of-leighton-gardens.jpg": {
    "base": "mvv_001-the-canary-island-pine-of-leighton-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/115520074/original.jpeg": {
+   "base": "mby_001-the-post-office-tree",
    "widths": [
     500
    ]
@@ -13224,12 +13296,6 @@
   },
   "https://ancienttrees.app/photos/orc_001-baobab-in-the-field-at-orchha.jpg": {
    "base": "orc_001-baobab-in-the-field-at-orchha",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleonov_hrast_1.jpg?width=1280": {
-   "base": "olk_001-napoleon-s-oak",
    "widths": [
     500
    ]
@@ -14647,8 +14713,14 @@
     500
    ]
   },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Erazmova_lipa_v_Predjami_1.jpg?width=1280": {
-   "base": "pdj_001-the-lime-of-erasmus",
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/12868498/original.jpeg": {
+   "base": "ptr_001-the-wonderboom",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/16035746/original.jpg": {
+   "base": "ptr_002-the-moreton-bay-fig-of-pretoria-zoo",
    "widths": [
     500
    ]
@@ -16192,6 +16264,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cinnamomum_camphora_Vergelegen.jpg": {
+   "base": "swz_001-the-camphor-trees-of-vergelegen",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/sor_001-the-multisecular-beech-of-saint-jammes.jpg": {
    "base": "sor_001-the-multisecular-beech-of-saint-jammes",
    "widths": [
@@ -16366,6 +16444,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15506205/original.jpg": {
+   "base": "sbs_002-the-bergzicht-market-gum",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/cf/2017_Stelmu%C5%BEe_oak_LT.jpg": {
    "base": "ste_001-the-stelmu-oak",
    "widths": [
@@ -16452,12 +16536,6 @@
   },
   "https://ancienttrees.app/photos/stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-0dc02495.jpg": {
    "base": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-0dc02495",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Strane%2C_najstarej%C5%A1a_Tisa_v_Sloveniji.jpg?width=1280": {
-   "base": "snx_001-the-yew-of-strane",
    "widths": [
     500
    ]
@@ -17773,12 +17851,6 @@
     500
    ]
   },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Hrast-Trdkova.JPG?width=1280": {
-   "base": "tdk_001-the-sessile-oak-of-trdkova",
-   "widths": [
-    500
-   ]
-  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f9/275%2C_Lipsk%C3%A9ho_lipy_-_lipy_z_dia%C4%BEky_2.jpg": {
    "base": "tst_001-lipsk-s-lindens",
    "widths": [
@@ -18805,12 +18877,6 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lodewijkslinde_bij_Kasteel_Vorden.jpg": {
    "base": "vrd_001-the-lodewijkslinde-of-vorden",
-   "widths": [
-    500
-   ]
-  },
-  "https://commons.wikimedia.org/wiki/Special:FilePath/Vrba_lipa.JPG?width=1280": {
-   "base": "vbz_001-the-village-lime-of-vrba",
    "widths": [
     500
    ]
@@ -19951,6 +20017,54 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0d/D%C4%85b_Franciszek%2C_Park_%C5%BBywiecki%2C_%C5%BBywiec_01.jpg": {
    "base": "zyw_001-d-b-franciszek-the-franciszek-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/NajevskaLipa1.JPG?width=1280": {
+   "base": "crk_001-the-najevnik-lime",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Javor_nad_mojsko_drago_1.jpg?width=1280": {
+   "base": "gtj_001-the-sycamore-above-mojska-draga",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Maribor%2C_Stara_trta_%283%29.jpg?width=1280": {
+   "base": "mbo_001-the-old-vine-of-maribor",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleonov_hrast_1.jpg?width=1280": {
+   "base": "olk_001-napoleon-s-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Erazmova_lipa_v_Predjami_1.jpg?width=1280": {
+   "base": "pdj_001-the-lime-of-erasmus",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Strane%2C_najstarej%C5%A1a_Tisa_v_Sloveniji.jpg?width=1280": {
+   "base": "snx_001-the-yew-of-strane",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Hrast-Trdkova.JPG?width=1280": {
+   "base": "tdk_001-the-sessile-oak-of-trdkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Vrba_lipa.JPG?width=1280": {
+   "base": "vbz_001-the-village-lime-of-vrba",
    "widths": [
     500
    ]

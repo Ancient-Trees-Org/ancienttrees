@@ -17887,6 +17887,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write+photo",
+      "target": "south-africa",
+      "tokens": 330000,
+      "trees": 24,
+      "note": "One session, no agents, an estimate. The national champion tree list plus the iNaturalist project of the same name gave pins, dates and licences in one call."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
       "target": "slovenia",
       "tokens": 330000,
       "trees": 23,

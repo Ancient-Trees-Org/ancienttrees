@@ -1,0 +1,66 @@
+{
+  "city": "Leydsdorp",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "Next to the old gold-rush town of Leydsdorp in Limpopo stands a baobab that travellers stop for, off the R71 about halfway between Tzaneen and Hoedspruit. It has a thick, folded trunk the colour of the red earth around it. Ages of 2,000 to 2,500 years are often quoted, and no measurement backs them up. It was last photographed in August 2026 and was still standing.",
+  "meta_description": "The Leydsdorp Baobab, beside an old gold-rush town in Limpopo between Tzaneen and Hoedspruit.",
+  "question_meta": "Leydsdorp's tree to see is its baobab, off the R71 near Gravelotte.",
+  "question_answer": "The tree to see in Leydsdorp is its baobab, off the R71 near Gravelotte, about halfway between Tzaneen and Hoedspruit.",
+  "question_context": "Limpopo was famous for its giant baobabs, and several of the best known have fallen. The Glencoe Baobab near Hoedspruit broke apart in 2009. The Sunland Baobab near Modjadjiskloof, which had a bar inside its trunk, came down in parts in 2016 and 2017. The one at Leydsdorp still stands, between the two.\n\nThe town beside it grew up around the gold found here in the late nineteenth century and was largely left when the gold elsewhere proved better. The tree carries its name.\n\nThe tree is visited in daylight, usually with a caretaker who tells its story and asks a small fee. Ask locally before you go. The age that is often quoted cannot be checked. Baobabs do not form dependable rings, and only dating the wood itself gives a real figure. Nobody seems to have done that here. We found no published girth either, so a tape around the trunk would tell more than we can.",
+  "faq": [
+    {
+      "q": "Where is the Leydsdorp Baobab?",
+      "a": "Off the R71 near Gravelotte in Limpopo, about halfway between Tzaneen and Hoedspruit."
+    },
+    {
+      "q": "Is it really 2,000 years old?",
+      "a": "That age is often quoted, and we found no measurement or dating behind it."
+    },
+    {
+      "q": "Is this the baobab with the bar?",
+      "a": "No. That was the Sunland Baobab near Modjadjiskloof, which has largely collapsed."
+    }
+  ],
+  "hero_tree_id": "lyd_001",
+  "oldest_tree_id": "lyd_001",
+  "trees": [
+    {
+      "id": "lyd_001",
+      "name": "The Leydsdorp Baobab",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Off the R71 near Gravelotte, Leydsdorp, Limpopo",
+        "latitude": -23.957066,
+        "longitude": 30.575097,
+        "neighbourhood": "Leydsdorp"
+      },
+      "story": "This baobab takes its name from Leydsdorp, the gold-rush town next to it. It stands about halfway between Tzaneen and Hoedspruit. An age of 2,000 to 2,500 years is often given for it, without a measurement behind it.",
+      "how_to_recognise": "You can recognise it by its thick, reddish trunk leaning to one side on bare red ground. It stands just off the road between Gravelotte and Tzaneen.",
+      "verified_sources": [
+        "https://portfoliocollection.com/attractions/south-africa/kruger-national-park/leydsdorp-baobab-tree/",
+        "https://www.sa-venues.com/things-to-do/limpopo/hug-the-big-baobab",
+        "https://www.inaturalist.org/observations/103239677",
+        "https://www.inaturalist.org/observations/396440383"
+      ],
+      "access": "Visited in daylight, with a small fee for the caretaker. Ask locally before going.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172740385/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Manuel R Popp, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/103239677",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 12,
+        "taken_month_basis": "the observation's date, 2021-12-18"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2021-12-18 (iNaturalist 103239677, 9 m accuracy); three later points lie within 30 m, the latest of August 2026.",
+      "verify_notes": "2026-12-29 South Africa run. No measurement found. The often quoted 2,000 to 2,500 years has no dating behind it. Alive August 2026. The fee: a 2019 Getaway piece (R10) and visitor reviews of 2023.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}
