@@ -18,6 +18,13 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
 - **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
 - The iPhone names wait on branch place-names-apps for the version after 1.1.1.
+## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
+
+- **Live**: bangkok/bkk_007, The Cloth-Wrapped Fig of Talat Noi, a big fig whose trunk is bound in coloured cloth, beside the So Heng Tai mansion on a public lane. The reader's photograph leads and the pin is the photograph's own GPS fix. Species given as the genus. The reader's text with it was one line of their own followed by a bulleted explainer that reads as copied from a chatbot, so it stays off as a note (`left` in data/reader-text-notes.json).
+- The reader's two further photographs show a second cloth-wrapped fig on the same lane: it has a low horizontal limb and no curtain of roots. Neither my look nor the blind look matched it to the lead's trunk, so both are left off as `other_tree`. The second fig is kept as a lead in data/leads/bangkok.json, since further photographs carry no position of their own.
+- **Live, new place**: castelo-branco/ccb_001, The Field Oak of Castelo Branco, a lone oak at a field edge on the city's eastern edge, about 2.5 m round as the visitor measured it. The pin is the phone's GPS fix. The page says oak (genus): the reader said pedunculate, but Pyrenean oak is the likelier one there. Access is unknown (a farm track passes close), so it went live with an honest access line.
+- North Walsham's lead photograph was viewed at full size after the blur check flagged it: it is soft but plainly readable, so `--allow blurry`. Its further photograph, a map screenshot, is left off.
+- Titles for both trees are in eight languages. No reports, note checks, reader edits or new notes were waiting. The unjudged backlog was empty at the start and is empty at the end. preflight shows 0 problems, and i18ncheck and qa --source-only are clean.
 
 ## 2026-12-29 session: the digest page takes in main before it is built
 
@@ -27,6 +34,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - "Open for you" still showed the Union Ridge trustee's mail (3212), answered on 28 December with The Queen's page live. The check that closes answered rows looked only at an address on the row, and this row names an account. It reads the account's address now, and it runs before every build, not only at night (test_feedback_replied.py).
 - A "could not tell which tree" that turned out to be a new tree counts under New trees added, and a settled one leaves its own row (`settle_unsure()`). This week's three were one cherry in Paris, par_082.
 - A reminder to upload an app version leaves "Waiting for you" by itself once phones with a store build run that version (`already_released()`).
+- "Mails ready for you" also shows the replies a session drafts during the day, not only the morning's.
 - Tests in test_digest_state.py and test_digest_seen.py. Feedback 3249 (the pin in a reader's own collection, aerial photographs) has a session of its own.
 
 ## 2026-12-29 session: the pin that did not move (feedback 3249), and what aerial photos would take
@@ -37,6 +45,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **For Hidde:** this reader needs the new app from Google Play, and only a mail by hand can say so (nothing was sent). Five phones on the old app opened it since 27 December.
 - **Aerial photos while placing a pin:** looked up, not built (CONVENTIONS.md "Satellite view while placing a pin"). It no longer needs a paid provider: Esri's imagery works in our own map on all three, free up to 2 million tiles a month. One thing to ask Esri in writing first: whether we may keep the pins readers place on it.
 - Found beside it, filed and not fixed: on Android's Move the pin the address field lies hidden behind the title bar (ESC-2026-12-29).
+- **Aerial photos parked the same day**, after Hidde asked whether they are really needed: one reader asked, and readers can already add extra photographs. A reply asking them to install the new app went out on his yes (drafts/reply-tauranga-ambassador-2026-12-29.md); they are off the waiting "The Android app is out" mail.
 
 ## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood
 

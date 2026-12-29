@@ -68,6 +68,15 @@
    "id": "bkk_lead_register_2017-23_dup",
    "name": "Thammasat bodhi tree (register 2017-23)",
    "note": "Same tree as live bkk_005 (Lan Pho, Thammasat). Register point 13.765097,100.490946 is about 1 km north of bkk_005 pin 13.7568,100.4917, so the register coordinate is wrong or points at a different campus site; keep the bkk_005 pin. Register gives no age ('nearly a hundred years', older than the university founded 1934), no measurements."
+  },
+  {
+   "id": "bkk_lead_talatnoi_second_fig",
+   "name": "Second cloth-wrapped fig on the lane by the So Heng Tai mansion, Talat Noi",
+   "latitude": 13.7338333333333,
+   "longitude": 100.511938888889,
+   "location_precision": "approximate",
+   "sighting_id": "60542ea3-c5d1-4da5-9f5b-e8ddc57533ee",
+   "note": "2026-12-29 reader judge: further photos 1 and 2 of the reader's send that made bkk_007 show another fig, two stems wrapped in coloured cloth, a low near-horizontal limb, no hanging aerial roots, a small shrine with a gold Buddha between the stems, benches on a paved lane. Both the judge and the blind look found no match with bkk_007's root-curtained trunk. Further photos carry no place of their own, so it is somewhere on the same lane near bkk_007's fix. Both photos show people (a man sitting, a crowd). Worth its own tree once its spot is known: a reader's photo with a GPS fix at it, or the reader's word."
   }
  ],
  "blocked": [

@@ -973,8 +973,8 @@
   "3249": {
    "bug": "ESC-2026-12-28-moving-the-pin-of-a-tree-in-your-own-col",
    "date": "2026-12-29",
-   "status": "needs_hidde",
-   "what": "The pin: this reader is on the old Android test app (build 5), which no update reaches; the fix has been in the new app since build 9, and both phones now have a walk that catches it. The published pin is right. Answer by hand that they need the new app from Google Play. The aerial-photo wish was looked up (CONVENTIONS.md, Satellite view while placing a pin) and is his call."
+   "status": "handled",
+   "what": "Answered by mail on 2026-12-29 on Hidde's yes: remove the old Android app, download the new one, where moving the pin works. The pin is right on the page. Aerial photos on the map parked (PRODUCT_TODO.md); their own are welcome."
   },
   "3251": {
    "date": "2026-12-28",

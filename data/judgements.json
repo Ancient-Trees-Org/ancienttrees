@@ -111,6 +111,63 @@
    "agreed": null
   },
   {
+   "id": "lead:60542ea3-c5d1-4da5-9f5b-e8ddc57533ee",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Fig in Bangkok",
+   "city": null,
+   "species": "Fig",
+   "photo": "p_2321c482caf037b1114cb7c2/60542EA3-C5D1-4DA5-9F5B-E8DDC57533EE.jpg",
+   "reader_note": "Fig (?) in old Chinatown \n• Guardian Spirits (Ruk Kha Thewada): Ancient, large, or unusual trees are often thought to host nature spirits or deities. Wrapping fabric around the trunk marks the tree as sacred and invites protection or good fortune.\n• Three-Color Cloth (Pha Sam Si): Strips of colored fabric (often red, yellow/white, and green, though exact color rules vary locally) are used to bestow auspiciousness and honor spirits or shrines. Seven-color sets (Pha Chet Si) are sometimes tied for",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig"
+   },
+   "verdict": "publish",
+   "reason": "A big fig in Talat Noi, its trunk wrapped in coloured cloth under curtains of aerial roots, beside the So Heng Tai mansion on a public lane; plain spectacle, photo GPS fix. Live as bangkok/bkk_007, species as the genus. Further photos 1 and 2 show a second wrapped fig (no match, judge and blind look), left off as other_tree and kept as a lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:7a17a89b-e521-4330-bae3-e02112f6c2c2",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_d9734d6d647fc84c841996f6/7A17A89B-E521-4330-BAE3-E02112F6C2C2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 250,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.638,
+    "via": "girth",
+    "note": "64% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "A lone oak about 2.5 m round by the reader's measure, wide crooked crown holding brown winter leaves, at a field edge on the eastern edge of Castelo Branco; device GPS fix. Visibly big for the place, so live as castelo-branco/ccb_001; genus only (Pyrenean oak more likely than pedunculate there); access unknown, a farm track passes close, unsure means live.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

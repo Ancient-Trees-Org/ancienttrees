@@ -906,7 +906,12 @@ def night_mails():
     with open(os.path.join(night, days[-1], "mail.md"), encoding="utf-8") as fh:
         text = fh.read()
     got = []
-    for path in dict.fromkeys(re.findall(r"Draft: (drafts/[\w./-]+\.md)", text)):
+    # And what a session drafted today: three replies written at eleven stood
+    # nowhere on the page (2026-12-29, "volgens mij zijn er meer emails").
+    import glob
+    fresh = sorted(os.path.relpath(p, ROOT) for p in glob.glob(
+        os.path.join(ROOT, "drafts", "reply-*-%s.md" % datetime.date.today().isoformat())))
+    for path in dict.fromkeys(re.findall(r"Draft: (drafts/[\w./-]+\.md)", text) + fresh):
         full = os.path.join(ROOT, path)
         if not os.path.isfile(full):
             continue

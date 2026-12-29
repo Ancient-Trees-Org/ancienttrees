@@ -26380,9 +26380,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: looking up into a big fig from a lane-side yard, curtains of hanging aerial roots round a trunk wrapped in strips of coloured cloth, a wide green crown, plastic stools and a market umbrella at its foot, a paved lane on the right, daylight, colour. A fingertip blurs the bottom right corner. Live as bangkok/bkk_007 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "bangkok/bkk_007"
   },
   {
    "sighting_id": "7a17a89b-e521-4330-bae3-e02112f6c2c2",
@@ -26411,9 +26413,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole oak alone at the edge of a tilled field in low winter sun, a single trunk forking into wide crooked limbs still holding brown leaves against a blue sky, young olive trees and a wooden pallet in the grass, daylight, colour. Live as castelo-branco/ccb_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "castelo-branco/ccb_001"
   }
  ]
 }

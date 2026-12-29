@@ -231,6 +231,58 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "bkk_007",
+      "name": "The Cloth-Wrapped Fig of Talat Noi",
+      "species": "Fig (Ficus sp.)",
+      "location": {
+        "address": "Beside the So Heng Tai mansion, Talat Noi, Samphanthawong, Bangkok",
+        "latitude": 13.7338333333333,
+        "longitude": 100.511938888889,
+        "neighbourhood": "Talat Noi"
+      },
+      "how_to_recognise": "A big fig beside the lane by the So Heng Tai mansion, its trunk bound in layers of red, pink, green and yellow cloth under curtains of hanging aerial roots, stools and a small shrine at its foot.",
+      "access": "Free. Beside a public lane in Talat Noi, open at all hours; street stalls and stools sit at its foot.",
+      "location_site": "Talat Noi",
+      "verified_sources": [
+        "A reader's photographs and the photograph's own GPS fix, sent through the Ancient Trees app on 2026-12-29",
+        "https://www.openstreetmap.org/#map=19/13.73383/100.51194 (OpenStreetMap: the fix lies beside the So Heng Tai mansion, Talat Noi subdistrict, Samphanthawong District)",
+        "https://en.wikipedia.org/wiki/Talat_Noi (Talat Noi: historic riverside neighbourhood on the east bank of the Chao Phraya, immediately south of Bangkok's Chinatown)",
+        "https://en.wikipedia.org/wiki/Nang_Ta-khian (Thai folklore: trees where a spirit resides traditionally have lengths of coloured satin cloth wrapped round their trunk)"
+      ],
+      "story": "Layers of coloured cloth are wrapped round the trunk of this big fig in Talat Noi, the way Thais mark a tree believed to be home to a spirit. It stands beside the So Heng Tai mansion in the old riverside quarter just south of Bangkok's Chinatown, its aerial roots hanging in curtains over the lane.",
+      "found_by_reader": {
+        "sighting_id": "60542ea3-c5d1-4da5-9f5b-e8ddc57533ee",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "60542ea3-c5d1-4da5-9f5b-e8ddc57533ee",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (60542ea3-c5d1-4da5-9f5b-e8ddc57533ee), location_kind photo. Photograph viewed: looking up into a big fig from a lane-side yard, curtains of hanging aerial roots round a trunk wrapped in strips of coloured cloth, a wide green crown, plastic stools and a market umbrella at its foot, a paved lane on the right, daylight, colour. A fingertip blurs the bottom right corner. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. The reader's own figures: name 'Fig in Bangkok', species 'Fig', age 'None', girth None cm. Every figure on the page that is not in verified_sources is stated as theirs. The reader's guess 'Fig' kept as the genus: hanging aerial roots and small leaves say Ficus, the species is not settled from the photographs. The cloth on the trunk is the Thai practice named in the Nang Ta-khian source; no shrine name or sign is readable in the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bkk_007-cloth-wrapped-fig-of-talat-noi.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+        "sighting_id": "60542ea3-c5d1-4da5-9f5b-e8ddc57533ee",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-29); viewed and approved on 2026-12-29: looking up into a big fig from a lane-side yard, curtains of hanging aerial roots round a trunk wrapped in strips of coloured cloth, a wide green crown, plastic stools and a market umbrella at its foot, a paved lane on the right, daylight, colour. A fingertip blurs the bottom right corner. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }
