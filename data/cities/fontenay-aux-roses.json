@@ -1,0 +1,65 @@
+{
+  "city": "Fontenay-aux-Roses",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The tree to see in Fontenay-aux-Roses stands between parking spaces. It is a phillyrea, an evergreen cousin of the olive that belongs around the Mediterranean and mostly stays a shrub. Here it has become a real tree, 13.5 metres tall and 2.63 metres round, planted around 1900. The department listed it for its rarity. You find it on the green off the Rue Charles Péguy, and you can see it from the street at any hour.",
+  "meta_description": "A phillyrea grown into a tree 13.5 metres tall, a cousin of the olive, off the Rue Charles Péguy in Fontenay-aux-Roses.",
+  "question_meta": "A phillyrea grown into a tree 13.5 metres tall, a cousin of the olive, off the Rue Charles Péguy in Fontenay-aux-Roses.",
+  "question_answer": "The tree to see in Fontenay-aux-Roses is the phillyrea off the Rue Charles Péguy, planted around 1900. It is 13.5 metres tall, for a species that is mostly a shrub.",
+  "question_context": "The register lists 22 entries in Fontenay-aux-Roses, with three black mulberries among them. The phillyrea has the earliest planting year of those that have one. It was measured in October 2013. The department does not say which of the phillyrea species it is.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "What is a phillyrea?",
+      "a": "An evergreen from the Mediterranean, related to the olive."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It was planted around 1900, so it is about 126 years old."
+    },
+    {
+      "q": "Can you get to it?",
+      "a": "Yes, it stands on a green by the street and the parking area."
+    }
+  ],
+  "hero_tree_id": "fxr_001",
+  "oldest_tree_id": "fxr_001",
+  "trees": [
+    {
+      "id": "fxr_001",
+      "name": "The Phillyrea of Fontenay-aux-Roses",
+      "species": "Phillyrea (Phillyrea sp.)",
+      "age_estimate": "planted around 1900, about 126 years old",
+      "age_min": 121,
+      "age_max": 131,
+      "age_basis": "source",
+      "girth_cm": 263,
+      "height_m": 13.5,
+      "location": {
+        "address": "Rue Charles Péguy, 92260 Fontenay-aux-Roses, France",
+        "latitude": 48.78538,
+        "longitude": 2.3004,
+        "neighbourhood": "Rue Charles Péguy"
+      },
+      "story": "This tree stands between parked cars, a long way from home. Phillyrea is an evergreen from the Mediterranean, a cousin of the olive, that mostly stays a shrub. Here it is a tree 13.5 metres tall and 2.63 metres round, planted around 1900.",
+      "how_to_recognise": "You can recognise it by the small dark evergreen leaves, like those of an olive. It stands on the green between the parking spaces off the Rue Charles Péguy.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 3651",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, seen from the street and the parking area.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. The only matching crown stands a few metres north of the point on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register gives the genus only.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
