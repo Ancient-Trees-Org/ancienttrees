@@ -1,0 +1,57 @@
+{
+  "city": "Lasne",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Lasne lies in the green hills of Walloon Brabant, south-east of Brussels. Among its fields, where farm tracks meet, an old lime has closed its wood around a small shrine. The shrine is from 1756 and remembers a shepherd who was murdered. The place is still called after a chapel, the Chapelle Robert. The wood has closed around the stone on both sides.",
+  "meta_description": "The Lime of the Chapelle Robert, near Lasne in Wallonia, Belgium: 3.80 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Lime of the Chapelle Robert, near Lasne in Wallonia, Belgium: 3.80 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Lasne is the Lime of the Chapelle Robert, a trunk 3.80 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The tracks here are good for a walk, with a wide view over the fields, and the clump of green is easy to see from a distance. The lime is illustrated in Géants au pied d'argile, a book about the remarkable trees of the region. Who the shepherd was, the register does not say. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Lime of the Chapelle Robert?",
+      "a": "Free, on foot, along the farm tracks. It stands beside Chemin de la Chapelle Robert."
+    },
+    {
+      "q": "How thick is the Lime of the Chapelle Robert?",
+      "a": "It was 3.80 metres round when Wallonia's register last measured it, in 1995."
+    }
+  ],
+  "hero_tree_id": "lsx_001",
+  "oldest_tree_id": "lsx_001",
+  "trees": [
+    {
+      "id": "lsx_001",
+      "name": "The Lime of the Chapelle Robert",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 380,
+      "location": {
+        "address": "Chemin de la Chapelle Robert, Lasne",
+        "latitude": 50.691791,
+        "longitude": 4.524569,
+        "neighbourhood": "Lasne"
+      },
+      "story": "The old stump of this lime has grown around a small stone shrine. It was put up in 1756 in memory of a shepherd who had been murdered. The lime holds it in its wood, at a crossing of farm tracks among the fields.",
+      "how_to_recognise": "You can recognise it by the shrine of 1756, held tight in the old stump. It is the clump of green where the farm tracks meet, with open fields on every side.",
+      "access": "Free, on foot, along the farm tracks. It stands beside Chemin de la Chapelle Robert.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10503&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10503&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 32, tree 1, last measured 1995. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

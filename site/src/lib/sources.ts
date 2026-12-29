@@ -141,6 +141,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "wien-naturdenkmale": { name: "Naturdenkmale in Wien", attribution: "Stadt Wien, data.wien.gv.at", licence: "CC BY 3.0 AT" },
   "wisconsin-dnr-champion-trees": { name: "Wisconsin Champion Tree Program", licence: "Wisconsin public record, no reuse restriction stated" },
   "zurich-geschuetzte-einzelbaeume": { name: "Geschützte Einzelbäume, protected trees of Zürich", attribution: "Stadt Zürich", licence: "CC0" },
+  "wallonia-ahrem": { name: "Arbres et haies remarquables de Wallonie (AHREM)", attribution: "Service public de Wallonie (SPW)", licence: "CC BY 4.0" },
 };
 
 type Raw = Record<string, unknown>;

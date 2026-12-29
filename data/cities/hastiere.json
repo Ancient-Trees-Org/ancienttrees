@@ -1,0 +1,62 @@
+{
+  "city": "Hastière",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Hastière lies on both banks of the Meuse, close to France. On the right bank, by the old abbey church of Saint-Pierre, stands an American red cedar with three huge limbs. They leave the trunk only one metre above the ground. The tree is 30 metres tall. It was last measured in 2013. The church and its cemetery are beside the road.",
+  "meta_description": "The Red Cedar of Hastière in Wallonia, Belgium: 5.80 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Red Cedar of Hastière in Wallonia, Belgium: 5.80 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Hastière is the Red Cedar of Hastière, a trunk 5.80 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The church is a Romanesque one from the eleventh century, and worth the stop as well. In 1992 the red cedar was 5.30 metres round and in 2013 it was 5.80, so it is still growing fast. Other tall evergreens stand near it, and the low limbs tell it apart. The western red cedar is not a cedar but a relative of the cypress. In its own country, along the Pacific coast of North America, it is the tree that canoes and totem poles were made from. In Europe it was planted from the middle of the nineteenth century, often near churches and big houses. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Red Cedar of Hastière?",
+      "a": "Free. By the church and cemetery of Hastière-par-delà."
+    },
+    {
+      "q": "How thick is the Red Cedar of Hastière?",
+      "a": "It was 5.80 metres round when Wallonia's register last measured it, in 2013."
+    }
+  ],
+  "hero_tree_id": "hsx_001",
+  "oldest_tree_id": "hsx_001",
+  "trees": [
+    {
+      "id": "hsx_001",
+      "name": "The Red Cedar of Hastière",
+      "species": "Western Red Cedar (Thuja plicata)",
+      "girth_cm": 580,
+      "height_m": 30,
+      "location": {
+        "address": "Rue Moussia, Hastière-par-delà, Hastière",
+        "latitude": 50.214815,
+        "longitude": 4.827819,
+        "neighbourhood": "Hastière"
+      },
+      "story": "Three enormous limbs leave the trunk of this red cedar at one metre from the ground. Down at the roots it was 6.10 metres round in 2013. The species comes from the west coast of North America, and this one is 30 metres tall, close to the church of Saint-Pierre.",
+      "how_to_recognise": "You can recognise it by the three huge limbs that start at one metre from the ground, under flat, scaly green sprays. It stands close to the church.",
+      "access": "Free. By the church and cemetery of Hastière-par-delà.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6986&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6986&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 2, tree 1, last measured 2013. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "The churchyard of Saint-Pierre, Hastière-par-delà",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

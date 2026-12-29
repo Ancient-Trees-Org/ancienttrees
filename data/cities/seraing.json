@@ -1,0 +1,58 @@
+{
+  "city": "Seraing",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Seraing, on the Meuse above Liège, is a town of steel and glass. The crystal works of Val Saint-Lambert opened in the buildings of an old abbey, and in the courtyard stand two hollow planes. The thicker one is 5.30 metres round and was measured as recently as 2022. It grew 1.20 metres in girth in twenty-one years. The site around it is protected.",
+  "meta_description": "The Plane of Val Saint-Lambert, near Seraing in Wallonia, Belgium: 5.30 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Plane of Val Saint-Lambert, near Seraing in Wallonia, Belgium: 5.30 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Seraing is the Plane of Val Saint-Lambert, a trunk 5.30 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The whole site of Val Saint-Lambert is protected. More planes stand in rows on the esplanade in front of it, but the two in the courtyard are the thickest. The second has an old, dry wound at the foot and was 5.13 metres round in 2022. The London plane is a cross between the oriental plane and the American one. It was planted in towns all over Europe because it puts up with smoke, pruning and hard ground. The bark falls off in plates and leaves pale patches, which makes the tree easy to know in winter as well. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Plane of Val Saint-Lambert?",
+      "a": "Free. On Cour du Val in Seraing."
+    },
+    {
+      "q": "How thick is the Plane of Val Saint-Lambert?",
+      "a": "It was 5.30 metres round when Wallonia's register last measured it, in 2022."
+    }
+  ],
+  "hero_tree_id": "srg_001",
+  "oldest_tree_id": "srg_001",
+  "trees": [
+    {
+      "id": "srg_001",
+      "name": "The Plane of Val Saint-Lambert",
+      "species": "London Plane (Platanus x acerifolia)",
+      "girth_cm": 530,
+      "height_m": 25,
+      "location": {
+        "address": "Cour du Val, Val Saint-Lambert, Seraing",
+        "latitude": 50.592072,
+        "longitude": 5.482141,
+        "neighbourhood": "Seraing"
+      },
+      "story": "In twenty-one years this plane put on 1.20 metres, from 4.10 metres round in 2001 to 5.30 in 2022. It is partly hollow. It stands in the old courtyard of Val Saint-Lambert, a protected site known for its crystal.",
+      "how_to_recognise": "You can recognise it by the hollow in a trunk 5.30 metres round. It stands between the long buildings of Cour du Val, and a second plane, 5.13 metres round, is close by.",
+      "access": "Free. On Cour du Val in Seraing.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1971&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1971&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 17, tree 1, last measured 2022. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

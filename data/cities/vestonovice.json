@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "vso_001",
+  "oldest_tree_id": "vso_001",
+  "city": "Věstoňovice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Věstoňovice is a hamlet north of Třebíč, in the hills between Bohemia and Moravia. About 300 metres outside it, at the edge of the forest, stands the mightiest maple in the country. The trunk is full of holes, like a coral, and several adults can stand inside. A forest fairy is said to have lived in it. There is a shelter with a board, so you can sit down with it for a while.",
+  "meta_description": "The Great Maple of Věstoňovice: the mightiest maple in the Czech Republic, hollow and full of holes like a coral.",
+  "question_meta": "The remarkable tree of Věstoňovice is the Great Maple of Věstoňovice, 7.33 metres round.",
+  "question_answer": "The remarkable tree of Věstoňovice is the Great Maple of Věstoňovice, a sycamore, 7.33 metres round. Free, at the forest edge about 300 metres from the village, with a shelter and an information board.",
+  "question_context": "The wall of the trunk is no more than 25 centimetres thick, and the crown still draws all it needs through it. The national list gives the tree 7.33 metres round and the tourist board of Třebíč almost 7. Its age, 650 to 700 years, is what people there say, and it would be very old for a sycamore. Photographs of September 2018 show it in leaf. The crown shows on the state's aerial photograph of April 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Great Maple of Věstoňovice?",
+      "a": "650 to 700 years by local estimate. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.33 metres round. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the forest edge about 300 metres from the village, with a shelter and an information board."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vso_001",
+      "name": "The Great Maple of Věstoňovice",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "650 to 700 years by local estimate",
+      "age_min": 400,
+      "age_max": 700,
+      "girth_cm": 733,
+      "location": {
+        "address": "Forest edge west of Věstoňovice, Horní Vilémovice",
+        "latitude": 49.287002,
+        "longitude": 15.857916,
+        "neighbourhood": "Věstoňovice"
+      },
+      "story": "The trunk has so many holes in it that people compare it to a coral. Several adults can stand inside, behind a wall of wood no more than 25 centimetres thick. It is the mightiest maple in the Czech Republic, over seven metres round. A fairy who guarded the forest is said to have picked it as her home, because no tree around was more beautiful.",
+      "how_to_recognise": "You can recognise it by the mossy trunk full of openings, with fresh leafy branches above. It stands just inside the wood, beside a shelter.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100768&outFields=*&f=html"
+      },
+      "access": "Free, at the forest edge about 300 metres from the village, with a shelter and an information board.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100768), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Register 733 cm; the Třebíč tourist board says almost 7 m and 650 to 700 years. Photographs of September 2018.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Overview_of_famous_tree_Velk%C3%BD_javor_in_Horn%C3%AD_Vil%C3%A9movice%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jiří Sedláček",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Overview_of_famous_tree_Velk%C3%BD_javor_in_Horn%C3%AD_Vil%C3%A9movice,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+        "status": "approved",
+        "width": 2592,
+        "height": 3888,
+        "taken_month": 9
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Velk%C3%BD_javor_(V%C4%9Bsto%C5%88ovice)",
+        "https://visittrebic.eu/natural-attractions/great-maple-tree",
+        "https://commons.wikimedia.org/wiki/File:Overview_of_famous_tree_Velk%C3%BD_javor_in_Horn%C3%AD_Vil%C3%A9movice,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100768&outFields=*&f=html"
+      ]
+    }
+  ]
+}

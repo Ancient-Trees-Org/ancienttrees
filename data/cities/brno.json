@@ -2,11 +2,11 @@
   "city": "Brno",
   "country": "Czech Republic",
   "status": "needs_curation",
-  "intro": "Brno pulled down its city walls between 1809 and 1859 and planted a ring of parks where they had stood. Seven protected trees grow in and around that ring: two oaks at opposite ends of one square, a horse chestnut opposite the opera house, a plane on the ramparts below the cathedral, another on hospital ground, one renamed for a professor, and the thickest on a corner where a bus station used to be. The eighth and oldest is out in Bystrc, a lime past four hundred years that somebody once tried to burn a marten out of.",
+  "intro": "Brno pulled down its city walls between 1809 and 1859 and planted a ring of parks where they had stood. Seven protected trees grow in and around that ring: two oaks at opposite ends of one square, a horse chestnut opposite the opera house, a plane on the ramparts below the cathedral, another on hospital ground, one renamed for a professor, and the thickest on a corner where a bus station used to be. Mendel's ginkgo grows by his abbey, and the oldest is a lime in Bystrc that somebody once tried to burn a marten out of.",
   "meta_description": "Brno's protected trees: a 400-year-old lime that survived a fire lit to drive out a marten, two oaks on Moravske namesti, and a 5.7-metre plane.",
   "question_meta": "Brno's oldest tree is likely the oak at the south end of Moravske namesti, given as over 170 years. Where it stands, and what else is on the walk.",
   "question_answer": "Brno's oldest tree is the lime on náměstí 28. dubna in Bystrc, put at 380 to 400 years old around the year 2000, so somewhere past four centuries now. It is a long way ahead of everything else on this page. The next oldest is The Old Town Gate Oak at the southern entrance to the Moravské náměstí park, which the city's own heritage encyclopedia records as more than 170 years old, followed by a horse chestnut and a plane at around 160 years and the plane at St Anne's hospital at over 150. Every one of those figures is an estimate. The Czech national register of memorial trees gives each tree a code, a species, a girth, a height and a position, and it has no age field at all, so the ages here come from city and tourism sources rather than from measurement. The plane on the corner of Benešova has no published age at all, which is why this page gives it none.",
-  "question_context": "Brno's protected trees are documented twice over, which is why this page can be specific about trunks and vague about years. The Czech national register of memorial trees, kept by the AOPK, gives each a code, a species, a girth, a height and a position, several last updated in 2024, but no age. Local sources fill part of that gap with estimates and older measurements, which is why several girths appear as a range: the tape went round different trunks in different decades, or two sources simply disagree, as they do for the plane renamed after Professor Chudoba. Seven of the eight stand within about 1.1 kilometres of each other in and around the ring of parks laid out where the fortifications came down. The eighth, the lime in Bystrc, is a separate trip 7 km northwest, and it is both the oldest tree here and the best documented. Two others carry a caveat: the plane at St Anne's stands on a working hospital campus, and the oak at the south end of Moravské náměstí has not been photographed by anyone we could find since 2015.",
+  "question_context": "Brno's protected trees are documented twice over, which is why this page can be specific about trunks and vague about years. The Czech national register of memorial trees, kept by the AOPK, gives each a code, a species, a girth, a height and a position, several last updated in 2024, but no age. Local sources fill part of that gap with estimates and older measurements, which is why several girths appear as a range: the tape went round different trunks in different decades, or two sources simply disagree, as they do for the plane renamed after Professor Chudoba. Seven of them stand within about 1.1 kilometres of each other in and around the ring of parks laid out where the fortifications came down. The lime in Bystrc is a separate trip 7 km northwest, and it is both the oldest tree here and the best documented. Two others carry a caveat: the plane at St Anne's stands on a working hospital campus, and the oak at the south end of Moravské náměstí has not been photographed by anyone we could find since 2015.",
   "faq": [
     {
       "q": "What is the oldest tree in Brno?",
@@ -14,11 +14,11 @@
     },
     {
       "q": "Are Brno's memorial trees free to visit?",
-      "a": "All eight, and none of them needs a ticket. Two need a word of warning. The plane at St Anne's grows on the grounds of a working teaching hospital, reached through the gate on the south side off Hybešova, and the little terrace holding the plane below Petrov is planted up for the tourist season and closed off in winter, when you look at it from the path instead."
+      "a": "Most of them, without a ticket. Three need a word of warning. Mendel's ginkgo stands in the garden of the abbey and shows from the street beside it. The plane at St Anne's grows on the grounds of a working teaching hospital, reached through the gate on the south side off Hybešova, and the little terrace holding the plane below Petrov is planted up for the tourist season and closed off in winter, when you look at it from the path instead."
     },
     {
       "q": "Can I see them all in one walk?",
-      "a": "Seven of them, yes. The furthest two of those are about 1.1 kilometres apart, Benešova at one end and St Anne's at the other, with everything else in between, and Professor Chudoba's plane on Veveří does not stretch the walk further. Allow an hour and a half if you stop at each. The lime in Bystrc is 7 km out and is its own trip, about 25 minutes on the bus."
+      "a": "Seven of them in the centre, yes. The furthest two of those are about 1.1 kilometres apart, Benešova at one end and St Anne's at the other, with everything else in between, and Professor Chudoba's plane on Veveří does not stretch the walk further. Allow an hour and a half if you stop at each. The lime in Bystrc is 7 km out and is its own trip, about 25 minutes on the bus."
     },
     {
       "q": "What does 'memorial tree' mean in the Czech Republic?",
@@ -328,6 +328,81 @@
         "label": "June to July, when it flowers",
         "kind": "flowers"
       }
+    },
+    {
+      "id": "brq_009",
+      "name": "Mendel's Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 150 years",
+      "age_min": 150,
+      "age_max": 175,
+      "girth_cm": 440,
+      "height_m": 25,
+      "location": {
+        "address": "Augustinian abbey, Mendlovo náměstí, Brno",
+        "latitude": 49.190922,
+        "longitude": 16.594203,
+        "neighbourhood": "Staré Brno"
+      },
+      "story": "Gregor Mendel lived in this abbey from 1843 to 1884 and worked out the laws of heredity here with his peas. The ginkgo in the garden is said to remember him. It has grown so wide that hoops once held the crown together, until the bark began to swallow them and they were replaced in 1988.",
+      "how_to_recognise": "You can recognise it by its fan-shaped leaves, bright yellow in autumn. It stands in the abbey garden, on the side of Mendlovo náměstí.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101083&outFields=*&f=html"
+      },
+      "access": "In the garden of the abbey on Mendlovo náměstí. The crown shows from the street beside it. We have not checked when the garden is open.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 101083), checked on the state aerial photograph of 2024-06-17 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-17. Girth 350 cm, 410 (2005), register 440.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Mendel%C5%AFv_jinan",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101083&outFields=*&f=html"
+      ]
+    },
+    {
+      "id": "brq_010",
+      "name": "The Empress Tree of Štýřice",
+      "species": "Empress Tree (Paulownia tomentosa)",
+      "age_estimate": "not documented",
+      "girth_cm": 371,
+      "location": {
+        "address": "By the playground, Štýřice, Brno",
+        "latitude": 49.177762,
+        "longitude": 16.597953,
+        "neighbourhood": "Štýřice"
+      },
+      "story": "This is the only empress tree among the single trees on the Czech list. The species comes from China and flowers violet in spring, before its leaves appear. The trunk is 3.71 metres round, and one limb has grown so long and low that it rests on a post beside the path.",
+      "how_to_recognise": "You can recognise it by the long low limb that rests on a post, and in April by the violet flowers on bare branches. It stands beside the path at the playground.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105816&outFields=*&f=html"
+      },
+      "access": "Free, beside a path at the playground.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 105816), checked on the state aerial photograph of 2024-06-17 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-17. Photographs of 20 April 2020 show it in flower.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Brno-%C5%A0t%C3%BD%C5%99ice-pavlovnie2020.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Ben Skála, Benfoto",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Brno-%C5%A0t%C3%BD%C5%99ice-pavlovnie2020.jpg",
+        "status": "approved",
+        "width": 5568,
+        "height": 3712,
+        "taken_month": 4
+      },
+      "verified_sources": [
+        "https://commons.wikimedia.org/wiki/File:Brno-%C5%A0t%C3%BD%C5%99ice-pavlovnie2020.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105816&outFields=*&f=html"
+      ]
     }
   ]
 }
