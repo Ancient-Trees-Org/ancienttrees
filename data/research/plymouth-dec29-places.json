@@ -1,0 +1,28 @@
+{
+ "plymouth": {
+  "city": "Plymouth",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Seven of these trees stand at Saltram, a National Trust estate on the edge of the city. One is the oak that carried the treehouse in Sense and Sensibility. In Tamerton Foliot a hollow oak is tied to a murder at the church gate, and beside the hospital grows a pear so rare that it carries the city's name.",
+  "meta_description": "Old trees in Plymouth, England: the treehouse oak of Saltram, a twisted chestnut, the hollow Copleston Oak and the rare Plymouth pear.",
+  "question_meta": "The Widey Oak, in a small wood off Widey Lane, is probably the oldest tree we know in Plymouth. The council's surveyors put it at about 560 years.",
+  "question_answer": "Probably the Widey Oak, in a small wood off Widey Lane. The council's surveyors put it at about 560 years in 2011, going by its girth of seven metres. The Copleston Oak in Tamerton Foliot may be nearly as old.",
+  "question_context": "No old tree in Plymouth has been dated from its rings. The city had its ancient trees surveyed between 2010 and 2013, and most ages come from that survey, worked out from how thick the trunk was. That goes wrong at times. A Lucombe oak in Manadon was put at 390 years, although the first Lucombe oaks were raised in Exeter in the 18th century. For the Copleston Oak there are three answers: the plaque says 16th century, others say 17th, and the survey says over 500 years. The National Trust gives its treehouse oak at Saltram over 400 years on one page and 350 on another. The seven trees at Saltram can be seen in one visit. Three of them are in the garden, which has an entry fee.",
+  "hero_tree_id": "ply_001",
+  "oldest_tree_id": "ply_009",
+  "faq": [
+   {
+    "q": "Which tree at Saltram was in Sense and Sensibility?",
+    "a": "The big oak at the far end of the lime avenue, in the garden. A treehouse was built in its branches for the 1995 film."
+   },
+   {
+    "q": "What is a Plymouth pear?",
+    "a": "A wild pear with small hard fruit, one of the rarest trees in Britain. It was first found in Plymouth around 1870. One stands in the grounds of Derriford Hospital."
+   },
+   {
+    "q": "Which of these trees can I see for free?",
+    "a": "All but three. The treehouse oak, the twisted chestnut and the cedar stand in Saltram's garden, which has an entry fee."
+   }
+  ]
+ }
+}

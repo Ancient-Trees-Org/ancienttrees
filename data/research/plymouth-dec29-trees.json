@@ -1,0 +1,498 @@
+[
+ {
+  "id": "ply_001",
+  "slug": "plymouth",
+  "name": "The Treehouse Oak of Saltram",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "roughly 350 to over 400 years",
+  "age_min": 350,
+  "age_max": 450,
+  "girth_cm": 530,
+  "location": {
+   "address": "Far end of the Lime Avenue, Saltram garden, Plympton, Plymouth",
+   "latitude": 50.3824,
+   "longitude": -4.08763,
+   "neighbourhood": "Saltram"
+  },
+  "story": "In the 1995 film Sense and Sensibility a treehouse was built in this oak for Margaret Dashwood. The tree stands at the far end of Saltram's lime avenue. The National Trust gives its age as over 400 years on one page and 350 on another. It was 5.3 metres round in 2010, measured a metre above the ground.",
+  "how_to_recognise": "You can recognise it by the short, very wide trunk that splits low into heavy limbs. It stands on a mound at the far end of the lime avenue.",
+  "access": "Inside Saltram's garden, National Trust, entry fee. Check the Trust's page for opening times.",
+  "verified_sources": [
+   "https://www.nationaltrust.org.uk/visit/devon/saltram/things-to-do-in-the-garden-at-saltram",
+   "https://www.visitdevon.co.uk/blog/post/south-west-film-location-celebrates-30th-anniversary-of-its-starring-role-in-iconic-blockbuster/",
+   "https://www.ancienttreeforum.org.uk/saltram-house-atf-devon-field-visit/",
+   "https://ancienttrees.woodlandtrust.org.uk/blog/2021/green-recovery-challenge-fund-devon-land-heritage-ancient-tree-surveys/",
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.inaturalist.org/observations/242695847"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Three iNaturalist sightings of this oak with GPS (2024 and 2026, two of them accurate to 3 metres) within 15 metres of each other at the end of the lime avenue.",
+  "verify_notes": "Register row 88 (5.3 m at 1 m, 30 Nov 2010, 'bracing of boughs'), whose own point is about 500 m off, like all garden rows. Species: the council and the Trust's page say pedunculate / English oak, the Ancient Tree Forum (May 2022), the Woodland Trust (2021) and an iNaturalist research-grade sighting (July 2026) say sessile. Over 400 years: Trust's garden page. 350 years: National Trust text on Visit Devon, 11 July 2025. Alive in full leaf 30 July 2026.",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  },
+  "paid_entry": true,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432679468/large.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Barney M, iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/242695847",
+   "status": "approved",
+   "approved_by": "viewing pass",
+   "approved_on": "2026-12-29",
+   "width": 768,
+   "height": 1024,
+   "taken_month": 9
+  }
+ },
+ {
+  "id": "ply_002",
+  "slug": "plymouth",
+  "name": "The Twisted Chestnut of Saltram",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 690,
+  "location": {
+   "address": "North-west of the old chapel, Saltram garden, Plympton, Plymouth",
+   "latitude": 50.38256,
+   "longitude": -4.08392,
+   "neighbourhood": "Saltram"
+  },
+  "story": "The trunk of this chestnut winds round like a wrung towel and leans out beside the garden path. It was 6.9 metres round in 2010, the thickest tree measured in Saltram's garden, and the trunk is hollowing.",
+  "how_to_recognise": "You can recognise it by the leaning trunk with deep grooves spiralling round it. It stands beside the path north-west of the old chapel.",
+  "access": "Inside Saltram's garden, National Trust, entry fee. Check the Trust's page for opening times.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.ancienttreeforum.org.uk/saltram-house-atf-devon-field-visit/",
+   "https://www.inaturalist.org/observations/242696530",
+   "https://www.inaturalist.org/observations/293749199"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Two iNaturalist photographs of this trunk with GPS (September 2024; June 2025, accurate to 3 metres), one metre apart.",
+  "verify_notes": "Register row 84 (6.9 m at 1.5 m, 30 Nov 2010, 'decay/hollow trunk'). The register's point is 250 m too far east, like all garden rows. The Ancient Tree Forum saw a veteran sweet chestnut over a footpath in May 2022, very likely this one, not stated. Alive and in flower 29 June 2025.",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  },
+  "paid_entry": true,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432680748/large.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Barney M, iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/242696530",
+   "status": "approved",
+   "approved_by": "viewing pass",
+   "approved_on": "2026-12-29",
+   "width": 768,
+   "height": 1024,
+   "taken_month": 9
+  }
+ },
+ {
+  "id": "ply_003",
+  "slug": "plymouth",
+  "name": "The Car Park Sycamore of Saltram",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 740,
+  "location": {
+   "address": "Green in the middle of the car park, Saltram, Plympton, Plymouth",
+   "latitude": 50.38031,
+   "longitude": -4.08015,
+   "neighbourhood": "Saltram"
+  },
+  "story": "A whole clump of trunks rises from one wall of roots on the green in Saltram's car park. The surveyors who measured it in 2010 thought it might be what is left of an old hedge. The western part alone was 7.4 metres round.",
+  "how_to_recognise": "You can recognise it by the many trunks standing close together on one raised mass of roots. It stands on the grass in the middle of the car park.",
+  "access": "National Trust parkland, open to walkers. Check the Trust's page for opening times and parking.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.geograph.org.uk/photo/7531715",
+   "https://www.geograph.org.uk/photo/5625267",
+   "https://www.openstreetmap.org/node/12082623332"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 12082623332 (Acer pseudoplatanus), 3 metres from the council's point.",
+  "verify_notes": "Register row 67: 'Multi-stemmed/remnant hedge/measured base of westerly clump', 7.4 m at 1.5 m, 9 Nov 2010. Alive in full leaf on a Geograph photograph of 29 June 2023. Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). ",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_004",
+  "slug": "plymouth",
+  "name": "The Tulip Tree of Saltram",
+  "species": "Tulip Tree (Liriodendron tulipifera)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 620,
+  "location": {
+   "address": "Beside the drive south of the house, Saltram, Plympton, Plymouth",
+   "latitude": 50.37966,
+   "longitude": -4.08178,
+   "neighbourhood": "Saltram"
+  },
+  "story": "This is the largest tulip tree at Saltram, 6.2 metres round when it was measured in 2010. Its crown was dying back then. In September 2026 it was still full of green leaves.",
+  "how_to_recognise": "You can recognise it by the leaves, which look as if somebody cut the tip off. It stands beside the drive south of the house, where the paths meet.",
+  "access": "National Trust parkland, open to walkers. Check the Trust's page for opening times and parking.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.inaturalist.org/observations/404264144"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The council's point and an iNaturalist photograph with coordinates (22 September 2026) are 4 metres apart, on one crown beside the drive.",
+  "verify_notes": "Register row 68: 6.2 m at 1.5 m, 'Crown dieback, Saltram's largest Tulip Tree', 9 Nov 2010. Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). ",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_005",
+  "slug": "plymouth",
+  "name": "The Chapel Cedar of Saltram",
+  "species": "Atlas Cedar (Cedrus atlantica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 440,
+  "location": {
+   "address": "On the lawn by the old chapel, Saltram garden, Plympton, Plymouth",
+   "latitude": 50.38203,
+   "longitude": -4.08323,
+   "neighbourhood": "Saltram"
+  },
+  "story": "This Atlas cedar spreads its dark layers over the lawn at Saltram and stands taller than the old chapel behind it, which is now a tea room. It was 4.4 metres round in 2010.",
+  "how_to_recognise": "You can recognise it by the flat, wide layers of blue-green needles. It is the big conifer in front of the old chapel, on the edge of the lawn.",
+  "access": "Inside Saltram's garden, National Trust, entry fee. Check the Trust's page for opening times.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.inaturalist.org/observations/293732040",
+   "https://www.inaturalist.org/observations/373504705"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "One wide blue-green crown in front of the chapel in aerial imagery; two iNaturalist sightings with GPS accurate to 3 and 5 metres (June and July 2026) lie under or beside it.",
+  "verify_notes": "Register row 79: Atlas Cedar, 4.4 m at 1.4 m, garden, 30 Nov 2010. Photograph of June 2025 shows it whole and green in front of the chapel. The photographs are CC BY-NC, so none is used.",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  },
+  "paid_entry": true
+ },
+ {
+  "id": "ply_006",
+  "slug": "plymouth",
+  "name": "The Turkey Oak of Saltram Park",
+  "species": "Turkey Oak (Quercus cerris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 550,
+  "location": {
+   "address": "Seen from the drive to Saltram, Plympton, Plymouth",
+   "latitude": 50.37894,
+   "longitude": -4.09274,
+   "neighbourhood": "Saltram"
+  },
+  "story": "This Turkey oak has a meadow to itself, so its crown has grown wide and round on every side. It was 5.5 metres round in 2010. The species comes from southern Europe and has acorns in shaggy cups.",
+  "how_to_recognise": "You can recognise it by the broad round crown standing alone in the grass. It is about 60 metres north of the drive.",
+  "access": "Seen from the drive, which walkers may use. The oak itself stands in a grazed meadow.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.openstreetmap.org/way/1453362482"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The pin is on the drive where the oak can be seen (OpenStreetMap way 1453362482, foot=permissive). The trunk is about 60 metres north, at the council's point 50.37945, -4.09305.",
+  "verify_notes": "Register row 74: 5.5 m at 1.5 m, 'no problem', 'Private - visible from public access'. Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). One lone crown at the point.",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_007",
+  "slug": "plymouth",
+  "name": "The Seven-Metre Oak of Saltram Park",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 700,
+  "location": {
+   "address": "Seen from the path north of the house, Saltram, Plympton, Plymouth",
+   "latitude": 50.3844,
+   "longitude": -4.08295,
+   "neighbourhood": "Saltram"
+  },
+  "story": "Seven metres round, this was the thickest oak with a single full trunk in the 2010 survey of Saltram's park. The field around it is grazed. Two more old oaks in the same field were measured at 7.3 and 6.3 metres, both cut back as pollards.",
+  "how_to_recognise": "You can recognise it by the wide crown with bare branches in the top. It stands in the field about 50 metres north-east of the path.",
+  "access": "Seen from the walking and cycling path through the park. The oak itself stands in a grazed field.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.openstreetmap.org/way/1137006997"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The pin is on the permissive path (OpenStreetMap way 1137006997). The trunk is about 50 metres away, at the council's point 50.38478, -4.08246.",
+  "verify_notes": "Register row 59: 7 m at 1.5 m, maiden, 'crown dieback', grazing. Rows 61 (7.3 m) and 60 (6.3 m) are active pollards, 90 m east. Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). ",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_008",
+  "slug": "plymouth",
+  "name": "The Lucombe Oak of Manadon",
+  "species": "Lucombe Oak (Quercus x hispanica 'Lucombeana')",
+  "age_estimate": "at most about 265 years",
+  "age_min": null,
+  "age_max": 265,
+  "girth_cm": 573,
+  "location": {
+   "address": "Marryatt Gardens, by Manadon Drive and Pepys Place, Manadon, Plymouth",
+   "latitude": 50.40359,
+   "longitude": -4.13864,
+   "neighbourhood": "Manadon"
+  },
+  "story": "The Lucombe oak is a Devon invention. William Lucombe, a nurseryman in Exeter, raised the first ones in the 18th century, a cross between a Turkey oak and a cork oak that keeps many of its leaves in winter. This one stands where the houses of Marryatt Gardens begin. It was 5.73 metres round in 2011, and the council has had its branches tied up.",
+  "how_to_recognise": "You can recognise it by the leaves it still carries in winter, when other oaks are bare. It is the great oak at the entrance to Marryatt Gardens.",
+  "access": "Free, beside a public road.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://en.wikipedia.org/wiki/William_Lucombe"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The council's point falls in the middle of one wide crown at the entrance to Marryatt Gardens, in aerial imagery of 2021 to 2024.",
+  "verify_notes": "Register row 0: 5.73 m at 1.5 m, pollard, 24 Aug 2011, 'Nice full crown ... supported by council with branches tied up'. The survey's age estimate of 390 years is impossible: the hybrid was raised in Exeter in the 18th century (1760s). Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). ",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_009",
+  "slug": "plymouth",
+  "name": "The Widey Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 400 to 600 years",
+  "age_min": 400,
+  "age_max": 600,
+  "girth_cm": 700,
+  "location": {
+   "address": "Widey Woods, off Widey Lane, Plymouth",
+   "latitude": 50.40396,
+   "longitude": -4.12798,
+   "neighbourhood": "Widey"
+  },
+  "story": "The council's surveyors put this oak at about 560 years, the highest age they gave any tree in Plymouth. That is a guess from its girth, seven metres in 2011. It is an old pollard with big hollows at the foot and in the branches, and it stands in a small wood behind a school.",
+  "how_to_recognise": "You can recognise it by the huge trunk, seven metres round, with ivy and tufts of young twigs. It stands about 80 metres from Widey Lane, in the north of the wood.",
+  "access": "Free. Public wood with footpaths.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.inaturalist.org/observations/373871738",
+   "https://www.openstreetmap.org/way/502885178"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The council's point (2011). An iNaturalist photograph of a huge oak trunk, GPS accurate to 6 metres, was taken 16 metres away on 21 June 2026.",
+  "verify_notes": "Register row 7: The Widey Oak, 7 m at 1.5 m, pollard, ancient, age estimate 560, 16 Aug 2011. The 2026 photograph (CC BY) shows a very thick oak trunk in leaf at the same spot; it is most likely this tree, not proven. Trunk shot, so not used as its photograph.",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_010",
+  "slug": "plymouth",
+  "name": "The Copleston Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 350 to 500 years",
+  "age_min": 350,
+  "age_max": 500,
+  "girth_cm": 455,
+  "location": {
+   "address": "Outside St Mary's churchyard, Tamerton Foliot, Plymouth",
+   "latitude": 50.427216,
+   "longitude": -4.15245,
+   "neighbourhood": "Tamerton Foliot"
+  },
+  "story": "John Copleston, lord of the manor, is said to have murdered his godson beside this oak. The village history dates it to 1561 and has him throwing a dagger into the young man's back. An old painting of the tree is called \"Fatal Oak\". It stands just outside the churchyard, completely hollow and 4.55 metres round in 2011. At the end of 2023 the growth crowding it was cleared and wood chips were laid over its roots.",
+  "how_to_recognise": "You can recognise it by the hollow trunk with a plaque at its foot. It stands just outside the east wall of St Mary's churchyard, by the pavement.",
+  "access": "Free, beside the pavement.",
+  "verified_sources": [
+   "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=155945",
+   "https://en.wikipedia.org/wiki/Tamerton_Foliot",
+   "https://tfvcs.org/history",
+   "https://plymouth.thedata.place/dataset/ancient-trees"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The Ancient Tree Inventory's point for tree 155945, at the east edge of the churchyard. The council's point is 26 metres west.",
+  "verify_notes": "Register row 34: 4.55 m, 'Records back to 1560 ... completely hollow', 11 Aug 2011. Inventory: 4.62 m in 2008. Last visit recorded there: 31 December 2023, on the recent work. Age: Wikipedia says 17th century, the plaque 16th century, the council 500+ from historic records. The murderer is named as John or Christopher Copleston; Prince tells the story.",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  },
+  "location_site": {
+   "name": "East side of St Mary's churchyard",
+   "radius_m": 30
+  }
+ },
+ {
+  "id": "ply_011",
+  "slug": "plymouth",
+  "name": "The Great Plane of Tamerton Foliot",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "location": {
+   "address": "Entrance to the nature reserve opposite Milford Court, Tamerton Foliot, Plymouth",
+   "latitude": 50.42728,
+   "longitude": -4.15604,
+   "neighbourhood": "Tamerton Foliot"
+  },
+  "story": "A plane with several trunks guards the way into the woods at Tamerton Foliot. In 2011 the council's surveyors guessed it at about six metres round and 300 years old.",
+  "how_to_recognise": "You can recognise it by the pale bark that flakes off in patches, on several trunks grown together. It stands at the entrance to the reserve, opposite Milford Court.",
+  "access": "Free. Public nature reserve.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The council's point (2011), at the edge of one large crown by the entrance.",
+  "verify_notes": "Register row 30: multi stem, girth estimated at 6 (metres), age estimate 300, 'Tree in good condition', 11 Aug 2011. Register only. Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). ",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_012",
+  "slug": "plymouth",
+  "name": "The Old Pollard of Ham Green",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "roughly 250 to 350 years",
+  "age_min": 250,
+  "age_max": 350,
+  "girth_cm": null,
+  "location": {
+   "address": "Ham Green, opposite the shops, Ham, Plymouth",
+   "latitude": 50.39649,
+   "longitude": -4.16268,
+   "neighbourhood": "Ham"
+  },
+  "story": "Across from the shops at Ham stands an oak that was once cut back again and again for its wood. The council's surveyors found it hard to measure in 2011 because of all the young shoots on the trunk. They guessed five metres round, and about 310 years.",
+  "how_to_recognise": "You can recognise it by the tufts of young twigs all over the trunk. It stands on the open grass of Ham Green, opposite the shops.",
+  "access": "Free. Open green.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The council's point (2011), between two crowns on the green.",
+  "verify_notes": "Register row 15: pollard, girth estimated at 5 (metres), age estimate 310, 'retrenching on one side. Difficult to measure due to epicormic growth', 16 Sep 2011. Register only. Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). ",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_013",
+  "slug": "plymouth",
+  "name": "The Many-Stemmed Oak of Littlewood Close",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 620,
+  "location": {
+   "address": "Green behind Littlewood Close, Plympton, Plymouth",
+   "latitude": 50.38614,
+   "longitude": -4.03307,
+   "neighbourhood": "Chaddlewood"
+  },
+  "story": "Several thick stems grow from the one foot of this oak, 6.2 metres round when the council measured it in 2013. It stands in a dip in the green, with the houses of Chaddlewood around it.",
+  "how_to_recognise": "You can recognise it by the several thick stems rising from one foot. It stands in a dip beside the footpath, behind the gardens of Littlewood Close.",
+  "access": "Free. Public green with a footpath.",
+  "verified_sources": [
+   "https://plymouth.thedata.place/dataset/ancient-trees",
+   "https://www.geograph.org.uk/photo/5365397"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The council's point (2013), under a wide crown beside the crossing of the footpaths.",
+  "verify_notes": "Register row 98: multi stem, 6.2 m at 0.8 m, 29 April 2013, veteran, hollowing branches. Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). ",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  }
+ },
+ {
+  "id": "ply_014",
+  "slug": "plymouth",
+  "name": "The Belvedere Cypress",
+  "species": "Monterey Cypress (Cupressus macrocarpa)",
+  "age_estimate": "under 80 years",
+  "age_min": null,
+  "age_max": 81,
+  "girth_cm": null,
+  "location": {
+   "address": "Beside the Belvedere, Plymouth Hoe, Plymouth",
+   "latitude": 50.36445,
+   "longitude": -4.14412,
+   "neighbourhood": "The Hoe"
+  },
+  "story": "The Belvedere on Plymouth Hoe is nicknamed the Wedding Cake, and this Monterey cypress stands right beside it. The Street Tree newsletter thinks it must be the most photographed tree in Plymouth. It was planted some time after the Second World War, and its branches have a touch of gold.",
+  "how_to_recognise": "You can recognise it by the golden tips of its dark green branches. It is the one big conifer beside the white terraces of the Belvedere, on the side of the sea.",
+  "access": "Free and always open.",
+  "verified_sources": [
+   "https://thestreettree.substack.com/p/29-belvedere-cypress",
+   "https://www.openstreetmap.org/node/8810206252"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 8810206252, on the one large evergreen crown beside the Belvedere in aerial imagery.",
+  "verify_notes": "Not in the council's survey. Paul Wood, The Street Tree, 16 May 2023 (open part only). Crown standing in Esri World Imagery, satellite picture of 16 January 2024 and the Wayback release of 27 June 2024 (in leaf). "
+ },
+ {
+  "id": "ply_015",
+  "slug": "plymouth",
+  "name": "The Plymouth Pear of Derriford",
+  "species": "Plymouth Pear (Pyrus cordata)",
+  "age_estimate": "over 60 years",
+  "age_min": 60,
+  "age_max": null,
+  "girth_cm": null,
+  "location": {
+   "address": "Grounds of Derriford Hospital, near Morlaix Drive, Plymouth",
+   "latitude": 50.41622,
+   "longitude": -4.11855,
+   "neighbourhood": "Derriford"
+  },
+  "story": "This scruffy tree by a multi-storey car park belongs to one of the rarest tree species in Britain, and the species is named after this city. It was first found here around 1870, and in Britain it grows wild only around Plymouth and Truro. The Derriford pear has stood for more than 60 years while the hospital went up around it. In 2023 it was shortlisted for the Woodland Trust's Tree of the Year.",
+  "how_to_recognise": "You can recognise it by the cluster of thin trunks and the spiny twigs with small leaves. It stands behind a fence, near a picnic bench beside the ambulance depot.",
+  "access": "In the hospital grounds, behind a fence. It can be seen from the grass beside it.",
+  "verified_sources": [
+   "https://www.inkl.com/news/country-diary-a-national-treasure-rooted-in-the-urban-landscape",
+   "https://en.wikipedia.org/wiki/Pyrus_cordata",
+   "https://www.timeout.com/uk/news/uk-tree-of-the-year-the-nominations-are-in-for-2023-081623",
+   "https://plymouth.thedata.place/dataset/ancient-trees"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The council's point, moved about 13 metres to the green crowns beside the ambulance depot, where the Guardian's country diary describes it.",
+  "verify_notes": "Register row 36: Plymouth pear, 'just off Morlaix drive before the ambulance station', multi stem, 3.9 m round all stems at ground level (0.1 m), 11 Aug 2011. Guardian country diary, autumn 2023: fenced in a corner near a bench, more than 60 years, fruiting. Wikipedia gives both 1870 and 1871.",
+  "official_register": {
+   "name": "Plymouth City Council, Ancient trees survey",
+   "url": "https://plymouth.thedata.place/dataset/ancient-trees"
+  },
+  "best_time": {
+   "months": [
+    4
+   ],
+   "kind": "flowers",
+   "label": "April, when it is covered in white blossom"
+  }
+ }
+]
