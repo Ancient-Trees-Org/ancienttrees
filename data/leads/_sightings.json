@@ -26982,9 +26982,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole oak from the grass at a field edge, a short thick trunk under a wide bare crown with pale dead limbs and a dead spike at the top among the live branches, a stubble field and a hedge behind, scrub and a young birch beside it, low winter sun, daylight, colour. Live as cambridge/cam_014 under the closed list; pin approximate (placed by hand).",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "cambridge/cam_014"
   }
  ]
 }

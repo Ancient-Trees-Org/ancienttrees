@@ -70,7 +70,21 @@
         "contributor_user_id": "p_1914fcf0f90ea6968f3cfe0c",
         "sighting_id": "5126ec15-4f8a-45ad-9fa1-996fe64483bc",
         "note": "Sent through the app 2026-11-16; viewed and approved 2026-12-29: a whole standing dead chestnut, grey and bare, leaning with a thick fluted trunk and swept branches on an open stony slope, the sea far below, daylight, colour. Not an open licence: ask before reuse elsewhere."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kys_001-the-dead-chestnut-of-mount-ochi-5126ec15-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1199,
+          "height": 838,
+          "source": "contributor",
+          "contributor_user_id": "p_1914fcf0f90ea6968f3cfe0c",
+          "sighting_id": "5126ec15-4f8a-45ad-9fa1-996fe64483bc-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

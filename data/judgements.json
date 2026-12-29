@@ -877,6 +877,34 @@
    "agreed": null
   },
   {
+   "id": "lead:b4c6d931-84d3-4997-9c0a-965c82174385",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in Cambridge",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_b88d0387be93737c1e25f04f/B4C6D931-84D3-4997-9C0A-965C82174385.jpg",
+   "reader_note": "Along a National Trust walk near Anglesey Abbey. Mix of living and dead wood.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "An open-grown pedunculate oak at a field edge by Station Road, Stow cum Quy, its wide crown stag-headed with pale dead limbs among the live ones; public footpaths start beside the pin. Live as cambridge/cam_014 with the reader's photograph leading and their second view in the gallery; pin approximate (placed by hand).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

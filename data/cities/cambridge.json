@@ -652,6 +652,72 @@
         "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-25: the whole plane, bare, its wide crown hung with seed balls, on a small green beside Cambridge Road, a bench and short wooden posts in front, red-brick buildings beyond, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       },
       "verify_notes": "2026-12-25 reader judge: sent through the app with no name, species, age or note. Photograph viewed: the whole plane, bare, its wide crown hung with seed balls, on a small green beside Cambridge Road, a bench and short wooden posts in front, red-brick buildings beyond, overcast daylight, colour. Seed balls in the bare crown make it a plane; the bark is not close enough to settle which, so the genus. No register entry within 100 m (corroborate.py) and no source; published under the closed list for a reader's tree (a photograph and a GPS fix, and a tree that stands out on its green). OSM places the spot by Cambridge Road, Girton."
+    },
+    {
+      "id": "cam_014",
+      "name": "The Field Oak of Stow cum Quy",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Field edge near Station Road, Stow cum Quy, Cambridgeshire",
+        "latitude": 52.2272400332082,
+        "longitude": 0.219327724682628,
+        "neighbourhood": "Stow cum Quy"
+      },
+      "story": "An open-grown pedunculate oak on the edge of the fields at Stow cum Quy, east of Cambridge, its wide crown a mix of living branches and bare, bleached dead limbs. It stands near Station Road, about two kilometres south-west of Anglesey Abbey.",
+      "how_to_recognise": "A lone broad oak on a grass bank at the edge of a field, its short thick trunk under a wide crown with pale dead limbs and a bare dead spike at the top, scrub and a young birch beside it.",
+      "verified_sources": [
+        "Photographs sent by a reader through the Ancient Trees app, taken at the tree in December 2026 (sighting b4c6d931)",
+        "https://www.openstreetmap.org/way/1382820770 (OpenStreetMap: Stow cum Quy public footpath 4 starts on Station Road at the Stone Bridge, beside the pin; footpaths 1 and 3 run within 200 m)"
+      ],
+      "access": "Free. On the edge of the fields beside Station Road at Stow cum Quy, where public footpaths start by the Stone Bridge. Our pin marks the area, not the exact spot.",
+      "found_by_reader": {
+        "sighting_id": "b4c6d931-84d3-4997-9c0a-965c82174385",
+        "date": "2026-12-29"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "b4c6d931-84d3-4997-9c0a-965c82174385",
+        "date": "2026-12-29",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cam_014-field-oak-of-stow-cum-quy.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_b88d0387be93737c1e25f04f",
+        "sighting_id": "b4c6d931-84d3-4997-9c0a-965c82174385",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-29: the whole oak from the grass at a field edge, a short thick trunk under a wide bare crown with pale dead limbs and a dead spike at the top among the live branches, a stubble field and a hedge behind, scrub and a young birch beside it, low winter sun, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (b4c6d931-84d3-4997-9c0a-965c82174385), location_kind placed, taken in December; the app's name 'Pedunculate Oak in Cambridge', species given as pedunculate oak, age unknown, no girth; their note says it is on a National Trust walk near Anglesey Abbey and has living and dead wood. Photograph viewed: the whole oak from the grass at a field edge, a short thick trunk under a wide bare crown with pale dead limbs and a dead spike at the top among the live branches, a stubble field and a hedge behind, scrub and a young birch beside it, low winter sun, daylight, colour. A second photograph of the same send shows the whole tree from further off. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). OpenStreetMap: the pin is on Station Road at the Stone Bridge, Stow cum Quy, where public footpath 4 starts; footpaths 1 and 3 and a residents' permissive path run within 200 m, so it is seen from public ground. Kept under Cambridge with Girton and Eddington. No girth, height or age known. Live under the closed list for a reader's tree: a big open-grown veteran oak with a stag-headed crown.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cam_014-the-field-oak-of-stow-cum-quy-b4c6d931-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_b88d0387be93737c1e25f04f",
+          "sighting_id": "b4c6d931-84d3-4997-9c0a-965c82174385-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
     }
   ]
 }

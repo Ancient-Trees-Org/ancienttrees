@@ -2155,6 +2155,29 @@
    },
    "tree": "richard-bong-state-recreation-area/bng_001"
   },
+  "5126ec15-4f8a-45ad-9fa1-996fe64483bc": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "kys_001-the-dead-chestnut-of-mount-ochi-5126ec15-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-29",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a slimmer upright dead trunk without the broad flared base or the low swept limb, in fog"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the massive pale fissured trunk with a broad flared base and one great limb swept low to the side",
+     "in_new": "right of centre beside the track, limb sweeping right",
+     "in_old": "centre, limbs sweeping left"
+    }
+   },
+   "tree": "karystos/kys_001"
+  },
   "513c935b-b7e0-4b76-93c2-6a8223d8274b": {
    "extras": {
     "1": {
@@ -5138,6 +5161,23 @@
     }
    },
    "tree": "ragusa/rgs_001"
+  },
+  "b4c6d931-84d3-4997-9c0a-965c82174385": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "cam_014-the-field-oak-of-stow-cum-quy-b4c6d931-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short thick trunk dividing low into twisting leaders tipped with pale dead limbs, a dead spike at the top",
+     "in_new": "centre, seen from the far side with scrub round its foot",
+     "in_old": "centre, seen close from the field edge"
+    }
+   },
+   "tree": "cambridge/cam_014"
   },
   "b572d473-0757-4aa2-b0bf-1a25c90453de": {
    "extras": {

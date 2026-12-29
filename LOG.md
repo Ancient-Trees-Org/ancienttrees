@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 reader judge: a reader's field oak at Stow cum Quy live under Cambridge
+
+- **What changed in the product:** Cambridge has a new tree, and it is a reader's: cambridge/cam_014, "The Field Oak of Stow cum Quy". It is an open-grown pedunculate oak at a field edge by Station Road, east of Cambridge. Its wide crown is stag-headed: pale dead limbs stand among the live ones. The reader's close view leads, and their second view from the far side is in the gallery (both bare, December). The pin was placed by hand, so it is approximate, and the page says it marks the area. OpenStreetMap shows public footpaths 1, 3 and 4 starting beside it, so it can be seen from public ground. It goes under Cambridge with Girton and Eddington rather than on a new page of its own. The story is two sentences: where it stands and what it looks like. No girth or age is known. Titles are in eight languages.
+- The Dead Chestnut of Mount Ochi (karystos/kys_001) gets its reader's second photograph in the gallery: the same broad, fissured trunk beside a mountain track. Their third photograph, taken in fog, shows a slimmer upright dead trunk. It is another tree, so it was left off as `other_tree`. It has no pin of its own, so it did not become a tree.
+- Nothing else waited: no reports, note checks, reader edits, new notes, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
+
 ## 2026-12-29 reader judge: one mail reply filed for Hidde, nothing else waited
 
 - **What changed in the product:** nothing. No reader's tree, photograph, report, note check, reader edit, new note, tip or copyright notice was waiting. reader_backlog.py --unjudged was empty at the start and the end.
