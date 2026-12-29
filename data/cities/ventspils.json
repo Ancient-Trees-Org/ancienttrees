@@ -1,0 +1,225 @@
+{
+  "city": "Ventspils",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Ventspils is a port on the Baltic coast. In town you can walk past a Norway maple of almost six metres round and two great horse chestnuts. Inland stand a lime beside the church of Landze, a birch of rare size near Puze and the Aļļi Pine above the river Stende. The town trees are an easy walk, the others ask for a drive.",
+  "meta_description": "A giant maple, horse chestnut, lime, pine and birch in and around Ventspils.",
+  "question_meta": "A giant maple, horse chestnut, lime, pine and birch in and around Ventspils.",
+  "question_answer": "The maple near Jubilejas iela is almost six metres round and stands on public green in town.",
+  "question_context": "The maple and the horse chestnut are a few minutes apart on foot. For the lime, the birch and the pine you need a car. The pine takes a walk through the woods along the Stende. In figures, the Norway Maple of Ventspils measures 5.96 metres round and 19 metres tall. The Horse Chestnut of Kuldīgas iela measures 5.34 metres round and 18 metres tall. The Church Lime of Landze measures 7.35 metres round and 19 metres tall. The Aļļi Pine measures 4.50 metres round and 25.5 metres tall. The Birch of Puze measures 3.90 metres round and 23 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres.",
+  "faq": [
+    {
+      "q": "Which great trees can I walk to in Ventspils?",
+      "a": "The Norway maple near Jubilejas iela and the horse chestnut on Kuldīgas iela, close to each other."
+    }
+  ],
+  "hero_tree_id": "vnt_001",
+  "trees": [
+    {
+      "id": "vnt_001",
+      "name": "The Norway Maple of Ventspils",
+      "species": "Norway Maple (Acer platanoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 596,
+      "height_m": 19,
+      "location": {
+        "address": "Jubilejas iela, Ventspils, Latvia",
+        "latitude": 57.383119,
+        "longitude": 21.569117,
+        "neighbourhood": "Jubilejas iela"
+      },
+      "story": "A Norway maple almost six metres round, in a green strip between the streets of Ventspils. Most Norway maples never reach half that size.",
+      "how_to_recognise": "You can recognise it by its massive short trunk and dense round crown. It stands near Jubilejas iela.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 319269)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 319269",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on public green near Jubilejas iela.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 319269, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vnt_002",
+      "name": "The Horse Chestnut of Kuldīgas iela",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "not documented",
+      "girth_cm": 534,
+      "height_m": 18,
+      "location": {
+        "address": "Kuldīgas iela, Ventspils, Latvia",
+        "latitude": 57.383882,
+        "longitude": 21.568064,
+        "neighbourhood": "Kuldīgas iela"
+      },
+      "story": "More than five metres round, this horse chestnut is one of two giants that stand about 60 metres apart along Kuldīgas iela. In May they carry white candles of blossom.",
+      "how_to_recognise": "You can recognise it by its thick trunk right beside the footpath and cycle path. It stands along Kuldīgas iela in Ventspils.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 319668)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 319668",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside the footpath.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 319668, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vnt_003",
+      "name": "The Church Lime of Landze",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 735,
+      "height_m": 19,
+      "location": {
+        "address": "Landze church, Piltene parish, Ventspils, Latvia",
+        "latitude": 57.237429,
+        "longitude": 21.627084,
+        "neighbourhood": "Landze church"
+      },
+      "story": "Beside the Lutheran church of Landze stands a lime more than seven metres round. That is thicker than all but a handful of the limes on Latvia's register.",
+      "how_to_recognise": "You can recognise it by its very broad trunk. It stands about 27 metres from the church, right beside the path.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 193873)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 193873",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside the path at the church.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 193873, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vnt_004",
+      "name": "The Aļļi Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 450,
+      "height_m": 25.5,
+      "location": {
+        "address": "Bank of the Stende, Usma parish, Ventspils, Latvia",
+        "latitude": 57.298955,
+        "longitude": 22.171856,
+        "neighbourhood": "Bank of the Stende"
+      },
+      "story": "Often named as the mightiest pine in Latvia, this one leans out over the river Stende from a steep bank. It is four and a half metres round and more than 25 metres tall. The Aļļi farm that gave it its name has gone.",
+      "how_to_recognise": "You can recognise it by its thick reddish trunk on the edge of the slope. It stands on the left bank of the Stende, about 250 metres upstream of the bridge.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 783912)",
+        "https://lv.wikipedia.org/wiki/A%C4%BC%C4%BCu_priede"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 783912",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on foot through the woods along the river. There is no made path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 783912, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-09. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vnt_005",
+      "name": "The Birch of Puze",
+      "species": "Silver Birch (Betula pendula)",
+      "age_estimate": "not documented",
+      "girth_cm": 390,
+      "height_m": 23,
+      "location": {
+        "address": "Puze parish, Ventspils, Latvia",
+        "latitude": 57.39088,
+        "longitude": 21.984186,
+        "neighbourhood": "Puze parish"
+      },
+      "story": "Birches grow fast and die young, so a birch 3.9 metres round is a rare sight. This one stands right at the edge of a country road near Puze and is 23 metres tall.",
+      "how_to_recognise": "You can recognise it by the black, deeply cracked bark at its foot and the white bark above. It stands one metre from the road.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 356621)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 356621",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside the country road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 356621, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-03-22. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
