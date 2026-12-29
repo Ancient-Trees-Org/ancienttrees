@@ -1,0 +1,114 @@
+{
+  "hero_tree_id": "gzz_001",
+  "oldest_tree_id": "gzz_001",
+  "city": "Golyama Zhelyazna",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Golyama Zhelyazna is a village about 25 kilometres south-west of Lovech. The meadows beside the Sopot reservoir still hold their old oaks. The old tree here is the Oak above Sopot Dam, an oak 6.2 metres round and 24 metres tall. The state register puts it at about 285 years. There is a second one to see as well, the Twin Oaks of Sopot Dam.",
+  "meta_description": "The Oak above Sopot Dam: 6.2 metres round and 24 metres tall, about 285 years old by the state register. In Golyama Zhelyazna, Bulgaria.",
+  "question_meta": "The old tree of Golyama Zhelyazna is the Oak above Sopot Dam, 6.2 metres round and 24 metres tall.",
+  "question_answer": "The old tree of Golyama Zhelyazna is the Oak above Sopot Dam, an oak 6.2 metres round and 24 metres tall. Free, in open meadows beside the reservoir.",
+  "question_context": "The Oak above Sopot Dam is number 1843 on the state register of ancient trees. It was put at 250 years old when it was protected, and the register has added the years since, which makes about 285 now. Its size on that register is 6.2 metres round and 24 metres tall. On the aerial photograph of April 2025 a crown stands on the spot. The Twin Oaks of Sopot Dam is 6.2 metres round and 24 metres tall and about 285 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Oak above Sopot Dam?",
+      "a": "About 285 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.2 metres round and 24 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in open meadows beside the reservoir."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gzz_001",
+      "name": "The Oak above Sopot Dam",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 285 years, by the state register",
+      "age_min": 285,
+      "age_max": 285,
+      "age_basis": "source",
+      "girth_cm": 620,
+      "height_m": 24,
+      "location": {
+        "address": "Golyama Zhelyazna, Bulgaria",
+        "latitude": 43.000088,
+        "longitude": 24.470273,
+        "neighbourhood": "Golyama Zhelyazna"
+      },
+      "story": "A handful of great oaks stands loose in the meadows beside the Sopot reservoir, spared when everything round them became pasture. The state register gives 6.2 metres round and 24 metres tall, and about 285 years. This one stands by the path with a round, full crown.",
+      "how_to_recognise": "You can recognise it by the full, round crown down to the bushes at its foot. It stands in the meadow beside the reservoir.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1843"
+      },
+      "access": "Free, in open meadows beside the reservoir.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1843, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of April 2025. Not struck off the state register when read on 2026-12-29. Register no. 1843: put at 250 years when protected, 285 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Oaks_next_to_Sopot_Dam_7.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nikola Tulechki",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam_7.jpg",
+        "status": "approved",
+        "width": 3024,
+        "height": 4032,
+        "taken_month": 5
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1843",
+        "https://www.wikidata.org/wiki/Q106633882",
+        "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam_7.jpg"
+      ]
+    },
+    {
+      "id": "gzz_002",
+      "name": "The Twin Oaks of Sopot Dam",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 285 years, by the state register",
+      "age_min": 285,
+      "age_max": 285,
+      "age_basis": "source",
+      "girth_cm": 620,
+      "height_m": 24,
+      "location": {
+        "address": "Golyama Zhelyazna, Bulgaria",
+        "latitude": 43.001834,
+        "longitude": 24.47167,
+        "neighbourhood": "Golyama Zhelyazna"
+      },
+      "story": "From a distance this looks like one wide tree. Two old oaks have grown so close together that their crowns have become one. The state register gives them about 285 years. They stand in the meadows beside the Sopot reservoir.",
+      "how_to_recognise": "You can recognise them as two trunks a few steps apart under one shared crown. They stand in the open meadow, beside the farm track.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1839"
+      },
+      "access": "Free, in open meadows beside a farm track.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1839, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of April 2025. Not struck off the state register when read on 2026-12-29. Register no. 1839: put at 250 years when protected, 285 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Oaks_next_to_Sopot_Dam.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nikola Tulechki",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 5
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1839",
+        "https://www.wikidata.org/wiki/Q106633878",
+        "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam.jpg"
+      ]
+    }
+  ]
+}

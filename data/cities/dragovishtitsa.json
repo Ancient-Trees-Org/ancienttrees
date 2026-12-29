@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "dgv_001",
+  "oldest_tree_id": "dgv_001",
+  "city": "Dragovishtitsa",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Dragovishtitsa is a village about 10 kilometres north of Kyustendil. It lies on the river of the same name, near the Serbian border. The tree to walk to is the Elm of Dragovishtitsa, an elm 7.2 metres round and 8 metres tall. On the state register it is about 204 years old. It is number 496 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Elm of Dragovishtitsa: 7.2 metres round and 8 metres tall, about 204 years old by the state register. In Dragovishtitsa, Bulgaria.",
+  "question_meta": "The old tree of Dragovishtitsa is the Elm of Dragovishtitsa, 7.2 metres round and 8 metres tall.",
+  "question_answer": "The old tree of Dragovishtitsa is the Elm of Dragovishtitsa, an elm 7.2 metres round and 8 metres tall. Free to see from the village street.",
+  "question_context": "The Elm of Dragovishtitsa is number 496 on the state register of ancient trees. It was put at 150 years old when it was protected, and the register has added the years since, which makes about 204 now. Its size on that register is 7.2 metres round and 8 metres tall. We looked at an aerial photograph of June 2021, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Elm of Dragovishtitsa?",
+      "a": "About 204 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.2 metres round and 8 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see from the village street."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dgv_001",
+      "name": "The Elm of Dragovishtitsa",
+      "species": "Elm (Ulmus sp.)",
+      "age_estimate": "about 204 years, by the state register",
+      "age_min": 204,
+      "age_max": 204,
+      "age_basis": "source",
+      "girth_cm": 720,
+      "height_m": 8,
+      "location": {
+        "address": "Dragovishtitsa, Bulgaria",
+        "latitude": 42.373994,
+        "longitude": 22.659791,
+        "neighbourhood": "Dragovishtitsa"
+      },
+      "story": "The trunk is 7.2 metres round and the whole tree only eight metres high. Elms of this size have become rare all over Europe since the elm disease. The state register puts this one at about 200 years.",
+      "how_to_recognise": "You can recognise it by the huge trunk under a very low crown, eight metres high in all. It stands beside a village street.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=496"
+      },
+      "access": "Free to see from the village street.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 496, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 496: put at 150 years when protected, 204 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=496",
+        "https://www.wikidata.org/wiki/Q106523943"
+      ]
+    }
+  ]
+}

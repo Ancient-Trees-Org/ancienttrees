@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "lst_001",
+  "oldest_tree_id": "lst_001",
+  "city": "Listets",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Listets is a village about 43 kilometres north-east of Razgrad. It lies in the far north-east, south of the Danube. Its old tree is the Oak of Listets, a pedunculate oak 5.1 metres round and 18 metres tall. It is about 408 years old, by the state register. It is number 2170 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of July 2021.",
+  "meta_description": "The Oak of Listets: 5.1 metres round and 18 metres tall, about 408 years old by the state register. In Listets, Bulgaria.",
+  "question_meta": "The old tree of Listets is the Oak of Listets, 5.1 metres round and 18 metres tall.",
+  "question_answer": "The old tree of Listets is the Oak of Listets, a pedunculate oak 5.1 metres round and 18 metres tall. In open pasture outside the village, with no marked path.",
+  "question_context": "The Oak of Listets is number 2170 on the state register of ancient trees. It was put at 400 years old when it was protected, and the register has added the years since, which makes about 408 now. Its size on that register is 5.1 metres round and 18 metres tall. On the aerial photograph of July 2021 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Listets?",
+      "a": "About 408 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.1 metres round and 18 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In open pasture outside the village, with no marked path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lst_001",
+      "name": "The Oak of Listets",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 408 years, by the state register",
+      "age_min": 408,
+      "age_max": 408,
+      "age_basis": "source",
+      "girth_cm": 510,
+      "height_m": 18,
+      "location": {
+        "address": "Listets, Bulgaria",
+        "latitude": 43.837207,
+        "longitude": 26.863373,
+        "neighbourhood": "Listets"
+      },
+      "story": "This oak has a pond beside it and a whole company of younger oaks around it, in an open pasture. It is 5.1 metres round and was protected in 2018 at about 400 years old.",
+      "how_to_recognise": "You can recognise it by the thickest trunk among the loose oaks, 5.1 metres round. It stands next to a small pond.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2170"
+      },
+      "access": "In open pasture outside the village, with no marked path.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2170, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2021. Not struck off the state register when read on 2026-12-29. Register no. 2170: put at 400 years when protected, 408 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2170",
+        "https://www.wikidata.org/wiki/Q106524494"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "srh_001",
+  "oldest_tree_id": "srh_001",
+  "city": "Sirishtnik",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Sirishtnik is a village about 18 kilometres west of Pernik. The tree to walk to is Tanev's Oak, a sessile oak 7 metres round and 20 metres tall. On the state register it is about 546 years old. Bulgaria protects it as an ancient tree, under number 1198. Its crown shows clearly on an aerial photograph of June 2022. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "Tanev's Oak: 7 metres round and 20 metres tall, about 546 years old by the state register. In Sirishtnik, Bulgaria.",
+  "question_meta": "The old tree of Sirishtnik is Tanev's Oak, 7 metres round and 20 metres tall.",
+  "question_answer": "The old tree of Sirishtnik is Tanev's Oak, a sessile oak 7 metres round and 20 metres tall. On open hill pasture outside the village, with no marked path.",
+  "question_context": "Tanev's Oak is number 1198 on the state register of ancient trees. It was put at 500 years old when it was protected, and the register has added the years since, which makes about 546 now. Its size on that register is 7 metres round and 20 metres tall. On the aerial photograph of June 2022 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is Tanev's Oak?",
+      "a": "About 546 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7 metres round and 20 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On open hill pasture outside the village, with no marked path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "srh_001",
+      "name": "Tanev's Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 546 years, by the state register",
+      "age_min": 546,
+      "age_max": 546,
+      "age_basis": "source",
+      "girth_cm": 700,
+      "height_m": 20,
+      "location": {
+        "address": "Sirishtnik, Bulgaria",
+        "latitude": 42.577319,
+        "longitude": 22.825399,
+        "neighbourhood": "Sirishtnik"
+      },
+      "story": "Tanev's Oak has kept its name on the state list since 1980, when it was put at 500 years old. It is seven metres round and 20 metres tall, and it stands beside a small grove on open hill pasture.",
+      "how_to_recognise": "You can recognise it by the trunk, seven metres round, at the edge of a small grove on the bare hillside.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1198"
+      },
+      "access": "On open hill pasture outside the village, with no marked path.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1198, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2022 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2022. Not struck off the state register when read on 2026-12-29. Register no. 1198: put at 500 years when protected, 546 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1198",
+        "https://www.wikidata.org/wiki/Q106633652"
+      ]
+    }
+  ]
+}

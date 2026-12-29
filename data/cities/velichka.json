@@ -1,0 +1,93 @@
+{
+  "hero_tree_id": "vlq_001",
+  "oldest_tree_id": "vlq_001",
+  "city": "Velichka",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Velichka is a village about 26 kilometres south of Targovishte. It has two old oaks, and everyone there knows them. The tree to walk to is the Mosque Oak of Velichka, an oak 5.3 metres round and 20 metres tall. On the state register it is about 596 years old. There is a second one to see as well, the Pond Oak of Velichka.",
+  "meta_description": "The Mosque Oak of Velichka: 5.3 metres round and 20 metres tall, about 596 years old by the state register. In Velichka, Bulgaria.",
+  "question_meta": "The old tree of Velichka is the Mosque Oak of Velichka, 5.3 metres round and 20 metres tall.",
+  "question_answer": "The old tree of Velichka is the Mosque Oak of Velichka, an oak 5.3 metres round and 20 metres tall. Free, in the middle of the village.",
+  "question_context": "The Mosque Oak of Velichka is number 1180 on the state register of ancient trees. It was put at 550 years old when it was protected, and the register has added the years since, which makes about 596 now. Its size on that register is 5.3 metres round and 20 metres tall. On the aerial photograph of October 2024 a crown stands on the spot. The Pond Oak of Velichka is 4.95 metres round and 18 metres tall and about 546 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Mosque Oak of Velichka?",
+      "a": "About 596 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.3 metres round and 20 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the middle of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vlq_001",
+      "name": "The Mosque Oak of Velichka",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 596 years, by the state register",
+      "age_min": 596,
+      "age_max": 596,
+      "age_basis": "source",
+      "girth_cm": 530,
+      "height_m": 20,
+      "location": {
+        "address": "Velichka, Bulgaria",
+        "latitude": 43.014028,
+        "longitude": 26.614806,
+        "neighbourhood": "Velichka"
+      },
+      "story": "On feast days a swing used to hang from this oak, and all the children of Velichka took turns on it. The tree stands in front of the mosque of 1683 and is older than the mosque. The state register puts it at almost 600 years. It is 20 metres tall and 5.3 metres round, with two wells beside it.",
+      "how_to_recognise": "You can recognise it by the fence round the trunk and the two wells next to it. It stands in front of the mosque.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1180"
+      },
+      "access": "Free, in the middle of the village.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1180, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 1180: put at 550 years when protected, 596 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1180",
+        "https://www.wikidata.org/wiki/Q106633640",
+        "https://bnrnews.bg/en/post/115792/residents-of-velichka-village-are-proud-of-their-two-centenary-oaks"
+      ]
+    },
+    {
+      "id": "vlq_002",
+      "name": "The Pond Oak of Velichka",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 546 years, by the state register",
+      "age_min": 546,
+      "age_max": 546,
+      "age_basis": "source",
+      "girth_cm": 495,
+      "height_m": 18,
+      "location": {
+        "address": "Velichka, Bulgaria",
+        "latitude": 43.014528,
+        "longitude": 26.6215,
+        "neighbourhood": "Velichka"
+      },
+      "story": "Velichka's second oak is the younger one, at about 500 years. It stands at the lower end of the village by the pond, on the road to Mengishevo, 4.95 metres round and 18 metres tall. Both oaks were fenced in and given a sign in 1990.",
+      "how_to_recognise": "You can recognise it by the fence and the sign. It stands near the village pond, on the road to Mengishevo.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1181"
+      },
+      "access": "Free, beside the road at the lower end of the village.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1181, point from the register page; which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "Not struck off the state register when read on 2026-12-29. Register no. 1181: put at 500 years when protected, 546 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1181",
+        "https://bnrnews.bg/en/post/115792/residents-of-velichka-village-are-proud-of-their-two-centenary-oaks"
+      ]
+    }
+  ]
+}
