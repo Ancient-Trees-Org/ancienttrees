@@ -112,6 +112,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "provence-dreal-arbres-remarquables": { name: "Arbres remarquables en Provence-Alpes-Côte d'Azur", attribution: "DREAL Provence-Alpes-Côte d'Azur", licence: "Licence Ouverte 2.0 (Etalab)" },
   "puglia-alberi-monumentali": { name: "Alberi monumentali della Puglia", licence: "CC BY 4.0" },
   "quebec-city-arbres-remarquables": { name: "Arbres potentiellement remarquables, Québec", licence: "CC BY 4.0" },
+  "recife-arvores-tombadas": { name: "Árvores tombadas, Recife", attribution: "Prefeitura do Recife", licence: "ODbL 1.0" },
   "rlp-naturdenkmaeler": { name: "Naturdenkmale in Rheinland-Pfalz", attribution: "Die Daten wurden unter Verwendung der amtlichen Geofachdaten des Landschaftsinformationssystems Rheinland-Pfalz (LANIS) erzeugt. Sie unterliegen der Open Database Lizenz (ODbL). Extract of 2026-10-15", licence: "ODbL 1.0" },
   "rouen-foret-arbres-remarquables": { name: "Arbres remarquables, Métropole Rouen Normandie 2019", attribution: "Métropole Rouen Normandie / ARBRES / ONF", licence: "Licence Ouverte (Etalab)" },
   "salzburg-naturdenkmale": { name: "Naturdenkmäler in Salzburg", licence: "CC BY 4.0" },

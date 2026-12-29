@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: Recife and its baobabs, 14 new trees in the north-east of Brazil
+
+- **In the app after the next deploy, no web pages**: ten trees in Recife, two in Ipojuca (near Porto de Galinhas), one in Olinda and one in Cabo de Santo Agostinho. Ten are baobabs.
+- **The best**: the baobab for which Recife moved the channel of its river, the Barriguda of Fundão that gave its name to a pharmacy and a football team, and the baobab of Nossa Senhora do Ó, 17 metres round. That last one is the only one with a photograph (CC BY 4.0, looked at).
+- **The source**: the city's list of protected trees, free under the ODbL and credited. The portal times out, so this is the file archived in 2024: 49 trees, not 54. The city's list of 2026 has 71 and could not be reached. The points are not shown as dots on the map.
+- **Sign of life**: the list still names trees that are gone, among them the sacred gameleira of Pai Adão and the twin kapoks of Parnamirim. So each tree also needed a recent report, a dated photograph or a crown on aerial imagery.
+- **Weak spots**: six pins are approximate. The ages come from local accounts and a survey that estimates them. The mango of Rua Neil Armstrong is certain as a tree in that street, less certain as the exact trunk.
+- Left out, with the reason: data/leads/recife.json and _famous-brazil.json. The thickest of all, three baobabs grown together at 23 metres round, stands in the yard of a private college.
+
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
 - **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.

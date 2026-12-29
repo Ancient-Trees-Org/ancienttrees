@@ -15947,6 +15947,17 @@
 "ja": "市民公園のアラウカリア",
 "ko": "시민 공원 아라우카리아"
 },
+"cso_001": {
+"en": "The Baobab of Engenho Massangana",
+"nl": "De baobab van Engenho Massangana",
+"de": "Der Baobab von Engenho Massangana",
+"fr": "Le baobab d'Engenho Massangana",
+"es": "El baobab de Engenho Massangana",
+"it": "Il baobab di Engenho Massangana",
+"pt": "O baobá do Engenho Massangana",
+"ja": "エンジェーニョ・マサンガーナのバオバブ",
+"ko": "엥제뉴 마상가나의 바오바브나무"
+},
 "csr_001": {
 "en": "Crowhurst Yew",
 "nl": "De taxus van Crowhurst",
@@ -30301,6 +30312,28 @@
 "pt": "O carvalho do Lord President",
 "ja": "ロード・プレジデントのオーク",
 "ko": "로드 프레지던트 참나무"
+},
+"ipj_001": {
+"en": "The Baobab of Nossa Senhora do Ó",
+"nl": "De baobab van Nossa Senhora do Ó",
+"de": "Der Baobab von Nossa Senhora do Ó",
+"fr": "Le baobab de Nossa Senhora do Ó",
+"es": "El baobab de Nossa Senhora do Ó",
+"it": "Il baobab di Nossa Senhora do Ó",
+"pt": "O baobá de Nossa Senhora do Ó",
+"ja": "ノッサ・セニョーラ・ド・オーのバオバブ",
+"ko": "노사 세뇨라 두 오의 바오바브나무"
+},
+"ipj_002": {
+"en": "The Gameleira of Outeiro de Maracaípe",
+"nl": "De gameleira van Outeiro de Maracaípe",
+"de": "Die Gameleira von Outeiro de Maracaípe",
+"fr": "La gameleira d'Outeiro de Maracaípe",
+"es": "La gameleira de Outeiro de Maracaípe",
+"it": "La gameleira di Outeiro de Maracaípe",
+"pt": "A gameleira do Outeiro de Maracaípe",
+"ja": "オウテイロ・デ・マラカイペのガメレイラ",
+"ko": "오우테이루 지 마라카이피의 가멜레이라"
 },
 "ips_001": {
 "en": "The Great Pollard Oak by Bourne Park",
@@ -47603,6 +47636,17 @@
 "ja": "ナポレオンのオーク",
 "ko": "나폴레옹의 참나무"
 },
+"oln_001": {
+"en": "The Baobab of Praça do Fortim",
+"nl": "De baobab van de Praça do Fortim",
+"de": "Der Baobab der Praça do Fortim",
+"fr": "Le baobab de la Praça do Fortim",
+"es": "El baobab de la Praça do Fortim",
+"it": "Il baobab di Praça do Fortim",
+"pt": "O baobá da Praça do Fortim",
+"ja": "フォルチン広場のバオバブ",
+"ko": "포르칭 광장의 바오바브나무"
+},
 "oly_001": {
 "en": "The Kalaloch Redcedar",
 "nl": "De reuzenlevensboom van Kalaloch",
@@ -54026,6 +54070,116 @@
 "pt": "A tília oca de Réaumont (Tilleul de Réaumont)",
 "ja": "レオモンの空洞のボダイジュ",
 "ko": "레오몽의 속이 빈 피나무"
+},
+"rec_001": {
+"en": "The Baobab of the Jardim do Baobá",
+"nl": "De baobab van de Jardim do Baobá",
+"de": "Der Baobab im Jardim do Baobá",
+"fr": "Le baobab du Jardim do Baobá",
+"es": "El baobab del Jardim do Baobá",
+"it": "Il baobab del Jardim do Baobá",
+"pt": "O baobá do Jardim do Baobá",
+"ja": "ジャルジン・ド・バオバのバオバブ",
+"ko": "자르징 두 바오바의 바오바브나무"
+},
+"rec_002": {
+"en": "The Baobab of Praça da República",
+"nl": "De baobab van de Praça da República",
+"de": "Der Baobab der Praça da República",
+"fr": "Le baobab de la Praça da República",
+"es": "El baobab de la Praça da República",
+"it": "Il baobab di Praça da República",
+"pt": "O baobá da Praça da República",
+"ja": "レプブリカ広場のバオバブ",
+"ko": "헤푸블리카 광장의 바오바브나무"
+},
+"rec_003": {
+"en": "The Barriguda of Fundão",
+"nl": "De Barriguda van Fundão",
+"de": "Die Barriguda von Fundão",
+"fr": "La Barriguda de Fundão",
+"es": "La Barriguda de Fundão",
+"it": "La Barriguda di Fundão",
+"pt": "A Barriguda do Fundão",
+"ja": "フンダンのバリグーダ",
+"ko": "푼당의 바리구다"
+},
+"rec_004": {
+"en": "The Baobab of Casa Forte",
+"nl": "De baobab van Casa Forte",
+"de": "Der Baobab von Casa Forte",
+"fr": "Le baobab de Casa Forte",
+"es": "El baobab de Casa Forte",
+"it": "Il baobab di Casa Forte",
+"pt": "O baobá de Casa Forte",
+"ja": "カーザ・フォルテのバオバブ",
+"ko": "카자 포르치의 바오바브나무"
+},
+"rec_005": {
+"en": "The Baobab of Encruzilhada",
+"nl": "De baobab van Encruzilhada",
+"de": "Der Baobab von Encruzilhada",
+"fr": "Le baobab d'Encruzilhada",
+"es": "El baobab de Encruzilhada",
+"it": "Il baobab di Encruzilhada",
+"pt": "O baobá da Encruzilhada",
+"ja": "エンクルジリャーダのバオバブ",
+"ko": "엥크루질랴다의 바오바브나무"
+},
+"rec_006": {
+"en": "The Baobab of the Law Faculty",
+"nl": "De baobab van de rechtenfaculteit",
+"de": "Der Baobab der juristischen Fakultät",
+"fr": "Le baobab de la faculté de droit",
+"es": "El baobab de la Facultad de Derecho",
+"it": "Il baobab della facoltà di giurisprudenza",
+"pt": "O baobá da Faculdade de Direito",
+"ja": "法学部のバオバブ",
+"ko": "법학부의 바오바브나무"
+},
+"rec_007": {
+"en": "The Baobab of the University Campus",
+"nl": "De baobab van de universiteitscampus",
+"de": "Der Baobab auf dem Universitätscampus",
+"fr": "Le baobab du campus universitaire",
+"es": "El baobab del campus universitario",
+"it": "Il baobab del campus universitario",
+"pt": "O baobá do campus universitário",
+"ja": "大学キャンパスのバオバブ",
+"ko": "대학 캠퍼스의 바오바브나무"
+},
+"rec_008": {
+"en": "The Jackfruit of Várzea",
+"nl": "De jackfruitboom van Várzea",
+"de": "Der Jackfruchtbaum von Várzea",
+"fr": "Le jacquier de Várzea",
+"es": "El árbol de jaca de Várzea",
+"it": "L'albero del jackfruit di Várzea",
+"pt": "A jaqueira da Várzea",
+"ja": "ヴァルゼアのジャックフルーツの木",
+"ko": "바르제아의 잭프루트나무"
+},
+"rec_009": {
+"en": "The Mango of Rua Neil Armstrong",
+"nl": "De mangoboom van de Rua Neil Armstrong",
+"de": "Der Mangobaum der Rua Neil Armstrong",
+"fr": "Le manguier de la Rua Neil Armstrong",
+"es": "El mango de la Rua Neil Armstrong",
+"it": "Il mango di Rua Neil Armstrong",
+"pt": "A mangueira da Rua Neil Armstrong",
+"ja": "ニール・アームストロング通りのマンゴーの木",
+"ko": "닐 암스트롱 거리의 망고나무"
+},
+"rec_010": {
+"en": "The Gameleira of Espinheiro",
+"nl": "De gameleira van Espinheiro",
+"de": "Die Gameleira von Espinheiro",
+"fr": "La gameleira d'Espinheiro",
+"es": "La gameleira de Espinheiro",
+"it": "La gameleira di Espinheiro",
+"pt": "A gameleira do Espinheiro",
+"ja": "エスピニェイロのガメレイラ",
+"ko": "이스피녜이루의 가멜레이라"
 },
 "ren_001": {
 "en": "Renavas Thick Spruce",

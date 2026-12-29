@@ -18027,6 +18027,14 @@
       "tokens": 520000,
       "trees": 53,
       "note": "Staged, then published on Hidde's yes. Estimate by the session, no agents, about 8 to 9k a tree. The national register sorted by species, then Czech Wikipedia in one batch and the state aerial photographs for all 130 on the shortlist."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "recife register",
+      "tokens": 400000,
+      "trees": 14,
+      "note": "An estimate: the session was summarised halfway, no agents. High per tree, because the city portal hangs and the list has no sign of life, so press, a dissertation and aerial images had to prove each tree."
     }
   ]
 }

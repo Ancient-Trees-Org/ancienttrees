@@ -1,0 +1,67 @@
+{
+  "city": "Cabo de Santo Agostinho",
+  "country": "Brazil",
+  "status": "needs_curation",
+  "intro": "Joaquim Nabuco, who fought to end slavery in Brazil, spent his childhood at Engenho Massangana. The sugar estate is a museum now, and a baobab 18 metres high grows on its grounds. Some say his family planted it, others that it is only a few decades old. The house and the tree are both free to visit from Tuesday to Sunday.",
+  "meta_description": "The baobab of Engenho Massangana, on the sugar estate where the abolitionist Joaquim Nabuco spent his childhood. Free, on the grounds of a museum.",
+  "question_meta": "The remarkable tree of Cabo de Santo Agostinho is the baobab of Engenho Massangana, 18 metres high.",
+  "question_answer": "The remarkable tree of Cabo de Santo Agostinho is the baobab of Engenho Massangana, 18 metres high and 6.5 metres round. Its age is disputed.",
+  "question_context": "Engenho Massangana lies along the PE-60, the road south from Recife. It was a sugar estate, worked by enslaved people. Joaquim Nabuco lived here as a boy, and he later became one of the leading voices against slavery in Brazil. The estate now belongs to a national foundation and is called the Parque Nacional da Abolição. The old house holds exhibitions, some of them about the people who were enslaved here. The baobab stands outside, on the grounds. Its trunk says little about its age, because baobabs grow fast when they are young. In Recife there is one planted in the 1980s that is already eight metres round, thicker than this one. The other old trees of this part of Pernambuco are not far. Ipojuca, the next municipality to the south, has a baobab of 17 metres round in the village of Nossa Senhora do Ó. The museum is closed on Mondays.",
+  "faq": [
+    {
+      "q": "Where is the baobab of Engenho Massangana?",
+      "a": "On the grounds of the old estate, along the PE-60 in Cabo de Santo Agostinho."
+    },
+    {
+      "q": "How old is it?",
+      "a": "One survey says 36 years. A family story would make it more than 150."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Nothing. The museum is free, but check the opening hours before you go."
+    }
+  ],
+  "hero_tree_id": "cso_001",
+  "oldest_tree_id": "cso_001",
+  "trees": [
+    {
+      "id": "cso_001",
+      "name": "The Baobab of Engenho Massangana",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 650,
+      "height_m": 18,
+      "location_site": {
+        "name": "Engenho Massangana",
+        "radius_m": 100
+      },
+      "location": {
+        "address": "Engenho Massangana, PE-60 km 10, Cabo de Santo Agostinho",
+        "latitude": -8.356099,
+        "longitude": -35.016496,
+        "neighbourhood": "Engenho Massangana"
+      },
+      "story": "Joaquim Nabuco, who led the fight against slavery in Brazil, spent his childhood on this sugar estate. One story says that his family planted the baobab. A survey of the baobabs of Pernambuco makes it only 36 years old, and then it came more than a century after them. The trunk is 6.5 metres round and the tree 18 metres high, and a baobab can get there in a few decades. The estate is a museum now. Our pin is on the main house, and the tree is close to it.",
+      "how_to_recognise": "You can recognise it by its swollen grey trunk, 6.5 metres round, among much thinner trees. It stands on the grounds of the old estate, near the main house.",
+      "verified_sources": [
+        "https://www.osbaobas.com.br/raízes",
+        "https://www.folhape.com.br/cultura/parque-nacional-da-abolicao-no-engenho-massangana-reabre-para-o/237564/",
+        "https://www.gov.br/pt-br/servicos/visitar-as-exposicoes-do-museu-do-homem-do-nordeste-e-engenho-massangana"
+      ],
+      "access": "Free, on the grounds of a museum. Open Tuesday to Saturday from 9:00 to 16:30 and Sunday from 10:00 to 15:00. Check before you go.",
+      "location_precision": "approximate",
+      "pin_source": "The estate house on Wikidata; the tree stands on its grounds",
+      "verify_notes": "Survey of 2019 to 2025: 18 m high, 6.5 m round, 36 years. The museum's foundation has linked it to the Nabuco family, which would make it far older. Opening hours from the Folha de Pernambuco.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged"
+    }
+  ]
+}

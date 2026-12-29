@@ -1384,8 +1384,8 @@
   {
    "place": "Recife",
    "country": "Brazil",
-   "status": "found",
-   "note": "CHECKED TWICE 2026-12-29. Free: ODbL, read on the portal page archived 2026-02-10. 54 trees with points. The portal itself times out, files not opened. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "status": "imported",
+   "note": "Free: ODbL, read on the portal page archived 2026-02-10. DONE 2026-12-29: the archived file has 49 trees, not 54. Nine of them published in Recife, with five more trees in and around the city from other sources. The rest is in data/leads/recife.json with reasons. The city's current list has 71 trees (updated 2026-03-02); the portal times out, so try that file again."
   },
   {
    "place": "Quito",

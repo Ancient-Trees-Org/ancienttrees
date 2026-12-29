@@ -1,0 +1,102 @@
+{
+  "city": "Ipojuca",
+  "country": "Brazil",
+  "status": "needs_curation",
+  "intro": "On the way to the beaches of Porto de Galinhas, in the village of Nossa Senhora do Ó, stands a baobab that more than twenty people can only just reach around. Its trunk measures 17 metres. Further south, on a hill above Maracaípe, an old gameleira shares the top with a 17th-century church. You can see both in one day between two swims.",
+  "meta_description": "The giant baobab of Nossa Senhora do Ó, 17 metres round, and the sacred gameleira on the hill of Maracaípe, near Porto de Galinhas.",
+  "question_meta": "The famous old tree of Ipojuca is the baobab of Nossa Senhora do Ó, put at 200 to 400 years.",
+  "question_answer": "The famous old tree of Ipojuca is the baobab of Nossa Senhora do Ó. Local estimates go from 200 to 400 years, and its trunk is 17 metres round.",
+  "question_context": "Ipojuca is the municipality south of Recife that holds Porto de Galinhas and its beaches. The baobab stands inland, in a square of its own in the village of Nossa Senhora do Ó, so many visitors drive past it on their way to the sea. People say that Africans who were enslaved on the sugar estates here planted it. The gameleira of Maracaípe is a different kind of tree, a wild fig. In the Afro-Brazilian religions the gameleira is sacred. It grows in front of the church of Nossa Senhora da Conceição do Outeiro, in the same yard at the top of the hill, and a trail leads up to it. The church dates from the 17th century. The wood of the gameleira is soft, and people carved it into bowls called gamelas. That is where the name comes from. Its small figs feed birds, bats and monkeys. Maracaípe is about three kilometres from Porto de Galinhas, so the hill is easy to combine with a day at the beach.",
+  "faq": [
+    {
+      "q": "Where is the big baobab near Porto de Galinhas?",
+      "a": "In the Praça do Baobá in Nossa Senhora do Ó, a village in the municipality of Ipojuca."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody knows. Estimates go from 200 to 400 years."
+    },
+    {
+      "q": "How do you get to the gameleira of Maracaípe?",
+      "a": "On foot, along a trail up the hill to the church."
+    }
+  ],
+  "hero_tree_id": "ipj_001",
+  "oldest_tree_id": "ipj_001",
+  "trees": [
+    {
+      "id": "ipj_001",
+      "name": "The Baobab of Nossa Senhora do Ó",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "200 to 400 years, by local estimates",
+      "age_min": 200,
+      "age_max": 400,
+      "age_basis": "source",
+      "girth_cm": 1710,
+      "height_m": 16,
+      "location": {
+        "address": "Praça do Baobá, Nossa Senhora do Ó, Ipojuca",
+        "latitude": -8.442828,
+        "longitude": -35.012314,
+        "neighbourhood": "Nossa Senhora do Ó"
+      },
+      "story": "It takes more than twenty people holding hands to get around this baobab. The trunk is 17 metres round and the tree is 16 metres high, so it is wider around than it is tall. People here say that enslaved Africans planted it. Its age is anybody's guess. A survey of the baobabs of Pernambuco says about 200 years, and guides to the beaches nearby say 400.",
+      "how_to_recognise": "You can recognise it by its vast grey trunk, 17 metres round, with thick branches starting low. It stands in the Praça do Baobá in the middle of Nossa Senhora do Ó.",
+      "verified_sources": [
+        "https://www.osbaobas.com.br/raízes",
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://www.inaturalist.org/observations/96035526"
+      ],
+      "access": "Free, in an open public square in the village.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 6 October 2026, accurate to 13 metres (iNaturalist)",
+      "verify_notes": "Photographed alive on 6 October 2026. Survey of 2019 to 2025: 17.1 m round, 16 m high, about 200 years; its introduction says more than 300. A crown stands at the pin on aerial imagery.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159499028/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Issao Shinobe, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/96035526",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 2,
+        "taken_month_basis": "date of the iNaturalist observation"
+      },
+      "photos": [],
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ipj_002",
+      "name": "The Gameleira of Outeiro de Maracaípe",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "In front of the church of Nossa Senhora da Conceição do Outeiro, Maracaípe, Ipojuca",
+        "latitude": -8.524938,
+        "longitude": -35.02597,
+        "neighbourhood": "Maracaípe"
+      },
+      "story": "For followers of the Afro-Brazilian religions a gameleira is a sacred tree, and the sign beside this one explains why. It shares the top of a hill with a Catholic church from the 17th century. The sign also says the tree is centuries old. You walk up to it along a trail from Maracaípe.",
+      "how_to_recognise": "You can recognise it by its single wide crown and the sign beside it. It stands on top of the hill, in front of the old church.",
+      "verified_sources": [
+        "https://oxerecife.com.br/maracaipe-trilhas-ecologia-historia/",
+        "https://oxerecife.com.br/a-gameleira-e-sua-sombra-generosa/",
+        "https://www.inaturalist.org/observations/406344928"
+      ],
+      "access": "Free. You go up on foot, along a trail.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 5 October 2026 (iNaturalist)",
+      "verify_notes": "Photographed alive on 5 October 2026. The sign says centuries old; no year or count found. A crown stands at the pin on aerial imagery.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged"
+    }
+  ]
+}

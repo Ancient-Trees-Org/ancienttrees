@@ -1,0 +1,168 @@
+{
+  "city": "Recife",
+  "country": "Brazil",
+  "city_slug": "recife",
+  "note": "Trees from the city's list of protected trees (data/registers/recife-arvores-tombadas.json) that were not published on 2026-12-29, with the reason per tree.",
+  "leads": [
+    {
+      "name": "The three baobabs of Bongi",
+      "species": "Baobab (Adansonia digitata)",
+      "lat": -8.067869,
+      "lng": -34.913146,
+      "status": "lead",
+      "why": "City list nos. 14 to 16. Three trunks grown together, 23 m round, 17 m high, about 80 years (osbaobas.com.br). The thickest of all, but in the inner yard of a private college, Faculdade Nova Roma, Estrada Velha do Bongi 425. No evidence that a visitor may walk in or can see it from the street."
+    },
+    {
+      "name": "Baobab of Engenho do Meio",
+      "species": "Baobab (Adansonia digitata)",
+      "lat": -8.056926,
+      "lng": -34.942783,
+      "status": "lead",
+      "why": "City list no. 47, Praça Arnaldo Assunção. Alive on the 2026 list, open square, from the same dentist's seedlings as Encruzilhada. Nothing more is known; good first candidate when somebody sends a photograph."
+    },
+    {
+      "name": "Baobab of Parque da Jaqueira",
+      "species": "Baobab (Adansonia digitata)",
+      "lat": -8.036981,
+      "lng": -34.904411,
+      "status": "lead",
+      "why": "City list no. 38, public park, on the 2026 list. No story of its own found."
+    },
+    {
+      "name": "Jackfruit of Parque da Jaqueira",
+      "species": "Jackfruit (Artocarpus heterophyllus)",
+      "lat": -8.037474,
+      "lng": -34.905348,
+      "status": "lead",
+      "why": "City list no. 44, public park. Not seen in recent reports, and no story found."
+    },
+    {
+      "name": "Baobab of the school in Barro",
+      "species": "Baobab (Adansonia digitata)",
+      "lat": -8.088424,
+      "lng": -34.942489,
+      "status": "lead",
+      "why": "City list no. 49, in the yard of the Escola Olindina Alves Semente. A school yard, no evidence that it is open."
+    },
+    {
+      "name": "Kapok of the university botanic garden",
+      "species": "Kapok (Ceiba pentandra)",
+      "lat": -8.052992,
+      "lng": -34.954493,
+      "status": "lead",
+      "why": "City list no. 35. The point lies on a building, and it was not named in the October 2026 count, so not certain that it stands."
+    },
+    {
+      "name": "Kapok of Avenida 17 de Agosto",
+      "species": "Kapok (Ceiba pentandra)",
+      "lat": -8.028549,
+      "lng": -34.925252,
+      "status": "lead",
+      "why": "City list no. 34. Missing from the October 2026 count for Casa Forte."
+    },
+    {
+      "name": "Kapok of Boa Viagem",
+      "species": "Kapok (Ceiba pentandra)",
+      "lat": -8.125923,
+      "lng": -34.904629,
+      "status": "lead",
+      "why": "City list no. 21, Rua Desembargador João Paes. No recent sign of life found."
+    },
+    {
+      "name": "Mangoes and hog plum of Poço da Panela",
+      "species": "Mango (Mangifera indica)",
+      "lat": -8.039522,
+      "lng": -34.921902,
+      "status": "lead",
+      "why": "City list nos. 40 to 42, Rua Joaquim Xavier de Andrade. Four protected trees in the 2026 count. The points fall among house plots; whether they can be seen from the street is not known."
+    },
+    {
+      "name": "Trees of Dois Irmãos",
+      "species": null,
+      "lat": -8.016546,
+      "lng": -34.945784,
+      "status": "lead",
+      "why": "City list nos. 3, 50 to 53: an imperial palm, a guapuruvu, a pau-mulato, a macaúba palm and a cashew, mostly on the grounds of the rural university. Points are unreliable (no. 50 lies three kilometres off)."
+    },
+    {
+      "name": "Sapodilla of the Sport Club",
+      "species": "Sapodilla (Manilkara zapota)",
+      "lat": -8.061905,
+      "lng": -34.90284,
+      "status": "lead",
+      "why": "City list no. 39, on the grounds of a football club. Access not known."
+    },
+    {
+      "name": "Gameleira of Dois Unidos",
+      "species": "Fig (Ficus sp.)",
+      "lat": -8.003674,
+      "lng": -34.902669,
+      "status": "lead",
+      "why": "City list no. 46, on the grounds of a Candomblé house. A place of worship and partly a home; no evidence that visitors may walk in."
+    },
+    {
+      "name": "Pau-de-jangada of Parque de Santana",
+      "species": "Pau-de-jangada (Apeiba tibourbou)",
+      "lat": -8.041615,
+      "lng": -34.918946,
+      "status": "lead",
+      "why": "City list no. 45, public park. No story or recent sign of life found."
+    },
+    {
+      "name": "Brazilwood of Espinheiro",
+      "species": "Brazilwood (Paubrasilia echinata)",
+      "lat": -8.047965,
+      "lng": -34.892897,
+      "status": "lead",
+      "why": "City list no. 48, at the engineers' council, Avenida Agamenon Magalhães. On the 2026 list; visibility from the street not known."
+    },
+    {
+      "name": "Malabar chestnut of Rosarinho",
+      "species": "Malabar Chestnut (Pachira aquatica)",
+      "lat": -8.030145,
+      "lng": -34.895046,
+      "status": "lead",
+      "why": "City list no. 6, Avenida Santos Dumont. No recent sign of life found."
+    },
+    {
+      "name": "Iroko of the Sítio de Pai Adão",
+      "species": "Fig (Ficus sp.)",
+      "lat": null,
+      "lng": null,
+      "status": "blocked",
+      "why": "City list no. 8, the sacred gameleira of one of the oldest Candomblé houses in Pernambuco. Set alight in November and December 2018 and fell in 2019. Gone."
+    },
+    {
+      "name": "The twin kapoks of Parnamirim",
+      "species": "Kapok (Ceiba pentandra)",
+      "lat": -8.032485,
+      "lng": -34.906993,
+      "status": "blocked",
+      "why": "City list no. 12, Rua Sebastião Alves. Fell in early 2024."
+    },
+    {
+      "name": "Kapoks of Rua Júlio Lima",
+      "species": "Kapok (Ceiba pentandra)",
+      "lat": -8.020376,
+      "lng": -34.901903,
+      "status": "blocked",
+      "why": "City list nos. 9 and 10. No crown on aerial imagery and not in the 2026 count."
+    },
+    {
+      "name": "Jackfruit, Malabar chestnut and cashew replaced by the city",
+      "species": null,
+      "lat": null,
+      "lng": null,
+      "status": "blocked",
+      "why": "City list nos. 4, 5 and 11: the list itself says felled and replaced, in 2009 and 2003."
+    },
+    {
+      "name": "Mango and sapodilla of Rua Neil Armstrong",
+      "species": null,
+      "lat": -8.029019,
+      "lng": -34.909626,
+      "status": "blocked",
+      "why": "Lost protection in 2025 and felled in October 2026. A jackfruit in the same street went in 2014. Which numbers of the list they had is not known."
+    }
+  ]
+}
