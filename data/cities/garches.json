@@ -1,0 +1,65 @@
+{
+  "city": "Garches",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "A tree from the swamps of Louisiana stands beside the town hall of Garches. It is a bald cypress, planted around 1840, 25 metres tall and 4.75 metres round. Unlike most conifers it loses its needles in autumn and stands bare all winter, and in spring it comes back in a soft light green. The tree grows in the Parc Jacques Chirac, the small public park around the town hall, a short way west of the Domaine de Saint-Cloud.",
+  "meta_description": "A bald cypress from around 1840 in the park by the town hall of Garches, west of Paris, 4.75 metres round.",
+  "question_meta": "A bald cypress from around 1840 in the park by the town hall of Garches, west of Paris, 4.75 metres round.",
+  "question_answer": "The tree to see in Garches is the bald cypress in the Parc Jacques Chirac, planted around 1840. It is 25 metres tall and 4.75 metres round.",
+  "question_context": "The register lists 10 entries in Garches, almost all of different species. The bald cypress is listed for its size, and has the earliest planting year of the ten. In its own country the species grows along rivers and in swamps, from Texas to Delaware. The department measured this one in November 2013.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How old is the bald cypress?",
+      "a": "It was planted around 1840, so it is about 186 years old."
+    },
+    {
+      "q": "Is it dead in winter?",
+      "a": "No. This conifer drops its needles in autumn and grows new ones in spring."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, it is a town park."
+    }
+  ],
+  "hero_tree_id": "gch_001",
+  "oldest_tree_id": "gch_001",
+  "trees": [
+    {
+      "id": "gch_001",
+      "name": "The Bald Cypress of Garches",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "planted around 1840, about 186 years old",
+      "age_min": 181,
+      "age_max": 191,
+      "age_basis": "source",
+      "girth_cm": 475,
+      "height_m": 25,
+      "location": {
+        "address": "Parc Jacques Chirac, 92380 Garches, France",
+        "latitude": 48.84301,
+        "longitude": 2.18718,
+        "neighbourhood": "Beside the town hall"
+      },
+      "story": "This tree belongs in the swamps of Louisiana, and has stood in the park by the town hall of Garches since around 1840. It is 25 metres tall and 4.75 metres round. In winter it is bare, which is rare for a conifer.",
+      "how_to_recognise": "You can recognise it by the fine soft needles, light green in summer and gone in winter. It stands near the paths of the Parc Jacques Chirac, beside the town hall.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 587",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

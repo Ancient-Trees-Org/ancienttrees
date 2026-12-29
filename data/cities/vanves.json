@@ -1,0 +1,64 @@
+{
+  "city": "Vanves",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Vanves is a small, crowded town against the southern edge of Paris, and its big tree stands in the Parc Frédéric Pic. It is a cedar of Lebanon, 25 metres tall and 4.46 metres round, with a crown 22 metres across. The department measured it but did not find out when it was planted. It stands beside the paved path, so you can walk right up to it. The park is public and free.",
+  "meta_description": "A cedar of Lebanon 4.46 metres round in the Parc Frédéric Pic in Vanves, a short walk from Paris.",
+  "question_meta": "A cedar of Lebanon 4.46 metres round in the Parc Frédéric Pic in Vanves, a short walk from Paris.",
+  "question_answer": "The tree to see in Vanves is the cedar of Lebanon in the Parc Frédéric Pic, 25 metres tall and 4.46 metres round. Its age is not known.",
+  "question_context": "The register lists 15 entries in Vanves, nearly every one a different species. The cedar was measured in December 2013. Its crown stands clear of the other trees, with the path on one side and grass on the other, so you see its whole shape.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How big is the cedar?",
+      "a": "25 metres tall and 4.46 metres round in the department's survey of 2013."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The register gives no planting year."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, it is a town park."
+    }
+  ],
+  "hero_tree_id": "vvs_001",
+  "oldest_tree_id": "vvs_001",
+  "trees": [
+    {
+      "id": "vvs_001",
+      "name": "The Cedar of the Parc Frédéric Pic",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "not documented",
+      "girth_cm": 446,
+      "height_m": 25,
+      "location": {
+        "address": "Parc Frédéric Pic, 92170 Vanves, France",
+        "latitude": 48.81832,
+        "longitude": 2.28335,
+        "neighbourhood": "Parc Frédéric Pic"
+      },
+      "story": "Vanves is a small, crowded town against the edge of Paris, and this cedar takes up 22 metres of it. It is 25 metres tall and 4.46 metres round.",
+      "how_to_recognise": "You can recognise it by the wide flat layers of blue-green needles. It stands beside the paved path in the Parc Frédéric Pic.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 46",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -70,6 +70,48 @@ export function visitorTileFn(): string {
       c: { n: f.tree_name, u: String(f.url || '').replace(/^\\/t\\/\\?/, '/t?'), p: f.photo_url, c: f.place, w: f.photo_w, h: f.photo_h }
     };
   }
+  // THE PICTURE AT THE TILE'S SIZE, AND ASKED FOR AGAIN (Hidde, 2026-12-29: a
+  // phone's Feed full of question marks, "daardoor laadt alles langzamer").
+  // A feed picture is 800 px with a 400 px copy under feed/s/; the browser
+  // takes what \`sizes\` asks for. \`attrs\` is the rest of the tag. One that
+  // fails stays out of sight (no broken-image mark) and is asked for again
+  // after 1, 4 and 12 seconds, the last time without the small copy, and once
+  // more when the phone is back online or the page back in view.
+  // NO BACKSLASHES here: the template literal eats them (2026-12-02).
+  function nfvImg(u, sizes, attrs) {
+    var s = String(u || ''), src = esc(s), set = '';
+    var k = s.lastIndexOf('/feed/'), name = k < 0 ? '' : s.slice(k + 6);
+    if (sizes && s.indexOf('/object/public/feed/') >= 0 && name && name.indexOf('/') < 0 && name.indexOf('?') < 0)
+      set = ' srcset="' + esc(s.slice(0, k) + '/feed/s/' + name) + ' 400w, ' + src + ' 800w" sizes="' + sizes + '"';
+    return '<img data-nfv-ph="0"' + set + ' src="' + src + '" alt="" ' + (attrs || '') + '>';
+  }
+  function nfvAgain(im) {
+    if (!im.isConnected) return;
+    if (im.getAttribute('srcset')) im.setAttribute('srcset', im.getAttribute('srcset'));
+    else im.src = im.src;
+  }
+  document.addEventListener('error', function (e) {
+    var im = e.target, n = im && im.getAttribute ? im.getAttribute('data-nfv-ph') : null;
+    if (n === null) return;
+    n = Number(n);
+    im.style.visibility = 'hidden';
+    im.setAttribute('data-nfv-ph', String(n + 1));
+    if (n >= 3) return;
+    setTimeout(function () {
+      if (n === 2) im.removeAttribute('srcset');
+      nfvAgain(im);
+    }, [1000, 4000, 12000][n]);
+  }, true);
+  document.addEventListener('load', function (e) {
+    var im = e.target;
+    if (im && im.getAttribute && im.getAttribute('data-nfv-ph')) { im.setAttribute('data-nfv-ph', '0'); im.style.visibility = ''; }
+  }, true);
+  function nfvLost() {
+    if (document.visibilityState === 'hidden') return;
+    [].forEach.call(document.querySelectorAll('img[data-nfv-ph="4"]'), function (im) { im.setAttribute('data-nfv-ph', '3'); nfvAgain(im); });
+  }
+  window.addEventListener('online', nfvLost);
+  document.addEventListener('visibilitychange', nfvLost);
   function nfvTile(r, c, img, ev, ask, extra) {
     var real = r.author_name || null;
     var name = real || A_VISITOR;

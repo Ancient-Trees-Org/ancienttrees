@@ -1,12 +1,23 @@
 # LOG
 
-## 2026-12-29 session: Buenos Aires from 5 to 41 trees, and four famous trees elsewhere in Argentina
+## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
-- **In the app after the next deploy, no web pages**: 36 new trees in Buenos Aires, plus the Algarrobo Abuelo in Merlo, the algarrobos of Ischilín and Purmamarca and the Alerce Abuelo in Los Alerces. Four have a photograph (the figs of San Martín de Tours and of the National Library, the ombú of Plaza Roma, the Algarrobo Abuelo).
-- The city's list names only the square. The exact place came from its count of park trees. Seven of the 40 are marked approximate, and each story says so.
-- **The Esterculia of Plaza Lavalle** had its pin 255 m off and an outdated species. Both are corrected.
-- Not published because they are gone: the Collectors' ombú (felled in 2018, still on the city's list), the second fig of Plaza Dante and the 400-year-old olive of Aimogasta.
-- Left out, with the reason per tree: data/leads/buenosaires.json and _famous-argentina.json. The large photograph copies still have to be made by photos.yml.
+- **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
+- **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
+- **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
+- Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+
+## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
+
+- **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
+- **The best**: Joséphine's Cedar of Marengo at Malmaison, the plane of Villeneuve-l'Étang with a crown 45 metres wide, and the Chêne des Missions in its ring of fake standing stones.
+- **Sign of life**: a crown at the point on the government's aerial photograph of August 2024. The register itself was measured in 2013 and 2014. Trees with no crown there were left out.
+- **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
+- **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
+- Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+## 2026-12-29 session: the Reykjavik whitebeam is the city's oldest tree, not the country's
+
+- **Corrected on the page and in the app:** we called the whitebeam of 1884 (rey_001) the oldest planted tree in Iceland, in nine places. The rowans in the farm garden of Skriða in Hörgárdalur were planted around 1825 and still stand (Bændablaðið, on Iceland's old gardens). The whitebeam keeps "the oldest tree in Reykjavik". Found by the Iceland run this morning.
 
 ## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
 
@@ -18,6 +29,14 @@
 - Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
 - The reader of the Petaluma pepper tree wrote back to say thank you (feedback 3277). Filed `needs_hidde` for him to read; it asks nothing, so no reply was drafted.
 - The 12 leads in data/leads/_sightings.json still at `lead` are all our own account's photographs (`mine`), which are never auto-published, so no reader is waiting on them.
+
+## 2026-12-29 session: Buenos Aires from 5 to 41 trees, and four famous trees elsewhere in Argentina
+
+- **In the app after the next deploy, no web pages**: 36 new trees in Buenos Aires, plus the Algarrobo Abuelo in Merlo, the algarrobos of Ischilín and Purmamarca and the Alerce Abuelo in Los Alerces. Four have a photograph (the figs of San Martín de Tours and of the National Library, the ombú of Plaza Roma, the Algarrobo Abuelo).
+- The city's list names only the square. The exact place came from its count of park trees. Seven of the 40 are marked approximate, and each story says so.
+- **The Esterculia of Plaza Lavalle** had its pin 255 m off and an outdated species. Both are corrected.
+- Not published because they are gone: the Collectors' ombú (felled in 2018, still on the city's list), the second fig of Plaza Dante and the 400-year-old olive of Aimogasta.
+- Left out, with the reason per tree: data/leads/buenosaires.json and _famous-argentina.json. The large photograph copies still have to be made by photos.yml.
 
 ## 2026-12-29 session: Latvia, 80 new trees in the app
 
@@ -329,7 +348,6 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
-
 
 ## 2026-12-29 session: no address in what the workflows print
 

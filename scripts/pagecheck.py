@@ -712,6 +712,51 @@ def walk_tree_on_city_map(browser, base, size):
             pass
 
 
+# A PHOTOGRAPH THAT FAILS IS ASKED FOR AGAIN (Hidde, 2026-12-29: the Feed on
+# his phone full of question marks while every file was there). Every feed
+# picture is refused the first time it is asked for; the ones on screen must
+# still arrive, and a phone's grid must take the 400 px copies.
+def walk_feed_photos(browser, base):
+    ctx = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=3)
+    page = ctx.new_page()
+    refused, asked = set(), []
+    def gate(route):
+        u = route.request.url
+        asked.append(u)
+        if u in refused:
+            return route.continue_()
+        refused.add(u)
+        return route.abort()
+    try:
+        page.route("**/object/public/feed/**", gate)
+        page.goto(base + "/feed", wait_until="commit", timeout=LOAD_MS)
+        page.wait_for_selector("#fd-list .shelf-ph img", state="attached", timeout=LOAD_MS)
+        until = time.time() + 15
+        while not refused and time.time() < until:
+            page.wait_for_timeout(200)
+        # `complete` alone is also true of an image that failed.
+        see = """() => { const on = Array.from(document.querySelectorAll('#fd-list .shelf-ph img'))
+          .filter(i => i.getBoundingClientRect().top < innerHeight);
+          return on.length > 1 && on.every(i => i.naturalWidth > 0 && getComputedStyle(i).visibility === 'visible'); }"""
+        if not refused:
+            return ["/feed asked for no feed picture, so the second try was not tested"]
+        try:
+            page.wait_for_function(see, timeout=20000)
+        except Exception:
+            return ["/feed: a photograph that failed once never came back"]
+        big = [u for u in asked if "/public/feed/s/" not in u]
+        if big:
+            return ["/feed on a phone fetches the 800 px file for a small tile: %s" % big[0].rsplit("/", 1)[-1]]
+        return []
+    except Exception as e:
+        return ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # THE MINE VIEW with trees on it (mapPageScript({kind: "mine"}), 2026-11-30):
 # signed out, /account only shows an empty world. With SUPABASE_SERVICE_KEY the
 # walk signs the test account in (test_session.py, ours, private, left out of
@@ -1404,6 +1449,13 @@ def run_walk(browser, pw, base, failures):
             print("  FAIL  country arrival %s" % one)
     else:
         print("  ok    country arrival, on Australia from the start")
+    what = walk_feed_photos(browser, base)
+    if what:
+        for one in what:
+            failures.append(("/feed", "a photograph that fails once", "phone", one))
+            print("  FAIL  the Feed's photographs: %s" % one)
+    else:
+        print("  ok    the Feed's photographs, one that fails comes back")
     what = walk_empty_card(browser, base)
     if what:
         for one in what:
