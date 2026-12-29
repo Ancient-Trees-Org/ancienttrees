@@ -17803,6 +17803,14 @@
       "tokens": 480000,
       "trees": 16,
       "note": "whole run in one session, all steps; an estimate, over the 300k asked for because many Hebrew sources had to be read in full; one page-reading agent (71k) is in it"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "israel-cities",
+      "tokens": 450000,
+      "trees": 13,
+      "note": "Tel Aviv, Jerusalem, Haifa and Beersheba in one session, all steps; an estimate, over the 300k asked for: Hebrew survey booklets read in full and Wikimedia throttled by six sessions on one address"
     }
   ]
 }

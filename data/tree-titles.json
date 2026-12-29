@@ -16805,6 +16805,17 @@
 "ja": "フェントン通りのジャイアントセコイア",
 "ko": "펜턴 거리 거삼나무"
 },
+"dxb_001": {
+"en": "The Weeping Tree of Umm Suqeim",
+"nl": "De treurboom van Umm Suqeim",
+"de": "Der hängende Baum von Umm Suqeim",
+"fr": "L'arbre pleureur d'Umm Suqeim",
+"es": "El árbol llorón de Umm Suqeim",
+"it": "L'albero piangente di Umm Suqeim",
+"pt": "A árvore chorona de Umm Suqeim",
+"ja": "ウンム・スケイムのしだれの木",
+"ko": "움 수케임의 늘어진 나무"
+},
 "dyl_001": {
 "en": "The Blue Atlas Cedar of Wombat Hill",
 "nl": "De blauwe atlasceder van Wombat Hill",
@@ -37616,6 +37627,17 @@
 "ja": "バレテ公園のミレニアムツリー",
 "ko": "발레테 공원 밀레니엄 트리"
 },
+"mrb_001": {
+"en": "The Great Baobab of Mirbat",
+"nl": "De grote baobab van Mirbat",
+"de": "Der große Baobab von Mirbat",
+"fr": "Le grand baobab de Mirbat",
+"es": "El gran baobab de Mirbat",
+"it": "Il grande baobab di Mirbat",
+"pt": "O grande embondeiro de Mirbat",
+"ja": "ミルバートの巨大バオバブ",
+"ko": "미르바트의 거대한 바오바브나무"
+},
 "mrg_001": {
 "en": "Árvore do Amor",
 "nl": "Árvore do Amor",
@@ -45226,6 +45248,17 @@
 "pt": "A árvore de Natal de Rosebery Street",
 "ja": "ローズベリー・ストリートのクリスマスツリー",
 "ko": "로즈베리 스트리트 크리스마스트리"
+},
+"per_015": {
+"en": "The Twin-Trunked Red Gum of Brown's Lake",
+"nl": "De rode gom met twee stammen bij Brown's Lake",
+"de": "Der zweistämmige Rote Eukalyptus am Brown's Lake",
+"fr": "L'eucalyptus rouge à deux troncs de Brown's Lake",
+"es": "El eucalipto rojo de dos troncos de Brown's Lake",
+"it": "L'eucalipto rosso a due tronchi di Brown's Lake",
+"pt": "O eucalipto-vermelho de dois troncos de Brown's Lake",
+"ja": "ブラウンズ・レイクの二本幹のリバーレッドガム",
+"ko": "브라운스 레이크의 쌍줄기 레드검"
 },
 "pes_001": {
 "en": "The Sully Lime of Pesselières (Le Sully de Pesselières)",
@@ -53222,6 +53255,17 @@
 "pt": "O cedro-vermelho-ocidental de 1897 do Buchwedel",
 "ja": "ブーフヴェーデルの1897年のベイスギ",
 "ko": "부흐베델의 1897년 웨스턴레드시더"
+},
+"sle_003": {
+"en": "The Douglas Fir of 1897 in the Buchwedel",
+"nl": "De douglasspar van 1897 in het Buchwedel",
+"de": "Die Douglasie von 1897 im Buchwedel",
+"fr": "Le douglas de 1897 du Buchwedel",
+"es": "El abeto de Douglas de 1897 en el Buchwedel",
+"it": "La douglasia del 1897 nel Buchwedel",
+"pt": "O abeto-de-douglas de 1897 no Buchwedel",
+"ja": "ブーフヴェーデルの1897年のダグラスファー",
+"ko": "부흐베델의 1897년 미송"
 },
 "slk_001": {
 "en": "The Hollow Lime of Pabaži",

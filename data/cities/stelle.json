@@ -2,8 +2,8 @@
   "city": "Stelle",
   "country": "Germany",
   "status": "needs_curation",
-  "intro": "Stelle is a municipality of over 11,000 people in the district of Harburg in Lower Saxony, on the south side of the Elbe and about half an hour by train from Hamburg. In its south lies the Buchwedel, a beech-mixed forest on the municipality's highest ground, crossed by a three-kilometre forest nature trail. Two trees on that trail carry wooden signs with their year: a beech dated 1860 and a western red cedar dated 1897, both sent to us by a visitor this winter.",
-  "meta_description": "Two signed old trees on the forest nature trail in the Buchwedel at Stelle, south of Hamburg: a beech dated 1860 and a western red cedar dated 1897.",
+  "intro": "Stelle is a municipality of over 11,000 people in the district of Harburg in Lower Saxony, on the south side of the Elbe and about half an hour by train from Hamburg. In its south lies the Buchwedel, a beech-mixed forest on the municipality's highest ground, crossed by a three-kilometre forest nature trail. Three trees on that trail carry wooden signs with their year: a beech dated 1860, and a western red cedar and a Douglas fir both dated 1897, all sent to us by a visitor this winter.",
+  "meta_description": "Three signed old trees on the Buchwedel forest trail at Stelle, south of Hamburg: a beech of 1860, a western red cedar and a Douglas fir of 1897.",
   "hero_tree_id": "sle_002",
   "oldest_tree_id": "sle_001",
   "trees": [
@@ -146,11 +146,80 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "sle_003",
+      "name": "The Douglas Fir of 1897 in the Buchwedel",
+      "species": "Douglas Fir (Pseudotsuga menziesii)",
+      "age_estimate": "about 129 years, dated 1897 by the sign at its foot",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Waldlehrpfad Buchwedel, near Kieselshöh, Stelle, Landkreis Harburg",
+        "latitude": 53.3558616666667,
+        "longitude": 10.0831833333333,
+        "neighbourhood": "Buchwedel"
+      },
+      "how_to_recognise": "A straight, deeply furrowed red-brown trunk rising without a branch far above the slimmer trees around it, with a wooden sign under a peaked roof on a post in front reading 'Douglasie 1897'.",
+      "access": "Free. On the Waldlehrpfad Buchwedel, the forest nature trail of Stelle, open to walkers.",
+      "story": "This Douglas fir, a conifer of the Pacific Northwest of North America, is dated 1897 by the sign at its foot on the Waldlehrpfad Buchwedel, the forest nature trail of Stelle, which makes it about 129 years old. A western red cedar a few dozen metres along the same trail carries a sign with the same year.",
+      "verified_sources": [
+        "Sign at the tree on the Waldlehrpfad Buchwedel, photographed by a reader on 2026-12-29: 'DOUGLASIE 1897'",
+        "https://www.openstreetmap.org/relation/4726747 (OpenStreetMap: Waldlehrpfad Buchwedel, a 3 km round-trip forest nature trail, operator Grüner Kreis Stelle)"
+      ],
+      "age_basis": "source",
+      "found_by_reader": {
+        "sighting_id": "2c73c843-7505-4de3-8781-c5cb4f552216",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2c73c843-7505-4de3-8781-c5cb4f552216",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (2c73c843-7505-4de3-8781-c5cb4f552216), location_kind photo. Photograph viewed: a straight, deeply furrowed red-brown trunk rising branchless far up among slimmer conifers and beeches in winter forest, a small wooden sign with a peaked roof on a post in front reading 'DOUGLASIE 1897', brown leaves on the ground, overcast daylight, colour. Sign at its foot: 'DOUGLASIE 1897' (wooden sign of the Waldlehrpfad Buchwedel, the same make as at sle_001 and sle_002; OpenStreetMap names the Grüner Kreis Stelle as the trail's operator). The sign's year is taken as true and gives the age. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. 39 m from sle_001 (a beech, another tree). Live under the closed list for a reader's tree. The reader's own figures: name 'Douglas Fir near Kieselhöh', species 'Douglas Fir', age '129', girth None cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sle_003-douglas-fir-of-1897-in-the-buchwedel.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+        "sighting_id": "2c73c843-7505-4de3-8781-c5cb4f552216",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-29); viewed and approved on 2026-12-29: a straight, deeply furrowed red-brown trunk rising branchless far up among slimmer conifers and beeches in winter forest, a small wooden sign with a peaked roof on a post in front reading 'DOUGLASIE 1897', brown leaves on the ground, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sle_003-the-douglas-fir-of-1897-in-the-buchwedel-2c73c843-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_9f7b25dda38d08dabcad19bf",
+          "sighting_id": "2c73c843-7505-4de3-8781-c5cb4f552216-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ],
-  "question_meta": "Remarkable trees in Stelle, Lower Saxony: the beech of 1860 and the western red cedar of 1897 on the Buchwedel forest trail, and where to find them.",
-  "question_answer": "The trees we map in Stelle stand on the Waldlehrpfad Buchwedel, the forest nature trail in the south of the municipality: a European beech dated 1860 and a western red cedar dated 1897, each by the wooden sign at its foot.",
-  "question_context": "Stelle is a municipality in the district of Harburg in Lower Saxony, first recorded in 1197. Its northern villages lie on the south bank of the Elbe and in the marsh, while the southern part of the main village, Ashausen and Büllhorn stand on the sandy Geest, the northern end of the moraine country left by the ice age. The municipality has between 11,000 and 12,000 inhabitants and its own station on the line from Hanover to Hamburg, about half an hour from Hamburg. In the south, towards Ohlendorf and Holtorfsloh, lies the Buchwedel, a beech-mixed forest that holds the municipality's highest ground, up to about 60 metres. The Grüner Kreis Stelle runs a forest nature trail through it, the Waldlehrpfad Buchwedel, a round walk of about three kilometres that starts at a map board near Kieselshöh. Along it, small wooden signs under peaked roofs name trees and give a year. One marks a European beech, Rotbuche 1860, its trunk heavy with moss. Another marks a western red cedar from the Pacific coast of North America, Riesen-Lebensbaum 1897, standing among younger trees of its kind. A visitor sent us both this winter.",
+  "question_meta": "Remarkable trees in Stelle, Lower Saxony: a beech of 1860, a western red cedar and a Douglas fir of 1897 on the Buchwedel forest trail.",
+  "question_answer": "The trees we map in Stelle stand on the Waldlehrpfad Buchwedel, the forest nature trail in the south of the municipality: a European beech dated 1860, and a western red cedar and a Douglas fir dated 1897, each by the wooden sign at its foot.",
+  "question_context": "Stelle is a municipality in the district of Harburg in Lower Saxony, first recorded in 1197. Its northern villages lie on the south bank of the Elbe and in the marsh, while the southern part of the main village, Ashausen and Büllhorn stand on the sandy Geest, the northern end of the moraine country left by the ice age. The municipality has between 11,000 and 12,000 inhabitants and its own station on the line from Hanover to Hamburg, about half an hour from Hamburg. In the south, towards Ohlendorf and Holtorfsloh, lies the Buchwedel, a beech-mixed forest that holds the municipality's highest ground.The Grüner Kreis Stelle runs a forest nature trail through it, the Waldlehrpfad Buchwedel, a round walk of about three kilometres that starts at a map board near Kieselshöh. Along it, small wooden signs under peaked roofs name trees and give a year. One marks a European beech, Rotbuche 1860, its trunk heavy with moss. Another marks a western red cedar from the Pacific coast of North America, Riesen-Lebensbaum 1897, and a third a Douglas fir of the same year, Douglasie 1897. A visitor sent us all three this winter.",
   "faq": [
     {
       "q": "Where are the old trees in Stelle?",
@@ -158,7 +227,7 @@
     },
     {
       "q": "How old are they?",
-      "a": "The wooden signs at their feet date the beech to 1860, about 166 years ago, and the western red cedar to 1897, about 129 years ago."
+      "a": "The wooden signs at their feet date the beech to 1860, about 166 years ago, and the western red cedar and the Douglas fir to 1897, about 129 years ago."
     },
     {
       "q": "Can I visit them?",

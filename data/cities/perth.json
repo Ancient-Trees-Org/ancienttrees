@@ -817,6 +817,54 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date"
       }
+    },
+    {
+      "id": "per_015",
+      "name": "The Twin-Trunked Red Gum of Brown's Lake",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "location": {
+        "address": "Brown's Lake Reserve, Catherine Street, Bedford, Perth",
+        "latitude": -31.9066962,
+        "longitude": 115.8957399,
+        "neighbourhood": "Bedford"
+      },
+      "how_to_recognise": "On the open lawn of the reserve: a gum whose rough, dark lower trunk splits just above the ground into two stems that turn smooth and white higher up, under a wide, airy crown.",
+      "access": "Free. In Brown's Lake Reserve, a public park in Bedford, on open lawn.",
+      "story": "A river red gum that splits just above the ground into two great trunks, in Brown's Lake Reserve in Bedford, a suburb north-east of Perth's centre. It is about six metres round, as a visitor measured it.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/way/145412537 (OpenStreetMap: Brown's Lake Reserve, a public park in Bedford, Perth)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "0d935701-96b4-4abd-a4ae-62445dfb4ac2",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0d935701-96b4-4abd-a4ae-62445dfb4ac2",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (0d935701-96b4-4abd-a4ae-62445dfb4ac2), location_kind device. Photograph viewed: a big gum on open park lawn, its rough dark lower trunk splitting just above the ground into two stems that turn smooth and white higher up, a wide airy crown against blue sky, low evening sun, houses and palms beyond the lawn, two people far off at the left edge, daylight, colour. Nominatim and OpenStreetMap: the fix stands in Brown's Lake Reserve (way 145412537), off Catherine Street, Bedford. Species as the reader gave it; the rough lower bark fits a red gum's base. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Nearest tree of ours 304 m (per_011, a tuart in Nora Hughes Park). Live under the closed list for a reader's tree. The reader's own figures: name 'River Red Gum in Perth', species 'River Red Gum', age '?', girth 600 cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/per_015-twin-trunked-red-gum-of-brown-s-lake.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+        "sighting_id": "0d935701-96b4-4abd-a4ae-62445dfb4ac2",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-29); viewed and approved on 2026-12-29: a big gum on open park lawn, its rough dark lower trunk splitting just above the ground into two stems that turn smooth and white higher up, a wide airy crown against blue sky, low evening sun, houses and palms beyond the lawn, two people far off at the left edge, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }
