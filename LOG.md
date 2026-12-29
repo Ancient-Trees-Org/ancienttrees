@@ -32,6 +32,18 @@
 - **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
 - Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
 
+## 2026-12-29 session: Rennes and around, 28 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 28 trees in 6 places in Ille-et-Vilaine, Brittany, all new on the map: Rennes and its ring (16), Liffré (4), Les Iffs (3), Paimpont (2), Pléchâtel (2) and Amanlis (1). Twenty species, from oaks and yews to a cork oak and a Turkish hazel.
+- **The three best:** the oak of Rocmignon at Amanlis, 7.4 metres round and saved from felling in 1970; the red cedar in Saint-Grégoire with the metal rungs of a lookout post of 1944; the hollow churchyard yew of Saint-Brieuc-des-Iffs, about 7 metres round.
+- **Sign of life:** each was looked at on the French aerial photograph, flown here in May 2026, after storm Ciarán. The survey itself is undated and runs from 1993 to about 2020.
+- **Not certain:** six pins say approximate. The ages are estimates by the surveyors, not counts. The holly of Milon, 7 metres round, may be several stems. The rungs at Saint-Grégoire and the rescue at Amanlis rest on the survey alone. The Japanese and Korean names were not read by native speakers.
+- **One photograph**, the Chêne des Hindrés (CC BY-SA 4.0, looked at). Free photographs of the others were only partly searched, because Wikimedia Commons refused further requests.
+- **Three are seen from the road or path only**, and their pins stand on the viewing place: the redwood of Saint-Aubin-d'Aubigné, the pear of La Tréhonais, the holm oak by the Parc des Tanneurs.
+- **Left out:** 16 with reasons in data/leads/_ille-et-vilaine-register.json. Among them the oak grown against the chapel of Tertre Alix (no known public path) and the yew with an oak and a holly in its trunk at La Chapelle-Bouëxic (not checked since 1993).
+- **The register:** 207 trees, 26 used. Most of the rest are in private gardens or of ordinary size. It is ODbL, so we take facts only, show no dots and credit it on the sources page.
+- No press work, no mails. About 400k tokens, an estimate.
+
 ## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
 
 - **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
@@ -124,6 +136,14 @@
 - **Nine more after Hidde's question**: big trees in dense wood, first dropped because no aerial shows the trunk. A good location is enough is now a rule with a check (DECISIONS.md), so 33 went in and 40 stay leads.
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
 - About 300k tokens, some 9k per tree.
+
+## 2026-12-29 session: Ballarat and Learmonth in Australia, 21 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Two new places: Ballarat with 17 trees (Buninyong and Mount Helen included) and Learmonth with 4. Out of the city's register of 150 rows. The best: the Corroboree Tree that a street in Buninyong goes around, the elm W. G. Grace is said to have planted in 1874, and the oak in Buninyong that was saved with bark grafts after somebody cut it all the way around.
+- **Sign of life**: an aerial photograph of December 2024 for nearly all. The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
+- **One has a photograph** (the blue gum of Scott Parade, public domain, looked at).
+- **Weak spots**: two pins are approximate (the royal firs, the split carob). Nine trees rest on the register alone. The firs have no sign of life after the 2021 storm except dark crowns from the air.
+- **Held back** with the reason: 16 leads in data/leads/ballarat.json, first the Exeter elm, which looks grey from the air.
 
 ## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
 
