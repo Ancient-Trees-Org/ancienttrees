@@ -7,6 +7,10 @@ name: Tell readers their tree is live
 on:
   workflow_dispatch: {}
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   # THE READER HEARS WHEN THE PAGE IS THERE (Hidde, 2026-11-23: "is het niet
   # logischer als de judge gelijk de mail activeert?"). The congratulation for

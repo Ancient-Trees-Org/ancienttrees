@@ -27,6 +27,10 @@ on:
 permissions:
   contents: write
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   route:
     runs-on: ubuntu-latest
