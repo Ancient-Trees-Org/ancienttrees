@@ -173,6 +173,26 @@
    "city": "Calgary",
    "status": "lead",
    "reason": "2026-12-29: 156 cm through in the city inventory, T-32020634, 1110 Prospect Av SW; no story found, a spare for this city."
+  },
+  {
+   "name": "The Meeting Tree (white oak)",
+   "city": "London, Ontario",
+   "lat": 42.95452,
+   "lng": -81.21554,
+   "source": "https://aeolianhall.ca/our-history-our-future-the-meeting-tree",
+   "status": "published",
+   "tree_id": "ldn_001",
+   "note": "Named by a reader by mail, 2026-12-29."
+  },
+  {
+   "name": "The Grandmother Tree (oak at Camp Cataraqui)",
+   "city": "Clearville, Chatham-Kent, Ontario",
+   "lat": null,
+   "lng": null,
+   "status": "lead",
+   "hold": "doubt_location",
+   "source": "https://pawsnaturenuggets.blogspot.com/2015/07/honey-locust-to-stinkhornnative-plant.html",
+   "note": "Named by a reader by mail, 2026-12-29: Camp Cataraqui, 18750 Clearville Rd, south of Ridgetown. A 2015 comment places a very large oak on the camp's own ground, reached down an old laneway, and calls it Scouts Canada property. No source uses the reader's name for it, and no coordinate, age or measurement was found. The camp's 'oldest oak in Canada' has no basis. Question drafted to the reader 2026-12-30: can anybody walk to it? With a yes and a place it goes live."
   }
  ],
  "blocked": [

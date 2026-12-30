@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 night run: the Meeting Tree of London, Ontario
+
+- **What changed in the product:** a new place and tree, london-ontario/ldn_001 "The Meeting Tree", a white oak 4.71 metres round at Westminster Ponds. A reader named it by mail. By stories passed down it was a meeting place on the Underground Railroad. The pin is confirmed: eight GPS fixes on iNaturalist agree within metres, and one of them carries the heritage number. OpenStreetMap's only mapped tree nearby is another one, 100 m away. No photograph yet: every one found is non-commercial.
+- Two web pages give 678 and 700 years without any basis; the page says more than 250, as Forests Ontario does.
+- The same reader named the Comfort Maple (pelham/pel_001, already on the map, no photograph) and the Grandmother Tree at a scout camp near Clearville. That one is a lead: it seems to stand on the camp's own ground, so the drafted reply asks whether anybody can walk to it.
+
 ## 2026-12-30 night run: the Via Lame oaks in spring and autumn
 
 - **What changed in the product:** the Oak Avenue of Via Lame (volta-reno/vre_002) has nine more photographs in its gallery, sent by mail by the reader who added it, this time without a signature on them. Until now the page only showed the avenue bare in December; six of the nine show it in fresh spring leaf. One misty view measured as soft and was let through after a look at full size.
