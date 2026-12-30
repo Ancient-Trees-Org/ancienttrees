@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: nothing to judge, Amsterdam still has no photograph
+
+- **Nothing changed in the product.** This run did nothing useful beyond checking.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam" (hand-placed pin, 80 m from an elm in the city's special-trees list). Storage still answers HTTP 400 for its photograph, so it is not judged blind. If it has not arrived by tomorrow, a session looks at the app's upload path, as the earlier For-Hidde line says.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, reader edits, new notes, tips, feedback or readers' words. The backlog was empty at the start and at the end.
+
 ## 2026-12-30 session with Hidde: Albania opens, 29 trees in 25 places
 
 - **What changed in the product:** the app has its first trees in Albania (Hidde: "Ja, begin met Albanië"). Among them the 32-metre Plane of Libohovë with café tables under it, the Plane of Piraj where villagers marry and hold election meetings, the burned-out Plane of the Bezistan in Elbasan, Skanderbeg's Olive in Krujë castle and the wind-bent Flag Pine on the Llogara pass. Three carry a photograph (Elbasan, Palasë, Leskovik). App first, no web pages. Albania is closed again.
