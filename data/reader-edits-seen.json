@@ -1847,6 +1847,22 @@
     "species": null
    }
   },
+  "34c84716-9242-4828-91a8-292e2eb4919c": {
+   "seen_at": "2026-12-30T14:12:22",
+   "tree": "lostwithiel/lwt_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.420455,
+    "lng": -4.669792,
+    "months": [
+     12
+    ],
+    "name": "Oak",
+    "note": "5a7a36f67159ba19",
+    "species": "Oak"
+   }
+  },
   "351a18b7-1e10-4eac-8b63-bbe2549ae9b9": {
    "seen_at": "2026-12-20T15:26:43",
    "tree": "bristol/bri_027",
@@ -5264,6 +5280,22 @@
     "species": null
    }
   },
+  "916cc21e-d3a2-4955-8f93-381c784de1a0": {
+   "seen_at": "2026-12-30T14:12:22",
+   "tree": "karlsruhe/kar_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 49.013088,
+    "lng": 8.400272,
+    "months": [
+     12
+    ],
+    "name": "A tree in Karlsruhe",
+    "note": null,
+    "species": null
+   }
+  },
   "91a05164-37fb-4d24-b428-ecc2c8a9bdf7": {
    "seen_at": "2026-12-02T12:13:07",
    "tree": "trowutta/trw_001",
@@ -5592,6 +5624,22 @@
     "name": "Olive",
     "note": null,
     "species": "Olive"
+   }
+  },
+  "9aae0905-2bf4-4ec0-be89-4b4eaec46473": {
+   "seen_at": "2026-12-30T14:12:22",
+   "tree": "karlsruhe/kar_001",
+   "values": {
+    "age": null,
+    "girth_cm": 400,
+    "lat": 49.013367,
+    "lng": 8.400963,
+    "months": [
+     12
+    ],
+    "name": "A tree in Karlsruhe",
+    "note": null,
+    "species": null
    }
   },
   "9b10ae23-bba4-4af8-a9ae-95b93aba9209": {
@@ -9914,6 +9962,22 @@
     "name": "Atlas Cedar in St Ives, Bingley",
     "note": null,
     "species": "Atlas Cedar"
+   }
+  },
+  "f38c2523-0793-44e3-b107-568c9c81dfaa": {
+   "seen_at": "2026-12-30T14:12:22",
+   "tree": "karlsruhe/kar_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 49.013077,
+    "lng": 8.399871,
+    "months": [
+     12
+    ],
+    "name": "A tree in Karlsruhe",
+    "note": null,
+    "species": null
    }
   },
   "f3f121f2-3ffa-4cc5-8a06-d06dff70f739": {
