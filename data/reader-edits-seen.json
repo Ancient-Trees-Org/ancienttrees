@@ -2505,6 +2505,22 @@
     "species": null
    }
   },
+  "46b14822-4b16-415b-bf87-ad654b40e70c": {
+   "seen_at": "2026-12-30T09:15:26",
+   "tree": "milan/mil_031",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.49897,
+    "lng": 9.155054,
+    "months": [
+     12
+    ],
+    "name": "A tree in Milan",
+    "note": null,
+    "species": null
+   }
+  },
   "471cdeb1-6853-43a4-85a6-f926e83b532c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "cusop/cus_001",

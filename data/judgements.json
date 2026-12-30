@@ -214,6 +214,31 @@
    "agreed": null
   },
   {
+   "id": "lead:46b14822-4b16-415b-bf87-ad654b40e70c",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Milan",
+   "city": null,
+   "species": null,
+   "photo": "p_334ef0d4b38d010fedc527e5/46B14822-4B16-415B-BF87-AD654B40E70C.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A big Himalayan pine filling the frame on the lawn of Parco Giovanni Testori, Milan; phone GPS fix; stands out in its park. Live as milan/mil_031.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

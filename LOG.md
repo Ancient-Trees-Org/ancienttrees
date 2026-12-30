@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: a Himalayan pine in Milan
+
+- **What changed in the product:** a reader's tree is live as milan/mil_031, the Himalayan Pine of Parco Testori: a big broad pine on the lawn of Parco Giovanni Testori in Villapizzone. It is pinned on the phone's own GPS fix and led by the reader's photograph. Story and recognition line in English and Italian, titles in the app's eight languages. Milan's pages now say thirty-one trees. The congratulation mail goes by itself once the deploy is live.
+- One new note, on the Bournemouth Irish yew: praise and the facts already on the page (the 1891 church, the monkey puzzle beside it). Marked read, nothing hidden.
+- Nothing else waited: no photographs of our trees, no reports, no note checks, no readers' edits, no feedback, no copyright notices. The backlog is empty at the end.
+
 ## 2026-12-30 session with Hidde: three new opening photographs, and a real button under Leaderboards
 
 - The app opens with Hidde's three: the baobab of Mirbat in Oman, the camphor of Atsuta Shrine in Nagoya, the clipped yews of Painswick. The camphor carries its maker's name, as its licence asks. The files we hold are 1,500 to 1,600 pixels high, so they are a little soft on the biggest phones. iPhone and Android.

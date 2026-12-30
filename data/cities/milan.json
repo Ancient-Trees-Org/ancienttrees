@@ -2,10 +2,10 @@
   "city": "Milan",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Milan's remarkable trees are rarely medieval; the city rebuilt itself too many times, and around itself even more, for old wood to survive by accident. What lasted here did so because an institution kept records (a university's ginkgo pair, brought from China in 1775), a neighbourhood organised (a paulownia a Brera committee saved from a car park in 2016), or a park changed its job entirely (a horse-racing track that became a school for sick children in 1919 and kept its oaks). Thirty trees, and almost every one owes its survival to a specific human decision.",
-  "meta_description": "Milan's thirty remarkable trees, from a 1775 ginkgo pair to a plane tree a Brera committee saved from demolition in 2016.",
+  "intro": "Milan's remarkable trees are rarely medieval; the city rebuilt itself too many times, and around itself even more, for old wood to survive by accident. What lasted here did so because an institution kept records (a university's ginkgo pair, brought from China in 1775), a neighbourhood organised (a paulownia a Brera committee saved from a car park in 2016), or a park changed its job entirely (a horse-racing track that became a school for sick children in 1919 and kept its oaks). Thirty-one trees, and almost every one owes its survival to a specific human decision.",
+  "meta_description": "Milan's thirty-one remarkable trees, from a 1775 ginkgo pair to a plane tree a Brera committee saved from demolition in 2016.",
   "question_answer": "Milan's oldest tree is one of a pair of ginkgo trees in the Orto Botanico di Brera, planted in 1775 when the garden's founders imported them directly from China. Both are now around 250 years old and grow a few steps from the garden's 18th-century greenhouse on Via Brera 28.",
-  "question_meta": "Milan's oldest tree is a 250-year-old ginkgo pair at the Orto Botanico di Brera, planted from Chinese seed in 1775, plus twenty-nine more trees.",
+  "question_meta": "Milan's oldest tree is a 250-year-old ginkgo pair at the Orto Botanico di Brera, planted from Chinese seed in 1775, plus thirty more trees.",
   "question_context": "Milan has never been an easy city for an old tree to survive in. Wars, plague and relentless nineteenth and twentieth century redevelopment levelled most of what predates them, so almost nothing on this list is medieval. The one clear exception is the university's own ginkgo biloba pair, a male and a female planted together in 1775 when Abbot Fulgenzio Vitman was building the Orto Botanico di Brera for Empress Maria Theresa's new medical faculty, importing seed directly from China less than two decades after the species had reached Europe at all. Italy's monumental tree registry calculates their age from growth data at 235 years, a little short of the 251 years a straight planting-date count would give; this page states both rather than picking one, since the gap is exactly the kind of rounding error that comes from measuring a slow grower by two different methods. Either way, they are Milan's oldest trees by a wide margin over anything else here, and the garden marked their joint 250th anniversary with a public conference in March 2026.",
   "faq": [
     {
@@ -1242,6 +1242,54 @@
         "taken_month": 9
       },
       "photos": []
+    },
+    {
+      "id": "mil_031",
+      "name": "The Himalayan Pine of Parco Testori",
+      "species": "Himalayan Pine (Pinus wallichiana)",
+      "location": {
+        "address": "Parco Giovanni Testori, Viale dei Pioppi, Villapizzone, Milano",
+        "latitude": 45.4989696805078,
+        "longitude": 9.15505361543858,
+        "neighbourhood": "Villapizzone"
+      },
+      "how_to_recognise": "On the open lawn of the park beside a path: a single big pine shaped like a broad cone, its long soft blue-green needles hanging in tassels and long cones dangling from the upper branches, on a wide ring of fallen brown needles.",
+      "access": "Free, in a public city park.",
+      "verified_sources": [
+        "https://it.wikipedia.org/wiki/Parco_Giovanni_Testori (Parco Giovanni Testori, formerly Parco Campo dei Fiori: laid out in the 1980s on the site of an early twentieth-century garden village between Villapizzone and the Ghisolfa bridge, named after the playwright Giovanni Testori; names where the tree stands, not the tree)"
+      ],
+      "story": "A Himalayan pine, the five-needled pine of the Himalaya with long drooping needles and long hanging cones, grown broad and tall on the lawn of Parco Giovanni Testori in Milan's Villapizzone quarter.\n\nThe park was laid out in the 1980s on the ground of a garden village built here at the start of the twentieth century, between old Villapizzone and the Ghisolfa bridge. It carries the name of the Milanese playwright Giovanni Testori, who set many of his characters in this part of the city.",
+      "found_by_reader": {
+        "sighting_id": "46b14822-4b16-415b-bf87-ad654b40e70c",
+        "date": "2026-12-30"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "46b14822-4b16-415b-bf87-ad654b40e70c",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader (46b14822-4b16-415b-bf87-ad654b40e70c, 2026-12-30, through the app). Photograph viewed: the whole pine from the park lawn, a broad tall cone of long drooping blue-green needles hung with long cones, one dark trunk flaring at its foot on a ring of fallen needles, bare trees and a path around it, misty winter daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). Park named from OpenStreetMap (the point lies inside Parco Giovanni Testori) and it.wikipedia. Species from the photograph: long drooping needles in tassels and long pendulous cylindrical cones, Pinus wallichiana. Phone's own GPS fix, so confirmed. The reader's own figures: name 'A tree in Milan', species None, age None, girth None.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mil_031-himalayan-pine-of-parco-testori.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_334ef0d4b38d010fedc527e5",
+        "sighting_id": "46b14822-4b16-415b-bf87-ad654b40e70c",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-30, through the app); viewed and approved on 2026-12-30: the whole pine from the park lawn, a broad tall cone of long drooping blue-green needles hung with long cones, one dark trunk flaring at its foot on a ring of fallen needles, bare trees and a path around it, misty winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ],
   "oldest_tree_id": "mil_004"
