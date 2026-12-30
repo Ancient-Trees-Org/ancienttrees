@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 reader judge: a first photograph for the Six-stemmed Plane of Christchurch
+
+- **What changed in the product:** the Six-stemmed Plane of St Michael's (christchurch/chc_015) has its first photograph. A reader sent it from the app: the fused stems and low, heavy limbs in summer leaf, with the timber church's red doors behind. It stood 7 m from the register pin, so the pin stays as it is. The page had no photograph, so there was nothing to compare and no blind look. Its "on the page" mail is queued in data/photo-live-mailed.json and goes after the deploy. The publish step ran without `--send` first, which skips the queueing, so I queued it with the script's own `queue_mail()`.
+- Nothing else waited: no copyright notices, reports, note checks, new notes, reader edits or feedback. The 12 leads in _sightings.json with no hold are all our own account's (`mine`), which are never published by themselves. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-30 night shift (Mac): no simulator tests, the release check had the Mac
 
 - **Nothing changed in the product.** The evening list was empty and the weekly review list has nothing open. CI red skipped: release check held the Mac. The Android run is green.

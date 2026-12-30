@@ -149,6 +149,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4cd8d165-c9f2-4a69-955c-b720bb034284",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Six-stemmed Plane of St Michael's",
+   "city": "Christchurch",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/4cd8d165-c9f2-4a69-955c-b720bb034284.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph of chc_015: the multi-stemmed base and low heavy limbs at the timber church's entrance, daylight, summer leaf; the page had none",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

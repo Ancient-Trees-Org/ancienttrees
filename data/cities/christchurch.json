@@ -643,10 +643,18 @@
         "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
       },
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/chc_015-the-six-stemmed-plane-of-st-michael-s.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_4e7029e99e3c433b22168136",
+        "sighting_id": "4cd8d165-c9f2-4a69-955c-b720bb034284",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The whole lower tree in daylight and full summer leaf: several stems rising from one swollen base, low heavy limbs, the white timber church of St Michael and All Angels with its red doors behind on the left. The page has no photograph yet, so this leads. Species seen: palmate plane leaves, mottled flaking plane bark on the upper limbs, broad spreading crown. Fits the description: six stems from one base with low, heavy limbs, standing at the church entrance as the recognition line says; 7 m from the register pin. Beside the photographs on the page: no photograph on the page to compare with; the multi-stemmed base and the church entrance match our record. The same trunk by: several stems fused into one swollen base. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {
