@@ -1,0 +1,1860 @@
+{
+ "source": "Albania, natural monuments (Monumente Natyre), National Agency of Protected Areas AKZM, map layers of the National Territorial Planning Agency AKPT",
+ "decision": "VKM 676 of 2002-12-20; revised list VKM 303 of 2019-05-10, changed by VKM 187 of 2021-03-25",
+ "layers": [
+  "https://services8.arcgis.com/iSbQO7EghMNBB1Un/arcgis/rest/services/Monumente_Natyre_POINT/FeatureServer/0",
+  "https://services8.arcgis.com/iSbQO7EghMNBB1Un/arcgis/rest/services/Monumente_Natyre_E_HARTA/FeatureServer/0"
+ ],
+ "terms": "Item 8e661184dd1f482a9b3b309af9e13f70: licenseInfo \"Public\". No standard licence is named: facts only, no dots.",
+ "read": "2026-12-30",
+ "trees": [
+  {
+   "ref": "p1",
+   "name": "Arra e Madhe e Zhepës",
+   "county": "Berat",
+   "latitude": 40.67632,
+   "longitude": 20.289473,
+   "kind": "point"
+  },
+  {
+   "ref": "p3",
+   "name": "Frasheri i Dervish Kamberit",
+   "county": "Berat",
+   "latitude": 40.46922,
+   "longitude": 20.184818,
+   "kind": "point"
+  },
+  {
+   "ref": "p4",
+   "name": "Lisat  e Çobenjve Velçan",
+   "county": "Berat",
+   "latitude": 40.604494,
+   "longitude": 19.884366,
+   "kind": "point"
+  },
+  {
+   "ref": "p5",
+   "name": "Lisi i Baba Fetahut",
+   "county": "Berat",
+   "latitude": 40.562261,
+   "longitude": 20.314037,
+   "kind": "point"
+  },
+  {
+   "ref": "p6",
+   "name": "Lisi i Çezmës së Prokopisë",
+   "county": "Berat",
+   "latitude": 40.67149,
+   "longitude": 19.88065,
+   "kind": "point"
+  },
+  {
+   "ref": "p7",
+   "name": "Lisi i Mbolanit",
+   "county": "Berat",
+   "latitude": 40.651556,
+   "longitude": 19.891951,
+   "kind": "point"
+  },
+  {
+   "ref": "p8",
+   "name": "Lisi i Mbreshtanit",
+   "county": "Berat",
+   "latitude": 40.722608,
+   "longitude": 19.870621,
+   "kind": "point"
+  },
+  {
+   "ref": "p9",
+   "name": "Plepat Konak te Tomorrices",
+   "county": "Berat",
+   "latitude": 40.670534,
+   "longitude": 20.239451,
+   "kind": "point"
+  },
+  {
+   "ref": "p10",
+   "name": "Rrapi (Lisi) i Veseshtes",
+   "county": "Berat",
+   "latitude": 40.518245,
+   "longitude": 20.268071,
+   "kind": "point"
+  },
+  {
+   "ref": "p11",
+   "name": "Rrapi Burimit Paftal",
+   "county": "Berat",
+   "latitude": 40.693209,
+   "longitude": 19.874788,
+   "kind": "point"
+  },
+  {
+   "ref": "p12",
+   "name": "Rrapi i Veleshnjës",
+   "county": "Berat",
+   "latitude": 40.629277,
+   "longitude": 19.937947,
+   "kind": "point"
+  },
+  {
+   "ref": "p13",
+   "name": "Rrapi i Zhitomit",
+   "county": "Berat",
+   "latitude": 40.626009,
+   "longitude": 19.994379,
+   "kind": "point"
+  },
+  {
+   "ref": "p14",
+   "name": "Rrapi ne lagjen Jani Vruho",
+   "county": "Berat",
+   "latitude": 40.701138,
+   "longitude": 19.963937,
+   "kind": "point"
+  },
+  {
+   "ref": "p23",
+   "name": "Ulliri i Dobronikut  Palikesht",
+   "county": "Berat",
+   "latitude": 40.694638,
+   "longitude": 19.912238,
+   "kind": "point"
+  },
+  {
+   "ref": "p24",
+   "name": "Ahu Blliçes",
+   "county": "Diber",
+   "latitude": 41.749466,
+   "longitude": 20.365597,
+   "kind": "point"
+  },
+  {
+   "ref": "p32",
+   "name": "Lisat e Lam Pores",
+   "county": "Diber",
+   "latitude": 41.69599,
+   "longitude": 20.115433,
+   "kind": "point"
+  },
+  {
+   "ref": "p33",
+   "name": "Lisat e Varreve të Rexhës (Macukull)",
+   "county": "Diber",
+   "latitude": 41.696433,
+   "longitude": 20.121795,
+   "kind": "point"
+  },
+  {
+   "ref": "p34",
+   "name": "Lisat e Xhamise(Rremull)",
+   "county": "Diber",
+   "latitude": 41.675357,
+   "longitude": 20.035199,
+   "kind": "point"
+  },
+  {
+   "ref": "p35",
+   "name": "Lisi i Bershinit",
+   "county": "Diber",
+   "latitude": 41.540631,
+   "longitude": 20.086757,
+   "kind": "point"
+  },
+  {
+   "ref": "p36",
+   "name": "Lisi i Dobit",
+   "county": "Diber",
+   "latitude": 41.687865,
+   "longitude": 20.323823,
+   "kind": "point"
+  },
+  {
+   "ref": "p37",
+   "name": "Lisi i Fushe Lores(Barbullej)",
+   "county": "Diber",
+   "latitude": 41.66221,
+   "longitude": 20.06771,
+   "kind": "point"
+  },
+  {
+   "ref": "p38",
+   "name": "Lisi i Kodrës së Varreve - Urxuall",
+   "county": "Diber",
+   "latitude": 41.679112,
+   "longitude": 20.077598,
+   "kind": "point"
+  },
+  {
+   "ref": "p39",
+   "name": "Lisi i Macukull(varri i mire)",
+   "county": "Diber",
+   "latitude": 41.700643,
+   "longitude": 20.12313,
+   "kind": "point"
+  },
+  {
+   "ref": "p40",
+   "name": "Lisi i Qafe Shenkollit",
+   "county": "Diber",
+   "latitude": 41.695861,
+   "longitude": 20.071802,
+   "kind": "point"
+  },
+  {
+   "ref": "p41",
+   "name": "Lisi i Qershizes",
+   "county": "Diber",
+   "latitude": 41.672517,
+   "longitude": 19.989522,
+   "kind": "point"
+  },
+  {
+   "ref": "p42",
+   "name": "Lisi i Teqes se Domit",
+   "county": "Diber",
+   "latitude": 41.585965,
+   "longitude": 20.002145,
+   "kind": "point"
+  },
+  {
+   "ref": "p43",
+   "name": "Lisi i Tushës, Frankth",
+   "county": "Diber",
+   "latitude": 41.561568,
+   "longitude": 19.979559,
+   "kind": "point"
+  },
+  {
+   "ref": "p44",
+   "name": "Lisi Kabe",
+   "county": "Diber",
+   "latitude": 41.697164,
+   "longitude": 20.415208,
+   "kind": "point"
+  },
+  {
+   "ref": "p45",
+   "name": "Lisi në Varret e Kurmetës - Shqefën",
+   "county": "Diber",
+   "latitude": 41.667595,
+   "longitude": 20.083593,
+   "kind": "point"
+  },
+  {
+   "ref": "p46",
+   "name": "Lisi te varet e Shqypit(Barbulle)",
+   "county": "Diber",
+   "latitude": 41.676329,
+   "longitude": 20.067514,
+   "kind": "point"
+  },
+  {
+   "ref": "p47",
+   "name": "Pisha  Zogje",
+   "county": "Diber",
+   "latitude": 41.580704,
+   "longitude": 20.374776,
+   "kind": "point"
+  },
+  {
+   "ref": "p48",
+   "name": "Pisha e Blliçes",
+   "county": "Diber",
+   "latitude": 41.749506,
+   "longitude": 20.365426,
+   "kind": "point"
+  },
+  {
+   "ref": "p50",
+   "name": "Qarri  I  Muharremit",
+   "county": "Diber",
+   "latitude": 41.514397,
+   "longitude": 20.378608,
+   "kind": "point"
+  },
+  {
+   "ref": "p51",
+   "name": "Qarri  I Kovashices",
+   "county": "Diber",
+   "latitude": 41.567014,
+   "longitude": 20.396291,
+   "kind": "point"
+  },
+  {
+   "ref": "p52",
+   "name": "Qarri  I Peladhise",
+   "county": "Diber",
+   "latitude": 41.515104,
+   "longitude": 20.336156,
+   "kind": "point"
+  },
+  {
+   "ref": "p53",
+   "name": "Rrapi i Celes(Patin)",
+   "county": "Diber",
+   "latitude": 41.556882,
+   "longitude": 20.113894,
+   "kind": "point"
+  },
+  {
+   "ref": "p54",
+   "name": "Rrapi i Çidhnës",
+   "county": "Diber",
+   "latitude": 41.759863,
+   "longitude": 20.280429,
+   "kind": "point"
+  },
+  {
+   "ref": "p55",
+   "name": "Rrapi i Kërçishtit",
+   "county": "Diber",
+   "latitude": 41.586462,
+   "longitude": 20.504897,
+   "kind": "point"
+  },
+  {
+   "ref": "p56",
+   "name": "Rrapi i Marqethit(Lis)",
+   "county": "Diber",
+   "latitude": 41.627776,
+   "longitude": 20.091736,
+   "kind": "point"
+  },
+  {
+   "ref": "p57",
+   "name": "Rrapi Zabelit(Gurre e Madhe)",
+   "county": "Diber",
+   "latitude": 41.53384,
+   "longitude": 20.03595,
+   "kind": "point"
+  },
+  {
+   "ref": "p68",
+   "name": "Çinari i Balliasit",
+   "county": "Durres",
+   "latitude": 41.338374,
+   "longitude": 19.556304,
+   "kind": "point"
+  },
+  {
+   "ref": "p70",
+   "name": "Rrapi i Ballabanecit",
+   "county": "Durres",
+   "latitude": 41.517459,
+   "longitude": 19.785956,
+   "kind": "point"
+  },
+  {
+   "ref": "p71",
+   "name": "Rrapi i Buranit",
+   "county": "Durres",
+   "latitude": 41.454813,
+   "longitude": 19.826518,
+   "kind": "point"
+  },
+  {
+   "ref": "p72",
+   "name": "Rrapi i Rubjekës",
+   "county": "Durres",
+   "latitude": 41.386952,
+   "longitude": 19.584358,
+   "kind": "point"
+  },
+  {
+   "ref": "p73",
+   "name": "Rrapi i Taslloit",
+   "county": "Durres",
+   "latitude": 41.506314,
+   "longitude": 19.792377,
+   "kind": "point"
+  },
+  {
+   "ref": "p74",
+   "name": "Rrapi Kryeshkoze",
+   "county": "Durres",
+   "latitude": 41.527897,
+   "longitude": 19.779118,
+   "kind": "point"
+  },
+  {
+   "ref": "p75",
+   "name": "Selvia e Teqesë (Fushë Krujë)",
+   "county": "Durres",
+   "latitude": 41.48732,
+   "longitude": 19.729262,
+   "kind": "point"
+  },
+  {
+   "ref": "p77",
+   "name": "Dushku i Kishës Gjinar",
+   "county": "Elbasan",
+   "latitude": 41.031766,
+   "longitude": 20.187397,
+   "kind": "point"
+  },
+  {
+   "ref": "p78",
+   "name": "Dushku i Lleshanit",
+   "county": "Elbasan",
+   "latitude": 41.045485,
+   "longitude": 20.165614,
+   "kind": "point"
+  },
+  {
+   "ref": "p79",
+   "name": "Frashëri i Madh Polis - Valë",
+   "county": "Elbasan",
+   "latitude": 41.152884,
+   "longitude": 20.215189,
+   "kind": "point"
+  },
+  {
+   "ref": "p82",
+   "name": "Lisi Babaliut",
+   "county": "Elbasan",
+   "latitude": 41.023687,
+   "longitude": 19.751478,
+   "kind": "point"
+  },
+  {
+   "ref": "p83",
+   "name": "Mani i Çupit",
+   "county": "Elbasan",
+   "latitude": 41.280853,
+   "longitude": 20.213557,
+   "kind": "point"
+  },
+  {
+   "ref": "p84",
+   "name": "Mani i Zi i Joronishtit",
+   "county": "Elbasan",
+   "latitude": 40.960736,
+   "longitude": 20.259628,
+   "kind": "point"
+  },
+  {
+   "ref": "p86",
+   "name": "Rrapi i Bërzeshtës",
+   "county": "Elbasan",
+   "latitude": 41.056489,
+   "longitude": 20.455636,
+   "kind": "point"
+  },
+  {
+   "ref": "p87",
+   "name": "Rrapi i Bezistanit",
+   "county": "Elbasan",
+   "latitude": 41.112429,
+   "longitude": 20.081628,
+   "kind": "point"
+  },
+  {
+   "ref": "p88",
+   "name": "Rrapi i Gurrës së Labinotit",
+   "county": "Elbasan",
+   "latitude": 41.183104,
+   "longitude": 20.150584,
+   "kind": "point"
+  },
+  {
+   "ref": "p89",
+   "name": "Rrapi i Haskos",
+   "county": "Elbasan",
+   "latitude": 41.072767,
+   "longitude": 19.89717,
+   "kind": "point"
+  },
+  {
+   "ref": "p90",
+   "name": "Rrapi i Taksimit",
+   "county": "Elbasan",
+   "latitude": 41.215254,
+   "longitude": 20.357935,
+   "kind": "point"
+  },
+  {
+   "ref": "p91",
+   "name": "Rrapi i Uruçaj",
+   "county": "Elbasan",
+   "latitude": 41.038243,
+   "longitude": 19.809817,
+   "kind": "point"
+  },
+  {
+   "ref": "p92",
+   "name": "Rrapi i Vojvodës",
+   "county": "Elbasan",
+   "latitude": 41.116472,
+   "longitude": 20.090617,
+   "kind": "point"
+  },
+  {
+   "ref": "p93",
+   "name": "Rrepet e Hotolishtit",
+   "county": "Elbasan",
+   "latitude": 41.161812,
+   "longitude": 20.397954,
+   "kind": "point"
+  },
+  {
+   "ref": "p101",
+   "name": "Shpella e Pishkashit",
+   "county": "Elbasan",
+   "latitude": 41.096794,
+   "longitude": 20.514528,
+   "kind": "point"
+  },
+  {
+   "ref": "p107",
+   "name": "Vidhi i Tabakut",
+   "county": "Elbasan",
+   "latitude": 41.049165,
+   "longitude": 19.828455,
+   "kind": "point"
+  },
+  {
+   "ref": "p112",
+   "name": "Lisi i Cfirit",
+   "county": "Fier",
+   "latitude": 40.649786,
+   "longitude": 19.811418,
+   "kind": "point"
+  },
+  {
+   "ref": "p113",
+   "name": "Lisi i Vakëfit (i Njomë)",
+   "county": "Fier",
+   "latitude": 40.529271,
+   "longitude": 19.894937,
+   "kind": "point"
+  },
+  {
+   "ref": "p114",
+   "name": "Lisi Lapulecit",
+   "county": "Fier",
+   "latitude": 40.626751,
+   "longitude": 19.73796,
+   "kind": "point"
+  },
+  {
+   "ref": "p115",
+   "name": "Lisi Vakefit ( Çerileres)",
+   "county": "Fier",
+   "latitude": 40.5311,
+   "longitude": 19.891905,
+   "kind": "point"
+  },
+  {
+   "ref": "p116",
+   "name": "Pisha e Egër në oazin e Divjakës",
+   "county": "Fier",
+   "latitude": 41.011215,
+   "longitude": 19.487325,
+   "kind": "point"
+  },
+  {
+   "ref": "p117",
+   "name": "Rrapi i Ballshit",
+   "county": "Fier",
+   "latitude": 40.600076,
+   "longitude": 19.735502,
+   "kind": "point"
+  },
+  {
+   "ref": "p118",
+   "name": "Rrapi i Pazarit te Cakranit (Caire)",
+   "county": "Fier",
+   "latitude": 40.599387,
+   "longitude": 19.620801,
+   "kind": "point"
+  },
+  {
+   "ref": "p119",
+   "name": "Rrapi i Ujit Drizar",
+   "county": "Fier",
+   "latitude": 40.511447,
+   "longitude": 19.793722,
+   "kind": "point"
+  },
+  {
+   "ref": "p120",
+   "name": "Rrapi i Zhugrit",
+   "county": "Fier",
+   "latitude": 40.671255,
+   "longitude": 19.707786,
+   "kind": "point"
+  },
+  {
+   "ref": "p121",
+   "name": "Rrapi i zonjes Bubullime",
+   "county": "Fier",
+   "latitude": 40.818545,
+   "longitude": 19.648161,
+   "kind": "point"
+  },
+  {
+   "ref": "p122",
+   "name": "Rrepet e Peshkepiajve",
+   "county": "Fier",
+   "latitude": 40.648164,
+   "longitude": 19.674331,
+   "kind": "point"
+  },
+  {
+   "ref": "p123",
+   "name": "Rrepet e Peshkepiajve",
+   "county": "Fier",
+   "latitude": 40.647974,
+   "longitude": 19.674786,
+   "kind": "point"
+  },
+  {
+   "ref": "p124",
+   "name": "Selvite e Manastirit Ardenice",
+   "county": "Fier",
+   "latitude": 40.818687,
+   "longitude": 19.593813,
+   "kind": "point"
+  },
+  {
+   "ref": "p126",
+   "name": "Vidhat Zharnec",
+   "county": "Fier",
+   "latitude": 40.934384,
+   "longitude": 19.537206,
+   "kind": "point"
+  },
+  {
+   "ref": "p127",
+   "name": "Vidhat Zharnec",
+   "county": "Fier",
+   "latitude": 40.934917,
+   "longitude": 19.5378,
+   "kind": "point"
+  },
+  {
+   "ref": "p128",
+   "name": "Selvite e Manastirit Ardenice",
+   "county": "Fier",
+   "latitude": 40.818627,
+   "longitude": 19.593866,
+   "kind": "point"
+  },
+  {
+   "ref": "p129",
+   "name": "Selvite e Manastirit Ardenice",
+   "county": "Fier",
+   "latitude": 40.818506,
+   "longitude": 19.59361,
+   "kind": "point"
+  },
+  {
+   "ref": "p130",
+   "name": "Selvite e Manastirit Ardenice",
+   "county": "Fier",
+   "latitude": 40.818441,
+   "longitude": 19.593702,
+   "kind": "point"
+  },
+  {
+   "ref": "p133",
+   "name": "Gështenja e Nepravishtës",
+   "county": "Gjirokaster",
+   "latitude": 40.001497,
+   "longitude": 20.275853,
+   "kind": "point"
+  },
+  {
+   "ref": "p134",
+   "name": "Gështenja e Teqesë - Frashër",
+   "county": "Gjirokaster",
+   "latitude": 40.360316,
+   "longitude": 20.429219,
+   "kind": "point"
+  },
+  {
+   "ref": "p136",
+   "name": "Lisi i Levanit",
+   "county": "Gjirokaster",
+   "latitude": 40.477976,
+   "longitude": 19.898528,
+   "kind": "point"
+  },
+  {
+   "ref": "p137",
+   "name": "Lisi i Luzatit",
+   "county": "Gjirokaster",
+   "latitude": 40.26197,
+   "longitude": 20.037527,
+   "kind": "point"
+  },
+  {
+   "ref": "p140",
+   "name": "Përralli i Bodrishtës",
+   "county": "Gjirokaster",
+   "latitude": 39.901604,
+   "longitude": 20.305178,
+   "kind": "point"
+  },
+  {
+   "ref": "p143",
+   "name": "Rrapi i Dhoksatit",
+   "county": "Gjirokaster",
+   "latitude": 40.121456,
+   "longitude": 20.184135,
+   "kind": "point"
+  },
+  {
+   "ref": "p144",
+   "name": "Rrapi i Fushë-Bardhës",
+   "county": "Gjirokaster",
+   "latitude": 40.09903,
+   "longitude": 19.997383,
+   "kind": "point"
+  },
+  {
+   "ref": "p145",
+   "name": "Rrapi i Hormovës",
+   "county": "Gjirokaster",
+   "latitude": 40.239706,
+   "longitude": 20.102983,
+   "kind": "point"
+  },
+  {
+   "ref": "p146",
+   "name": "Rrapi i Libohovës",
+   "county": "Gjirokaster",
+   "latitude": 40.030258,
+   "longitude": 20.264038,
+   "kind": "point"
+  },
+  {
+   "ref": "p147",
+   "name": "Rrapi i Manastirit Stegopul",
+   "county": "Gjirokaster",
+   "latitude": 40.095293,
+   "longitude": 20.254882,
+   "kind": "point"
+  },
+  {
+   "ref": "p148",
+   "name": "Rrapi i Ndëranit",
+   "county": "Gjirokaster",
+   "latitude": 40.169067,
+   "longitude": 20.281339,
+   "kind": "point"
+  },
+  {
+   "ref": "p149",
+   "name": "Rrapi i Poliçanit",
+   "county": "Gjirokaster",
+   "latitude": 40.130696,
+   "longitude": 20.351713,
+   "kind": "point"
+  },
+  {
+   "ref": "p150",
+   "name": "Rrapi i Progonatit",
+   "county": "Gjirokaster",
+   "latitude": 40.213864,
+   "longitude": 19.945224,
+   "kind": "point"
+  },
+  {
+   "ref": "p151",
+   "name": "Rrapi i Selam Musait",
+   "county": "Gjirokaster",
+   "latitude": 40.298884,
+   "longitude": 20.020161,
+   "kind": "point"
+  },
+  {
+   "ref": "p152",
+   "name": "Rrapi i shkollës Sheper",
+   "county": "Gjirokaster",
+   "latitude": 40.169886,
+   "longitude": 20.305145,
+   "kind": "point"
+  },
+  {
+   "ref": "p153",
+   "name": "Rrepet e Çatistës",
+   "county": "Gjirokaster",
+   "latitude": 40.031382,
+   "longitude": 20.342137,
+   "kind": "point"
+  },
+  {
+   "ref": "p154",
+   "name": "Rrepet e Çatistës",
+   "county": "Gjirokaster",
+   "latitude": 40.031572,
+   "longitude": 20.342379,
+   "kind": "point"
+  },
+  {
+   "ref": "p155",
+   "name": "Rrepet e Çatistës",
+   "county": "Gjirokaster",
+   "latitude": 40.031225,
+   "longitude": 20.34219,
+   "kind": "point"
+  },
+  {
+   "ref": "p156",
+   "name": "Rrepet e Koshovicës",
+   "county": "Gjirokaster",
+   "latitude": 39.817917,
+   "longitude": 20.407905,
+   "kind": "point"
+  },
+  {
+   "ref": "p157",
+   "name": "Rrepet e Koshovicës",
+   "county": "Gjirokaster",
+   "latitude": 39.817651,
+   "longitude": 20.407871,
+   "kind": "point"
+  },
+  {
+   "ref": "p158",
+   "name": "Selvia e Kishës në Leusë",
+   "county": "Gjirokaster",
+   "latitude": 40.219522,
+   "longitude": 20.357159,
+   "kind": "point"
+  },
+  {
+   "ref": "p164",
+   "name": "Rrapi i Qytetit (Shënmëria)",
+   "county": "Korce",
+   "latitude": 40.620916,
+   "longitude": 20.776463,
+   "kind": "point"
+  },
+  {
+   "ref": "p171",
+   "name": "Bredhi i Vishnjës",
+   "county": "Korce",
+   "latitude": 40.520026,
+   "longitude": 20.826237,
+   "kind": "point"
+  },
+  {
+   "ref": "p173",
+   "name": "Selvia e kishës Fjetja e Shën Mërisë në qytetin e Pogradecit",
+   "county": "Korce",
+   "latitude": 40.902606,
+   "longitude": 20.652218,
+   "kind": "point"
+  },
+  {
+   "ref": "p175",
+   "name": "Rrepet e Tushemishtit(Sallekemi i Tushemishtit)",
+   "county": "Korce",
+   "latitude": 40.900841,
+   "longitude": 20.720924,
+   "kind": "point"
+  },
+  {
+   "ref": "p178",
+   "name": "Mani i Shen Marenes",
+   "county": "Korce",
+   "latitude": 40.896585,
+   "longitude": 20.479159,
+   "kind": "point"
+  },
+  {
+   "ref": "p181",
+   "name": "Rrapi i Rrodokalit",
+   "county": "Korce",
+   "latitude": 41.005581,
+   "longitude": 20.553369,
+   "kind": "point"
+  },
+  {
+   "ref": "p182",
+   "name": "Rrapi i Selces se Siperme",
+   "county": "Korce",
+   "latitude": 40.95264,
+   "longitude": 20.54133,
+   "kind": "point"
+  },
+  {
+   "ref": "p183",
+   "name": "Bredhi i Shtikës",
+   "county": "Korce",
+   "latitude": 40.43416,
+   "longitude": 20.713288,
+   "kind": "point"
+  },
+  {
+   "ref": "p185",
+   "name": "Rrapi i Leskovikut",
+   "county": "Korce",
+   "latitude": 40.152664,
+   "longitude": 20.599163,
+   "kind": "point"
+  },
+  {
+   "ref": "p186",
+   "name": "Rrapi i Mbreshtanit",
+   "county": "Korce",
+   "latitude": 40.297601,
+   "longitude": 20.516171,
+   "kind": "point"
+  },
+  {
+   "ref": "p187",
+   "name": "Rrepet e Glines",
+   "county": "Korce",
+   "latitude": 40.115998,
+   "longitude": 20.629018,
+   "kind": "point"
+  },
+  {
+   "ref": "p188",
+   "name": "Rrepet e Glines",
+   "county": "Korce",
+   "latitude": 40.115772,
+   "longitude": 20.628755,
+   "kind": "point"
+  },
+  {
+   "ref": "p189",
+   "name": "Selvitë e Radovës",
+   "county": "Korce",
+   "latitude": 40.15965,
+   "longitude": 20.548325,
+   "kind": "point"
+  },
+  {
+   "ref": "p190",
+   "name": "Selvitë e Radovës",
+   "county": "Korce",
+   "latitude": 40.159556,
+   "longitude": 20.548863,
+   "kind": "point"
+  },
+  {
+   "ref": "p191",
+   "name": "Selvitë e Radovës",
+   "county": "Korce",
+   "latitude": 40.159554,
+   "longitude": 20.548778,
+   "kind": "point"
+  },
+  {
+   "ref": "p195",
+   "name": "Mecka e Benjezit",
+   "county": "Korce",
+   "latitude": 40.289552,
+   "longitude": 20.573057,
+   "kind": "point"
+  },
+  {
+   "ref": "p196",
+   "name": "Rrobulli i Lenies",
+   "county": "Korce",
+   "latitude": 40.782558,
+   "longitude": 20.485494,
+   "kind": "point"
+  },
+  {
+   "ref": "p197",
+   "name": "Plepat e Pilurit",
+   "county": "Korce",
+   "latitude": 40.65954,
+   "longitude": 20.91931,
+   "kind": "point"
+  },
+  {
+   "ref": "p198",
+   "name": "Manat  e kishes Shen Vangjelizmo-Gollomboc",
+   "county": "Korce",
+   "latitude": 40.856937,
+   "longitude": 20.946017,
+   "kind": "point"
+  },
+  {
+   "ref": "p201",
+   "name": "Dafina e Cerckes",
+   "county": "Korce",
+   "latitude": 40.124259,
+   "longitude": 20.594436,
+   "kind": "point"
+  },
+  {
+   "ref": "p203",
+   "name": "Arra e Dragobisë",
+   "county": "Kukes",
+   "latitude": 42.430933,
+   "longitude": 19.99275,
+   "kind": "point"
+  },
+  {
+   "ref": "p204",
+   "name": "Blijtë në Markaj",
+   "county": "Kukes",
+   "latitude": 42.351958,
+   "longitude": 20.05705,
+   "kind": "point"
+  },
+  {
+   "ref": "p205",
+   "name": "Blijtë në Markaj",
+   "county": "Kukes",
+   "latitude": 42.352056,
+   "longitude": 20.056306,
+   "kind": "point"
+  },
+  {
+   "ref": "p224",
+   "name": "Pisha e Gjegjanit",
+   "county": "Kukes",
+   "latitude": 42.101764,
+   "longitude": 20.495392,
+   "kind": "point"
+  },
+  {
+   "ref": "p225",
+   "name": "Pisha e Gjinajve",
+   "county": "Kukes",
+   "latitude": 42.118282,
+   "longitude": 20.436648,
+   "kind": "point"
+  },
+  {
+   "ref": "p231",
+   "name": "Lisi Markatonajt",
+   "county": "Lezhe",
+   "latitude": 41.716511,
+   "longitude": 19.687277,
+   "kind": "point"
+  },
+  {
+   "ref": "p232",
+   "name": "Qarri Vedhe",
+   "county": "Lezhe",
+   "latitude": 41.738162,
+   "longitude": 19.871615,
+   "kind": "point"
+  },
+  {
+   "ref": "p233",
+   "name": "Rrapi i Daulles",
+   "county": "Lezhe",
+   "latitude": 41.606229,
+   "longitude": 19.772955,
+   "kind": "point"
+  },
+  {
+   "ref": "p234",
+   "name": "Rrapi i Grykës",
+   "county": "Lezhe",
+   "latitude": 41.778949,
+   "longitude": 19.675017,
+   "kind": "point"
+  },
+  {
+   "ref": "p235",
+   "name": "Rrapi i Kaçinarit",
+   "county": "Lezhe",
+   "latitude": 41.892667,
+   "longitude": 19.90319,
+   "kind": "point"
+  },
+  {
+   "ref": "p240",
+   "name": "Arra e Madhe (Zagore)",
+   "county": "Shkoder",
+   "latitude": 42.285173,
+   "longitude": 19.499573,
+   "kind": "point"
+  },
+  {
+   "ref": "p241",
+   "name": "Bliri Bzhetës",
+   "county": "Shkoder",
+   "latitude": 42.314711,
+   "longitude": 19.547896,
+   "kind": "point"
+  },
+  {
+   "ref": "p242",
+   "name": "Bliri te ura e Shales",
+   "county": "Shkoder",
+   "latitude": 42.303983,
+   "longitude": 19.796708,
+   "kind": "point"
+  },
+  {
+   "ref": "p245",
+   "name": "Caraca e Vrithit",
+   "county": "Shkoder",
+   "latitude": 42.330874,
+   "longitude": 19.541745,
+   "kind": "point"
+  },
+  {
+   "ref": "p246",
+   "name": "Cinari (foljeta) Ganjollit",
+   "county": "Shkoder",
+   "latitude": 42.011343,
+   "longitude": 19.589432,
+   "kind": "point"
+  },
+  {
+   "ref": "p247",
+   "name": "Çinari Tophanës",
+   "county": "Shkoder",
+   "latitude": 42.062108,
+   "longitude": 19.503358,
+   "kind": "point"
+  },
+  {
+   "ref": "p248",
+   "name": "Foljeta e Lohjes",
+   "county": "Shkoder",
+   "latitude": 42.265318,
+   "longitude": 19.532415,
+   "kind": "point"
+  },
+  {
+   "ref": "p249",
+   "name": "Geshtenja e Mgullit",
+   "county": "Shkoder",
+   "latitude": 42.268383,
+   "longitude": 19.679727,
+   "kind": "point"
+  },
+  {
+   "ref": "p250",
+   "name": "Geshtenje e Rrapes",
+   "county": "Shkoder",
+   "latitude": 42.043,
+   "longitude": 19.967039,
+   "kind": "point"
+  },
+  {
+   "ref": "p253",
+   "name": "Hurdha e Tisit",
+   "county": "Shkoder",
+   "latitude": 42.005651,
+   "longitude": 19.850303,
+   "kind": "point"
+  },
+  {
+   "ref": "p256",
+   "name": "Lisat e Minaqit (Domnë)",
+   "county": "Shkoder",
+   "latitude": 42.136741,
+   "longitude": 19.601606,
+   "kind": "point"
+  },
+  {
+   "ref": "p257",
+   "name": "Lisat e Minaqit (Domnë)",
+   "county": "Shkoder",
+   "latitude": 42.136646,
+   "longitude": 19.60148,
+   "kind": "point"
+  },
+  {
+   "ref": "p258",
+   "name": "Mani i Zi",
+   "county": "Shkoder",
+   "latitude": 42.04269,
+   "longitude": 19.89423,
+   "kind": "point"
+  },
+  {
+   "ref": "p259",
+   "name": "Mriza (Ahu) e Treimadh",
+   "county": "Shkoder",
+   "latitude": 42.30419,
+   "longitude": 19.82959,
+   "kind": "point"
+  },
+  {
+   "ref": "p260",
+   "name": "Mrizi (ahu) i pleshtit (Boge)",
+   "county": "Shkoder",
+   "latitude": 42.394611,
+   "longitude": 19.684006,
+   "kind": "point"
+  },
+  {
+   "ref": "p261",
+   "name": "Mrizi (ahu) Qaf Boshit",
+   "county": "Shkoder",
+   "latitude": 42.296338,
+   "longitude": 19.74022,
+   "kind": "point"
+  },
+  {
+   "ref": "p262",
+   "name": "Mrizi (panja) Gagut",
+   "county": "Shkoder",
+   "latitude": 42.340319,
+   "longitude": 19.77096,
+   "kind": "point"
+  },
+  {
+   "ref": "p263",
+   "name": "Mrizi i Memajve",
+   "county": "Shkoder",
+   "latitude": 42.031441,
+   "longitude": 19.938015,
+   "kind": "point"
+  },
+  {
+   "ref": "p264",
+   "name": "Mrizi i Nderlugjeve",
+   "county": "Shkoder",
+   "latitude": 42.094816,
+   "longitude": 19.927409,
+   "kind": "point"
+  },
+  {
+   "ref": "p265",
+   "name": "Mrizi( Ahu) Pejdana",
+   "county": "Shkoder",
+   "latitude": 42.308195,
+   "longitude": 19.836446,
+   "kind": "point"
+  },
+  {
+   "ref": "p266",
+   "name": "Panja e Qafes se Barit",
+   "county": "Shkoder",
+   "latitude": 41.994738,
+   "longitude": 20.073356,
+   "kind": "point"
+  },
+  {
+   "ref": "p267",
+   "name": "Pisha e Dardhes",
+   "county": "Shkoder",
+   "latitude": 42.192893,
+   "longitude": 20.155463,
+   "kind": "point"
+  },
+  {
+   "ref": "p268",
+   "name": "Pisha e Shejzës",
+   "county": "Shkoder",
+   "latitude": 42.175801,
+   "longitude": 19.998935,
+   "kind": "point"
+  },
+  {
+   "ref": "p269",
+   "name": "Pisha Flamur e qafës së Pejës",
+   "county": "Shkoder",
+   "latitude": 42.440218,
+   "longitude": 19.76948,
+   "kind": "point"
+  },
+  {
+   "ref": "p273",
+   "name": "Rrapi ose Çinari Hoxhë Dheut",
+   "county": "Shkoder",
+   "latitude": 42.068497,
+   "longitude": 19.509666,
+   "kind": "point"
+  },
+  {
+   "ref": "p288",
+   "name": "Vidhat tek pusi i Markajve",
+   "county": "Shkoder",
+   "latitude": 42.351187,
+   "longitude": 19.487883,
+   "kind": "point"
+  },
+  {
+   "ref": "p294",
+   "name": "Rrapi i Kom Ka",
+   "county": "Tirane",
+   "latitude": 41.290823,
+   "longitude": 20.029106,
+   "kind": "point"
+  },
+  {
+   "ref": "p295",
+   "name": "Rrapi i Kranes",
+   "county": "Tirane",
+   "latitude": 41.319349,
+   "longitude": 19.936984,
+   "kind": "point"
+  },
+  {
+   "ref": "p296",
+   "name": "Rrapi i Ndroqit",
+   "county": "Tirane",
+   "latitude": 41.264639,
+   "longitude": 19.654394,
+   "kind": "point"
+  },
+  {
+   "ref": "p297",
+   "name": "Rrapi i Priskes",
+   "county": "Tirane",
+   "latitude": 41.309799,
+   "longitude": 19.929626,
+   "kind": "point"
+  },
+  {
+   "ref": "p298",
+   "name": "Rrapi i Zall Dajtit",
+   "county": "Tirane",
+   "latitude": 41.401511,
+   "longitude": 19.919617,
+   "kind": "point"
+  },
+  {
+   "ref": "p308",
+   "name": "Pisha Flamur, Llogora",
+   "county": "Vlore",
+   "latitude": 40.200703,
+   "longitude": 19.589616,
+   "kind": "point"
+  },
+  {
+   "ref": "p309",
+   "name": "Qiparisi i Kambanores se Kishes se Vunoit",
+   "county": "Vlore",
+   "latitude": 40.137902,
+   "longitude": 19.695229,
+   "kind": "point"
+  },
+  {
+   "ref": "p310",
+   "name": "Rrapi i cezmes - Mifol",
+   "county": "Vlore",
+   "latitude": 40.598734,
+   "longitude": 19.490512,
+   "kind": "point"
+  },
+  {
+   "ref": "p311",
+   "name": "Rrapi i Dhivrit",
+   "county": "Vlore",
+   "latitude": 39.83879,
+   "longitude": 20.168119,
+   "kind": "point"
+  },
+  {
+   "ref": "p312",
+   "name": "Rrapi i Kalases",
+   "county": "Vlore",
+   "latitude": 40.01587,
+   "longitude": 19.959559,
+   "kind": "point"
+  },
+  {
+   "ref": "p313",
+   "name": "Rrapi i Kosmarit Kudhes",
+   "county": "Vlore",
+   "latitude": 40.100359,
+   "longitude": 19.818155,
+   "kind": "point"
+  },
+  {
+   "ref": "p314",
+   "name": "Rrapi i Muzines",
+   "county": "Vlore",
+   "latitude": 39.931664,
+   "longitude": 20.206716,
+   "kind": "point"
+  },
+  {
+   "ref": "p315",
+   "name": "Rrapi i Nivices",
+   "county": "Vlore",
+   "latitude": 39.94779,
+   "longitude": 19.968271,
+   "kind": "point"
+  },
+  {
+   "ref": "p316",
+   "name": "Rrapi i Palases",
+   "county": "Vlore",
+   "latitude": 40.166704,
+   "longitude": 19.62415,
+   "kind": "point"
+  },
+  {
+   "ref": "p317",
+   "name": "Rrapi i Shenvarvares (Velce)",
+   "county": "Vlore",
+   "latitude": 40.328055,
+   "longitude": 19.667221,
+   "kind": "point"
+  },
+  {
+   "ref": "p318",
+   "name": "Rrapi i Shenvasise",
+   "county": "Vlore",
+   "latitude": 39.959486,
+   "longitude": 19.962202,
+   "kind": "point"
+  },
+  {
+   "ref": "p319",
+   "name": "Rrapi i Shkolles Nr.1",
+   "county": "Vlore",
+   "latitude": 40.429868,
+   "longitude": 19.493461,
+   "kind": "point"
+  },
+  {
+   "ref": "p320",
+   "name": "Rrapi i Xhamise (Vlore)",
+   "county": "Vlore",
+   "latitude": 40.469163,
+   "longitude": 19.490719,
+   "kind": "point"
+  },
+  {
+   "ref": "p321",
+   "name": "Rrepet e Delvines",
+   "county": "Vlore",
+   "latitude": 39.947949,
+   "longitude": 20.099829,
+   "kind": "point"
+  },
+  {
+   "ref": "p322",
+   "name": "Rrepet e Rusanit",
+   "county": "Vlore",
+   "latitude": 39.951633,
+   "longitude": 20.076631,
+   "kind": "point"
+  },
+  {
+   "ref": "p340",
+   "name": "Tisi plak",
+   "county": "Vlore",
+   "latitude": 40.209931,
+   "longitude": 19.567611,
+   "kind": "point"
+  },
+  {
+   "ref": "p343",
+   "name": "Rrepet e Delvines",
+   "county": "Vlore",
+   "latitude": 39.949342,
+   "longitude": 20.098382,
+   "kind": "point"
+  },
+  {
+   "ref": "p344",
+   "name": "Rrepet e Delvines",
+   "county": "Vlore",
+   "latitude": 39.94849,
+   "longitude": 20.098076,
+   "kind": "point"
+  },
+  {
+   "ref": "p345",
+   "name": "Rrepet e Delvines",
+   "county": "Vlore",
+   "latitude": 39.948834,
+   "longitude": 20.097141,
+   "kind": "point"
+  },
+  {
+   "ref": "p346",
+   "name": "Rrepet e Delvines",
+   "county": "Vlore",
+   "latitude": 39.948675,
+   "longitude": 20.09748,
+   "kind": "point"
+  },
+  {
+   "ref": "a17",
+   "name": "Qarrat e Gjinovecit",
+   "county": "Diber",
+   "latitude": 41.387683,
+   "longitude": 20.512875,
+   "kind": "centre of an area of 0.17 ha"
+  },
+  {
+   "ref": "a28",
+   "name": "Tisat e Mbasdejes",
+   "county": "Diber",
+   "latitude": 41.666958,
+   "longitude": 20.192739,
+   "kind": "centre of an area of 0.11 ha"
+  },
+  {
+   "ref": "a34",
+   "name": "Lisat e shkolles Macukull",
+   "county": "Diber",
+   "latitude": 41.690485,
+   "longitude": 20.098451,
+   "kind": "centre of an area of 0.51 ha"
+  },
+  {
+   "ref": "a35",
+   "name": "Lisat e Kishes(Groshot)",
+   "county": "Diber",
+   "latitude": 41.702843,
+   "longitude": 20.04143,
+   "kind": "centre of an area of 0.45 ha"
+  },
+  {
+   "ref": "a58",
+   "name": "Rrepet e Arramerasit (Fushe Krujë)",
+   "county": "Durres",
+   "latitude": 41.466358,
+   "longitude": 19.723892,
+   "kind": "centre of an area of 0.69 ha"
+  },
+  {
+   "ref": "a76",
+   "name": "Dushkaja e Katër Lisave",
+   "county": "Elbasan",
+   "latitude": 40.836062,
+   "longitude": 20.068663,
+   "kind": "centre of an area of 1.24 ha"
+  },
+  {
+   "ref": "a88",
+   "name": "Lisat e Pashtreshit",
+   "county": "Elbasan",
+   "latitude": 40.999058,
+   "longitude": 20.228586,
+   "kind": "centre of an area of 0.10 ha"
+  },
+  {
+   "ref": "a90",
+   "name": "Pisha e Fushë Kuqes Gjinar",
+   "county": "Elbasan",
+   "latitude": 41.019206,
+   "longitude": 20.199883,
+   "kind": "centre of an area of 2.08 ha"
+  },
+  {
+   "ref": "a98",
+   "name": "Rrepet e Byshekut",
+   "county": "Elbasan",
+   "latitude": 41.100395,
+   "longitude": 20.124805,
+   "kind": "centre of an area of 0.64 ha"
+  },
+  {
+   "ref": "a107",
+   "name": "Rrepet e Gurakuqit",
+   "county": "Elbasan",
+   "latitude": 41.290478,
+   "longitude": 20.189627,
+   "kind": "centre of an area of 0.00 ha"
+  },
+  {
+   "ref": "a112",
+   "name": "Lisat e Kalenjës (afër uzinës)",
+   "county": "Fier",
+   "latitude": 40.604719,
+   "longitude": 19.774366,
+   "kind": "centre of an area of 0.21 ha"
+  },
+  {
+   "ref": "a113",
+   "name": "Lisat e Ngrasanit",
+   "county": "Fier",
+   "latitude": 40.637286,
+   "longitude": 19.789527,
+   "kind": "centre of an area of 0.01 ha"
+  },
+  {
+   "ref": "a115",
+   "name": "Rrepet e Rruges Fier - Vlore",
+   "county": "Fier",
+   "latitude": 40.716401,
+   "longitude": 19.551604,
+   "kind": "centre of an area of 0.18 ha"
+  },
+  {
+   "ref": "a117",
+   "name": "Rrepet e Ngurrëzës",
+   "county": "Fier",
+   "latitude": 40.819308,
+   "longitude": 19.729803,
+   "kind": "centre of an area of 0.64 ha"
+  },
+  {
+   "ref": "a127",
+   "name": "Plepat anes rruges Jergucat",
+   "county": "Gjirokaster",
+   "latitude": 39.938953,
+   "longitude": 20.26738,
+   "kind": "centre of an area of 0.04 ha"
+  },
+  {
+   "ref": "a131",
+   "name": "Selvitë e kishës së Hllomosë",
+   "county": "Gjirokaster",
+   "latitude": 40.068058,
+   "longitude": 20.346599,
+   "kind": "centre of an area of 0.21 ha"
+  },
+  {
+   "ref": "a135",
+   "name": "Lisat e Skoresë",
+   "county": "Gjirokaster",
+   "latitude": 40.108135,
+   "longitude": 20.376521,
+   "kind": "centre of an area of 2.14 ha"
+  },
+  {
+   "ref": "a139",
+   "name": "Rrepet e Kllëzit",
+   "county": "Gjirokaster",
+   "latitude": 40.130845,
+   "longitude": 20.18518,
+   "kind": "centre of an area of 0.11 ha"
+  },
+  {
+   "ref": "a150",
+   "name": "Lisat e Manastirit Nivan",
+   "county": "Gjirokaster",
+   "latitude": 40.173714,
+   "longitude": 20.283415,
+   "kind": "centre of an area of 1.01 ha"
+  },
+  {
+   "ref": "a151",
+   "name": "Rrepet e Nivanit",
+   "county": "Gjirokaster",
+   "latitude": 40.180709,
+   "longitude": 20.292627,
+   "kind": "centre of an area of 0.76 ha"
+  },
+  {
+   "ref": "a158",
+   "name": "Vënjat e Konckës",
+   "county": "Gjirokaster",
+   "latitude": 40.222246,
+   "longitude": 20.248661,
+   "kind": "centre of an area of 2.08 ha"
+  },
+  {
+   "ref": "a169",
+   "name": "Rrepet e Kuqarit",
+   "county": "Gjirokaster",
+   "latitude": 40.290383,
+   "longitude": 20.239077,
+   "kind": "centre of an area of 0.20 ha"
+  },
+  {
+   "ref": "a170",
+   "name": "Rrepet e Grykës së Këlcyrës",
+   "county": "Gjirokaster",
+   "latitude": 40.296281,
+   "longitude": 20.162302,
+   "kind": "centre of an area of 0.62 ha"
+  },
+  {
+   "ref": "a184",
+   "name": "Grumbulli i Plepit te eger Varishte",
+   "county": "Korce",
+   "latitude": 40.350246,
+   "longitude": 20.658967,
+   "kind": "centre of an area of 0.91 ha"
+  },
+  {
+   "ref": "a186",
+   "name": "Lisat e Shen Kollit Lengez",
+   "county": "Korce",
+   "latitude": 40.355506,
+   "longitude": 20.641514,
+   "kind": "centre of an area of 0.20 ha"
+  },
+  {
+   "ref": "a198",
+   "name": "Lisat e Shënthanasit Polene",
+   "county": "Korce",
+   "latitude": 40.588987,
+   "longitude": 20.682862,
+   "kind": "centre of an area of 1.73 ha"
+  },
+  {
+   "ref": "a222",
+   "name": "Lisat e Kalisit",
+   "county": "Kukes",
+   "latitude": 41.830828,
+   "longitude": 20.366899,
+   "kind": "centre of an area of 0.04 ha"
+  },
+  {
+   "ref": "a248",
+   "name": "Hormoqi i Valbonës",
+   "county": "Kukes",
+   "latitude": 42.439168,
+   "longitude": 19.879673,
+   "kind": "centre of an area of 1.07 ha"
+  },
+  {
+   "ref": "a261",
+   "name": "Geshtenja e vjeter Selite",
+   "county": "Lezhe",
+   "latitude": 41.637479,
+   "longitude": 19.805968,
+   "kind": "centre of an area of 0.00 ha"
+  },
+  {
+   "ref": "a262",
+   "name": "Lisat e Shën Mëhillit",
+   "county": "Lezhe",
+   "latitude": 41.66894,
+   "longitude": 19.718898,
+   "kind": "centre of an area of 1.78 ha"
+  },
+  {
+   "ref": "a263",
+   "name": "Frasheri  Kurbin Skuraj",
+   "county": "Lezhe",
+   "latitude": 41.673259,
+   "longitude": 19.806643,
+   "kind": "centre of an area of 0.01 ha"
+  },
+  {
+   "ref": "a270",
+   "name": "Mrizi i Shnaprenës",
+   "county": "Lezhe",
+   "latitude": 41.781923,
+   "longitude": 20.004727,
+   "kind": "centre of an area of 0.69 ha"
+  },
+  {
+   "ref": "a273",
+   "name": "Rrepet e Kolshit",
+   "county": "Lezhe",
+   "latitude": 41.788582,
+   "longitude": 19.679949,
+   "kind": "centre of an area of 0.07 ha"
+  },
+  {
+   "ref": "a279",
+   "name": "Lisat e Shpalit",
+   "county": "Lezhe",
+   "latitude": 41.859371,
+   "longitude": 19.989426,
+   "kind": "centre of an area of 0.01 ha"
+  },
+  {
+   "ref": "a282",
+   "name": "Rrapi i Pirajve",
+   "county": "Lezhe",
+   "latitude": 41.863643,
+   "longitude": 19.65288,
+   "kind": "centre of an area of 0.04 ha"
+  },
+  {
+   "ref": "a283",
+   "name": "Lisat e Marpepës",
+   "county": "Lezhe",
+   "latitude": 41.867138,
+   "longitude": 20.049617,
+   "kind": "centre of an area of 0.01 ha"
+  },
+  {
+   "ref": "a286",
+   "name": "Bungat e varrezave Korthpul",
+   "county": "Shkoder",
+   "latitude": 41.975692,
+   "longitude": 19.807685,
+   "kind": "centre of an area of 0.07 ha"
+  },
+  {
+   "ref": "a291",
+   "name": "Cinari i Kishes se Zojes",
+   "county": "Shkoder",
+   "latitude": 42.044379,
+   "longitude": 19.490576,
+   "kind": "centre of an area of 0.01 ha"
+  },
+  {
+   "ref": "a295",
+   "name": "Rrepet e Shirokes",
+   "county": "Shkoder",
+   "latitude": 42.059403,
+   "longitude": 19.455095,
+   "kind": "centre of an area of 0.16 ha"
+  },
+  {
+   "ref": "a297",
+   "name": "Rrepet e Vorrezave të Rëmajt",
+   "county": "Shkoder",
+   "latitude": 42.070621,
+   "longitude": 19.527967,
+   "kind": "centre of an area of 0.10 ha"
+  },
+  {
+   "ref": "a299",
+   "name": "Qarret e varrezave te Shenkollit ne Kryezi",
+   "county": "Shkoder",
+   "latitude": 42.104675,
+   "longitude": 20.051483,
+   "kind": "centre of an area of 0.17 ha"
+  },
+  {
+   "ref": "a304",
+   "name": "Lisi i Cilikojve",
+   "county": "Shkoder",
+   "latitude": 42.151751,
+   "longitude": 19.604167,
+   "kind": "centre of an area of 0.02 ha"
+  },
+  {
+   "ref": "a322",
+   "name": "Mrizat e gurrës së pletkave",
+   "county": "Shkoder",
+   "latitude": 42.314028,
+   "longitude": 19.83128,
+   "kind": "centre of an area of 0.26 ha"
+  },
+  {
+   "ref": "a336",
+   "name": "Mullarët e gurtë të Radit - Rrapsh",
+   "county": "Shkoder",
+   "latitude": 42.406735,
+   "longitude": 19.501007,
+   "kind": "centre of an area of 0.29 ha"
+  },
+  {
+   "ref": "a383",
+   "name": "Lisat e Pilurit",
+   "county": "Vlore",
+   "latitude": 40.128767,
+   "longitude": 19.775414,
+   "kind": "centre of an area of 0.49 ha"
+  },
+  {
+   "ref": "a397",
+   "name": "Rrepet e Izvorit",
+   "county": "Vlore",
+   "latitude": 40.323245,
+   "longitude": 19.510918,
+   "kind": "centre of an area of 0.10 ha"
+  },
+  {
+   "ref": "a399",
+   "name": "Rrepet e Drashovices",
+   "county": "Vlore",
+   "latitude": 40.454507,
+   "longitude": 19.578216,
+   "kind": "centre of an area of 2.55 ha"
+  },
+  {
+   "ref": "a402",
+   "name": "Ullinjte e Trubullit ne Karbunare",
+   "county": "Vlore",
+   "latitude": 40.519551,
+   "longitude": 19.703698,
+   "kind": "centre of an area of 0.71 ha"
+  }
+ ]
+}

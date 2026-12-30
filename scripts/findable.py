@@ -204,7 +204,8 @@ OWN_RESEARCH_PAUSED = True
 # The registers the world search of 2026-12-29 found, one session each (Hidde the
 # same day: "ik denk dat we wel een hoop kunnen gaan toevoegen"): sixteen runs in
 # thirteen countries, done and closed the same day. LOG.md has the count of each.
-RESEARCH_OPEN_COUNTRIES = {"Poland"}
+# Albania opened on 2026-12-30 (Hidde: "Ja, begin met Albanië"). Close when run.
+RESEARCH_OPEN_COUNTRIES = {"Poland", "Albania"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 
