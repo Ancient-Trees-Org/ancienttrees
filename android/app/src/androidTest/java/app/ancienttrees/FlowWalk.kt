@@ -61,7 +61,12 @@ class Walker(val rule: ComposeTestRule) {
     val slow = 45_000L
 
     /** A test tag, else the text a person reads, else what a screen reader says: the iPhone's identifier or label. */
-    fun named(id: String): SemanticsMatcher = hasTestTag(id) or hasText(id) or hasContentDescription(id)
+    fun named(id: String): SemanticsMatcher = hasTestTag(id) or hasText(id) or reads(id) or hasContentDescription(id)
+
+    /** Text() ties the last two words with a hard space when one would stand alone (Text.kt), so the same words read the same here. */
+    private fun reads(words: String) = SemanticsMatcher("reads '$words' across a wrapped line") { n ->
+        n.config.getOrElse(SemanticsProperties.Text) { emptyList() }.any { it.text.replace('\u00A0', ' ') == words }
+    }
 
     fun exists(id: String): Boolean = rule.onAllNodes(named(id)).fetchSemanticsNodes().isNotEmpty()
 
@@ -699,13 +704,10 @@ class FlowWalk {
                 tap("tab-collect")
                 tap("add-start")
                 shootAndUse()
-                waitFor("add-extra-photo")
+                waitFor("edit-tree-add-photo")
             },
             Step("a-further-one") {
-                // The tile sits below the fold, behind Save tree: up, as a thumb would.
-                drag(0.7f, 0.25f)
-                drag(0.7f, 0.25f)
-                tap("add-extra-photo")
+                tap("edit-tree-add-photo")
                 tap("Take a photograph")
                 shootAndUse()
                 rule.waitUntilAtLeastOneExists(hasTestTag("edit-tree-photo-1"), slow)

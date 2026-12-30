@@ -40,7 +40,6 @@
    "collect-from-library",
    "collect-note-field",
    "collect-note-send",
-   "collect-place-confirm",
    "collect-send-state",
    "collect-share",
    "collect-with-photo",
@@ -235,7 +234,7 @@
    "worthit-report"
   ],
   "unnamed": {
-   "total": 70,
+   "total": 69,
    "files": {
     "BottomSheet.swift": 1,
     "Contribute.swift": 2,
@@ -258,7 +257,7 @@
     "SpeciesChooser.swift": 4,
     "SpeciesPicker.swift": 2,
     "Style.swift": 3,
-    "TreeDetail.swift": 12,
+    "TreeDetail.swift": 11,
     "TreeMapPage.swift": 1,
     "WorthIt.swift": 3
    }
@@ -311,7 +310,6 @@
    "early-adopter-badge",
    "edit-photo-delete",
    "edit-photo-month",
-   "edit-tree-add-photo",
    "edit-tree-description",
    "edit-tree-girth",
    "edit-tree-name",
@@ -443,14 +441,13 @@
    "worth-the-trip-"
   ],
   "unnamed": {
-   "total": 96,
+   "total": 94,
    "files": {
     "AccountSheets.kt": 10,
     "Activity.kt": 1,
     "Badges.kt": 1,
     "BrandSheet.kt": 2,
     "Discover.kt": 8,
-    "DraftTree.kt": 1,
     "ExpandableText.kt": 2,
     "Glass.kt": 3,
     "HeroCover.kt": 2,
@@ -459,7 +456,7 @@
     "MapSheet.kt": 2,
     "MapTab.kt": 7,
     "MyTrees.kt": 9,
-    "OwnTree.kt": 4,
+    "OwnTree.kt": 3,
     "People.kt": 1,
     "PhotoLikes.kt": 2,
     "PhotoViewer.kt": 1,

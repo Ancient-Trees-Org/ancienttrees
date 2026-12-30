@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-30 session: the red Android check, after this morning's add screen
+
+- **Nothing changed in the product, and nothing was broken in it.** Android was red on main because the checks still expected the old add screen. Build 21 in the store never had that screen.
+- **"Where does it stand?"**: the title grew from 24 to 26 this morning and takes two lines on a small phone. The app then ties the last two words with a hard space (Text.kt), and the walk looked for a plain one. The walks read both as the same words now.
+- **A second photograph of a tree being added**: the button is Edit tree's now, under its own name; the walk still looked for the old one.
+- **The X on "Where does it stand?"** moved to the title's line on both phones; the spacing check held Android against the iPhone's old place.
+- **The other red run of today** (52724322967) sat 17 minutes in NearbyBannerWalk, right after the app opened, until its time was up. The same test passed in the next run and here. It looks like the emulator's known graphics hang (Launches.kt), but that run kept nothing that proves it.
+
 ## 2026-12-30 reader judge: the Torsebro Beech goes live, the Kinsky Garden plane led by a reader's photograph
 
 - **What changed in the product:** the Torsebro Beech (knislinge/knl_003) is live. It is the beech the morning run left waiting for its photograph. The photographs came in as sighting 867a3751 and I looked at all three: a big smooth grey beech whose trunk splits into three straight leaders, with mossy root flares, at the edge of the woods about 150 m from the Torsebro Bruk Oak. The reader placed the pin by hand, so it is approximate. Their girth (200 cm) is in the story as theirs. The county register's entry 11 m away is an oak, not this tree. All three photographs are on the page, the view up the leaders leads, and the titles are in the eight app languages. Knislinge's intro, meta and question answer now name three trees. Tip 3305 (the same tree, sent first as words only) and its lead in data/leads/knislinge.json are closed as published.
