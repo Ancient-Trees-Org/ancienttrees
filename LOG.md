@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 night run: the Via Lame oaks in spring and autumn
+
+- **What changed in the product:** the Oak Avenue of Via Lame (volta-reno/vre_002) has nine more photographs in its gallery, sent by mail by the reader who added it, this time without a signature on them. Until now the page only showed the avenue bare in December; six of the nine show it in fresh spring leaf. One misty view measured as soft and was let through after a look at full size.
+- **The winter photograph still leads.** The spring view down the road would make the better lead, but the blind look cannot match a single trunk in an avenue, so the swap was refused and it waits for Hidde's word (gallery photograph 4, lead_photo.py).
+
 ## 2026-12-30 reader judge: a second reader photograph of the Melbourne water gum
 
 - **What changed in the product:** melbourne/mel_017 "The Water Gum that Reaches Out" has a second reader's photograph in its gallery. It is a sharp daylight view from the lawn, with the tree filling the frame. The first reader's landscape photograph still leads, because the card's 4:3 crop keeps the whole spread of limbs from it and would cut this portrait frame off at the base.

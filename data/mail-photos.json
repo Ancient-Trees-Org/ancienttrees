@@ -60,6 +60,11 @@
    "outcome": "live",
    "tree": "las-vegas/lvg_001"
   },
+  "1af434164bd0747e": {
+   "date": "2026-12-29",
+   "outcome": "declined",
+   "why": "calendar invite, not a photograph"
+  },
   "1c3190e4e6866626": {
    "date": "2026-12-11",
    "outcome": "declined",
@@ -69,6 +74,11 @@
    "date": "2026-12-17",
    "outcome": "declined",
    "why": "cover of the sender's own book in their mail signature, not a tree"
+  },
+  "1da90bbde7ae84c1": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
   },
   "2116e5ca201873b3": {
    "date": "2026-12-18",
@@ -89,6 +99,11 @@
    "date": "2026-12-26",
    "outcome": "declined",
    "why": "not a photo: calendar acceptance for the call of 7 January"
+  },
+  "2d21c54170f1c6e4": {
+   "date": "2026-12-29",
+   "outcome": "declined",
+   "why": "calendar invite, not a photograph"
   },
   "2e5044bd2d27f7d5": {
    "date": "2026-12-11",
@@ -155,6 +170,11 @@
    "outcome": "declined",
    "why": "Woodland Trust mail signature (logo and social icons), no tree photo"
   },
+  "3fb8b84c32d4f4ed": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
+  },
   "45810f384553f728": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -175,6 +195,11 @@
    "outcome": "live",
    "tree": "barcelona/bcn_062"
   },
+  "4bb8fbbfc93d6960": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
+  },
   "4cc57c7a0acb1118": {
    "date": "2026-12-11",
    "outcome": "declined",
@@ -190,6 +215,16 @@
    "outcome": "live",
    "tree": "las-vegas/lvg_005"
   },
+  "5423395a2677d68c": {
+   "date": "2026-12-29",
+   "outcome": "declined",
+   "why": "calendar invite, not a photograph"
+  },
+  "554c4edfc8adb9a4": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
+  },
   "555627a697baa3c9": {
    "date": "2026-12-18",
    "outcome": "declined",
@@ -204,6 +239,11 @@
    "date": "2026-12-26",
    "outcome": "declined",
    "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
+  },
+  "5d433a569b59fd8f": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
   },
   "5fd11d9c59fdbf69": {
    "date": "2026-12-11",
@@ -235,6 +275,11 @@
    "outcome": "declined",
    "why": "Blue Tree Project: a dead tree painted blue, not a tree we map (draft reply-simon-bluetree-2026-12-11)"
   },
+  "67a806820fc4cee4": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
+  },
   "688e4bb760c8965d": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -244,6 +289,11 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "the stump of the felled 1848 holm oak, lead moved to blocked"
+  },
+  "6d8bfad5da065278": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
   },
   "6df67c004a2fbbe0": {
    "date": "2026-12-26",
@@ -395,6 +445,11 @@
    "outcome": "declined",
    "why": "scan of the magazine page that carries the item about Ancient Trees, not a tree photo"
   },
+  "ad1bf1667c986325": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
+  },
   "ad92159b9d33f54e": {
    "date": "2026-12-28",
    "outcome": "live",
@@ -435,6 +490,11 @@
    "outcome": "declined",
    "why": "near-identical twin of 18B001EE, which is in edi_003's gallery"
   },
+  "c8b9b9251c191bdc": {
+   "date": "2026-12-29",
+   "outcome": "declined",
+   "why": "calendar invite, not a photograph"
+  },
   "c8dc2437fdeceb34": {
    "date": "2026-12-17",
    "outcome": "declined",
@@ -459,6 +519,11 @@
    "date": "2026-12-28",
    "outcome": "declined",
    "why": "A Google Maps screenshot marking where per_005 stands; used to confirm the pin, never shown"
+  },
+  "d06aab8a695367d8": {
+   "date": "2026-12-30",
+   "outcome": "declined",
+   "why": "no photograph: the city's instructions for sending a formal signed letter"
   },
   "d808c56331b83525": {
    "date": "2026-12-11",
@@ -489,6 +554,11 @@
    "date": "2026-12-11",
    "outcome": "live",
    "tree": "scarborough/sca_001"
+  },
+  "e61100d195ae4f27": {
+   "date": "2026-12-30",
+   "outcome": "live",
+   "tree": "volta-reno/vre_002"
   },
   "e620da90666e40d9": {
    "date": "2026-12-11",
