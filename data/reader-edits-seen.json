@@ -2924,6 +2924,22 @@
     "species": "Ginkgo"
    }
   },
+  "506c4bb1-7778-45e3-9244-850c35e0778e": {
+   "seen_at": "2026-12-30T11:45:29",
+   "tree": "scopello/scp_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 38.070211,
+    "lng": 12.81831,
+    "months": [
+     12
+    ],
+    "name": "Eucalyptus",
+    "note": null,
+    "species": "Eucalyptus"
+   }
+  },
   "5126ec15-4f8a-45ad-9fa1-996fe64483bc": {
    "seen_at": "2026-12-29T18:51:05",
    "tree": "karystos/kys_001",
