@@ -1,6 +1,7 @@
 // THE TREE YOU ARE ADDING, on Edit tree's own screen (Hidde, 2026-12-30: "cant we
 // just use that one twice so we keep it consistent"). Contacts does the same: New
-// contact and Edit contact are one screen, over what you came from. It rises once
+// contact and Edit contact are one screen, over what you came from (CONVENTIONS.md,
+// "Adding a tree: straight to its page"). It rises once
 // the add sheet is all the way down, because iOS drops a second one asked for
 // while the first still moves.
 import SwiftUI
