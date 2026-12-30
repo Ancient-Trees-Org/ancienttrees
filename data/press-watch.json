@@ -339,6 +339,14 @@
    "published": "2026-12-25",
    "found": "2026-12-26",
    "digest": "2026-12-25"
+  },
+  {
+   "id": "tag:google.com,2013:googlealerts/feed:14858737027181529607",
+   "title": "Among the Ancient Trees (2025) by Sasan Amir - For Sale | Artsy",
+   "link": "https://www.artsy.net/artwork/sasan-amir-among-the-ancient-trees",
+   "published": "2026-12-28",
+   "found": "2026-12-30",
+   "digest": "2026-12-29"
   }
  ],
  "rule": "Spikes of new phones per country and Google Alerts items, written by scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's outlet and address, never the people in its comments.",

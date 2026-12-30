@@ -1,0 +1,104 @@
+[
+ {
+  "fid": 29,
+  "name": "Arbre de Judée",
+  "species": "Arbre de judée",
+  "commune": "Colmar",
+  "latitude": 48.077314,
+  "longitude": 7.35711,
+  "girth_cm": 400,
+  "height_m": 6.0,
+  "age_text": "200 à 250 ans",
+  "register": "haut-rhin-arbres-remarquables",
+  "km_from_centre": 0.5,
+  "near_published": {
+   "metres": 0.0,
+   "id": "cmj_001",
+   "name": "The Judas Tree of Colmar",
+   "species": "Judas Tree (Cercis siliquastrum)"
+  }
+ },
+ {
+  "fid": 30,
+  "name": "Oranger des Osages",
+  "species": "Oranger des Osages",
+  "commune": "Colmar",
+  "latitude": 48.07432,
+  "longitude": 7.354021,
+  "girth_cm": 180,
+  "height_m": 16.0,
+  "age_text": null,
+  "register": "haut-rhin-arbres-remarquables",
+  "km_from_centre": 0.83
+ },
+ {
+  "fid": 129,
+  "name": "Hêtre pleureur",
+  "species": "Hêtre pleureur",
+  "commune": "Colmar",
+  "latitude": 48.073575,
+  "longitude": 7.352464,
+  "girth_cm": null,
+  "height_m": null,
+  "age_text": null,
+  "register": "haut-rhin-arbres-remarquables",
+  "km_from_centre": 0.93,
+  "near_published": {
+   "metres": 70.6,
+   "id": "cmj_003",
+   "name": "The Plane of the Square Méquillet",
+   "species": "London Plane (Platanus x acerifolia)"
+  }
+ },
+ {
+  "fid": 27,
+  "name": "Paulownia impérial",
+  "species": "Paulownia",
+  "commune": "Colmar",
+  "latitude": 48.073024,
+  "longitude": 7.354558,
+  "girth_cm": 600,
+  "height_m": 18.0,
+  "age_text": "100 ans",
+  "register": "haut-rhin-arbres-remarquables",
+  "km_from_centre": 0.97
+ },
+ {
+  "fid": 28,
+  "name": "Platane Méquillet",
+  "species": "Platane",
+  "commune": "Colmar",
+  "latitude": 48.073148,
+  "longitude": 7.35176,
+  "girth_cm": 405,
+  "height_m": 30.0,
+  "age_text": "200 ans",
+  "register": "haut-rhin-arbres-remarquables",
+  "km_from_centre": 0.99,
+  "near_published": {
+   "metres": 0.0,
+   "id": "cmj_003",
+   "name": "The Plane of the Square Méquillet",
+   "species": "London Plane (Platanus x acerifolia)"
+  }
+ },
+ {
+  "fid": 26,
+  "name": "Hêtre pleureur",
+  "species": "Hêtre pleureur",
+  "commune": "Colmar",
+  "latitude": 48.072655,
+  "longitude": 7.363302,
+  "girth_cm": 349,
+  "height_m": 16.0,
+  "age_text": "150 ans",
+  "register": "haut-rhin-arbres-remarquables",
+  "km_from_centre": 1.16,
+  "near_published": {
+   "metres": 0.0,
+   "id": "cmj_004",
+   "name": "The Weeping Beech of Colmar",
+   "species": "Weeping Beech (Fagus sylvatica 'Pendula')"
+  }
+ }
+]

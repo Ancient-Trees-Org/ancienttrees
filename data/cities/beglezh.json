@@ -58,7 +58,8 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:-Quercus_robur_in_Begle%C5%BE_%28Q106523963%29_2.jpg",
         "status": "approved",
         "width": 3648,
-        "height": 2736
+        "height": 2736,
+        "taken_month": 1
       },
       "verified_sources": [
         "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=526",

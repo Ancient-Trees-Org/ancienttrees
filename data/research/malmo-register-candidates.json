@@ -1,0 +1,41 @@
+[
+ {
+  "register_id": "LstM.23856",
+  "species_sv": "alm",
+  "species": "Elm (Ulmus sp.)",
+  "girth_cm": 553,
+  "inventoried": "18991230",
+  "municipality": "Malmö",
+  "latitude": 55.594452,
+  "longitude": 12.975897,
+  "location_precision": "approximate",
+  "register": "sweden-skane-skyddsvarda-trad",
+  "km_from_centre": 3.92
+ },
+ {
+  "register_id": "LstM.39720",
+  "species_sv": "alm",
+  "species": "Elm (Ulmus sp.)",
+  "girth_cm": 531,
+  "inventoried": "18991230",
+  "municipality": "Malmö",
+  "latitude": 55.59412,
+  "longitude": 12.980205,
+  "location_precision": "approximate",
+  "register": "sweden-skane-skyddsvarda-trad",
+  "km_from_centre": 4.17
+ },
+ {
+  "register_id": "LstM.23536",
+  "species_sv": "bok",
+  "species": "Common Beech (Fagus sylvatica)",
+  "girth_cm": 511,
+  "inventoried": "18991230",
+  "municipality": "Malmö",
+  "latitude": 55.592145,
+  "longitude": 12.991613,
+  "location_precision": "approximate",
+  "register": "sweden-skane-skyddsvarda-trad",
+  "km_from_centre": 4.81
+ }
+]

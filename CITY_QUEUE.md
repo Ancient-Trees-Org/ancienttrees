@@ -204,26 +204,26 @@ so qa.py fails the deploy when the table and the json disagree.
 | # | city | score | demand | trees | photos | walks | register | target | basis |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | 1 | Barcelona | 89.27 | 346,477 | 58 | 24 | 6 | 179 | 60 | measured |
-| 2 | Charleston | 139.72 | 155,987 | 4 | 1 | - | - | 20 | measured |
-| 3 | Lisbon | 64.69 | 201,877 | 38 | 22 | 3 | 67 | 30 | measured |
-| 4 | Seville | 78.92 | 170,545 | 45 | 9 | 2 | - | 30 | measured |
-| 5 | Paris | 60.80 | 524,268 | 64 | 24 | 9 | 129 | 60 | measured |
+| 2 | Charleston | 147.48 | 155,987 | 4 | 1 | - | - | 20 | measured |
+| 3 | Lisbon | 63.39 | 201,877 | 38 | 22 | 3 | 67 | 30 | measured |
+| 4 | Seville | 75.04 | 170,545 | 45 | 9 | 2 | - | 30 | measured |
+| 5 | Paris | 60.80 | 524,268 | 64 | 24 | 9 | 196 | 60 | measured |
 | 6 | Malaga | 54.34 | 117,780 | 10 | 3 | 1 | - | 30 | measured |
-| 7 | London | 68.57 | 718,291 | 62 | 51 | 3 | - | 100 | measured |
-| 8 | Copenhagen | 76.33 | 218,621 | 65 | 60 | 8 | - | 30 | measured |
-| 9 | Kyoto | 46.57 | 142,353 | 23 | 15 | 3 | - | 60 | measured |
-| 10 | Palermo | 34.93 | 124,310 | 27 | 12 | 3 | 38 | 30 | measured |
+| 7 | Copenhagen | 76.33 | 218,621 | 65 | 60 | 8 | - | 30 | measured |
+| 8 | London | 65.98 | 718,291 | 62 | 51 | 3 | - | 100 | measured |
+| 9 | Palermo | 37.52 | 124,310 | 27 | 12 | 3 | 38 | 30 | measured |
+| 10 | Kyoto | 45.28 | 142,353 | 23 | 15 | 3 | - | 60 | measured |
 | 11 | Berlin | 42.69 | 412,181 | 63 | 48 | 5 | 195 | 60 | measured |
 | 12 | Amsterdam | 27.17 | 294,030 | 28 | 11 | 2 | 5488 | 30 | measured |
-| 13 | Munich | 28.46 | 224,067 | 62 | 32 | 8 | 75 | 60 | measured |
-| 14 | Venice | 21.99 | 267,527 | 13 | 5 | 2 | 4 | 30 | measured |
-| 15 | Tenerife | 24.58 | - | 10 | 7 | - | - | 30 | measured |
+| 13 | Venice | 23.29 | 267,527 | 13 | 5 | 2 | 4 | 30 | measured |
+| 14 | Munich | 27.17 | 224,067 | 62 | 31 | 8 | 75 | 60 | measured |
+| 15 | Tenerife | 25.87 | - | 10 | 7 | - | - | 30 | measured |
 | 16 | Florence | 15.52 | 184,099 | 29 | 4 | 1 | 27 | 30 | measured |
 | 17 | Porto | 15.52 | 120,415 | 32 | 15 | 3 | 40 | 30 | measured |
 | 18 | Madrid | 16.82 | 274,553 | 23 | 19 | 2 | - | 60 | measured |
 | 19 | Key West | 23.29 | - | 8 | 4 | 1 | 7 | 10 | measured |
 | 20 | Las Vegas | 23.29 | - | 13 | 6 | 2 | - | 30 | measured |
-| 21 | Melbourne | 15.52 | 267,898 | 29 | 16 | 3 | 381 | 100 | measured |
+| 21 | Melbourne | 15.52 | 267,898 | 30 | 17 | 3 | 380 | 100 | measured |
 | 22 | Edinburgh | 21.99 | 292,981 | 22 | 7 | 1 | - | 30 | measured |
 | 23 | Utrecht | 10.35 | 67,963 | 30 | 7 | 2 | 339 | 30 | measured |
 | 24 | Long Beach | 20.48 | - | - | - | - | - | 30 | predicted (travel demand) |
@@ -234,229 +234,229 @@ so qa.py fails the deploy when the table and the json disagree.
 | 29 | Des Moines | 18.11 | - | - | - | - | - | 20 | predicted (travel demand) |
 | 30 | Nice | 18.11 | 136,877 | 11 | 1 | 2 | - | 30 | measured |
 | 31 | Daytona Beach | 17.66 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 32 | New York | 15.52 | 1,124,326 | 103 | 22 | 8 | - | 100 | measured |
-| 33 | Huntsville | 15.35 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 34 | Saratoga Springs | 15.05 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 35 | West Palm Beach | 14.98 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 36 | Saint Petersburg | 14.83 | - | - | - | - | - | 100 | predicted (travel demand) |
-| 37 | Fukuoka | 9.06 | 77,485 | 20 | 13 | 2 | - | 60 | measured |
-| 38 | Canberra | 9.06 | - | 8 | 1 | 1 | 132 | 30 | measured |
-| 39 | Oslo | 11.64 | 181,113 | 10 | 8 | 1 | - | 30 | measured |
-| 40 | Detroit | 12.53 | - | - | - | - | - | 30 | predicted (travel demand) |
-| 41 | Glasgow | 11.64 | 253,705 | 11 | 5 | 1 | - | 30 | measured |
-| 42 | Reykjavik | 10.35 | 166,789 | 4 | 3 | 1 | - | 20 | measured |
+| 32 | Oslo | 11.64 | 181,113 | 13 | 11 | 2 | 1481 | 30 | measured |
+| 33 | New York | 15.52 | 1,124,326 | 103 | 22 | 8 | - | 100 | measured |
+| 34 | Huntsville | 15.35 | - | - | - | - | - | 20 | predicted (travel demand) |
+| 35 | Saratoga Springs | 15.05 | - | - | - | - | - | 10 | predicted (travel demand) |
+| 36 | West Palm Beach | 14.98 | - | - | - | - | - | 20 | predicted (travel demand) |
+| 37 | Saint Petersburg | 14.83 | - | - | - | - | - | 100 | predicted (travel demand) |
+| 38 | Fukuoka | 9.06 | 77,485 | 20 | 13 | 2 | - | 60 | measured |
+| 39 | Canberra | 9.06 | - | 8 | 1 | 1 | 132 | 30 | measured |
+| 40 | Palma de Mallorca | 7.76 | 84,075 | 6 | 2 | 1 | 8 | 30 | measured |
+| 41 | Detroit | 12.53 | - | - | - | - | - | 30 | predicted (travel demand) |
+| 42 | Glasgow | 11.64 | 253,705 | 11 | 5 | 1 | - | 30 | measured |
 | 43 | Tokyo | 6.47 | 394,702 | 29 | 20 | 1 | 6 | 100 | measured |
 | 44 | Portland | 7.76 | 217,222 | 33 | 1 | 3 | 306 | 30 | measured |
 | 45 | Dublin | 6.56 | 240,850 | 20 | 4 | 2 | 12 | 30 | published, never ranked (may be uncrawled) |
-| 46 | Jerusalem | 11.17 | 314,788 | - | - | - | - | 60 | predicted (travel demand) |
-| 47 | Dubai | 11.02 | 334,167 | - | - | - | - | 60 | predicted (travel demand) |
-| 48 | Palma de Mallorca | 6.47 | 84,075 | 6 | 2 | 1 | 8 | 30 | measured |
+| 46 | Reykjavik | 10.35 | 166,789 | 6 | 4 | 1 | - | 20 | measured |
+| 47 | Jerusalem | 11.17 | 314,788 | 5 | 2 | - | - | 60 | predicted (travel demand) |
+| 48 | Dubai | 11.02 | 334,167 | 1 | 1 | - | - | 60 | predicted (travel demand) |
 | 49 | Jersey City | 10.08 | - | - | - | - | - | 30 | predicted (travel demand) |
 | 50 | Montreal | 10.35 | 315,322 | 14 | 2 | 2 | - | 60 | measured |
 | 51 | San Diego | 10.35 | 214,939 | 15 | 3 | 2 | - | 60 | measured |
-| 52 | Rome | 5.17 | 358,876 | 35 | 18 | 3 | 31 | 60 | measured |
+| 52 | Rome | 5.17 | 358,876 | 35 | 20 | 3 | 31 | 60 | measured |
 | 53 | Anchorage | 10.25 | - | - | - | - | - | 30 | predicted (travel demand) |
 | 54 | Raleigh | 10.07 | - | - | - | - | - | 30 | predicted (travel demand) |
 | 55 | Dresden | 6.47 | 113,624 | 32 | 17 | 1 | - | 30 | measured |
 | 56 | El Paso | 9.70 | - | - | - | - | - | 30 | predicted (travel demand) |
 | 57 | Santorini | 9.63 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 58 | Winnipeg | 9.21 | - | - | - | - | - | 30 | predicted (travel demand) |
-| 59 | Singapore | 6.12 | 967,821 | 34 | 7 | 3 | 165 | 100 | published, never ranked (may be uncrawled) |
-| 60 | Manchester | 9.06 | 316,438 | 5 | 1 | - | - | 30 | measured |
-| 61 | Tampere | 8.78 | - | - | - | - | - | 30 | predicted (travel demand) |
-| 62 | Lausanne | 7.76 | 68,242 | 8 | 3 | 1 | - | 20 | measured |
-| 63 | Nijmegen | 3.88 | 42,338 | 20 | 1 | 3 | 159 | 20 | measured |
-| 64 | Trieste | 3.88 | 117,233 | 36 | 6 | 3 | 43 | 20 | measured |
-| 65 | Luang Prabang | 7.49 | 24,534 | - | - | - | - | 20 | predicted (travel demand) |
-| 66 | Los Angeles | 7.20 | 665,559 | 21 | 7 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 67 | Gyeongju | 6.94 | 30,260 | - | - | - | - | 20 | predicted (travel demand) |
-| 68 | Siena | 4.62 | 57,436 | - | - | - | - | 20 | predicted (travel demand) |
-| 69 | Split | 6.47 | 132,399 | 6 | 4 | 1 | 2 | 20 | measured |
-| 70 | Sydney | 6.47 | 305,304 | 23 | 10 | 2 | - | 100 | measured |
-| 71 | Prague | 4.38 | 303,350 | 30 | 7 | 4 | 31 | 60 | published, never ranked (may be uncrawled) |
-| 72 | Zagreb | 6.42 | 122,890 | - | - | - | - | 30 | predicted (travel demand) |
-| 73 | Seattle | 6.22 | 398,724 | 30 | 2 | 4 | - | 30 | published, never ranked (may be uncrawled) |
-| 74 | Bogota | 6.39 | 1,623 | - | - | - | - | 100 | predicted (travel demand) |
-| 75 | Funchal | 3.77 | 174,351 | - | - | - | - | 20 | predicted (travel demand) |
-| 76 | Hawaii | 6.19 | - | 8 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 77 | Dallas | 6.15 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 78 | Houston | 6.11 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 79 | Toronto | 5.96 | 411,011 | 14 | 5 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 80 | San Francisco | 4.04 | 361,111 | 11 | 1 | 1 | 26 | 30 | published, never ranked (may be uncrawled) |
-| 81 | Geneva | 3.88 | 162,269 | 21 | 8 | 4 | 131 | 20 | measured |
-| 82 | Alice Springs | 5.71 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 83 | Jacksonville | 5.69 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
-| 84 | Vilnius | 3.70 | 113,188 | 12 | 2 | 1 | 34 | 30 | published, never ranked (may be uncrawled) |
-| 85 | Avignon | 5.54 | 64,047 | - | - | - | - | 20 | predicted (travel demand) |
+| 58 | Bogota | 6.39 | 1,623 | - | - | - | 26 | 100 | predicted (travel demand) |
+| 59 | Winnipeg | 9.21 | - | 5 | - | 1 | - | 30 | predicted (travel demand) |
+| 60 | Singapore | 6.12 | 967,821 | 34 | 14 | 3 | 165 | 100 | published, never ranked (may be uncrawled) |
+| 61 | Manchester | 9.06 | 316,438 | 7 | 2 | - | - | 30 | measured |
+| 62 | Tampere | 8.78 | - | 1 | - | - | - | 30 | predicted (travel demand) |
+| 63 | Avignon | 5.54 | 64,047 | 2 | - | - | 31 | 20 | predicted (travel demand) |
+| 64 | Lausanne | 7.76 | 68,242 | 8 | 3 | 1 | - | 20 | measured |
+| 65 | Nijmegen | 3.88 | 42,338 | 20 | 1 | 3 | 159 | 20 | measured |
+| 66 | Trieste | 3.88 | 117,233 | 36 | 6 | 3 | 43 | 20 | measured |
+| 67 | Luang Prabang | 7.49 | 24,534 | - | - | - | - | 20 | predicted (travel demand) |
+| 68 | Los Angeles | 7.20 | 665,559 | 21 | 7 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 69 | Gyeongju | 6.94 | 30,260 | - | - | - | - | 20 | predicted (travel demand) |
+| 70 | Siena | 4.62 | 57,436 | - | - | - | - | 20 | predicted (travel demand) |
+| 71 | Split | 6.47 | 132,399 | 6 | 4 | 1 | 2 | 20 | measured |
+| 72 | Sydney | 6.47 | 305,304 | 23 | 10 | 2 | - | 100 | measured |
+| 73 | Prague | 4.38 | 303,350 | 30 | 7 | 4 | 31 | 60 | published, never ranked (may be uncrawled) |
+| 74 | Zagreb | 6.42 | 122,890 | - | - | - | - | 30 | predicted (travel demand) |
+| 75 | Seattle | 6.22 | 398,724 | 30 | 2 | 4 | - | 30 | published, never ranked (may be uncrawled) |
+| 76 | Funchal | 3.77 | 174,351 | - | - | - | - | 20 | predicted (travel demand) |
+| 77 | Hawaii | 6.19 | - | 8 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 78 | Dallas | 6.15 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 79 | Houston | 6.11 | - | 12 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 80 | Toronto | 5.96 | 411,011 | 14 | 5 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 81 | San Francisco | 4.04 | 361,111 | 11 | 1 | 1 | 26 | 30 | published, never ranked (may be uncrawled) |
+| 82 | Geneva | 3.88 | 162,269 | 28 | 9 | 4 | 129 | 20 | measured |
+| 83 | Alice Springs | 5.71 | - | - | - | - | - | 10 | predicted (travel demand) |
+| 84 | Jacksonville | 5.69 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 85 | Vilnius | 3.70 | 113,188 | 12 | 2 | 1 | 34 | 30 | published, never ranked (may be uncrawled) |
 | 86 | Phuket | 5.46 | 5,487 | - | - | - | - | 30 | predicted (travel demand) |
 | 87 | Spokane | 3.92 | - | 18 | - | 2 | 18 | 20 | published, never ranked (may be uncrawled) |
 | 88 | Rovaniemi | 5.38 | - | - | - | - | - | 20 | predicted (travel demand) |
 | 89 | Aarhus | 5.23 | 52,722 | 7 | 1 | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 90 | Lagos | 3.43 | 34,452 | - | - | - | - | 100 | predicted (travel demand) |
 | 91 | Kansas City | 5.26 | - | 5 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 92 | Asheville | 5.22 | - | 4 | - | - | - | 20 | published, never ranked (may be uncrawled) |
-| 93 | Leiden | 2.59 | 33,227 | 19 | 6 | 1 | 129 | 20 | measured |
-| 94 | Bristol | 5.17 | 163,983 | 27 | 13 | 3 | - | 30 | measured |
-| 95 | Lund | 5.14 | - | - | - | - | - | 20 | predicted (travel demand) |
-| 96 | Kobe | 3.40 | 54,798 | - | - | - | - | 60 | predicted (travel demand) |
-| 97 | Boise | 5.07 | - | 4 | 1 | 1 | - | 20 | published, never ranked (may be uncrawled) |
-| 98 | Heraklion | 4.96 | 66,359 | - | - | - | - | 20 | predicted (travel demand) |
-| 99 | Marseille | 4.96 | 182,033 | - | - | - | - | 30 | predicted (travel demand) |
-| 100 | Fort Lauderdale | 4.61 | - | 18 | 3 | 1 | 2 | 20 | published, never ranked (may be uncrawled) |
-| 101 | Brisbane | 3.18 | 162,602 | 23 | 5 | 2 | 186 | 60 | published, never ranked (may be uncrawled) |
-| 102 | Lexington | 4.56 | - | 1 | - | - | - | 30 | published, never ranked (may be uncrawled) |
-| 103 | Ho Chi Minh City | 4.70 | 193,859 | 1 | - | - | - | 100 | published, never ranked (may be uncrawled) |
-| 104 | Oakland | 4.70 | - | 4 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
-| 105 | Indianapolis | 4.57 | - | 5 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
-| 106 | Boston | 4.28 | 385,902 | 39 | 11 | 4 | - | 30 | published, never ranked (may be uncrawled) |
-| 107 | Valencia | 2.21 | 162,209 | 31 | 4 | 2 | 350 | 30 | published, never ranked (may be uncrawled) |
-| 108 | Tasmania | 4.41 | - | - | - | - | - | 30 | predicted (travel demand) |
-| 109 | Verona | 2.59 | 77,646 | 11 | 6 | 1 | 3 | 30 | measured |
-| 110 | Ravenna | 2.77 | 86,471 | - | - | - | 1 | 20 | predicted (travel demand) |
-| 111 | Sofia | 2.81 | 138,710 | 4 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 112 | San Sebastian | 2.80 | 367 | - | - | - | - | 20 | predicted (travel demand) |
-| 113 | Chattanooga | 4.17 | - | 2 | - | - | - | 20 | published, never ranked (may be uncrawled) |
-| 114 | Tel Aviv | 4.09 | 177,885 | - | - | - | - | 30 | predicted (travel demand) |
-| 115 | Interlaken | 4.06 | 24,936 | - | - | - | - | 10 | predicted (travel demand) |
-| 116 | Brussels | 2.70 | 176,863 | 36 | 11 | 3 | 436 | 60 | published, never ranked (may be uncrawled) |
-| 117 | Washington DC | 3.68 | 606,731 | 36 | 9 | 4 | - | 30 | published, never ranked (may be uncrawled) |
-| 118 | Santa Cruz | 4.01 | - | 2 | 1 | - | - | 10 | published, never ranked (may be uncrawled) |
-| 119 | Eindhoven | 1.99 | - | 17 | - | 3 | 195 | 20 | published, never ranked (may be uncrawled) |
-| 120 | Athens | 3.88 | 235,429 | 13 | 8 | 2 | - | 30 | measured |
-| 121 | Osaka | 2.54 | 163,112 | 6 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 122 | Brighton | 3.88 | 114,108 | 9 | 4 | 1 | - | 20 | measured |
-| 123 | Frankfurt | 2.59 | 150,379 | 28 | 13 | 1 | - | 30 | measured |
-| 124 | Gdansk | 2.59 | 4,908 | 11 | 6 | 1 | 305 | 30 | measured |
-| 125 | Pittsburgh | 3.80 | - | 12 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 126 | Strasbourg | 2.59 | 154,700 | 10 | 2 | 2 | 66 | 30 | measured |
-| 127 | Vienna | 2.59 | 283,090 | 62 | 13 | 7 | 365 | 60 | measured |
-| 128 | Salt Lake City | 2.58 | - | 20 | 4 | 2 | 29 | 20 | published, never ranked (may be uncrawled) |
-| 129 | Kuala Lumpur | 3.80 | 191,800 | - | - | - | - | 100 | predicted (travel demand) |
-| 130 | Bratislava | 2.49 | 132,162 | 7 | 1 | 1 | 26 | 30 | published, never ranked (may be uncrawled) |
-| 131 | St. Louis | 3.70 | - | 6 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 132 | Kauai | 3.67 | - | 9 | 1 | 1 | - | 20 | published, never ranked (may be uncrawled) |
-| 133 | Bangkok | 3.32 | 222,206 | 6 | 1 | 1 | 5 | 100 | published, never ranked (may be uncrawled) |
-| 134 | Monterey | 3.64 | - | 3 | 1 | - | - | 10 | published, never ranked (may be uncrawled) |
-| 135 | Bari | 2.16 | 86,456 | 5 | 1 | - | 8 | 30 | published, never ranked (may be uncrawled) |
-| 136 | Rotterdam | 1.81 | 104,938 | 19 | 4 | 2 | 83 | 30 | published, never ranked (may be uncrawled) |
-| 137 | Tampa | 3.52 | - | 1 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
-| 138 | Montpellier | 3.47 | 64,238 | - | - | - | - | 30 | predicted (travel demand) |
-| 139 | Rhodes | 3.42 | 127,205 | - | - | - | - | 20 | predicted (travel demand) |
-| 140 | Cincinnati | 3.33 | - | 8 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 141 | San Antonio | 3.32 | - | 5 | 1 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 142 | Girona | 1.97 | 51,072 | 7 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
-| 143 | Chania | 3.30 | 47,379 | - | - | - | - | 20 | predicted (travel demand) |
-| 144 | Fort Worth | 3.28 | - | 29 | - | 2 | - | 30 | published, never ranked (may be uncrawled) |
-| 145 | Hilo | 3.27 | - | 9 | - | 2 | - | 10 | published, never ranked (may be uncrawled) |
-| 146 | Delhi | 3.26 | 225,133 | 2 | 2 | - | - | 10 | published, never ranked (may be uncrawled) |
-| 147 | Lansing | 3.25 | - | 2 | - | - | - | 20 | published, never ranked (may be uncrawled) |
+| 92 | Lund | 5.14 | - | 2 | - | - | 1 | 20 | predicted (travel demand) |
+| 93 | Asheville | 5.22 | - | 4 | - | - | - | 20 | published, never ranked (may be uncrawled) |
+| 94 | Leiden | 2.59 | 33,227 | 19 | 6 | 1 | 129 | 20 | measured |
+| 95 | Kobe | 3.40 | 54,798 | - | - | - | - | 60 | predicted (travel demand) |
+| 96 | Boise | 5.07 | - | 4 | 1 | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 97 | Heraklion | 4.96 | 66,359 | - | - | - | - | 20 | predicted (travel demand) |
+| 98 | Marseille | 4.96 | 182,033 | - | - | - | - | 30 | predicted (travel demand) |
+| 99 | Fort Lauderdale | 4.61 | - | 18 | 3 | 1 | 2 | 20 | published, never ranked (may be uncrawled) |
+| 100 | Brisbane | 3.18 | 162,602 | 23 | 5 | 2 | 186 | 60 | published, never ranked (may be uncrawled) |
+| 101 | Lexington | 4.56 | - | 1 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 102 | Ho Chi Minh City | 4.70 | 193,859 | 1 | - | - | - | 100 | published, never ranked (may be uncrawled) |
+| 103 | Oakland | 4.70 | - | 4 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 104 | Indianapolis | 4.57 | - | 5 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 105 | Boston | 4.28 | 385,902 | 39 | 11 | 4 | - | 30 | published, never ranked (may be uncrawled) |
+| 106 | Valencia | 2.21 | 162,209 | 31 | 4 | 2 | 350 | 30 | published, never ranked (may be uncrawled) |
+| 107 | Tasmania | 4.41 | - | - | - | - | - | 30 | predicted (travel demand) |
+| 108 | Verona | 2.59 | 77,646 | 11 | 6 | 1 | 3 | 30 | measured |
+| 109 | Ravenna | 2.77 | 86,471 | - | - | - | 1 | 20 | predicted (travel demand) |
+| 110 | Sofia | 2.81 | 138,710 | 5 | 1 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 111 | San Sebastian | 2.80 | 367 | - | - | - | - | 20 | predicted (travel demand) |
+| 112 | Chattanooga | 4.17 | - | 2 | - | - | - | 20 | published, never ranked (may be uncrawled) |
+| 113 | Tel Aviv | 4.09 | 177,885 | 6 | 3 | - | - | 30 | predicted (travel demand) |
+| 114 | Interlaken | 4.06 | 24,936 | - | - | - | - | 10 | predicted (travel demand) |
+| 115 | Brussels | 2.70 | 176,863 | 36 | 11 | 3 | 436 | 60 | published, never ranked (may be uncrawled) |
+| 116 | Washington DC | 3.68 | 606,731 | 36 | 9 | 4 | - | 30 | published, never ranked (may be uncrawled) |
+| 117 | Santa Cruz | 4.01 | - | 2 | 1 | - | - | 10 | published, never ranked (may be uncrawled) |
+| 118 | Eindhoven | 1.99 | - | 17 | - | 3 | 195 | 20 | published, never ranked (may be uncrawled) |
+| 119 | Athens | 3.88 | 235,429 | 13 | 8 | 2 | - | 30 | measured |
+| 120 | Osaka | 2.54 | 163,112 | 6 | - | - | - | 60 | published, never ranked (may be uncrawled) |
+| 121 | Brighton | 3.88 | 114,108 | 9 | 4 | 1 | - | 20 | measured |
+| 122 | Frankfurt | 2.59 | 150,379 | 28 | 13 | 1 | - | 30 | measured |
+| 123 | Gdansk | 2.59 | 4,908 | 11 | 6 | 1 | 305 | 30 | measured |
+| 124 | Pittsburgh | 3.80 | - | 12 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 125 | Strasbourg | 2.59 | 154,700 | 10 | 2 | 2 | 66 | 30 | measured |
+| 126 | Vienna | 2.59 | 283,090 | 62 | 13 | 7 | 365 | 60 | measured |
+| 127 | Salt Lake City | 2.58 | - | 20 | 4 | 2 | 29 | 20 | published, never ranked (may be uncrawled) |
+| 128 | Kuala Lumpur | 3.80 | 191,800 | - | - | - | - | 100 | predicted (travel demand) |
+| 129 | Bratislava | 2.49 | 132,162 | 7 | 1 | 1 | 26 | 30 | published, never ranked (may be uncrawled) |
+| 130 | St. Louis | 3.70 | - | 6 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 131 | Kauai | 3.67 | - | 9 | 1 | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 132 | Bangkok | 3.32 | 222,206 | 7 | 2 | 1 | 5 | 100 | published, never ranked (may be uncrawled) |
+| 133 | Monterey | 3.64 | - | 3 | 1 | - | - | 10 | published, never ranked (may be uncrawled) |
+| 134 | Bari | 2.16 | 86,456 | 5 | 1 | - | 8 | 30 | published, never ranked (may be uncrawled) |
+| 135 | Rotterdam | 1.81 | 104,938 | 19 | 4 | 2 | 83 | 30 | published, never ranked (may be uncrawled) |
+| 136 | Tampa | 3.52 | - | 1 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 137 | Montpellier | 3.47 | 64,238 | - | - | - | - | 30 | predicted (travel demand) |
+| 138 | Rhodes | 3.42 | 127,205 | - | - | - | - | 20 | predicted (travel demand) |
+| 139 | Cincinnati | 3.33 | - | 8 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 140 | San Antonio | 3.32 | - | 5 | 1 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 141 | Girona | 1.97 | 51,072 | 7 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
+| 142 | Chania | 3.30 | 47,379 | - | - | - | - | 20 | predicted (travel demand) |
+| 143 | Fort Worth | 3.28 | - | 29 | - | 2 | - | 30 | published, never ranked (may be uncrawled) |
+| 144 | Hilo | 3.27 | - | 9 | - | 2 | - | 10 | published, never ranked (may be uncrawled) |
+| 145 | Delhi | 3.26 | 225,133 | 2 | 2 | - | - | 10 | published, never ranked (may be uncrawled) |
+| 146 | Lansing | 3.25 | - | 2 | - | - | - | 20 | published, never ranked (may be uncrawled) |
+| 147 | Malmo | 3.07 | 103,940 | - | - | - | 3 | 30 | predicted (travel demand) |
 | 148 | Santiago | 3.25 | 111,647 | - | - | - | - | 100 | predicted (travel demand) |
 | 149 | Leipzig | 2.15 | 121,319 | 31 | 19 | 4 | - | 30 | published, never ranked (may be uncrawled) |
 | 150 | Sarajevo | 3.15 | 205,074 | - | - | - | - | 30 | predicted (travel demand) |
-| 151 | Krakow | 2.09 | 140,824 | 41 | 15 | 4 | 190 | 30 | published, never ranked (may be uncrawled) |
+| 151 | Krakow | 2.09 | 140,824 | 41 | 23 | 4 | 190 | 30 | published, never ranked (may be uncrawled) |
 | 152 | Miami | 2.37 | 278,558 | 19 | 1 | 2 | 15 | 30 | published, never ranked (may be uncrawled) |
-| 153 | Malmo | 3.07 | 103,940 | - | - | - | - | 30 | predicted (travel demand) |
-| 154 | Lille | 3.06 | 73,435 | - | - | - | - | 20 | predicted (travel demand) |
-| 155 | Cologne | 3.04 | 191,812 | 5 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 156 | Ljubljana | 2.98 | 125,046 | 4 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 157 | Tulsa | 3.01 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
-| 158 | Corsica | 3.00 | - | - | - | - | - | 30 | predicted (travel demand) |
-| 159 | Stuttgart | 2.59 | 112,789 | 15 | 7 | 1 | - | 30 | measured |
-| 160 | Mechelen | 2.93 | 20,707 | - | - | - | - | 20 | predicted (travel demand) |
-| 161 | The Hague | 1.49 | 236,723 | 26 | 4 | 5 | 166 | 30 | published, never ranked (may be uncrawled) |
-| 162 | Turin | 1.49 | 147,456 | 12 | 11 | 2 | 30 | 30 | published, never ranked (may be uncrawled) |
-| 163 | Chiang Mai | 2.85 | 66,541 | 4 | 4 | - | 2 | 60 | published, never ranked (may be uncrawled) |
-| 164 | Denver | 2.91 | - | 2 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
-| 165 | Nuremberg | 1.94 | 161,614 | 20 | 8 | 2 | 37 | 30 | published, never ranked (may be uncrawled) |
-| 166 | Bilbao | 1.93 | 133,133 | 4 | 4 | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 167 | Philadelphia | 2.67 | 405,294 | 15 | 6 | - | - | 60 | published, never ranked (may be uncrawled) |
-| 168 | Ottawa | 1.91 | - | 27 | 2 | 3 | 122 | 60 | published, never ranked (may be uncrawled) |
-| 169 | Chicago | 2.59 | 485,769 | 57 | 4 | 7 | 4 | 60 | measured |
-| 170 | San Jose | 2.85 | - | 2 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 171 | Groningen | 1.42 | 31,401 | 17 | 4 | 2 | 76 | 20 | published, never ranked (may be uncrawled) |
-| 172 | Helsinki | 2.25 | 148,908 | 12 | 3 | 1 | 13 | 30 | published, never ranked (may be uncrawled) |
-| 173 | Poznan | 1.89 | 65,666 | 10 | - | 1 | 397 | 30 | published, never ranked (may be uncrawled) |
-| 174 | Sacramento | 2.83 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 153 | Lille | 3.06 | 73,435 | - | - | - | - | 20 | predicted (travel demand) |
+| 154 | Cologne | 3.04 | 191,812 | 5 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 155 | Ljubljana | 2.98 | 125,046 | 7 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 156 | Tulsa | 3.01 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 157 | Corsica | 3.00 | - | - | - | - | - | 30 | predicted (travel demand) |
+| 158 | Stuttgart | 2.59 | 112,789 | 15 | 7 | 1 | - | 30 | measured |
+| 159 | Mechelen | 2.93 | 20,707 | - | - | - | - | 20 | predicted (travel demand) |
+| 160 | The Hague | 1.49 | 236,723 | 27 | 4 | 5 | 166 | 30 | published, never ranked (may be uncrawled) |
+| 161 | Turin | 1.49 | 147,456 | 12 | 11 | 2 | 30 | 30 | published, never ranked (may be uncrawled) |
+| 162 | Chiang Mai | 2.85 | 66,541 | 4 | 4 | - | 2 | 60 | published, never ranked (may be uncrawled) |
+| 163 | Denver | 2.91 | - | 2 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 164 | Nuremberg | 1.94 | 161,614 | 20 | 8 | 2 | 37 | 30 | published, never ranked (may be uncrawled) |
+| 165 | Bilbao | 1.93 | 133,133 | 4 | 4 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 166 | Philadelphia | 2.67 | 405,294 | 15 | 6 | - | - | 60 | published, never ranked (may be uncrawled) |
+| 167 | Ottawa | 1.91 | - | 27 | 2 | 3 | 122 | 60 | published, never ranked (may be uncrawled) |
+| 168 | Chicago | 2.59 | 485,769 | 57 | 4 | 7 | 4 | 60 | measured |
+| 169 | San Jose | 2.85 | - | 2 | - | - | - | 60 | published, never ranked (may be uncrawled) |
+| 170 | Groningen | 1.42 | 31,401 | 17 | 4 | 2 | 76 | 20 | published, never ranked (may be uncrawled) |
+| 171 | Helsinki | 2.25 | 148,908 | 12 | 3 | 1 | 13 | 30 | published, never ranked (may be uncrawled) |
+| 172 | Poznan | 1.89 | 65,666 | 10 | 3 | 1 | 397 | 30 | published, never ranked (may be uncrawled) |
+| 173 | Sacramento | 2.83 | - | 2 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 174 | Bern | 2.51 | 90,627 | 5 | - | - | - | 20 | predicted (travel demand) |
 | 175 | Milwaukee | 2.66 | - | 6 | - | 1 | 2 | 30 | published, never ranked (may be uncrawled) |
-| 176 | Bled | 2.72 | 13,126 | - | - | - | - | 10 | predicted (travel demand) |
-| 177 | Freiburg | 2.59 | 92,752 | 8 | 2 | 1 | - | 20 | measured |
-| 178 | Hamburg | 2.59 | 191,221 | 7 | 6 | 2 | - | 60 | measured |
-| 179 | Maastricht | 1.34 | 47,763 | 15 | 1 | 1 | 135 | 20 | published, never ranked (may be uncrawled) |
-| 180 | Seoul | 2.41 | 206,265 | 9 | 6 | - | - | 100 | published, never ranked (may be uncrawled) |
-| 181 | Oahu | 2.61 | - | 32 | 3 | 4 | - | 30 | published, never ranked (may be uncrawled) |
-| 182 | Birmingham | 2.59 | - | 1 | 1 | - | - | 60 | measured |
-| 183 | Mexico City | 2.49 | 566,583 | 10 | 3 | - | - | 100 | published, never ranked (may be uncrawled) |
-| 184 | Cartagena | 2.58 | 65,066 | - | - | - | - | 30 | predicted (travel demand) |
-| 185 | Naples | 1.29 | 198,913 | 35 | 7 | 4 | 46 | 30 | measured |
-| 186 | Atlanta | 2.57 | - | 13 | 2 | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 187 | Padua | 1.36 | 54,592 | 14 | 8 | 1 | 12 | 20 | published, never ranked (may be uncrawled) |
-| 188 | Budapest | 2.42 | 283,807 | 16 | 6 | 3 | - | 60 | published, never ranked (may be uncrawled) |
-| 189 | Bern | 2.51 | 90,627 | - | - | - | - | 20 | predicted (travel demand) |
-| 190 | Bali | 2.49 | - | 5 | 1 | - | - | 60 | published, never ranked (may be uncrawled) |
-| 191 | Valletta | 2.45 | 84,342 | - | - | - | - | 10 | predicted (travel demand) |
-| 192 | Cleveland | 2.44 | - | 5 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 193 | Faro | 1.62 | 55,645 | - | - | - | - | 20 | predicted (travel demand) |
-| 194 | Tallinn | 1.62 | 124,888 | 9 | 2 | 2 | 42 | 30 | published, never ranked (may be uncrawled) |
-| 195 | Vancouver | 2.37 | 351,552 | 13 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 196 | Capri | 1.60 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 197 | Lyon | 1.60 | 136,951 | 34 | 5 | 6 | 178 | 30 | published, never ranked (may be uncrawled) |
-| 198 | Zurich | 1.59 | 140,788 | 14 | 1 | 2 | 26 | 30 | published, never ranked (may be uncrawled) |
-| 199 | Brno | 1.58 | 63,714 | 8 | 2 | 2 | 34 | 30 | published, never ranked (may be uncrawled) |
-| 200 | Kilkenny | 1.55 | 34,550 | - | - | - | - | 10 | predicted (travel demand) |
-| 201 | Cusco | 2.35 | 87,732 | - | - | - | - | 30 | predicted (travel demand) |
-| 202 | Limerick | 1.57 | 90,379 | - | - | - | - | 20 | predicted (travel demand) |
-| 203 | Edmonton | 2.34 | - | 1 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 204 | Trier | 1.56 | 69,369 | - | - | - | 154 | 20 | predicted (travel demand) |
-| 205 | Turku | 2.31 | - | 1 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
-| 206 | Aix-en-Provence | 2.26 | 64,524 | - | - | - | - | 20 | predicted (travel demand) |
-| 207 | Pisa | 1.46 | 52,174 | 4 | - | - | - | 20 | published, never ranked (may be uncrawled) |
-| 208 | Gothenburg | 1.49 | 119,991 | 5 | 1 | 1 | 88 | 30 | published, never ranked (may be uncrawled) |
-| 209 | Nashville | 2.23 | - | 9 | 3 | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 210 | New Orleans | 2.21 | 256,232 | 10 | 10 | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 211 | Istanbul | 1.90 | 333,027 | 26 | 20 | 2 | - | 100 | published, never ranked (may be uncrawled) |
-| 212 | Hanoi | 2.15 | 117,396 | 3 | 1 | - | - | 100 | published, never ranked (may be uncrawled) |
-| 213 | Ann Arbor | 2.14 | - | 3 | - | 1 | - | 20 | published, never ranked (may be uncrawled) |
-| 214 | Cairo | 2.09 | 176,137 | 1 | 1 | - | - | 100 | published, never ranked (may be uncrawled) |
-| 215 | Taipei | 2.09 | 143,193 | 4 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 216 | Adelaide | 2.04 | 139,166 | 14 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 217 | Hiroshima | 1.39 | 129,791 | 33 | 6 | 2 | - | 60 | published, never ranked (may be uncrawled) |
-| 218 | Salamanca | 1.37 | 47,897 | 4 | 1 | 1 | 1 | 20 | published, never ranked (may be uncrawled) |
-| 219 | La Gomera | 1.37 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 220 | Tilburg | 1.03 | - | 17 | - | 3 | 86 | 20 | published, never ranked (may be uncrawled) |
-| 221 | Granada | 1.29 | 86,361 | 13 | 5 | 2 | 4 | 20 | measured |
-| 222 | Yakushima | 1.29 | - | 4 | 2 | - | 1 | 10 | measured |
-| 223 | Ischia | 1.32 | - | - | - | - | 2 | 20 | predicted (travel demand) |
-| 224 | Alkmaar | 1.01 | - | 11 | - | 2 | 79 | 20 | published, never ranked (may be uncrawled) |
-| 225 | Cadiz | 1.29 | 79,226 | 5 | 4 | 1 | - | 20 | measured |
-| 226 | Albuquerque | 1.96 | - | 1 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
-| 227 | Izmir | 1.88 | 69,826 | - | - | - | - | 60 | predicted (travel demand) |
-| 228 | Potsdam | 1.29 | 51,727 | 18 | 9 | 3 | 16 | 20 | measured |
-| 229 | Stockholm | 1.29 | 188,184 | 18 | 5 | 1 | 595 | 30 | measured |
-| 230 | Syracuse | 1.29 | 102,833 | 1 | 1 | - | - | 20 | measured |
-| 231 | Warsaw | 1.29 | 197,929 | 38 | 15 | 4 | 1409 | 60 | measured |
-| 232 | Como | 0.96 | 82,645 | 9 | 3 | 1 | 23 | 20 | published, never ranked (may be uncrawled) |
-| 233 | Wroclaw | 1.27 | 123,894 | 5 | 1 | 1 | 121 | 30 | published, never ranked (may be uncrawled) |
-| 234 | Buenos Aires | 1.83 | 333,331 | 5 | 2 | - | - | 60 | published, never ranked (may be uncrawled) |
-| 235 | Minneapolis | 1.88 | - | 4 | - | - | - | 30 | published, never ranked (may be uncrawled) |
-| 236 | Hilversum | 0.93 | - | 6 | 5 | 1 | 122 | 20 | published, never ranked (may be uncrawled) |
-| 237 | Bucharest | 1.84 | 136,836 | 4 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
-| 238 | Hobart | 1.23 | 81,734 | 11 | 4 | 2 | 455 | 20 | published, never ranked (may be uncrawled) |
-| 239 | Bergen | 1.83 | 82,940 | 1 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 176 | Bergen | 1.83 | 82,940 | 8 | - | 1 | 146 | 30 | published, never ranked (may be uncrawled) |
+| 177 | Buenos Aires | 1.83 | 333,331 | 41 | 5 | 6 | 288 | 60 | published, never ranked (may be uncrawled) |
+| 178 | Cartagena | 2.58 | 65,066 | 2 | - | - | 3 | 30 | predicted (travel demand) |
+| 179 | Bled | 2.72 | 13,126 | 1 | - | - | - | 10 | predicted (travel demand) |
+| 180 | Freiburg | 2.59 | 92,752 | 8 | 2 | 1 | - | 20 | measured |
+| 181 | Hamburg | 2.59 | 191,221 | 7 | 6 | 2 | - | 60 | measured |
+| 182 | Maastricht | 1.34 | 47,763 | 15 | 1 | 1 | 135 | 20 | published, never ranked (may be uncrawled) |
+| 183 | Seoul | 2.41 | 206,265 | 18 | 9 | 2 | - | 100 | published, never ranked (may be uncrawled) |
+| 184 | Oahu | 2.61 | - | 32 | 3 | 4 | - | 30 | published, never ranked (may be uncrawled) |
+| 185 | Birmingham | 2.59 | - | 6 | 1 | - | - | 60 | measured |
+| 186 | Bristol | 2.59 | 163,983 | 27 | 13 | 3 | - | 30 | measured |
+| 187 | Mexico City | 2.49 | 566,583 | 14 | 4 | 1 | - | 100 | published, never ranked (may be uncrawled) |
+| 188 | Naples | 1.29 | 198,913 | 35 | 7 | 4 | 46 | 30 | measured |
+| 189 | Atlanta | 2.57 | - | 13 | 2 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 190 | Padua | 1.36 | 54,592 | 14 | 8 | 1 | 12 | 20 | published, never ranked (may be uncrawled) |
+| 191 | Budapest | 2.42 | 283,807 | 16 | 6 | 3 | - | 60 | published, never ranked (may be uncrawled) |
+| 192 | Bali | 2.49 | - | 5 | 1 | - | - | 60 | published, never ranked (may be uncrawled) |
+| 193 | Valletta | 2.45 | 84,342 | - | - | - | - | 10 | predicted (travel demand) |
+| 194 | Cleveland | 2.44 | - | 5 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 195 | Faro | 1.62 | 55,645 | - | - | - | - | 20 | predicted (travel demand) |
+| 196 | Tallinn | 1.62 | 124,888 | 9 | 2 | 2 | 42 | 30 | published, never ranked (may be uncrawled) |
+| 197 | Vancouver | 2.37 | 351,552 | 13 | 2 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 198 | Capri | 1.60 | - | - | - | - | - | 10 | predicted (travel demand) |
+| 199 | Lyon | 1.60 | 136,951 | 34 | 5 | 6 | 178 | 30 | published, never ranked (may be uncrawled) |
+| 200 | Zurich | 1.59 | 140,788 | 14 | 1 | 2 | 26 | 30 | published, never ranked (may be uncrawled) |
+| 201 | Brno | 1.58 | 63,714 | 10 | 3 | 2 | 33 | 30 | published, never ranked (may be uncrawled) |
+| 202 | Kilkenny | 1.55 | 34,550 | - | - | - | - | 10 | predicted (travel demand) |
+| 203 | Cusco | 2.35 | 87,732 | - | - | - | - | 30 | predicted (travel demand) |
+| 204 | Limerick | 1.57 | 90,379 | - | - | - | - | 20 | predicted (travel demand) |
+| 205 | Edmonton | 2.34 | - | 5 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 206 | Trier | 1.56 | 69,369 | - | - | - | 154 | 20 | predicted (travel demand) |
+| 207 | Turku | 2.31 | - | 1 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
+| 208 | Aix-en-Provence | 2.26 | 64,524 | - | - | - | - | 20 | predicted (travel demand) |
+| 209 | Pisa | 1.46 | 52,174 | 4 | - | - | - | 20 | published, never ranked (may be uncrawled) |
+| 210 | Gothenburg | 1.49 | 119,991 | 7 | 1 | 1 | 97 | 30 | published, never ranked (may be uncrawled) |
+| 211 | Nashville | 2.23 | - | 9 | 3 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 212 | New Orleans | 2.21 | 256,232 | 10 | 10 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 213 | Istanbul | 1.90 | 333,027 | 26 | 20 | 2 | - | 100 | published, never ranked (may be uncrawled) |
+| 214 | Hanoi | 2.15 | 117,396 | 3 | 1 | - | - | 100 | published, never ranked (may be uncrawled) |
+| 215 | Ann Arbor | 2.14 | - | 3 | - | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 216 | Cairo | 2.09 | 176,137 | 1 | 1 | - | - | 100 | published, never ranked (may be uncrawled) |
+| 217 | Taipei | 2.09 | 143,193 | 13 | 3 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 218 | Adelaide | 2.04 | 139,166 | 14 | 2 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 219 | Hiroshima | 1.39 | 129,791 | 33 | 6 | 2 | - | 60 | published, never ranked (may be uncrawled) |
+| 220 | Salamanca | 1.37 | 47,897 | 4 | 1 | 1 | 1 | 20 | published, never ranked (may be uncrawled) |
+| 221 | La Gomera | 1.37 | - | - | - | - | - | 10 | predicted (travel demand) |
+| 222 | Tilburg | 1.03 | - | 17 | - | 3 | 86 | 20 | published, never ranked (may be uncrawled) |
+| 223 | Granada | 1.29 | 86,361 | 13 | 5 | 2 | 4 | 20 | measured |
+| 224 | Yakushima | 1.29 | - | 4 | 2 | - | 1 | 10 | measured |
+| 225 | Ischia | 1.32 | - | - | - | - | 2 | 20 | predicted (travel demand) |
+| 226 | Alkmaar | 1.01 | - | 11 | - | 2 | 79 | 20 | published, never ranked (may be uncrawled) |
+| 227 | Cadiz | 1.29 | 79,226 | 5 | 4 | 1 | - | 20 | measured |
+| 228 | Albuquerque | 1.96 | - | 1 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 229 | Izmir | 1.88 | 69,826 | - | - | - | - | 60 | predicted (travel demand) |
+| 230 | Potsdam | 1.29 | 51,727 | 18 | 9 | 3 | 16 | 20 | measured |
+| 231 | Stockholm | 1.29 | 188,184 | 19 | 6 | 1 | 606 | 30 | measured |
+| 232 | Syracuse | 1.29 | 102,833 | 1 | 1 | - | - | 20 | measured |
+| 233 | Warsaw | 1.29 | 197,929 | 38 | 22 | 4 | 1409 | 60 | measured |
+| 234 | Como | 0.96 | 82,645 | 9 | 3 | 1 | 23 | 20 | published, never ranked (may be uncrawled) |
+| 235 | Wroclaw | 1.27 | 123,894 | 12 | 5 | 2 | 121 | 30 | published, never ranked (may be uncrawled) |
+| 236 | Minneapolis | 1.88 | - | 4 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 237 | Hilversum | 0.93 | - | 6 | 5 | 1 | 122 | 20 | published, never ranked (may be uncrawled) |
+| 238 | Bucharest | 1.84 | 136,836 | 4 | - | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 239 | Hobart | 1.23 | 81,734 | 11 | 4 | 2 | 455 | 20 | published, never ranked (may be uncrawled) |
 | 240 | Austin | 1.82 | 226,631 | 12 | 7 | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 241 | Stirling | 1.78 | 43,558 | - | - | - | - | 10 | predicted (travel demand) |
 | 242 | Baltimore | 1.77 | - | 5 | - | - | - | 30 | published, never ranked (may be uncrawled) |
-| 243 | Christchurch | 1.21 | 104,874 | 12 | 5 | 2 | 487 | 30 | published, never ranked (may be uncrawled) |
+| 243 | Christchurch | 1.21 | 104,874 | 22 | 8 | 2 | 460 | 30 | published, never ranked (may be uncrawled) |
 | 244 | Graz | 1.21 | 65,717 | 17 | 2 | 2 | 87 | 30 | published, never ranked (may be uncrawled) |
 | 245 | Sardinia | 0.97 | - | 7 | 5 | - | 10 | 60 | published, never ranked (may be uncrawled) |
-| 246 | Auckland | 1.17 | 152,056 | 7 | 5 | - | 977 | 60 | published, never ranked (may be uncrawled) |
+| 246 | Auckland | 1.17 | 152,056 | 14 | 8 | 1 | 977 | 60 | published, never ranked (may be uncrawled) |
 | 247 | Dijon | 1.72 | 43,526 | - | - | - | - | 20 | predicted (travel demand) |
 | 248 | Annecy | 1.69 | 56,859 | - | - | - | - | 20 | predicted (travel demand) |
 | 249 | Cagliari | 0.92 | 51,351 | 14 | 1 | 2 | 14 | 20 | published, never ranked (may be uncrawled) |
 | 250 | Santiago de Compostela | 1.13 | 93,477 | 1 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
 | 251 | York | 1.69 | 118,066 | 8 | 6 | 1 | - | 20 | published, never ranked (may be uncrawled) |
-| 252 | Cambridge | 1.65 | 97,974 | 13 | 3 | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 252 | Cambridge | 1.65 | 97,974 | 14 | 4 | 1 | - | 20 | published, never ranked (may be uncrawled) |
 | 253 | Middletown | 1.64 | - | - | - | - | - | 10 | predicted (travel demand) |
-| 254 | Liverpool | 1.61 | 248,189 | 4 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 254 | Liverpool | 1.61 | 248,189 | 8 | 3 | - | - | 30 | published, never ranked (may be uncrawled) |
 | 255 | Rio de Janeiro | 1.59 | 279,431 | 6 | - | - | - | 100 | published, never ranked (may be uncrawled) |
 | 256 | Shanghai | 1.59 | 277,140 | 2 | 2 | - | - | 100 | published, never ranked (may be uncrawled) |
 | 257 | Mostar | 1.58 | 63,907 | - | - | - | - | 20 | predicted (travel demand) |
@@ -467,24 +467,24 @@ so qa.py fails the deploy when the table and the json disagree.
 | 262 | Malta | 1.45 | - | 1 | - | - | - | 30 | published, never ranked (may be uncrawled) |
 | 263 | Parma | 0.80 | 40,425 | 5 | - | 1 | 7 | 20 | published, never ranked (may be uncrawled) |
 | 264 | Beijing | 1.43 | 269,737 | 7 | 1 | - | - | 100 | published, never ranked (may be uncrawled) |
-| 265 | Dordrecht | 0.71 | - | 17 | 1 | 2 | 105 | 20 | published, never ranked (may be uncrawled) |
-| 266 | Thessaloniki | 1.42 | 180,145 | 4 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 267 | Bruges | 1.40 | 106,902 | 4 | - | 1 | - | 20 | published, never ranked (may be uncrawled) |
-| 268 | Galway | 0.91 | 88,162 | 1 | - | - | - | 20 | published, never ranked (may be uncrawled) |
-| 269 | Alicante | 0.67 | 77,454 | 21 | 3 | 2 | 44 | 30 | published, never ranked (may be uncrawled) |
-| 270 | Amersfoort | 0.67 | - | 21 | 1 | 2 | 181 | 20 | published, never ranked (may be uncrawled) |
-| 271 | Perth | 1.29 | 180,478 | 14 | 11 | 2 | - | 60 | measured |
-| 272 | Sapporo | 0.88 | 88,633 | 6 | 1 | - | - | 60 | published, never ranked (may be uncrawled) |
-| 273 | Antalya | 1.31 | 70,688 | - | - | - | - | 60 | predicted (travel demand) |
-| 274 | Cardiff | 1.27 | - | 13 | 7 | 1 | - | 30 | published, never ranked (may be uncrawled) |
-| 275 | Mumbai | 1.29 | 319,236 | 3 | 3 | - | - | 30 | measured |
-| 276 | Santa Fe | 1.29 | - | 3 | - | 1 | - | 20 | published, never ranked (may be uncrawled) |
-| 277 | Breda | 0.64 | 36,579 | 11 | 1 | 2 | 120 | 20 | published, never ranked (may be uncrawled) |
-| 278 | Colmar | 1.28 | 45,517 | - | - | - | - | 20 | predicted (travel demand) |
+| 265 | Colmar | 1.28 | 45,517 | 4 | - | 1 | 6 | 20 | predicted (travel demand) |
+| 266 | Dordrecht | 0.71 | - | 17 | 1 | 2 | 105 | 20 | published, never ranked (may be uncrawled) |
+| 267 | Thessaloniki | 1.42 | 180,145 | 4 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 268 | Bruges | 1.40 | 106,902 | 4 | - | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 269 | Galway | 0.91 | 88,162 | 1 | - | - | - | 20 | published, never ranked (may be uncrawled) |
+| 270 | Alicante | 0.67 | 77,454 | 21 | 3 | 2 | 44 | 30 | published, never ranked (may be uncrawled) |
+| 271 | Amersfoort | 0.67 | - | 21 | 1 | 2 | 181 | 20 | published, never ranked (may be uncrawled) |
+| 272 | Perth | 1.29 | 180,478 | 15 | 12 | 2 | - | 60 | measured |
+| 273 | Sapporo | 0.88 | 88,633 | 6 | 1 | - | - | 60 | published, never ranked (may be uncrawled) |
+| 274 | Antalya | 1.31 | 70,688 | - | - | - | - | 60 | predicted (travel demand) |
+| 275 | Cardiff | 1.27 | - | 13 | 7 | 1 | - | 30 | published, never ranked (may be uncrawled) |
+| 276 | Mumbai | 1.29 | 319,236 | 3 | 3 | - | - | 30 | measured |
+| 277 | Santa Fe | 1.29 | - | 3 | - | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 278 | Breda | 0.64 | 36,579 | 11 | 1 | 2 | 120 | 20 | published, never ranked (may be uncrawled) |
 | 279 | Madeira | 0.77 | - | 13 | 4 | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 280 | Antwerp | 1.26 | 128,289 | 10 | 5 | 1 | - | 30 | published, never ranked (may be uncrawled) |
 | 281 | Bodrum | 1.26 | 33,918 | - | - | - | - | 20 | predicted (travel demand) |
-| 282 | Riga | 1.23 | 108,918 | 5 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 282 | Riga | 1.23 | 108,918 | 8 | 2 | - | - | 30 | published, never ranked (may be uncrawled) |
 | 283 | Nafplio | 1.24 | 31,193 | - | - | - | - | 10 | predicted (travel demand) |
 | 284 | Oxford | 1.21 | 111,583 | 12 | 2 | 2 | - | 20 | published, never ranked (may be uncrawled) |
 | 285 | Genoa | 0.66 | 145,206 | 14 | 4 | 1 | 11 | 30 | published, never ranked (may be uncrawled) |
@@ -506,30 +506,30 @@ so qa.py fails the deploy when the table and the json disagree.
 | 301 | Salzburg | 0.68 | 107,243 | 21 | 3 | 3 | 33 | 20 | published, never ranked (may be uncrawled) |
 | 302 | Haarlem | 0.50 | 33,960 | 21 | 1 | 2 | 277 | 20 | published, never ranked (may be uncrawled) |
 | 303 | Azores | 0.65 | - | 7 | 4 | 1 | - | 20 | published, never ranked (may be uncrawled) |
-| 304 | Hong Kong | 0.65 | 689,212 | 22 | 8 | 2 | 505 | 100 | measured |
+| 304 | Hong Kong | 0.65 | 689,212 | 29 | 13 | 2 | 505 | 100 | measured |
 | 305 | Sorrento | 0.49 | 40,049 | 7 | - | 1 | 20 | 10 | published, never ranked (may be uncrawled) |
 | 306 | Catania | 0.57 | 58,252 | 5 | 5 | 1 | 5 | 30 | published, never ranked (may be uncrawled) |
 | 307 | Kanazawa | 0.63 | 25,778 | 7 | 2 | 1 | 2 | 30 | published, never ranked (may be uncrawled) |
-| 308 | Oaxaca | 0.95 | 72,955 | - | - | - | - | 60 | predicted (travel demand) |
-| 309 | Taormina | 0.59 | 33,169 | 1 | 1 | - | 5 | 10 | published, never ranked (may be uncrawled) |
-| 310 | Nantes | 0.96 | 67,689 | 1 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
-| 311 | Venlo | 0.48 | - | 7 | - | 1 | 144 | 20 | published, never ranked (may be uncrawled) |
-| 312 | Innsbruck | 0.63 | 58,742 | 6 | - | 1 | 39 | 20 | published, never ranked (may be uncrawled) |
+| 308 | Taormina | 0.59 | 33,169 | 1 | 1 | - | 5 | 10 | published, never ranked (may be uncrawled) |
+| 309 | Nantes | 0.96 | 67,689 | 1 | 1 | - | - | 30 | published, never ranked (may be uncrawled) |
+| 310 | Venlo | 0.48 | - | 8 | - | 1 | 144 | 20 | published, never ranked (may be uncrawled) |
+| 311 | Innsbruck | 0.63 | 58,742 | 6 | - | 1 | 39 | 20 | published, never ranked (may be uncrawled) |
+| 312 | Oaxaca | 0.95 | 72,955 | 5 | 1 | 1 | - | 60 | predicted (travel demand) |
 | 313 | Niagara Falls | 0.92 | - | 1 | - | - | - | 20 | published, never ranked (may be uncrawled) |
 | 314 | Arnhem | 0.46 | 31,478 | 32 | 1 | 3 | 202 | 20 | published, never ranked (may be uncrawled) |
 | 315 | Rothenburg ob der Tauber | 0.77 | 39,879 | 5 | 1 | 1 | 8 | 10 | published, never ranked (may be uncrawled) |
-| 316 | Wellington | 0.90 | 132,267 | 1 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
+| 316 | Wellington | 0.90 | 132,267 | 8 | 2 | 1 | - | 20 | published, never ranked (may be uncrawled) |
 | 317 | Lucca | 0.45 | 52,271 | 16 | 3 | 1 | 27 | 20 | published, never ranked (may be uncrawled) |
 | 318 | Luxembourg City | 0.60 | 64,851 | 19 | 6 | 2 | 20 | 20 | published, never ranked (may be uncrawled) |
 | 319 | Crete | 0.86 | - | 4 | 3 | - | - | 30 | published, never ranked (may be uncrawled) |
 | 320 | Kotor | 0.86 | 48,982 | 1 | - | - | - | 10 | published, never ranked (may be uncrawled) |
 | 321 | Segovia | 0.54 | 30,968 | 6 | - | 1 | 5 | 20 | published, never ranked (may be uncrawled) |
-| 322 | Busan | 0.83 | 94,737 | 2 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 323 | Cape Town | 0.82 | 199,169 | 1 | - | - | - | 60 | published, never ranked (may be uncrawled) |
-| 324 | Belgrade | 0.83 | 178,116 | 5 | 4 | - | - | 60 | published, never ranked (may be uncrawled) |
-| 325 | Kandy | 0.78 | 24,159 | 2 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
-| 326 | Bath | 0.77 | 144,950 | 9 | 2 | 2 | - | 20 | published, never ranked (may be uncrawled) |
-| 327 | Lucerne | 0.77 | 66,356 | 1 | - | - | - | 20 | published, never ranked (may be uncrawled) |
+| 322 | Busan | 0.83 | 94,737 | 6 | 5 | - | - | 60 | published, never ranked (may be uncrawled) |
+| 323 | Belgrade | 0.83 | 178,116 | 5 | 4 | - | - | 60 | published, never ranked (may be uncrawled) |
+| 324 | Lucerne | 0.77 | 66,356 | 7 | - | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 325 | Cape Town | 0.82 | 199,169 | 8 | 5 | 1 | - | 60 | published, never ranked (may be uncrawled) |
+| 326 | Kandy | 0.78 | 24,159 | 2 | 1 | - | - | 20 | published, never ranked (may be uncrawled) |
+| 327 | Bath | 0.77 | 144,950 | 9 | 2 | 2 | - | 20 | published, never ranked (may be uncrawled) |
 | 328 | Sao Paulo | 0.74 | 911 | 1 | - | - | - | 100 | published, never ranked (may be uncrawled) |
 | 329 | Enschede | 0.38 | - | 13 | 1 | 1 | 82 | 20 | published, never ranked (may be uncrawled) |
 | 330 | Trento | 0.38 | 56,455 | 10 | 2 | 1 | 20 | 20 | published, never ranked (may be uncrawled) |
@@ -566,7 +566,7 @@ so qa.py fails the deploy when the table and the json disagree.
 | 361 | Leuven | 0.51 | 40,645 | 4 | - | - | - | 20 | published, never ranked (may be uncrawled) |
 | 362 | Killarney | 0.30 | 28,763 | 5 | - | - | - | 10 | published, never ranked (may be uncrawled) |
 | 363 | Matera | 0.25 | 67,033 | 4 | - | - | 2 | 20 | published, never ranked (may be uncrawled) |
-| 364 | Canterbury | 0.40 | 53,301 | 4 | 1 | 1 | - | 20 | published, never ranked (may be uncrawled) |
+| 364 | Canterbury | 0.40 | 53,301 | 4 | 2 | 1 | - | 20 | published, never ranked (may be uncrawled) |
 | 365 | Zadar | 0.38 | 71,549 | 1 | - | - | 1 | 20 | published, never ranked (may be uncrawled) |
 | 366 | Ferrara | 0.21 | 27,490 | 6 | 3 | 1 | 7 | 20 | published, never ranked (may be uncrawled) |
 | 367 | Toledo | 0.24 | 3,149 | - | - | - | - | 20 | predicted (travel demand) |
@@ -587,7 +587,7 @@ so qa.py fails the deploy when the table and the json disagree.
 | 382 | Allentown | 0.06 | - | 1 | - | - | 3 | 20 | published, never ranked (may be uncrawled) |
 | 383 | Buffalo | 0.04 | - | 1 | - | - | - | 10 | published, never ranked (may be uncrawled) |
 | 384 | Queenstown | 0.04 | 36,672 | 1 | 1 | - | - | 10 | published, never ranked (may be uncrawled) |
-| 385 | Halifax | 0.02 | - | 1 | - | - | - | 30 | published, never ranked (may be uncrawled) |
+| 385 | Halifax | 0.02 | - | 5 | - | 1 | - | 30 | published, never ranked (may be uncrawled) |
 
 ## What this replaces
 

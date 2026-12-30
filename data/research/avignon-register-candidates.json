@@ -1,0 +1,112 @@
+[
+ {
+  "row": 102,
+  "code": "84-007-15",
+  "species_fr": "Micocoulier",
+  "species": "Celtis australis",
+  "commune": "Avignon",
+  "girth_cm": 350,
+  "height_m": 25,
+  "latitude": 43.951108,
+  "longitude": 4.808368,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 0.14
+ },
+ {
+  "row": 695,
+  "code": "84-007-14",
+  "species_fr": "Cèdre de l'Atlas",
+  "species": "Cedrus atlantica",
+  "commune": "Avignon",
+  "girth_cm": 460,
+  "height_m": 25,
+  "latitude": 43.947756,
+  "longitude": 4.801983,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 0.51
+ },
+ {
+  "row": 824,
+  "code": "84-007-16",
+  "species_fr": "Marronniers",
+  "species": "Aesculus hippocastanum",
+  "commune": "Avignon",
+  "girth_cm": 270,
+  "height_m": 10,
+  "latitude": 43.949267,
+  "longitude": 4.814642,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 0.58
+ },
+ {
+  "row": 831,
+  "code": "84-007-23",
+  "species_fr": "Peuplier blanc",
+  "species": "Populus alba",
+  "commune": "Avignon",
+  "girth_cm": 600,
+  "height_m": 27,
+  "latitude": 43.954011,
+  "longitude": 4.801521,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 0.65,
+  "near_published": {
+   "metres": 0.0,
+   "id": "avg_002",
+   "name": "The White Poplar of the Barthelasse",
+   "species": "White Poplar (Populus alba)"
+  }
+ },
+ {
+  "row": 268,
+  "code": "84-007-25",
+  "species_fr": "Peuplier noir",
+  "species": "Populus nigra",
+  "commune": "Avignon",
+  "girth_cm": 520,
+  "height_m": 18,
+  "latitude": 43.932185,
+  "longitude": 4.820433,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 2.24
+ },
+ {
+  "row": 822,
+  "code": "84-007-01",
+  "species_fr": "Platane",
+  "species": "Platanus x acerifolia",
+  "commune": "Avignon",
+  "girth_cm": 480,
+  "height_m": 29,
+  "latitude": 43.93398,
+  "longitude": 4.848024,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 3.7
+ },
+ {
+  "row": 316,
+  "code": "84-007-26",
+  "species_fr": "Tilleul à grandes feuilles",
+  "species": "Tillia platyphyllos",
+  "commune": "Avignon",
+  "girth_cm": 330,
+  "height_m": 22,
+  "latitude": 43.927473,
+  "longitude": 4.757823,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 4.7
+ },
+ {
+  "row": 729,
+  "code": "84-007-27",
+  "species_fr": "Platanes",
+  "species": "Platanus x acerifolia",
+  "commune": "Avignon",
+  "girth_cm": 400,
+  "height_m": 25,
+  "latitude": 43.924422,
+  "longitude": 4.759461,
+  "register": "provence-dreal-arbres-remarquables",
+  "km_from_centre": 4.78
+ }
+]

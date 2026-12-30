@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-28",
+ "google_data_through": "2026-12-29",
  "tagged_pages_shown": 168,
- "impressions": 998,
+ "impressions": 1000,
  "clicks": 28,
  "pages": [
   {
@@ -558,6 +558,22 @@
    "last_day": "2026-11-10"
   },
   {
+   "path": "/schenklengsfeld/schenklengsfelder-dorflinde",
+   "impressions": 10,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-11-26",
+    "2026-12-13",
+    "2026-12-28"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-28"
+  },
+  {
    "path": "/lithuania",
    "impressions": 9,
    "clicks": 0,
@@ -626,21 +642,6 @@
    ],
    "first_day": "2026-12-14",
    "last_day": "2026-12-15"
-  },
-  {
-   "path": "/schenklengsfeld/schenklengsfelder-dorflinde",
-   "impressions": 8,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-12-13"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-12-13"
   },
   {
    "path": "/seattle/sylvia",
