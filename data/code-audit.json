@@ -2630,9 +2630,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/CollectSheet.swift",
    "summary": "Adding a tree: once in the search of our trees there was no way back to adding a new one",
    "first_seen": "2026-12-30",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "AddSearchWalk (iPhone), FlowWalk theSearchLeavesTheWayToANewTree (Android)"
+   "test": "AddSearchWalk (iPhone), FlowWalk theSearchLeavesTheWayToANewTree (Android)",
+   "fixed_in": "03778c87a"
   }
  ]
 }
