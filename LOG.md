@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 reader judge: nothing to judge
+
+- This run did nothing useful: nothing new came in, and nothing changed in the product.
+- Empty this run: copyright notices, the sighting queue, reports, note checks, new notes, reader edits, feedback and tip stubs. `reader_backlog.py --unjudged` was empty at the start and at the end.
+- Lead 619afc1b, "A tree in Amsterdam", stays as the entries below describe: its sender took it back, its photograph was never on disk, and it is not judged blind. A session still needs to close it in a way preflight accepts.
+
 ## 2026-12-30 reader judge: nothing to judge, the Amsterdam lead's missing photograph explained
 
 - This run changed nothing in the product: nothing new came in.
