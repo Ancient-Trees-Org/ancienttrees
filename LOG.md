@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 reader judge: two Edinburgh pin moves kept, Amsterdam still uploading
+
+- **Nothing changed in the product.** Small run: two pin reports and one note.
+- **Edinburgh, two pin moves from one reader three minutes apart** (reports 1000257, 1000258): the Wentworth Elms of Holyroodhouse (edi_006, 3.1 km) and the Tall Trees of the Hermitage of Braid (edi_009, 832 m) were both moved to the same point, by Blackford Pond. That point is neither at the palace garden nor in the Hermitage glen, and two different trees on one spot looks like a map confirmed where the phone stood. Both pins stay. One standard pin thank-you went (1000257); the second closed `holds` so they don't get the same mail twice.
+- One new note under the Farndon Yew: praise for the stone in its trunk, nothing to hide or act on.
+- **Still waiting:** the two Amsterdam trees (sighting 619afc1b, tip 3311 for 9849d17a). Storage still answers HTTP 400 for the first photograph, and the intake found no photograph row for the second. Not judged blind; both are under the 45-minute mark. No note checks, readers' edits, feedback, copyright notices or titles were open.
+
 ## 2026-12-30 reader judge: the Restormel Sessile Oak and three Karlsruhe trees go live, the Farndon Yew gets its first photograph
 
 - **What changed in the product:** 4 readers' trees are live in 2 new places, and 3 trees we map have readers' photographs.

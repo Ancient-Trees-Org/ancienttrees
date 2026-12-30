@@ -755,6 +755,28 @@
    "agreed": null
   },
   {
+   "id": "sight:f11e69eb-4db6-479f-8d68-3e4d463869eb",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "Farndon Yew",
+   "city": "Farndon",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/f11e69eb-4db6-479f-8d68-3e4d463869eb.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 97,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable"
+   },
+   "verdict": "approve",
+   "reason": "The whole old yew by the church path, and in the same send the rock caught in its trunk that the page's recognition line names. Leads the page; pin moved 97 m to the photograph's GPS.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",
@@ -55509,28 +55531,6 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:f11e69eb-4db6-479f-8d68-3e4d463869eb",
-   "seen": "2026-12-30",
-   "kind": "photo of a tree we map",
-   "tree": "Farndon Yew",
-   "city": "Farndon",
-   "species": "European Yew (Taxus baccata)",
-   "photo": "out/sightings/f11e69eb-4db6-479f-8d68-3e4d463869eb.jpg",
-   "reader_note": "",
-   "reader_girth_cm": null,
-   "match": "app",
-   "distance_m": 97,
-   "current_photo": "none",
-   "measure": {
-    "score": null,
-    "note": "nothing measurable"
-   },
-   "verdict": "approve",
-   "reason": "The whole old yew by the church path, and in the same send the rock caught in its trunk that the page's recognition line names. Leads the page; pin moved 97 m to the photograph's GPS.",
    "hidde": null,
    "agreed": null
   }
