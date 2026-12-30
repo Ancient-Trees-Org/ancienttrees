@@ -6003,19 +6003,15 @@
    ]
   },
   "p_bbdee5b7a8f38ffa1b4a1176": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "3fc933c7-dd80-46c1-81e9-da2fcc755594",
      "tree_id": "mmt_001",
-     "tree_name": "The Party Tree",
-     "city": "Matamata",
-     "city_slug": "matamata",
-     "display_name": null,
-     "live": "2026-12-30"
+     "mailed": "2026-12-30"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
