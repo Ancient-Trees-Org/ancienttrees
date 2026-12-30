@@ -3,6 +3,12 @@
 ## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". Storage still answers HTTP 400 for its photograph, so it is not judged blind. Same as the earlier runs today: if it is still missing tomorrow, a session looks at the app's upload path.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits, tips, mailed photos, readers' words or feedback. The backlog was empty at the start and at the end.
+
+## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
+
+- **Nothing changed in the product; this run did nothing useful beyond checking.**
 - One new note under the Twin Trunks of Sugarloaf Mountain (dck_002), a guess at the species and a word on its height and twin trunks. It doubts nothing and the page already asks for the species. Nothing to hide, marked read.
 - **Still waiting**: lead 619afc1b, "A tree in Amsterdam". `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. It was sent at 13:50 UTC today. The earlier For-Hidde line stands: if it is still missing tomorrow, a session looks at the app's upload path.
 - Nothing open in copyright notices, the sighting queue, reports, note checks, reader edits, tips or feedback. The backlog was empty at the start and at the end.
