@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 reader judge: a second photograph of the Fern Gully Montezuma cypress
+
+- **What changed in the product:** melbourne/mel_027 "The Montezuma Cypress of Fern Gully" has a reader's second photograph in its gallery. It looks straight up the broad fluted trunk, which splits into several stems under the feathery crown. The earlier reader's photograph still leads. The new one is a view up the trunk too, from another side, and does not show more of the tree.
+- Neither the blind look nor I could find a fork or scar that shows in both photographs. Nothing conflicts and the photograph was taken 14 m from our pin, so it went up under the 2026-12-20 rule. The photo-live mail goes by itself after the deploy.
+- **The pin was not moved.** `sightings_publish.py` moved it 14 m to the photograph's coordinate and marked it confirmed. But this sighting carries no `location_kind`, and the brief treats an empty kind as approximate. Pin, precision and `pin_source` are back to how they were (the reader's typed coordinate from tip-2000, approximate). For a session: `move_pin()` does not read `location_kind`, so an empty or `placed` coordinate can come out as a confirmed fix. It should only confirm `device` or `photo`.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and will be checked again before the push.
+
 ## 2026-12-30 reader judge: two Melbourne photographs now lead their pages
 
 - **What changed in the product:** one reader sent two photographs from Melbourne's Royal Botanic Gardens, and both now lead their pages. melbourne/mel_025 "The Bunya Pine with Branches to the Ground": the whole tree seen from the lawn, branches to the grass, where our lead had looked up from beneath it. The pin moved 36 m to the reader's fix and is now confirmed. melbourne/mel_020 "The Whomping Willow Coral Tree": the knuckled limbs from the path, with a few red cockscombs out. The earlier photographs stay in the gallery.

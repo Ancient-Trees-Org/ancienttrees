@@ -1620,7 +1620,17 @@
   },
   "p_82ff6a479bebe78d6d000405": {
    "last": "2026-11-17",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "8e9b9374-70fb-45b9-8f61-eda24b192613",
+     "tree_id": "mel_027",
+     "tree_name": "The Montezuma Cypress of Fern Gully",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-30"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "023ed607-1e16-4502-a16c-ba7b77888f82",
