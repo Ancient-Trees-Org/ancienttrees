@@ -3,6 +3,12 @@
 ## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam" (pin placed by hand, register elm 80 m off). `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. The For-Hidde line stands: a session looks at how the app uploads photographs.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits, tips or feedback. The backlog was empty at the start and at the end.
+
+## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
+
+- **Nothing changed in the product; this run did nothing useful beyond checking.**
 - **Still waiting**: lead 619afc1b, "A tree in Amsterdam" (pin placed by hand, register elm 80 m off). `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. The For-Hidde line stands: tomorrow a session looks at how the app uploads photographs.
 - Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits or feedback. The backlog was empty at the start and at the end.
 
