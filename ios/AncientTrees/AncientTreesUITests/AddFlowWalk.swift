@@ -56,7 +56,7 @@ final class AddFlowWalk: XCTestCase {
 
     func testTheOtherSteps() {
         var app = open(["-collect", "-collect-place"])
-        XCTAssertTrue(app.descendants(matching: .any)["collect-place"].firstMatch.waitForExistence(timeout: 30)); shot("a-place")
+        XCTAssertTrue(app.buttons["collect-place-confirm"].waitForExistence(timeout: 30)); shot("a-place")
         app.terminate()
         app = open(["-collect", "-collect-identify", "-at=52.3666,4.9084"])
         XCTAssertTrue(app.buttons["collect-candidate-0"].waitForExistence(timeout: 30)); shot("b-near")

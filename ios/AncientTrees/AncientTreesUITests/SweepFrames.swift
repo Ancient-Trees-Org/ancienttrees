@@ -51,7 +51,7 @@ final class SweepFrames: XCTestCase {
         ("signin-wall",  ["-wall"], "signin-wall"),
         ("collect-intro", ["-collect"], "spot-sheet"),
         ("collect-away", ["-collect", "-at=52.03,5.91"], "spot-sheet"),
-        ("collect-place", ["-collect", "-collect-place"], "collect-place"),
+        ("collect-place", ["-collect", "-collect-place"], "collect-place-confirm"),
         ("collect-identify", ["-collect", "-collect-identify"], "collect-none-of-these"),
         ("collect-ticked", ["-collect", "-collect-ticked"], "collect-done"),
         ("collect-send-waiting", ["-collect", "-collect-ticked", "-collect-send=waiting"], "collect-send-state"),

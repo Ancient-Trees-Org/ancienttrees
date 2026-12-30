@@ -1016,9 +1016,7 @@ struct CollectSheet: View {
                 .accessibilityIdentifier("collect-place-confirm") }
             }
         }
-        // A container, so the button and the cross keep their own names.
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("collect-place")
+        // No name on the step itself: it would replace the button's and the cross's own.
     }
 
     // MARK: - Which one is it
