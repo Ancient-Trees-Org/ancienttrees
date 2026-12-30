@@ -1,4 +1,4 @@
-# Google Play, build 20: release notes (2026-12-28)
+# Google Play, build 22: release notes (2026-12-30)
 
 The iPhone's 1.0.9 text, the same news. Paste the whole block into Release notes; Play splits it by language. The Korean was written for this build; no native speaker has read it.
 

@@ -825,16 +825,12 @@ private fun Hero(
     }
 }
 
+/** A photograph on its way is not a tree without one: the mark alone, never "No photograph yet" (TreeDetail.swift heroFallback). */
 @Composable
 private fun HeroFallback(tree: Tree) {
     val brand = Brand.colors
-    Column(
-        Modifier.fillMaxSize().background(brand.surfaceMuted),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterVertically),
-    ) {
+    Box(Modifier.fillMaxSize().background(brand.surfaceMuted).testTag("hero-loading"), contentAlignment = Alignment.Center) {
         SpeciesMark(tree.species, brand.inkSoft.copy(alpha = 0.35f), Modifier.size(64.dp))
-        Text(stringResource(R.string.no_photo_yet), fontSize = 12.sp, color = brand.inkSoft)
     }
 }
 

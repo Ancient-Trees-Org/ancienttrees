@@ -79,8 +79,13 @@ object ImageStore {
         runCatching { HttpResponseCache.install(File(context.cacheDir, "photos-http"), 256L * 1024 * 1024) }
     }
 
+    /** A walk holds every download, to see a page while its photograph is on its way. */
+    @androidx.annotation.VisibleForTesting
+    @Volatile var held = false
+
     suspend fun image(url: String, urgent: Boolean = false): Bitmap? {
         memory.get(url)?.let { return it }
+        if (held) kotlinx.coroutines.awaitCancellation()
         val job = synchronized(inFlight) {
             inFlight.getOrPut(url) {
                 scope.async {

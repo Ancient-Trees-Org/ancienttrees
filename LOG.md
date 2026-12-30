@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-30 session with Hidde: Android build 22 is made, not sent
+
+- **Build 21 stays at 20% and goes on teaching us** (Hidde: "lijkt me nog wel goed daar even van te leren"). Nothing of 22 went to Google; that waits for his yes.
+- **In 22, and not in 21**: everything the iPhone got today. Adding a tree is one screen and lands on your own trees, the pencil opens Edit tree and Merge is inside it, the magic link leads when signing in, signing out starts over on the map, the three new opening photographs, "Keep me posted", the lighter photographs in the Feed's grid. Not in it: the Leaderboards page, still being made.
+- **Fixed for 22**: a tree page said "No photograph yet" for as long as its photograph was loading. Now only the species' mark stands there, as on the iPhone. PhotoOnItsWayWalk holds every download and looks; it fails on the old code and passes on this.
+- **Checked**: 371 unit tests; on the emulator the walks for a tree page, moving a pin, merging, signing in by mail and the pinch on a photograph; the signed release build opened, signed in through the mail's link and went through its tabs. It asks nothing of a phone that 21 did not. The emulator itself stopped answering once and was restarted; the same test then passed three times.
+- out/play/ancient-trees-0.1.1-22.aab on the Mac, notes in drafts/play-release-notes-22.md (the text of 21: most phones still have 16). The release check runs tonight at 23:00.
+
 ## 2026-12-30 reader judge: a second photograph of the Churchyard Beech of Rye, Amsterdam still has no photographs
 
 - **What changed in the product:** the Churchyard Beech of Rye (rye_001) has a reader's photograph of the whole tree in its gallery. It shows the bare winter crown over the headstones, with the timber-framed houses of Church Square behind. My look and the blind look both say it is the same trunk: the same low split into many stems and the same long limb running out level to the right. The page's own photograph stays the lead. It is closer and in brighter light, and it is also a reader's. The reader's photo-live mail went through the usual weekly bundle.
