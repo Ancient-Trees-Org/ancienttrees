@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
+
+- **Nothing changed in the product; this run did nothing useful beyond checking.**
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. The For-Hidde line stands: tomorrow a session looks at how the app uploads photographs.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits, tips or feedback. The backlog was empty at the start and at the end.
+
 ## 2026-12-30 Nine more countries open with their famous trees: 17 trees, in the app
 
 - **What changed in the product:** the app gets 17 trees in nine countries where the map was empty: Namibia (2), Uganda (2), Uruguay (3), Kosovo (3), Ghana, Madagascar (2), Kazakhstan (2), Azerbaijan and Guinea. Ten have a photograph. App first, no web pages. Hidde: "Ja, zoek ze uit".
