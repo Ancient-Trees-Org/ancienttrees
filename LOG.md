@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 reader judge: nothing to judge, the Amsterdam lead's missing photograph explained
+
+- This run changed nothing in the product: nothing new came in.
+- **Lead 619afc1b, "A tree in Amsterdam", is submission 3310**, one of the three trees from the account whose trees have all left the database (the session above). That explains why storage answers HTTP 400 (it did again this run): the photograph is not still uploading. Still not judged blind. **For Hidde / a session**: no closed-list code fits a tree its sender took back, so the lead stays `lead`, and preflight's NOTE and every run's "still waiting" line will go on naming it until a session closes it in a way preflight accepts.
+- Copyright notices, the sighting queue, reports, note checks, new notes, reader edits, feedback and tip stubs were all empty. `reader_backlog.py --unjudged` was empty at the start and at the end; preflight 0 problems.
+
 ## 2026-12-30 session with Hidde: the digest names its trees
 
 - **Nothing changed for readers.** In the digest, "Readers sent since you looked" showed a tree by its internal code. It now shows the tree's name, or the name the reader gave (`row_names()` in show_digest.py).
