@@ -65,6 +65,10 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
   // of 12 to 13 December (reader report 1000205, regional news). Deventer is
   // the nearest place with a page, 17 km north-west.
   ["laren-gelderland", "deventer"],
+  // 2026-12-30: the Cypress in the Wall went live on Elba from a pin placed by
+  // hand; the reader who added it reported the pin wrong and gave its address
+  // in Sesto Fiorentino (report 1000256). Same tree, its real place.
+  ["campo-nell-elba", "sesto-fiorentino"],
 ];
 
 // A tree that gets renamed keeps its old URL resolving.
@@ -133,6 +137,9 @@ const RENAMED_TREE_SLUGS: [string, string, string][] = [
 const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
   ["potsdam", "door-oak-of-pfaueninsel", "berlin", "ber_012"],
   ["potsdam", "schlosswiese-oak-of-pfaueninsel", "berlin", "ber_011"],
+  // cne_001 (2026-12-30): moved from Campo nell'Elba to Sesto Fiorentino on its
+  // adder's report and renamed after its lane (see RENAMED_CITY_SLUGS).
+  ["campo-nell-elba", "cypress-in-the-wall-at-santilario", "sesto-fiorentino", "cne_001"],
 ];
 
 // A tree pulled outright, no replacement. Mirrors REMOVED_TREE_SLUGS,

@@ -1740,12 +1740,6 @@
       "Kambrij",
       "Kambriǧ"
     ],
-    "campo-nell-elba": [
-      "カンポ・ネッレルバ",
-      "캄포넬렐바",
-      "Campus",
-      "Campu nti l'Elba"
-    ],
     "canberra": [
       "Camberra",
       "キャンベラ",
@@ -9075,6 +9069,14 @@
       "Serra Sancti Brunonis",
       "Serra San Brunu"
     ],
+    "sesto-fiorentino": [
+      "セスト・フィオレンティーノ",
+      "세스토피오렌티노",
+      "Sesto Fjorentinas",
+      "Sesto Fjorentīno",
+      "Sextum Florentinum",
+      "Sestu Fiurintinu"
+    ],
     "setubal": [
       "セトゥーバル",
       "세투발",
@@ -11472,7 +11474,6 @@
     "calvos": "Calvos e Frades",
     "camaldoli": "Camaldoli",
     "cambridge": "Cambridge",
-    "campo-nell-elba": "Campo nell'Elba",
     "canberra": "Canberra",
     "cancun": "Cancún",
     "candeleda": "Candeleda",
@@ -12660,6 +12661,7 @@
     "serenbe": "Serenbe",
     "serpa": "Serpa",
     "serra-san-bruno": "Serra San Bruno",
+    "sesto-fiorentino": "Sesto Fiorentino",
     "setubal": "Setúbal",
     "seville": "Seville",
     "sevres": "Sèvres",
