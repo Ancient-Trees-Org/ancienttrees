@@ -8,6 +8,12 @@
 - **The X on "Where does it stand?"** moved to the title's line on both phones; the spacing check held Android against the iPhone's old place.
 - **The other red run of today** (52724322967) sat 17 minutes in NearbyBannerWalk, right after the app opened, until its time was up. The same test passed in the next run and here. It looks like the emulator's known graphics hang (Launches.kt), but that run kept nothing that proves it.
 
+## 2026-12-30 session: the right fir on the page of Ireland's tallest tree
+
+- **What changed in the product:** The Tallest Tree in Ireland (enniskerry/enk_001) shows the right tree. The reader whose photograph went up on 28 December wrote that it was a neighbouring fir, went back the next day and mailed the right one. Theirs replaces it, and the first photograph is off the page.
+- **The pin is still approximate and unchanged.** They say it stands on the wrong side of the path. It is the point of heritage register record 437, which was never proven to be this fir. The new photograph has no GPS, so the reply asks for the coordinates they offered.
+- "Show us where it is" was tried on the live page on a computer: it opens and drags. Why it did not move for them is not known.
+
 ## 2026-12-30 reader judge: the Torsebro Beech goes live, the Kinsky Garden plane led by a reader's photograph
 
 - **What changed in the product:** the Torsebro Beech (knislinge/knl_003) is live. It is the beech the morning run left waiting for its photograph. The photographs came in as sighting 867a3751 and I looked at all three: a big smooth grey beech whose trunk splits into three straight leaders, with mossy root flares, at the edge of the woods about 150 m from the Torsebro Bruk Oak. The reader placed the pin by hand, so it is approximate. Their girth (200 cm) is in the story as theirs. The county register's entry 11 m away is an oak, not this tree. All three photographs are on the page, the view up the leaders leads, and the titles are in the eight app languages. Knislinge's intro, meta and question answer now name three trees. Tip 3305 (the same tree, sent first as words only) and its lead in data/leads/knislinge.json are closed as published.
@@ -44,6 +50,7 @@
 
 - **What changed in the product:** "Add new tree" (it said "Yes, add this tree") opens the same screen as Edit tree, so there is one screen to fill in and not two. After Save you stand on your own profile with the new tree first, and "Your tree is saved" lies over it. The search of our trees has a way back. A tree of your own at the spot is asked about first. One row is one button with an arrow, and every step has the same title line.
 - **Merge with another tree** left the menu on a tree of your own ("te veel aandacht") and stands above Remove in Edit tree. One merge is on record since November; nearby ones leave no trace, so there may be more. The menu then held one line, so it is a pencil that opens Edit tree straight away. iPhone and Android.
+- **Caught before the build:** the saved tree's sheet had made the profile page too deep for a phone's stack, the crash of build 47. The release's own test stopped it. Every local round since 11:14 had crashed on it too, and my summary of those rounds did not show a crash. Its two halves are now built apart.
 - **Signing in:** "Check your email" shows only the button to the mail app; "Use the code instead" opens the code on its own step. iPhone, Android and website, every language.
 - iPhone: in the next 1.1.1 build, for his phone, not sent to Apple. Android: in the build after 21. Website: live with this push.
 

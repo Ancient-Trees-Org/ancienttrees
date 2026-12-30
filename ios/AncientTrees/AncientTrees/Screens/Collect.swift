@@ -327,13 +327,16 @@ struct CollectView: View {
                                 onClose: { selectedTree = nil })
                     .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { cardHeight = $0 }
             } else {
-                sheetHeader
+                // AnyView here and below keeps this page's nested type small: with
+                // the saved tree's sheet it outgrew a phone's stack, the crash of
+                // build 47 (ScreenDepthTests, 2026-12-30; TreeDetail does the same).
+                AnyView(sheetHeader)
             }
         } content: {
             if selectedTree != nil {
                 TreePlaceBody()
             } else {
-                sheetBody
+                AnyView(sheetBody)
             }
         } floating: {
             // THE BELL BESIDE THE GEAR (Hidde, 2026-11-26: "de notificatiebutton
