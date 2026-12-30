@@ -639,7 +639,7 @@
    "name": "California",
    "kind": "us_state",
    "population_m": 39,
-   "last_sourced": "2026-12-28",
+   "last_sourced": "2026-12-31",
    "tree_pages": 28,
    "phones_30d": 123,
    "web_30d": 0,
@@ -653,6 +653,10 @@
     {
      "date": "2026-12-26",
      "batch": "press-us-ca-2026-12-26"
+    },
+    {
+     "date": "2026-12-31",
+     "batch": "press-us-ca-2026-12-31"
     }
    ]
   },
