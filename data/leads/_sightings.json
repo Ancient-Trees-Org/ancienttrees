@@ -27384,6 +27384,49 @@
    "seen": "2026-12-30",
    "judged": "2026-12-30",
    "published_as": "knislinge/knl_003"
+  },
+  {
+   "sighting_id": "619afc1b-242f-40c7-8d89-e8ae816c0ddf",
+   "user_id": "p_097508dfb1a7c57e717560e1",
+   "mine": false,
+   "name": "A tree in Amsterdam",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3664472698096,
+   "longitude": 4.87284091212598,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_097508dfb1a7c57e717560e1/619AFC1B-242F-40C7-8D89-E8AE816C0DDF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 707,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 80 m away (amsterdam-bijzondere-bomen): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 52.3665845,
+      "lng": 4.8739896,
+      "source": "amsterdam-bijzondere-bomen",
+      "designation": "",
+      "name": "",
+      "species": "Iep (cultuurvarieteit)",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 79.6
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-30"
   }
  ]
 }
