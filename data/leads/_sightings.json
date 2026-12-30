@@ -27163,6 +27163,30 @@
    "seen": "2026-12-30",
    "judged": "2026-12-30",
    "published_as": "melbourne/mel_030"
+  },
+  {
+   "sighting_id": "351a4a63-a328-41a2-b8d5-eaa60bab060f",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "mine": true,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "near": "London",
+   "location_kind": null,
+   "photo": "p_509872fdf0d610368f037fd5/351A4A63-A328-41A2-B8D5-EAA60BAB060F.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 358114,
+   "sent_for": "lon_001",
+   "status": "lead",
+   "why": "sent as a photograph of lon_001, but it shows a different tree (wrong_tree: a tall upright broadleaf with one trunk behind a wooden fence with bamboo behind, not the low many-stemmed Totteridge yew. Sent from our own account, named Demo, with a city-centre coordin), so it matches no tree we map: judge it as a new tree.",
+   "seen": "2026-12-30"
   }
  ]
 }

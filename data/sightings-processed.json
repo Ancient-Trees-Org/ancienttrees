@@ -15381,6 +15381,24 @@
    "lon": 172.632620963547,
    "extras": 0,
    "pin_checked": "2026-12-30"
+  },
+  "af3fab41-bab0-4c00-9eb3-3d3a708882c8": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "ngy_002",
+   "city_slug": "nagoya",
+   "file": "ngy_002-the-camphor-of-atsuta-shrine-af3fab41.jpg",
+   "reason": "The Atsuta camphor in winter sun, the whole tree from the approach: one massive trunk on the moss-covered root mound under the shimenawa rope, splitting into twisting limbs. Sharp, daylight. Visitors stand in the foreground, so it goes behind our lead. Species seen: evergreen broadleaf crown of smal",
+   "lat": 35.1251775441875,
+   "lon": 136.908760481218,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "351a4a63-a328-41a2-b8d5-eaa60bab060f": {
+   "outcome": "other_tree",
+   "date": "2026-12-30",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: a tall upright broadleaf with one trunk behind a wooden fence with bamboo behind, not the low many-stemmed Totteridge yew. Sent from our own account, named Demo, with a city-centre coordinate in Amsterdam, so a test send: kept as an own lead, never published."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

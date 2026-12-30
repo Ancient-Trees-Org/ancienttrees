@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: a second reader photograph for the Atsuta camphor
+
+- **What changed in the product:** the Camphor of Atsuta Shrine (nagoya/ngy_002) has a new reader photograph in its gallery, the whole tree from the approach in winter sun. I matched the trunk on the moss-covered burl mound and the limbs splitting above it, and the blind look agreed. Visitors stand in front of the tree, so it is marked `people_shown` and our lead stays first. Camphor is evergreen, so it gets no season.
+- A photograph sent from our own account for the Totteridge Yew (london/lon_001), named "Demo" and pinned to central Amsterdam, shows a tall broadleaf behind a wooden fence, not the yew. Both looks said it is another tree, so it went in as `other_tree` and is now an own-account lead, which is never published. It looks like a test send.
+- The new note under the Six-stemmed Plane of Christchurch (chc_015) says where to see it from and praises the six stems. It doubts nothing and adds no fact, so I marked it seen. No copyright notices, reports, note checks, reader edits or feedback were open. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-30 reader judge: a first photograph for the Six-stemmed Plane of Christchurch
 
 - **What changed in the product:** the Six-stemmed Plane of St Michael's (christchurch/chc_015) has its first photograph. A reader sent it from the app: the fused stems and low, heavy limbs in summer leaf, with the timber church's red doors behind. It stood 7 m from the register pin, so the pin stays as it is. The page had no photograph, so there was nothing to compare and no blind look. Its "on the page" mail is queued in data/photo-live-mailed.json and goes after the deploy. The publish step ran without `--send` first, which skips the queueing, so I queued it with the script's own `queue_mail()`.
