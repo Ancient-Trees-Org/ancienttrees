@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 reader judge: a second photograph of the Churchyard Beech of Rye, Amsterdam still has no photographs
+
+- **What changed in the product:** the Churchyard Beech of Rye (rye_001) has a reader's photograph of the whole tree in its gallery. It shows the bare winter crown over the headstones, with the timber-framed houses of Church Square behind. My look and the blind look both say it is the same trunk: the same low split into many stems and the same long limb running out level to the right. The page's own photograph stays the lead. It is closer and in brighter light, and it is also a reader's. The reader's photo-live mail went through the usual weekly bundle.
+- **Still not judged, and why `reader_backlog.py --unjudged` is not empty:** submission 3310 (sighting 619afc1b, hand-placed pin near the Huntingdon elms in the register, about 80 m off). Storage still answers HTTP 400 for its photograph at 14:40 UTC, almost two hours after it was sent (13:50 Amsterdam time). Its partner, tip 3311 (9849d17a, the phone's GPS, nothing in the register near it), was sent by the same app two minutes later and also has no photograph. Neither carries a name, species or note. With nothing to look at, nothing shows either one is special, so I judged neither blind. The previous run planned to put 9849d17a live on its GPS fix alone. I did not, because a fix shows where a tree stands, not whether it is worth the walk.
+- **For Hidde:** two app trees from Amsterdam in two minutes, and neither photograph reached storage in almost two hours. That may be an upload that never finished on the phone. No bug is filed yet: no reader has said anything failed. If the photographs have not arrived by tomorrow, a session should look at the app's upload path for this send.
+- No copyright notices, reports, note checks, readers' edits, new notes or feedback were open. No titles to translate.
+
 ## 2026-12-30 reader judge: nothing to judge, the two Amsterdam trees still have no photograph
 
 - **Nothing changed in the product; this run did nothing useful.** No copyright notices, queued photographs, reports, note checks, readers' edits, new notes or feedback were open.

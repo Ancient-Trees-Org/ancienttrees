@@ -777,6 +777,28 @@
    "agreed": null
   },
   {
+   "id": "sight:223cf3ea-c891-41f9-aab2-ce1d8cd216b8",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Churchyard Beech of Rye",
+   "city": "Rye",
+   "species": "European Beech (Fagus sylvatica)",
+   "photo": "out/sightings/223cf3ea-c891-41f9-aab2-ce1d8cd216b8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 21,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech (Fagus sylvatica)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the Churchyard Beech of Rye whole from the churchyard path, bare crown, timbered houses of Church Square behind, grey daylight. Same trunk by both looks (the low many-stemmed split and the level right-hand limb). In the gallery; the page's brighter, closer photograph stays the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

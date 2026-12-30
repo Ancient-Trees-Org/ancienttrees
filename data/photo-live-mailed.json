@@ -5361,7 +5361,17 @@
   },
   "p_6da244712fa5d084370b3b7e": {
    "last": "2026-12-30",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "223cf3ea-c891-41f9-aab2-ce1d8cd216b8",
+     "tree_id": "rye_001",
+     "tree_name": "The Churchyard Beech of Rye",
+     "city": "Rye",
+     "city_slug": "rye",
+     "display_name": null,
+     "live": "2026-12-30"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "1278ee8d-737b-47c1-a105-1ae066b85e03",
