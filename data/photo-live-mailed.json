@@ -5992,19 +5992,15 @@
    ]
   },
   "p_0b409d64fa8e01dad99e3961": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "af3fab41-bab0-4c00-9eb3-3d3a708882c8",
      "tree_id": "ngy_002",
-     "tree_name": "The Camphor of Atsuta Shrine",
-     "city": "Nagoya",
-     "city_slug": "nagoya",
-     "display_name": null,
-     "live": "2026-12-30"
+     "mailed": "2026-12-30"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
