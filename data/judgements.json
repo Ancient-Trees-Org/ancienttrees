@@ -286,6 +286,28 @@
    "agreed": null
   },
   {
+   "id": "sight:60ee40b2-de38-4fd1-8251-8a61fd3c2931",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Bonsai Ginkgo of Na Slupi",
+   "city": "Prague",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/60ee40b2-de38-4fd1-8251-8a61fd3c2931.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "reject",
+   "reason": "duplicate: the same file as the first further photograph of sighting cd3a1276, already live on prg_013 as its x1 gallery photo",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

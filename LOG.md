@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 reader judge: one photograph sent twice, nothing else waiting
+
+- **What changed in the product:** nothing. The only thing waiting was a photograph of the Bonsai Ginkgo of Na Slupi in Prague (prague/prg_013), sighting 60ee40b2. It is the very same file, byte for byte, as the first of the two wider views from this morning's send (cd3a1276), which is already in the gallery. Rejected as a duplicate. The reader gets no mail for it.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The 12 open leads in _sightings.json are still our own account's. The backlog was empty at the start and at the end. qa source checks found nothing to fix, preflight 0 problems.
+
 ## 2026-12-30 reader judge: the Bonsai Ginkgo of Na Slupi gets its first photographs
 
 - **What changed in the product:** the Bonsai Ginkgo of Na Slupi in Prague (prague/prg_013) had no photograph at all. Now it has three, all sent from the app by one reader today (sighting cd3a1276). They show the tree bare in December sun: the short, hugely swollen trunk, the twisting low limbs and the wide drooping crown by the glasshouse doors, just as the recognition line describes. The portrait frame leads because the tree fills it. The two wider views of the same trunk are in the gallery, matched on the long low limb to the left. All three are filed as `bare`. The label at its foot is too small to read, so nothing was taken from it. The photo-live mail is queued and goes out after the deploy.
