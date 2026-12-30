@@ -165,9 +165,10 @@ Hidde, 2026-12-29, on the text for iPhone 1.1.1: "rare text zeg".
 > bad **The best old tree near you opens by itself, with how far it is. Tap a photo and that same photo opens large.**
 > bad **There are two new trees on the opening screen: an old yew in England and a great plane tree in Berlin.** (2026-12-30: not worth a sentence)
 > bad **Plaatsen en bomen staan nu vaker in je eigen taal.** (2026-12-30: strangely written)
-> good **Je ziet nu Londen en Wenen in plaats van London en Vienna.** (proposed, he has not judged it yet)
+> bad **Je ziet nu Londen en Wenen in plaats van London en Vienna.** (2026-12-30)
+> good **Vertaalde plaatsnamen.** (his words, 2026-12-30)
 
-The first tells how the software behaves, a repaired fault as if it were news, and a feature only new people see. Name what an existing user will notice, as you would tell a friend, in two or three sentences. Two true lines beat five. A new picture is not news; a change in words is shown with the words themselves.
+The first tells how the software behaves, a repaired fault as if it were news, and a feature only new people see. Name what an existing user will notice, as you would tell a friend, in two or three sentences. Two true lines beat five. A new picture is not news; name the change in two or three words where they say it.
 
 ## Before it ships
 

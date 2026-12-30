@@ -21,7 +21,7 @@ same as U.K.
 What's new
 
 ```
-Je ziet nu Londen en Wenen in plaats van London en Vienna. Ook veel bomen hebben een Nederlandse naam.
+Vertaalde plaatsnamen.
 Ancient Trees is er nu ook in het Koreaans.
 Verder hebben we allerlei kleine dingen verbeterd.
 ```
@@ -31,7 +31,7 @@ Verder hebben we allerlei kleine dingen verbeterd.
 What's new
 
 ```
-Du siehst jetzt Wien und Florenz statt Vienna und Florence. Auch viele Bäume haben einen deutschen Namen.
+Übersetzte Ortsnamen.
 Ancient Trees gibt es jetzt auch auf Koreanisch.
 Außerdem haben wir viele Kleinigkeiten verbessert.
 ```
@@ -41,7 +41,7 @@ Außerdem haben wir viele Kleinigkeiten verbessert.
 What's new
 
 ```
-Vous voyez maintenant Londres et Vienne au lieu de London et Vienna. Beaucoup d'arbres ont aussi un nom en français.
+Noms de lieux traduits.
 Ancient Trees est maintenant disponible en coréen.
 Nous avons aussi corrigé beaucoup de petites choses.
 ```
@@ -51,7 +51,7 @@ Nous avons aussi corrigé beaucoup de petites choses.
 What's new
 
 ```
-Ahora ves Londres y Viena en lugar de London y Vienna. Muchos árboles también tienen nombre en español.
+Nombres de lugares traducidos.
 Ancient Trees ya está también en coreano.
 También hemos mejorado muchos pequeños detalles.
 ```
@@ -61,7 +61,7 @@ También hemos mejorado muchos pequeños detalles.
 What's new
 
 ```
-Ora vedi Londra e Parigi al posto di London e Paris. Anche molti alberi hanno un nome in italiano.
+Nomi dei luoghi tradotti.
 Ancient Trees ora è anche in coreano.
 Abbiamo anche sistemato tante piccole cose.
 ```
@@ -71,7 +71,7 @@ Abbiamo anche sistemato tante piccole cose.
 What's new
 
 ```
-Agora vês Londres e Viena em vez de London e Vienna. Muitas árvores também têm nome em português.
+Nomes de lugares traduzidos.
 O Ancient Trees já está também em coreano.
 Também melhorámos muitos pequenos pormenores.
 ```
@@ -81,7 +81,7 @@ Também melhorámos muitos pequenos pormenores.
 What's new
 
 ```
-London や Kyoto が「ロンドン」「京都」と表示されるようになりました。多くの木の名前も日本語で読めます。
+地名を日本語で表示するようになりました。
 Ancient Treesが韓国語でも使えるようになりました。
 そのほか、細かな点を多数改善しました。
 ```
