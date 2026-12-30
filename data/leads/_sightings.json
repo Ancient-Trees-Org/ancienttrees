@@ -27163,6 +27163,32 @@
    "seen": "2026-12-30",
    "judged": "2026-12-30",
    "published_as": "melbourne/mel_030"
+  },
+  {
+   "sighting_id": "351a4a63-a328-41a2-b8d5-eaa60bab060f",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "mine": true,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "near": "London",
+   "location_kind": null,
+   "photo": "p_509872fdf0d610368f037fd5/351A4A63-A328-41A2-B8D5-EAA60BAB060F.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 358114,
+   "sent_for": "lon_001",
+   "status": "held",
+   "hold": "wrong_subject",
+   "why": "Photograph viewed 2026-12-30: the same Japanese shrine camphor picture our UI-test account has uploaded as 'Demo' since 2026-12-28 (burled trunk on a grass mound, wooden fence in front, small shrine at left), filed from the test phone's Amsterdam point and sent for lon_001. A test upload, not a tree anybody found: wrong_subject, never published, no mail.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30"
   }
  ]
 }

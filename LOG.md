@@ -1,5 +1,27 @@
 # LOG
 
+## 2026-12-30 reader judge: the Dubai tree is a ghaf
+
+- **What changed in the product:** the Weeping Tree of Umm Suqeim (dubai/dxb_001) is now a Ghaf (Prosopis cineraria). The reader who added it gave the species through Edit tree. The tree is theirs, so their word goes in, and their photograph fits it: long weeping branches of fine leaves on a thick, twisted trunk. The page's FAQ answer and the place text no longer say the species is unknown. No translation carries Dubai. Taken in with `reader_edits.py --done`. No mail, since the page changing is the answer.
+- Nothing else waited: no copyright notices, queue photographs, reports, note checks, new notes, feedback, tips or mailed photographs. The 12 leads in _sightings.json with no hold are still all our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-30 reader judge: the Perth ambassador's line on the Brown's Lake red gum
+
+- **What changed in the product:** the Twin-Trunked Red Gum of Brown's Lake (perth/per_015) now ends "Managed by the City of Bayswater." The ambassador of Perth sent it through Suggest an edit (report 1000255): our story, word for word, plus that one sentence. Bedford is in the City of Bayswater, so nothing was wrong and it went in as written, named in `verified_sources`. No translation carries this tree. Closed `changed`; no mail, since the page changing is the answer.
+- The "Demo" test upload from our own account that the last run kept as an open lead (351a4a63) is now held as `wrong_subject`, like the earlier ones. I looked at the photograph: it is the same Japanese shrine camphor picture, filed from the test phone's Amsterdam point. As an open lead with no hold it would have looked like waiting work to every run. Nothing published, no mail. For Hidde: our app tests still upload to the live database (fourth day running).
+- Nothing else waited: no copyright notices, note checks, new notes, reader edits, feedback or new submissions. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-30 reader judge: a second reader photograph for the Atsuta camphor
+
+- **What changed in the product:** the Camphor of Atsuta Shrine (nagoya/ngy_002) has a new reader photograph in its gallery, the whole tree from the approach in winter sun. I matched the trunk on the moss-covered burl mound and the limbs splitting above it, and the blind look agreed. Visitors stand in front of the tree, so it is marked `people_shown` and our lead stays first. Camphor is evergreen, so it gets no season.
+- A photograph sent from our own account for the Totteridge Yew (london/lon_001), named "Demo" and pinned to central Amsterdam, shows a tall broadleaf behind a wooden fence, not the yew. Both looks said it is another tree, so it went in as `other_tree` and is now an own-account lead, which is never published. It looks like a test send.
+- The new note under the Six-stemmed Plane of Christchurch (chc_015) says where to see it from and praises the six stems. It doubts nothing and adds no fact, so I marked it seen. No copyright notices, reports, note checks, reader edits or feedback were open. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-30 reader judge: a first photograph for the Six-stemmed Plane of Christchurch
+
+- **What changed in the product:** the Six-stemmed Plane of St Michael's (christchurch/chc_015) has its first photograph. A reader sent it from the app: the fused stems and low, heavy limbs in summer leaf, with the timber church's red doors behind. It stood 7 m from the register pin, so the pin stays as it is. The page had no photograph, so there was nothing to compare and no blind look. Its "on the page" mail is queued in data/photo-live-mailed.json and goes after the deploy. The publish step ran without `--send` first, which skips the queueing, so I queued it with the script's own `queue_mail()`.
+- Nothing else waited: no copyright notices, reports, note checks, new notes, reader edits or feedback. The 12 leads in _sightings.json with no hold are all our own account's (`mine`), which are never published by themselves. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-30 night shift (Mac): no simulator tests, the release check had the Mac
 
 - **Nothing changed in the product.** The evening list was empty and the weekly review list has nothing open. CI red skipped: release check held the Mac. The Android run is green.

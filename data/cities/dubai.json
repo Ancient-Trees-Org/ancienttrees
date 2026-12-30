@@ -10,7 +10,7 @@
     {
       "id": "dxb_001",
       "name": "The Weeping Tree of Umm Suqeim",
-      "species": "Unknown species (broadleaf, to be confirmed)",
+      "species": "Ghaf (Prosopis cineraria)",
       "location": {
         "address": "Umm Suqeim 3, near Souk Madinat Jumeirah, Dubai",
         "latitude": 25.1286305,
@@ -59,7 +59,7 @@
   ],
   "question_meta": "A remarkable tree in Dubai: the old weeping tree in Umm Suqeim, what we know about it and where it stands.",
   "question_answer": "The tree we map in Dubai is an old tree with a thick, twisted trunk and long hanging branches, standing alone in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah.",
-  "question_context": "Dubai grew from a small creek-side trading town into the largest city of the United Arab Emirates, and much of its coast, from Jumeirah to Al Sufouh, was built up within a few decades. Umm Suqeim is one of the seaside districts along that coast, a grid of low villas and quiet streets between Jumeirah Road and Al Sufouh Road, close to Souk Madinat Jumeirah, a market built in the style of an old Arabian town with wind towers and canals. Old trees are not easy to find in a city this new and this dry. In 2014 Dubai Municipality began numbering the emirate's aged trees, most of them ghaf, the hardy native desert tree, fitting each with a plaque, a barcode and a GPS position so that it could be protected. In a building site in Umm Suqeim 3 one old tree has been left standing while the sand around it is dug up. Its trunk is short, thick and twisted on flaring roots, and its long branches hang almost to the ground. We do not yet know its species or its age, and we would like to hear from anyone who does.",
+  "question_context": "Dubai grew from a small creek-side trading town into the largest city of the United Arab Emirates, and much of its coast, from Jumeirah to Al Sufouh, was built up within a few decades. Umm Suqeim is one of the seaside districts along that coast, a grid of low villas and quiet streets between Jumeirah Road and Al Sufouh Road, close to Souk Madinat Jumeirah, a market built in the style of an old Arabian town with wind towers and canals. Old trees are not easy to find in a city this new and this dry. In 2014 Dubai Municipality began numbering the emirate's aged trees, most of them ghaf, the hardy native desert tree, fitting each with a plaque, a barcode and a GPS position so that it could be protected. In a building site in Umm Suqeim 3 one old tree has been left standing while the sand around it is dug up. It is a ghaf, with a short, thick trunk twisted on flaring roots and long branches that hang almost to the ground. We do not yet know its age, and we would like to hear from anyone who does.",
   "faq": [
     {
       "q": "Where is the old tree in Umm Suqeim?",
@@ -67,7 +67,7 @@
     },
     {
       "q": "What kind of tree is it?",
-      "a": "We have not confirmed its species yet. It has a short, thick, twisted trunk and long hanging branches."
+      "a": "A ghaf (Prosopis cineraria), the native desert tree of the Emirates, with a short, thick, twisted trunk and long hanging branches."
     },
     {
       "q": "Can I visit it?",
