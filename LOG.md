@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
+
+- **Nothing changed in the product; this run did nothing useful beyond checking.**
+- One new note under the Twin Trunks of Sugarloaf Mountain (dck_002), a guess at the species and a word on its height and twin trunks. It doubts nothing and the page already asks for the species. Nothing to hide, marked read.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. It was sent at 13:50 UTC today. The earlier For-Hidde line stands: if it is still missing tomorrow, a session looks at the app's upload path.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, reader edits, tips or feedback. The backlog was empty at the start and at the end.
+
 ## 2026-12-30 reader judge: the Twin Trunks of Sugarloaf Mountain go live under Dickerson
 
 - **What changed in the product:** a new reader's tree, dickerson/dck_002, "The Twin Trunks of Sugarloaf Mountain" (lead a4549fc5). It shows two tall straight trunks rising from one base beside the yellow-blazed Saddleback Horse Trail, with the trail blaze on the trunk itself. The pin is the phone's own fix and is confirmed. OpenStreetMap puts that spot on the trail inside the Sugarloaf Mountain reserve (Stronghold Inc., free, open 8:00 to sunset), so it is public. The photograph leads (bare, December).
