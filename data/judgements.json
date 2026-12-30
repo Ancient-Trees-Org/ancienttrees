@@ -893,6 +893,34 @@
    "agreed": null
   },
   {
+   "id": "lead:d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "Douglas Fir in Bournemouth",
+   "city": null,
+   "species": "Douglas Fir",
+   "photo": "p_bd4b33911efb53e848c36cea/D6809B1B-F1D9-41E9-B88A-0B31F2C8E6EF.jpg",
+   "reader_note": "A magnificent mature Douglas fir (Pseudotsuga menziesii) standing within a secluded pocket of urban woodland in Westbourne, Bournemouth.\n\nThe tree features a substantial, straight trunk and an impressive crown with long, spreading branches arranged across multiple levels. It towers above the surrounding garages and residential buildings, creating a particularly dramatic silhouette.\n\nGrowing alongside a group of four mature Corsican pines, this specimen forms part of an unusual woodland landscape",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Douglas Fir"
+   },
+   "verdict": "hold",
+   "reason": "not_special: a mature Douglas fir of ordinary size on the same no-access strip behind lock-up garages as the held Corsican pines (fbba6c29), seen from a private flat; nothing sets it apart",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",
