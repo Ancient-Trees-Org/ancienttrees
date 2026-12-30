@@ -1,0 +1,63 @@
+{
+  "hero_tree_id": "ttq_001",
+  "oldest_tree_id": "ttq_001",
+  "city": "Tetovo",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Tetovo is a city at the foot of the Šar Mountains, in the north-west of North Macedonia. The old tree of Tetovo is the Plane of Tetovo, 6.3 metres round and 27 metres tall. Its age is given as about 447 years, by a 2021 study. It stands inside a metal fence just above the Arabati Baba Tekke. The state has protected it.",
+  "meta_description": "The old tree of Tetovo is the Plane of Tetovo, 6.3 metres round and 27 metres tall. Its age is given as about 447 years, by a 2021 study.",
+  "question_meta": "The old tree of Tetovo is the Plane of Tetovo, 6.3 metres round and 27 metres tall.",
+  "question_answer": "The old tree of Tetovo is the Plane of Tetovo, 6.3 metres round and 27 metres tall. By the road above the Arabati Baba Tekke. The tree itself is behind a fence.",
+  "question_context": "People kept pruning this plane until its trunk was bare to 15 metres, and all three of its great limbs start above that. It is the largest tree in Tetovo, 27 metres high and 6.3 metres round. It stands just above the Arabati Baba Tekke, beside the Muslim cemetery. A study in 2021 put it at about 447 years. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Tetovo?",
+      "a": "About 447 years, by a 2021 study."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.3 metres round and 27 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "By the road above the Arabati Baba Tekke. The tree itself is behind a fence."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ttq_001",
+      "name": "The Plane of Tetovo",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 447 years, by a 2021 study",
+      "age_min": 400,
+      "age_max": 500,
+      "girth_cm": 630,
+      "height_m": 27,
+      "age_basis": "source",
+      "location": {
+        "address": "Tetovo, North Macedonia",
+        "latitude": 42.002953,
+        "longitude": 20.952714,
+        "neighbourhood": "Tetovo"
+      },
+      "story": "People kept pruning this plane until its trunk was bare to 15 metres, and all three of its great limbs start above that. It is the largest tree in Tetovo, 27 metres high and 6.3 metres round. It stands just above the Arabati Baba Tekke, beside the Muslim cemetery. A study in 2021 put it at about 447 years.",
+      "how_to_recognise": "You can recognise it by the long trunk that only branches at 15 metres. It stands inside a metal fence just above the Arabati Baba Tekke.",
+      "access": "By the road above the Arabati Baba Tekke. The tree itself is behind a fence.",
+      "location_precision": "approximate",
+      "pin_source": "Published point; the wood around it hides which crown is the plane on Esri World Imagery of May 2025.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural rarities",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -12075,6 +12075,17 @@
 "ja": "カステリッチのオーク",
 "ko": "카스텔리치의 참나무"
 },
+"bzk_001": {
+"en": "The Oak of Beli Monastery",
+"nl": "De eik van het klooster van Beli",
+"de": "Die Eiche des Klosters Beli",
+"fr": "Le chêne du monastère de Beli",
+"es": "El roble del monasterio de Beli",
+"it": "La quercia del monastero di Beli",
+"pt": "O carvalho do mosteiro de Beli",
+"ja": "ベリ修道院のオーク",
+"ko": "벨리 수도원의 참나무"
+},
 "bzq_001": {
 "en": "The Plane of Bërzeshtë",
 "nl": "De plataan van Bërzeshtë",
@@ -33701,6 +33712,17 @@
 "pt": "A zelkova de Yasue Sumiyoshi",
 "ko": "야스에스미요시 신사 느티나무"
 },
+"kaq_001": {
+"en": "The Plane of Kališta Monastery",
+"nl": "De plataan van het klooster van Kališta",
+"de": "Die Platane des Klosters Kališta",
+"fr": "Le platane du monastère de Kališta",
+"es": "El plátano del monasterio de Kališta",
+"it": "Il platano del monastero di Kališta",
+"pt": "O plátano do mosteiro de Kališta",
+"ja": "カリシュタ修道院のプラタナス",
+"ko": "칼리슈타 수도원의 플라타너스"
+},
 "kar_001": {
 "en": "The Sequoia on the Lawn, Botanical Garden",
 "nl": "De mammoetboom op het gazon, Botanische Tuin",
@@ -34130,6 +34152,17 @@
 "ja": "栢野の大杉",
 "ko": "가야노의 큰 삼나무"
 },
+"kgq_001": {
+"en": "The Heron Oak of Krivogaštani",
+"nl": "De reigereik van Krivogaštani",
+"de": "Die Reihereiche von Krivogaštani",
+"fr": "Le chêne aux hérons de Krivogaštani",
+"es": "El roble de las garzas de Krivogaštani",
+"it": "La quercia degli aironi di Krivogaštani",
+"pt": "O carvalho das garças de Krivogaštani",
+"ja": "クリヴォガシュタニのサギのオーク",
+"ko": "크리보가슈타니의 왜가리 참나무"
+},
 "kgv_001": {
 "en": "The Ancient Yews of Kingley Vale",
 "nl": "De oeroude taxussen van Kingley Vale",
@@ -34316,6 +34349,17 @@
 "pt": "A tília real de Klokočov",
 "ja": "クロコチョフの王のシナノキ",
 "ko": "클로코초프의 왕의 피나무"
+},
+"klq_001": {
+"en": "The Planes of Kolešino",
+"nl": "De platanen van Kolešino",
+"de": "Die Platanen von Kolešino",
+"fr": "Les platanes de Kolešino",
+"es": "Los plátanos de Kolešino",
+"it": "I platani di Kolešino",
+"pt": "Os plátanos de Kolešino",
+"ja": "コレシノのプラタナス",
+"ko": "콜레시노의 플라타너스"
 },
 "klu_001": {
 "en": "The Kaiser-Lothar-Linde",
@@ -40257,6 +40301,17 @@
 "ja": "ジェフソン・ガーデンズの門のそばの松",
 "ko": "제프슨 가든스 문 옆의 소나무"
 },
+"lsq_001": {
+"en": "The Black Mulberry of Lesnovo",
+"nl": "De zwarte moerbei van Lesnovo",
+"de": "Die Schwarze Maulbeere von Lesnovo",
+"fr": "Le mûrier noir de Lesnovo",
+"es": "La morera negra de Lesnovo",
+"it": "Il gelso nero di Lesnovo",
+"pt": "A amoreira-negra de Lesnovo",
+"ja": "レスノヴォのクロミグワ",
+"ko": "레스노보의 검은뽕나무"
+},
 "lst_001": {
 "en": "The Oak of Listets",
 "nl": "De eik van Listets",
@@ -42612,14 +42667,14 @@
 },
 "mdq_001": {
 "en": "The Yew of Horvat's Steps",
-"nl": "De taxus van de Horvattrappen",
-"de": "Die Eibe an der Horvat-Treppe",
-"fr": "L'if des marches de Horvat",
-"es": "El tejo de los escalones de Horvat",
-"it": "Il tasso dei gradini di Horvat",
-"pt": "O teixo dos degraus de Horvat",
-"ja": "ホルヴァトの階段のイチイ",
-"ko": "호르바트 계단의 주목"
+"nl": "De platanen van Morodvis",
+"de": "Die Platanen von Morodvis",
+"fr": "Les platanes de Morodvis",
+"es": "Los plátanos de Morodvis",
+"it": "I platani di Morodvis",
+"pt": "Os plátanos de Morodvis",
+"ja": "モロドヴィスのプラタナス",
+"ko": "모로드비스의 플라타너스"
 },
 "mdr_001": {
 "en": "The Ginkgo of the Botanical Garden",
@@ -43379,6 +43434,17 @@
 "pt": "Albero del Capitano",
 "ja": "隊長の木",
 "ko": "대장의 나무"
+},
+"mgq_001": {
+"en": "The Church Plane of Magarevo",
+"nl": "De kerkplataan van Magarevo",
+"de": "Die Kirchenplatane von Magarevo",
+"fr": "Le platane de l'église de Magarevo",
+"es": "El plátano de la iglesia de Magarevo",
+"it": "Il platano della chiesa di Magarevo",
+"pt": "O plátano da igreja de Magarevo",
+"ja": "マガレヴォの教会のプラタナス",
+"ko": "마가레보 교회의 플라타너스"
 },
 "mgs_001": {
 "en": "The Oak of Nerthe (Chêne de Nerthe)",
@@ -51013,6 +51079,83 @@
 "ja": "ガーグリのオーク",
 "ko": "가굴리의 참나무"
 },
+"ohq_001": {
+"en": "The Old Plane of Ohrid",
+"nl": "De oude plataan van Ohrid",
+"de": "Die alte Platane von Ohrid",
+"fr": "Le vieux platane d'Ohrid",
+"es": "El viejo plátano de Ohrid",
+"it": "Il vecchio platano di Ocrida",
+"pt": "O velho plátano de Ohrid",
+"ja": "オフリドの古いプラタナス",
+"ko": "오흐리드의 오래된 플라타너스"
+},
+"ohq_002": {
+"en": "The Plane at the Pensioners' Club",
+"nl": "De plataan bij de seniorenclub",
+"de": "Die Platane am Rentnerclub",
+"fr": "Le platane du club des retraités",
+"es": "El plátano del club de jubilados",
+"it": "Il platano del circolo dei pensionati",
+"pt": "O plátano do clube dos reformados",
+"ja": "年金者クラブのプラタナス",
+"ko": "연금수급자 회관의 플라타너스"
+},
+"ohq_003": {
+"en": "The Red Cross Plane",
+"nl": "De Rode Kruis-plataan",
+"de": "Die Rotkreuz-Platane",
+"fr": "Le platane de la Croix-Rouge",
+"es": "El plátano de la Cruz Roja",
+"it": "Il platano della Croce Rossa",
+"pt": "O plátano da Cruz Vermelha",
+"ja": "赤十字のプラタナス",
+"ko": "적십자 플라타너스"
+},
+"ohq_004": {
+"en": "The Voska Plane",
+"nl": "De plataan van Voska",
+"de": "Die Platane von Voska",
+"fr": "Le platane de Voska",
+"es": "El plátano de Voska",
+"it": "Il platano di Voska",
+"pt": "O plátano de Voska",
+"ja": "ヴォスカのプラタナス",
+"ko": "보스카의 플라타너스"
+},
+"ohq_005": {
+"en": "The Plane of Gorna Vlaška Maala",
+"nl": "De plataan van Gorna Vlaška Maala",
+"de": "Die Platane von Gorna Vlaška Maala",
+"fr": "Le platane de Gorna Vlaška Maala",
+"es": "El plátano de Gorna Vlaška Maala",
+"it": "Il platano di Gorna Vlaška Maala",
+"pt": "O plátano de Gorna Vlaška Maala",
+"ja": "ゴルナ・ヴラシュカ・マアラのプラタナス",
+"ko": "고르나 블라슈카 마알라의 플라타너스"
+},
+"ohq_006": {
+"en": "The Košišta Plane",
+"nl": "De plataan van Košišta",
+"de": "Die Platane von Košišta",
+"fr": "Le platane de Košišta",
+"es": "El plátano de Košišta",
+"it": "Il platano di Košišta",
+"pt": "O plátano de Košišta",
+"ja": "コシシュタのプラタナス",
+"ko": "코시슈타의 플라타너스"
+},
+"ohq_007": {
+"en": "The Plane on the Roundabout Road",
+"nl": "De plataan bij de rotonde",
+"de": "Die Platane am Kreisverkehr",
+"fr": "Le platane du rond-point",
+"es": "El plátano de la rotonda",
+"it": "Il platano della rotonda",
+"pt": "O plátano da rotunda",
+"ja": "ロータリーのプラタナス",
+"ko": "로터리의 플라타너스"
+},
 "ohy_001": {
 "en": "The Chapel Lime of Ohey",
 "nl": "De kapellinde van Ohey",
@@ -51661,6 +51804,17 @@
 "pt": "O carvalho de Risalléen",
 "ja": "リスアレーンのオーク",
 "ko": "리스알레엔의 참나무"
+},
+"osq_001": {
+"en": "The Oak of Orašac",
+"nl": "De eik van Orašac",
+"de": "Die Eiche von Orašac",
+"fr": "Le chêne d'Orašac",
+"es": "El roble de Orašac",
+"it": "La quercia di Orašac",
+"pt": "O carvalho de Orašac",
+"ja": "オラシャツのオーク",
+"ko": "오라샤츠의 참나무"
 },
 "oss_001": {
 "en": "The Lime of Macharen Church",
@@ -58173,6 +58327,17 @@
 "pt": "O cedro de Natal da Piazza Bovio",
 "ja": "ボヴィオ広場のクリスマスのシーダー",
 "ko": "보비오 광장 크리스마스 시다"
+},
+"rdq_001": {
+"en": "The Plane of Radoviš",
+"nl": "De plataan van Radoviš",
+"de": "Die Platane von Radoviš",
+"fr": "Le platane de Radoviš",
+"es": "El plátano de Radoviš",
+"it": "Il platano di Radoviš",
+"pt": "O plátano de Radoviš",
+"ja": "ラドヴィシュのプラタナス",
+"ko": "라도비시의 플라타너스"
 },
 "rdx_001": {
 "en": "The Wodan Oak of Mensinge",
@@ -70998,6 +71163,17 @@
 "ja": "タタの大スズカケノキ",
 "ko": "터터의 큰 버즘나무"
 },
+"ttq_001": {
+"en": "The Plane of Tetovo",
+"nl": "De plataan van Tetovo",
+"de": "Die Platane von Tetovo",
+"fr": "Le platane de Tetovo",
+"es": "El plátano de Tetovo",
+"it": "Il platano di Tetovo",
+"pt": "O plátano de Tetovo",
+"ja": "テトヴォのプラタナス",
+"ko": "테토보의 플라타너스"
+},
 "ttv_001": {
 "en": "The Lime of Tatrovice",
 "nl": "De linde van Tatrovice",
@@ -71305,6 +71481,17 @@
 "pt": "O carvalho de Tavalichevo",
 "ja": "タヴァリチェヴォのオーク",
 "ko": "타발리체보의 참나무"
+},
+"tvq_001": {
+"en": "The Plane of Teovo",
+"nl": "De plataan van Teovo",
+"de": "Die Platane von Teovo",
+"fr": "Le platane de Teovo",
+"es": "El plátano de Teovo",
+"it": "Il platano di Teovo",
+"pt": "O plátano de Teovo",
+"ja": "テオヴォのプラタナス",
+"ko": "테오보의 플라타너스"
 },
 "tvx_001": {
 "en": "Le Protecteur, the Elm of Mont d'Amont",

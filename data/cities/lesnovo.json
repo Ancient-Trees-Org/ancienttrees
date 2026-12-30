@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "lsq_001",
+  "oldest_tree_id": "lsq_001",
+  "city": "Lesnovo",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Lesnovo is a village at almost 900 metres near Probištip, in the east of North Macedonia, known for its monastery. The old tree of Lesnovo is the Black Mulberry of Lesnovo, 8 metres tall. Its age is given as 450 to 600 years, by ring studies. It stands in the walled yard of the monastery and is only eight or nine metres high.",
+  "meta_description": "The old tree of Lesnovo is the Black Mulberry of Lesnovo, 8 metres tall. Its age is given as 450 to 600 years, by ring studies.",
+  "question_meta": "The old tree of Lesnovo is the Black Mulberry of Lesnovo, 8 metres tall.",
+  "question_answer": "The old tree of Lesnovo is the Black Mulberry of Lesnovo, 8 metres tall. In the yard of Lesnovo Monastery.",
+  "question_context": "This mulberry has lain down with age and still bears fruit every summer. It is held to be the oldest mulberry in the country, between 450 and 600 years by its rings, and its trunk is partly hollow. It grows in the walled yard of Lesnovo Monastery. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Black Mulberry of Lesnovo?",
+      "a": "450 to 600 years, by ring studies."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the yard of Lesnovo Monastery."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lsq_001",
+      "name": "The Black Mulberry of Lesnovo",
+      "species": "Black Mulberry (Morus nigra)",
+      "age_estimate": "450 to 600 years, by ring studies",
+      "age_min": 450,
+      "age_max": 600,
+      "height_m": 8,
+      "location_site": {
+        "name": "Yard of Lesnovo Monastery",
+        "radius_m": 70
+      },
+      "age_basis": "source",
+      "location": {
+        "address": "Lesnovo, North Macedonia",
+        "latitude": 42.013299,
+        "longitude": 22.228411,
+        "neighbourhood": "Lesnovo"
+      },
+      "story": "This mulberry has lain down with age and still bears fruit every summer. It is held to be the oldest mulberry in the country, between 450 and 600 years by its rings, and its trunk is partly hollow. It grows in the walled yard of Lesnovo Monastery.",
+      "how_to_recognise": "You can recognise it by the bent, leaning trunk with dark, scaly bark. It stands in the walled yard of the monastery and is only eight or nine metres high.",
+      "access": "In the yard of Lesnovo Monastery.",
+      "location_precision": "approximate",
+      "pin_source": "Lesnovo Monastery in OpenStreetMap (way 181986735). The point in the Wikipedia article lies in a bare field 400 metres off.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural rarities",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%A6%D1%80%D0%BD%D0%B0_%D0%B4%D1%83%D0%B4%D0%B8%D0%BD%D0%BA%D0%B0_%28%D0%9B%D0%B5%D1%81%D0%BD%D0%BE%D0%B2%D0%BE%29",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

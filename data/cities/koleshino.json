@@ -1,0 +1,59 @@
+{
+  "hero_tree_id": "klq_001",
+  "oldest_tree_id": "klq_001",
+  "city": "Kolešino",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Kolešino is a village near Strumica, below the Belasica mountains, in the south-east of North Macedonia. Old trees worth the walk in Kolešino are the Planes of Kolešino. They stand on the northern edge of the village. The state has protected them. These two planes stand so close that somebody built a house and a garage against one of them.",
+  "meta_description": "Old trees worth the walk in Kolešino are the Planes of Kolešino.",
+  "question_meta": "Old trees worth the walk in Kolešino are the Planes of Kolešino.",
+  "question_answer": "Old trees worth the walk in Kolešino are the Planes of Kolešino. Free, beside the village road.",
+  "question_context": "These two planes stand so close that somebody built a house and a garage against one of them. They are 6.6 and 6.3 metres round, and the taller one reaches 28 metres. A study in 2021 took cores from both trunks and put them at about 765 and 750 years. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old are the Planes of Kolešino?",
+      "a": "About 750 to 765 years, by a 2021 study."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Free, beside the village road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "klq_001",
+      "name": "The Planes of Kolešino",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 750 to 765 years, by a 2021 study",
+      "age_min": 700,
+      "age_max": 800,
+      "girth_cm": 660,
+      "height_m": 28,
+      "age_basis": "source",
+      "location": {
+        "address": "Kolešino, North Macedonia",
+        "latitude": 41.38275,
+        "longitude": 22.81225,
+        "neighbourhood": "Kolešino"
+      },
+      "story": "These two planes stand so close that somebody built a house and a garage against one of them. They are 6.6 and 6.3 metres round, and the taller one reaches 28 metres. A study in 2021 took cores from both trunks and put them at about 765 and 750 years.",
+      "how_to_recognise": "You can recognise them as the pair of giant planes beside the stream, one with a house against its trunk. They stand on the northern edge of the village.",
+      "access": "Free, beside the village road.",
+      "location_precision": "approximate",
+      "pin_source": "Published point moved about 18 metres east onto the crowns on Esri World Imagery of July 2024.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural rarities",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80%D0%B8",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "hero_tree_id": "rdq_001",
+  "oldest_tree_id": "rdq_001",
+  "city": "Radoviš",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Radoviš is a town in the south-east of North Macedonia. The old tree of Radoviš is the Plane of Radoviš, 6 metres round and 24 metres tall. Its age is given as about 607 to 625 years, by two studies. It stands inside a low stone wall in the old part of town. The state has protected it. The crown of this plane covers a whole block of the old town, about 35 metres from side to side.",
+  "meta_description": "The old tree of Radoviš is the Plane of Radoviš, 6 metres round and 24 metres tall. Its age is given as about 607 to 625 years, by two studies.",
+  "question_meta": "The old tree of Radoviš is the Plane of Radoviš, 6 metres round and 24 metres tall.",
+  "question_answer": "The old tree of Radoviš is the Plane of Radoviš, 6 metres round and 24 metres tall. Free, in the street.",
+  "question_context": "The crown of this plane covers a whole block of the old town, about 35 metres from side to side. Three thick limbs carry it. The trunk is six metres round at chest height and almost eight at the ground. Two studies put it at 607 and about 625 years. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Radoviš?",
+      "a": "About 607 to 625 years, by two studies."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6 metres round and 24 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the street."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rdq_001",
+      "name": "The Plane of Radoviš",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 607 to 625 years, by two studies",
+      "age_min": 600,
+      "age_max": 630,
+      "girth_cm": 600,
+      "height_m": 24,
+      "age_basis": "source",
+      "location": {
+        "address": "Radoviš, North Macedonia",
+        "latitude": 41.641583,
+        "longitude": 22.459534,
+        "neighbourhood": "Radoviš"
+      },
+      "story": "The crown of this plane covers a whole block of the old town, about 35 metres from side to side. Three thick limbs carry it. The trunk is six metres round at chest height and almost eight at the ground. Two studies put it at 607 and about 625 years.",
+      "how_to_recognise": "You can recognise it by the three thick limbs and the crown over the roofs. It stands inside a low stone wall in the old part of town.",
+      "access": "Free, in the street.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap node 4817169758 (Javor, the local word for plane), on one crown about 35 metres across on Esri World Imagery of October 2021. The point in the Wikipedia article lies 800 metres off, in a park without such a crown.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural rarities",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%88%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

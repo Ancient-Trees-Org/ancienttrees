@@ -1,0 +1,69 @@
+{
+  "hero_tree_id": "osq_001",
+  "oldest_tree_id": "osq_001",
+  "city": "Orašac",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Orašac is a village in the municipality of Kumanovo, in the north of North Macedonia. The old tree of Orašac is the Oak of Orašac, 6 metres round and 20 metres tall. It stands beside the church of Saint Elijah, at the end of a dirt road. The state has protected it. Half of this oak is bare, silver wood and the other half is still in leaf.",
+  "meta_description": "The old tree of Orašac is the Oak of Orašac, 6 metres round and 20 metres tall.",
+  "question_meta": "The old tree of Orašac is the Oak of Orašac, 6 metres round and 20 metres tall.",
+  "question_answer": "The old tree of Orašac is the Oak of Orašac, 6 metres round and 20 metres tall. Beside the church, along a dirt road off the road from Kumanovo to Sveti Nikole.",
+  "question_context": "Half of this oak is bare, silver wood and the other half is still in leaf. It stands beside the church of Saint Elijah, outside the village of Orašac, with a trunk of more than six metres round. The state protected it in 1967. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Orašac?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6 metres round and 20 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Beside the church, along a dirt road off the road from Kumanovo to Sveti Nikole."
+    }
+  ],
+  "trees": [
+    {
+      "id": "osq_001",
+      "name": "The Oak of Orašac",
+      "species": "Downy Oak (Quercus pubescens)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 600,
+      "height_m": 20,
+      "location": {
+        "address": "Orašac, North Macedonia",
+        "latitude": 42.075972,
+        "longitude": 21.805056,
+        "neighbourhood": "Orašac"
+      },
+      "story": "Half of this oak is bare, silver wood and the other half is still in leaf. It stands beside the church of Saint Elijah, outside the village of Orašac, with a trunk of more than six metres round. The state protected it in 1967.",
+      "how_to_recognise": "You can recognise it by the dead, silvery limbs above a green crown. It stands beside the church of Saint Elijah, at the end of a dirt road.",
+      "access": "Beside the church, along a dirt road off the road from Kumanovo to Sveti Nikole.",
+      "location_precision": "confirmed",
+      "pin_source": "Published point, 40 metres from the GPS of a photograph of the tree (Commons, October 2022).",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural monuments",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%9E%D1%80%D0%B0%D1%88%D0%B0%D1%87%D0%BA%D0%B8_%D0%B4%D0%B0%D0%B1",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/%D0%9E%D1%80%D0%B0%D1%88%D0%B0%D1%87%D0%B8_%D0%94%D0%B0%D0%B1.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Kiril Simeonovski",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%B0%D1%88%D0%B0%D1%87%D0%B8_%D0%94%D0%B0%D0%B1.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 6000,
+        "taken_month": 10
+      }
+    }
+  ]
+}

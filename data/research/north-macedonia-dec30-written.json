@@ -1,0 +1,667 @@
+[
+ {
+  "place": "ohrid",
+  "id": "ohq_001",
+  "name": "The Old Plane of Ohrid",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "between 500 and 1,100 years, by legend",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 620,
+  "height_m": 24,
+  "age_basis": "source",
+  "location": {
+   "address": "Ohrid, North Macedonia",
+   "latitude": 41.11602,
+   "longitude": 20.800258,
+   "neighbourhood": "Ohrid"
+  },
+  "story": "Legend says Saint Clement of Ohrid planted this plane himself, which would make it more than 1,100 years old. Another legend says the 15th century. The trunk is 6.2 metres round and hollow, and storms in 2012 tore off a big branch and part of the stem. It stands on Kruševska Republika square, in the old bazaar.",
+  "how_to_recognise": "You can recognise it by the hollow, propped-up trunk inside a low stone wall. It stands on Kruševska Republika square in the old bazaar.",
+  "access": "Free, on the square at all hours.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 4429089292 (Old plane tree), 2 m from the published point; crown on Esri World Imagery of October 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%9E%D1%85%D1%80%D0%B8%D0%B4%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/1100_Jahre_alte_Platane_in_Ohrid%2C_Makedonien.JPG",
+   "license": "Public domain",
+   "attribution": "Modzzak",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:1100_Jahre_alte_Platane_in_Ohrid%2C_Makedonien.JPG",
+   "status": "approved",
+   "width": 2816,
+   "height": 2112
+  }
+ },
+ {
+  "place": "ohrid",
+  "id": "ohq_002",
+  "name": "The Plane at the Pensioners' Club",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Ohrid, North Macedonia",
+   "latitude": 41.11225,
+   "longitude": 20.807278,
+   "neighbourhood": "Ohrid"
+  },
+  "story": "Ohrid protected six planes one by one in 2021, after they had been listed together since 1967. This one stands by the building of the pensioners' association, and the plane at the Red Cross is its neighbour, less than twenty metres away.",
+  "how_to_recognise": "You can recognise it by its place, beside the building of the pensioners' association. The plane at the Red Cross stands next to it.",
+  "access": "Free, beside the street.",
+  "location_precision": "approximate",
+  "pin_source": "Point of the state decision of June 2021; several plane crowns stand together there on Esri World Imagery of October 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "ohrid",
+  "id": "ohq_003",
+  "name": "The Red Cross Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Ohrid, North Macedonia",
+   "latitude": 41.112389,
+   "longitude": 20.807194,
+   "neighbourhood": "Ohrid"
+  },
+  "story": "This plane is known by the building beside it, the Red Cross of Ohrid. It is one of six planes in the town that were protected together in 1967 and got a decision of their own in 2021.",
+  "how_to_recognise": "You can recognise it by its place, beside the Red Cross building. The plane at the pensioners' club stands next to it.",
+  "access": "Free, beside the street.",
+  "location_precision": "approximate",
+  "pin_source": "Point of the state decision of June 2021; several plane crowns stand together there on Esri World Imagery of October 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "ohrid",
+  "id": "ohq_004",
+  "name": "The Voska Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Ohrid, North Macedonia",
+   "latitude": 41.12025,
+   "longitude": 20.788222,
+   "neighbourhood": "Ohrid"
+  },
+  "story": "The streets of the Voska quarter part around this plane, on the western side of Ohrid. It has been protected since 1967.",
+  "how_to_recognise": "You can recognise it by the crown, the largest at this junction in the Voska quarter.",
+  "access": "Free, beside the street.",
+  "location_precision": "confirmed",
+  "pin_source": "Point of the state decision of June 2021, on a single large crown on Esri World Imagery of October 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "ohrid",
+  "id": "ohq_005",
+  "name": "The Plane of Gorna Vlaška Maala",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Ohrid, North Macedonia",
+   "latitude": 41.120306,
+   "longitude": 20.813389,
+   "neighbourhood": "Ohrid"
+  },
+  "story": "Gorna Vlaška Maala is the upper Vlach quarter of Ohrid, and this is its plane. It has been protected since 1967.",
+  "how_to_recognise": "You can recognise it by its crown over the street in Gorna Vlaška Maala, against a row of houses.",
+  "access": "Free, beside the street.",
+  "location_precision": "approximate",
+  "pin_source": "Point of the state decision of June 2021; the crown stands a few metres east of it on Esri World Imagery of November 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "ohrid",
+  "id": "ohq_006",
+  "name": "The Košišta Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Ohrid, North Macedonia",
+   "latitude": 41.117,
+   "longitude": 20.798,
+   "neighbourhood": "Ohrid"
+  },
+  "story": "This plane stands in Košišta, a quarter just north of Ohrid's old town. It has been protected since 1967 and has had a state decision of its own since 2021.",
+  "how_to_recognise": "You can recognise it by the crown over the small square in Košišta.",
+  "access": "Free, beside the street.",
+  "location_precision": "approximate",
+  "pin_source": "Point of the state decision of June 2021; the crown stands just south of it on Esri World Imagery of October 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "ohrid",
+  "id": "ohq_007",
+  "name": "The Plane on the Roundabout Road",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Ohrid, North Macedonia",
+   "latitude": 41.112583,
+   "longitude": 20.809028,
+   "neighbourhood": "Ohrid"
+  },
+  "story": "Traffic in the centre of Ohrid passes right under this plane, a few steps from a roundabout. It is one of six in the town that have been protected since 1967.",
+  "how_to_recognise": "You can recognise it by its place, on its own beside the road, a few steps from the roundabout.",
+  "access": "Free, beside the street.",
+  "location_precision": "confirmed",
+  "pin_source": "Point of the state decision of June 2021, on a single large crown on Esri World Imagery of November 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "teovo",
+  "id": "tvq_001",
+  "name": "The Plane of Teovo",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 550 to 640 years, by tradition and a 2021 study",
+  "age_min": 540,
+  "age_max": 640,
+  "girth_cm": 756,
+  "age_basis": "source",
+  "location": {
+   "address": "Teovo, North Macedonia",
+   "latitude": 41.578382,
+   "longitude": 21.572095,
+   "neighbourhood": "Teovo"
+  },
+  "story": "Teovo sits down under this plane, on the benches around its trunk in the middle of the village. The trunk is 7.56 metres round, and 9.74 at the ground. Villagers say it was planted in 1478. A study in 2021 counted rings in a core from the trunk and came to about 640 years.",
+  "how_to_recognise": "You can recognise it by the enormous trunk inside a six-sided wall with benches. It stands in front of the church of Saint Athanasius.",
+  "access": "Free, on the village square.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, on a single large crown on Esri World Imagery of July 2023.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%D0%A1%D0%B5%D0%BB%D0%BE_%D0%A2%D0%B5%D0%BE%D0%B2%D0%BE%2C_%D1%98%D0%B0%D0%B2%D0%BE%D1%80_%D1%81%D1%80%D0%B5%D0%B4_%D1%81%D0%B5%D0%BB%D0%BE_6510.JPG",
+   "license": "CC BY-SA 3.0",
+   "attribution": "Brest",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%BB%D0%BE_%D0%A2%D0%B5%D0%BE%D0%B2%D0%BE%2C_%D1%98%D0%B0%D0%B2%D0%BE%D1%80_%D1%81%D1%80%D0%B5%D0%B4_%D1%81%D0%B5%D0%BB%D0%BE_6510.JPG",
+   "status": "approved",
+   "width": 2592,
+   "height": 1944
+  }
+ },
+ {
+  "place": "koleshino",
+  "id": "klq_001",
+  "name": "The Planes of Kolešino",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 750 to 765 years, by a 2021 study",
+  "age_min": 700,
+  "age_max": 800,
+  "girth_cm": 660,
+  "height_m": 28,
+  "age_basis": "source",
+  "location": {
+   "address": "Kolešino, North Macedonia",
+   "latitude": 41.38275,
+   "longitude": 22.81225,
+   "neighbourhood": "Kolešino"
+  },
+  "story": "These two planes stand so close that somebody built a house and a garage against one of them. They are 6.6 and 6.3 metres round, and the taller one reaches 28 metres. A study in 2021 took cores from both trunks and put them at about 765 and 750 years.",
+  "how_to_recognise": "You can recognise them as the pair of giant planes beside the stream, one with a house against its trunk. They stand on the northern edge of the village.",
+  "access": "Free, beside the village road.",
+  "location_precision": "approximate",
+  "pin_source": "Published point moved about 18 metres east onto the crowns on Esri World Imagery of July 2024.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80%D0%B8",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "radovish",
+  "id": "rdq_001",
+  "name": "The Plane of Radoviš",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 607 to 625 years, by two studies",
+  "age_min": 600,
+  "age_max": 630,
+  "girth_cm": 600,
+  "height_m": 24,
+  "age_basis": "source",
+  "location": {
+   "address": "Radoviš, North Macedonia",
+   "latitude": 41.641583,
+   "longitude": 22.459534,
+   "neighbourhood": "Radoviš"
+  },
+  "story": "The crown of this plane covers a whole block of the old town, about 35 metres from side to side. Three thick limbs carry it. The trunk is six metres round at chest height and almost eight at the ground. Two studies put it at 607 and about 625 years.",
+  "how_to_recognise": "You can recognise it by the three thick limbs and the crown over the roofs. It stands inside a low stone wall in the old part of town.",
+  "access": "Free, in the street.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap node 4817169758 (Javor, the local word for plane), on one crown about 35 metres across on Esri World Imagery of October 2021. The point in the Wikipedia article lies 800 metres off, in a park without such a crown.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%88%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "tetovo",
+  "id": "ttq_001",
+  "name": "The Plane of Tetovo",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 447 years, by a 2021 study",
+  "age_min": 400,
+  "age_max": 500,
+  "girth_cm": 630,
+  "height_m": 27,
+  "age_basis": "source",
+  "location": {
+   "address": "Tetovo, North Macedonia",
+   "latitude": 42.002953,
+   "longitude": 20.952714,
+   "neighbourhood": "Tetovo"
+  },
+  "story": "People kept pruning this plane until its trunk was bare to 15 metres, and all three of its great limbs start above that. It is the largest tree in Tetovo, 27 metres high and 6.3 metres round. It stands just above the Arabati Baba Tekke, beside the Muslim cemetery. A study in 2021 put it at about 447 years.",
+  "how_to_recognise": "You can recognise it by the long trunk that only branches at 15 metres. It stands inside a metal fence just above the Arabati Baba Tekke.",
+  "access": "By the road above the Arabati Baba Tekke. The tree itself is behind a fence.",
+  "location_precision": "approximate",
+  "pin_source": "Published point; the wood around it hides which crown is the plane on Esri World Imagery of May 2025.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "magarevo",
+  "id": "mgq_001",
+  "name": "The Church Plane of Magarevo",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 420 years, by a core study",
+  "age_min": 380,
+  "age_max": 460,
+  "girth_cm": 540,
+  "height_m": 20,
+  "location_site": {
+   "name": "Churchyard of Saint Demetrius",
+   "radius_m": 40
+  },
+  "age_basis": "source",
+  "location": {
+   "address": "Magarevo, North Macedonia",
+   "latitude": 41.044094,
+   "longitude": 21.235645,
+   "neighbourhood": "Magarevo"
+  },
+  "story": "The branches of this plane twist and fork like antlers, six metres above the churchyard of Magarevo. In summer the village sits in its shade. It is 5.4 metres round and the oldest of the planes around the church. A study counted its rings from a core and came to about 420 years.",
+  "how_to_recognise": "You can recognise it by the stone wall around its trunk, 5.4 metres round. It is the largest plane in the churchyard, on the right-hand side near the basin.",
+  "access": "In the churchyard of Saint Demetrius.",
+  "location_precision": "approximate",
+  "pin_source": "GPS of a photograph taken under the planes of the churchyard in June 2025 (Commons, Црква Св. Димитриј - Магарево 15).",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%B0%D1%80%D0%B5%D0%B2%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "krivogashtani",
+  "id": "kgq_001",
+  "name": "The Heron Oak of Krivogaštani",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "several centuries, about 632 years by a 2021 study",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "location": {
+   "address": "Krivogaštani, North Macedonia",
+   "latitude": 41.337483,
+   "longitude": 21.328683,
+   "neighbourhood": "Krivogaštani"
+  },
+  "story": "Ten pairs of grey herons have been counted nesting high in this oak. It stands in the middle of the village cemetery, beside the church of Saint Demetrius, and its crown is 34 metres across at the widest. An age of about 632 years is given for it, worked out from 24 rings in a core of six centimetres, so take that number loosely.",
+  "how_to_recognise": "You can recognise it by the crown, up to 34 metres across, on three very thick limbs. It is the only big tree among the graves.",
+  "access": "In the village cemetery beside the church. Keep to the paths between the graves.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, on a single large crown in the cemetery on Esri World Imagery of May 2025.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D1%82%D0%B5%D0%BD_%D0%B4%D0%B0%D0%B1_%28%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D0%B3%D0%B0%D1%88%D1%82%D0%B0%D0%BD%D0%B8%29",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "lesnovo",
+  "id": "lsq_001",
+  "name": "The Black Mulberry of Lesnovo",
+  "species": "Black Mulberry (Morus nigra)",
+  "age_estimate": "450 to 600 years, by ring studies",
+  "age_min": 450,
+  "age_max": 600,
+  "height_m": 8,
+  "location_site": {
+   "name": "Yard of Lesnovo Monastery",
+   "radius_m": 70
+  },
+  "age_basis": "source",
+  "location": {
+   "address": "Lesnovo, North Macedonia",
+   "latitude": 42.013299,
+   "longitude": 22.228411,
+   "neighbourhood": "Lesnovo"
+  },
+  "story": "This mulberry has lain down with age and still bears fruit every summer. It is held to be the oldest mulberry in the country, between 450 and 600 years by its rings, and its trunk is partly hollow. It grows in the walled yard of Lesnovo Monastery.",
+  "how_to_recognise": "You can recognise it by the bent, leaning trunk with dark, scaly bark. It stands in the walled yard of the monastery and is only eight or nine metres high.",
+  "access": "In the yard of Lesnovo Monastery.",
+  "location_precision": "approximate",
+  "pin_source": "Lesnovo Monastery in OpenStreetMap (way 181986735). The point in the Wikipedia article lies in a bare field 400 metres off.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%A6%D1%80%D0%BD%D0%B0_%D0%B4%D1%83%D0%B4%D0%B8%D0%BD%D0%BA%D0%B0_%28%D0%9B%D0%B5%D1%81%D0%BD%D0%BE%D0%B2%D0%BE%29",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "beli",
+  "id": "bzk_001",
+  "name": "The Oak of Beli Monastery",
+  "species": "Downy Oak (Quercus pubescens)",
+  "age_estimate": "about 600 years, by tradition",
+  "age_min": 500,
+  "age_max": 600,
+  "girth_cm": 590,
+  "height_m": 19,
+  "age_basis": "source",
+  "location": {
+   "address": "Beli, North Macedonia",
+   "latitude": 41.93705,
+   "longitude": 22.372367,
+   "neighbourhood": "Beli"
+  },
+  "story": "Under this oak lie two large boulders that people here call the stone of weeping. The tree is believed to be about 600 years old. It is 5.9 metres round and 19 metres high, and in 2003 rotten wood was cleaned out of it to help it live longer.",
+  "how_to_recognise": "You can recognise it by the lopsided crown and the two large boulders under it. It stands in the grounds of Beli Monastery.",
+  "access": "In the grounds of the monastery.",
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph of the tree (Commons, October 2020), 25 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%81%D0%BA%D0%B8_%D0%B4%D0%B0%D0%B1",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%D0%A1%D1%82%D0%B0%D1%80_%D0%B4%D0%B0%D0%B1_%D0%B2%D0%BE_%D0%91%D0%B5%D0%BB%D1%81%D0%BA%D0%B8%D0%BE%D1%82_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Kiril Simeonovski",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80_%D0%B4%D0%B0%D0%B1_%D0%B2%D0%BE_%D0%91%D0%B5%D0%BB%D1%81%D0%BA%D0%B8%D0%BE%D1%82_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_2.jpg",
+   "status": "approved",
+   "width": 4032,
+   "height": 3024,
+   "taken_month": 10
+  }
+ },
+ {
+  "place": "orashac",
+  "id": "osq_001",
+  "name": "The Oak of Orašac",
+  "species": "Downy Oak (Quercus pubescens)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 600,
+  "height_m": 20,
+  "location": {
+   "address": "Orašac, North Macedonia",
+   "latitude": 42.075972,
+   "longitude": 21.805056,
+   "neighbourhood": "Orašac"
+  },
+  "story": "Half of this oak is bare, silver wood and the other half is still in leaf. It stands beside the church of Saint Elijah, outside the village of Orašac, with a trunk of more than six metres round. The state protected it in 1967.",
+  "how_to_recognise": "You can recognise it by the dead, silvery limbs above a green crown. It stands beside the church of Saint Elijah, at the end of a dirt road.",
+  "access": "Beside the church, along a dirt road off the road from Kumanovo to Sveti Nikole.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, 40 metres from the GPS of a photograph of the tree (Commons, October 2022).",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural monuments",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%9E%D1%80%D0%B0%D1%88%D0%B0%D1%87%D0%BA%D0%B8_%D0%B4%D0%B0%D0%B1",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/%D0%9E%D1%80%D0%B0%D1%88%D0%B0%D1%87%D0%B8_%D0%94%D0%B0%D0%B1.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Kiril Simeonovski",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%B0%D1%88%D0%B0%D1%87%D0%B8_%D0%94%D0%B0%D0%B1.jpg",
+   "status": "approved",
+   "width": 4000,
+   "height": 6000,
+   "taken_month": 10
+  }
+ },
+ {
+  "place": "kalishta",
+  "id": "kaq_001",
+  "name": "The Plane of Kališta Monastery",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "870 years, by the sign at the tree",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "location": {
+   "address": "Kališta, North Macedonia",
+   "latitude": 41.144322,
+   "longitude": 20.649977,
+   "neighbourhood": "Kališta"
+  },
+  "story": "A sign in front of this plane says it is 870 years old. People believe it is as old as the first monks here. It leans over the courtyard of Kališta Monastery, on the shore of Lake Ohrid.",
+  "how_to_recognise": "You can recognise it by the leaning trunk with a great swollen foot and the sign in front of it. It stands in the monastery courtyard, against the guest house.",
+  "access": "In the monastery courtyard.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, 15 metres from the GPS of three photographs of the tree (Commons, 2022 and 2025).",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural monuments",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%D0%BD%2C%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%2C%D0%A1%D1%82%D1%80%D1%83%D0%B3%D0%B0._03.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Sentimentalna",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%D0%BD%2C%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%2C%D0%A1%D1%82%D1%80%D1%83%D0%B3%D0%B0._03.jpg",
+   "status": "approved",
+   "width": 3002,
+   "height": 4002,
+   "taken_month": 5
+  }
+ },
+ {
+  "place": "morodvis",
+  "id": "mdq_001",
+  "name": "The Planes of Morodvis",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "more than 100 years",
+  "age_min": 100,
+  "age_max": null,
+  "girth_cm": 670,
+  "height_m": 18,
+  "age_basis": "source",
+  "location": {
+   "address": "Morodvis, North Macedonia",
+   "latitude": 41.849667,
+   "longitude": 22.414139,
+   "neighbourhood": "Morodvis"
+  },
+  "story": "Five old planes follow the stream through the village of Morodvis. The thickest is 6.7 metres round and the thinnest 3.4. They are between 14 and 18 metres high.",
+  "how_to_recognise": "You can recognise them as the row of broad planes along the stream in the village. The thickest trunk is 6.7 metres round.",
+  "access": "Free, beside the stream.",
+  "location_precision": "approximate",
+  "pin_source": "Published point beside the Morodvis stream, on Esri World Imagery of July 2020; the five trees stand in a row along it.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "North Macedonia's list of natural rarities",
+   "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  },
+  "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://mk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D1%88%D0%BA%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%D0%BD%D0%B8",
+   "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%D0%9C%D0%BE%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D1%88%D0%BA%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%D0%BD%D0%B8_%2815%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tashkoskim",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%80%D0%BE%D0%B4%D0%B2%D0%B8%D1%88%D0%BA%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%D0%BD%D0%B8_%2815%29.jpg",
+   "status": "approved",
+   "width": 4000,
+   "height": 6000,
+   "taken_month": 5
+  }
+ }
+]

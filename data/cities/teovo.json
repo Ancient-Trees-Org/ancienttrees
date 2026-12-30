@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "tvq_001",
+  "oldest_tree_id": "tvq_001",
+  "city": "Teovo",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Teovo is a village in the hills west of Veles, in the middle of North Macedonia. The old tree of Teovo is the Plane of Teovo, 7.6 metres round. Its age is given as about 550 to 640 years, by tradition and a 2021 study. It stands in front of the church of Saint Athanasius. The state has protected it.",
+  "meta_description": "The old tree of Teovo is the Plane of Teovo, 7.6 metres round. Its age is given as about 550 to 640 years, by tradition and a 2021 study.",
+  "question_meta": "The old tree of Teovo is the Plane of Teovo, 7.6 metres round.",
+  "question_answer": "The old tree of Teovo is the Plane of Teovo, 7.6 metres round. Free, on the village square.",
+  "question_context": "Teovo sits down under this plane, on the benches around its trunk in the middle of the village. The trunk is 7.56 metres round, and 9.74 at the ground. Villagers say it was planted in 1478. A study in 2021 counted rings in a core from the trunk and came to about 640 years. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Teovo?",
+      "a": "About 550 to 640 years, by tradition and a 2021 study."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.6 metres round."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the village square."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tvq_001",
+      "name": "The Plane of Teovo",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 550 to 640 years, by tradition and a 2021 study",
+      "age_min": 540,
+      "age_max": 640,
+      "girth_cm": 756,
+      "age_basis": "source",
+      "location": {
+        "address": "Teovo, North Macedonia",
+        "latitude": 41.578382,
+        "longitude": 21.572095,
+        "neighbourhood": "Teovo"
+      },
+      "story": "Teovo sits down under this plane, on the benches around its trunk in the middle of the village. The trunk is 7.56 metres round, and 9.74 at the ground. Villagers say it was planted in 1478. A study in 2021 counted rings in a core from the trunk and came to about 640 years.",
+      "how_to_recognise": "You can recognise it by the enormous trunk inside a six-sided wall with benches. It stands in front of the church of Saint Athanasius.",
+      "access": "Free, on the village square.",
+      "location_precision": "confirmed",
+      "pin_source": "Published point, on a single large crown on Esri World Imagery of July 2023.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural rarities",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%D0%A1%D0%B5%D0%BB%D0%BE_%D0%A2%D0%B5%D0%BE%D0%B2%D0%BE%2C_%D1%98%D0%B0%D0%B2%D0%BE%D1%80_%D1%81%D1%80%D0%B5%D0%B4_%D1%81%D0%B5%D0%BB%D0%BE_6510.JPG",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Brest",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%BB%D0%BE_%D0%A2%D0%B5%D0%BE%D0%B2%D0%BE%2C_%D1%98%D0%B0%D0%B2%D0%BE%D1%80_%D1%81%D1%80%D0%B5%D0%B4_%D1%81%D0%B5%D0%BB%D0%BE_6510.JPG",
+        "status": "approved",
+        "width": 2592,
+        "height": 1944
+      }
+    }
+  ]
+}

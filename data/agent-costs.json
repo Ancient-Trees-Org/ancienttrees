@@ -18146,6 +18146,14 @@
       "tokens": 337000,
       "trees": 0,
       "note": "Counted. One agent, 36 countries: North Macedonia and Moldova ready to open, five thin."
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verify+write",
+      "target": "north macedonia register",
+      "tokens": 150000,
+      "trees": 18,
+      "note": "Estimate, no agents. The local-language Wikipedia had an article per tree with sizes, a point and a photograph."
     }
   ]
 }

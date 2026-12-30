@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-30 session with Hidde: North Macedonia opens, 18 trees in 12 places
+
+- **What changed in the product:** the app has its first trees in North Macedonia, the second country of the plan Hidde said yes to today. Seven planes in Ohrid within two kilometres, led by the one Saint Clement is said to have planted; the Plane of Teovo, 7.56 metres round with benches around it; the oak of Krivogaštani where ten pairs of herons nest; a mulberry that lay down in a monastery yard and still bears fruit. Six carry a photograph. App first, no web pages.
+- **Where they come from:** the national lists of natural rarities and natural monuments, read on Macedonian Wikipedia, with sizes and ages from state studies. The ministry's own files could not be opened.
+- **Two published points were wrong and are not used:** Radoviš lay 800 metres off and Lesnovo in a bare field. Both pins now come from OpenStreetMap; Lesnovo's is the monastery, not the tree.
+- **Left over:** 14 leads without a pin, among them a poplar of 8.3 metres and an aspen of 8.6 (data/leads/_north-macedonia-register.json).
+- **Cost:** about 150k tokens, 8k a tree.
+
 ## 2026-12-30 session with Hidde: Albania opens, 29 trees in 25 places
 
 - **What changed in the product:** the app has its first trees in Albania (Hidde: "Ja, begin met Albanië"). Among them the 32-metre Plane of Libohovë with café tables under it, the Plane of Piraj where villagers marry and hold election meetings, the burned-out Plane of the Bezistan in Elbasan, Skanderbeg's Olive in Krujë castle and the wind-bent Flag Pine on the Llogara pass. Three carry a photograph (Elbasan, Palasë, Leskovik). App first, no web pages. Albania is closed again.

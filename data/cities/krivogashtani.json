@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "kgq_001",
+  "oldest_tree_id": "kgq_001",
+  "city": "Krivogaštani",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Krivogaštani is a village in the plain near Prilep, in the south of North Macedonia. The old tree of Krivogaštani is the Heron Oak of Krivogaštani. Its age is given as several centuries, about 632 years by a 2021 study. It is the only big tree among the graves. The state has protected it. Ten pairs of grey herons have been counted nesting high in this oak.",
+  "meta_description": "The old tree of Krivogaštani is the Heron Oak of Krivogaštani. Its age is given as several centuries, about 632 years by a 2021 study.",
+  "question_meta": "The old tree of Krivogaštani is the Heron Oak of Krivogaštani.",
+  "question_answer": "The old tree of Krivogaštani is the Heron Oak of Krivogaštani. In the village cemetery beside the church. Keep to the paths between the graves.",
+  "question_context": "Ten pairs of grey herons have been counted nesting high in this oak. It stands in the middle of the village cemetery, beside the church of Saint Demetrius, and its crown is 34 metres across at the widest. An age of about 632 years is given for it, worked out from 24 rings in a core of six centimetres, so take that number loosely. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Heron Oak of Krivogaštani?",
+      "a": "Several centuries, about 632 years by a 2021 study."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the village cemetery beside the church. Keep to the paths between the graves."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kgq_001",
+      "name": "The Heron Oak of Krivogaštani",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "several centuries, about 632 years by a 2021 study",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Krivogaštani, North Macedonia",
+        "latitude": 41.337483,
+        "longitude": 21.328683,
+        "neighbourhood": "Krivogaštani"
+      },
+      "story": "Ten pairs of grey herons have been counted nesting high in this oak. It stands in the middle of the village cemetery, beside the church of Saint Demetrius, and its crown is 34 metres across at the widest. An age of about 632 years is given for it, worked out from 24 rings in a core of six centimetres, so take that number loosely.",
+      "how_to_recognise": "You can recognise it by the crown, up to 34 metres across, on three very thick limbs. It is the only big tree among the graves.",
+      "access": "In the village cemetery beside the church. Keep to the paths between the graves.",
+      "location_precision": "confirmed",
+      "pin_source": "Published point, on a single large crown in the cemetery on Esri World Imagery of May 2025.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural rarities",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D1%82%D0%B5%D0%BD_%D0%B4%D0%B0%D0%B1_%28%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D0%B3%D0%B0%D1%88%D1%82%D0%B0%D0%BD%D0%B8%29",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

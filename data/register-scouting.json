@@ -1494,6 +1494,12 @@
    "country": "Albania",
    "status": "found",
    "note": "State list of natural monuments (decree 676/2002, revised 2019, 2021 and 2026-12-24), 231 trees and tree groups with a point on the map layers of the planning agency AKPT (services8.arcgis.com/iSbQO7EghMNBB1Un, Monumente_Natyre_POINT and _E_HARTA). Marked Public, no licence named, so facts only and no dots. Points were 4 to 55 m off where OpenStreetMap has the tree. RUN 2026-12-30: 29 trees in 25 places, app first, the rest in data/leads/_albania-register.json."
+  },
+  {
+   "place": "North Macedonia",
+   "country": "North Macedonia",
+   "status": "found",
+   "note": "Lists of natural rarities and natural monuments, about 30 sites with trees, read on Macedonian Wikipedia (facts only). State studies of 2021 give girth, height and an age from a core. RUN 2026-12-30: 18 trees in 12 places, app first; 14 leads without a pin in data/leads/_north-macedonia-register.json."
   }
  ],
  "out_of_focus": {

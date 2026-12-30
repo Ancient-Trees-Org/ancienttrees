@@ -1,0 +1,64 @@
+{
+  "hero_tree_id": "kaq_001",
+  "oldest_tree_id": "kaq_001",
+  "city": "Kališta",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Kališta is a village on Lake Ohrid, near Struga, in the south-west of North Macedonia. The old tree of Kališta is the Plane of Kališta Monastery. Its age is given as 870 years, by the sign at the tree. It stands in the monastery courtyard, against the guest house. The state has protected it. A sign in front of this plane says it is 870 years old.",
+  "meta_description": "The old tree of Kališta is the Plane of Kališta Monastery. Its age is given as 870 years, by the sign at the tree.",
+  "question_meta": "The old tree of Kališta is the Plane of Kališta Monastery.",
+  "question_answer": "The old tree of Kališta is the Plane of Kališta Monastery. In the monastery courtyard.",
+  "question_context": "A sign in front of this plane says it is 870 years old. People believe it is as old as the first monks here. It leans over the courtyard of Kališta Monastery, on the shore of Lake Ohrid. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Kališta Monastery?",
+      "a": "870 years, by the sign at the tree."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the monastery courtyard."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kaq_001",
+      "name": "The Plane of Kališta Monastery",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "870 years, by the sign at the tree",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Kališta, North Macedonia",
+        "latitude": 41.144322,
+        "longitude": 20.649977,
+        "neighbourhood": "Kališta"
+      },
+      "story": "A sign in front of this plane says it is 870 years old. People believe it is as old as the first monks here. It leans over the courtyard of Kališta Monastery, on the shore of Lake Ohrid.",
+      "how_to_recognise": "You can recognise it by the leaning trunk with a great swollen foot and the sign in front of it. It stands in the monastery courtyard, against the guest house.",
+      "access": "In the monastery courtyard.",
+      "location_precision": "confirmed",
+      "pin_source": "Published point, 15 metres from the GPS of three photographs of the tree (Commons, 2022 and 2025).",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural monuments",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D0%BA%D0%B8_%D1%87%D0%B8%D0%BD%D0%B0%D1%80",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%D0%BD%2C%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%2C%D0%A1%D1%82%D1%80%D1%83%D0%B3%D0%B0._03.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Sentimentalna",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%D0%BD%2C%D0%9A%D0%B0%D0%BB%D0%B8%D1%88%D1%82%D0%B0%2C%D0%A1%D1%82%D1%80%D1%83%D0%B3%D0%B0._03.jpg",
+        "status": "approved",
+        "width": 3002,
+        "height": 4002,
+        "taken_month": 5
+      }
+    }
+  ]
+}

@@ -206,6 +206,7 @@ OWN_RESEARCH_PAUSED = True
 # thirteen countries, done and closed the same day. LOG.md has the count of each.
 # Albania from its state list, 2026-12-30 (Hidde: "Ja, begin met Albanië"), done and
 # closed the same day: 29 trees.
+# North Macedonia, from the same plan, 2026-12-30, done and closed the same day: 18 trees.
 RESEARCH_OPEN_COUNTRIES = {"Poland"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"

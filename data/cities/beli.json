@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "bzk_001",
+  "oldest_tree_id": "bzk_001",
+  "city": "Beli",
+  "country": "North Macedonia",
+  "status": "needs_curation",
+  "intro": "Beli is a village near Kočani, in the east of North Macedonia. The old tree of Beli is the Oak of Beli Monastery, 5.9 metres round and 19 metres tall. Its age is given as about 600 years, by tradition. It stands in the grounds of Beli Monastery. The state has protected it. Under this oak lie two large boulders that people here call the stone of weeping.",
+  "meta_description": "The old tree of Beli is the Oak of Beli Monastery, 5.9 metres round and 19 metres tall. Its age is given as about 600 years, by tradition.",
+  "question_meta": "The old tree of Beli is the Oak of Beli Monastery, 5.9 metres round and 19 metres tall.",
+  "question_answer": "The old tree of Beli is the Oak of Beli Monastery, 5.9 metres round and 19 metres tall. In the grounds of the monastery.",
+  "question_context": "Under this oak lie two large boulders that people here call the stone of weeping. The tree is believed to be about 600 years old. It is 5.9 metres round and 19 metres high, and in 2003 rotten wood was cleaned out of it to help it live longer. North Macedonia keeps two lists for single trees, one of natural monuments and one of natural rarities, and a tree gets on either by a decision printed in the Official Gazette. The first trees were protected in the 1960s. Between 2019 and 2023 many of them were measured again and moved to the list of natural rarities. For those studies foresters drilled a thin core out of the trunk and counted the rings, then worked out the rest. An age found that way is a careful estimate. Most of the listed trees are oriental planes, called činar or javor here, and they often stand on a village square, beside a stream or in a churchyard. Oaks and a single old mulberry are on the lists too.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Beli Monastery?",
+      "a": "About 600 years, by tradition."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.9 metres round and 19 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the grounds of the monastery."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bzk_001",
+      "name": "The Oak of Beli Monastery",
+      "species": "Downy Oak (Quercus pubescens)",
+      "age_estimate": "about 600 years, by tradition",
+      "age_min": 500,
+      "age_max": 600,
+      "girth_cm": 590,
+      "height_m": 19,
+      "age_basis": "source",
+      "location": {
+        "address": "Beli, North Macedonia",
+        "latitude": 41.93705,
+        "longitude": 22.372367,
+        "neighbourhood": "Beli"
+      },
+      "story": "Under this oak lie two large boulders that people here call the stone of weeping. The tree is believed to be about 600 years old. It is 5.9 metres round and 19 metres high, and in 2003 rotten wood was cleaned out of it to help it live longer.",
+      "how_to_recognise": "You can recognise it by the lopsided crown and the two large boulders under it. It stands in the grounds of Beli Monastery.",
+      "access": "In the grounds of the monastery.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph of the tree (Commons, October 2020), 25 metres from the published point.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "North Macedonia's list of natural rarities",
+        "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "verify_notes": "Read on Macedonian Wikipedia, which cites the Official Gazette and the studies made for the protection; the ministry's own files could not be opened. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://mk.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%81%D0%BA%D0%B8_%D0%B4%D0%B0%D0%B1",
+        "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D1%80%D0%B5%D1%82%D0%BA%D0%BE%D1%81%D1%82%D0%B8_%D0%B2%D0%BE_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%D0%A1%D1%82%D0%B0%D1%80_%D0%B4%D0%B0%D0%B1_%D0%B2%D0%BE_%D0%91%D0%B5%D0%BB%D1%81%D0%BA%D0%B8%D0%BE%D1%82_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Kiril Simeonovski",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80_%D0%B4%D0%B0%D0%B1_%D0%B2%D0%BE_%D0%91%D0%B5%D0%BB%D1%81%D0%BA%D0%B8%D0%BE%D1%82_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80_2.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 10
+      }
+    }
+  ]
+}
