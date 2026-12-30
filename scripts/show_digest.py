@@ -17,6 +17,7 @@ http://127.0.0.1:8766/digest.html. See inspect_readers.py's docstring for the
 server (four lines; /private/tmp can be cleared on a reboot).
 """
 import datetime
+import glob
 import hashlib
 import html
 import json
@@ -130,6 +131,30 @@ def photo_state(row, processed):
     if row.get("status") == "mine":
         said = "tree collected; photo " + said
     return said
+
+
+def row_names(labels, key):
+    """Each label as a name he can read: a tree's name for our id, and for a
+    tree sent in the app, whose submission carries only the sighting's id, the
+    name of the tree it became or else the name the reader gave. Any other
+    label stays as it was."""
+    import inbox
+    names = {}
+    for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
+        with open(path, encoding="utf-8") as fh:
+            for t in json.load(fh).get("trees") or []:
+                names[t.get("id")] = t.get("name") or t.get("id")
+    ids = sorted({s.lower() for s in labels if re.fullmatch(r"[0-9A-Fa-f]{8}(-[0-9A-Fa-f]{4}){3}-[0-9A-Fa-f]{12}", s)})
+    sent = {}
+    for i in range(0, len(ids), 50):
+        try:
+            for r in inbox.get("/rest/v1/sightings?select=id,tree_id,name&id=in.(%s)" % ",".join(ids[i:i + 50]), key) or []:
+                sent[r["id"].lower()] = names.get(r.get("tree_id")) or r.get("name")
+        except Exception as e:
+            print("show_digest: names of readers' trees unreadable (%s)" % str(e)[:60])
+            break
+    return [names.get(s) or sent.get(s.lower()) or ("A tree sent in the app" if s.lower() in ids else s)
+            for s in labels]
 
 
 def readers_in_full(day):
@@ -302,6 +327,7 @@ def readers_in_full(day):
                          r.get("city") or "-", words, extra, "an answer, no reply needed"))
     except Exception as e:
         rows.append(("", "Plus answers", "-", "database unreadable (%s)" % str(e)[:60], [], ""))
+    rows = [r[:2] + (n,) + r[3:] for r, n in zip(rows, row_names([r[2] for r in rows], key))]
     head ="**Everything readers sent since %s, in full** (word for word; names and addresses left out)" % day
     if not rows:
         return head + "\n\nNothing."

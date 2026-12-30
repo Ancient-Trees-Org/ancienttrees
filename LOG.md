@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 session with Hidde: the digest names its trees
+
+- **Nothing changed for readers.** In the digest, "Readers sent since you looked" showed a tree by its internal code. It now shows the tree's name, or the name the reader gave (`row_names()` in show_digest.py).
+- **The Amsterdam trees without a photograph (3302, 3310, 3311) are no proof of a broken upload.** One account made today sent all three, and none of its trees is in the database any more, the one whose photograph we did see included. Whose account it is, is not known, so it is not on our own list.
+
 ## 2026-12-30 reader judge: the King George Oak of Wivenhoe goes live
 
 - **New on the map: Wivenhoe (Essex), one tree, wivenhoe/wvn_001 The King George Oak**, a reader's app photograph with the photo's own GPS (confirmed pin). The oak in the King George V car park off the High Street that the town council agreed to fell over subsidence in 2025; the Stop the Chop campaign won an interim High Court injunction (December 2025) and a judicial review (February 2026). Ancient Tree Inventory 270789 gives a hybrid sessile and English oak, 3.00 m round; ages 150 to 180 from the press, over 170 by the reader. Photograph viewed: the whole bare crown over temporary fencing, sharp. Campaign updates to March 2026 and today's photograph show it standing. The council's solicitors mentioned Acute Oak Decline in February 2026: in verify_notes, not in the story. Titles in eight languages; the congratulation mail goes after the deploy.
