@@ -127,6 +127,28 @@
    "agreed": null
   },
   {
+   "id": "sight:ca3ad5d6-f609-413e-b3ae-3c37339b5bf2",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Water Gum that Reaches Out",
+   "city": "Melbourne",
+   "species": "Water Gum (Tristaniopsis laurina)",
+   "photo": "out/sightings/ca3ad5d6-f609-413e-b3ae-3c37339b5bf2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Water Gum (Tristaniopsis laurina)"
+   },
+   "verdict": "publish",
+   "reason": "Same water gum (mel_017) by the flat left limb and the heavy right-leaning stem, a blind look agreed; sharp daylight frame from the lawn, into the gallery behind the existing reader lead, which keeps the whole spread in the card crop.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: a second reader photograph of the Melbourne water gum
+
+- **What changed in the product:** melbourne/mel_017 "The Water Gum that Reaches Out" has a second reader's photograph in its gallery. It is a sharp daylight view from the lawn, with the tree filling the frame. The first reader's landscape photograph still leads, because the card's 4:3 crop keeps the whole spread of limbs from it and would cut this portrait frame off at the base.
+- I matched the trunk by the long limb that runs almost flat to the left and the heavy stem leaning right, and the blind look agreed. The photograph was taken 12 m from our confirmed pin, and the pin was left as it was. The photo-live mail goes by itself after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-30 reader judge: a new fig in Fern Gully, Melbourne
 
 - **What changed in the product:** Melbourne has a 30th tree, melbourne/mel_030 "The Many-Stemmed Fig of Fern Gully", beside the Fern Gully boardwalk in the Royal Botanic Gardens. The reader's photograph leads its page. Titles are in eight languages, and the question text now says twenty-nine more trees.

@@ -768,7 +768,22 @@
         "contributor_user_id": "p_68e3fe2f2c08d678d123d61f",
         "sighting_id": "665082d2-815b-4630-883a-5f619725cdb9",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-16, through the app); viewed and approved on 2026-11-17: the whole tree beside a garden path, its low limbs sweeping out in every direction over a roped bed, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_017-the-water-gum-that-reaches-out-ca3ad5d6.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+          "sighting_id": "ca3ad5d6-f609-413e-b3ae-3c37339b5bf2",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The same water gum from the lawn side, sharp, daylight and colour, the tree filling the frame. Into the gallery: the page's lead, a landscape view, keeps the whole spread of limbs in the card's crop, which this portrait frame would cut at the base. Species seen: narrow willow-like evergreen leaves, pale smooth peeling multi-stemmed trunk typical of water gum. Fits the description: a low tree whose pale limbs spread from one base like spokes, one running almost flat to the left towards the garden road, behind a low rope. Beside the photographs on the page: Trunk: the same fan of pale stems from one low base; habit: low and sprawling in both; height matches; setting: the same roped bed beside the garden road, seen here from the lawn rather than along the road.. The same trunk by: the long limb running almost flat to the left from the base, with the thick stem leaning hard to the right. A blind look agreed, by: a multi-stemmed base splaying out like a fan: one long limb runs almost flat to the left at knee height, a thick stem leans hard to the upper right, and a low limb curls out further right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mel_018",
