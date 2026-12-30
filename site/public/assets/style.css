@@ -2577,6 +2577,9 @@ footer { border-top: 1px solid var(--cream-dark); }
 .signin-code[aria-busy] .oauth-btn { opacity: 0.6; }
 .signin-use-code { justify-self: center; align-self: center; min-height: 44px; font-size: 15px; }
 .signin-code-box { display: grid; gap: 0.6rem; }
+/* The account page reads from the left, so its code step does too (2026-12-30). */
+#st-sent .signin-code { margin-left: 0; margin-right: 0; }
+#st-sent .signin-use-code { align-self: flex-start; padding-left: 0; }
 .signin-code-box[hidden], .signin-use-code[hidden] { display: none; }
 .signin-dialog .signin-code-no, .signin-code-no { margin: 0; font-size: 13px; color: #B3261E; }
 .signin-code-no[hidden] { display: none; }
@@ -3488,6 +3491,8 @@ figure.season .ph-foot { font-size: 12px; line-height: 1.5; }
     overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
   .panel[data-detent] .panel-head h1 em { display: inline-block; }
   .panel[data-detent] .panel-head h1 em::first-letter { text-transform: uppercase; }
+  /* "Check your inbox" is a sentence, not a name behind a hidden lead. */
+  .panel[data-detent] .panel-head .acct-card h1 em::first-letter { text-transform: none; }
 }
 /* The sheet's foot, read as a whole (Hidde, 2026-10-05: "kijk even naar het
    totaal"). The map-file note and the app pitch were two boxes with two
