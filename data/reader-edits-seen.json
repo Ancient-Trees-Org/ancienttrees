@@ -1205,6 +1205,22 @@
     "species": "Irish Yew"
    }
   },
+  "26be78d1-4081-4098-be36-548ce2c1e62b": {
+   "seen_at": "2026-12-30T11:21:03",
+   "tree": "knislinge/knl_002",
+   "values": {
+    "age": "300-500",
+    "girth_cm": null,
+    "lat": 56.108463,
+    "lng": 14.128183,
+    "months": [
+     12
+    ],
+    "name": "The Torsebro bruk oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "272eea9f-3ebd-4f3a-927c-ccd96b21ab9d": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "delhi/dlh_002",
