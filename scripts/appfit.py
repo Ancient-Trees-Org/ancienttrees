@@ -382,6 +382,18 @@ def apples_switches(screen):
     return size, edge
 
 
+def _under_the_search(el, els):
+    """True for the map's own button while the search lies over it: the open
+    search is an opaque page whose results list (a ScrollView, 'map-search')
+    covers the map, so nobody sees or reaches for that button. The nightly
+    iOS 18 run was red on it five times with nothing wrong on the screen
+    (2026-12-30). With the search closed the button is judged as ever."""
+    return inside(el, (), ("tree-map",)) and any(
+        e.type == "ScrollView" and e.ident == "map-search"
+        and e.x <= el.x and e.y <= el.y and e.right >= el.right and e.bottom >= el.bottom
+        for e in els)
+
+
 def in_shelf(el):
     """True when something above this element is a horizontal scroller."""
     p = el.parent
@@ -629,7 +641,8 @@ def check(screen, large=False):
         # whole value of the check, and without it the first run reported the
         # heart on the last visible card on nearly every screen.
         if (el.ident not in FLOATS_OVER_PAGES and el.type in TAPPABLE
-                and not inside(el, ("ScrollView", "Table", "CollectionView"))):
+                and not inside(el, ("ScrollView", "Table", "CollectionView"))
+                and not _under_the_search(el, els)):
             for bar in bars:
                 overlap = min(el.bottom, bar.bottom) - max(el.y, bar.y)
                 across = min(el.right, bar.right) - max(el.x, bar.x)
