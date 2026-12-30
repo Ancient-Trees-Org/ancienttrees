@@ -1,0 +1,691 @@
+{
+ "date": "2026-12-30",
+ "note": "Trees with their own Wikidata item in countries where we have no tree at all. Leads only: whether each one is alive, reachable and safe to visit is not checked. Known gone: Sierra Leone Cotton Tree (fell 2023), Tree of Tenere in Niger. A few items are sculptures or places, not trees.",
+ "countries": {
+  "Belarus": [
+   {
+    "name": "Pozhezhinsky tsar-oak",
+    "wikidata": "Q28006572",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Tsar Oak in Tadulina",
+    "wikidata": "Q21097812",
+    "point": "Point(28.873991666 54.800469444)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Дуб Наполеона",
+    "wikidata": "Q97383344",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q17044695",
+    "point": "Point(28.767415 55.487237)",
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q21711079",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q21711080",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q22988746",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q65923775",
+    "point": "Point(30.3218848 53.8978717)",
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q65923777",
+    "point": "Point(30.319898 53.897087)",
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q115441082",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "?",
+    "wikidata": "Q139679766",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   }
+  ],
+  "Venezuela": [
+   {
+    "name": "Ceiba de San Francisco",
+    "wikidata": "Q5760025",
+    "point": "Point(-66.915444444 10.504388888)",
+    "photo_on_commons": false,
+    "languages": 2
+   },
+   {
+    "name": "Samán de Güere",
+    "wikidata": "Q6118235",
+    "point": "Point(-67.50916667 10.22666667)",
+    "photo_on_commons": true,
+    "languages": 2
+   },
+   {
+    "name": "Ceiba El Toporo",
+    "wikidata": "Q142437770",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Guayacán centenario",
+    "wikidata": "Q142437771",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Ceiba de Juan de Castellanos",
+    "wikidata": "Q142437769",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Quebrahacho de la Otra Banda",
+    "wikidata": "Q142437774",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Ceiba de Atamo Sur",
+    "wikidata": "Q142437772",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Nieto del Samán de Güere",
+    "wikidata": "Q142437773",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   }
+  ],
+  "Uganda": [
+   {
+    "name": "Nakayima tree",
+    "wikidata": "Q130388058",
+    "point": "Point(31.379223813 0.575625374)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Historic Muvule Tree",
+    "wikidata": "Q118869685",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Banyabutumbi Tree in Kanungu",
+    "wikidata": "Q119478198",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Omuti gwe Ddembe, Entebbe",
+    "wikidata": "Q121501044",
+    "point": "Point(32.475647941 0.068858871)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Mubende Hill (witch tree)",
+    "wikidata": "Q121464538",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Prayer feast tree",
+    "wikidata": "Q121464540",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Bugona tree",
+    "wikidata": "Q121464541",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 0
+   }
+  ],
+  "Uruguay": [
+   {
+    "name": "Ibirapitá de Artigas",
+    "wikidata": "Q16577223",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 2
+   },
+   {
+    "name": "Árbol de la Cultura",
+    "wikidata": "Q42970252",
+    "point": "Point(-56.148572667 -34.907709926)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Árbol Timbó",
+    "wikidata": "Q42993416",
+    "point": "Point(-58.325222222 -33.404333333)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Higuerón en la Playa de la Agraciada",
+    "wikidata": "Q42994203",
+    "point": "Point(-58.42798 -33.81501)",
+    "photo_on_commons": true,
+    "languages": 1
+   }
+  ],
+  "Kosovo": [
+   {
+    "name": "Rrapi i Marashit",
+    "wikidata": "Q31664998",
+    "point": "Point(20.745545 42.21209)",
+    "photo_on_commons": true,
+    "languages": 4
+   },
+   {
+    "name": "Bukoshi Oak",
+    "wikidata": "Q64019954",
+    "point": "Point(20.925888888 42.803972222)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Six Oaks of Likoshan",
+    "wikidata": "Q91130272",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "?",
+    "wikidata": "Q31666613",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 1
+   }
+  ],
+  "Ghana": [
+   {
+    "name": "?",
+    "wikidata": "Q110472715",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "The Big Tree",
+    "wikidata": "Q64657928",
+    "point": "Point(-1.3862389 5.3561982)",
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "The Big Tree (Akim Oda)",
+    "wikidata": "Q106966809",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Lady Knutsford",
+    "wikidata": "Q116977376",
+    "point": "Point(-0.173323824 5.852743627)",
+    "photo_on_commons": true,
+    "languages": 0
+   }
+  ],
+  "Palestine": [
+   {
+    "name": "Al-Badawi olive tree",
+    "wikidata": "Q131308264",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "Tree of Zacchaeus",
+    "wikidata": "Q53907527",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Sycamore of Zacchaeus",
+    "wikidata": "Q55650563",
+    "point": "Point(35.457397248 31.858959441)",
+    "photo_on_commons": false,
+    "languages": 1
+   }
+  ],
+  "Madagascar": [
+   {
+    "name": "Baobab amoureux",
+    "wikidata": "Q56303264",
+    "point": "Point(44.399997222 -20.211563888)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Tsitakakantsa",
+    "wikidata": "Q140157550",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "Baobab de Majunga",
+    "wikidata": "Q136447800",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   }
+  ],
+  "Kazakhstan": [
+   {
+    "name": "Аулиеагаш",
+    "wikidata": "Q79315822",
+    "point": "Point(79.846055 44.237658)",
+    "photo_on_commons": false,
+    "languages": 2
+   },
+   {
+    "name": "Мажратут",
+    "wikidata": "Q138112183",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "700-летняя ива",
+    "wikidata": "Q86662969",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   }
+  ],
+  "Armenia": [
+   {
+    "name": "King of the forest",
+    "wikidata": "Q20513430",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "?",
+    "wikidata": "Q21211723",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "Fairy tale (sculpture)",
+    "wikidata": "Q57917519",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 0
+   }
+  ],
+  "Namibia": [
+   {
+    "name": "Ombalantu Baobab",
+    "wikidata": "Q186346",
+    "point": "Point(14.98776793 -17.51188305)",
+    "photo_on_commons": true,
+    "languages": 10
+   },
+   {
+    "name": "Baobab Tree (No 1063)",
+    "wikidata": "Q807053",
+    "point": "Point(18.327222222 -18.886111111)",
+    "photo_on_commons": true,
+    "languages": 2
+   }
+  ],
+  "Azerbaijan": [
+   {
+    "name": "Tnjri",
+    "wikidata": "Q2073129",
+    "point": "Point(46.948725 39.696755555)",
+    "photo_on_commons": true,
+    "languages": 9
+   },
+   {
+    "name": "Ханский платан",
+    "wikidata": "Q16713399",
+    "point": "Point(47.19833333 41.20444444)",
+    "photo_on_commons": false,
+    "languages": 4
+   }
+  ],
+  "Guinea": [
+   {
+    "name": "Kouratier",
+    "wikidata": "Q109589178",
+    "point": "Point(-12.265684166 10.688449166)",
+    "photo_on_commons": true,
+    "languages": 2
+   }
+  ],
+  "Bahrain": [
+   {
+    "name": "Tree of Life",
+    "wikidata": "Q1542275",
+    "point": "Point(50.58307 25.9941)",
+    "photo_on_commons": true,
+    "languages": 22
+   }
+  ],
+  "Jordan": [
+   {
+    "name": "Sahabi Tree",
+    "wikidata": "Q16122690",
+    "point": "Point(37.14781 32.06612)",
+    "photo_on_commons": true,
+    "languages": 6
+   }
+  ],
+  "Lebanon": [
+   {
+    "name": "Sisters Olive Trees of Noah",
+    "wikidata": "Q15872847",
+    "point": "Point(35.8231 34.2016)",
+    "photo_on_commons": false,
+    "languages": 4
+   }
+  ],
+  "Suriname": [
+   {
+    "name": "Wilhelmina Tree (Paramaribo)",
+    "wikidata": "Q133462059",
+    "point": "Point(-55.151916666 5.82675)",
+    "photo_on_commons": true,
+    "languages": 1
+   }
+  ],
+  "Mozambique": [
+   {
+    "name": "Songo Baobab",
+    "wikidata": "Q107091411",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   }
+  ],
+  "Nigeria": [
+   {
+    "name": "Love garden Bayero University Kano old site",
+    "wikidata": "Q118746657",
+    "point": "Point(8.477574853 11.983962463)",
+    "photo_on_commons": false,
+    "languages": 1
+   }
+  ],
+  "Cambodia": [
+   {
+    "name": "Chankiri Tree",
+    "wikidata": "Q5072203",
+    "point": "Point(104.9019917 11.4843944)",
+    "photo_on_commons": false,
+    "languages": 10
+   }
+  ],
+  "Republic of the Congo": [
+   {
+    "name": "The Brazza Tree",
+    "wikidata": "Q134598634",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   }
+  ],
+  "Saudi Arabia": [
+   {
+    "name": "That 'Anwat",
+    "wikidata": "Q108591999",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   }
+  ],
+  "North Korea": [
+   {
+    "name": "Haeju rakusam",
+    "wikidata": "Q22908801",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "Ongjin Ipop tree",
+    "wikidata": "Q124691222",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   },
+   {
+    "name": "Okryu willow",
+    "wikidata": "Q125695716",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 0
+   }
+  ],
+  "Russia": [
+   {
+    "name": "Столетняя липа (Ростов-на-Дону)",
+    "wikidata": "Q29366917",
+    "point": "Point(39.729166666 47.228888888)",
+    "photo_on_commons": false,
+    "languages": 4
+   },
+   {
+    "name": "The Smolensk Birch",
+    "wikidata": "Q9181027",
+    "point": "Point(32.0574 54.8251)",
+    "photo_on_commons": false,
+    "languages": 4
+   },
+   {
+    "name": "Astrakhan Oak",
+    "wikidata": "Q30890070",
+    "point": "Point(48.0625 46.359722222)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Poplar on Square of Fallen Fighters in Volgograd",
+    "wikidata": "Q4460780",
+    "point": "Point(44.515936 48.707691)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Platan of Pallas",
+    "wikidata": "Q16711684",
+    "point": "Point(33.751388888 44.576944444)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Pushkin's Oak on Tverskoy Boulevard",
+    "wikidata": "Q18524261",
+    "point": "Point(37.600208333 55.759552777)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Patriarch Oak",
+    "wikidata": "Q21662204",
+    "point": "Point(44.849389 49.057667)",
+    "photo_on_commons": true,
+    "languages": 3
+   },
+   {
+    "name": "Old Oak, Kirov",
+    "wikidata": "Q56915848",
+    "point": null,
+    "photo_on_commons": true,
+    "languages": 2
+   },
+   {
+    "name": "Isadora Duncan Sycamore",
+    "wikidata": "Q60793366",
+    "point": "Point(34.163166 44.490468)",
+    "photo_on_commons": false,
+    "languages": 2
+   },
+   {
+    "name": "The unique 300-year pine",
+    "wikidata": "Q65682532",
+    "point": "Point(39.2221 51.759)",
+    "photo_on_commons": true,
+    "languages": 2
+   },
+   {
+    "name": "Липа Наполеона",
+    "wikidata": "Q18245073",
+    "point": null,
+    "photo_on_commons": false,
+    "languages": 2
+   },
+   {
+    "name": "Лиственница-долгожитель (Аршан)",
+    "wikidata": "Q137460181",
+    "point": "Point(102.430833333 51.9175)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "China garden Sakura (St. Petersburg)",
+    "wikidata": "Q139547730",
+    "point": "Point(30.348136 59.944468)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Oak in Dubovoye",
+    "wikidata": "Q105746881",
+    "point": "Point(36.58555 50.53515)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Oak from Abramtsevo",
+    "wikidata": "Q105747779",
+    "point": "Point(37.967788888 56.234369444)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Реликтовая лиственница",
+    "wikidata": "Q110259411",
+    "point": "Point(60.27028 51.83278)",
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "Cosmos Oak",
+    "wikidata": "Q114145710",
+    "point": "Point(37.620833333 55.751111111)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Порфирий Деревяшкин",
+    "wikidata": "Q124031888",
+    "point": "Point(55.124201 51.747157)",
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "Liriodendron tulipifera (Sochi)",
+    "wikidata": "Q127289426",
+    "point": "Point(39.4620158 43.7926421)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Дуб черешчатый (Ростовская область)",
+    "wikidata": "Q28843530",
+    "point": "Point(41.713336 48.369963)",
+    "photo_on_commons": true,
+    "languages": 1
+   },
+   {
+    "name": "Старейший дуб Орловщины",
+    "wikidata": "Q30896356",
+    "point": "Point(36.682 53.383)",
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "Giant Oak",
+    "wikidata": "Q60539774",
+    "point": "Point(44.658333 43.733056)",
+    "photo_on_commons": false,
+    "languages": 1
+   },
+   {
+    "name": "дуб-долгожитель",
+    "wikidata": "Q141581138",
+    "point": "Point(44.47042 48.61378)",
+    "photo_on_commons": true,
+    "languages": 0
+   },
+   {
+    "name": "Старовозрастные деревья (Павловск)",
+    "wikidata": "Q120561962",
+    "point": "Point(30.461268 59.678474)",
+    "photo_on_commons": true,
+    "languages": 0
+   }
+  ]
+ }
+}

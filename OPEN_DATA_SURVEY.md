@@ -3992,6 +3992,10 @@ data.gov.tw/license, translated: agencies "license users to use the data without
 - Same licence, download did not answer on 2026-12-29: Hsinchu City (67542), Penghu (113048), Chiayi County (133889). Taichung and Kaohsiung have lists without points or taken offline.
 - Used for single trees on 2026-12-29 (tpe_005, tyn_001). Not imported: both are lists of protected trees, most of them ordinary street and park trees, so a girth cut comes first.
 
+## Famous single trees in countries where we have none, 2026-12-30
+
+No register needed: Wikidata holds named trees with their own item in some 24 countries where our map is empty, among them the Tree of Life in Bahrain, the Ombalantu Baobab in Namibia, the Nakayima tree in Uganda and the Sahabi Tree in Jordan. The list is data/research/famous-trees-empty-countries-2026-12-30.json. Leads only: life, access and safety are not checked. Also learned today: the Wikipedia of the country's own language can hold an article per protected tree, with sizes and a point (North Macedonia), and the scanned survey behind a list can hold the measurements (Moldova).
+
 ## Albania and the countries we lack, 2026-12-30
 
 - **Albania, run the same day.** Natural monuments by decree 676 of 2002 (faolex.fao.org/docs/pdf/alb68750.pdf), points on two public map layers of the planning agency AKPT found by searching ArcGIS in Albanian ("Monumente Natyre"). Marked Public, no licence named: facts only, no dots.
