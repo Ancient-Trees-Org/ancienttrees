@@ -183,7 +183,7 @@
    "name": "Switzerland",
    "kind": "country",
    "population_m": 9,
-   "last_sourced": "2026-12-28",
+   "last_sourced": "2026-12-31",
    "tree_pages": 18,
    "phones_30d": 27,
    "web_30d": 4,
@@ -193,6 +193,10 @@
     {
      "date": "2026-12-19",
      "batch": "press-ch-2026-12-19"
+    },
+    {
+     "date": "2026-12-31",
+     "batch": "press-ch-2026-12-31"
     }
    ]
   },
