@@ -572,8 +572,8 @@
     ]
    },
    "measure": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "Its photograph has not reached storage (HTTP 400 at 15:00 UTC, about two hours after sending). Not judged blind; waits for the file.",
    "hidde": null,
    "agreed": null
   },
@@ -587,8 +587,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "App tree, pin placed by hand, no words. Its photograph has still not reached storage (HTTP 400 at 15:00 UTC, about two hours after sending), so there is nothing to judge yet. Not judged blind; the photograph is waited for.",
    "hidde": null,
    "agreed": null
   },
@@ -602,8 +602,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "App tree with a phone GPS fix, no name, no words, and no photograph ever arrived (no sighting row with a file). Nothing shows what tree it is or that it is special, so it cannot go live yet; waits for the photograph.",
    "hidde": null,
    "agreed": null
   },
@@ -795,6 +795,28 @@
    },
    "verdict": "publish",
    "reason": "Photograph viewed: the Churchyard Beech of Rye whole from the churchyard path, bare crown, timbered houses of Church Square behind, grey daylight. Same trunk by both looks (the low many-stemmed split and the level right-hand limb). In the gallery; the page's brighter, closer photograph stays the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:a17f2b41-7277-42da-a1bd-0575ea023ca2",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "Gresford Yew",
+   "city": "Gresford",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/a17f2b41-7277-42da-a1bd-0575ea023ca2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 63,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "hold",
+   "reason": "Close-up inside the hollow of an ancient yew. Same send as a whole view whose trunk looks narrower than the Gresford Yew's; neither look can match. Held, asked Hidde (ask_hidde.py).",
    "hidde": null,
    "agreed": null
   },

@@ -4683,6 +4683,41 @@
    },
    "tree": "washington-dc/wdc_016"
   },
+  "a17f2b41-7277-42da-a1bd-0575ea023ca2": {
+   "extras": {
+    "1": {
+     "date": "2026-12-30",
+     "file": "gfd_001-gresford-yew-a17f2b41-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-30",
+     "file": "gfd_001-gresford-yew-a17f2b41-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-30",
+     "file": "gfd_001-gresford-yew-a17f2b41-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "close_up"
+    },
+    "2": {
+     "feature": "the huge trunk swelling out over the top ring of its iron railing",
+     "in_new": "centre, the bark bulging over the rail with the spikes pressed into it",
+     "in_old": "top left, the trunk spreading past the cage's top ring"
+    },
+    "3": {
+     "feature": "the short massive trunk dividing into big spreading limbs just above the round railing",
+     "in_new": "lower middle, the limbs leaving the trunk at the cage's top",
+     "in_old": "along the top edge, broad limbs leaving the trunk just above the cage"
+    }
+   },
+   "tree": "gresford/gfd_001"
+  },
   "a1f47e20-f01a-4035-986e-1b25814dee8d": {
    "extras": {
     "1": {
@@ -7309,6 +7344,11 @@
      "date": "2026-12-30",
      "file": "fdn_001-farndon-yew-f11e69eb-x1.jpg",
      "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-30",
+     "file": "fdn_001-farndon-yew-f11e69eb-x1.jpg",
+     "verdict": "already_live"
     }
    },
    "same": {

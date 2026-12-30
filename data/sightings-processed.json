@@ -15565,6 +15565,18 @@
    "lon": 0.734221154944443,
    "extras": 0,
    "pin_checked": "2026-12-30"
+  },
+  "a17f2b41-7277-42da-a1bd-0575ea023ca2": {
+   "outcome": "held",
+   "date": "2026-12-30",
+   "tree_id": "gfd_001",
+   "city_slug": "gresford",
+   "file": "gfd_001-gresford-yew-a17f2b41.jpg",
+   "reason": "Held 2026-12-30: neither look can match the send to the trunk on the page, and its whole view shows a narrower trunk than the Gresford Yew's; asked Hidde (data/photo-questions.json).",
+   "lat": 53.0878221666667,
+   "lon": -2.97656666666667,
+   "extras": 3,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
