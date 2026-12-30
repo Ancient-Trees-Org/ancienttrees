@@ -15425,6 +15425,12 @@
    "lon": 14.42013,
    "extras": 2,
    "pin_checked": "2026-12-30"
+  },
+  "60ee40b2-de38-4fd1-8251-8a61fd3c2931": {
+   "outcome": "rejected",
+   "date": "2026-12-30",
+   "tree_id": "prg_013",
+   "reason": "duplicate: byte for byte the same file as the first further photograph of sighting cd3a1276 by the same send, already live on prg_013 as prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x1.jpg (same md5). The Na Slupi ginkgo, bare in December daylight, swollen trunk with twisting low limbs, glasshouse"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -7,6 +7,18 @@
 - **Signing in:** "Check your email" shows only the button to the mail app; "Use the code instead" opens the code on its own step. iPhone, Android and website, every language.
 - iPhone: in the next 1.1.1 build, for his phone, not sent to Apple. Android: in the build after 21. Website: live with this push.
 
+## 2026-12-30 session with Hidde: the Android start that stood still, looked into, nothing changed
+
+- **Nothing changed in the product.** One phone on build 21 (Romania) stood still for 3.6 seconds on the opening photograph. Google's test robots report the same line (`HardwareRenderer.setStopped`): the app waits for the phone to draw its first picture. It is a wait, not a crash.
+- **Reproduced only on an emulator drowned in other work** (16 busy loops per core): 3.1 seconds, the same line. With nothing beside it, on one core, build 21's successor opens in about 0.3 seconds and no frame is frozen.
+- **Tried and thrown away:** reading the tree list after the first picture for somebody new, at a lower priority. Under load it froze 3 of 6 starts against 2 of 6 without it. On one weak core there was no freeze either way; the first picture came about 0.1 second sooner, and beside other work the trees came after 10 seconds instead of 4. Our own reading is not the cause; do not build this again without new evidence.
+- Build 16 does not count frozen frames, so nobody can say yet whether 21 is worse. **To do with the 100% check:** `python3 scripts/posthog.py --frozen`, and look at how many real phones freeze on "cover", robots left out.
+
+## 2026-12-30 reader judge: one photograph sent twice, nothing else waiting
+
+- **What changed in the product:** nothing. The only thing waiting was a photograph of the Bonsai Ginkgo of Na Slupi in Prague (prague/prg_013), sighting 60ee40b2. It is the very same file, byte for byte, as the first of the two wider views from this morning's send (cd3a1276), which is already in the gallery. Rejected as a duplicate. The reader gets no mail for it.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The 12 open leads in _sightings.json are still our own account's. The backlog was empty at the start and at the end. qa source checks found nothing to fix, preflight 0 problems.
+
 ## 2026-12-30 reader judge: the Bonsai Ginkgo of Na Slupi gets its first photographs
 
 - **What changed in the product:** the Bonsai Ginkgo of Na Slupi in Prague (prague/prg_013) had no photograph at all. Now it has three, all sent from the app by one reader today (sighting cd3a1276). They show the tree bare in December sun: the short, hugely swollen trunk, the twisting low limbs and the wide drooping crown by the glasshouse doors, just as the recognition line describes. The portrait frame leads because the tree fills it. The two wider views of the same trunk are in the gallery, matched on the long low limb to the left. All three are filed as `bare`. The label at its foot is too small to read, so nothing was taken from it. The photo-live mail is queued and goes out after the deploy.
