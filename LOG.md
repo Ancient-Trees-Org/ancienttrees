@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 reader judge: the Cypress in the Wall moves from Elba to Sesto Fiorentino
+
+- **What changed in the product:** the cypress grown through a stone wall, live since yesterday as a tree on Elba, really stands near Florence. The reader who added it reported the pin wrong (report 1000256) and gave the address next to it: Via di Chiosina 3, in the hills of Collina above Sesto Fiorentino. Their own tree, their move: it is now the Cypress in the Wall of Via di Chiosina, place Sesto Fiorentino, pinned on that address (approximate, an address, not the trunk). The story, intro, place texts and FAQ no longer mention Elba; the photograph fits too (a mortared stone wall with a rendered top, as in the Florentine hills). Same id, so saves and the reader's sighting stay linked. Titles in the app's eight languages, search names for Sesto Fiorentino.
+- Redirects: /campo-nell-elba goes to /sesto-fiorentino (RENAMED_CITY_SLUGS), and the old tree URL to the new one (CROSS_CITY_MERGED_TREE_SLUGS).
+- The report carried a sentence of their own, so no standard thank-you went; a suggested reply in Italian, with its English, is in drafts/reply-reader-1000256-2026-12-30.md for Hidde. Report closed `holds`.
+- Nothing else waited: no photographs, no new trees, no note checks, no readers' edits, no new notes, no feedback, no copyright notices. The twelve old leads with status `lead` in _sightings.json are all our own (`mine`). The backlog is empty at the start and the end.
+
 ## 2026-12-30 reader judge: a Himalayan pine in Milan
 
 - **What changed in the product:** a reader's tree is live as milan/mil_031, the Himalayan Pine of Parco Testori: a big broad pine on the lawn of Parco Giovanni Testori in Villapizzone. It is pinned on the phone's own GPS fix and led by the reader's photograph. Story and recognition line in English and Italian, titles in the app's eight languages. Milan's pages now say thirty-one trees. The congratulation mail goes by itself once the deploy is live.

@@ -1769,7 +1769,7 @@
   },
   "3343d2b8-d7d5-4946-b099-f6cef5b370b9": {
    "seen_at": "2026-12-29T17:22:02",
-   "tree": "campo-nell-elba/cne_001",
+   "tree": "sesto-fiorentino/cne_001",
    "values": {
     "age": null,
     "girth_cm": null,
@@ -2973,6 +2973,24 @@
     "name": "The Elder Oak",
     "note": "fcc0a2e258576d50",
     "species": "Pedunculate Oak"
+   }
+  },
+  "51d34c55-5c1e-40f5-9362-0389de32d10a": {
+   "seen_at": "2026-12-30T09:43:27",
+   "tree": "vipolze/vpz_001",
+   "values": {
+    "age": "Some say perhaps even dating back to the 12th century, though this information cannot be verified. Other estimates of its age put it arround 500 years.",
+    "girth_cm": null,
+    "lat": 45.971663,
+    "lng": 13.537984,
+    "months": [
+     5,
+     5,
+     5
+    ],
+    "name": "Cypress trees near the Vipolže villa in Dobrovo",
+    "note": "f7100a364b0201bb",
+    "species": "Mediterranean Cypress"
    }
   },
   "51d98942-7dba-4d70-9ddd-17263958dd5d": {

@@ -1,0 +1,80 @@
+{
+  "city": "Sesto Fiorentino",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Sesto Fiorentino is the town just north-west of Florence, spread along the foot of Monte Morello: the porcelain works of Doccia, two Etruscan tombs, and above the town the hill district of Collina, where lanes climb between stone walls, olive terraces and rows of cypresses. Along one of them, Via di Chiosina, stands a Mediterranean cypress whose trunk has grown out over the wall in front of it.",
+  "meta_description": "A Mediterranean cypress grown into a stone wall on Via di Chiosina, in the hills above Sesto Fiorentino near Florence: what we know and where to find it.",
+  "hero_tree_id": "cne_001",
+  "oldest_tree_id": "cne_001",
+  "trees": [
+    {
+      "id": "cne_001",
+      "name": "The Cypress in the Wall of Via di Chiosina",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "species_basis": "the photograph: columnar dark evergreen crowns of scale leaves, fluted grey trunk",
+      "location": {
+        "address": "Via di Chiosina, Collina, Sesto Fiorentino (FI)",
+        "latitude": 43.8644431,
+        "longitude": 11.2170103,
+        "neighbourhood": "Collina"
+      },
+      "how_to_recognise": "A row of tall cypresses behind a stone wall along the lane; the nearest has a huge grey, fluted trunk that has grown out over the wall and pushed through it, its crown thinner and paler than its dark neighbours.",
+      "access": "Seen from Via di Chiosina, the lane beside the wall, in the hills of Collina above Sesto Fiorentino. Our pin marks the spot the person who added it named, not the exact trunk; we do not know who owns the ground behind the wall.",
+      "verified_sources": [
+        "A reader's photograph sent through the Ancient Trees app (sighting 3343d2b8-d7d5-4946-b099-f6cef5b370b9), taken in December 2026",
+        "Reader report 1000256 (2026-12-30), from the person who added the tree: it stands next to Via di Chiosina 3, Sesto Fiorentino",
+        "https://www.openstreetmap.org/node/7306752786 (OpenStreetMap: Via di Chiosina 3, Collina, Sesto Fiorentino)"
+      ],
+      "story": "This Mediterranean cypress has grown into the stone wall it stands behind, its fluted grey trunk spilling out over the stones and splitting them apart. It stands in a row of cypresses along Via di Chiosina, a lane in the hills of Collina above Sesto Fiorentino, on the lower slopes of Monte Morello just north-west of Florence.",
+      "found_by_reader": {
+        "sighting_id": "3343d2b8-d7d5-4946-b099-f6cef5b370b9",
+        "date": "2026-12-29"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader report",
+        "report_id": 1000256,
+        "sighting_id": "3343d2b8-d7d5-4946-b099-f6cef5b370b9",
+        "date": "2026-12-30",
+        "moved_by_adder": true,
+        "note": "The person who added the tree reported the first pin, placed by hand in the app, as wrong and gave the address it stands next to, Via di Chiosina 3 in Sesto Fiorentino; the pin is that address in OpenStreetMap, so it may be some metres off the trunk."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (3343d2b8-d7d5-4946-b099-f6cef5b370b9), location_kind placed, taken in December; the name the app gave was its default, no species, age, girth or note given. Photograph viewed: a row of tall Mediterranean cypresses behind a stone wall along a lane; the nearest has a massive grey, fluted, mossy trunk that has grown out over the wall and through it, its crown thin and partly bare above ivy, the other cypresses dense and dark; a paved lane at the foot, low winter sun, daylight, colour. Live under the closed list for a reader's tree: a cypress trunk grown through a stone wall is something a walker stops for. 2026-12-30 reader judge: the person who added it reported the hand-placed pin wrong (report 1000256) and said it stands next to Via di Chiosina 3, Sesto Fiorentino. Their own tree, their move: the tree moved to that address (OpenStreetMap node 7306752786, Collina, Sesto Fiorentino) and to a place of its own, with the old place and tree URLs redirected. The photograph fits: a wall of mortared field stone with a rendered top, as in the Florentine hills. Visible from the lane, so public under hard rule 10. No girth, height or age known.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cne_001-cypress-in-the-wall.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_55427cc2fd831acf88d840a0",
+        "sighting_id": "3343d2b8-d7d5-4946-b099-f6cef5b370b9",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-29: a row of tall Mediterranean cypresses behind a stone wall along a lane; the nearest has a massive grey, fluted, mossy trunk that has grown out over the wall and through it, its crown thin and partly bare above ivy, the other cypresses dense and dark; a paved lane at the foot, low winter sun, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A remarkable tree in Sesto Fiorentino: a Mediterranean cypress grown into a stone wall on Via di Chiosina, above the town, and where it stands.",
+  "question_answer": "The tree we map in Sesto Fiorentino is a Mediterranean cypress on Via di Chiosina, in the hill district of Collina, whose trunk has grown out over the stone wall in front of it. It is seen from the lane.",
+  "question_context": "Sesto Fiorentino is a town of the Metropolitan City of Florence, its centre about eight kilometres north-west of the Duomo, on the plain where the city meets the foot of Monte Morello, the highest of the hills round Florence at over 900 metres. The town is known for porcelain: the Ginori family founded its manufactory at Doccia in 1737, and the Museo Richard-Ginori keeps its collection. Two Etruscan tombs, the Montagnola and the Mula, survive among the houses, domed chambers from the seventh century BC. Above the town the slopes are called Collina, a district of narrow lanes between stone walls, olive terraces, villas and rows of cypresses, the tree planted along lanes and drives across Tuscany. The tree on our map is one such cypress on Via di Chiosina, in a row behind a wall; its trunk has grown so thick that it has pushed out over the stones and through them. We do not yet know its girth, height or age, and our pin marks the address beside it rather than the trunk itself. If you have been there, tell us on its page.",
+  "faq": [
+    {
+      "q": "Where is the cypress in Sesto Fiorentino?",
+      "a": "On Via di Chiosina, a lane in the hill district of Collina above Sesto Fiorentino, behind a stone wall. Our pin marks the address beside it, not the exact trunk."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "It is seen from the lane beside the wall. We do not know who owns the ground behind it."
+    },
+    {
+      "q": "What else is near it?",
+      "a": "The lanes and terraces of Monte Morello above, and in the town below the Etruscan tombs of the Montagnola and the Mula and the Museo Richard-Ginori."
+    }
+  ]
+}
