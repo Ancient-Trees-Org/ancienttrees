@@ -53,6 +53,18 @@ def refs():
         return set()
 
 
+# Google's test robots sign in with accounts of their own and type the reviewer's
+# address from Play Console into every field: a note, feedback and five Plus answers
+# stood in the digest as readers' words (2026-12-30).
+REVIEW_ADDRESS = "ancienttreesreview" + "@gmail.com"
+
+
+def is_robot_words(*texts):
+    """True when the typed fields hold only the store reviewer's address."""
+    said = [str(t).strip().lower() for t in texts if t and str(t).strip()]
+    return bool(said) and all(t == REVIEW_ADDRESS for t in said)
+
+
 def is_ours(uid):
     """True when a row was made by us rather than by a reader. Takes an
     account id or its code (people.ref), since public files hold codes."""

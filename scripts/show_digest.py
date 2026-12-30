@@ -288,10 +288,13 @@ def readers_in_full(day):
         # only counted them and pointed at plus_answers.py, so a typed idea
         # never reached him whole. plus_answers holds no account, so there is
         # nothing to filter as ours.
+        import ours
         from plus_answers import LABELS as PLUS_LABELS
         for r in inbox.get("/rest/v1/plus_answers?select=created_at,surface,city,opened_from,choices,idea,other_text"
                            "&created_at=gte.%s&order=created_at.asc" % since, key) or []:
             idea, other = (r.get("idea") or "").strip(), (r.get("other_text") or "").strip()
+            if ours.is_robot_words(idea, other):
+                continue
             words = " / ".join(w for w in (idea, ("something else: " + other) if other else "") if w)
             picked = [PLUS_LABELS.get(c, "something else" if c == "other" else c) for c in (r.get("choices") or [])]
             extra = ["picked: " + ", ".join(picked)] if picked else []
@@ -513,6 +516,7 @@ def plus_words(md):
     end = len(md) if end < 0 else end
     try:
         import inbox
+        import ours
         from plus_answers import LABELS as PLUS_LABELS
         key = inbox.load_key()
         rows = inbox.get("/rest/v1/plus_answers?select=created_at,surface,city,choices,idea,other_text"
@@ -522,7 +526,7 @@ def plus_words(md):
     lines = []
     for r in rows:
         idea, other = (r.get("idea") or "").strip(), (r.get("other_text") or "").strip()
-        if not (idea or other):
+        if not (idea or other) or ours.is_robot_words(idea, other):
             continue
         where = " ".join(w for w in (r.get("surface") or "", r.get("city") or "") if w)
         said = []

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 session with Hidde: the digest without a Google test robot in it
+
+- **Nothing changed for readers.** The digest showed the store reviewer's mail address as feedback, as a note on a tree and as two Plus ideas. A Google Play test robot types that address. Its account is on our own list now, and a Plus answer holding only that address is left out (`ours.is_robot_words()`, pinned in test_play_robots.py).
+- Also off the page: an artwork on Artsy that a Google Alert took for an article about us, a line about 1.1.1 that stood there twice, and two open rows that repeated a mail already drafted.
+
 ## 2026-12-30 release check iPhone 1.1.1, with the place names: ready to release, yes
 
 - **30 of 30 passed the first time**, on commit 08c618029 with that evening's 7,074 trees. No app code was changed. Report: `.claude/worktrees/keuring-2026-12-29/out/release-check/2026-12-29-2300-ios/report.html`.
@@ -163,7 +168,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 ## 2026-12-29 reader judge: a Party Tree photograph asked in the digest, two notes read
 
-- **What changed in the product:** nothing visible. A reader sent a photograph of the Party Tree (matamata/mmt_001): the classic view from the hill above Hobbiton, with the pine beside the lake, the Party Field and the inn across the water. By every sign it is our pine. But the blind look could not match a trunk from that far off, and the photo's coordinate is 135 m from our confirmed pin. `against()` reads that as contradicting, so the script refused it. It is held (`doubt_photo`) and **for Hidde: matamata/mmt_001 is in the digest's photo questions; a yes puts it on the page** (`ask_hidde.py --answer ... --yes`). No question went to the reader, since it would be an obvious yes.
+- **What changed in the product:** nothing visible. A reader sent a photograph of the Party Tree (matamata/mmt_001): the classic view from the hill above Hobbiton, with the pine beside the lake, the Party Field and the inn across the water. By every sign it is our pine. But the blind look could not match a trunk from that far off, and the photo's coordinate is 135 m from our confirmed pin. `against()` reads that as contradicting, so the script refused it. It is held (`doubt_photo`) and **asked of Hidde among the digest's photo questions; a yes puts it on the page** (`ask_hidde.py --answer ... --yes`). No question went to the reader, since it would be an obvious yes.
 - The same reader left a note under the Party Tree. It says building work for the original set damaged the roots, that the tree is declining slowly, and that people are now kept from underneath it. One search found no source for this. The note shows on the page itself, so it went into `verify_notes` only, and the story and access line stay as they are. The second note, under the Stow cum Quy oak (cam_014), is the adder's own text and is already reflected on the page. Both notes are marked read.
 - Nothing else waited: no copyright notices, reports, note checks, readers' edits or feedback. The 12 leads in _sightings.json with no hold are our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
 
@@ -975,7 +980,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - GitHub's iOS run on main is green too (52420241238), so release.py will not refuse on it. The earlier red runs had no free Mac for some jobs; no test failed in them.
 - Not covered: the feedback button's round trip and the share card on real photographs skipped themselves, as they do in every check.
 - **Bug in our own tests, for the version after 1.1.1:** they still send "Demo" photographs to the live database. The likely route, read in the code and not reproduced: ShareOwnPhotoWalk leaves them on the simulator, and the next walk on the real test account starts without -mine-demo, so the guard in SightingSync lets them through. No reader can trigger it. Left alone tonight so that the checked app is the one that goes out.
-- Waits for Hidde: archiving and uploading 1.1.1. Nothing was uploaded.
+- Waits for Hidde: archiving and uploading 1.1.1. Nothing was uploaded. (done 2026-12-30)
 
 ## 2026-12-29 night shift (Mac): one false age out of Google's text, iPhone tests green again
 
