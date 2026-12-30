@@ -15477,8 +15477,32 @@
    "pin_checked": "2026-12-30"
   },
   "867a3751-e94d-4d00-8aaf-9fc8e61ca655": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-30"
+  },
+  "c1af91b2-8a9b-4e1b-a289-3b74ada58b6d": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "prg_003",
+   "city_slug": "prague",
+   "file": "prg_003-the-plane-of-kinsky-garden-c1af91b2.jpg",
+   "reason": "The whole plane from the hill side of the Kinsky Garden lawn in December sun: a short massive trunk breaking low into many pale stems under a huge crown still holding brown leaves, an empty stone plinth on the grass in front of it, a cobbled path curving round the lawn. Daylight, colour, sharp. Same",
+   "lat": 50.0789,
+   "lon": 14.4031,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "4158359a-8b2d-41ad-adf8-7d953539a2ff": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "prg_003",
+   "city_slug": "prague",
+   "file": "prg_003-the-plane-of-kinsky-garden-4158359a.jpg",
+   "reason": "The whole plane filling the frame in December sun from the lawn on the hill side: a short massive trunk breaking low into many pale stems, a crown far wider than anything round it still holding brown leaves, an empty stone plinth in front of the trunk. Daylight, colour, sharp, nobody in it. The best",
+   "lat": 50.0789,
+   "lon": 14.4031,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

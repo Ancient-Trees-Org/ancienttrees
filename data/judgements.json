@@ -357,8 +357,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": "lead",
-   "reason": "No photograph and no GPS fix: the pin was placed by hand and the sighting 867A3751 never reached the server. County register holds only oaks within 400 m. Kept in data/leads/knislinge.json, judged when the photograph arrives.",
+   "verdict": "publish",
+   "reason": "The photographs arrived as sighting 867a3751 and were judged with it: live as knislinge/knl_003.",
    "hidde": null,
    "agreed": null
   },
@@ -453,6 +453,90 @@
    },
    "verdict": "publish",
    "reason": "Same swollen ginkgo trunk between the glasshouses, seen across the lawn (sprout at its foot, hollow in the trunk; blind look agrees). Stays in the gallery behind the same reader's closer lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c1af91b2-8a9b-4e1b-a289-3b74ada58b6d",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Kinsky Garden",
+   "city": "Prague",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/c1af91b2-8a9b-4e1b-a289-3b74ada58b6d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole Kinsky Garden plane from the hill side in December sun, empty plinth at its foot. Same trunk as our lead (the long low limb toward the evergreen shrubs). In the gallery of prague/prg_003 behind the same reader's landscape frame.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:4158359a-8b2d-41ad-adf8-7d953539a2ff",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Kinsky Garden",
+   "city": "Prague",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/4158359a-8b2d-41ad-adf8-7d953539a2ff.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole Kinsky Garden plane filling the frame in December sun, nobody in it. Same trunk as our lead and the reader's other frame; blind look yes on the low left limb. Now leads prague/prg_003; the Commons photograph moved to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:867a3751-e94d-4d00-8aaf-9fc8e61ca655",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "Torsebro beech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_602ee350069d3265c04c9dc1/867A3751-E94D-4D00-8AAF-9FC8E61CA655.jpg",
+   "reader_note": "Tall, straight, enormous beech tree with a perfectly fluted crown.",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 11 m away (sweden-skane-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 56.107243,
+      "lng": 14.127668,
+      "source": "sweden-skane-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, county inventory",
+      "name": "",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 550,
+      "height_m": null,
+      "distance_m": 10.7
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Three photographs viewed: a big smooth grey beech dividing into three straight leaders at the edge of the woods at Torsebro, mossy root flares. Special in its setting; the register oak 11 m off is another tree. Live as knislinge/knl_003, pin approximate (placed by hand), all three photographs on the page.",
    "hidde": null,
    "agreed": null
   },

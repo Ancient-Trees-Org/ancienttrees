@@ -1765,6 +1765,24 @@
      "city_slug": "prague",
      "display_name": null,
      "live": "2026-12-30"
+    },
+    {
+     "sighting_id": "4158359a-8b2d-41ad-adf8-7d953539a2ff",
+     "tree_id": "prg_003",
+     "tree_name": "The Plane of Kinsky Garden",
+     "city": "Prague",
+     "city_slug": "prague",
+     "display_name": null,
+     "live": "2026-12-30"
+    },
+    {
+     "sighting_id": "c1af91b2-8a9b-4e1b-a289-3b74ada58b6d",
+     "tree_id": "prg_003",
+     "tree_name": "The Plane of Kinsky Garden",
+     "city": "Prague",
+     "city_slug": "prague",
+     "display_name": null,
+     "live": "2026-12-30"
     }
    ],
    "sent": [
