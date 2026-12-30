@@ -2125,6 +2125,23 @@
    },
    "tree": "castlemaine/cmn_002"
   },
+  "4e05c8c7-b835-45a2-9eae-052f88d89028": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "tgr_005-the-tauranga-boys-college-hoop-pine-4e05c8c7-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the ragged column of tufted branches up the whole trunk",
+     "in_new": "centre, behind the traffic lights, right of the two other hoop pines",
+     "in_old": "fills the frame from the trees at its foot to the top"
+    }
+   },
+   "tree": "tauranga/tgr_005"
+  },
   "4fa5c2bb-2a1f-4c07-9e87-d7fd9b008800": {
    "extras": {
     "1": {

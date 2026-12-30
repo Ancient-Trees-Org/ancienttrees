@@ -1619,13 +1619,28 @@
    ]
   },
   "p_82ff6a479bebe78d6d000405": {
-   "last": "2026-11-17",
-   "pending": [],
+   "last": "2026-12-30",
+   "pending": [
+    {
+     "sighting_id": "ca3ad5d6-f609-413e-b3ae-3c37339b5bf2",
+     "tree_id": "mel_017",
+     "tree_name": "The Water Gum that Reaches Out",
+     "city": "Melbourne",
+     "city_slug": "melbourne",
+     "display_name": null,
+     "live": "2026-12-30"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "023ed607-1e16-4502-a16c-ba7b77888f82",
      "tree_id": "der_001",
      "mailed": "2026-11-17"
+    },
+    {
+     "sighting_id": "8e9b9374-70fb-45b9-8f61-eda24b192613",
+     "tree_id": "mel_027",
+     "mailed": "2026-12-30"
     }
    ]
   },
@@ -5290,48 +5305,24 @@
    ]
   },
   "p_6da244712fa5d084370b3b7e": {
-   "last": "2026-12-23",
-   "pending": [
-    {
-     "sighting_id": "210c45ce-d472-4857-8efa-2fcee47f7f02",
-     "tree_id": "cbt_003",
-     "tree_name": "Cathedral Precincts Baobab Plane",
-     "city": "Canterbury",
-     "city_slug": "canterbury",
-     "display_name": null,
-     "live": "2026-12-29"
-    }
-   ],
+   "last": "2026-12-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "1278ee8d-737b-47c1-a105-1ae066b85e03",
      "tree_id": "lon_016",
      "mailed": "2026-12-23"
+    },
+    {
+     "sighting_id": "210c45ce-d472-4857-8efa-2fcee47f7f02",
+     "tree_id": "cbt_003",
+     "mailed": "2026-12-30"
     }
    ]
   },
   "p_ef0ae91affd85e51cfd936c8": {
-   "last": "2026-12-23",
-   "pending": [
-    {
-     "sighting_id": "dbb08cb5-c5d9-4a0b-9425-ed4817fce71e",
-     "tree_id": "tri_008",
-     "tree_name": "The Plane of the Boschetto Roundabout",
-     "city": "Trieste",
-     "city_slug": "trieste",
-     "display_name": null,
-     "live": "2026-12-25"
-    },
-    {
-     "sighting_id": "aec623a5-c1f9-4988-8e06-5bfeab1c39c3",
-     "tree_id": "tri_008",
-     "tree_name": "The Plane of the Boschetto Roundabout",
-     "city": "Trieste",
-     "city_slug": "trieste",
-     "display_name": null,
-     "live": "2026-12-25"
-    }
-   ],
+   "last": "2026-12-30",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "bccfa82a-85f3-43de-a5bb-52b17a015c81",
@@ -5342,6 +5333,16 @@
      "sighting_id": "09a17a38-6cfb-4129-b14b-daed101d8af3",
      "tree_id": "tri_012",
      "mailed": "2026-12-23"
+    },
+    {
+     "sighting_id": "dbb08cb5-c5d9-4a0b-9425-ed4817fce71e",
+     "tree_id": "tri_008",
+     "mailed": "2026-12-30"
+    },
+    {
+     "sighting_id": "aec623a5-c1f9-4988-8e06-5bfeab1c39c3",
+     "tree_id": "tri_008",
+     "mailed": "2026-12-30"
     }
    ]
   },

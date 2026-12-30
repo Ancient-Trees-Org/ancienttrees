@@ -256,9 +256,14 @@
   "p_df00ba826f2865861ce97d61|mol_001": "2026-12-29",
   "p_582b5f9fd57bec439d07e6e1|pmc_001": "2026-12-29",
   "p_84f03edc300cfd4dd24e38eb|dxb_001": "2026-12-29",
-  "p_7000e289bb3522744b204b19|dck_001": "2026-12-29"
+  "p_7000e289bb3522744b204b19|dck_001": "2026-12-29",
+  "p_b88d0387be93737c1e25f04f|cam_014": "2026-12-29",
+  "p_81c58c51dd7f98c91361dc6c|lhb_001": "2026-12-29",
+  "p_bd4b33911efb53e848c36cea|bmh_001": "2026-12-29",
+  "p_bd4b33911efb53e848c36cea|bmh_002": "2026-12-29"
  },
  "left": {
+  "tgr_005": "follows the New Zealand Tree Register's description of the tree (BPR/1368) nearly word for word",
   "bkk_007": "after one line of their own, a bulleted explainer on Thai tree customs that reads as copied from a chatbot, cut off mid-sentence",
   "wup_001": "most of it is copied from the Ancient Yew Group's website",
   "jae_002": "copied from Wikipedia",

@@ -207,6 +207,181 @@
           "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-23 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x1.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: the avenue in fresh spring leaf from the middle of the road, both rows of oaks meeting overhead down to a vanishing point, a few people as specks far off; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "fresh_leaf"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x2.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1067,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: an upright view down the road between the two rows in fresh leaf; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "fresh_leaf"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x3.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: one row of oaks in fresh leaf seen from the field beside it, evening sun on the trunks, blue sky; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "fresh_leaf",
+          "taken_month": 4,
+          "taken_month_basis": "the date in the file's name (250421), and the sender's mail calls it spring"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x4.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1067,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: the road curving in between the oaks in fresh leaf, long grass in front, low sun; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "fresh_leaf",
+          "taken_month": 4,
+          "taken_month_basis": "the date in the file's name (250421), and the sender's mail calls it spring"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x5.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: the road between the oaks in fresh leaf with a cyclist, somebody on a white scooter and a walker; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "fresh_leaf",
+          "people_shown": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x6.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: the whole line of the avenue across a green field under a heavy sky, the trees small on the horizon; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "fresh_leaf",
+          "tree_small": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x7.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: the bare avenue looking back to the yellow oratory of San Donnino at its end; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "bare",
+          "taken_month": 10,
+          "taken_month_basis": "the date in the file's name (291020), and the sender's mail calls it autumn"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x8.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: the bare avenue down the road under a pale evening sky, daylight; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "bare",
+          "taken_month": 10,
+          "taken_month_basis": "the date in the file's name (291020), and the sender's mail calls it autumn"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x9.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "source": "contributor",
+          "contributor_user_id": "p_64aded5e0bdd8d60b3e78790",
+          "note": "Sent by mail on 2026-12-29 by the reader who added this avenue, without the signature the earlier copies carried. Looked at before approval: the bare avenue in mist with a walker at the verge, the sun behind the branches; colour, no text on it. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "Mi piacerebbe tanto mostrarle sulla pagina. [...] Le hai per caso ancora senza? (our mail, 2026-12-27) / Ecco in allegato le foto del viale in primavera e autunno. [...] riesci a caricarle tu sulla scheda? (their mail, 2026-12-29)",
+            "date": "2026-12-29",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29), with the request to put them on the page",
+            "maker": "the sender: the signed versions they sent earlier carry their own signature"
+          },
+          "season_seen": "bare",
+          "taken_month": 10,
+          "taken_month_basis": "the date in the file's name (291020), and the sender's mail calls it autumn",
+          "people_shown": true
         }
       ]
     }

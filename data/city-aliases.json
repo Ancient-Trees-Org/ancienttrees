@@ -4652,6 +4652,9 @@
       "Llundain",
       "Londinium"
     ],
+    "london-ontario": [
+      "London"
+    ],
     "long-beach-mississippi": [
       "Long Beach",
       "ロングビーチ"
@@ -9431,6 +9434,7 @@
     "logan-ohio": "Logan, Ohio",
     "lohja": "Lohja",
     "london": "London",
+    "london-ontario": "London, Ontario",
     "long-beach-mississippi": "Long Beach, Mississippi",
     "longwood": "Longwood, Florida",
     "los-angeles": "Los Angeles",

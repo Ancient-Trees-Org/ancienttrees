@@ -1,5 +1,62 @@
 # LOG
 
+## 2026-12-30 night shift (Mac): no simulator tests, the release check had the Mac
+
+- **Nothing changed in the product.** The evening list was empty and the weekly review list has nothing open. CI red skipped: release check held the Mac. The Android run is green.
+- **The iPhone run on GitHub is still red, on the measuring check (appfit.py), not on the walks through the app.** Two findings, read from the logs of run 52628518444:
+  - `map-recentre` under the tab bar on the search screen, iOS 18. The release check judged it harmless (the search covers the map) and changed appfit.py with a test, test_appfit_buried.py. That sits uncommitted in the worktree keuring-2026-12-29; it has to be merged before the run can go green.
+  - `place-pin` on the iPhone SE, iOS 26.2: the whole window measured at exactly half size, while the iPhone 17 Pro in the same run was fine. Probably measured mid-animation, not proven. For a session with a simulator: let SweepFrames wait for the full window width before it dumps the screen.
+- The red push run 52614996744 is GitHub's: no Mac was free for its test job.
+
+## 2026-12-30 night run: the Meeting Tree of London, Ontario
+
+- **What changed in the product:** a new place and tree, london-ontario/ldn_001 "The Meeting Tree", a white oak 4.71 metres round at Westminster Ponds. A reader named it by mail. By stories passed down it was a meeting place on the Underground Railroad. The pin is confirmed: eight GPS fixes on iNaturalist agree within metres, and one of them carries the heritage number. OpenStreetMap's only mapped tree nearby is another one, 100 m away. No photograph yet: every one found is non-commercial.
+- Two web pages give 678 and 700 years without any basis; the page says more than 250, as Forests Ontario does.
+- The same reader named the Comfort Maple (pelham/pel_001, already on the map, no photograph) and the Grandmother Tree at a scout camp near Clearville. That one is a lead: it seems to stand on the camp's own ground, so the drafted reply asks whether anybody can walk to it.
+
+## 2026-12-30 night run: the Via Lame oaks in spring and autumn
+
+- **What changed in the product:** the Oak Avenue of Via Lame (volta-reno/vre_002) has nine more photographs in its gallery, sent by mail by the reader who added it, this time without a signature on them. Until now the page only showed the avenue bare in December; six of the nine show it in fresh spring leaf. One misty view measured as soft and was let through after a look at full size.
+- **The winter photograph still leads.** The spring view down the road would make the better lead, but the blind look cannot match a single trunk in an avenue, so the swap was refused and it waits for Hidde's word (gallery photograph 4, lead_photo.py).
+
+## 2026-12-30 reader judge: a second reader photograph of the Melbourne water gum
+
+- **What changed in the product:** melbourne/mel_017 "The Water Gum that Reaches Out" has a second reader's photograph in its gallery. It is a sharp daylight view from the lawn, with the tree filling the frame. The first reader's landscape photograph still leads, because the card's 4:3 crop keeps the whole spread of limbs from it and would cut this portrait frame off at the base.
+- I matched the trunk by the long limb that runs almost flat to the left and the heavy stem leaning right, and the blind look agreed. The photograph was taken 12 m from our confirmed pin, and the pin was left as it was. The photo-live mail goes by itself after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
+## 2026-12-30 reader judge: a new fig in Fern Gully, Melbourne
+
+- **What changed in the product:** Melbourne has a 30th tree, melbourne/mel_030 "The Many-Stemmed Fig of Fern Gully", beside the Fern Gully boardwalk in the Royal Botanic Gardens. The reader's photograph leads its page. Titles are in eight languages, and the question text now says twenty-nine more trees.
+- The reader sent the photograph for the Leaning Fig (mel_018), 26 m away, but it shows another tree. It has several stems rising nearly upright from one low base, while the Leaning Fig is one buttressed trunk that curves over the boardwalk. The blind look also said two different trees, so the verdict was `other_tree`, judged as a new tree. The sighting has no `location_kind`, so the pin is approximate. The species is given only as the genus (Ficus sp.), and the recognition line tells it apart from the Leaning Fig. The congratulation mail and the question about the tree go by themselves after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
+## 2026-12-30 reader judge: a second photograph of the Fern Gully Montezuma cypress
+
+- **What changed in the product:** melbourne/mel_027 "The Montezuma Cypress of Fern Gully" has a reader's second photograph in its gallery. It looks straight up the broad fluted trunk, which splits into several stems under the feathery crown. The earlier reader's photograph still leads. The new one is a view up the trunk too, from another side, and does not show more of the tree.
+- Neither the blind look nor I could find a fork or scar that shows in both photographs. Nothing conflicts and the photograph was taken 14 m from our pin, so it went up under the 2026-12-20 rule. The photo-live mail goes by itself after the deploy.
+- **The pin was not moved.** `sightings_publish.py` moved it 14 m to the photograph's coordinate and marked it confirmed. But this sighting carries no `location_kind`, and the brief treats an empty kind as approximate. Pin, precision and `pin_source` are back to how they were (the reader's typed coordinate from tip-2000, approximate). For a session: `move_pin()` does not read `location_kind`, so an empty or `placed` coordinate can come out as a confirmed fix. It should only confirm `device` or `photo`.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and will be checked again before the push.
+
+## 2026-12-30 reader judge: two Melbourne photographs now lead their pages
+
+- **What changed in the product:** one reader sent two photographs from Melbourne's Royal Botanic Gardens, and both now lead their pages. melbourne/mel_025 "The Bunya Pine with Branches to the Ground": the whole tree seen from the lawn, branches to the grass, where our lead had looked up from beneath it. The pin moved 36 m to the reader's fix and is now confirmed. melbourne/mel_020 "The Whomping Willow Coral Tree": the knuckled limbs from the path, with a few red cockscombs out. The earlier photographs stay in the gallery.
+- The blind look said "cannot tell" for both: the bunya's trunk is hidden in every photograph, and the coral tree was seen from another angle. It saw no conflict, and the photos' GPS fixes are 36 m and 16 m from our pins, so they went up under the 2026-12-20 rule. The photo-live mail goes by itself after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
+## 2026-12-29 reader judge: a third test photograph refused, nothing from readers waiting
+
+- **Nothing changed in the product.** One photograph waited, sent for the Totteridge Yew (lon_001) from our own account, named "Demo" and filed from Amsterdam. It shows a huge camphor at a Japanese shrine, not the yew. Rejected, no lead made (the Amsterdam spot would be a false pin for it), and no mail.
+- No reports, note checks, readers' edits, new notes, feedback, tips or copyright notices were open. The twelve `lead` rows in _sightings.json without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
+## 2026-12-29 reader judge: Tauranga's hoop pine, a second test photograph refused
+
+- **What changed in the product:** Tauranga has a fifth tree, tauranga/tgr_005 "The Tauranga Boys' College Hoop Pine", sent by the ambassador of Tauranga. It stands on the corner of Cameron Road and 13th Avenue and is seen from the street. It is in the New Zealand Tree Register (BPR/1368, 6 m from the reader's pin): 34.1 m high and 4.1 m round in 2016, planted around 1890. Great Trees of New Zealand called it the best hoop pine in the country. The pin is on the register's coordinate. It is marked confirmed because the reader's own pin and the register's agree. Both photographs are on the page: the whole tree leads, and the view across the crossing is in the gallery, marked `tree_small`. Titles are in eight languages. The intro, meta and question text now say five trees.
+- The ambassador's description follows the register's own wording almost word for word. So it is not the story and not a public note (`left` in data/reader-text-notes.json), and the story is ours, from the register's facts. Their 435 cm girth is in verify_notes beside the register's 410 cm.
+- **A second app test:** a drawn placeholder house was sent for the Bournemouth yew (bmh_001), like the Novato one earlier today. Rejected as `wrong_subject`, no mail. A note on that yew and two feedback rows (plus:46, 3292) carried only the test string from the same minutes. The note is hidden as spam, and both feedback rows are closed `handled`.
+- The note on the Sapin Henri IV of Pinsot (lhb_001) says what the page already says. Marked read.
+- No reports, note checks, readers' edits or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
 ## 2026-12-29 reader judge: Le Haut-Bréda's first tree, a Sapin Henri IV above Pinsot
 
 - **What changed in the product:** Le Haut-Bréda (Isère, Belledonne) is a new place, and its one tree is a reader's, le-haut-breda/lhb_001 "The Sapin Henri IV of Pinsot". It is a huge, lichen-hung silver fir photographed in the snow. The reader gave a girth of 549 cm and an age of 400 years. Both match the two Sapins Henri IV beside the Chalet du Bout at about 1,400 m. The Département de l'Isère's listing of the Forêt du Bout natural area says they are more than 400 years old, and OpenStreetMap names both trees. A hiking blog's 1997 girth for the larger one is 5.49 m, as quoted in a search summary; the blog timed out here, so it is not used yet. The story says only that: one of the pair, over 400 years by the sources, about 5.5 m round as a visitor measured it. The reader's pin was placed by hand about half a kilometre down the track. The pin now sits on the named site and stays approximate.

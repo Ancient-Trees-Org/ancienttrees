@@ -5389,6 +5389,36 @@
         "The Irish Yew of West Cliff Baptist Church"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_81c58c51dd7f98c91361dc6c",
+      "place_slug": "le-haut-breda",
+      "place_name": "Le Haut-Bréda",
+      "date": "2026-12-29",
+      "trees": [
+        "The Sapin Henri IV of Pinsot"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_ef0ae91affd85e51cfd936c8",
+      "place_slug": "trieste",
+      "place_name": "Trieste",
+      "date": "2026-12-30",
+      "trees": [
+        "The Plane of the Boschetto Roundabout"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_82ff6a479bebe78d6d000405",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "date": "2026-12-30",
+      "trees": [
+        "The Montezuma Cypress of Fern Gully"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -8200,7 +8230,8 @@
         "tgr_001",
         "tgr_002",
         "tgr_003",
-        "tgr_004"
+        "tgr_004",
+        "tgr_005"
       ],
       "since": "2026-12-02",
       "mailed": [],
@@ -8357,12 +8388,16 @@
         "nsh_009"
       ],
       "since": "2026-12-13",
-      "mailed": [],
-      "owed": {
-        "p_72fc57ce4422e6977117aa69": [
-          "nsh_009"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-30",
+          "trees": [
+            "nsh_009"
+          ],
+          "to": "p_72fc57ce4422e6977117aa69"
+        }
+      ],
+      "owed": {}
     },
     "trate": {
       "trees": [

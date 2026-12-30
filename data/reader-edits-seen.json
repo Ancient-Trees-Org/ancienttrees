@@ -2827,6 +2827,23 @@
     "species": "Stone Pine"
    }
   },
+  "4e05c8c7-b835-45a2-9eae-052f88d89028": {
+   "seen_at": "2026-12-29T22:15:37",
+   "tree": "tauranga/tgr_005",
+   "values": {
+    "age": "136",
+    "girth_cm": 435,
+    "lat": -37.701542,
+    "lng": 176.156655,
+    "months": [
+     12,
+     12
+    ],
+    "name": "The Tauranga Boys College Hoop Pine",
+    "note": "cd670a369fb07e05",
+    "species": "Hoop Pine"
+   }
+  },
   "4ea907d1-6637-4070-aa8a-9a9d66a71f91": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "milton-keynes/mkn_003",
@@ -7412,6 +7429,22 @@
      8
     ],
     "name": "A tree I found",
+    "note": null,
+    "species": null
+   }
+  },
+  "c0a9853c-9b7c-4c40-af0d-0952de76ddbd": {
+   "seen_at": "2026-12-30T01:10:38",
+   "tree": "melbourne/mel_030",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.831308,
+    "lng": 144.98056,
+    "months": [
+     12
+    ],
+    "name": "The Leaning Fig over the Boardwalk",
     "note": null,
     "species": null
    }

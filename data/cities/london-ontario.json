@@ -1,0 +1,72 @@
+{
+  "city": "London, Ontario",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "London, Ontario has a white oak that people have gathered at for generations. The Meeting Tree stands in the woods of the Westminster Ponds nature area, in the south of the city, with a trunk 4.71 metres round. By stories passed down it was a meeting place on the Underground Railroad, and in 2012 it became the city's first Heritage Tree.",
+  "meta_description": "The Meeting Tree in London, Ontario: a white oak over 250 years old at Westminster Ponds, by tradition a meeting place on the Underground Railroad.",
+  "question_meta": "The Meeting Tree in London, Ontario: a white oak over 250 years old at Westminster Ponds, by tradition a meeting place on the Underground Railroad.",
+  "question_answer": "The Meeting Tree is a white oak (Quercus alba) in the Westminster Ponds nature area in the south of London, Ontario. It is more than 250 years old, 31.5 metres tall and 4.71 metres round, and it was the city's first Heritage Tree.",
+  "question_context": "The oak stands beside a trail through the woods at Westminster Ponds, about ten minutes' walk north from the Parkwood hospital side, with a wooden fence and a plaque in front of it. Its heritage listing gives a trunk 471 centimetres round and a height of 31.5 metres. A few metres up, the trunk divides into a ring of heavy limbs that bend outward and then climb straight up. Aeolian Hall, a London arts organisation, puts its age at 250 to 300 years and records the story behind the name: people seeking freedom along the Underground Railroad met here, as told from generation to generation. The tree is still the focal point of the city's yearly Emancipation Day celebrations. It was designated in 2012, the first Heritage Tree in London. The nature area is open from 6 am to 10 pm and visitors are asked to stay on the marked trails.",
+  "hero_tree_id": "ldn_001",
+  "oldest_tree_id": "ldn_001",
+  "faq": [
+    {
+      "q": "Where is the Meeting Tree?",
+      "a": "In the Westminster Ponds nature area in the south of London, Ontario, beside the trail about ten minutes' walk north from the Parkwood hospital side."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It is free, and the area is open from 6 am to 10 pm. Stay on the marked trails."
+    },
+    {
+      "q": "How old is it?",
+      "a": "More than 250 years. Aeolian Hall in London gives 250 to 300 years."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ldn_001",
+      "name": "The Meeting Tree",
+      "species": "White Oak (Quercus alba)",
+      "age_estimate": "more than 250 years",
+      "age_min": 250,
+      "age_max": 300,
+      "age_basis": "source",
+      "girth_cm": 471,
+      "height_m": 31.5,
+      "location": {
+        "address": "Westminster Ponds / Pond Mills Environmentally Significant Area, London, Ontario",
+        "latitude": 42.95452,
+        "longitude": -81.21554,
+        "neighbourhood": "Westminster Ponds"
+      },
+      "story": "People escaping slavery along the Underground Railroad met under this white oak, by stories passed down from generation to generation. London still gathers around it every year on Emancipation Day. It is more than 250 years old, 31.5 metres tall and 4.71 metres round, and in 2012 it became the city's first Heritage Tree.",
+      "how_to_recognise": "You can recognise it by its crown: a few metres up, the thick trunk opens into a ring of heavy limbs that bend outward and then rise straight up, like a candlestick. A wooden fence with a heritage plaque stands in front of it on the trail.",
+      "access": "Free, open from 6 am to 10 pm. On the trails of the Westminster Ponds nature area, about ten minutes' walk north from the Parkwood hospital side. Stay on the marked trails.",
+      "verified_sources": [
+        "https://aeolianhall.ca/our-history-our-future-the-meeting-tree",
+        "https://thamesriver.on.ca/wp-content/uploads/2024-WestminsterESA-brochure.pdf",
+        "https://soiledsport.blogspot.com/2013/05/history-lessons-on-trails.html",
+        "https://outforalark.blogspot.com/2021/03",
+        "https://www.inaturalist.org/observations/17623367"
+      ],
+      "official_register": {
+        "name": "Forests Ontario Heritage Tree HT-2012-101",
+        "url": "https://aeolianhall.ca/our-history-our-future-the-meeting-tree"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Median of eight GPS fixes (accuracy 3 to 9 m) of this oak on iNaturalist, 2023 to 2026, a few metres from the observation that names it Heritage Tree HT-2012-101",
+      "found_by_reader": {
+        "tip": "mail, 2026-12-29"
+      },
+      "verify_notes": "2026-12-30 night run: named by a reader by mail (2026-12-29) with the 2024 trail brochure, which marks it with the Heritage Tree symbol. Alive: iNaturalist photographs of 2025-10-25 and 2025-11-03 show it in leaf and one of 2026-03-13 the trunk in snow; six photographs from 2018 to 2026 looked at, the same crown in each (all CC BY-NC, so none is used). The lone tree OpenStreetMap maps 100 m to the east is another one. Age: Forests Ontario 'over 250 years', Aeolian Hall 250 to 300; Tourism London says 678 and Fanshawe College 700, with no basis given, so neither is used. Girth and height from its heritage listing (2013 post and iNaturalist 17623367 agree). The Underground Railroad meeting place is oral tradition; a 2021 visitor found no written evidence, so the story says it is passed down.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

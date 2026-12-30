@@ -58,7 +58,8 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Populus_nigra_in_Gortalovo_%28Q106524694%29_4.jpg",
         "status": "approved",
         "width": 2736,
-        "height": 3648
+        "height": 3648,
+        "taken_month": 1
       },
       "verified_sources": [
         "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=728",

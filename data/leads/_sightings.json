@@ -27100,6 +27100,69 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "le-haut-breda/lhb_001"
+  },
+  {
+   "sighting_id": "4e05c8c7-b835-45a2-9eae-052f88d89028",
+   "user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+   "mine": false,
+   "name": "The Tauranga Boys College Hoop Pine",
+   "unsure_among": null,
+   "species": "Hoop Pine",
+   "age": "136",
+   "girth_cm": 435,
+   "girth_hugs": null,
+   "note": "One of several large trees planted at the school in approximately 1890. Listed in Burstall and Sale's Great Trees of New Zealand book, as the tallest of three hoop pines located on the northern boundary of Tauranga Boys College and the tree that was considered to be 'the best in New Zealand' in that 1984 publication. At approximately 34 metres tall it stands out on the corner of Cameron Road and Thirteenth Avenue",
+   "latitude": -37.7015416487652,
+   "longitude": 176.156654653964,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/4E05C8C7-B835-45A2-9EAE-052F88D89028.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/4e05c8c7-b835-45a2-9eae-052f88d89028-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 988,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole tall hoop pine from across Cameron Road, its trunk rising out of the dark crowns of the trees round its foot into a ragged column of tufted branches against grey cloud, the school's tennis courts and a white building behind, school signs and cars in front, daylight, colour. Matches New Zealand Tree Register BPR/1368 within about 6 m. Live as tauranga/tgr_005 under the closed list; pin on the register's coordinate, approximate.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "tauranga/tgr_005"
+  },
+  {
+   "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+   "user_id": "p_82ff6a479bebe78d6d000405",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -37.8313078753444,
+   "longitude": 144.980559712751,
+   "near": "Melbourne",
+   "location_kind": null,
+   "photo": "p_82ff6a479bebe78d6d000405/C0A9853C-9B7C-4C40-AF0D-0952DE76DDBD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 26,
+   "sent_for": "mel_018",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: several smooth grey fig stems rising almost upright from one base at path level, the lowest leaning out to the left, the rusted steel boardwalk behind at lower left, tree ferns and palms around, daylight, colour. Another fig than mel_018 (both looks). Live as melbourne/mel_030 under the closed list.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "melbourne/mel_030"
   }
  ]
 }

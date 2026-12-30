@@ -57,7 +57,8 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:The_old_Sycamore_tree_in_Netanya.jpg",
         "status": "approved",
         "width": 2048,
-        "height": 1536
+        "height": 1536,
+        "taken_month": 5
       },
       "curation_status": "flagged"
     }

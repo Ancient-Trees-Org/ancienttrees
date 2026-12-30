@@ -4,7 +4,7 @@
   "status": "needs_curation",
   "intro": "Dutch elm disease never reached Australia, so Melbourne still has elms of a size and age Europe lost, and one of them anchors this page. Nine stand within about 1.7 kilometres of each other in the small parks of Carlton North, Fitzroy North and Clifton Hill, three kilometres north of the CBD. Others run from Burnley Gardens, a free university botanic garden on the Yarra, out along Yarra Boulevard and on to Madden Grove: eucalypts, a hoop pine, a peppercorn tree and the oldest dated tree in the city.",
   "meta_description": "Melbourne's old trees stand in the parks north of the CBD and in Burnley Gardens: a 135-year-old English elm, a fig on a filled quarry, three red gums.",
-  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and twenty-seven more of the city's trees.",
+  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and twenty-nine more of the city's trees.",
   "question_answer": "The oldest tree in Melbourne that anyone has put a date on is the Osage Orange of Yarra Boulevard, in Yarra Bend Park at Burnley, dated to the 1860s and so around 160 years old. The Victorian Heritage Database's citation for the Boulevard Parklands records an Osage orange north-east of the point where Yarra Boulevard meets Swan Street and puts it in that decade; the City of Yarra's significant tree register lists one at the same spot, 27 metres tall and 169 centimetres of diameter at breast height, roughly 5.31 metres round. That is a claim about the best-dated tree rather than the oldest thing growing in the city: most of the trees on this page carry only the register's band of over a hundred years, with no year attached at all, and a 2015 account of Burnley Gardens describes a river red gum there believed to exceed 400 years without tying the claim to a particular trunk.",
   "question_context": "This page is built on the City of Yarra's significant tree register, walked in 2012, and two things about that source shape everything here. It publishes the diameter of a trunk at breast height rather than the circumference, so every girth quoted on this page is a conversion. And its age field is a set of bands rather than years: most of its trees here carry nothing more precise than over a hundred years. The dates that do exist come from elsewhere. The National Trust of Australia dated the English elm in Darling Gardens at about 120 years in February 2011, making it roughly 135 now, and the Victorian Heritage Database puts the Osage orange on Yarra Boulevard in the 1860s, which is why that tree carries the answer. One rival claim cannot be checked: a 2015 account of Burnley Gardens describes a river red gum believed to exceed 400 years, but nobody has matched it to a trunk. The Osage orange sits on the second of two walks here, nine trees from Burnley Gardens to Madden Grove; the other eight are three kilometres north of the CBD. See the full list on the Melbourne page.",
   "faq": [
@@ -768,7 +768,22 @@
         "contributor_user_id": "p_68e3fe2f2c08d678d123d61f",
         "sighting_id": "665082d2-815b-4630-883a-5f619725cdb9",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-16, through the app); viewed and approved on 2026-11-17: the whole tree beside a garden path, its low limbs sweeping out in every direction over a roped bed, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_017-the-water-gum-that-reaches-out-ca3ad5d6.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+          "sighting_id": "ca3ad5d6-f609-413e-b3ae-3c37339b5bf2",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The same water gum from the lawn side, sharp, daylight and colour, the tree filling the frame. Into the gallery: the page's lead, a landscape view, keeps the whole spread of limbs in the card's crop, which this portrait frame would cut at the base. Species seen: narrow willow-like evergreen leaves, pale smooth peeling multi-stemmed trunk typical of water gum. Fits the description: a low tree whose pale limbs spread from one base like spokes, one running almost flat to the left towards the garden road, behind a low rope. Beside the photographs on the page: Trunk: the same fan of pale stems from one low base; habit: low and sprawling in both; height matches; setting: the same roped bed beside the garden road, seen here from the lawn rather than along the road.. The same trunk by: the long limb running almost flat to the left from the base, with the thick stem leaning hard to the right. A blind look agreed, by: a multi-stemmed base splaying out like a fan: one long limb runs almost flat to the left at knee height, a thick stem leans hard to the upper right, and a low limb curls out further right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mel_018",
@@ -944,20 +959,34 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-19 reader judge: sent by a reader through the app. Photograph and the label photograph viewed: the whole tree from the lawn, a short thick trunk branching into knuckled limbs that each carry a tuft of fresh leaves, its garden label at the foot, overcast daylight, colour. Published under the closed list for a reader's tree. Species from the garden label (the reader wrote Mandela's Coral Tree, Erythrina afra; the label says crista-galli). The register listing is read from the label, not checked against the register itself; corroborate.py found no register entry within 100 m.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/mel_020-cockscomb-coral-tree-in-the-botanic-gardens.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/mel_020-the-whomping-willow-coral-tree-33dc6ede.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1600,
-        "height": 1200,
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
         "source": "contributor",
-        "contributor_user_id": "p_68e3fe2f2c08d678d123d61f",
-        "sighting_id": "aba8f604-0c2b-4ae7-adab-a5e40bc28f57",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-19, through the app); viewed and approved on 2026-11-19: the whole tree from the lawn, a short thick trunk branching into knuckled limbs that each carry a tuft of fresh leaves, its garden label at the foot, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+        "sighting_id": "33dc6ede-63bf-4075-8d0c-bc944171ce2f",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The coral tree from the path, sharp, overcast daylight: a short ridged trunk with heavy knuckled limbs ending in leafy knobs, a few red cockscomb flowers out, the garden label at its foot. Species seen: pinnate-trifoliate leaves, red pea-like cockscomb flowers, ridged corky bark: Erythrina crista-galli. Fits the description: short deeply ridged trunk, heavy knuckled limbs each ending in a knob with a tuft of leaves, strap-leaved plants round it and a black label at its foot. Beside the photographs on the page: Same build: one short thick ridged trunk splitting into about five pollard-knuckled limbs, with a long limb sweeping out low to the right; ours is seen in a wider landscape from a little further round. 16 m from our pin; nothing conflicts, the angle explains the differences.. The same trunk by: the long low limb sweeping out to the right from the trunk and ending in a knuckled knob. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_020-cockscomb-coral-tree-in-the-botanic-gardens.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_68e3fe2f2c08d678d123d61f",
+          "sighting_id": "aba8f604-0c2b-4ae7-adab-a5e40bc28f57",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-19, through the app); viewed and approved on 2026-11-19: the whole tree from the lawn, a short thick trunk branching into knuckled limbs that each carry a tuft of fresh leaves, its garden label at the foot, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
         {
           "url": "https://ancienttrees.app/photos/mel_020-the-whomping-willow-coral-tree-aba8f604-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1229,8 +1258,8 @@
       "age_estimate": "about 147 years: planted in 1879, by a visitor's account",
       "location": {
         "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra",
-        "latitude": -37.830718,
-        "longitude": 144.97953,
+        "latitude": -37.830736,
+        "longitude": 144.979118,
         "neighbourhood": "South Yarra"
       },
       "how_to_recognise": "A bunya pine you cannot see the trunk of: it is clothed in branches from the ground to the top, the lower ones bright yellow-green, the high dome dark and spiky, with a tall palm and a jacaranda beside it.",
@@ -1246,30 +1275,45 @@
         "account_row": "f0f0f0f0-0000-4000-8000-000000002001",
         "date": "2026-12-02"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's typed coordinates",
-        "sighting_id": "tip-2001",
-        "date": "2026-12-02",
-        "note": "Coordinates the reader typed into the website form (the minus sign of the latitude was missing and has been restored); not a fix taken at the tree."
+        "kind": "reader GPS fix",
+        "sighting_id": "09f27401-86cf-4a3d-a796-f408968ea12a",
+        "moved_m": 36,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (tip-2001, 2026-12-01, through the website). Photograph viewed: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Bunya Pine, Araucaria bidwillii', species 'None', age 'None', girth 400 cm, note 'Famous indigenous Queensland food tree, planted 1879. Usually with a bare trunk, this one has branches down on the ground.'. Every figure on the page that is not in verified_sources is stated as theirs.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/mel_025-bunya-pine-with-branches-to-the-ground.jpg",
+        "url": "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-09f27401.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "source": "contributor",
-        "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
-        "sighting_id": "tip-2001",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date"
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+        "sighting_id": "09f27401-86cf-4a3d-a796-f408968ea12a",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The whole bunya pine from the lawn, sharp, daylight under cloud: a tall column clothed in branches to the ground, no trunk visible, jacaranda in flower at the left. Same tree as our lead seen from below; this one shows the whole tree and should lead. Species seen: Araucaria with tufted, spiky branch ends and a domed crown, bunya pine habit. Fits the description: branches from the grass to the top hiding the trunk, a dark spiky dome, jacaranda beside it, as the recognition line says. Beside the photographs on the page: Same species and habit: a single columnar bunya whose trunk is hidden top to bottom by drooping lower branches, dark tufted dome above; ours is taken from close beneath, this one from the lawn 36 m from our pin. No trunk is visible in either, nothing conflicts.. The same trunk by: branches hanging to the ground all round, hiding the whole trunk, under a domed tufted crown. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_025-bunya-pine-with-branches-to-the-ground.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+          "sighting_id": "tip-2001",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date"
+        },
         {
           "url": "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1386,7 +1430,23 @@
         "note": "Photographed by a reader and sent through the app (2026-12-02); a viewing pass approved it on 2026-12-07: A view up a massive fluted trunk with shaggy, stringy bark peeling in long strips, feathery needle sprays overhead, palms and tree ferns around it: the Fern Gully Montezuma cypress, sent from its own page. The tree had no photograph, so it leads. Species seen: fibrous, stringy bark in long peeling strips on a broad flared trunk, fine feathery needle foliage in the crown: Taxodium. Fits the description: a giant trunk rising above palms and tree ferns, as in Fern Gully; broad, fluted and ridged as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-04 session, a reader's tip wrongly held (tip-2000, 2026-12-01, through the website; no photograph). Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Montezuma Cypress, Taxodium mucronatum', location typed '37.830660,144.980384' (minus restored), girth 500 cm, note 'The tallest tree in Melbourne Botanic Gardens.' Confirmed by the National Trust register (fetched 2026-12-04; map marker -37.8307980, 144.9803978, about 15 m from the reader's point, inside the public gardens at the northern end of Fern Gully) and by the Victorian Heritage Database (State level; 403 on direct fetch, figures from search excerpts). Girth differs: the reader's 500 cm against 6.22 m (VHD 2003) and a 2 m diameter (Trust); girth_cm takes the register's 622 (VHD 2003), the story gives the reader's five metres as theirs. Ages differ: 143 in 2003 (VHD) against about 170 (Trust); the page gives both. No planting date or planter found; the RBG living-collection census (data.rbg.vic.gov.au) timed out. Alive and in good condition at the 2003 measurement and the 2015 classification; no later report of loss found."
+      "verify_notes": "2026-12-04 session, a reader's tip wrongly held (tip-2000, 2026-12-01, through the website; no photograph). Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Montezuma Cypress, Taxodium mucronatum', location typed '37.830660,144.980384' (minus restored), girth 500 cm, note 'The tallest tree in Melbourne Botanic Gardens.' Confirmed by the National Trust register (fetched 2026-12-04; map marker -37.8307980, 144.9803978, about 15 m from the reader's point, inside the public gardens at the northern end of Fern Gully) and by the Victorian Heritage Database (State level; 403 on direct fetch, figures from search excerpts). Girth differs: the reader's 500 cm against 6.22 m (VHD 2003) and a 2 m diameter (Trust); girth_cm takes the register's 622 (VHD 2003), the story gives the reader's five metres as theirs. Ages differ: 143 in 2003 (VHD) against about 170 (Trust); the page gives both. No planting date or planter found; the RBG living-collection census (data.rbg.vic.gov.au) timed out. Alive and in good condition at the 2003 measurement and the 2015 classification; no later report of loss found.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_027-the-montezuma-cypress-of-fern-gully-8e9b9374.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "green",
+          "source": "contributor",
+          "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+          "sighting_id": "8e9b9374-70fb-45b9-8f61-eda24b192613",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: A view straight up a very broad, fluted Taxodium trunk with shaggy fibrous bark that divides into several thick stems under a green feathery crown, in daylight. Taken 14 m from our pin at the top of Fern Gully. The page's lead also looks up the bole from below, from another side, so no one fork or scar shows in both; nothing speaks against it, so it goes in the gallery behind the lead. Species seen: deeply furrowed, stringy grey bark peeling in long strips, a fluted flaring bole, soft feathery sprays of short needles: Taxodium. Fits the description: a giant, broad fluted trunk flaring into ridges, its crown of feathery needle sprays high above, as the recognition line describes. Beside the photographs on the page: Both look up a massive Taxodium trunk with the same fibrous strip-shedding bark and feathery crown. Ours shows one tall tapering bole from one side with bark wet and orange underneath; the new one shows the trunk dividing into three or four stems, seen from another side. Same species, same size class, 14 m from our pin; no part of the tree matched in both, and no conflict... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mel_028",
@@ -1535,6 +1595,54 @@
           "season_seen": "green"
         }
       ]
+    },
+    {
+      "id": "mel_030",
+      "name": "The Many-Stemmed Fig of Fern Gully",
+      "species": "Fig (Ficus sp.)",
+      "location": {
+        "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, beside the Fern Gully boardwalk, South Yarra",
+        "latitude": -37.8313078753444,
+        "longitude": 144.980559712751,
+        "neighbourhood": "South Yarra"
+      },
+      "how_to_recognise": "Beside the Fern Gully boardwalk, among tree ferns: several smooth grey fig stems rising almost upright from one base, the lowest leaning out over the path; not the single trunk that crosses the boardwalk close by.",
+      "access": "Free. Melbourne Gardens is open every day of the year, 7:30am to 7:30pm.",
+      "story": "Several smooth grey stems rise together from a single base in this fig beside the boardwalk through Fern Gully, in Melbourne's Royal Botanic Gardens. Tree ferns and palms close in around it, and the Leaning Fig, whose trunk crosses the same boardwalk, grows close by.",
+      "verified_sources": [
+        "Photograph sent to Ancient Trees through the app, 2026-12-30 (sighting c0a9853c-9b7c-4c40-af0d-0952de76ddbd), viewed 2026-12-30: several smooth grey fig stems rising almost upright from one base at path level, the lowest leaning out to the left, the rusted steel boardwalk behind at lower left, tree ferns and palms around, daylight, colour.",
+        "Royal Botanic Gardens Victoria, opening hours (daily 7:30am to 7:30pm, open every day of the year) https://www.rbg.vic.gov.au/"
+      ],
+      "found_by_reader": {
+        "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+        "date": "2026-12-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+        "date": "2026-12-30",
+        "note": "The position the app sent with the photograph, of unknown origin (an older build sends no location_kind); not taken as a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent through the app as a photograph of mel_018 (The Leaning Fig over the Boardwalk), 26 m from its pin. Laid beside the three photographs on that page: those show one massive trunk on buttress roots curving in an S over the boardwalk; this one shows several near-upright stems from a low base. The blind trunk look also said two different trees. So a new tree under the closed list (Hidde, 2026-11-17), live first (2026-12-24). Species given as the genus: smooth grey Ficus bark and glossy elliptic leaves, not settled to a species. The reader gave no name, species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_030-many-stemmed-fig-of-fern-gully.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+        "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved on 2026-12-30: several smooth grey fig stems rising almost upright from one base at path level, the lowest leaning out to the left, the rusted steel boardwalk behind at lower left, tree ferns and palms around, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
     }
   ]
 }

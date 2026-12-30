@@ -15297,6 +15297,78 @@
   "52c65597-666d-40e0-b5e1-eaf68edd8a23": {
    "outcome": "published",
    "date": "2026-12-29"
+  },
+  "4e05c8c7-b835-45a2-9eae-052f88d89028": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "e7e61168-99b3-49e5-adc5-803df48522bd": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "bmh_001",
+   "reason": "wrong_subject: a drawn pixel-art placeholder of a green house with a brown roof, not a photograph and no tree; filed about 8,600 km from the yew, like the simulator test sent for the O'Hair Park oak earlier today. An app test. No mail."
+  },
+  "0a5ee5d4-6ff5-4e88-b7fe-7c87d70df15e": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "Our own account's test send named 'Demo': a huge broadleaf camphor on a mound at a Japanese shrine (shrine hut, stone lantern), not the hollow propped yew of Totteridge churchyard. Filed from Amsterdam with no location kind, so it places no tree; no lead made, no mail."
+  },
+  "09f27401-86cf-4a3d-a796-f408968ea12a": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "mel_025",
+   "city_slug": "melbourne",
+   "file": "mel_025-the-bunya-pine-with-branches-to-the-ground-09f27401.jpg",
+   "reason": "The whole bunya pine from the lawn, sharp, daylight under cloud: a tall column clothed in branches to the ground, no trunk visible, jacaranda in flower at the left. Same tree as our lead seen from below; this one shows the whole tree and should lead. Species seen: Araucaria with tufted, spiky branch",
+   "lat": -37.8307358621442,
+   "lon": 144.979118186723,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "33dc6ede-63bf-4075-8d0c-bc944171ce2f": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "mel_020",
+   "city_slug": "melbourne",
+   "file": "mel_020-the-whomping-willow-coral-tree-33dc6ede.jpg",
+   "reason": "The coral tree from the path, sharp, overcast daylight: a short ridged trunk with heavy knuckled limbs ending in leafy knobs, a few red cockscomb flowers out, the garden label at its foot. Species seen: pinnate-trifoliate leaves, red pea-like cockscomb flowers, ridged corky bark: Erythrina crista-ga",
+   "lat": -37.830575444852,
+   "lon": 144.977217860385,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "8e9b9374-70fb-45b9-8f61-eda24b192613": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "mel_027",
+   "city_slug": "melbourne",
+   "file": "mel_027-the-montezuma-cypress-of-fern-gully-8e9b9374.jpg",
+   "reason": "A view straight up a very broad, fluted Taxodium trunk with shaggy fibrous bark that divides into several thick stems under a green feathery crown, in daylight. Taken 14 m from our pin at the top of Fern Gully. The page's lead also looks up the bole from below, from another side, so no one fork or s",
+   "lat": -37.8306205507702,
+   "lon": 144.980232951195,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "c0a9853c-9b7c-4c40-af0d-0952de76ddbd": {
+   "outcome": "published",
+   "date": "2026-12-30",
+   "tree_id": "mel_018",
+   "reason": "Another fig of Fern Gully: four or five smooth grey stems rising almost upright from one low base beside the steel boardwalk, one lower stem leaning out to the left. The Leaning Fig on the page is one massive trunk on buttress roots that curves in an S over the boardwalk and forks only high up. The ",
+   "published_as": "melbourne/mel_030",
+   "pin_checked": "2026-12-30"
+  },
+  "ca3ad5d6-f609-413e-b3ae-3c37339b5bf2": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "mel_017",
+   "city_slug": "melbourne",
+   "file": "mel_017-the-water-gum-that-reaches-out-ca3ad5d6.jpg",
+   "reason": "The same water gum from the lawn side, sharp, daylight and colour, the tree filling the frame. Into the gallery: the page's lead, a landscape view, keeps the whole spread of limbs in the card's crop, which this portrait frame would cut at the base. Species seen: narrow willow-like evergreen leaves, ",
+   "lat": -37.8327515859764,
+   "lon": 144.981944189751,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -18,6 +18,137 @@
    "agreed": null
   },
   {
+   "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Bunya Pine with Branches to the Ground",
+   "city": "Melbourne",
+   "species": "Bunya Pine (Araucaria bidwillii)",
+   "photo": "out/sightings/09f27401-86cf-4a3d-a796-f408968ea12a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 36,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bunya Pine (Araucaria bidwillii)"
+   },
+   "verdict": "publish",
+   "reason": "the whole bunya pine from the lawn, branches to the ground, same tree as our photo from below; now leads mel_025",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:33dc6ede-63bf-4075-8d0c-bc944171ce2f",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Whomping Willow Coral Tree",
+   "city": "Melbourne",
+   "species": "Cockspur Coral Tree (Erythrina crista-galli)",
+   "photo": "out/sightings/33dc6ede-63bf-4075-8d0c-bc944171ce2f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cockspur Coral Tree (Erythrina crista-galli)"
+   },
+   "verdict": "publish",
+   "reason": "the coral tree in flower from the path, the same knuckled limbs as our photo; now leads mel_020",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:8e9b9374-70fb-45b9-8f61-eda24b192613",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Montezuma Cypress of Fern Gully",
+   "city": "Melbourne",
+   "species": "Montezuma Cypress (Taxodium mucronatum)",
+   "photo": "out/sightings/8e9b9374-70fb-45b9-8f61-eda24b192613.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 14,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Montezuma Cypress (Taxodium mucronatum)"
+   },
+   "verdict": "publish",
+   "reason": "A view up the broad fluted Taxodium trunk with shaggy strip bark and feathery crown, 14 m from our pin at the top of Fern Gully; same species as the page's lead, no part matched in both and nothing against it, so it went in the gallery behind the lead. Pin left approximate: the sighting carries no location_kind.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Leaning Fig over the Boardwalk",
+   "city": "Melbourne",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/c0a9853c-9b7c-4c40-af0d-0952de76ddbd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 26,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Not the Leaning Fig: several near-upright stems from one base against our single S-curved buttressed trunk (blind look agrees). Live as its own tree, melbourne/mel_030, the reader's photograph leading.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Melbourne",
+   "species": null,
+   "photo": "p_82ff6a479bebe78d6d000405/C0A9853C-9B7C-4C40-AF0D-0952DE76DDBD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A multi-stemmed fig beside the Fern Gully boardwalk, Royal Botanic Gardens Melbourne, public and somewhat special; live as melbourne/mel_030, approximate pin, species as the genus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ca3ad5d6-f609-413e-b3ae-3c37339b5bf2",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Water Gum that Reaches Out",
+   "city": "Melbourne",
+   "species": "Water Gum (Tristaniopsis laurina)",
+   "photo": "out/sightings/ca3ad5d6-f609-413e-b3ae-3c37339b5bf2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Water Gum (Tristaniopsis laurina)"
+   },
+   "verdict": "publish",
+   "reason": "Same water gum (mel_017) by the flat left limb and the heavy right-leaning stem, a blind look agreed; sharp daylight frame from the lawn, into the gallery behind the existing reader lead, which keeps the whole spread in the card crop.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",
@@ -1030,6 +1161,56 @@
    },
    "verdict": "publish",
    "reason": "A huge lichen-hung silver fir at the forest edge on a snowy slope, a hiker at its foot for scale; the reader's 549 cm and 400 years match the Sapins Henri IV by the Chalet du Bout above Pinsot (Departement de l'Isere ENS listing, OpenStreetMap). Live as le-haut-breda/lhb_001, pin approximate on the named site since the reader's pin was placed by hand about half a kilometre off; all four photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e7e61168-99b3-49e5-adc5-803df48522bd",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Irish Yew of West Cliff Baptist Church",
+   "city": "Bournemouth",
+   "species": "Irish Yew (Taxus baccata 'Fastigiata')",
+   "photo": "out/sightings/e7e61168-99b3-49e5-adc5-803df48522bd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8609982,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Irish Yew (Taxus baccata 'Fastigiata')"
+   },
+   "verdict": "hold",
+   "reason": "Rejected as wrong_subject: a drawn pixel-art placeholder house, no tree, filed 8,600 km from the yew. An app test like the O'Hair Park one earlier today. No mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:4e05c8c7-b835-45a2-9eae-052f88d89028",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "The Tauranga Boys College Hoop Pine",
+   "city": null,
+   "species": "Hoop Pine",
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/4E05C8C7-B835-45A2-9EAE-052F88D89028.jpg",
+   "reader_note": "One of several large trees planted at the school in approximately 1890. Listed in Burstall and Sale's Great Trees of New Zealand book, as the tallest of three hoop pines located on the northern boundary of Tauranga Boys College and the tree that was considered to be 'the best in New Zealand' in that 1984 publication. At approximately 34 metres tall it stands out on the corner of Cameron Road and Thirteenth Avenue",
+   "reader_girth_cm": 435,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Hoop Pine"
+   },
+   "verdict": "publish",
+   "reason": "Live as tauranga/tgr_005: the whole tall hoop pine from Cameron Road, its tufted column crown above the school's boundary trees. New Zealand Tree Register BPR/1368 within about 6 m of the reader's pin: 34.1 m, 410 cm, planted around 1890, called the best hoop pine in New Zealand by Great Trees of New Zealand. Seen from the street.",
    "hidde": null,
    "agreed": null
   },

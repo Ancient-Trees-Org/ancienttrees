@@ -36550,6 +36550,17 @@
 "ja": "コットンウッド・トレイルの巨木",
 "ko": "코튼우드 트레일 거목"
 },
+"ldn_001": {
+"en": "The Meeting Tree",
+"nl": "De ontmoetingsboom",
+"de": "Der Baum der Begegnung",
+"fr": "L'arbre des rencontres",
+"es": "El árbol del encuentro",
+"it": "L'albero degli incontri",
+"pt": "A Árvore do Encontro",
+"ja": "ミーティング・ツリー",
+"ko": "만남의 나무"
+},
 "lds_003": {
 "en": "Kirkstall Abbey ginkgo",
 "nl": "De ginkgo van Kirkstall Abbey",
@@ -42884,6 +42895,17 @@
 "pt": "A alameda de plátanos dos Carlton Gardens",
 "ja": "カールトン・ガーデンズのプラタナス並木",
 "ko": "칼턴 가든스 플라타너스 가로수"
+},
+"mel_030": {
+"en": "The Many-Stemmed Fig of Fern Gully",
+"nl": "De meerstammige vijg van Fern Gully",
+"de": "Die vielstämmige Feige von Fern Gully",
+"fr": "Le figuier à plusieurs troncs de Fern Gully",
+"es": "La higuera de varios troncos de Fern Gully",
+"it": "Il fico a più fusti di Fern Gully",
+"pt": "A figueira de vários troncos de Fern Gully",
+"ja": "ファーン・ガリーの多幹のイチジク",
+"ko": "펀 걸리의 여러 줄기 무화과나무"
 },
 "men_001": {
 "en": "Pi Ver del Doctor Camps",
@@ -67841,6 +67863,17 @@
 "pt": "O pohutukawa de Pitau Road",
 "ja": "ピタウ・ロードのポフツカワ",
 "ko": "피타우 로드의 포후투카와"
+},
+"tgr_005": {
+"en": "The Tauranga Boys' College Hoop Pine",
+"nl": "De hoopden van Tauranga Boys' College",
+"de": "Die Araukarie des Tauranga Boys' College",
+"fr": "Le pin colonnaire du Tauranga Boys' College",
+"es": "El pino de Moreton del Tauranga Boys' College",
+"it": "L'araucaria del Tauranga Boys' College",
+"pt": "O pinheiro-de-moreton do Tauranga Boys' College",
+"ja": "タウランガ・ボーイズ・カレッジのナンヨウスギ",
+"ko": "타우랑가 보이스 칼리지의 후프소나무"
 },
 "tgy_001": {
 "en": "The Great Fig of Min Kyaung Monastery",

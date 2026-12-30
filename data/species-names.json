@@ -19239,6 +19239,21 @@
    }
   },
   {
+   "common": "Smooth-barked Apple",
+   "latin": "Angophora costata",
+   "names": {
+    "en": [
+     "Sydney red gum",
+     "rusty gum"
+    ],
+    "es": [
+     "Eucalyptus apocynifolia",
+     "Metrosideros apocynifolia",
+     "Metrosideros lanceolata"
+    ]
+   }
+  },
+  {
    "common": "Snake Tree",
    "latin": "Stereospermum fimbriatum"
   },
@@ -23815,23 +23830,6 @@
    "common": "Black Calabash",
    "latin": "Amphitecna latifolia",
    "mapped": false
-  },
-  {
-   "common": "Sydney Red Gum / Smooth-barked Apple",
-   "latin": "Angophora costata",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Sydney red gum",
-     "rusty gum",
-     "smooth-barked apple"
-    ],
-    "es": [
-     "Eucalyptus apocynifolia",
-     "Metrosideros apocynifolia",
-     "Metrosideros lanceolata"
-    ]
-   }
   },
   {
    "common": "POND-APPLE",

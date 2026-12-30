@@ -43,6 +43,13 @@
    "trees": 10
   },
   {
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "slug": "copenhagen",
+   "status": "published",
+   "trees": 65
+  },
+  {
    "city": "London",
    "country": "United Kingdom",
    "slug": "london",
@@ -50,11 +57,12 @@
    "trees": 62
   },
   {
-   "city": "Copenhagen",
-   "country": "Denmark",
-   "slug": "copenhagen",
+   "city": "Palermo",
+   "country": "Italy",
+   "slug": "palermo",
    "status": "published",
-   "trees": 65
+   "demand_views_90d": 124310,
+   "trees": 27
   },
   {
    "city": "Kyoto",
@@ -65,14 +73,6 @@
    "trees": 23,
    "promoted": "Promoted from 51 to the top of the 'next' block by Hidde on 2026-08-10, on Search Console evidence rather than on the demand proxy: /kyoto is the site's best-performing page by clicks (3 clicks on 34 impressions in the 10-day window, ahead of Lisbon's 2 on 48 and the homepage's 2 on 19). Demand ranking had it at 51 on 142,353 Wikipedia views; measured clicks beat the proxy whenever we have them.",
    "caveat": "What improving Kyoto can and cannot be. Its 10 trees span 35.5 km and NOT ONE has another within 2 km, the worst spread of any city on the site (CLAUDE.md's cluster doctrine names it as the counter-example to Cadiz). So Kyoto will never be an afternoon's walk, and adding trees to the existing ten would not change that. The work that pays is a genuine walkable cluster inside one district, Higashiyama or Arashiyama, which means researching a district rather than a city and accepting that the current ten stay a scattered list beside it. Photos are nearly done already: 8 of 10, missing only the Heian Cedar of Katanami and the Emperor's Gift Cherry of Kamigamo."
-  },
-  {
-   "city": "Palermo",
-   "country": "Italy",
-   "slug": "palermo",
-   "status": "published",
-   "demand_views_90d": 124310,
-   "trees": 27
   },
   {
    "city": "Berlin",
@@ -89,18 +89,18 @@
    "trees": 28
   },
   {
-   "city": "Munich",
-   "country": "Germany",
-   "slug": "munich",
-   "status": "published",
-   "trees": 62
-  },
-  {
    "city": "Venice",
    "country": "Italy",
    "slug": "venice",
    "status": "published",
    "trees": 13
+  },
+  {
+   "city": "Munich",
+   "country": "Germany",
+   "slug": "munich",
+   "status": "published",
+   "trees": 62
   },
   {
    "city": "Florence",
@@ -130,7 +130,7 @@
    "slug": "melbourne",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 29
+   "trees": 30
   },
   {
    "city": "Edinburgh",
@@ -171,6 +171,14 @@
    "trees": 11
   },
   {
+   "city": "Oslo",
+   "country": "Norway",
+   "slug": "oslo",
+   "status": "published",
+   "demand_views_90d": 181113,
+   "trees": 13
+  },
+  {
    "city": "New York",
    "country": "United States",
    "slug": "new-york",
@@ -187,12 +195,12 @@
    "trees": 20
   },
   {
-   "city": "Oslo",
-   "country": "Norway",
-   "slug": "oslo",
+   "city": "Palma de Mallorca",
+   "country": "Spain",
+   "slug": "palma-de-mallorca",
    "status": "published",
-   "demand_views_90d": 181113,
-   "trees": 10
+   "demand_views_90d": 84075,
+   "trees": 6
   },
   {
    "city": "Glasgow",
@@ -201,14 +209,6 @@
    "status": "published",
    "demand_views_90d": 253705,
    "trees": 11
-  },
-  {
-   "city": "Reykjavik",
-   "country": "Iceland",
-   "slug": "reykjavik",
-   "status": "published",
-   "demand_views_90d": 166789,
-   "trees": 4
   },
   {
    "city": "Tokyo",
@@ -226,20 +226,20 @@
    "trees": 20
   },
   {
+   "city": "Reykjavik",
+   "country": "Iceland",
+   "slug": "reykjavik",
+   "status": "published",
+   "demand_views_90d": 166789,
+   "trees": 6
+  },
+  {
    "city": "Dubai",
    "country": "United Arab Emirates",
    "slug": "dubai",
-   "status": "pending",
-   "demand_views_90d": null,
-   "trees": 0
-  },
-  {
-   "city": "Palma de Mallorca",
-   "country": "Spain",
-   "slug": "palma-de-mallorca",
    "status": "published",
-   "demand_views_90d": 84075,
-   "trees": 6
+   "demand_views_90d": null,
+   "trees": 1
   },
   {
    "city": "Montreal",
@@ -262,6 +262,14 @@
    "slug": "dresden",
    "status": "published",
    "trees": 32
+  },
+  {
+   "city": "Bogota",
+   "country": "Colombia",
+   "slug": "bogota",
+   "status": "pending",
+   "demand_views_90d": null,
+   "trees": 0
   },
   {
    "city": "Singapore",
@@ -336,14 +344,6 @@
    "trees": 30
   },
   {
-   "city": "Bogota",
-   "country": "Colombia",
-   "slug": "bogota",
-   "status": "pending",
-   "demand_views_90d": null,
-   "trees": 0
-  },
-  {
    "city": "Funchal",
    "country": "Portugal",
    "slug": "funchal",
@@ -381,7 +381,7 @@
    "slug": "geneva",
    "status": "published",
    "demand_views_90d": 162269,
-   "trees": 21
+   "trees": 28
   },
   {
    "city": "Vilnius",
@@ -414,14 +414,6 @@
    "status": "published",
    "demand_views_90d": 33227,
    "trees": 19
-  },
-  {
-   "city": "Bristol",
-   "country": "United Kingdom",
-   "slug": "bristol",
-   "status": "published",
-   "demand_views_90d": 163983,
-   "trees": 27
   },
   {
    "city": "Kobe",
@@ -476,7 +468,7 @@
    "slug": "sofia",
    "status": "published",
    "demand_views_90d": 138710,
-   "trees": 4
+   "trees": 5
   },
   {
    "city": "San Sebastian",
@@ -490,9 +482,9 @@
    "city": "Tel Aviv",
    "country": "Israel",
    "slug": "tel-aviv",
-   "status": "pending",
+   "status": "published",
    "demand_views_90d": null,
-   "trees": 0
+   "trees": 6
   },
   {
    "city": "Brussels",
@@ -560,7 +552,7 @@
    "slug": "bangkok",
    "status": "published",
    "demand_views_90d": 222206,
-   "trees": 6
+   "trees": 7
   },
   {
    "city": "Bari",
@@ -630,7 +622,7 @@
    "slug": "ljubljana",
    "status": "published",
    "demand_views_90d": 125046,
-   "trees": 4
+   "trees": 7
   },
   {
    "city": "The Hague",
@@ -638,7 +630,7 @@
    "slug": "the-hague",
    "status": "published",
    "demand_views_90d": 236723,
-   "trees": 26
+   "trees": 27
   },
   {
    "city": "Turin",
@@ -705,6 +697,14 @@
    "trees": 10
   },
   {
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "slug": "buenos-aires",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 41
+  },
+  {
    "city": "Maastricht",
    "country": "Netherlands",
    "slug": "maastricht",
@@ -718,7 +718,7 @@
    "slug": "seoul",
    "status": "published",
    "demand_views_90d": 206265,
-   "trees": 9
+   "trees": 18
   },
   {
    "city": "Oahu",
@@ -728,12 +728,20 @@
    "trees": 32
   },
   {
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "slug": "bristol",
+   "status": "published",
+   "demand_views_90d": 163983,
+   "trees": 27
+  },
+  {
    "city": "Mexico City",
    "country": "Mexico",
    "slug": "mexico-city",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 10
+   "trees": 14
   },
   {
    "city": "Naples",
@@ -797,7 +805,7 @@
    "slug": "brno",
    "status": "published",
    "demand_views_90d": 63714,
-   "trees": 8
+   "trees": 10
   },
   {
    "city": "New Orleans",
@@ -836,7 +844,7 @@
    "slug": "taipei",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 4
+   "trees": 13
   },
   {
    "city": "Hiroshima",
@@ -898,7 +906,7 @@
    "slug": "stockholm",
    "status": "published",
    "demand_views_90d": 188184,
-   "trees": 18
+   "trees": 19
   },
   {
    "city": "Warsaw",
@@ -914,15 +922,7 @@
    "slug": "wroclaw",
    "status": "published",
    "demand_views_90d": 123894,
-   "trees": 5
-  },
-  {
-   "city": "Buenos Aires",
-   "country": "Argentina",
-   "slug": "buenos-aires",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 5
+   "trees": 12
   },
   {
    "city": "Bucharest",
@@ -945,7 +945,7 @@
    "slug": "auckland",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 7,
+   "trees": 14,
    "note": "Opened 2026-09-01, 5 trees: two Moreton Bay figs (Devonport, Hillsborough), a champion Algerian oak (Cornwall Park), and a pair of coronation oaks at Takapuna Primary School (view-only, flagged, school grounds not confirmed open)."
   },
   {
@@ -978,7 +978,7 @@
    "slug": "cambridge",
    "status": "published",
    "demand_views_90d": 97974,
-   "trees": 13
+   "trees": 14
   },
   {
    "city": "Rio de Janeiro",
@@ -1193,7 +1193,7 @@
    "slug": "hong-kong",
    "status": "published",
    "demand_views_90d": 689212,
-   "trees": 22
+   "trees": 29
   },
   {
    "city": "Sorrento",
@@ -1224,7 +1224,7 @@
    "country": "Netherlands",
    "slug": "venlo",
    "status": "published",
-   "trees": 7
+   "trees": 8
   },
   {
    "city": "Arnhem",
@@ -1252,20 +1252,20 @@
    "note": "Opened 2026-08-31 from Castilla y Leon's register of notable trees (ORDEN MAM/1156/2006). Five of six are in the royal gardens at La Granja, 11 km out. The register has no age column, so no tree here carries an age, and its trunk column is not quoted anywhere because reading it as diameter makes AS-SG-07 the thickest sequoia in Europe."
   },
   {
-   "city": "Cape Town",
-   "country": "South Africa",
-   "slug": "cape-town",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 1
-  },
-  {
    "city": "Belgrade",
    "country": "Serbia",
    "slug": "belgrade",
    "status": "published",
    "demand_views_90d": 178116,
    "trees": 5
+  },
+  {
+   "city": "Cape Town",
+   "country": "South Africa",
+   "slug": "cape-town",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 8
   },
   {
    "city": "Bath",
@@ -1906,7 +1906,7 @@
    "country": "Mexico",
    "slug": "santa-maria-del-tule",
    "status": "published",
-   "trees": 1
+   "trees": 2
   },
   {
    "city": "Schlagsdorf",

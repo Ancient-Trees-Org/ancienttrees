@@ -298,6 +298,12 @@
    "photo": "a46be0d0-19b1-4990-b50d-50477dbcb706-extra-2",
    "why": "the same send arrived twice from one reader (4a532134 is its duplicate, filed as duplicate of dickerson/dck_001); one tree, one page",
    "date": "2026-12-29"
+  },
+  {
+   "rule": "blurry",
+   "photo": "vre_002-the-oak-avenue-of-via-lame-mail-x9",
+   "why": "Looked at full size (2200 pixels): mist and low sun between the oaks; the walker's coat, the bark and the twigs are drawn clearly, so it is soft by nature and not blurred",
+   "date": "2026-12-30"
   }
  ]
 }
