@@ -15,6 +15,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 <!-- archive-index -->
 ## 2026-12-30 reader judge: nothing to judge
 
+- This run did nothing useful: nothing new came in, and the product is unchanged.
+- Empty this run: copyright notices, the sighting queue, reports, note checks, new notes, reader edits, feedback, tip stubs and readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end.
+- Lead 619afc1b, "A tree in Amsterdam", is unchanged: its sender took it back and its photograph was never on disk, so it is not judged blind. A session still needs to close it in a way preflight accepts.
+
+## 2026-12-30 reader judge: nothing to judge
+
 - Nothing useful came out of this run: nothing new came in, and the product is unchanged.
 - Empty this run: copyright notices, the sighting queue, reports, note checks, new notes, reader edits, feedback and tip stubs. `reader_backlog.py --unjudged` was empty at the start and at the end.
 - Lead 619afc1b, "A tree in Amsterdam", hasn't changed: its sender took it back and its photograph was never on disk, so it is not judged blind. A session still needs to close it in a way preflight accepts.
