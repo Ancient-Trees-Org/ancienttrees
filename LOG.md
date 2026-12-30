@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 session: the right fir on the page of Ireland's tallest tree
+
+- **What changed in the product:** The Tallest Tree in Ireland (enniskerry/enk_001) shows the right tree. The reader whose photograph went up on 28 December wrote that it was a neighbouring fir, went back the next day and mailed the right one. Theirs replaces it, and the first photograph is off the page.
+- **The pin is still approximate and unchanged.** They say it stands on the wrong side of the path. It is the point of heritage register record 437, which was never proven to be this fir. The new photograph has no GPS, so the reply asks for the coordinates they offered.
+- "Show us where it is" was tried on the live page on a computer: it opens and drags. Why it did not move for them is not known.
+
 ## 2026-12-30 reader judge: the Torsebro Beech goes live, the Kinsky Garden plane led by a reader's photograph
 
 - **What changed in the product:** the Torsebro Beech (knislinge/knl_003) is live. It is the beech the morning run left waiting for its photograph. The photographs came in as sighting 867a3751 and I looked at all three: a big smooth grey beech whose trunk splits into three straight leaders, with mossy root flares, at the edge of the woods about 150 m from the Torsebro Bruk Oak. The reader placed the pin by hand, so it is approximate. Their girth (200 cm) is in the story as theirs. The county register's entry 11 m away is an oak, not this tree. All three photographs are on the page, the view up the leaders leads, and the titles are in the eight app languages. Knislinge's intro, meta and question answer now name three trees. Tip 3305 (the same tree, sent first as words only) and its lead in data/leads/knislinge.json are closed as published.
