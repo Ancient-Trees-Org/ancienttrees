@@ -4,7 +4,7 @@
   "status": "needs_curation",
   "intro": "Dutch elm disease never reached Australia, so Melbourne still has elms of a size and age Europe lost, and one of them anchors this page. Nine stand within about 1.7 kilometres of each other in the small parks of Carlton North, Fitzroy North and Clifton Hill, three kilometres north of the CBD. Others run from Burnley Gardens, a free university botanic garden on the Yarra, out along Yarra Boulevard and on to Madden Grove: eucalypts, a hoop pine, a peppercorn tree and the oldest dated tree in the city.",
   "meta_description": "Melbourne's old trees stand in the parks north of the CBD and in Burnley Gardens: a 135-year-old English elm, a fig on a filled quarry, three red gums.",
-  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and twenty-seven more of the city's trees.",
+  "question_meta": "Melbourne's oldest dated tree is an Osage orange on Yarra Boulevard, dated to the 1860s. Where it stands, and twenty-nine more of the city's trees.",
   "question_answer": "The oldest tree in Melbourne that anyone has put a date on is the Osage Orange of Yarra Boulevard, in Yarra Bend Park at Burnley, dated to the 1860s and so around 160 years old. The Victorian Heritage Database's citation for the Boulevard Parklands records an Osage orange north-east of the point where Yarra Boulevard meets Swan Street and puts it in that decade; the City of Yarra's significant tree register lists one at the same spot, 27 metres tall and 169 centimetres of diameter at breast height, roughly 5.31 metres round. That is a claim about the best-dated tree rather than the oldest thing growing in the city: most of the trees on this page carry only the register's band of over a hundred years, with no year attached at all, and a 2015 account of Burnley Gardens describes a river red gum there believed to exceed 400 years without tying the claim to a particular trunk.",
   "question_context": "This page is built on the City of Yarra's significant tree register, walked in 2012, and two things about that source shape everything here. It publishes the diameter of a trunk at breast height rather than the circumference, so every girth quoted on this page is a conversion. And its age field is a set of bands rather than years: most of its trees here carry nothing more precise than over a hundred years. The dates that do exist come from elsewhere. The National Trust of Australia dated the English elm in Darling Gardens at about 120 years in February 2011, making it roughly 135 now, and the Victorian Heritage Database puts the Osage orange on Yarra Boulevard in the 1860s, which is why that tree carries the answer. One rival claim cannot be checked: a 2015 account of Burnley Gardens describes a river red gum believed to exceed 400 years, but nobody has matched it to a trunk. The Osage orange sits on the second of two walks here, nine trees from Burnley Gardens to Madden Grove; the other eight are three kilometres north of the CBD. See the full list on the Melbourne page.",
   "faq": [
@@ -1580,6 +1580,54 @@
           "season_seen": "green"
         }
       ]
+    },
+    {
+      "id": "mel_030",
+      "name": "The Many-Stemmed Fig of Fern Gully",
+      "species": "Fig (Ficus sp.)",
+      "location": {
+        "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, beside the Fern Gully boardwalk, South Yarra",
+        "latitude": -37.8313078753444,
+        "longitude": 144.980559712751,
+        "neighbourhood": "South Yarra"
+      },
+      "how_to_recognise": "Beside the Fern Gully boardwalk, among tree ferns: several smooth grey fig stems rising almost upright from one base, the lowest leaning out over the path; not the single trunk that crosses the boardwalk close by.",
+      "access": "Free. Melbourne Gardens is open every day of the year, 7:30am to 7:30pm.",
+      "story": "Several smooth grey stems rise together from a single base in this fig beside the boardwalk through Fern Gully, in Melbourne's Royal Botanic Gardens. Tree ferns and palms close in around it, and the Leaning Fig, whose trunk crosses the same boardwalk, grows close by.",
+      "verified_sources": [
+        "Photograph sent to Ancient Trees through the app, 2026-12-30 (sighting c0a9853c-9b7c-4c40-af0d-0952de76ddbd), viewed 2026-12-30: several smooth grey fig stems rising almost upright from one base at path level, the lowest leaning out to the left, the rusted steel boardwalk behind at lower left, tree ferns and palms around, daylight, colour.",
+        "Royal Botanic Gardens Victoria, opening hours (daily 7:30am to 7:30pm, open every day of the year) https://www.rbg.vic.gov.au/"
+      ],
+      "found_by_reader": {
+        "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+        "date": "2026-12-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+        "date": "2026-12-30",
+        "note": "The position the app sent with the photograph, of unknown origin (an older build sends no location_kind); not taken as a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent through the app as a photograph of mel_018 (The Leaning Fig over the Boardwalk), 26 m from its pin. Laid beside the three photographs on that page: those show one massive trunk on buttress roots curving in an S over the boardwalk; this one shows several near-upright stems from a low base. The blind trunk look also said two different trees. So a new tree under the closed list (Hidde, 2026-11-17), live first (2026-12-24). Species given as the genus: smooth grey Ficus bark and glossy elliptic leaves, not settled to a species. The reader gave no name, species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_030-many-stemmed-fig-of-fern-gully.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+        "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved on 2026-12-30: several smooth grey fig stems rising almost upright from one base at path level, the lowest leaning out to the left, the rusted steel boardwalk behind at lower left, tree ferns and palms around, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
     }
   ]
 }

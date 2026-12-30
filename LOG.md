@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: a new fig in Fern Gully, Melbourne
+
+- **What changed in the product:** Melbourne has a 30th tree, melbourne/mel_030 "The Many-Stemmed Fig of Fern Gully", beside the Fern Gully boardwalk in the Royal Botanic Gardens. The reader's photograph leads its page. Titles are in eight languages, and the question text now says twenty-nine more trees.
+- The reader sent the photograph for the Leaning Fig (mel_018), 26 m away, but it shows another tree. It has several stems rising nearly upright from one low base, while the Leaning Fig is one buttressed trunk that curves over the boardwalk. The blind look also said two different trees, so the verdict was `other_tree`, judged as a new tree. The sighting has no `location_kind`, so the pin is approximate. The species is given only as the genus (Ficus sp.), and the recognition line tells it apart from the Leaning Fig. The congratulation mail and the question about the tree go by themselves after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-30 reader judge: a second photograph of the Fern Gully Montezuma cypress
 
 - **What changed in the product:** melbourne/mel_027 "The Montezuma Cypress of Fern Gully" has a reader's second photograph in its gallery. It looks straight up the broad fluted trunk, which splits into several stems under the feathery crown. The earlier reader's photograph still leads. The new one is a view up the trunk too, from another side, and does not show more of the tree.

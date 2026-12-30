@@ -27137,6 +27137,32 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "tauranga/tgr_005"
+  },
+  {
+   "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
+   "user_id": "p_82ff6a479bebe78d6d000405",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -37.8313078753444,
+   "longitude": 144.980559712751,
+   "near": "Melbourne",
+   "location_kind": null,
+   "photo": "p_82ff6a479bebe78d6d000405/C0A9853C-9B7C-4C40-AF0D-0952DE76DDBD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 26,
+   "sent_for": "mel_018",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: several smooth grey fig stems rising almost upright from one base at path level, the lowest leaning out to the left, the rusted steel boardwalk behind at lower left, tree ferns and palms around, daylight, colour. Another fig than mel_018 (both looks). Live as melbourne/mel_030 under the closed list.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "melbourne/mel_030"
   }
  ]
 }
