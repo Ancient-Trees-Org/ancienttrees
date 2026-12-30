@@ -5981,19 +5981,15 @@
    ]
   },
   "p_4e7029e99e3c433b22168136": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "4cd8d165-c9f2-4a69-955c-b720bb034284",
      "tree_id": "chc_015",
-     "tree_name": "The Six-stemmed Plane of St Michael's",
-     "city": "Christchurch",
-     "city_slug": "christchurch",
-     "display_name": null,
-     "live": "2026-12-30"
+     "mailed": "2026-12-30"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
