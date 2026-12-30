@@ -865,6 +865,14 @@
    "ios": "EmptyPlace.asks, MapTab.swift emptyHere, and the card waits until the map has landed: TreeMap.swift go, a slide counts as a flight (in the next build); EmptyPlace.onTheWay: nothing is called empty until the map says where it landed (1.1.1)",
    "android": "EmptyPlace.asks, MapTab.kt, TreeMapView.kt holder.flying: the same as the iPhone (in the next build); EmptyPlace.onTheWay likewise, and the nearest tree by its translated name (build 20)",
    "status": "done"
+  },
+  {
+   "what": "The small map keeps its room while its picture loads, so nothing under it jumps",
+   "since": "2026-12-30",
+   "web": "the embedded map's box has a fixed height in the CSS; nothing to change",
+   "ios": "MapInset.swift: a fixed frame since it was built (the add and edit screen, empty for a moment, then the map)",
+   "android": "MapInset.kt: height reserved from the first frame, as the iPhone (in the build after 21)",
+   "status": "done"
   }
  ]
 }
