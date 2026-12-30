@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 session: Android build 21 is live on Google Play for 20%
+
+- **Google approved build 21 within the hour; it has been out since 29 December 22:43, to 20% of phones.** Still to do: watch crashes a day or two, then 100%.
+- Its permissions and features are recorded, so the next build is checked against it. **21 goes into `released` in data/android-releases.json only at 100%**: that list mails readers that their fix is in the store, and at 20% most of them cannot get it yet.
+- No crash or freeze from build 21 in our own numbers on the morning of 30 December; few phones have it so far.
+
 ## 2026-12-30 release check iPhone 1.1.1, with the place names: ready to release, yes
 
 - **30 of 30 passed the first time**, on commit 08c618029 with that evening's 7,074 trees. No app code was changed. Report: `.claude/worktrees/keuring-2026-12-29/out/release-check/2026-12-29-2300-ios/report.html`.
