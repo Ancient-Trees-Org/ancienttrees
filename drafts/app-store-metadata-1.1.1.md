@@ -8,7 +8,6 @@ Everything else stays as 1.0.9 has it. No native speaker has read the Korean.
 What's new
 
 ```
-There are two new trees on the opening screen: an old yew in England and a great plane tree in Berlin.
 Ancient Trees is now in Korean too.
 We also fixed lots of small things.
 ```
@@ -22,7 +21,7 @@ same as U.K.
 What's new
 
 ```
-Op het openingsscherm staan twee nieuwe bomen: een oude taxus uit Engeland en een grote plataan uit Berlijn.
+Je ziet nu Londen en Wenen in plaats van London en Vienna. Ook veel bomen hebben een Nederlandse naam.
 Ancient Trees is er nu ook in het Koreaans.
 Verder hebben we allerlei kleine dingen verbeterd.
 ```
@@ -32,7 +31,7 @@ Verder hebben we allerlei kleine dingen verbeterd.
 What's new
 
 ```
-Auf dem Startbildschirm sind zwei neue Bäume zu sehen: eine alte Eibe aus England und eine große Platane aus Berlin.
+Du siehst jetzt Wien und Florenz statt Vienna und Florence. Auch viele Bäume haben einen deutschen Namen.
 Ancient Trees gibt es jetzt auch auf Koreanisch.
 Außerdem haben wir viele Kleinigkeiten verbessert.
 ```
@@ -42,7 +41,7 @@ Außerdem haben wir viele Kleinigkeiten verbessert.
 What's new
 
 ```
-Deux nouveaux arbres apparaissent sur l'écran d'ouverture : un vieil if d'Angleterre et un grand platane de Berlin.
+Vous voyez maintenant Londres et Vienne au lieu de London et Vienna. Beaucoup d'arbres ont aussi un nom en français.
 Ancient Trees est maintenant disponible en coréen.
 Nous avons aussi corrigé beaucoup de petites choses.
 ```
@@ -52,7 +51,7 @@ Nous avons aussi corrigé beaucoup de petites choses.
 What's new
 
 ```
-Hay dos árboles nuevos en la pantalla de inicio: un viejo tejo de Inglaterra y un gran plátano de sombra de Berlín.
+Ahora ves Londres y Viena en lugar de London y Vienna. Muchos árboles también tienen nombre en español.
 Ancient Trees ya está también en coreano.
 También hemos mejorado muchos pequeños detalles.
 ```
@@ -62,7 +61,7 @@ También hemos mejorado muchos pequeños detalles.
 What's new
 
 ```
-Nella schermata di apertura ci sono due nuovi alberi: un vecchio tasso in Inghilterra e un grande platano a Berlino.
+Ora vedi Londra e Parigi al posto di London e Paris. Anche molti alberi hanno un nome in italiano.
 Ancient Trees ora è anche in coreano.
 Abbiamo anche sistemato tante piccole cose.
 ```
@@ -72,7 +71,7 @@ Abbiamo anche sistemato tante piccole cose.
 What's new
 
 ```
-Há duas árvores novas no ecrã de abertura: um velho teixo de Inglaterra e um grande plátano de Berlim.
+Agora vês Londres e Viena em vez de London e Vienna. Muitas árvores também têm nome em português.
 O Ancient Trees já está também em coreano.
 Também melhorámos muitos pequenos pormenores.
 ```
@@ -82,7 +81,7 @@ Também melhorámos muitos pequenos pormenores.
 What's new
 
 ```
-起動画面に新しい木が2本加わりました。イギリスの古いイチイと、ベルリンの大きなプラタナスです。
+London や Kyoto が「ロンドン」「京都」と表示されるようになりました。多くの木の名前も日本語で読めます。
 Ancient Treesが韓国語でも使えるようになりました。
 そのほか、細かな点を多数改善しました。
 ```
@@ -134,6 +133,5 @@ What's new
 
 ```
 이제 Ancient Trees를 한국어로 사용할 수 있어요.
-시작 화면에 새로운 나무 두 그루가 나와요. 영국의 오래된 주목과 베를린의 커다란 플라타너스예요.
 그 밖에도 여러 가지를 조금씩 다듬었어요.
 ```
