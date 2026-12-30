@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-30 night shift (Mac): no simulator tests, the release check had the Mac
+
+- **Nothing changed in the product.** The evening list was empty and the weekly review list has nothing open. CI red skipped: release check held the Mac. The Android run is green.
+- **The iPhone run on GitHub is still red, on the measuring check (appfit.py), not on the walks through the app.** Two findings, read from the logs of run 52628518444:
+  - `map-recentre` under the tab bar on the search screen, iOS 18. The release check judged it harmless (the search covers the map) and changed appfit.py with a test, test_appfit_buried.py. That sits uncommitted in the worktree keuring-2026-12-29; it has to be merged before the run can go green.
+  - `place-pin` on the iPhone SE, iOS 26.2: the whole window measured at exactly half size, while the iPhone 17 Pro in the same run was fine. Probably measured mid-animation, not proven. For a session with a simulator: let SweepFrames wait for the full window width before it dumps the screen.
+- The red push run 52614996744 is GitHub's: no Mac was free for its test job.
+
 ## 2026-12-30 night run: the Meeting Tree of London, Ontario
 
 - **What changed in the product:** a new place and tree, london-ontario/ldn_001 "The Meeting Tree", a white oak 4.71 metres round at Westminster Ponds. A reader named it by mail. By stories passed down it was a meeting place on the Underground Railroad. The pin is confirmed: eight GPS fixes on iNaturalist agree within metres, and one of them carries the heritage number. OpenStreetMap's only mapped tree nearby is another one, 100 m away. No photograph yet: every one found is non-commercial.
