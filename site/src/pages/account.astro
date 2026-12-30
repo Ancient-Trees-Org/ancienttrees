@@ -346,7 +346,7 @@ const canonical = `${BASE_URL}/account`;
     clearInterval(cooldown);
     cooldown = setInterval(function() {
       n--; document.getElementById("cool").textContent = n;
-      if (n <= 0) { clearInterval(cooldown); btn.disabled = false; btn.textContent = "Send another code"; }
+      if (n <= 0) { clearInterval(cooldown); btn.disabled = false; btn.textContent = "Send another email"; }
     }, 1000);
   }
   function signedIn(session) {
