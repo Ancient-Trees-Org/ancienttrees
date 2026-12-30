@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-30 release check iPhone 1.1.1, with the place names: ready to release, yes
+
+- **30 of 30 passed the first time**, on commit 08c618029 with that evening's 7,074 trees. No app code was changed. Report: `.claude/worktrees/keuring-2026-12-29/out/release-check/2026-12-29-2300-ios/report.html`.
+- **The names were looked at in Dutch, French, Japanese and Korean**, on a small and a big iPhone: Discover, a tree page, the feed, the map and search read in the language wherever we have a name, and search finds a place by both names. Some places have no name in our file yet and stay as they were, such as Fortingall in Korean.
+- **Fixed, our own check and not the app**: GitHub's iPhone run was red, which blocks a release. It saw the map's locate button under the tab bar while somebody searches, but the search page covers the map then. `appfit.py` knows this now, with a test (`test_appfit_buried.py`). It is merged, so the night shift's note that it still had to be is settled.
+- GitHub at 06:34: every test and fit step green, iOS 18 included; the run was still taking its last screenshots.
+- Five notification walks skip themselves on a phone that answered before. Run on a clean install: all passed.
+- For a later version: on the iPhone 17 Pro the keyboard covers the words of the tab bar while searching, and our tests still send "Demo" photographs to the live database.
+- Waits for Hidde: archiving and uploading 1.1.1.
+
 ## 2026-12-30 reader judge: the Dubai tree is a ghaf
 
 - **What changed in the product:** the Weeping Tree of Umm Suqeim (dubai/dxb_001) is now a Ghaf (Prosopis cineraria). The reader who added it gave the species through Edit tree. The tree is theirs, so their word goes in, and their photograph fits it: long weeping branches of fine leaves on a thick, twisted trunk. The page's FAQ answer and the place text no longer say the species is unknown. No translation carries Dubai. Taken in with `reader_edits.py --done`. No mail, since the page changing is the answer.
