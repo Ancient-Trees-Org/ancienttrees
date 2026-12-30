@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: two Melbourne photographs now lead their pages
+
+- **What changed in the product:** one reader sent two photographs from Melbourne's Royal Botanic Gardens, and both now lead their pages. melbourne/mel_025 "The Bunya Pine with Branches to the Ground": the whole tree seen from the lawn, branches to the grass, where our lead had looked up from beneath it. The pin moved 36 m to the reader's fix and is now confirmed. melbourne/mel_020 "The Whomping Willow Coral Tree": the knuckled limbs from the path, with a few red cockscombs out. The earlier photographs stay in the gallery.
+- The blind look said "cannot tell" for both: the bunya's trunk is hidden in every photograph, and the coral tree was seen from another angle. It saw no conflict, and the photos' GPS fixes are 36 m and 16 m from our pins, so they went up under the 2026-12-20 rule. The photo-live mail goes by itself after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips or copyright notices. The twelve `lead` rows without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-29 reader judge: a third test photograph refused, nothing from readers waiting
 
 - **Nothing changed in the product.** One photograph waited, sent for the Totteridge Yew (lon_001) from our own account, named "Demo" and filed from Amsterdam. It shows a huge camphor at a Japanese shrine, not the yew. Rejected, no lead made (the Amsterdam spot would be a false pin for it), and no mail.

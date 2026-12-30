@@ -944,20 +944,34 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-19 reader judge: sent by a reader through the app. Photograph and the label photograph viewed: the whole tree from the lawn, a short thick trunk branching into knuckled limbs that each carry a tuft of fresh leaves, its garden label at the foot, overcast daylight, colour. Published under the closed list for a reader's tree. Species from the garden label (the reader wrote Mandela's Coral Tree, Erythrina afra; the label says crista-galli). The register listing is read from the label, not checked against the register itself; corroborate.py found no register entry within 100 m.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/mel_020-cockscomb-coral-tree-in-the-botanic-gardens.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/mel_020-the-whomping-willow-coral-tree-33dc6ede.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1600,
-        "height": 1200,
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
         "source": "contributor",
-        "contributor_user_id": "p_68e3fe2f2c08d678d123d61f",
-        "sighting_id": "aba8f604-0c2b-4ae7-adab-a5e40bc28f57",
-        "taken_month": 11,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-19, through the app); viewed and approved on 2026-11-19: the whole tree from the lawn, a short thick trunk branching into knuckled limbs that each carry a tuft of fresh leaves, its garden label at the foot, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+        "sighting_id": "33dc6ede-63bf-4075-8d0c-bc944171ce2f",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The coral tree from the path, sharp, overcast daylight: a short ridged trunk with heavy knuckled limbs ending in leafy knobs, a few red cockscomb flowers out, the garden label at its foot. Species seen: pinnate-trifoliate leaves, red pea-like cockscomb flowers, ridged corky bark: Erythrina crista-galli. Fits the description: short deeply ridged trunk, heavy knuckled limbs each ending in a knob with a tuft of leaves, strap-leaved plants round it and a black label at its foot. Beside the photographs on the page: Same build: one short thick ridged trunk splitting into about five pollard-knuckled limbs, with a long limb sweeping out low to the right; ours is seen in a wider landscape from a little further round. 16 m from our pin; nothing conflicts, the angle explains the differences.. The same trunk by: the long low limb sweeping out to the right from the trunk and ending in a knuckled knob. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_020-cockscomb-coral-tree-in-the-botanic-gardens.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_68e3fe2f2c08d678d123d61f",
+          "sighting_id": "aba8f604-0c2b-4ae7-adab-a5e40bc28f57",
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-19, through the app); viewed and approved on 2026-11-19: the whole tree from the lawn, a short thick trunk branching into knuckled limbs that each carry a tuft of fresh leaves, its garden label at the foot, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
         {
           "url": "https://ancienttrees.app/photos/mel_020-the-whomping-willow-coral-tree-aba8f604-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -1229,8 +1243,8 @@
       "age_estimate": "about 147 years: planted in 1879, by a visitor's account",
       "location": {
         "address": "Royal Botanic Gardens Victoria, Melbourne Gardens, South Yarra",
-        "latitude": -37.830718,
-        "longitude": 144.97953,
+        "latitude": -37.830736,
+        "longitude": 144.979118,
         "neighbourhood": "South Yarra"
       },
       "how_to_recognise": "A bunya pine you cannot see the trunk of: it is clothed in branches from the ground to the top, the lower ones bright yellow-green, the high dome dark and spiky, with a tall palm and a jacaranda beside it.",
@@ -1246,30 +1260,45 @@
         "account_row": "f0f0f0f0-0000-4000-8000-000000002001",
         "date": "2026-12-02"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's typed coordinates",
-        "sighting_id": "tip-2001",
-        "date": "2026-12-02",
-        "note": "Coordinates the reader typed into the website form (the minus sign of the latitude was missing and has been restored); not a fix taken at the tree."
+        "kind": "reader GPS fix",
+        "sighting_id": "09f27401-86cf-4a3d-a796-f408968ea12a",
+        "moved_m": 36,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-02 session (reader judge by hand): sent by a reader (tip-2001, 2026-12-01, through the website). Photograph viewed: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Bunya Pine, Araucaria bidwillii', species 'None', age 'None', girth 400 cm, note 'Famous indigenous Queensland food tree, planted 1879. Usually with a bare trunk, this one has branches down on the ground.'. Every figure on the page that is not in verified_sources is stated as theirs.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/mel_025-bunya-pine-with-branches-to-the-ground.jpg",
+        "url": "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-09f27401.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "source": "contributor",
-        "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
-        "sighting_id": "tip-2001",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date"
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_82ff6a479bebe78d6d000405",
+        "sighting_id": "09f27401-86cf-4a3d-a796-f408968ea12a",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The whole bunya pine from the lawn, sharp, daylight under cloud: a tall column clothed in branches to the ground, no trunk visible, jacaranda in flower at the left. Same tree as our lead seen from below; this one shows the whole tree and should lead. Species seen: Araucaria with tufted, spiky branch ends and a domed crown, bunya pine habit. Fits the description: branches from the grass to the top hiding the trunk, a dark spiky dome, jacaranda beside it, as the recognition line says. Beside the photographs on the page: Same species and habit: a single columnar bunya whose trunk is hidden top to bottom by drooping lower branches, dark tufted dome above; ours is taken from close beneath, this one from the lawn 36 m from our pin. No trunk is visible in either, nothing conflicts.. The same trunk by: branches hanging to the ground all round, hiding the whole trunk, under a domed tufted crown. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_025-bunya-pine-with-branches-to-the-ground.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_d42d3c9b7daed4f25e083164",
+          "sighting_id": "tip-2001",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-01, through the website); viewed and approved on 2026-12-02: looking up a bunya pine whose foliage reaches almost to the ground in layers of bright and dark green, the domed crown of spiky tufts against a blue sky, a palm and a jacaranda in flower beside it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date"
+        },
         {
           "url": "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-tip-2001-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

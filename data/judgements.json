@@ -18,6 +18,50 @@
    "agreed": null
   },
   {
+   "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Bunya Pine with Branches to the Ground",
+   "city": "Melbourne",
+   "species": "Bunya Pine (Araucaria bidwillii)",
+   "photo": "out/sightings/09f27401-86cf-4a3d-a796-f408968ea12a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 36,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bunya Pine (Araucaria bidwillii)"
+   },
+   "verdict": "publish",
+   "reason": "the whole bunya pine from the lawn, branches to the ground, same tree as our photo from below; now leads mel_025",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:33dc6ede-63bf-4075-8d0c-bc944171ce2f",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Whomping Willow Coral Tree",
+   "city": "Melbourne",
+   "species": "Cockspur Coral Tree (Erythrina crista-galli)",
+   "photo": "out/sightings/33dc6ede-63bf-4075-8d0c-bc944171ce2f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 16,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cockspur Coral Tree (Erythrina crista-galli)"
+   },
+   "verdict": "publish",
+   "reason": "the coral tree in flower from the path, the same knuckled limbs as our photo; now leads mel_020",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

@@ -15313,6 +15313,30 @@
    "date": "2026-12-29",
    "tree_id": "lon_001",
    "reason": "Our own account's test send named 'Demo': a huge broadleaf camphor on a mound at a Japanese shrine (shrine hut, stone lantern), not the hollow propped yew of Totteridge churchyard. Filed from Amsterdam with no location kind, so it places no tree; no lead made, no mail."
+  },
+  "09f27401-86cf-4a3d-a796-f408968ea12a": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "mel_025",
+   "city_slug": "melbourne",
+   "file": "mel_025-the-bunya-pine-with-branches-to-the-ground-09f27401.jpg",
+   "reason": "The whole bunya pine from the lawn, sharp, daylight under cloud: a tall column clothed in branches to the ground, no trunk visible, jacaranda in flower at the left. Same tree as our lead seen from below; this one shows the whole tree and should lead. Species seen: Araucaria with tufted, spiky branch",
+   "lat": -37.8307358621442,
+   "lon": 144.979118186723,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "33dc6ede-63bf-4075-8d0c-bc944171ce2f": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "mel_020",
+   "city_slug": "melbourne",
+   "file": "mel_020-the-whomping-willow-coral-tree-33dc6ede.jpg",
+   "reason": "The coral tree from the path, sharp, overcast daylight: a short ridged trunk with heavy knuckled limbs ending in leafy knobs, a few red cockscomb flowers out, the garden label at its foot. Species seen: pinnate-trifoliate leaves, red pea-like cockscomb flowers, ridged corky bark: Erythrina crista-ga",
+   "lat": -37.830575444852,
+   "lon": 144.977217860385,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
