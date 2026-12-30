@@ -1747,7 +1747,17 @@
   },
   "p_d5b6b02503ae50c0b89c742a": {
    "last": "2026-12-28",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "aa12b94c-b845-47bf-bb0e-cf59bc9ad30a",
+     "tree_id": "prg_013",
+     "tree_name": "The Bonsai Ginkgo of Na Slupi",
+     "city": "Prague",
+     "city_slug": "prague",
+     "display_name": null,
+     "live": "2026-12-30"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "54dc7d2a-aaf6-4158-8784-3f3c256942a3",

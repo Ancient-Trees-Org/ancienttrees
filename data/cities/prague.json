@@ -630,6 +630,20 @@
           "sighting_id": "cd3a1276-427d-4342-9b26-b7039658d5ac-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi-aa12b94c.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+          "sighting_id": "aa12b94c-b845-47bf-bb0e-cf59bc9ad30a",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); in the strip since 2026-12-30, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "live_first_on": "2026-12-30"
         }
       ]
     },
