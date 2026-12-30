@@ -1205,6 +1205,22 @@
     "species": "Irish Yew"
    }
   },
+  "26be78d1-4081-4098-be36-548ce2c1e62b": {
+   "seen_at": "2026-12-30T11:21:03",
+   "tree": "knislinge/knl_002",
+   "values": {
+    "age": "300-500",
+    "girth_cm": null,
+    "lat": 56.108463,
+    "lng": 14.128183,
+    "months": [
+     12
+    ],
+    "name": "The Torsebro bruk oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "272eea9f-3ebd-4f3a-927c-ccd96b21ab9d": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "delhi/dlh_002",
@@ -2906,6 +2922,22 @@
     "name": "Ginko Biloba",
     "note": null,
     "species": "Ginkgo"
+   }
+  },
+  "506c4bb1-7778-45e3-9244-850c35e0778e": {
+   "seen_at": "2026-12-30T11:45:29",
+   "tree": "scopello/scp_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 38.070211,
+    "lng": 12.81831,
+    "months": [
+     12
+    ],
+    "name": "Eucalyptus",
+    "note": null,
+    "species": "Eucalyptus"
    }
   },
   "5126ec15-4f8a-45ad-9fa1-996fe64483bc": {
@@ -4915,6 +4947,24 @@
     "name": "European Beech",
     "note": null,
     "species": "European Beech (Fagus sylvatica)"
+   }
+  },
+  "867a3751-e94d-4d00-8aaf-9fc8e61ca655": {
+   "seen_at": "2026-12-30T12:53:06",
+   "tree": "knislinge/knl_003",
+   "values": {
+    "age": null,
+    "girth_cm": 200,
+    "lat": 56.10715,
+    "lng": 14.12771,
+    "months": [
+     12,
+     12,
+     null
+    ],
+    "name": "Torsebro beech",
+    "note": "4a118031f5b782f5",
+    "species": "European Beech"
    }
   },
   "86a25f84-ea89-44ef-bc1c-08815d28a3a4": {

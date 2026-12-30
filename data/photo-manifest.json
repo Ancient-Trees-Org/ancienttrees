@@ -3190,12 +3190,6 @@
     500
    ]
   },
-  "https://ancienttrees.app/photos/cne_001-cypress-in-the-wall.jpg": {
-   "base": "cne_001-cypress-in-the-wall",
-   "widths": [
-    500
-   ]
-  },
   "https://ancienttrees.app/photos/can_008-grant-crescent-blue-gums.jpg": {
    "base": "can_008-grant-crescent-blue-gums",
    "widths": [
@@ -4061,6 +4055,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/chc_015-the-six-stemmed-plane-of-st-michael-s.jpg": {
+   "base": "chc_015-the-six-stemmed-plane-of-st-michael-s",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/377080350/large.jpg": {
    "base": "chc_018-the-macrocarpa-of-the-botanic-gardens",
    "widths": [
@@ -4767,6 +4767,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/1f/Square_Kauri_trunk_2.jpg": {
    "base": "sqk_001-square-kauri",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sqk_002-the-siamese-kauri-399b470f.jpg": {
+   "base": "sqk_002-the-siamese-kauri-399b470f",
    "widths": [
     500
    ]
@@ -9289,6 +9295,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/knl_002-torsebro-bruk-oak.jpg": {
+   "base": "knl_002-torsebro-bruk-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/15449304/original.jpg": {
    "base": "kny_001-the-king-edward-vii-tree",
    "widths": [
@@ -9905,6 +9917,30 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kyn%C5%BEvartsk%C3%BD_smrk_duben_2025_%281%29.jpg": {
    "base": "lkv_001-the-spruce-of-kyn-vart",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lhb_001-sapin-henri-iv-of-pinsot.jpg": {
+   "base": "lhb_001-sapin-henri-iv-of-pinsot",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x1.jpg": {
+   "base": "lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x2.jpg": {
+   "base": "lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x3.jpg": {
+   "base": "lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x3",
    "widths": [
     500
    ]
@@ -12012,6 +12048,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mmt_001-the-party-tree-3fc933c7.jpg": {
+   "base": "mmt_001-the-party-tree-3fc933c7",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ka%27ahumanu_Church_Behind_Tree.jpg": {
    "base": "mau_002-the-ka-ahumanu-church-monkeypod",
    "widths": [
@@ -12169,6 +12211,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mel_017-the-water-gum-that-reaches-out-ca3ad5d6.jpg": {
+   "base": "mel_017-the-water-gum-that-reaches-out-ca3ad5d6",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mel_018-leaning-fig-over-the-boardwalk.jpg": {
    "base": "mel_018-leaning-fig-over-the-boardwalk",
    "widths": [
@@ -12201,6 +12249,12 @@
   },
   "https://ancienttrees.app/photos/mel_019-the-gum-by-the-edinburgh-gardens-skate-bowl-66407b37.jpg": {
    "base": "mel_019-the-gum-by-the-edinburgh-gardens-skate-bowl-66407b37",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_020-the-whomping-willow-coral-tree-33dc6ede.jpg": {
+   "base": "mel_020-the-whomping-willow-coral-tree-33dc6ede",
    "widths": [
     500
    ]
@@ -12265,6 +12319,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mel_025-the-bunya-pine-with-branches-to-the-ground-09f27401.jpg": {
+   "base": "mel_025-the-bunya-pine-with-branches-to-the-ground-09f27401",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mel_025-bunya-pine-with-branches-to-the-ground.jpg": {
    "base": "mel_025-bunya-pine-with-branches-to-the-ground",
    "widths": [
@@ -12279,6 +12339,12 @@
   },
   "https://ancienttrees.app/photos/mel_027-the-montezuma-cypress-of-fern-gully.jpg": {
    "base": "mel_027-the-montezuma-cypress-of-fern-gully",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_027-the-montezuma-cypress-of-fern-gully-8e9b9374.jpg": {
+   "base": "mel_027-the-montezuma-cypress-of-fern-gully-8e9b9374",
    "widths": [
     500
    ]
@@ -12303,6 +12369,12 @@
   },
   "https://ancienttrees.app/photos/mel_029-the-plane-avenue-of-carlton-gardens-db747e84-x1.jpg": {
    "base": "mel_029-the-plane-avenue-of-carlton-gardens-db747e84-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_030-many-stemmed-fig-of-fern-gully.jpg": {
+   "base": "mel_030-many-stemmed-fig-of-fern-gully",
    "widths": [
     500
    ]
@@ -12513,6 +12585,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bagolaro_a_Villa_Ghirlanda.jpg": {
    "base": "mil_030-il-bagolaro-di-villa-ghirlanda",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mil_031-himalayan-pine-of-parco-testori.jpg": {
+   "base": "mil_031-himalayan-pine-of-parco-testori",
    "widths": [
     500
    ]
@@ -13072,6 +13150,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/fd/Camphor_Tree_in_Atsuta-jingu_Shrine_Keidai%2C_Jingu_1-chome_Atsuta_Ward_Nagoya_2023.jpg": {
    "base": "ngy_002-the-camphor-of-atsuta-shrine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ngy_002-the-camphor-of-atsuta-shrine-af3fab41.jpg": {
+   "base": "ngy_002-the-camphor-of-atsuta-shrine-af3fab41",
    "widths": [
     500
    ]
@@ -15475,6 +15559,36 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/prg_011-the-oak-of-dienzenhofer-gardens.jpg": {
+   "base": "prg_011-the-oak-of-dienzenhofer-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi.jpg": {
+   "base": "prg_013-the-bonsai-ginkgo-of-na-slupi",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x1.jpg": {
+   "base": "prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x2.jpg": {
+   "base": "prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi-aa12b94c.jpg": {
+   "base": "prg_013-the-bonsai-ginkgo-of-na-slupi-aa12b94c",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/82/Dub_letn%C3%AD_v_%C5%98%C3%A1snovce-I-05-2021-praha.jpg": {
    "base": "prg_016-the-old-town-s-only-oak",
    "widths": [
@@ -16616,6 +16730,12 @@
     1280
    ]
   },
+  "https://ancienttrees.app/photos/scp_001-eucalyptus-of-the-scopello-baglio.jpg": {
+   "base": "scp_001-eucalyptus-of-the-scopello-baglio",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/sct_001-winfield-scott-s-olive-trees.jpg": {
    "base": "sct_001-winfield-scott-s-olive-trees",
    "widths": [
@@ -16864,6 +16984,12 @@
   },
   "https://ancienttrees.app/photos/srb_002-grandmother-beech-at-serenbe.jpg": {
    "base": "srb_002-grandmother-beech-at-serenbe",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cne_001-cypress-in-the-wall.jpg": {
+   "base": "cne_001-cypress-in-the-wall",
    "widths": [
     500
    ]
@@ -18259,6 +18385,18 @@
   },
   "https://ancienttrees.app/photos/tgr_004-the-pitau-road-pohutukawa-fde36f4f-x3.jpg": {
    "base": "tgr_004-the-pitau-road-pohutukawa-fde36f4f-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_005-tauranga-boys-college-hoop-pine.jpg": {
+   "base": "tgr_005-tauranga-boys-college-hoop-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_005-the-tauranga-boys-college-hoop-pine-4e05c8c7-x1.jpg": {
+   "base": "tgr_005-the-tauranga-boys-college-hoop-pine-4e05c8c7-x1",
    "widths": [
     500
    ]
@@ -19975,6 +20113,60 @@
   },
   "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-325df70b-x3.jpg": {
    "base": "vre_002-the-oak-avenue-of-via-lame-325df70b-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x1.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x2.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x3.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x4.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x4",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x5.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x5",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x6.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x6",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x7.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x7",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x8.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x8",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vre_002-the-oak-avenue-of-via-lame-mail-x9.jpg": {
+   "base": "vre_002-the-oak-avenue-of-via-lame-mail-x9",
    "widths": [
     500
    ]

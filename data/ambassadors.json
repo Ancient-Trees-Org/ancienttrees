@@ -5429,6 +5429,26 @@
         "The Himalayan Pine of Parco Testori"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_602ee350069d3265c04c9dc1",
+      "place_slug": "knislinge",
+      "place_name": "Knislinge",
+      "date": "2026-12-30",
+      "trees": [
+        "The Torsebro Bruk Oak"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_68147dced16a96269b614f23",
+      "place_slug": "scopello",
+      "place_name": "Scopello",
+      "date": "2026-12-30",
+      "trees": [
+        "The Eucalyptus of the Scopello Baglio"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [

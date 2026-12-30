@@ -15433,8 +15433,76 @@
    "reason": "duplicate: byte for byte the same file as the first further photograph of sighting cd3a1276 by the same send, already live on prg_013 as prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x1.jpg (same md5). The Na Slupi ginkgo, bare in December daylight, swollen trunk with twisting low limbs, glasshouse"
   },
   "26be78d1-4081-4098-be36-548ce2c1e62b": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-30"
+  },
+  "506c4bb1-7778-45e3-9244-850c35e0778e": {
+   "outcome": "published",
+   "date": "2026-12-30",
+   "published_as": "scopello/scp_001"
+  },
+  "399b470f-7e97-445d-960e-700b808ed0d0": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "sqk_002",
+   "city_slug": "coromandel-forest-park",
+   "file": "sqk_002-the-siamese-kauri-399b470f.jpg",
+   "reason": "The Siamese Kauri seen from the foot of the trunk: one buttressed base forks just above the ground into two tall kauri stems, which is the recognition line. Daylight and colour, sharp, the whole lower tree in frame. It shows the tree better than our iNaturalist photograph, which cuts off the base, s",
+   "lat": -36.838855,
+   "lon": 175.553313333333,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "201319f0-37d7-45ba-a027-3440fc5ec400": {
+   "outcome": "published",
+   "date": "2026-12-30",
+   "tree_id": "prg_011",
+   "city_slug": "prague",
+   "file": "prg_011-the-oak-of-dienzenhofer-gardens.jpg",
+   "reason": "The Dienzenhofer Gardens oak in December daylight: one short massive trunk opening into a huge spreading bare crown far wider than it is tall, standing on a grass island with traffic lights, cars and a bridge balustrade on the right and tall apartment houses behind. The page had no photograph; this ",
+   "lat": 50.075358,
+   "lon": 14.408519,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "aa12b94c-b845-47bf-bb0e-cf59bc9ad30a": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "prg_013",
+   "city_slug": "prague",
+   "file": "prg_013-the-bonsai-ginkgo-of-na-slupi-aa12b94c.jpg",
+   "reason": "The Na Slupi ginkgo seen from further off across the lawn, the whole short swollen trunk and drooping contorted crown between the glasshouses, the brick chimney behind. Same trunk as the three on the page; the page's lead, the same reader's closer frame, shows the tree better, so this one stays in t",
+   "lat": 50.071071,
+   "lon": 14.42013,
+   "pin_checked": "2026-12-30"
+  },
+  "867a3751-e94d-4d00-8aaf-9fc8e61ca655": {
+   "outcome": "published",
+   "date": "2026-12-30"
+  },
+  "c1af91b2-8a9b-4e1b-a289-3b74ada58b6d": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "prg_003",
+   "city_slug": "prague",
+   "file": "prg_003-the-plane-of-kinsky-garden-c1af91b2.jpg",
+   "reason": "The whole plane from the hill side of the Kinsky Garden lawn in December sun: a short massive trunk breaking low into many pale stems under a huge crown still holding brown leaves, an empty stone plinth on the grass in front of it, a cobbled path curving round the lawn. Daylight, colour, sharp. Same",
+   "lat": 50.0789,
+   "lon": 14.4031,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "4158359a-8b2d-41ad-adf8-7d953539a2ff": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "prg_003",
+   "city_slug": "prague",
+   "file": "prg_003-the-plane-of-kinsky-garden-4158359a.jpg",
+   "reason": "The whole plane filling the frame in December sun from the lawn on the hill side: a short massive trunk breaking low into many pale stems, a crown far wider than anything round it still holding brown leaves, an empty stone plinth in front of the trunk. Daylight, colour, sharp, nobody in it. The best",
+   "lat": 50.0789,
+   "lon": 14.4031,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

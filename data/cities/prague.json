@@ -155,13 +155,18 @@
       "access": "Free, public garden (Kinskeho zahrada), open daily",
       "transport": "5 min walk from the Svandovo divadlo tram stop, entrance from Kinskeho namesti",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Praha%2C_Platan_javorolist%C3%BD_v_zahrad%C4%9B_Kinsk%C3%BDch.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Palickap, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/prg_003-the-plane-of-kinsky-garden-4158359a.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3968,
-        "height": 2976,
-        "taken_month": 2
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+        "sighting_id": "4158359a-8b2d-41ad-adf8-7d953539a2ff",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The whole plane filling the frame in December sun from the lawn on the hill side: a short massive trunk breaking low into many pale stems, a crown far wider than anything round it still holding brown leaves, an empty stone plinth in front of the trunk. Daylight, colour, sharp, nobody in it. The best whole-tree frame on file: it leads, our Commons photograph and the reader's portrait frame of the same visit go to the gallery. Species seen: plane: pale flaking mottled bark on the limbs, palmate brown leaves and seed balls hanging in the crown. Fits the description: one giant plane on the flat lawn of the garden, the biggest tree in sight, the empty plinth at its foot where the stolen statue stood. Beside the photographs on the page: Against the reader's portrait frame of the same visit: nearly the same angle, the same short thick trunk splitting low into many pale limbs, the same crown outline and the same long low limb out to the left. Against our Commons photograph from the square side: the same build, brown leaves held in winter, dark evergreen shrubs beside the trunk and a long low limb reaching out low toward them. The blind look says yes on the low left limb.. The same trunk by: the lowest limb on the left, running out almost level from the low fork and dipping at its far end. A blind look agreed, by: a short single trunk that splits low into many big limbs, the lowest limb on the left running out almost level and then dipping down at its far end.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Registered pamatny strom, protected since 30 July 1998. Girth (546 cm) and height (28 m) confirmed by two independent sources. Age given as an estimated 180-200 year range: one source states an estimated 180 years, while the documented planting window (1825-1836) implies closer to 190-200 by 2026; both are plausible and not a real contradiction, so the wider range is used rather than a single figure.",
@@ -171,7 +176,32 @@
       "official_register": {
         "name": "Památné stromy (AOPK ČR, Ústřední seznam ochrany přírody), no. 104327",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/prg_003-the-plane-of-kinsky-garden-c1af91b2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "turning",
+          "source": "contributor",
+          "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+          "sighting_id": "c1af91b2-8a9b-4e1b-a289-3b74ada58b6d",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The whole plane from the hill side of the Kinsky Garden lawn in December sun: a short massive trunk breaking low into many pale stems under a huge crown still holding brown leaves, an empty stone plinth on the grass in front of it, a cobbled path curving round the lawn. Daylight, colour, sharp. Same tree as our lead; goes in the gallery behind the reader's landscape frame of the same visit. Species seen: plane: pale flaking mottled bark on the limbs, palmate brown leaves and seed balls hanging in the crown. Fits the description: one giant plane in the lower flat lawn of the garden, far bigger than every tree around it, with the empty plinth at its foot where the stolen statue stood. Beside the photographs on the page: Ours is taken from the square side with the houses behind, theirs from the hill side, so the trunk is seen from another angle. Both: one short very thick trunk that splits low into many pale upright stems, a crown far wider than any neighbour, brown leaves held in winter, a dark evergreen shrub mass beside the trunk, and a long low limb drooping from low on the trunk almost to the grass toward those shrubs. The blind look could not match a scar or fork across the two angles (cannot_tell); nothing speaks against it, no GPS of its own.. The same trunk by: the long low limb that leaves the trunk near its base and droops almost to the grass toward the dark evergreen shrubs. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Praha%2C_Platan_javorolist%C3%BD_v_zahrad%C4%9B_Kinsk%C3%BDch.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Palickap, via Wikimedia Commons",
+          "status": "approved",
+          "width": 3968,
+          "height": 2976,
+          "taken_month": 2
+        }
+      ]
     },
     {
       "id": "prg_004",
@@ -497,10 +527,18 @@
       "access": "Free, public park (Dienzenhoferovy sady), open at all times",
       "transport": "2 min walk from the Zborovska tram stop (lines 4, 5, 12, 15, 20), at the Jirasek Bridge end of the gardens",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/prg_011-the-oak-of-dienzenhofer-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+        "sighting_id": "201319f0-37d7-45ba-a027-3440fc5ec400",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The Dienzenhofer Gardens oak in December daylight: one short massive trunk opening into a huge spreading bare crown far wider than it is tall, standing on a grass island with traffic lights, cars and a bridge balustrade on the right and tall apartment houses behind. The page had no photograph; this one leads. A small red and white protected-tree emblem at its foot, too small to read. Species seen: bare winter crown of crooked, zigzagging, angular branches, rugged furrowed grey bark, broad low dome: an oak in winter. Fits the description: a crown wider than the tree is tall, on a green corner with traffic around it by a bridge approach, as the story says (crown 23 m across, traffic on three sides, on the way to the Jirasek Bridge).. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Registered pamatny strom (registry 104828/12507), protected 17 February 2005. Two independent sources: the USOP-derived record (girth 350 cm in 2004, 375 in 2009, 378 in 2013; height 20 m; crown 23 m; age about 155 years as of 2018) and prazskestromy.cz, the Agentura Koniklec register (girth 378 cm in 2013, age about 160). The 2017 Koniklec printed map gives 393 cm, which is the figure used in the story as the most recent. The botanical-garden claim is the register's own and is stated as such rather than as established fact; the street name V Botanice corroborates that a garden stood here, nothing found dates it. Photo viewed at full size before approval: bright winter daylight, blue sky, the oak fills the frame with trunk and the whole spreading crown readable, and it holds the centre band of a wide card crop. It is leafless, which the Cadiz standard permits (only night shots and black-and-white are excluded) and which suits a tree whose low sideways limbs are the point. This is the same file the Czech Wikipedia article on this tree uses, so the identification is not a guess.",
@@ -629,6 +667,21 @@
           "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
           "sighting_id": "cd3a1276-427d-4342-9b26-b7039658d5ac-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi-aa12b94c.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+          "sighting_id": "aa12b94c-b845-47bf-bb0e-cf59bc9ad30a",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); in the strip since 2026-12-30, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "live_first_on": "2026-12-30",
           "season_seen": "bare"
         }
       ]

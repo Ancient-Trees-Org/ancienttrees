@@ -308,6 +308,239 @@
    "agreed": null
   },
   {
+   "id": "lead:26be78d1-4081-4098-be36-548ce2c1e62b",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "The Torsebro bruk oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_602ee350069d3265c04c9dc1/26BE78D1-4081-4098-BE36-548CE2C1E62B.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 22 m away (sweden-skane-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 56.108539,
+      "lng": 14.128512,
+      "source": "sweden-skane-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, county inventory",
+      "name": "",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 622,
+      "height_m": null,
+      "distance_m": 22.1
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big old oak alone on open grass by a footpath at Torsebro bruk, bare crown, daylight. Special in its setting; county register LstM.45312, 622 cm, 22 m from the pin. Live as knislinge/knl_002 on the register coordinate, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:3305",
+   "seen": "2026-12-30",
+   "kind": "a tip without a photograph",
+   "tree": "867A3751-E94D-4D00-8AAF-9FC8E61CA655",
+   "city": "Knislinge",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "The photographs arrived as sighting 867a3751 and were judged with it: live as knislinge/knl_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:399b470f-7e97-445d-960e-700b808ed0d0",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Siamese Kauri",
+   "city": "Coromandel Forest Park",
+   "species": "Kauri (Agathis australis)",
+   "photo": "out/sightings/399b470f-7e97-445d-960e-700b808ed0d0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 4,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Kauri (Agathis australis)"
+   },
+   "verdict": "publish",
+   "reason": "The Siamese Kauri from its foot: the shared base forking into two kauri stems, the tree's recognition line. Photo GPS 4 m from our pin, same paired stems as our photograph. Theirs now leads, our iNaturalist photo moves to the strip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:506c4bb1-7778-45e3-9244-850c35e0778e",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "Eucalyptus",
+   "city": null,
+   "species": "Eucalyptus",
+   "photo": "p_68147dced16a96269b614f23/506C4BB1-7778-45E3-9244-850C35E0778E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eucalyptus"
+   },
+   "verdict": "publish",
+   "reason": "A big eucalyptus with a massive flared trunk in the middle of the baglio courtyard of Scopello, Sicily, phone GPS fix. Stands out plainly in its setting, the courtyard is open to all. Live as scopello/scp_001, species as the genus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:201319f0-37d7-45ba-a027-3440fc5ec400",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Oak of Dienzenhofer Gardens",
+   "city": "Prague",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/201319f0-37d7-45ba-a027-3440fc5ec400.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "The oak itself: short massive trunk, bare crown wider than it is tall, on a grass island among traffic by the bridge approach, as the story says. Page had no photograph; this leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:aa12b94c-b845-47bf-bb0e-cf59bc9ad30a",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Bonsai Ginkgo of Na Slupi",
+   "city": "Prague",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/aa12b94c-b845-47bf-bb0e-cf59bc9ad30a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "Same swollen ginkgo trunk between the glasshouses, seen across the lawn (sprout at its foot, hollow in the trunk; blind look agrees). Stays in the gallery behind the same reader's closer lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c1af91b2-8a9b-4e1b-a289-3b74ada58b6d",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Kinsky Garden",
+   "city": "Prague",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/c1af91b2-8a9b-4e1b-a289-3b74ada58b6d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole Kinsky Garden plane from the hill side in December sun, empty plinth at its foot. Same trunk as our lead (the long low limb toward the evergreen shrubs). In the gallery of prague/prg_003 behind the same reader's landscape frame.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:4158359a-8b2d-41ad-adf8-7d953539a2ff",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Kinsky Garden",
+   "city": "Prague",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/4158359a-8b2d-41ad-adf8-7d953539a2ff.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole Kinsky Garden plane filling the frame in December sun, nobody in it. Same trunk as our lead and the reader's other frame; blind look yes on the low left limb. Now leads prague/prg_003; the Commons photograph moved to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:867a3751-e94d-4d00-8aaf-9fc8e61ca655",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "Torsebro beech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_602ee350069d3265c04c9dc1/867A3751-E94D-4D00-8AAF-9FC8E61CA655.jpg",
+   "reader_note": "Tall, straight, enormous beech tree with a perfectly fluted crown.",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 11 m away (sweden-skane-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 56.107243,
+      "lng": 14.127668,
+      "source": "sweden-skane-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, county inventory",
+      "name": "",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 550,
+      "height_m": null,
+      "distance_m": 10.7
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Three photographs viewed: a big smooth grey beech dividing into three straight leaders at the edge of the woods at Torsebro, mossy root flares. Special in its setting; the register oak 11 m off is another tree. Live as knislinge/knl_003, pin approximate (placed by hand), all three photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

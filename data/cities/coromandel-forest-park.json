@@ -105,16 +105,31 @@
       "age_min": null,
       "age_max": null,
       "photo": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244308939/large.jpg",
-        "license": "CC BY 4.0",
-        "attribution": "Richard Littauer, via iNaturalist",
-        "attribution_url": "https://www.inaturalist.org/observations/142496932",
+        "url": "https://ancienttrees.app/photos/sqk_002-the-siamese-kauri-399b470f.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 768,
-        "height": 1024,
-        "taken_month": 11,
-        "taken_month_basis": "the observation's date, 2022-11-20"
-      }
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_6651dfcdba19b81aad20c23f",
+        "sighting_id": "399b470f-7e97-445d-960e-700b808ed0d0",
+        "note": "Photographed by a reader and sent through the app (2026-12-03); a viewing pass approved it on 2026-12-30: The Siamese Kauri seen from the foot of the trunk: one buttressed base forks just above the ground into two tall kauri stems, which is the recognition line. Daylight and colour, sharp, the whole lower tree in frame. It shows the tree better than our iNaturalist photograph, which cuts off the base, so the reader's photograph leads and ours moves to the strip. Photo GPS 4 m from our confirmed pin. Species seen: kauri bark flaking off in thick round scales on straight grey columnar trunks without low branches, small leathery leaves in the crown. Fits the description: one shared mossy base that splits a little above the ground into two big trunks pressed together, in a dense kauri grove with understorey, matching the story and the recognition line. Beside the photographs on the page: Both photographs look up a pair of parallel near-touching kauri stems, the left one slimmer, with a third trunk leaning in from the top right. Ours is taken from closer and further up, so the fused base is out of frame; the reader's shows the base too. The habit and bark match, and nothing conflicts. The photograph's GPS is 4 m from our pin. The blind look could not tell because the base is cut off in ours, and it saw nothing against.. The same trunk by: two stems pressed together, the left one slimmer than the right. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244308939/large.jpg",
+          "license": "CC BY 4.0",
+          "attribution": "Richard Littauer, via iNaturalist",
+          "attribution_url": "https://www.inaturalist.org/observations/142496932",
+          "status": "approved",
+          "width": 768,
+          "height": 1024,
+          "taken_month": 11,
+          "taken_month_basis": "the observation's date, 2022-11-20"
+        }
+      ]
     }
   ]
 }

@@ -27295,9 +27295,95 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: the whole oak standing alone on mown grass, a short massive trunk under a wide bare crown of crooked limbs, a grass path edged with small stones running past it on the right, a red wooden barn with a dark roof at the right edge, woods behind, daylight, colour. A big old oak, special in its setting; county register entry LstM.45312 (622 cm) 22 m from the pin. Live as knislinge/knl_002 on the register's coordinate.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "knislinge/knl_002"
+  },
+  {
+   "sighting_id": "506c4bb1-7778-45e3-9244-850c35e0778e",
+   "user_id": "p_68147dced16a96269b614f23",
+   "mine": false,
+   "name": "Eucalyptus",
+   "unsure_among": null,
+   "species": "Eucalyptus",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 38.0702113872394,
+   "longitude": 12.8183098230511,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_68147dced16a96269b614f23/506C4BB1-7778-45E3-9244-850C35E0778E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: the whole tree in a stone-paved courtyard among low old houses: a short trunk flaring at the foot into thick ribbed roots over the paving, a broad hanging crown of narrow grey-green leaves, two people walking in the background, blue sky, daylight, colour, sharp. Live as scopello/scp_001 under the closed list.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "scopello/scp_001"
+  },
+  {
+   "sighting_id": "867a3751-e94d-4d00-8aaf-9fc8e61ca655",
+   "user_id": "p_602ee350069d3265c04c9dc1",
+   "mine": false,
+   "name": "Torsebro beech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "Tall, straight, enormous beech tree with a perfectly fluted crown.",
+   "latitude": 56.107150069817,
+   "longitude": 14.1277103670636,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_602ee350069d3265c04c9dc1/867A3751-E94D-4D00-8AAF-9FC8E61CA655.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/867a3751-e94d-4d00-8aaf-9fc8e61ca655-extra-1.jpg",
+    "out/sightings/867a3751-e94d-4d00-8aaf-9fc8e61ca655-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    null
+   ],
+   "nearest_published_m": 162,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 11 m away (sweden-skane-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 56.107243,
+      "lng": 14.127668,
+      "source": "sweden-skane-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, county inventory",
+      "name": "",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 550,
+      "height_m": null,
+      "distance_m": 10.7
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photographs viewed 2026-12-30: looking up a smooth grey beech trunk that divides into three long straight leaders under a bare crown with a few brown leaves left, daylight, colour. A big beech, special in its setting; the register oak 11 m off is another tree. Live as knislinge/knl_003, pin approximate (placed by hand).",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "knislinge/knl_003"
   }
  ]
 }

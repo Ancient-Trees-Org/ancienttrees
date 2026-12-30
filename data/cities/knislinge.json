@@ -1,14 +1,14 @@
 {
-  "hero_tree_id": "knl_001",
+  "hero_tree_id": "knl_002",
   "oldest_tree_id": "knl_001",
   "city": "Knislinge",
   "country": "Sweden",
   "status": "needs_curation",
-  "intro": "There are more than 1,100 big old trees in the Wanås reserve, and this oak has a name. Snapphaneeken is nearly 7.5 metres round, which the county calls the fifth stoutest oak in Skåne. The snapphanar were the men who fought a guerrilla war against the Swedes here in the seventeenth century. On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from.",
-  "meta_description": "Snapphaneeken, Wanås: There are more than 1,100 big old trees in the Wanås reserve, and this oak has a.",
-  "question_meta": "The remarkable tree we map in Knislinge: Snapphaneeken, Wanås.",
-  "question_answer": "In Knislinge we map Snapphaneeken, Wanås. Wanås nature reserve, Knislinge, 7.53 metres round.",
-  "question_context": "Snapphaneeken was 7.53 metres round when it was measured in 2007. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from. The nearest other trees on our map are Sparreken, Jeppatorp in Hässleholm, about 21 km away in a straight line, and Vesslarpsboken in Vesslarp, about 22 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
+  "intro": "There are more than 1,100 big old trees in the Wanås reserve, and this oak has a name. Snapphaneeken is nearly 7.5 metres round, which the county calls the fifth stoutest oak in Skåne. The snapphanar were the men who fought a guerrilla war against the Swedes here in the seventeenth century. South of Knislinge, at Torsebro bruk, an oak 6.2 metres round stands alone on open grass beside a footpath, and at the edge of the woods nearby a tall beech divides into three straight leaders.",
+  "meta_description": "Snapphaneeken, 7.5 metres round in the Wanås reserve, the Torsebro Bruk Oak and the Torsebro Beech: three great trees near Knislinge in Skåne.",
+  "question_meta": "The remarkable trees we map in Knislinge: Snapphaneeken, Wanås, the Torsebro Bruk Oak and the Torsebro Beech.",
+  "question_answer": "In Knislinge we map three trees: Snapphaneeken, Wanås, 7.53 metres round in the Wanås nature reserve, the Torsebro Bruk Oak, 6.22 metres round at Torsebro bruk, and the Torsebro Beech, a tall beech in three leaders at the edge of the woods nearby.",
+  "question_context": "Snapphaneeken was 7.53 metres round when it was measured in 2007. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from. The Torsebro Bruk Oak, also on this page, stands about 10 km to the south-east; beyond it, the nearest trees on our map are Sparreken, Jeppatorp in Hässleholm, about 21 km away in a straight line, and Vesslarpsboken in Vesslarp, about 22 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
   "faq": [
     {
       "q": "Can you visit Snapphaneeken?",
@@ -61,6 +61,143 @@
         "status": "missing"
       },
       "curation_status": "ai_generated"
+    },
+    {
+      "id": "knl_002",
+      "name": "The Torsebro Bruk Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "300 to 500 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 622,
+      "location": {
+        "address": "Torsebro bruk, Torsebro, Kristianstad Municipality",
+        "latitude": 56.108539,
+        "longitude": 14.128512,
+        "neighbourhood": "Torsebro"
+      },
+      "how_to_recognise": "A broad oak alone on the grass beside a path edged with small stones, a red wooden barn with a dark roof a few steps to its right as you face it from the path.",
+      "access": "On open grass beside a footpath at Torsebro bruk; we do not know whether the meadow is ever closed. Sweden's right of public access lets you walk here as long as you keep away from houses and gardens.",
+      "story": "This oak was 6.2 metres round when the county board of Skåne measured it in 2007, and it stands in the board's inventory of valuable old trees. It grows on open grass at Torsebro bruk in Kristianstad Municipality, and two more oaks of over five metres round stand within 150 metres of it.",
+      "official_register": {
+        "name": "Länsstyrelsen Skåne tree inventory",
+        "id": "LstM.45312",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+      },
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934 (Länsstyrelsen Skåne tree inventory, LstM.45312: oak, 622 cm round, living, inventoried 2007-07-11, Kristianstad Municipality; 22 m from the reader's pin)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-30 through the app (26be78d1-4081-4098-be36-548ce2c1e62b): a big old oak on open grass at Torsebro bruk"
+      ],
+      "found_by_reader": {
+        "sighting_id": "26be78d1-4081-4098-be36-548ce2c1e62b",
+        "date": "2026-12-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register",
+        "register": "Länsstyrelsen Skåne tree inventory LstM.45312",
+        "sighting_id": "26be78d1-4081-4098-be36-548ce2c1e62b",
+        "date": "2026-12-30",
+        "note": "On the register's coordinate, which the county marks as approximate; the reader's hand-placed pin lies 22 m away. Two other big oaks in the register stand 91 m and 140 m off, so this entry is the one at the reader's spot."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (26be78d1-4081-4098-be36-548ce2c1e62b), name 'The Torsebro bruk oak', species 'Pedunculate Oak', age '300-500', no girth, no note, pin placed by hand. Photograph viewed: the whole oak standing alone on mown grass, a short massive trunk under a wide bare crown of crooked limbs, a grass path edged with small stones running past it on the right, a red wooden barn with a dark roof at the right edge, woods behind, daylight, colour. Register LstM.45312 (oak, 622 cm, living, inventoried 2007-07-11) lies 22 m from the pin; LstM.6001 (586 cm) 91 m and LstM.4672 (550 cm, Torsebro nature reserve, 2007-07-11) 140 m. The girth in girth_cm is the register's. Public: open mown grass with a footpath, no gate or fence in the photograph.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/knl_002-torsebro-bruk-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_602ee350069d3265c04c9dc1",
+        "sighting_id": "26be78d1-4081-4098-be36-548ce2c1e62b",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-30, through the app); viewed and approved on 2026-12-30: the whole oak standing alone on mown grass, a short massive trunk under a wide bare crown of crooked limbs, a grass path edged with small stones running past it on the right, a red wooden barn with a dark roof at the right edge, woods behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false
+      }
+    },
+    {
+      "id": "knl_003",
+      "name": "The Torsebro Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "Edge of the woods at Torsebro, Kristianstad Municipality",
+        "latitude": 56.107150069817,
+        "longitude": 14.1277103670636,
+        "neighbourhood": "Torsebro"
+      },
+      "how_to_recognise": "A smooth grey beech at the edge of the wood whose trunk splits above head height into three tall straight leaders, its root flares green with moss; a road, a stone wall and an open field show through the trees behind it.",
+      "access": "At the edge of the woods at Torsebro, near Torsebro bruk; we do not know whether a path passes it. Sweden's right of public access lets you walk through woods as long as you keep away from houses and gardens.",
+      "story": "A tall beech whose smooth grey trunk divides into three long straight leaders, at the edge of the woods at Torsebro in Kristianstad Municipality. It stands about 150 metres from the Torsebro Bruk Oak, near another big oak in the county board of Skåne's inventory of valuable old trees. Its trunk is about two metres round, as a visitor measured it.",
+      "verified_sources": [
+        "Reader's photographs, sent to Ancient Trees 2026-12-30 through the app (867a3751-e94d-4d00-8aaf-9fc8e61ca655): a big beech dividing into three leaders at the edge of the woods at Torsebro",
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934 (Länsstyrelsen Skåne tree inventory, LstM.4672: oak, 550 cm round, Torsebro nature reserve, 11 m from the reader's pin; the oak is not this beech)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "867a3751-e94d-4d00-8aaf-9fc8e61ca655",
+        "date": "2026-12-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "867a3751-e94d-4d00-8aaf-9fc8e61ca655",
+        "date": "2026-12-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (867a3751-e94d-4d00-8aaf-9fc8e61ca655), name 'Torsebro beech', species 'European Beech', girth 200 cm (theirs, kept in the story, not in girth_cm), pin placed by hand. Three photographs viewed: (1) looking up a smooth grey beech trunk that divides into three long straight leaders under a bare crown with a few brown leaves left, daylight, colour. (2) the trunk from below where it forks, smooth grey bark streaked dark with rain; (3) the lower trunk standing in leaf litter with mossy root flares, thin woodland around, a road, a stone wall and a field behind. Clearly a beech (smooth grey bark, brown beech leaves on the ground). The register entry 11 m away, LstM.4672, is an oak of 550 cm and not this tree. Public: woodland edge by a road, no fence, gate or house in the photographs. Earlier the same day the same send arrived as words only (tip 3305).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/knl_003-torsebro-beech.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_602ee350069d3265c04c9dc1",
+        "sighting_id": "867a3751-e94d-4d00-8aaf-9fc8e61ca655",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-30, through the app); viewed and approved on 2026-12-30: looking up a smooth grey beech trunk that divides into three long straight leaders under a bare crown with a few brown leaves left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/knl_003-the-torsebro-beech-867a3751-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_602ee350069d3265c04c9dc1",
+          "sighting_id": "867a3751-e94d-4d00-8aaf-9fc8e61ca655-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/knl_003-the-torsebro-beech-867a3751-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_602ee350069d3265c04c9dc1",
+          "sighting_id": "867a3751-e94d-4d00-8aaf-9fc8e61ca655-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

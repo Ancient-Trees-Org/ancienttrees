@@ -3744,6 +3744,33 @@
    },
    "tree": "casargo/cgo_001"
   },
+  "867a3751-e94d-4d00-8aaf-9fc8e61ca655": {
+   "extras": {
+    "1": {
+     "date": "2026-12-30",
+     "file": "knl_003-the-torsebro-beech-867a3751-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-30",
+     "file": "knl_003-the-torsebro-beech-867a3751-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the fold where the middle and right leaders join above the fork",
+     "in_new": "at the top of the frame, centre right",
+     "in_old": "lower centre, where the leaders part"
+    },
+    "2": {
+     "feature": "the round knot like an eye on the right of the trunk, with dark rain streaks below it",
+     "in_new": "upper centre right of the trunk",
+     "in_old": "lead: below the frame; in the first further photograph centre right of the trunk"
+    }
+   },
+   "tree": "knislinge/knl_003"
+  },
   "86a25f84-ea89-44ef-bc1c-08815d28a3a4": {
    "extras": {
     "1": {

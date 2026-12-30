@@ -34482,6 +34482,28 @@
 "ja": "Snapphaneeken, Wanås",
 "ko": "Snapphaneeken, Wanås"
 },
+"knl_002": {
+"en": "The Torsebro Bruk Oak",
+"nl": "De eik van Torsebro bruk",
+"de": "Die Eiche von Torsebro bruk",
+"fr": "Le chêne de Torsebro bruk",
+"es": "El roble de Torsebro bruk",
+"it": "La farnia di Torsebro bruk",
+"pt": "O carvalho de Torsebro bruk",
+"ja": "トーシェブロー・ブルークのヨーロッパナラ",
+"ko": "토르세브로 브루크의 참나무"
+},
+"knl_003": {
+"en": "The Torsebro Beech",
+"nl": "De beuk van Torsebro",
+"de": "Die Buche von Torsebro",
+"fr": "Le hêtre de Torsebro",
+"es": "El haya de Torsebro",
+"it": "Il faggio di Torsebro",
+"pt": "A faia de Torsebro",
+"ja": "トーシェブローのブナ",
+"ko": "토르세브로의 너도밤나무"
+},
 "knr_001": {
 "en": "The Turkey Oak of Kamenna Riksa",
 "nl": "De moseik van Kamenna Riksa",
@@ -60747,6 +60769,17 @@
 "pt": "Os cedros-do-himalaia da fachada oeste do Capitólio",
 "ja": "州議会議事堂西正面のヒマラヤスギ",
 "ko": "주 의사당 서쪽 정면의 개잎갈나무"
+},
+"scp_001": {
+"en": "The Eucalyptus of the Scopello Baglio",
+"nl": "De eucalyptus van de baglio van Scopello",
+"de": "Der Eukalyptus im Baglio von Scopello",
+"fr": "L'eucalyptus du baglio de Scopello",
+"es": "El eucalipto del baglio de Scopello",
+"it": "L'eucalipto del Baglio di Scopello",
+"pt": "O eucalipto do baglio de Scopello",
+"ja": "スコペッロのバーリオのユーカリ",
+"ko": "스코펠로 발리오의 유칼립투스"
 },
 "sct_001": {
 "en": "Winfield Scott's Olive Trees",
