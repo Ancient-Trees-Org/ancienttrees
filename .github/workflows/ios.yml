@@ -136,7 +136,9 @@ jobs:
     # on a screenshot sweep.
     #
     # 100 since 2026-12-19, `look`'s number: a green run took 68 of the 75.
-    timeout-minutes: 100
+    # 2026-12-30: every step had passed and the clean-up ran into 100, so a green
+    # round was called cancelled and held back build 57. The suite alone took 88.
+    timeout-minutes: 130
 
     steps:
       - uses: actions/checkout@v4
