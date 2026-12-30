@@ -27656,9 +27656,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: two tall straight grey trunks joined at one base, rising side by side far above the path, a yellow trail blaze low on the right-hand trunk, a gravel woodland track at the right, bare winter woods and blue sky, daylight, colour, sharp. On the Saddleback Horse Trail in the Sugarloaf Mountain reserve, open to walkers. Live as dickerson/dck_002 under the closed list; species left unconfirmed.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "dickerson/dck_002"
   }
  ]
 }

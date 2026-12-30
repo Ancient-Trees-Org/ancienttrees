@@ -921,6 +921,31 @@
    "agreed": null
   },
   {
+   "id": "lead:a4549fc5-a970-410f-8b11-be1b99d8d749",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Adamstown",
+   "city": "Dickerson",
+   "species": null,
+   "photo": "p_7000e289bb3522744b204b19/A4549FC5-A970-410F-8B11-BE1B99D8D749.jpg",
+   "reader_note": "Popular maybe? Tall and twin trunks ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: two tall straight trunks from one base beside the yellow-blazed Saddleback Horse Trail on Sugarloaf Mountain, phone's own location. Live as dickerson/dck_002; species left unconfirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",
