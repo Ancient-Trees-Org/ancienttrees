@@ -2411,6 +2411,10 @@ FEEDBACK_KINDS = ("Feedback", "Play Store reviews", "Correction on a tree", "Pin
 # Rows shown only on a day that spikes (day_by_day_section).
 SPIKE_ONLY = ("iPhone deletions",)
 
+# Rows that stay on a week without any, so a zero is never read as missing (Hidde,
+# 2026-12-30: "app store review seem to be missing from dd").
+ALWAYS_SHOWN = ("Feedback", "App Store reviews", "Play Store reviews")
+
 # The day table's four stages (Hidde, 2026-12-14, "Yes, split it"). Every row
 # of day_by_day_section() belongs to one; a new row left out of all four shows
 # under "Other" until it is placed.
@@ -2701,7 +2705,7 @@ def day_by_day_section(today):
             # week stays out.
             for kind in FEEDBACK_KINDS:
                 mine = [(r["created_at"], 1) for r in feedback if feedback_kind(r.get("why"), r.get("page")) == kind]
-                if mine or kind == "Feedback":  # a week without any is news too
+                if mine or kind in ALWAYS_SHOWN:  # a week without any is news too
                     fill(kind, mine)
             # From tree_votes (vote_rows), where votes live since 2026-11-16.
             fill("Worth-it votes", ((r["created_at"], 1) for r in vote_rows(key, since[:10])))
@@ -2817,7 +2821,7 @@ def day_by_day_section(today):
     # per platform (Hidde, 2026-12-14: "its becoming to much ... how do
     # competitors do it?", then "Yes, split it"; the Mixpanel and Amplitude
     # way: by stage, not one block per platform, since one account spans all
-    # three). A row with nothing all week stays out, Feedback excepted.
+    # three). A row with nothing all week stays out, ALWAYS_SHOWN excepted.
     week = lambda k: totals.get(k, sum(cols[k].get(d, 0) for d in days))
     placed = {k for _t, names in DAY_GROUPS for k in names}
     # A row placed in no group is never lost: it goes under "Other".
@@ -2837,7 +2841,7 @@ def day_by_day_section(today):
         if k in shown and not spikes(k):
             shown.remove(k)
     for title, names in groups:
-        rows = [k for k in names if k in shown and (week(k) or k == "Feedback")]
+        rows = [k for k in names if k in shown and (week(k) or k in ALWAYS_SHOWN)]
         if not rows:
             continue
         out += ["", "*%s*" % title, "",
