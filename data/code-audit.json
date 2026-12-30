@@ -2606,8 +2606,10 @@
    "file": "ios/AncientTrees/AncientTrees/ContentView.swift",
    "summary": "Signing out in Settings and in again with another account landed in Settings instead of on the map",
    "first_seen": "2026-12-30",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "ios/AncientTrees/AncientTreesUITests/SignInWallWalk.swift::testSigningOutLeavesNoPageBehindTheWall",
+   "fixed_in": "0ad09df7a"
   },
   {
    "id": "ESC-2026-12-30-the-sign-in-screen-led-with-the-code-whi",
@@ -2616,8 +2618,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/SignIn.swift",
    "summary": "The sign-in screen led with the code while the mail leads with the magic link",
    "first_seen": "2026-12-30",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "ios/AncientTrees/AncientTreesUITests/SignInWallWalk.swift::testACodeCanBeTypedAndAWrongOneStays",
+   "fixed_in": "0ad09df7a"
   }
  ]
 }
