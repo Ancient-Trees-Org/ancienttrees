@@ -19,6 +19,12 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 compliance
+
+Nothing new.
+
+Checked against privacy.astro (dated 29 December) and the week's changes: weekly-mail open counts via PostHog, notifications skipping Activity, large photo copies, ImprovMX no longer forwarding, +tag mail dedupe, new Activity and visitor-photo SQL (no new tables), Korea Heritage Service photographs (KOGL Type 1, his yes recorded in LOG, source shown on /sources). privacycheck.py passes. Open from the code review, not raised again: the sign-in toggle offers a weekly mail that does not exist yet.
+
 ## 2026-12-28
 
 Last 24 hours: reader-judge and data commits (Perth per_005 Old Jarrah Tree gets a reader's photographs, a sign read into the fields and story, a confirmed pin), Android check scripts, logs. No site code changed. Built page checked: perth/old-jarrah-tree.html. Monday duties: a spot check only (see the end).
