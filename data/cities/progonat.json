@@ -1,14 +1,14 @@
 {
-  "hero_tree_id": "pgn_001",
-  "oldest_tree_id": "pgn_001",
+  "hero_tree_id": "pgq_001",
+  "oldest_tree_id": "pgq_001",
   "city": "Progonat",
   "country": "Albania",
   "status": "needs_curation",
-  "intro": "Progonat is a mountain village in Kurvelesh, in the south of Albania. The old tree of Progonat is the Plane of Progonat, an oriental plane. It stands beside the road in the middle of the village.",
+  "intro": "Progonat is a mountain village in Kurvelesh, in the south of Albania. The old tree of Progonat is the Plane of Progonat, an oriental plane. It stands beside the road in the middle of the village. We looked at an aerial photograph of September 2025, and the crown stands out clearly. Albania has listed it as a natural monument. It is one of 231 trees and groups of trees we counted on the public map of that list.",
   "meta_description": "Albania. The old tree of Progonat is the Plane of Progonat, an oriental plane.",
   "question_meta": "The old tree of Progonat is the Plane of Progonat, an oriental plane.",
   "question_answer": "The old tree of Progonat is the Plane of Progonat, an oriental plane. Free, beside the village road.",
-  "question_context": "Seen from the air, the crown of this plane is wider than the houses next to it, more than 30 metres across. It stands beside the road in Progonat, a mountain village in Kurvelesh. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "question_context": "Seen from the air, the crown of this plane is wider than the houses next to it, more than 30 metres across. It stands beside the road in Progonat, a mountain village in Kurvelesh. Albania has listed it as a natural monument. We looked at an aerial photograph of September 2025, and the crown stands out clearly. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026. Before that renewal 59 monuments were put forward to be taken off, partly because trees on the list had been cut, had dried out or had burned, and 26 were put forward to be added. On the public map of the list we counted 231 entries that are a tree or a group of trees. Planes are the largest group among them, and an Albanian plane is called rrap or çinar. Oaks come next, under the names lis, dushk and qarr.",
   "faq": [
     {
       "q": "How old is the Plane of Progonat?",
@@ -21,7 +21,7 @@
   ],
   "trees": [
     {
-      "id": "pgn_001",
+      "id": "pgq_001",
       "name": "The Plane of Progonat",
       "species": "Oriental Plane (Platanus orientalis)",
       "age_estimate": "",

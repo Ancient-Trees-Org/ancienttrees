@@ -33,7 +33,7 @@ T = [
  "You can recognise it by the open, burned-out trunk with four great branches. It stands outside the castle gate, next to the old fountain and the remains of the basilica.",
  "Free, on the public square by the castle gate.",
  dict(girth_cm=700, height_m=20, age_estimate="more than 500 years, by local reckoning", age_min=500, age_max=None)),
-("p86", "berzeshte", "brh_001", "The Plane of Bërzeshtë", PLANE, "approximate",
+("p86", "berzeshte", "bzq_001", "The Plane of Bërzeshtë", PLANE, "approximate",
  "The village of Bërzeshtë holds a summer festival around this plane. It is 8.2 metres round and 26 metres high, and villagers used to meet under it to talk things over. When heavy rain damaged the wall that holds up its roots in December 2017, the mayor asked for help to save it. Its age is given as about 560 years.",
  "You can recognise it by the enormous trunk, 8.2 metres round, with a retaining wall at its foot. The pin is on the village restaurant that carries the tree's name.",
  "In the village, reached by the country road from Qukës.",
@@ -43,7 +43,7 @@ T = [
  "You can recognise it by the trunk, 6.7 metres round, and its nine branches. It stands beside the village church.",
  "Beside the village church.",
  dict(girth_cm=670, height_m=22, age_estimate="about 300 years, by a 2014 study", age_min=250, age_max=350)),
-("p185", "leskovik", "lvk_001", "The Plane of Leskovik", PLANE, "confirmed",
+("p185", "leskovik", "lkq_001", "The Plane of Leskovik", PLANE, "confirmed",
  "Leskovik lies 900 metres up, and its main street runs towards this plane. The tree is 18 metres high under a crown shaped like a dome. The town calls it 300 years old. One account gives the trunk as 4.4 metres round and another as 6.9.",
  "You can recognise it by the wide, dome-shaped crown. It is the biggest tree on the square in the centre of Leskovik.",
  "Free, in the town centre beside the main road.",
@@ -54,7 +54,7 @@ T = [
  "In the church courtyard, five minutes on foot from the centre.",
  dict(height_m=18, age_estimate="about 230 years, by the municipal tourism site", age_min=200, age_max=250,
       location_site=dict(name="Courtyard of the Church of the Dormition", radius_m=30))),
-("p308", "llogara", "lgr_001", "The Flag Pine of Llogara", PINE, "approximate",
+("p308", "llogara", "lqz_001", "The Flag Pine of Llogara", PINE, "approximate",
  "The wind has bent this pine into the shape of a flag. It stands at 910 metres on the Llogara pass, is about 20 metres high and only about a hundred years old. More trees around it have been bent the same way, and a short path with signs runs past them.",
  "You can recognise it by the trunk and crown, both bent sideways like a flag. It stands on the Vlorë side of the pass, a short flat walk from the road.",
  "Free, in Llogara National Park, on a short flat path from the road between Vlorë and Dhërmi.",
@@ -81,7 +81,7 @@ T = [
  "Between the flat roofs of Ballsh one green crown stands out, about 25 metres across. It belongs to this plane in the middle of the town, which Albania has listed as a natural monument.",
  "You can recognise it by the broad crown, far wider than the street trees around it. It stands among the buildings off Bulevardi Rrapo Hekali.",
  "Free, in the town centre.", {}),
-("p150", "progonat", "pgn_001", "The Plane of Progonat", PLANE, "confirmed",
+("p150", "progonat", "pgq_001", "The Plane of Progonat", PLANE, "confirmed",
  "Seen from the air, the crown of this plane is wider than the houses next to it, more than 30 metres across. It stands beside the road in Progonat, a mountain village in Kurvelesh. Albania has listed it as a natural monument.",
  "You can recognise it by the crown, more than 30 metres across. It stands beside the road in the middle of the village.",
  "Free, beside the village road.", {}),
@@ -113,7 +113,7 @@ T = [
  "This Turkey oak has a patch of open ground to itself among the houses of Kovashicë. Its crown is about 20 metres across, and Albania has listed it as a natural monument.",
  "You can recognise it by its place, alone on the open ground between the houses and the road.",
  "Free, on open ground in the village.", {}),
-("p43", "frankth", "frt_001", "The Tusha Oak of Frankth", OAK, "confirmed",
+("p43", "frankth", "fkh_001", "The Tusha Oak of Frankth", OAK, "confirmed",
  "A handful of graves lie around this oak in Frankth. Its crown is about 25 metres across, and Albania has listed it as a natural monument.",
  "You can recognise it by the crown, about 25 metres across. It stands beside the lane with small groups of graves around it.",
  "Beside the lane, at a small cemetery. Keep off the graves.", {}),
@@ -178,7 +178,7 @@ C = "https://commons.wikimedia.org/wiki/File:"
 U = "https://upload.wikimedia.org/wikipedia/commons/"
 PHOTO = {
 "elb_001": dict(url=U + "c/c8/Rrapi_I_Bezistanit.jpg", license="CC BY-SA 4.0", attribution="Leli Celi", attribution_url=C + "Rrapi_I_Bezistanit.jpg", status="approved", width=3000, height=4000, taken_month=9),
-"lvk_001": dict(url=U + "9/96/Rrapi_i_Leskovikut.jpg", license="CC0", attribution="Albinfo", attribution_url=C + "Rrapi_i_Leskovikut.jpg", status="approved", width=3264, height=2079, taken_month=5),
+"lkq_001": dict(url=U + "9/96/Rrapi_i_Leskovikut.jpg", license="CC0", attribution="Albinfo", attribution_url=C + "Rrapi_i_Leskovikut.jpg", status="approved", width=3264, height=2079, taken_month=5),
 "pls_001": dict(url=U + "d/dd/Rrapi_i_Palas%C3%ABs.jpg", license="CC BY-SA 4.0", attribution="Genti Mile", attribution_url=C + "Rrapi_i_Palas%C3%ABs.jpg", status="approved", width=2592, height=3888, taken_month=5),
 }
 low = lambda n: "the " + n[4:] if n.startswith("The ") else n
@@ -229,12 +229,24 @@ for p, (city, first) in PLACE.items():
     if size:
         faq.append(dict(q="How big is it?", a="It is %s." % size))
     faq.append(dict(q="Can I visit it?", a=a["access"]))
-    listed = "Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026."
+    many = len(ts) > 1
+    seen = [r for _, r in ts if r in AIR and AIR[r]]
+    listed = ("Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. "
+              "The list dates from December 2002 and was renewed in December 2026. Before that renewal 59 monuments were put forward to be taken off, partly because trees on the list had been cut, had dried out or had burned, and 26 were put forward to be added. "
+              "On the public map of the list we counted 231 entries that are a tree or a group of trees. Planes are the largest group among them, and an Albanian plane is called rrap or \u00e7inar. Oaks come next, under the names lis, dushk and qarr.")
+    air = ("We looked at an aerial photograph of %s, and %s." % (when(seen[0]), "the crown stands out clearly" if a["location_precision"] == "confirmed" else "trees stand at the spot, though the pin may be some metres off")) if seen and ref != "p86" else ("The pin is on the village restaurant named after the tree, so look for the trunk close by." if ref == "p86" else "")
+    if ref == "off-list":
+        air = "The olive itself is not on the state list, but the plane below the castle wall is."
+    tail = "Albania has listed %s as %s." % ("them" if many else "it", "natural monuments" if many else "a natural monument") if ref != "off-list" else "The two trees stand less than a hundred metres apart."
     places[p] = dict(city=city, country="Albania", status="needs_curation",
         intro="%s %s%s %s" % (first, lead, aged, "You find how to reach %s with each tree." % ("them" if len(ts) > 1 else "it") if len(ts) > 1 else a["how_to_recognise"].split(". ", 1)[-1]),
         meta_description="Albania. " + lead + (aged if len(lead + aged) < 148 else ""),
         question_meta=lead, question_answer="%s %s" % (lead, a["access"]),
-        question_context="%s %s" % (a["story"], listed), faq=faq)
+        question_context=" ".join(x for x in (a["story"], air, listed) if x), faq=faq)
+    for extra in ("" if ref == "p86" else air, tail, "It is one of 231 trees and groups of trees we counted on the public map of that list." if ref != "off-list" else "", a["story"].split(". ")[0] + "."):
+        if extra and len(places[p]["intro"].split()) < 60:
+            places[p]["intro"] += " " + extra
+    print(p, len(places[p]["intro"].split()), len(places[p]["question_context"].split()))
 
 N = {}  # nl de fr es it pt ja ko
 def pat(i, w, name, ja, ko):
@@ -242,9 +254,9 @@ def pat(i, w, name, ja, ko):
          "oak": ("De eik van", "Die Eiche von", "Le chêne de", "El roble de", "La quercia di", "O carvalho de", "のオーク", "의 참나무"),
          "turkey": ("De moseik van", "Die Zerreiche von", "Le chêne chevelu de", "El roble turco de", "Il cerro di", "O carvalho-turco de", "のトルコオーク", "의 터키참나무")}[w]
     N[i] = ["%s %s" % (A[k], name) for k in range(6)] + [ja + A[6], ko + A[7]]
-for a in [("lbh_001", "plane", "Libohovë", "リボホヴァ", "리보호버"), ("prj_001", "plane", "Piraj", "ピライ", "피라이"), ("brh_001", "plane", "Bërzeshtë", "バルゼシュタ", "버르제슈터"),
-          ("lvk_001", "plane", "Leskovik", "レスコヴィク", "레스코비크"), ("pls_001", "plane", "Palasë", "パラサ", "팔라서"), ("kcn_001", "plane", "Kaçinar", "カチナル", "카치나르"),
-          ("bls_001", "plane", "Ballsh", "バルシュ", "발시"), ("pgn_001", "plane", "Progonat", "プロゴナト", "프로고나트"), ("fsb_001", "plane", "Fushëbardhë", "フシャバルザ", "푸셔바르더"),
+for a in [("lbh_001", "plane", "Libohovë", "リボホヴァ", "리보호버"), ("prj_001", "plane", "Piraj", "ピライ", "피라이"), ("bzq_001", "plane", "Bërzeshtë", "バルゼシュタ", "버르제슈터"),
+          ("lkq_001", "plane", "Leskovik", "レスコヴィク", "레스코비크"), ("pls_001", "plane", "Palasë", "パラサ", "팔라서"), ("kcn_001", "plane", "Kaçinar", "カチナル", "카치나르"),
+          ("bls_001", "plane", "Ballsh", "バルシュ", "발시"), ("pgq_001", "plane", "Progonat", "プロゴナト", "프로고나트"), ("fsb_001", "plane", "Fushëbardhë", "フシャバルザ", "푸셔바르더"),
           ("nvb_001", "plane", "Nivicë-Bubar", "ニヴィツァ＝ブバル", "니비처부바르"), ("dhv_001", "plane", "Dhivër", "ジヴァル", "디버르"), ("krc_001", "plane", "Kërçisht", "カルチシュト", "커르치슈트"),
           ("snj_002", "oak", "Mbolan", "ムボラン", "음볼란"), ("pld_001", "turkey", "Peladhi", "ペラジ", "펠라디"), ("kvh_001", "turkey", "Kovashicë", "コヴァシツァ", "코바시처")]:
     pat(*a)
@@ -252,12 +264,12 @@ N.update({
 "elb_001": ["De plataan van de Bezistan", "Die Platane am Bezistan", "Le platane du Bezistan", "El plátano del Bezistan", "Il platano del Bezistan", "O plátano do Bezistan", "ベジスタンのプラタナス", "베지스탄의 플라타너스"],
 "gjr_001": ["De kerkeik van Gjinar", "Die Kircheneiche von Gjinar", "Le chêne de l'église de Gjinar", "El roble de la iglesia de Gjinar", "La quercia della chiesa di Gjinar", "O carvalho da igreja de Gjinar", "ジナルの教会のオーク", "지나르 교회의 참나무"],
 "pdc_001": ["De cipres van de Ontslapeniskerk", "Die Zypresse der Entschlafenskirche", "Le cyprès de l'église de la Dormition", "El ciprés de la iglesia de la Dormición", "Il cipresso della chiesa della Dormizione", "O cipreste da igreja da Dormição", "生神女就寝教会のイトスギ", "성모 안식 교회의 사이프러스"],
-"lgr_001": ["De vlagden van Llogara", "Die Fahnenkiefer von Llogara", "Le pin drapeau de Llogara", "El pino bandera de Llogara", "Il pino bandiera di Llogara", "O pinheiro-bandeira de Llogara", "ロガラの旗の松", "로가라의 깃발 소나무"],
+"lqz_001": ["De vlagden van Llogara", "Die Fahnenkiefer von Llogara", "Le pin drapeau de Llogara", "El pino bandera de Llogara", "Il pino bandiera di Llogara", "O pinheiro-bandeira de Llogara", "ロガラの旗の松", "로가라의 깃발 소나무"],
 "krj_001": ["De olijfboom van Skanderbeg", "Skanderbegs Olivenbaum", "L'olivier de Skanderbeg", "El olivo de Skanderbeg", "L'olivo di Scanderbeg", "A oliveira de Skanderbeg", "スカンデルベグのオリーブ", "스칸데르베우의 올리브나무"],
 "krj_002": ["De Taslloi-plataan", "Die Taslloi-Platane", "Le platane de Taslloi", "El plátano de Taslloi", "Il platano di Taslloi", "O plátano de Taslloi", "タスロイのプラタナス", "타슬로이의 플라타너스"],
 "zjm_001": ["De eik van Markatonaj", "Die Markatonaj-Eiche", "Le chêne de Markatonaj", "El roble de Markatonaj", "La quercia di Markatonaj", "O carvalho de Markatonaj", "マルカトナイのオーク", "마르카토나이의 참나무"],
 "pjv_001": ["De iep van Tabaku", "Die Ulme von Tabaku", "L'orme de Tabaku", "El olmo de Tabaku", "L'olmo di Tabaku", "O ulmeiro de Tabaku", "タバクのニレ", "타바쿠의 느릅나무"],
-"frt_001": ["De Tusha-eik van Frankth", "Die Tusha-Eiche von Frankth", "Le chêne Tusha de Frankth", "El roble Tusha de Frankth", "La quercia Tusha di Frankth", "O carvalho Tusha de Frankth", "フランクスのトゥシャのオーク", "프랑크스의 투샤 참나무"],
+"fkh_001": ["De Tusha-eik van Frankth", "Die Tusha-Eiche von Frankth", "Le chêne Tusha de Frankth", "El roble Tusha de Frankth", "La quercia Tusha di Frankth", "O carvalho Tusha de Frankth", "フランクスのトゥシャのオーク", "프랑크스의 투샤 참나무"],
 "snj_001": ["De eik van de Prokopi-bron", "Die Eiche am Prokopi-Brunnen", "Le chêne de la fontaine Prokopi", "El roble de la fuente Prokopi", "La quercia della fontana Prokopi", "O carvalho da fonte Prokopi", "プロコピの泉のオーク", "프로코피 샘의 참나무"],
 "vlo_001": ["De plataan van de Muradie-moskee", "Die Platane der Muradie-Moschee", "Le platane de la mosquée Muradie", "El plátano de la mezquita Muradie", "Il platano della moschea Muradie", "O plátano da mesquita Muradie", "ムラディエ・モスクのプラタナス", "무라디에 모스크의 플라타너스"],
 "shk_001": ["De Hoxhë Dheut-plataan", "Die Hoxhë-Dheut-Platane", "Le platane de Hoxhë Dheut", "El plátano de Hoxhë Dheut", "Il platano di Hoxhë Dheut", "O plátano de Hoxhë Dheut", "ホジャ・ゼウトのプラタナス", "호저 데우트의 플라타너스"],

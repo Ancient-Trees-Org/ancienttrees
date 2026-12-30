@@ -1,14 +1,14 @@
 {
-  "hero_tree_id": "frt_001",
-  "oldest_tree_id": "frt_001",
+  "hero_tree_id": "fkh_001",
+  "oldest_tree_id": "fkh_001",
   "city": "Frankth",
   "country": "Albania",
   "status": "needs_curation",
-  "intro": "Frankth is a village in Mat, in the north of Albania. The old tree of Frankth is the Tusha Oak of Frankth, an oak. It stands beside the lane with small groups of graves around it.",
+  "intro": "Frankth is a village in Mat, in the north of Albania. The old tree of Frankth is the Tusha Oak of Frankth, an oak. It stands beside the lane with small groups of graves around it. We looked at an aerial photograph of June 2025, and the crown stands out clearly. Albania has listed it as a natural monument. It is one of 231 trees and groups of trees we counted on the public map of that list.",
   "meta_description": "Albania. The old tree of Frankth is the Tusha Oak of Frankth, an oak.",
   "question_meta": "The old tree of Frankth is the Tusha Oak of Frankth, an oak.",
   "question_answer": "The old tree of Frankth is the Tusha Oak of Frankth, an oak. Beside the lane, at a small cemetery. Keep off the graves.",
-  "question_context": "A handful of graves lie around this oak in Frankth. Its crown is about 25 metres across, and Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "question_context": "A handful of graves lie around this oak in Frankth. Its crown is about 25 metres across, and Albania has listed it as a natural monument. We looked at an aerial photograph of June 2025, and the crown stands out clearly. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026. Before that renewal 59 monuments were put forward to be taken off, partly because trees on the list had been cut, had dried out or had burned, and 26 were put forward to be added. On the public map of the list we counted 231 entries that are a tree or a group of trees. Planes are the largest group among them, and an Albanian plane is called rrap or çinar. Oaks come next, under the names lis, dushk and qarr.",
   "faq": [
     {
       "q": "How old is the Tusha Oak of Frankth?",
@@ -21,7 +21,7 @@
   ],
   "trees": [
     {
-      "id": "frt_001",
+      "id": "fkh_001",
       "name": "The Tusha Oak of Frankth",
       "species": "Oak (Quercus sp.)",
       "age_estimate": "",

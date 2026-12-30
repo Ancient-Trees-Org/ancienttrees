@@ -1,0 +1,787 @@
+[
+ {
+  "country": "Moldova",
+  "verdict": "ready",
+  "source": "Law 1538 of 25.02.1998, annex 3 (botanical natural monuments, secular trees), read through Romanian Wikipedia's list 'Lista arborilor seculari din Republica Moldova', plus Wikidata (heritage class Q28861310) and Postolache, 'Arborii ocrotiti de stat din Moldova', Mediul Ambiant 1(61) 2012 (9 scanned pages, one page looked at).",
+  "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+  "trees": 433,
+  "per_tree": [
+   "species",
+   "place or forest parcel",
+   "number of trees at the site",
+   "health per tree (healthy, affected, dead) as surveyed for 2015",
+   "Wikidata id",
+   "age, height, girth, crown and point in the captions of the 2012 article, for the trees shown"
+  ],
+  "coordinates": "partly",
+  "licence": {
+   "text": "Facts from a law. Copyright does not extend to: 'legal acts, other administrative, political or judicial acts (laws, court decisions), or to the official translations thereof' (Law 139/2010 Art. 8 as summarised by Commons; replaced by Law 230/2022, whose article was not read). Wikidata's points are CC0. Wikipedia's text is CC BY-SA: take facts, never sentences.",
+   "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Moldova"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Stephen the Great's oak, Cobilea",
+    "why": "766.5 cm girth, the thickest and by estimate the oldest (about 700 years) in the country"
+   },
+   {
+    "name": "Oak at Pirita, Dubasari",
+    "why": "675 cm girth"
+   },
+   {
+    "name": "Schinoasa oak, Chisinau",
+    "why": "widest crown in the country, 32 m, inside the capital"
+   },
+   {
+    "name": "Plane at Paulesti, Calarasi",
+    "why": "580 cm girth"
+   },
+   {
+    "name": "Oak at Curchi monastery, Orhei",
+    "why": "520 cm, at one of the most visited monasteries"
+   }
+  ],
+  "next_step": "158 sites, 433 trees; 92 sites have a point on Wikidata and 55 a photograph there. 77 trees were dead or down by the 2015 survey: use the health column. The list's own comments mark some published coordinates as wrong, so check every pin on the aerial. 45 sites are in Chisinau. legis.md itself answers 403 here: read the annex from another network. Trees near Transnistria (Hirbovat, Gura Bicului, Pirita): check access."
+ },
+ {
+  "country": "North Macedonia",
+  "verdict": "ready",
+  "source": "Macedonian Wikipedia's lists of natural monuments and of natural rarities, citing the Official Gazette, plus the ministry's ten elaborati (2015) as retold with measurements in five separate articles.",
+  "url": "https://mk.wikipedia.org/wiki/Список_на_споменици_на_природата_на_Македонија",
+  "trees": 30,
+  "per_tree": [
+   "species",
+   "village",
+   "year declared",
+   "height and girth (about half)",
+   "point (at least 16)"
+  ],
+  "coordinates": "partly",
+  "licence": {
+   "text": "Not copyright works: 'Official texts of a political, legislative, administrative and judicial nature and their official translations' (2010 law, as summarised by Commons). Declarations are such texts; the elaborati may not be, so facts only. Wikipedia's text is CC BY-SA: facts only.",
+   "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/North_Macedonia"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Teovo plane, Caska",
+    "why": "7.56 m at breast height, 9.74 m at the base; point 41 34 42 N 21 34 19 E"
+   },
+   {
+    "name": "Kolesino planes, Novo Selo",
+    "why": "two on the village square, 6.6 m girth; exact point"
+   },
+   {
+    "name": "Tetovo plane at the Arabati Baba Tekke",
+    "why": "6.3 m, beside a sight people already visit; exact point"
+   },
+   {
+    "name": "Ohrid planes",
+    "why": "seven protected one by one, each with a point, 6.2 m the one on Krusevska Republika square; the most visited town in the country"
+   },
+   {
+    "name": "Black mulberry of Lesnovo monastery",
+    "why": "called the oldest mulberry in the country; exact point"
+   }
+  ],
+  "next_step": "About 30 sites. Exact points: 7 in Ohrid, Beli oak, Lesnovo, Teovo, Tetovo, Radovis, Kolesino, Magarevo, Golema Recica. Find the pin for the rest (Trpejca oak 4.6 m, Orasac oak 6 m, Gorna Belica chestnut 6.3 m, Macevo poplar 8.3 m, Kalista monastery, Dojran, Demir Kapija walnuts). The old sizes are undated: check life. arhiva.moepp.gov.mk did not answer and www.moepp.gov.mk blocked the PDFs."
+ },
+ {
+  "country": "Kosovo",
+  "verdict": "thin",
+  "source": "Kosovo Environmental Protection Agency (AMMK), 'Zonat e Mbrojtura 2020', table of all protected areas with code MN_001 to MN_189.",
+  "url": "https://www.ammk-rks.net/assets/cms/uploads/files/Biodiversiteti/Zonat_e_Mbrojtura_2020.pdf",
+  "trees": 125,
+  "per_tree": [
+   "species",
+   "village",
+   "municipality",
+   "year protected",
+   "code",
+   "removed from the list or not"
+  ],
+  "coordinates": "no",
+  "licence": {
+   "text": "'The following works do not have copyright protection and are thus in the public domain: Official texts of a legislative, administrative and judicial nature.' (2023 law, as summarised by Commons). An agency table is probably one, not certainly.",
+   "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Kosovo"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Plane of Marash, Prizren",
+    "why": "trunk 2.70 m across, over 18 m high, on the river in the most visited town"
+   },
+   {
+    "name": "Six Oaks of Likoshan",
+    "why": "where the first battle of the war was fought, 28 February 1998"
+   },
+   {
+    "name": "Shah mulberry, Peja",
+    "why": "protected since 1957, the first on the list"
+   },
+   {
+    "name": "Sahit's Oak, Godanc",
+    "why": "named oak"
+   },
+   {
+    "name": "Bukoshi oak, Vushtrri",
+    "why": "has its own article"
+   }
+  ],
+  "next_step": "About 125 trees and groups (counted by script from a broken PDF table, so rough). No sizes and no points, village level only: start with Prizren, Peja, Likoshan and Bukosh, whose pins can be found. The institute (IKMN) writes an elaborat with sizes per tree; ask it for the point file."
+ },
+ {
+  "country": "Macau",
+  "verdict": "thin",
+  "source": "Chief Executive's Dispatch 118/2024, annex 'List for the protection of old and valuable trees', Official Gazette no. 30, 22 July 2024.",
+  "url": "https://images.io.gov.mo/bo/i/2024/30/despce-118-2024.pdf",
+  "trees": 654,
+  "per_tree": [
+   "register number",
+   "species (Chinese, Latin)",
+   "street, park or temple"
+  ],
+  "coordinates": "no",
+  "licence": {
+   "text": "'(1) Official works shall not benefit from protection. (2) Official works are in particular the texts of treaties, laws and regulations and those of reports or decisions by authorities of any kind, and translations thereof.' Decree-Law 43/99/M, article 6",
+   "url": "https://en.wikisource.org/wiki/Decree-Law_n.o_43/99/M"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Trees of the Lou Lim Ieoc Garden",
+    "why": "a group on the list in a famous garden"
+   },
+   {
+    "name": "Trees at the Monte Fort and Macau Museum",
+    "why": "on the list, at a main sight"
+   },
+   {
+    "name": "Camphor of the former Iec Long firecracker factory, Taipa",
+    "why": "reported as 260 years old; from a search summary, not opened"
+   },
+   {
+    "name": "Banyans of Cheok Ka village, Taipa",
+    "why": "beside two temples; from a search summary"
+   },
+   {
+    "name": "Rumphius figs of Largo Governador Tamagnini Barbosa, Taipa",
+    "why": "a dozen on one square"
+   }
+  ],
+  "next_step": "Licence proven and the whole list read (Internet Archive copy; the gazette's host does not resolve here). No size, age or point, and most rows are street figs: the good ones cannot be told apart from this list. The bureau's own site nature.iam.gov.mo/c/tree should have more; open it from another network."
+ },
+ {
+  "country": "Liechtenstein",
+  "verdict": "thin",
+  "source": "Inventar der Naturvorrangflaechen (1992), chapter 3.4 Naturdenkmalinventar with lists and maps per municipality; Eschen's own report updates its trees.",
+  "url": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-umwelt/publikationen/naturkindliche-forschung/b15-naturvorrangflaechen.pdf",
+  "trees": 89,
+  "per_tree": [
+   "species",
+   "object number",
+   "municipality",
+   "place on a printed map"
+  ],
+  "coordinates": "partly",
+  "licence": {
+   "text": "Not protected: 'c) decisions, records and reports of authorities and public administrations' (copyright law 1999, amended 2006, as summarised by Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Liechtenstein"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Mulberries of Schaan and Mauren",
+    "why": "left from the silkworm years"
+   },
+   {
+    "name": "Winter lime 0104, Balzers",
+    "why": "single lime in the inventory"
+   },
+   {
+    "name": "Yew 0511, Schaan",
+    "why": "only yew listed"
+   },
+   {
+    "name": "Oak 1001, Schellenberg",
+    "why": "single pedunculate oak"
+   },
+   {
+    "name": "Hollow pollard willow of Ruggell",
+    "why": "has its own German Wikipedia article; that article not opened"
+   }
+  ],
+  "next_step": "59 single trees and 30 groups, surveyed from 1980 on, no sizes or names. Some are gone (Eschen's report records a felled lime). Look for the current Naturdenkmal layer on geodaten.llv.li, not reached."
+ },
+ {
+  "country": "Malta",
+  "verdict": "thin",
+  "source": "Subsidiary Legislation 445.02, List of Historical Trees having an Antiquarian Importance Order (Government Notice 269 of 1933).",
+  "url": "https://legislation.mt/eli/sl/445.2/eng/pdf",
+  "trees": 13,
+  "per_tree": [
+   "species",
+   "place"
+  ],
+  "coordinates": "no",
+  "licence": {
+   "text": "No sentence freeing official texts was found for Malta. Used as facts only (a place and a species), nothing copied.",
+   "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Malta"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Ancient olives of Bidnija",
+    "why": "the best known old trees in the country"
+   },
+   {
+    "name": "Ancient holm oaks of Il-Ballut tal-Wardija",
+    "why": "named in the law of 1933"
+   },
+   {
+    "name": "Holm oaks of Imgiebah, Mellieha",
+    "why": "second old oak group"
+   },
+   {
+    "name": "Trees of San Anton Gardens",
+    "why": "public garden, pine, cypresses and old olives by name"
+   },
+   {
+    "name": "Holm oaks and ash of Buskett",
+    "why": "the island's only real wood"
+   }
+  ],
+  "next_step": "Six numbered entries, about 13 trees or groups, all in places people visit. We hold one Maltese tree today. Find each pin, check life (the list is from 1933) and access: Bidnija stands on farmland, and some San Anton trees are in the private garden."
+ },
+ {
+  "country": "Paraguay",
+  "verdict": "permission",
+  "source": "Colosos de la Tierra, yearly contest of the NGO A Todo Pulmon.",
+  "url": "",
+  "trees": 3348,
+  "per_tree": [
+   "species",
+   "girth and height",
+   "district",
+   "public or private ground",
+   "how to get there",
+   "story"
+  ],
+  "coordinates": "yes",
+  "licence": {
+   "text": "No licence or terms on the ArcGIS items (licenseInfo is empty). The contest's own rules were not found.",
+   "url": ""
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Guapo'y of Buena Vista, Caazapa",
+    "why": "18 m girth, public ground"
+   },
+   {
+    "name": "Rubber fig in Asuncion",
+    "why": "16 m girth, public ground"
+   },
+   {
+    "name": "Guapo'y of Paso Barreto, Concepcion",
+    "why": "15.18 m, winner of 2021; private ground"
+   },
+   {
+    "name": "Guapo'y in Asuncion",
+    "why": "12 m girth, public ground"
+   },
+   {
+    "name": "Samu'u near Loma Plata, Chaco",
+    "why": "7.23 m, semi-finalist 2016, visited by tourists"
+   }
+  ],
+  "next_step": "5,496 entries, 3,348 with a second girth figure, 1,137 of those on public ground. Ask A Todo Pulmon for a file of the trees only."
+ },
+ {
+  "country": "Ukraine",
+  "verdict": "thin",
+  "source": "Ukrainian Wikipedia, 'Vydatni dereva Kyieva' (outstanding trees of Kyiv).",
+  "url": "https://uk.wikipedia.org/wiki/Видатні_дерева_Києва",
+  "trees": 143,
+  "per_tree": [
+   "species",
+   "address",
+   "age",
+   "girth",
+   "height",
+   "condition",
+   "year protected"
+  ],
+  "coordinates": "no",
+  "licence": {
+   "text": "Wikipedia text is CC BY-SA 4.0; facts only. The tables rest on a printed book of 2011.",
+   "url": "https://uk.wikipedia.org/wiki/Видатні_дерева_Києва"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Old Oak, Vyshhorodska street 85a",
+    "why": "6 m girth, 30 m high, stands in a hospital ground"
+   },
+   {
+    "name": "Oaks of the Holosiiv forest",
+    "why": "several in the first table"
+   }
+  ],
+  "next_step": "143 rows with a girth, up to 7 m, data from about 2009 to 2011, no points. Not a place to send walkers now; keep for later. No national open list found."
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "verdict": "thin",
+  "source": "Catalogue 'Memorijalna stabla u kulturnom krajoliku Tuzlanske regije' (heritage institute of Tuzla Canton, 2020).",
+  "url": "https://bastina.ba/wp-content/uploads/2021/04/katalog_memorijalna_stabla_final.pdf",
+  "trees": 12,
+  "per_tree": [
+   "species",
+   "place",
+   "story",
+   "girth for two"
+  ],
+  "coordinates": "no",
+  "licence": {
+   "text": "No licence stated in the catalogue; an exhibition catalogue is not an official text. Facts only.",
+   "url": "https://bastina.ba/memorijalna-stabla-u-kulturnom-krajoliku-tuzlanske-regije/"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Old oak at the Kreka school, Tuzla",
+    "why": "670 cm girth, over 300 years"
+   },
+   {
+    "name": "Old oak of Pozarnica",
+    "why": "505 cm, national monument together with its church since 2009"
+   },
+   {
+    "name": "Silver lime at the White Mosque, Gornja Tuzla",
+    "why": "over 25 m, beside a mosque of 1533"
+   }
+  ],
+  "next_step": "Fifteen chapters, about 12 of them living single trees or small groups, all in the wider Tuzla region, pins to be found by hand. Leave out the Pasci oak, felled in 2012. No national list found."
+ },
+ {
+  "country": "Montenegro",
+  "verdict": "thin",
+  "source": "Municipal protection studies (Kotor black poplar, 2020) and a draft for the oak of Ubalac; no national tree list found.",
+  "url": "https://www.kotor.me/files/documents/1602069272-Studija%20zastite%20-%20Populus%20nigra%20-%20Kotor%20PDF%20Final%20(1).pdf",
+  "trees": 3,
+  "per_tree": [
+   "species",
+   "girth",
+   "height",
+   "point (Kotor)"
+  ],
+  "coordinates": "partly",
+  "licence": {
+   "text": "'Copyright protection shall not include: [...] 2) official texts in the legislative, administrative and judicial domain'",
+   "url": "https://www.wipo.int/wipolex/en/text/433530"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Black poplar, Kotor old town",
+    "why": "510 cm; we already have it"
+   },
+   {
+    "name": "Downy oak of Ubalac, Gornji Orahovac",
+    "why": "draft decision of the municipality, not opened"
+   },
+   {
+    "name": "Skadar oak at Curioc, Danilovgrad",
+    "why": "named as protected in a regional study; from a search summary"
+   }
+  ],
+  "next_step": "We have Bar's olive and Kotor's poplar. Try the protected areas file on data.gov.me (no answer here)."
+ },
+ {
+  "country": "Armenia",
+  "verdict": "thin",
+  "source": "Government decision 967-N of 14.08.2008, list of natural monuments, biological section, as a PDF on the environment ministry's server.",
+  "url": "https://cms.environment.gov.am/assets/1389c757-6247-48ad-a9e9-4bdd68e9ff2b",
+  "trees": 5,
+  "per_tree": [
+   "name",
+   "species",
+   "village"
+  ],
+  "coordinates": "no",
+  "licence": {
+   "text": "Not subject to copyright: 'c) official documents - legal acts, contracts and their official translations' (as summarised by Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Armenia"
+  },
+  "opened": true,
+  "best_trees": [
+   {
+    "name": "Plane of Meghri",
+    "why": "in the town"
+   },
+   {
+    "name": "Plane of Zorakan, Tavush",
+    "why": "named monument"
+   },
+   {
+    "name": "Vardan Mamikonyan's oak, Aknaghbyur",
+    "why": "named after the hero of 451"
+   },
+   {
+    "name": "Plane of Sarigyugh",
+    "why": "beside the Yerevan to Noyemberyan road"
+   },
+   {
+    "name": "Yew of Voskepar",
+    "why": "in state forest near the border"
+   }
+  ],
+  "next_step": "The whole annex holds only these five tree entries, so the closed layer hides little. Pins by hand; Voskepar and Zorakan lie close to the Azerbaijani border."
+ },
+ {
+  "country": "Jersey",
+  "verdict": "thin",
+  "source": "Government of Jersey, List of Protected Trees (search page).",
+  "url": "https://gov.je/PlanningBuilding/TreesHedges/pages/protectedtreelist.aspx",
+  "trees": 64,
+  "per_tree": [
+   "parish",
+   "location",
+   "description",
+   "species"
+  ],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [
+   {
+    "name": "Yew of St Clement's church",
+    "why": "reported as the island's oldest, about 400 years; from a search summary"
+   }
+  ],
+  "next_step": "Only the search form was opened, not the list; 64 entries is a 2019 figure from a search summary. No terms read."
+ },
+ {
+  "country": "Bolivia",
+  "verdict": "thin",
+  "source": "La Paz, municipal law 382 of 2019 on heritage trees.",
+  "url": "https://lapaz.bo/wp-content/uploads/2024/07/LMA-382-19-arboles-patrimoniales.pdf",
+  "trees": null,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "Not opened: the server timed out on every try and the Internet Archive has no copy. Whether it lists trees is unknown. Try from another network."
+ },
+ {
+  "country": "Azerbaijan",
+  "verdict": "thin",
+  "source": "Council of Ministers decision 167 of 1982, seen only in a search summary of a news agency report (the page itself answers 403).",
+  "url": "https://azertag.az/xeber/1768243",
+  "trees": null,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [
+   {
+    "name": "Plane of Hadrut",
+    "why": "reported 4.5 m across and 40 m high; from a search summary"
+   }
+  ],
+  "next_step": "The list itself was not found. By the same report most listed planes in the war zone were cut. Look in e-qanun.az."
+ },
+ {
+  "country": "Georgia",
+  "verdict": "nothing",
+  "source": "Law on natural monuments (matsne.gov.ge 2092915) skimmed by keyword: caves, canyons and waterfalls, no tree found. The ArcGIS maps are the same monuments.",
+  "url": "https://matsne.gov.ge/ka/document/view/2092915",
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": true,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Belarus",
+  "verdict": "nothing",
+  "source": "The reserves law and a Minsk decision of 2017 name a few oak groves; no list with sizes found.",
+  "url": "https://pravo.by/novosti/novosti-pravo-by/2017/november/26236/",
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Costa Rica",
+  "verdict": "nothing",
+  "source": "No list found in decrees, FAOLEX titles or contests. We have three trees there.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Panama",
+  "verdict": "nothing",
+  "source": "A city by-law defines notable trees; no list found.",
+  "url": "https://faolex.fao.org/docs/pdf/pan90353.pdf",
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Guatemala",
+  "verdict": "nothing",
+  "source": "The forest institute's bulletin on emblematic trees is about species, not trees.",
+  "url": "https://inab.gob.gt/images/boletines/2025/septiembre/Boletín_árboles_emblemáticos.pdf",
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": true,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Cuba",
+  "verdict": "nothing",
+  "source": "A conference paper counts 2,129 trees in heritage areas (search summary); the file came back empty.",
+  "url": "https://memorias-eventos.upr.edu.cu/index.php/SIMFOR_2018/taller2/paper/download/1479/938",
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Venezuela",
+  "verdict": "nothing",
+  "source": "One search. Only single famous trees.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Cambodia",
+  "verdict": "nothing",
+  "source": "Shared one search with Nepal and Bhutan: a weak no.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Nepal",
+  "verdict": "nothing",
+  "source": "Shared one search with Cambodia and Bhutan: a weak no.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Bhutan",
+  "verdict": "nothing",
+  "source": "Shared one search with Cambodia and Nepal: a weak no.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Sri Lanka",
+  "verdict": "nothing",
+  "source": "One search. Trees are protected through archaeology notices, no list found.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Malaysia",
+  "verdict": "nothing",
+  "source": "One search in Malay and English. No list found.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Mauritius",
+  "verdict": "nothing",
+  "source": "One search. Protected species only.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Reunion",
+  "verdict": "nothing",
+  "source": "The CAUE inventory exists, but its ArcGIS maps are empty shells.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Martinique",
+  "verdict": "nothing",
+  "source": "One search. Only the Zamana of Ceron, tree of the year 2016.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Jamaica",
+  "verdict": "nothing",
+  "source": "Shared one search with Trinidad. Parish trees are species.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "verdict": "nothing",
+  "source": "Shared one search with Jamaica: a weak no.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Bermuda",
+  "verdict": "nothing",
+  "source": "Two searches. No list found.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Andorra",
+  "verdict": "nothing",
+  "source": "One search in Catalan. No catalogue found.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Faroe Islands",
+  "verdict": "nothing",
+  "source": "Shared one search with Jersey and Bermuda: a weak no.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Jordan",
+  "verdict": "nothing",
+  "source": "One search in Arabic. No list found.",
+  "url": null,
+  "trees": 0,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [],
+  "next_step": "None. Wait for a reader or an ambassador."
+ },
+ {
+  "country": "Lebanon",
+  "verdict": "thin",
+  "source": "Studies of centennial olives (Chalak and others 2014 and 2018, Camarero and others 2024), seen in search summaries only.",
+  "url": "https://hal.archives-ouvertes.fr/hal-01607698",
+  "trees": 6,
+  "per_tree": [],
+  "coordinates": "no",
+  "licence": null,
+  "opened": false,
+  "best_trees": [
+   {
+    "name": "Olives of Bshaaleh (the Noah trees)",
+    "why": "six, one carbon dated at about 1,161 years, plus or minus 131; from a search summary"
+   }
+  ],
+  "next_step": "One place, no national list. Tables not opened. Check safety and travel advice first."
+ }
+]

@@ -126,7 +126,7 @@
  },
  {
   "place": "berzeshte",
-  "id": "brh_001",
+  "id": "bzq_001",
   "name": "The Plane of Bërzeshtë",
   "species": "Oriental Plane (Platanus orientalis)",
   "age_estimate": "about 560 years, by local reckoning",
@@ -202,7 +202,7 @@
  },
  {
   "place": "leskovik",
-  "id": "lvk_001",
+  "id": "lkq_001",
   "name": "The Plane of Leskovik",
   "species": "Oriental Plane (Platanus orientalis)",
   "age_estimate": "about 300 years, by the municipality",
@@ -287,7 +287,7 @@
  },
  {
   "place": "llogara",
-  "id": "lgr_001",
+  "id": "lqz_001",
   "name": "The Flag Pine of Llogara",
   "species": "Austrian Pine (Pinus nigra)",
   "age_estimate": "about 100 years",
@@ -503,7 +503,7 @@
  },
  {
   "place": "progonat",
-  "id": "pgn_001",
+  "id": "pgq_001",
   "name": "The Plane of Progonat",
   "species": "Oriental Plane (Platanus orientalis)",
   "age_estimate": "",
@@ -771,7 +771,7 @@
  },
  {
   "place": "frankth",
-  "id": "frt_001",
+  "id": "fkh_001",
   "name": "The Tusha Oak of Frankth",
   "species": "Oak (Quercus sp.)",
   "age_estimate": "",

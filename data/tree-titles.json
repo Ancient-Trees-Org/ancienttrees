@@ -9976,14 +9976,14 @@
 },
 "brh_001": {
 "en": "The pine on the church roof, Nerežišća",
-"nl": "De plataan van Bërzeshtë",
-"de": "Die Platane von Bërzeshtë",
-"fr": "Le platane de Bërzeshtë",
-"es": "El plátano de Bërzeshtë",
-"it": "Il platano di Bërzeshtë",
-"pt": "O plátano de Bërzeshtë",
-"ja": "バルゼシュタのプラタナス",
-"ko": "버르제슈터의 플라타너스"
+"nl": "De den op het kerkdak, Nerežišća",
+"de": "Die Kiefer auf dem Kirchendach, Nerežišća",
+"fr": "Le pin sur le toit de l'église, Nerežišća",
+"es": "El pino del tejado de la iglesia, Nerežišća",
+"it": "Il pino sul tetto della chiesa, Nerežišća",
+"pt": "O pinheiro no telhado da igreja, Nerežišća",
+"ja": "ネレジシュチャの教会の屋根の上の松",
+"ko": "네레지슈차 교회 지붕 위의 소나무"
 },
 "bri_001": {
 "en": "The Domesday Oak",
@@ -12074,6 +12074,17 @@
 "pt": "O carvalho de Kastelič",
 "ja": "カステリッチのオーク",
 "ko": "카스텔리치의 참나무"
+},
+"bzq_001": {
+"en": "The Plane of Bërzeshtë",
+"nl": "De plataan van Bërzeshtë",
+"de": "Die Platane von Bërzeshtë",
+"fr": "Le platane de Bërzeshtë",
+"es": "El plátano de Bërzeshtë",
+"it": "Il platano di Bërzeshtë",
+"pt": "O plátano de Bërzeshtë",
+"ja": "バルゼシュタのプラタナス",
+"ko": "버르제슈터의 플라타너스"
 },
 "cad_001": {
 "en": "The Ficus of Alameda Apodaca",
@@ -22118,6 +22129,17 @@
 "ja": "山の神の藤",
 "ko": "산신 등나무"
 },
+"fkh_001": {
+"en": "The Tusha Oak of Frankth",
+"nl": "De Tusha-eik van Frankth",
+"de": "Die Tusha-Eiche von Frankth",
+"fr": "Le chêne Tusha de Frankth",
+"es": "El roble Tusha de Frankth",
+"it": "La quercia Tusha di Frankth",
+"pt": "O carvalho Tusha de Frankth",
+"ja": "フランクスのトゥシャのオーク",
+"ko": "프랑크스의 투샤 참나무"
+},
 "fkn_001": {
 "en": "Pfarrlinde (Frankenthal, Sachsen)",
 "nl": "Pfarrlinde (Frankenthal, Saksen)",
@@ -23142,15 +23164,15 @@
 "ko": "웨이벌리 수도원 주목"
 },
 "frt_001": {
-"en": "The Tusha Oak of Frankth",
-"nl": "De Tusha-eik van Frankth",
-"de": "Die Tusha-Eiche von Frankth",
-"fr": "Le chêne Tusha de Frankth",
-"es": "El roble Tusha de Frankth",
-"it": "La quercia Tusha di Frankth",
-"pt": "O carvalho Tusha de Frankth",
-"ja": "フランクスのトゥシャのオーク",
-"ko": "프랑크스의 투샤 참나무"
+"en": "The Monkey Thorn on the Riverbed",
+"nl": "De apendoorn in de rivierbedding",
+"de": "Der Affendorn im Flussbett",
+"fr": "L'acacia du lit de la rivière",
+"es": "La acacia del lecho del río",
+"it": "L'acacia nel letto del fiume",
+"pt": "A acácia-espinho-de-macaco no leito do rio",
+"ja": "河床のモンキーソーン",
+"ko": "강바닥 멍키손"
 },
 "frx_001": {
 "en": "The Chapel Lime of Franchimont",
@@ -37663,14 +37685,14 @@
 },
 "lgr_001": {
 "en": "The Lough Gur Oak",
-"nl": "De vlagden van Llogara",
-"de": "Die Fahnenkiefer von Llogara",
-"fr": "Le pin drapeau de Llogara",
-"es": "El pino bandera de Llogara",
-"it": "Il pino bandiera di Llogara",
-"pt": "O pinheiro-bandeira de Llogara",
-"ja": "ロガラの旗の松",
-"ko": "로가라의 깃발 소나무"
+"nl": "De eik van Lough Gur",
+"de": "Die Eiche von Lough Gur",
+"fr": "Le chêne de Lough Gur",
+"es": "El roble de Lough Gur",
+"it": "La quercia di Lough Gur",
+"pt": "O carvalho de Lough Gur",
+"ja": "ガー湖のオーク",
+"ko": "거 호수 참나무"
 },
 "lgt_001": {
 "en": "Chandelier Tree",
@@ -38386,6 +38408,17 @@
 "pt": "O grande freixo de Västerlösa",
 "ja": "Västerlösaの大トネリコ",
 "ko": "Västerlösa의 큰 물푸레나무"
+},
+"lkq_001": {
+"en": "The Plane of Leskovik",
+"nl": "De plataan van Leskovik",
+"de": "Die Platane von Leskovik",
+"fr": "Le platane de Leskovik",
+"es": "El plátano de Leskovik",
+"it": "Il platano di Leskovik",
+"pt": "O plátano de Leskovik",
+"ja": "レスコヴィクのプラタナス",
+"ko": "레스코비크의 플라타너스"
 },
 "lkv_001": {
 "en": "The Spruce of Kynžvart",
@@ -39806,6 +39839,17 @@
 "ja": "パピーアミュール通りのセイヨウトチノキ",
 "ko": "파피어뮐 거리 가시칠엽수"
 },
+"lqz_001": {
+"en": "The Flag Pine of Llogara",
+"nl": "De vlagden van Llogara",
+"de": "Die Fahnenkiefer von Llogara",
+"fr": "Le pin drapeau de Llogara",
+"es": "El pino bandera de Llogara",
+"it": "Il pino bandiera di Llogara",
+"pt": "O pinheiro-bandeira de Llogara",
+"ja": "ロガラの旗の松",
+"ko": "로가라의 깃발 소나무"
+},
 "lrc_001": {
 "en": "The Fat Plane of Avilés",
 "nl": "De dikke plataan van Avilés",
@@ -40929,15 +40973,15 @@
 "ko": "화이트 홀 옆의 털가시나무"
 },
 "lvk_001": {
-"en": "The Plane of Leskovik",
-"nl": "De plataan van Leskovik",
-"de": "Die Platane von Leskovik",
-"fr": "Le platane de Leskovik",
-"es": "El plátano de Leskovik",
-"it": "Il platano di Leskovik",
-"pt": "O plátano de Leskovik",
-"ja": "レスコヴィクのプラタナス",
-"ko": "레스코비크의 플라타너스"
+"en": "The Kjose Oak",
+"nl": "De eik van Kjose",
+"de": "Die Eiche von Kjose",
+"fr": "Le chêne de Kjose",
+"es": "El roble de Kjose",
+"it": "La quercia di Kjose",
+"pt": "O carvalho de Kjose",
+"ja": "ヒョーセのオーク",
+"ko": "쇼세 참나무"
 },
 "lvk_002": {
 "en": "The Commandant's Oaks of Stavern",
@@ -54369,15 +54413,15 @@
 "ko": "가우레 참나무"
 },
 "pgn_001": {
-"en": "The Plane of Progonat",
-"nl": "De plataan van Progonat",
-"de": "Die Platane von Progonat",
-"fr": "Le platane de Progonat",
-"es": "El plátano de Progonat",
-"it": "Il platano di Progonat",
-"pt": "O plátano de Progonat",
-"ja": "プロゴナトのプラタナス",
-"ko": "프로고나트의 플라타너스"
+"en": "The Beautiful Oak of Plauginiai Forest",
+"nl": "De mooie eik van het Plauginiai-bos",
+"de": "Die schöne Eiche im Wald von Plauginiai",
+"fr": "Le beau chêne de la forêt de Plauginiai",
+"es": "El hermoso roble del bosque de Plauginiai",
+"it": "La bella quercia della foresta di Plauginiai",
+"pt": "O belo carvalho da floresta de Plauginiai",
+"ja": "プラウギニャイの森の美しいオーク",
+"ko": "플라우기냐이 숲의 아름다운 참나무"
 },
 "pgn_002": {
 "en": "Mikalojaus Daukša Oak, Betygala",
@@ -54389,6 +54433,17 @@
 "pt": "O carvalho de Mikalojus Daukša, Betygala",
 "ja": "ベティガラのミカロユス・ダウクシャのオーク",
 "ko": "베티갈라 미칼로유스 다욱샤 참나무"
+},
+"pgq_001": {
+"en": "The Plane of Progonat",
+"nl": "De plataan van Progonat",
+"de": "Die Platane von Progonat",
+"fr": "Le platane de Progonat",
+"es": "El plátano de Progonat",
+"it": "Il platano di Progonat",
+"pt": "O plátano de Progonat",
+"ja": "プロゴナトのプラタナス",
+"ko": "프로고나트의 플라타너스"
 },
 "pgr_001": {
 "en": "The Oak of Molinazzo",

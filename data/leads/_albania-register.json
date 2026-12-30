@@ -1,0 +1,1963 @@
+{
+ "country": "Albania",
+ "note": "What the run of 2026-12-30 looked at and left out, from the state list of natural monuments (planning agency map layers, facts only). A second run starts here, with the trees whose crown was seen at the point. A new list was approved on 2026-12-24 with 59 objects struck off; their names were not readable for us.",
+ "leads": [
+  {
+   "name": "Arra e Madhe e Zhepës",
+   "register_ref": "p1",
+   "county": "Berat",
+   "lat": 40.67632,
+   "lng": 20.289473,
+   "status": "lead",
+   "reason": "Degraded: dried and thinned, limbs sawn off, per local outlet 2024-06-01 (https://orakujtetomorrit.al/arra-e-zhepes-skrapar-dikur-monument-natyre-tashme-fatkeqesisht-e-degraduar-dhe-e-denatyruar/).",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Frasheri i Dervish Kamberit",
+   "register_ref": "p3",
+   "county": "Berat",
+   "lat": 40.46922,
+   "lng": 20.184818,
+   "status": "lead",
+   "reason": "State list only. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisat  e Çobenjve Velçan",
+   "register_ref": "p4",
+   "county": "Berat",
+   "lat": 40.604494,
+   "lng": 19.884366,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisi i Baba Fetahut",
+   "register_ref": "p5",
+   "county": "Berat",
+   "lat": 40.562261,
+   "lng": 20.314037,
+   "status": "lead",
+   "reason": "State list only; point falls in riverbed scrub with no single tree; pin not usable.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Mbreshtanit",
+   "register_ref": "p8",
+   "county": "Berat",
+   "lat": 40.722608,
+   "lng": 19.870621,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Plepat Konak te Tomorrices",
+   "register_ref": "p9",
+   "county": "Berat",
+   "lat": 40.670534,
+   "lng": 20.239451,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrapi (Lisi) i Veseshtes",
+   "register_ref": "p10",
+   "county": "Berat",
+   "lat": 40.518245,
+   "lng": 20.268071,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi Burimit Paftal",
+   "register_ref": "p11",
+   "county": "Berat",
+   "lat": 40.693209,
+   "lng": 19.874788,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Veleshnjës",
+   "register_ref": "p12",
+   "county": "Berat",
+   "lat": 40.629277,
+   "lng": 19.937947,
+   "status": "lead",
+   "reason": "State list only; no crown at the point on 2019 imagery. Lead.",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi i Zhitomit",
+   "register_ref": "p13",
+   "county": "Berat",
+   "lat": 40.626009,
+   "lng": 19.994379,
+   "status": "lead",
+   "reason": "Register only, imagery from 2019, no figures. One big crown at the point.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Rrapi ne lagjen Jani Vruho",
+   "register_ref": "p14",
+   "county": "Berat",
+   "lat": 40.701138,
+   "lng": 19.963937,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Ulliri i Dobronikut  Palikesht",
+   "register_ref": "p23",
+   "county": "Berat",
+   "lat": 40.694638,
+   "lng": 19.912238,
+   "status": "lead",
+   "reason": "No girth or height. Imagery (2019-10-04) shows one large dark crown at the state point among planted olives; which trunk it is needs a photo.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Ahu Blliçes",
+   "register_ref": "p24",
+   "county": "Diber",
+   "lat": 41.749466,
+   "lng": 20.365597,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisat e Lam Pores",
+   "register_ref": "p32",
+   "county": "Diber",
+   "lat": 41.69599,
+   "lng": 20.115433,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Varreve të Rexhës (Macukull)",
+   "register_ref": "p33",
+   "county": "Diber",
+   "lat": 41.696433,
+   "lng": 20.121795,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Xhamise(Rremull)",
+   "register_ref": "p34",
+   "county": "Diber",
+   "lat": 41.675357,
+   "lng": 20.035199,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisi i Bershinit",
+   "register_ref": "p35",
+   "county": "Diber",
+   "lat": 41.540631,
+   "lng": 20.086757,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Lisi i Dobit",
+   "register_ref": "p36",
+   "county": "Diber",
+   "lat": 41.687865,
+   "lng": 20.323823,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Fushe Lores(Barbullej)",
+   "register_ref": "p37",
+   "county": "Diber",
+   "lat": 41.66221,
+   "lng": 20.06771,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Kodrës së Varreve - Urxuall",
+   "register_ref": "p38",
+   "county": "Diber",
+   "lat": 41.679112,
+   "lng": 20.077598,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Macukull(varri i mire)",
+   "register_ref": "p39",
+   "county": "Diber",
+   "lat": 41.700643,
+   "lng": 20.12313,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Qafe Shenkollit",
+   "register_ref": "p40",
+   "county": "Diber",
+   "lat": 41.695861,
+   "lng": 20.071802,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Qershizes",
+   "register_ref": "p41",
+   "county": "Diber",
+   "lat": 41.672517,
+   "lng": 19.989522,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Lisi i Teqes se Domit",
+   "register_ref": "p42",
+   "county": "Diber",
+   "lat": 41.585965,
+   "lng": 20.002145,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi Kabe",
+   "register_ref": "p44",
+   "county": "Diber",
+   "lat": 41.697164,
+   "lng": 20.415208,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi në Varret e Kurmetës - Shqefën",
+   "register_ref": "p45",
+   "county": "Diber",
+   "lat": 41.667595,
+   "lng": 20.083593,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi te varet e Shqypit(Barbulle)",
+   "register_ref": "p46",
+   "county": "Diber",
+   "lat": 41.676329,
+   "lng": 20.067514,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Pisha  Zogje",
+   "register_ref": "p47",
+   "county": "Diber",
+   "lat": 41.580704,
+   "lng": 20.374776,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Pisha e Blliçes",
+   "register_ref": "p48",
+   "county": "Diber",
+   "lat": 41.749506,
+   "lng": 20.365426,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Qarri  I  Muharremit",
+   "register_ref": "p50",
+   "county": "Diber",
+   "lat": 41.514397,
+   "lng": 20.378608,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Rrapi i Celes(Patin)",
+   "register_ref": "p53",
+   "county": "Diber",
+   "lat": 41.556882,
+   "lng": 20.113894,
+   "status": "lead",
+   "reason": "Modest tree (250 cm).",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Çidhnës",
+   "register_ref": "p54",
+   "county": "Diber",
+   "lat": 41.759863,
+   "lng": 20.280429,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Marqethit(Lis)",
+   "register_ref": "p56",
+   "county": "Diber",
+   "lat": 41.627776,
+   "lng": 20.091736,
+   "status": "lead",
+   "reason": "flagged: one undated source; girth derived from 125 cm diameter; no dated sign of life.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi Zabelit(Gurre e Madhe)",
+   "register_ref": "p57",
+   "county": "Diber",
+   "lat": 41.53384,
+   "lng": 20.03595,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Çinari i Balliasit",
+   "register_ref": "p68",
+   "county": "Durres",
+   "lat": 41.338374,
+   "lng": 19.556304,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Ballabanecit",
+   "register_ref": "p70",
+   "county": "Durres",
+   "lat": 41.517459,
+   "lng": 19.785956,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi i Buranit",
+   "register_ref": "p71",
+   "county": "Durres",
+   "lat": 41.454813,
+   "lng": 19.826518,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Rubjekës",
+   "register_ref": "p72",
+   "county": "Durres",
+   "lat": 41.386952,
+   "lng": 19.584358,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Rrapi Kryeshkoze",
+   "register_ref": "p74",
+   "county": "Durres",
+   "lat": 41.527897,
+   "lng": 19.779118,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Selvia e Teqesë (Fushë Krujë)",
+   "register_ref": "p75",
+   "county": "Durres",
+   "lat": 41.48732,
+   "lng": 19.729262,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Dushku i Lleshanit",
+   "register_ref": "p78",
+   "county": "Elbasan",
+   "lat": 41.045485,
+   "lng": 20.165614,
+   "status": "lead",
+   "reason": "2014 article: 240 cm circumference, 250 years, wide crown; roadside tree present on imagery. Modest, lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Frashëri i Madh Polis - Valë",
+   "register_ref": "p79",
+   "county": "Elbasan",
+   "lat": 41.152884,
+   "lng": 20.215189,
+   "status": "lead",
+   "reason": "Only figure: 20 m, old, naturally damaged, among shrubs; no girth, age or recognition. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi Babaliut",
+   "register_ref": "p82",
+   "county": "Elbasan",
+   "lat": 41.023687,
+   "lng": 19.751478,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Mani i Çupit",
+   "register_ref": "p83",
+   "county": "Elbasan",
+   "lat": 41.280853,
+   "lng": 20.213557,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mani i Zi i Joronishtit",
+   "register_ref": "p84",
+   "county": "Elbasan",
+   "lat": 40.960736,
+   "lng": 20.259628,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Gurrës së Labinotit",
+   "register_ref": "p88",
+   "county": "Elbasan",
+   "lat": 41.183104,
+   "lng": 20.150584,
+   "status": "lead",
+   "reason": "2014 article: 120 years, 194 cm circumference; modest. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Haskos",
+   "register_ref": "p89",
+   "county": "Elbasan",
+   "lat": 41.072767,
+   "lng": 19.89717,
+   "status": "lead",
+   "reason": "State list only; imagery shows a cemetery edge with no large crown at the point. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Taksimit",
+   "register_ref": "p90",
+   "county": "Elbasan",
+   "lat": 41.215254,
+   "lng": 20.357935,
+   "status": "lead",
+   "reason": "2014 study: 180 cm circumference, 140 years; state point falls on bare earthworks on imagery. Not remarkable.",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi i Uruçaj",
+   "register_ref": "p91",
+   "county": "Elbasan",
+   "lat": 41.038243,
+   "lng": 19.809817,
+   "status": "lead",
+   "reason": "State list only; no outstanding crown at the point. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Vojvodës",
+   "register_ref": "p92",
+   "county": "Elbasan",
+   "lat": 41.116472,
+   "lng": 20.090617,
+   "status": "lead",
+   "reason": "Condition is the open question: in 2014 it was hollow, truncated and drying. Trunk figures published (173 cm diameter, 180 cm circumference) contradict each other, so no girth recorded. Deep shadow on imagery, crown not confirmed. Get a recent photo before publishing.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Hotolishtit",
+   "register_ref": "p93",
+   "county": "Elbasan",
+   "lat": 41.161812,
+   "lng": 20.397954,
+   "status": "lead",
+   "reason": "One source, 2014, no newer sign of life. The state point falls on a road bend with no large crown on Esri imagery of 2015; recent road works in the Hotolisht area. Pin not trustworthy. Published diameter (300 cm) does not fit the circumference."
+  },
+  {
+   "name": "Shpella e Pishkashit",
+   "register_ref": "p101",
+   "county": "Elbasan",
+   "lat": 41.096794,
+   "lng": 20.514528,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisi i Cfirit",
+   "register_ref": "p112",
+   "county": "Fier",
+   "lat": 40.649786,
+   "lng": 19.811418,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Vakëfit (i Njomë)",
+   "register_ref": "p113",
+   "county": "Fier",
+   "lat": 40.529271,
+   "lng": 19.894937,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi Lapulecit",
+   "register_ref": "p114",
+   "county": "Fier",
+   "lat": 40.626751,
+   "lng": 19.73796,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Lisi Vakefit ( Çerileres)",
+   "register_ref": "p115",
+   "county": "Fier",
+   "lat": 40.5311,
+   "lng": 19.891905,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Pisha e Egër në oazin e Divjakës",
+   "register_ref": "p116",
+   "county": "Fier",
+   "lat": 41.011215,
+   "lng": 19.487325,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Pazarit te Cakranit (Caire)",
+   "register_ref": "p118",
+   "county": "Fier",
+   "lat": 40.599387,
+   "lng": 19.620801,
+   "status": "lead",
+   "reason": "Register only; imagery from 2019; no figures.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Rrapi i Ujit Drizar",
+   "register_ref": "p119",
+   "county": "Fier",
+   "lat": 40.511447,
+   "lng": 19.793722,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Zhugrit",
+   "register_ref": "p120",
+   "county": "Fier",
+   "lat": 40.671255,
+   "lng": 19.707786,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i zonjes Bubullime",
+   "register_ref": "p121",
+   "county": "Fier",
+   "lat": 40.818545,
+   "lng": 19.648161,
+   "status": "lead",
+   "reason": "Register only. No figures; access across the field unknown. The crown is modest.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Rrepet e Peshkepiajve",
+   "register_ref": "p122",
+   "county": "Fier",
+   "lat": 40.648164,
+   "lng": 19.674331,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Peshkepiajve",
+   "register_ref": "p123",
+   "county": "Fier",
+   "lat": 40.647974,
+   "lng": 19.674786,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Selvite e Manastirit Ardenice",
+   "register_ref": "p124",
+   "county": "Fier",
+   "lat": 40.818687,
+   "lng": 19.593813,
+   "status": "lead",
+   "reason": "Register only: no number, size or age; group by the approach road, long shadows on imagery."
+  },
+  {
+   "name": "Vidhat Zharnec",
+   "register_ref": "p126",
+   "county": "Fier",
+   "lat": 40.934384,
+   "lng": 19.537206,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Vidhat Zharnec",
+   "register_ref": "p127",
+   "county": "Fier",
+   "lat": 40.934917,
+   "lng": 19.5378,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Selvite e Manastirit Ardenice",
+   "register_ref": "p128",
+   "county": "Fier",
+   "lat": 40.818627,
+   "lng": 19.593866,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Selvite e Manastirit Ardenice",
+   "register_ref": "p129",
+   "county": "Fier",
+   "lat": 40.818506,
+   "lng": 19.59361,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Selvite e Manastirit Ardenice",
+   "register_ref": "p130",
+   "county": "Fier",
+   "lat": 40.818441,
+   "lng": 19.593702,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Gështenja e Nepravishtës",
+   "register_ref": "p133",
+   "county": "Gjirokaster",
+   "lat": 40.001497,
+   "lng": 20.275853,
+   "status": "lead",
+   "reason": "Chestnut in woodland: cannot be told apart; no source.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Gështenja e Teqesë - Frashër",
+   "register_ref": "p134",
+   "county": "Gjirokaster",
+   "lat": 40.360316,
+   "lng": 20.429219,
+   "status": "lead",
+   "reason": "No crown visible at the point (2020 imagery); no source.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Levanit",
+   "register_ref": "p136",
+   "county": "Gjirokaster",
+   "lat": 40.477976,
+   "lng": 19.898528,
+   "status": "lead",
+   "reason": "Access unchecked; crown small; oak species unknown.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisi i Luzatit",
+   "register_ref": "p137",
+   "county": "Gjirokaster",
+   "lat": 40.26197,
+   "lng": 20.037527,
+   "status": "lead",
+   "reason": "Species conflict: the list calls it Lisi (oak), the iNaturalist record near it is a plane (and is not proven to be this tree). Settle species before shipping.",
+   "aerial": "crown about 15 m south of the point"
+  },
+  {
+   "name": "Përralli i Bodrishtës",
+   "register_ref": "p140",
+   "county": "Gjirokaster",
+   "lat": 39.901604,
+   "lng": 20.305178,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Rrapi i Dhoksatit",
+   "register_ref": "p143",
+   "county": "Gjirokaster",
+   "lat": 40.121456,
+   "lng": 20.184135,
+   "status": "lead",
+   "reason": "No sign of life or clear crown (hazy imagery).",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi i Hormovës",
+   "register_ref": "p145",
+   "county": "Gjirokaster",
+   "lat": 40.239706,
+   "lng": 20.102983,
+   "status": "lead",
+   "reason": "No clear crown at the point; no source beyond the list.",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi i Manastirit Stegopul",
+   "register_ref": "p147",
+   "county": "Gjirokaster",
+   "lat": 40.095293,
+   "lng": 20.254882,
+   "status": "lead",
+   "reason": "No clear crown at the point; no source beyond the list.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Ndëranit",
+   "register_ref": "p148",
+   "county": "Gjirokaster",
+   "lat": 40.169067,
+   "lng": 20.281339,
+   "status": "lead",
+   "reason": "No clear crown at the point; no source beyond the list.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Poliçanit",
+   "register_ref": "p149",
+   "county": "Gjirokaster",
+   "lat": 40.130696,
+   "lng": 20.351713,
+   "status": "lead",
+   "reason": "No clear crown at the point; no source beyond the list.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Selam Musait",
+   "register_ref": "p151",
+   "county": "Gjirokaster",
+   "lat": 40.298884,
+   "lng": 20.020161,
+   "status": "lead",
+   "reason": "Tepelenë square: imagery shows no large crown at the point; possibly gone or point off. Check on the ground.",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi i shkollës Sheper",
+   "register_ref": "p152",
+   "county": "Gjirokaster",
+   "lat": 40.169886,
+   "lng": 20.305145,
+   "status": "lead",
+   "reason": "School plane: not tellable in imagery, school access unproven.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Çatistës",
+   "register_ref": "p153",
+   "county": "Gjirokaster",
+   "lat": 40.031382,
+   "lng": 20.342137,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Çatistës",
+   "register_ref": "p154",
+   "county": "Gjirokaster",
+   "lat": 40.031572,
+   "lng": 20.342379,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Çatistës",
+   "register_ref": "p155",
+   "county": "Gjirokaster",
+   "lat": 40.031225,
+   "lng": 20.34219,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Koshovicës",
+   "register_ref": "p156",
+   "county": "Gjirokaster",
+   "lat": 39.817917,
+   "lng": 20.407905,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Koshovicës",
+   "register_ref": "p157",
+   "county": "Gjirokaster",
+   "lat": 39.817651,
+   "lng": 20.407871,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Selvia e Kishës në Leusë",
+   "register_ref": "p158",
+   "county": "Gjirokaster",
+   "lat": 40.219522,
+   "lng": 20.357159,
+   "status": "lead",
+   "reason": "Register names Selvia (singular) but several cypresses stand there; which is the protected one is unknown. Photo CC BY-NC.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Qytetit (Shënmëria)",
+   "register_ref": "p164",
+   "county": "Korce",
+   "lat": 40.620916,
+   "lng": 20.776463,
+   "status": "lead",
+   "reason": "No source beyond the state list; park imagery shows several large crowns, tree not identifiable. Lead. A Commons file 15 m from the point, \"Cezma e vjeter e Rrapeve të Korçës dhe kisha e shën Marisë\", may show the old planes; worth a second look.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Bredhi i Vishnjës",
+   "register_ref": "p171",
+   "county": "Korce",
+   "lat": 40.520026,
+   "lng": 20.826237,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Tushemishtit(Sallekemi i Tushemishtit)",
+   "register_ref": "p175",
+   "county": "Korce",
+   "lat": 40.900841,
+   "lng": 20.720924,
+   "status": "lead",
+   "reason": "Not a plane: a single salkëm (likely black locust) by St Panteleimon church, 120 years, 15 m, about 1 m across; alive per municipal portal but not remarkable enough (https://go2pogradec.al/atraksione/trashegimia-natyrore-3/sallkeni-i-tushemishtit-33/). Lead."
+  },
+  {
+   "name": "Mani i Shen Marenes",
+   "register_ref": "p178",
+   "county": "Korce",
+   "lat": 40.896585,
+   "lng": 20.479159,
+   "status": "lead",
+   "reason": "Municipal portal: 130 years, 10 m, 60 cm across, 4x4 plus walk; modest. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Rrodokalit",
+   "register_ref": "p181",
+   "county": "Korce",
+   "lat": 41.005581,
+   "lng": 20.553369,
+   "status": "lead",
+   "reason": "Municipal portal: 232 cm perimeter, 90 years, rough 4x4 road; not remarkable.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Selces se Siperme",
+   "register_ref": "p182",
+   "county": "Korce",
+   "lat": 40.95264,
+   "lng": 20.54133,
+   "status": "lead",
+   "reason": "State list only. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Bredhi i Shtikës",
+   "register_ref": "p183",
+   "county": "Korce",
+   "lat": 40.43416,
+   "lng": 20.713288,
+   "status": "lead",
+   "reason": "State list only. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Mbreshtanit",
+   "register_ref": "p186",
+   "county": "Korce",
+   "lat": 40.297601,
+   "lng": 20.516171,
+   "status": "lead",
+   "reason": "State list only. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Glines",
+   "register_ref": "p187",
+   "county": "Korce",
+   "lat": 40.115998,
+   "lng": 20.629018,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Glines",
+   "register_ref": "p188",
+   "county": "Korce",
+   "lat": 40.115772,
+   "lng": 20.628755,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Selvitë e Radovës",
+   "register_ref": "p189",
+   "county": "Korce",
+   "lat": 40.15965,
+   "lng": 20.548325,
+   "status": "lead",
+   "reason": "State list only. Lead."
+  },
+  {
+   "name": "Selvitë e Radovës",
+   "register_ref": "p190",
+   "county": "Korce",
+   "lat": 40.159556,
+   "lng": 20.548863,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Selvitë e Radovës",
+   "register_ref": "p191",
+   "county": "Korce",
+   "lat": 40.159554,
+   "lng": 20.548778,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Mecka e Benjezit",
+   "register_ref": "p195",
+   "county": "Korce",
+   "lat": 40.289552,
+   "lng": 20.573057,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrobulli i Lenies",
+   "register_ref": "p196",
+   "county": "Korce",
+   "lat": 40.782558,
+   "lng": 20.485494,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Plepat e Pilurit",
+   "register_ref": "p197",
+   "county": "Korce",
+   "lat": 40.65954,
+   "lng": 20.91931,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Manat  e kishes Shen Vangjelizmo-Gollomboc",
+   "register_ref": "p198",
+   "county": "Korce",
+   "lat": 40.856937,
+   "lng": 20.946017,
+   "status": "lead",
+   "reason": "State list only. Lead."
+  },
+  {
+   "name": "Dafina e Cerckes",
+   "register_ref": "p201",
+   "county": "Korce",
+   "lat": 40.124259,
+   "lng": 20.594436,
+   "status": "lead",
+   "reason": "State list only. Lead.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Arra e Dragobisë",
+   "register_ref": "p203",
+   "county": "Kukes",
+   "lat": 42.430933,
+   "lng": 19.99275,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Blijtë në Markaj",
+   "register_ref": "p204",
+   "county": "Kukes",
+   "lat": 42.351958,
+   "lng": 20.05705,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Blijtë në Markaj",
+   "register_ref": "p205",
+   "county": "Kukes",
+   "lat": 42.352056,
+   "lng": 20.056306,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Pisha e Gjegjanit",
+   "register_ref": "p224",
+   "county": "Kukes",
+   "lat": 42.101764,
+   "lng": 20.495392,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Pisha e Gjinajve",
+   "register_ref": "p225",
+   "county": "Kukes",
+   "lat": 42.118282,
+   "lng": 20.436648,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Qarri Vedhe",
+   "register_ref": "p232",
+   "county": "Lezhe",
+   "lat": 41.738162,
+   "lng": 19.871615,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Daulles",
+   "register_ref": "p233",
+   "county": "Lezhe",
+   "lat": 41.606229,
+   "lng": 19.772955,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Grykës",
+   "register_ref": "p234",
+   "county": "Lezhe",
+   "lat": 41.778949,
+   "lng": 19.675017,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Arra e Madhe (Zagore)",
+   "register_ref": "p240",
+   "county": "Shkoder",
+   "lat": 42.285173,
+   "lng": 19.499573,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Bliri Bzhetës",
+   "register_ref": "p241",
+   "county": "Shkoder",
+   "lat": 42.314711,
+   "lng": 19.547896,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Bliri te ura e Shales",
+   "register_ref": "p242",
+   "county": "Shkoder",
+   "lat": 42.303983,
+   "lng": 19.796708,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Caraca e Vrithit",
+   "register_ref": "p245",
+   "county": "Shkoder",
+   "lat": 42.330874,
+   "lng": 19.541745,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Cinari (foljeta) Ganjollit",
+   "register_ref": "p246",
+   "county": "Shkoder",
+   "lat": 42.011343,
+   "lng": 19.589432,
+   "status": "lead",
+   "reason": "Large crown beside a cemetery on 2025 imagery, but no source on the tree beyond the state list; lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Foljeta e Lohjes",
+   "register_ref": "p248",
+   "county": "Shkoder",
+   "lat": 42.265318,
+   "lng": 19.532415,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Geshtenja e Mgullit",
+   "register_ref": "p249",
+   "county": "Shkoder",
+   "lat": 42.268383,
+   "lng": 19.679727,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Geshtenje e Rrapes",
+   "register_ref": "p250",
+   "county": "Shkoder",
+   "lat": 42.043,
+   "lng": 19.967039,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Hurdha e Tisit",
+   "register_ref": "p253",
+   "county": "Shkoder",
+   "lat": 42.005651,
+   "lng": 19.850303,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Minaqit (Domnë)",
+   "register_ref": "p256",
+   "county": "Shkoder",
+   "lat": 42.136741,
+   "lng": 19.601606,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Minaqit (Domnë)",
+   "register_ref": "p257",
+   "county": "Shkoder",
+   "lat": 42.136646,
+   "lng": 19.60148,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Mani i Zi",
+   "register_ref": "p258",
+   "county": "Shkoder",
+   "lat": 42.04269,
+   "lng": 19.89423,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mriza (Ahu) e Treimadh",
+   "register_ref": "p259",
+   "county": "Shkoder",
+   "lat": 42.30419,
+   "lng": 19.82959,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizi (ahu) i pleshtit (Boge)",
+   "register_ref": "p260",
+   "county": "Shkoder",
+   "lat": 42.394611,
+   "lng": 19.684006,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizi (ahu) Qaf Boshit",
+   "register_ref": "p261",
+   "county": "Shkoder",
+   "lat": 42.296338,
+   "lng": 19.74022,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizi (panja) Gagut",
+   "register_ref": "p262",
+   "county": "Shkoder",
+   "lat": 42.340319,
+   "lng": 19.77096,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizi i Memajve",
+   "register_ref": "p263",
+   "county": "Shkoder",
+   "lat": 42.031441,
+   "lng": 19.938015,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizi i Nderlugjeve",
+   "register_ref": "p264",
+   "county": "Shkoder",
+   "lat": 42.094816,
+   "lng": 19.927409,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizi( Ahu) Pejdana",
+   "register_ref": "p265",
+   "county": "Shkoder",
+   "lat": 42.308195,
+   "lng": 19.836446,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Panja e Qafes se Barit",
+   "register_ref": "p266",
+   "county": "Shkoder",
+   "lat": 41.994738,
+   "lng": 20.073356,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Pisha e Dardhes",
+   "register_ref": "p267",
+   "county": "Shkoder",
+   "lat": 42.192893,
+   "lng": 20.155463,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Pisha e Shejzës",
+   "register_ref": "p268",
+   "county": "Shkoder",
+   "lat": 42.175801,
+   "lng": 19.998935,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Pisha Flamur e qafës së Pejës",
+   "register_ref": "p269",
+   "county": "Shkoder",
+   "lat": 42.440218,
+   "lng": 19.76948,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Vidhat tek pusi i Markajve",
+   "register_ref": "p288",
+   "county": "Shkoder",
+   "lat": 42.351187,
+   "lng": 19.487883,
+   "status": "lead",
+   "reason": "Proposed for removal in 2026 draft: no longer exists (citizens.al, 30 Oct 2026)"
+  },
+  {
+   "name": "Rrapi i Kom Ka",
+   "register_ref": "p294",
+   "county": "Tirane",
+   "lat": 41.290823,
+   "lng": 20.029106,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Kranes",
+   "register_ref": "p295",
+   "county": "Tirane",
+   "lat": 41.319349,
+   "lng": 19.936984,
+   "status": "lead",
+   "reason": "Named in a Tirana list only; figures only in a search summary; not checked further; lead",
+   "aerial": "no crown seen at the point"
+  },
+  {
+   "name": "Rrapi i Ndroqit",
+   "register_ref": "p296",
+   "county": "Tirane",
+   "lat": 41.264639,
+   "lng": 19.654394,
+   "status": "lead",
+   "reason": "Only named in lists (mesazhi.com 2017); no clear large crown at the point on 2025 imagery; status unproven; figures seen only in a search summary",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Priskes",
+   "register_ref": "p297",
+   "county": "Tirane",
+   "lat": 41.309799,
+   "lng": 19.929626,
+   "status": "lead",
+   "reason": "Crown near point on 2025 imagery; article with figures (standard.al 2017) is now 404 and its figures contradict each other; lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Zall Dajtit",
+   "register_ref": "p298",
+   "county": "Tirane",
+   "lat": 41.401511,
+   "lng": 19.919617,
+   "status": "lead",
+   "reason": "No source found beyond the state list (searched lightly or not at all); unresearched lead",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Qiparisi i Kambanores se Kishes se Vunoit",
+   "register_ref": "p309",
+   "county": "Vlore",
+   "lat": 40.137902,
+   "lng": 19.695229,
+   "status": "lead",
+   "reason": "Bell-tower cypress: listed, but no dated sighting, measurement or photo of it found; not visible in aerial imagery. Worth a second look.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i cezmes - Mifol",
+   "register_ref": "p310",
+   "county": "Vlore",
+   "lat": 40.598734,
+   "lng": 19.490512,
+   "status": "lead",
+   "reason": "Mifol fountain plane: no clear crown, no source.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Kalases",
+   "register_ref": "p312",
+   "county": "Vlore",
+   "lat": 40.01587,
+   "lng": 19.959559,
+   "status": "lead",
+   "reason": "Not tellable among village trees; no source.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Kosmarit Kudhes",
+   "register_ref": "p313",
+   "county": "Vlore",
+   "lat": 40.100359,
+   "lng": 19.818155,
+   "status": "lead",
+   "reason": "Kudhës plane: not tellable; burn scar next to the village in 2025 imagery; no source.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Muzines",
+   "register_ref": "p314",
+   "county": "Vlore",
+   "lat": 39.931664,
+   "lng": 20.206716,
+   "status": "lead",
+   "reason": "Muzinë: not tellable in wooded roadside; no source.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Shenvarvares (Velce)",
+   "register_ref": "p317",
+   "county": "Vlore",
+   "lat": 40.328055,
+   "lng": 19.667221,
+   "status": "lead",
+   "reason": "Velçë: in thicket, no source.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrapi i Shenvasise",
+   "register_ref": "p318",
+   "county": "Vlore",
+   "lat": 39.959486,
+   "lng": 19.962202,
+   "status": "lead",
+   "reason": "Register only; no girth, age or story found.",
+   "aerial": "crown at the point"
+  },
+  {
+   "name": "Rrapi i Shkolles Nr.1",
+   "register_ref": "p319",
+   "county": "Vlore",
+   "lat": 40.429868,
+   "lng": 19.493461,
+   "status": "lead",
+   "reason": "Vlorë school plane: crown in shadow, school-ground access unproven.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Delvines",
+   "register_ref": "p321",
+   "county": "Vlore",
+   "lat": 39.947949,
+   "lng": 20.099829,
+   "status": "lead",
+   "reason": "Register only; a group (Rrepet); imagery 2021 and crowns there may include conifers."
+  },
+  {
+   "name": "Rrepet e Rusanit",
+   "register_ref": "p322",
+   "county": "Vlore",
+   "lat": 39.951633,
+   "lng": 20.076631,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Tisi plak",
+   "register_ref": "p340",
+   "county": "Vlore",
+   "lat": 40.209931,
+   "lng": 19.567611,
+   "status": "lead",
+   "reason": "Old yew in dense Llogara forest: not tellable, no source, no sign of life.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Delvines",
+   "register_ref": "p343",
+   "county": "Vlore",
+   "lat": 39.949342,
+   "lng": 20.098382,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Delvines",
+   "register_ref": "p344",
+   "county": "Vlore",
+   "lat": 39.94849,
+   "lng": 20.098076,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Delvines",
+   "register_ref": "p345",
+   "county": "Vlore",
+   "lat": 39.948834,
+   "lng": 20.097141,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Delvines",
+   "register_ref": "p346",
+   "county": "Vlore",
+   "lat": 39.948675,
+   "lng": 20.09748,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Qarrat e Gjinovecit",
+   "register_ref": "a17",
+   "county": "Diber",
+   "lat": 41.387683,
+   "lng": 20.512875,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Tisat e Mbasdejes",
+   "register_ref": "a28",
+   "county": "Diber",
+   "lat": 41.666958,
+   "lng": 20.192739,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e shkolles Macukull",
+   "register_ref": "a34",
+   "county": "Diber",
+   "lat": 41.690485,
+   "lng": 20.098451,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Kishes(Groshot)",
+   "register_ref": "a35",
+   "county": "Diber",
+   "lat": 41.702843,
+   "lng": 20.04143,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Arramerasit (Fushe Krujë)",
+   "register_ref": "a58",
+   "county": "Durres",
+   "lat": 41.466358,
+   "lng": 19.723892,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Dushkaja e Katër Lisave",
+   "register_ref": "a76",
+   "county": "Elbasan",
+   "lat": 40.836062,
+   "lng": 20.068663,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Pashtreshit",
+   "register_ref": "a88",
+   "county": "Elbasan",
+   "lat": 40.999058,
+   "lng": 20.228586,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Pisha e Fushë Kuqes Gjinar",
+   "register_ref": "a90",
+   "county": "Elbasan",
+   "lat": 41.019206,
+   "lng": 20.199883,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Byshekut",
+   "register_ref": "a98",
+   "county": "Elbasan",
+   "lat": 41.100395,
+   "lng": 20.124805,
+   "status": "lead",
+   "reason": "A group, not one tree; trunks are modest for the claimed age."
+  },
+  {
+   "name": "Rrepet e Gurakuqit",
+   "register_ref": "a107",
+   "county": "Elbasan",
+   "lat": 41.290478,
+   "lng": 20.189627,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Kalenjës (afër uzinës)",
+   "register_ref": "a112",
+   "county": "Fier",
+   "lat": 40.604719,
+   "lng": 19.774366,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Ngrasanit",
+   "register_ref": "a113",
+   "county": "Fier",
+   "lat": 40.637286,
+   "lng": 19.789527,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Rruges Fier - Vlore",
+   "register_ref": "a115",
+   "county": "Fier",
+   "lat": 40.716401,
+   "lng": 19.551604,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Ngurrëzës",
+   "register_ref": "a117",
+   "county": "Fier",
+   "lat": 40.819308,
+   "lng": 19.729803,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Plepat anes rruges Jergucat",
+   "register_ref": "a127",
+   "county": "Gjirokaster",
+   "lat": 39.938953,
+   "lng": 20.26738,
+   "status": "lead",
+   "reason": "Roadside row of poplars near Jergucat: an avenue, not one collectible tree."
+  },
+  {
+   "name": "Selvitë e kishës së Hllomosë",
+   "register_ref": "a131",
+   "county": "Gjirokaster",
+   "lat": 40.068058,
+   "lng": 20.346599,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Skoresë",
+   "register_ref": "a135",
+   "county": "Gjirokaster",
+   "lat": 40.108135,
+   "lng": 20.376521,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Kllëzit",
+   "register_ref": "a139",
+   "county": "Gjirokaster",
+   "lat": 40.130845,
+   "lng": 20.18518,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Manastirit Nivan",
+   "register_ref": "a150",
+   "county": "Gjirokaster",
+   "lat": 40.173714,
+   "lng": 20.283415,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Nivanit",
+   "register_ref": "a151",
+   "county": "Gjirokaster",
+   "lat": 40.180709,
+   "lng": 20.292627,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Vënjat e Konckës",
+   "register_ref": "a158",
+   "county": "Gjirokaster",
+   "lat": 40.222246,
+   "lng": 20.248661,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Kuqarit",
+   "register_ref": "a169",
+   "county": "Gjirokaster",
+   "lat": 40.290383,
+   "lng": 20.239077,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Grykës së Këlcyrës",
+   "register_ref": "a170",
+   "county": "Gjirokaster",
+   "lat": 40.296281,
+   "lng": 20.162302,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Grumbulli i Plepit te eger Varishte",
+   "register_ref": "a184",
+   "county": "Korce",
+   "lat": 40.350246,
+   "lng": 20.658967,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Shen Kollit Lengez",
+   "register_ref": "a186",
+   "county": "Korce",
+   "lat": 40.355506,
+   "lng": 20.641514,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Shënthanasit Polene",
+   "register_ref": "a198",
+   "county": "Korce",
+   "lat": 40.588987,
+   "lng": 20.682862,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Kalisit",
+   "register_ref": "a222",
+   "county": "Kukes",
+   "lat": 41.830828,
+   "lng": 20.366899,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Hormoqi i Valbonës",
+   "register_ref": "a248",
+   "county": "Kukes",
+   "lat": 42.439168,
+   "lng": 19.879673,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Geshtenja e vjeter Selite",
+   "register_ref": "a261",
+   "county": "Lezhe",
+   "lat": 41.637479,
+   "lng": 19.805968,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Lisat e Shën Mëhillit",
+   "register_ref": "a262",
+   "county": "Lezhe",
+   "lat": 41.66894,
+   "lng": 19.718898,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Frasheri  Kurbin Skuraj",
+   "register_ref": "a263",
+   "county": "Lezhe",
+   "lat": 41.673259,
+   "lng": 19.806643,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizi i Shnaprenës",
+   "register_ref": "a270",
+   "county": "Lezhe",
+   "lat": 41.781923,
+   "lng": 20.004727,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Rrepet e Kolshit",
+   "register_ref": "a273",
+   "county": "Lezhe",
+   "lat": 41.788582,
+   "lng": 19.679949,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Shpalit",
+   "register_ref": "a279",
+   "county": "Lezhe",
+   "lat": 41.859371,
+   "lng": 19.989426,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Marpepës",
+   "register_ref": "a283",
+   "county": "Lezhe",
+   "lat": 41.867138,
+   "lng": 20.049617,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Bungat e varrezave Korthpul",
+   "register_ref": "a286",
+   "county": "Shkoder",
+   "lat": 41.975692,
+   "lng": 19.807685,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Shirokes",
+   "register_ref": "a295",
+   "county": "Shkoder",
+   "lat": 42.059403,
+   "lng": 19.455095,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Vorrezave të Rëmajt",
+   "register_ref": "a297",
+   "county": "Shkoder",
+   "lat": 42.070621,
+   "lng": 19.527967,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Qarret e varrezave te Shenkollit ne Kryezi",
+   "register_ref": "a299",
+   "county": "Shkoder",
+   "lat": 42.104675,
+   "lng": 20.051483,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisi i Cilikojve",
+   "register_ref": "a304",
+   "county": "Shkoder",
+   "lat": 42.151751,
+   "lng": 19.604167,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mrizat e gurrës së pletkave",
+   "register_ref": "a322",
+   "county": "Shkoder",
+   "lat": 42.314028,
+   "lng": 19.83128,
+   "status": "lead",
+   "reason": "Not researched one by one.",
+   "aerial": "not decidable from the image"
+  },
+  {
+   "name": "Mullarët e gurtë të Radit - Rrapsh",
+   "register_ref": "a336",
+   "county": "Shkoder",
+   "lat": 42.406735,
+   "lng": 19.501007,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Lisat e Pilurit",
+   "register_ref": "a383",
+   "county": "Vlore",
+   "lat": 40.128767,
+   "lng": 19.775414,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Izvorit",
+   "register_ref": "a397",
+   "county": "Vlore",
+   "lat": 40.323245,
+   "lng": 19.510918,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Rrepet e Drashovices",
+   "register_ref": "a399",
+   "county": "Vlore",
+   "lat": 40.454507,
+   "lng": 19.578216,
+   "status": "lead",
+   "reason": "Not researched one by one."
+  },
+  {
+   "name": "Ullinjte e Trubullit ne Karbunare",
+   "register_ref": "a402",
+   "county": "Vlore",
+   "lat": 40.519551,
+   "lng": 19.703698,
+   "status": "lead",
+   "reason": "Karbunarë olive grove, 0.71 ha: no source, trees not tellable apart."
+  },
+  {
+   "name": "Rrapi i Tabakëve, Tirana",
+   "status": "blocked",
+   "reason": "Dead since 2021."
+  },
+  {
+   "name": "Rrapi në Konispol",
+   "status": "lead",
+   "reason": "On a paved circle in the centre of Konispol, heavily cut back, photograph on Commons (File:Rrapi në Konispol.jpg). Not researched."
+  }
+ ]
+}

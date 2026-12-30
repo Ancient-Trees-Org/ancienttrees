@@ -18130,6 +18130,22 @@
       "tokens": 450000,
       "trees": 42,
       "note": "Estimate, a little over the budget of 400k; the session was summarised halfway, so there is no exact count. No agents. 36 trees in Istria, six elsewhere in Croatia, no photographs. Looking at the aerial photographs and the catalogue's pictures, and 15 new place texts, cost most."
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verify+write",
+      "target": "albania register",
+      "tokens": 900000,
+      "trees": 29,
+      "note": "Estimate. Three verify agents by region counted 575k together, the session itself the rest. Far above target: the agents searched for written stories on trees that have none, while the aerial look by the session settled sixteen trees in one go. Next time look from the air first, then send agents only to trees with a crown."
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "research",
+      "target": "tree lists for countries we lack",
+      "tokens": 337000,
+      "trees": 0,
+      "note": "Counted. One agent, 36 countries: North Macedonia and Moldova ready to open, five thin."
     }
   ]
 }

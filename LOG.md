@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-30 session with Hidde: Albania opens, 29 trees in 25 places
+
+- **What changed in the product:** the app has its first trees in Albania (Hidde: "Ja, begin met Albanië"). Among them the 32-metre Plane of Libohovë with café tables under it, the Plane of Piraj where villagers marry and hold election meetings, the burned-out Plane of the Bezistan in Elbasan, Skanderbeg's Olive in Krujë castle and the wind-bent Flag Pine on the Llogara pass. Three carry a photograph (Elbasan, Palasë, Leskovik). App first, no web pages. Albania is closed again.
+- **Where they come from:** the state list of natural monuments, 231 trees and groups with a point (data/research/albania-monuments.json). Thirteen have a written story or measurements. Sixteen are on the list, and I looked at each on an aerial photograph: a crown of 20 metres or more at the spot. Their texts say only that.
+- **Not certain:** a new list was approved on 24 December with 59 monuments struck off, partly trees that were cut or dried out. The names sit behind a bot check, which I left alone. One of ours may have lost its place on the list; the texts say "Albania has listed it". Bërzeshtë has two candidate points 500 metres apart; the pin is on the restaurant named after the tree.
+- **Left over:** 205 leads with the reason in data/leads/_albania-register.json. The Tabakë plane in Tirana died in 2021.
+- **Cost:** an estimated 900k tokens, 31k a tree, twice our target. The agents looked for stories on trees that have none. Next time the aerial look comes first.
+- **Next countries, ranked** (data/research/new-countries-2026-12-30.json): North Macedonia (about 30 sites, seven listed planes in Ohrid) and Moldova (433 protected trees, 92 sites with a point) are ready. Malta, Kosovo, Macau and Liechtenstein have lists without sizes or points. Paraguay needs permission.
+- **Also fixed:** the check that signs in every day failed on a test that did not know the new tap before the code field; it passes again.
+
 ## 2026-12-30 reader judge: the Acton Park chestnut has its first photograph
 
 - **The Acton Park Sweet Chestnut (Wrexham)** now has a lead photograph, a reader's winter shot of the whole tree. Its pin moved 29 m to their phone's fix and is now confirmed. Someone walking a dog is small at the edge, so the photo is marked `people_shown`.

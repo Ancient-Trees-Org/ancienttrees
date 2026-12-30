@@ -3992,6 +3992,13 @@ data.gov.tw/license, translated: agencies "license users to use the data without
 - Same licence, download did not answer on 2026-12-29: Hsinchu City (67542), Penghu (113048), Chiayi County (133889). Taichung and Kaohsiung have lists without points or taken offline.
 - Used for single trees on 2026-12-29 (tpe_005, tyn_001). Not imported: both are lists of protected trees, most of them ordinary street and park trees, so a girth cut comes first.
 
+## Albania and the countries we lack, 2026-12-30
+
+- **Albania, run the same day.** Natural monuments by decree 676 of 2002 (faolex.fao.org/docs/pdf/alb68750.pdf), points on two public map layers of the planning agency AKPT found by searching ArcGIS in Albanian ("Monumente Natyre"). Marked Public, no licence named: facts only, no dots.
+- **What we missed on 29 December:** we searched for tree registers. In small countries the trees sit in a decree on natural monuments, beside caves and springs. Search the law and the map layers in the local language.
+- **Candidates for a next country** are in data/research/new-countries-2026-12-30.json.
+- **Hualien, Taiwan**: data.gov.tw 148109, 93 trees with girth, 15 of 5 m or more, open licence. Not yet used.
+
 ## The overlooked registers: a search of the whole world, 2026-12-29 (search only, nothing imported)
 
 Two tests, whatever the country: free to use, commercially too, with the proving sentence read at the source; and able to tell a great tree from a street tree (girth, height, age, a jury or a description). How wide it went: data.europa.eu in about 38 search terms, ArcGIS Online in about 70, GBIF, Zenodo, Socrata, OpenDataSoft, opendata.swiss, govdata.de, dati.gov.it, data.gouv.fr and some 45 national portals, then a web search for countries without a portal. "Good ones" below is a guess from the girths, not a count of visited trees.

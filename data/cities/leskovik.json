@@ -1,14 +1,14 @@
 {
-  "hero_tree_id": "lvk_001",
-  "oldest_tree_id": "lvk_001",
+  "hero_tree_id": "lkq_001",
+  "oldest_tree_id": "lkq_001",
   "city": "Leskovik",
   "country": "Albania",
   "status": "needs_curation",
-  "intro": "Leskovik is a mountain town at 900 metres in the south-east of Albania. The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall. Its age is given as about 300 years, by the municipality. It is the biggest tree on the square in the centre of Leskovik.",
+  "intro": "Leskovik is a mountain town at 900 metres in the south-east of Albania. The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall. Its age is given as about 300 years, by the municipality. It is the biggest tree on the square in the centre of Leskovik. We looked at an aerial photograph of April 2024, and the crown stands out clearly.",
   "meta_description": "Albania. The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall. Its age is given as about 300 years, by the municipality.",
   "question_meta": "The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall.",
   "question_answer": "The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall. Free, in the town centre beside the main road.",
-  "question_context": "Leskovik lies 900 metres up, and its main street runs towards this plane. The tree is 18 metres high under a crown shaped like a dome. The town calls it 300 years old. One account gives the trunk as 4.4 metres round and another as 6.9. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "question_context": "Leskovik lies 900 metres up, and its main street runs towards this plane. The tree is 18 metres high under a crown shaped like a dome. The town calls it 300 years old. One account gives the trunk as 4.4 metres round and another as 6.9. We looked at an aerial photograph of April 2024, and the crown stands out clearly. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026. Before that renewal 59 monuments were put forward to be taken off, partly because trees on the list had been cut, had dried out or had burned, and 26 were put forward to be added. On the public map of the list we counted 231 entries that are a tree or a group of trees. Planes are the largest group among them, and an Albanian plane is called rrap or çinar. Oaks come next, under the names lis, dushk and qarr.",
   "faq": [
     {
       "q": "How old is the Plane of Leskovik?",
@@ -25,7 +25,7 @@
   ],
   "trees": [
     {
-      "id": "lvk_001",
+      "id": "lkq_001",
       "name": "The Plane of Leskovik",
       "species": "Oriental Plane (Platanus orientalis)",
       "age_estimate": "about 300 years, by the municipality",

@@ -1,14 +1,14 @@
 {
-  "hero_tree_id": "brh_001",
-  "oldest_tree_id": "brh_001",
+  "hero_tree_id": "bzq_001",
+  "oldest_tree_id": "bzq_001",
   "city": "Bërzeshtë",
   "country": "Albania",
   "status": "needs_curation",
-  "intro": "Bërzeshtë is a village in the hills near Qukës, in the east of Albania. The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall. Its age is given as about 560 years, by local reckoning. The pin is on the village restaurant that carries the tree's name.",
+  "intro": "Bërzeshtë is a village in the hills near Qukës, in the east of Albania. The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall. Its age is given as about 560 years, by local reckoning. The pin is on the village restaurant that carries the tree's name. Albania has listed it as a natural monument.",
   "meta_description": "Albania. The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall.",
   "question_meta": "The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall.",
   "question_answer": "The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall. In the village, reached by the country road from Qukës.",
-  "question_context": "The village of Bërzeshtë holds a summer festival around this plane. It is 8.2 metres round and 26 metres high, and villagers used to meet under it to talk things over. When heavy rain damaged the wall that holds up its roots in December 2017, the mayor asked for help to save it. Its age is given as about 560 years. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "question_context": "The village of Bërzeshtë holds a summer festival around this plane. It is 8.2 metres round and 26 metres high, and villagers used to meet under it to talk things over. When heavy rain damaged the wall that holds up its roots in December 2017, the mayor asked for help to save it. Its age is given as about 560 years. The pin is on the village restaurant named after the tree, so look for the trunk close by. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026. Before that renewal 59 monuments were put forward to be taken off, partly because trees on the list had been cut, had dried out or had burned, and 26 were put forward to be added. On the public map of the list we counted 231 entries that are a tree or a group of trees. Planes are the largest group among them, and an Albanian plane is called rrap or çinar. Oaks come next, under the names lis, dushk and qarr.",
   "faq": [
     {
       "q": "How old is the Plane of Bërzeshtë?",
@@ -25,7 +25,7 @@
   ],
   "trees": [
     {
-      "id": "brh_001",
+      "id": "bzq_001",
       "name": "The Plane of Bërzeshtë",
       "species": "Oriental Plane (Platanus orientalis)",
       "age_estimate": "about 560 years, by local reckoning",

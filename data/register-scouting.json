@@ -1488,6 +1488,12 @@
    "country": "World",
    "status": "unscouted",
    "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". WEAK NO, one search shared with neighbours, nothing found: Bosnia and Herzegovina, Montenegro, North Macedonia, Albania, Kosovo, Georgia, Armenia, Azerbaijan, Kazakhstan, Lebanon, Iran, Pakistan, Nepal, Bhutan, Namibia, Botswana, Kenya, Uganda, Tanzania, Ghana, Madagascar, Morocco, Algeria, Tunisia, Senegal, Benin, Malaysia, Indonesia, Sri Lanka. NOT REACHED, only the world catalogues (data.europa.eu, ArcGIS Online, GBIF, Zenodo) searched, nothing found: Afghanistan, Andorra, Angola, Antigua and Barbuda, Bahamas, Bahrain, Bangladesh, Barbados, Belize, Bolivia, Brunei, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, Comoros, Congo, Costa Rica, Cote d'Ivoire, Cuba, Djibouti, Dominica, Dominican Republic, DR Congo, Egypt, El Salvador, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Fiji, Gabon, Gambia, Grenada, Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, Iraq, Jamaica, Jordan, Kiribati, Kuwait, Kyrgyzstan, Laos, Lesotho, Liberia, Libya, Liechtenstein, Malawi, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Micronesia, Monaco, Mongolia, Mozambique, Myanmar, Nauru, Nicaragua, Niger, Nigeria, North Korea, Oman, Palau, Palestine, Panama, Papua New Guinea, Paraguay, Qatar, Russia, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Seychelles, Sierra Leone, Solomon Islands, Somalia, South Sudan, Sudan, Suriname, Syria, Tajikistan, Timor-Leste, Togo, Tonga, Trinidad and Tobago, Turkmenistan, Tuvalu, Vanuatu, Vatican City, Venezuela, Yemen, Zambia."
+  },
+  {
+   "place": "Albania",
+   "country": "Albania",
+   "status": "found",
+   "note": "State list of natural monuments (decree 676/2002, revised 2019, 2021 and 2026-12-24), 231 trees and tree groups with a point on the map layers of the planning agency AKPT (services8.arcgis.com/iSbQO7EghMNBB1Un, Monumente_Natyre_POINT and _E_HARTA). Marked Public, no licence named, so facts only and no dots. Points were 4 to 55 m off where OpenStreetMap has the tree. RUN 2026-12-30: 29 trees in 25 places, app first, the rest in data/leads/_albania-register.json."
   }
  ],
  "out_of_focus": {
