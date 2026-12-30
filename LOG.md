@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 reader judge: one note read, nothing else waiting
+
+- **What changed in the product:** nothing. The only new item was a note under the Cypresses of Vipolže (vipolze/vpz_001), written by the reader who added the tree. It gives no measurement or age. Its claim that the trees are among Europe's oldest comes only as hearsay, so it stays off the page, and what the page already says about the missing age and Slovenia's oldest cypresses still holds. Note check closed `holds`, note marked read, no answer.
+- Nothing else waited: no photographs, leads, reports, readers' edits, tips, feedback, mailed photos, readers' words or copyright notices. The 12 open leads in _sightings.json are still our own account's and stay as they are. The backlog was empty at the start and at the end. qa source checks found nothing to fix, preflight 0 problems, i18ncheck clean.
+
 ## 2026-12-30 reader judge: an empty frame from Amsterdam held
 
 - **What changed in the product:** nothing went live. The one waiting app tree, "A tree in Amsterdam" (sighting 6bc74b78), has a photograph with no tree in it at all: a smooth gradient from pale blue to dark navy, most likely the lens pointed at the sky or covered. It has a GPS fix from the photo, but with nothing in the frame there is no particular tree for that fix to find, and nothing to show it is special. Held `bad_frame`. The standard bad_frame mail (submission 3302) asks for a photo of the whole tree and goes at the next knock. The reader sent nothing else.
