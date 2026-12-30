@@ -247,10 +247,7 @@ final class FlowWalk: XCTestCase {
                     // By identifier, and the words must CHANGE: this read the two
                     // English labels, so the walk failed in all seven other
                     // languages while the app was right (night check, 2026-12-22).
-                    // The page's own identifier covers the button's
-                    // ("collect-place-confirm" never reaches the tree), and it is
-                    // the only button that carries it.
-                    let b = $0.buttons["collect-place"].firstMatch
+                    let b = $0.buttons["collect-place-confirm"].firstMatch
                     XCTAssertTrue(b.waitForExistence(timeout: 20), "no button under the map")
                     let zoom = b.label
                     b.tap()
@@ -261,14 +258,14 @@ final class FlowWalk: XCTestCase {
                     XCTAssertFalse(b.isEnabled, "the tree could be put down where the phone is, the map never moved")
                 },
                 Step(name: "move-the-map") {
-                    let b = $0.buttons["collect-place"].firstMatch
+                    let b = $0.buttons["collect-place-confirm"].firstMatch
                     let from = $0.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0.6))
                     from.press(forDuration: 0.1, thenDragTo: $0.coordinate(withNormalizedOffset: .init(dx: 0.3, dy: 0.45)))
                     let ready = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: b)
                     XCTAssertEqual(XCTWaiter().wait(for: [ready], timeout: 10), .completed,
                                    "the map was moved and the tree still cannot be placed")
                 },
-                Step(name: "the-tree-is-here") { Self.tap($0, "collect-place") },
+                Step(name: "the-tree-is-here") { Self.tap($0, "collect-place-confirm") },
             ]),
             Flow(name: "add-new-tree-from-the-list",
                  // Beside the Hortus and Wertheimpark: four of ours within 80 m,

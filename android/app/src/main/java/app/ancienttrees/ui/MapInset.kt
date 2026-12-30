@@ -16,6 +16,7 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
@@ -131,7 +132,8 @@ fun MapInset(lat: Double, lng: Double, side: Dp? = 72.dp, height: Dp = 72.dp, mo
     val dark = Brand.dark
     val brand = Brand.colors
     val moss = (if (dark) brand.moss else brand.canopy).toArgb()
-    BoxWithConstraints(if (side != null) modifier.size(side) else modifier) {
+    // Its room is there before its picture, or everything under it jumps down (2026-12-30).
+    BoxWithConstraints(if (side != null) modifier.size(side) else modifier.height(height)) {
         val w = side?.value ?: maxWidth.value
         val h = side?.value ?: height.value
         val image by produceState<Bitmap?>(null, lat, lng, w, h, dark) {

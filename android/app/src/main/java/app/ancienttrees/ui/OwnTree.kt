@@ -537,7 +537,7 @@ private fun OwnLine(label: String, value: String?, id: String, onClick: () -> Un
         Text(label, fontSize = 16.sp, color = brand.ink, modifier = Modifier.weight(1f))
         if (value != null) {
             Text(value, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink, maxLines = 1,
-                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.weight(1.4f, fill = false))
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, textAlign = androidx.compose.ui.text.style.TextAlign.End, modifier = Modifier.weight(1.4f))
             Icon(Sym.ChevronRight, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp))
         } else {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {

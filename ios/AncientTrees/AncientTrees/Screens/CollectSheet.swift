@@ -1016,6 +1016,8 @@ struct CollectSheet: View {
                 .accessibilityIdentifier("collect-place-confirm") }
             }
         }
+        // A container, so the button and the cross keep their own names.
+        .accessibilityElement(children: .contain)
         .accessibilityIdentifier("collect-place")
     }
 
