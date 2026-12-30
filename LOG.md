@@ -3,7 +3,7 @@
 ## 2026-12-30 session with Hidde: three new opening photographs, and a real button under Leaderboards
 
 - The app opens with Hidde's three: the baobab of Mirbat in Oman, the camphor of Atsuta Shrine in Nagoya, the clipped yews of Painswick. The camphor carries its maker's name, as its licence asks. The files we hold are 1,500 to 1,600 pixels high, so they are a little soft on the biggest phones. iPhone and Android.
-- "Tell me when it's here" under Leaderboards is a white button in the green box, no longer loose words. iPhone, Android and website.
+- Under Leaderboards stands a white button, "I'm interested", no longer loose words. It said "Tell me when it's here", which promises a message nobody will send; after the press it says "Thanks, that helps." iPhone, Android and website.
 - Large copies of photographs: since the switch went on for everybody (28 December, 19:38) only iPhone build 53 sends them, and all three people on it who sent a photograph did. Build 52 and older and Android 16 cannot. So most new photographs have none yet, and it grows as people update. One gap closed on iPhone: somebody who had just signed in was skipped until the app had been away and back.
 
 ## 2026-12-30 session with Hidde: the magic link leads when you sign in, and signing out starts over

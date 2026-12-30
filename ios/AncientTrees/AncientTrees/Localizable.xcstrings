@@ -40290,54 +40290,54 @@
         }
       }
     },
-    "Tell me when it's here": {
+    "I'm interested": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sag mir, wenn es da ist"
+            "value": "Interessiert mich"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avísame cuando esté"
+            "value": "Me interesa"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prévenez-moi quand ce sera prêt"
+            "value": "Ça m’intéresse"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avvisami quando c’è"
+            "value": "Mi interessa"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "公開されたら知らせて"
+            "value": "興味があります"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "출시되면 알림 받기"
+            "value": "관심 있어요"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Laat het me weten als het er is"
+            "value": "Ik heb interesse"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avisa-me quando chegar"
+            "value": "Tenho interesse"
           }
         }
       }

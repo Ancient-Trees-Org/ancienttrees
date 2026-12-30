@@ -542,7 +542,7 @@ private fun LeaderboardSoon(host: PeopleHost) {
         if (onList) {
             Row(Modifier.heightIn(min = 44.dp).testTag("leaderboard-listed"), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Icon(Sym.Check, null, tint = brand.moss, modifier = Modifier.size(18.dp))
-                Text(stringResource(R.string.plus_listed), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+                Text(stringResource(R.string.report_thanks_more), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
             }
         } else {
             // The light button (ProfileStatsPage.swift, 2026-12-30).
