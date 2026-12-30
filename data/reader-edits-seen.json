@@ -296,8 +296,7 @@
    }
   },
   "0941ca76-14bb-43d8-ac20-889dccb1e087": {
-   "edit_since": "2026-12-30T05:28:02",
-   "seen_at": "2026-12-29T11:01:29",
+   "seen_at": "2026-12-30T05:29:07",
    "tree": "dubai/dxb_001",
    "values": {
     "age": null,
@@ -309,7 +308,7 @@
     ],
     "name": "A tree in Dubai",
     "note": "62ec47beb2dc5cb1",
-    "species": null
+    "species": "Ghaf (Prosopis cineraria)"
    }
   },
   "094a2107-6343-4ef6-bf83-c771cebc64b3": {

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 reader judge: the Dubai tree is a ghaf
+
+- **What changed in the product:** the Weeping Tree of Umm Suqeim (dubai/dxb_001) is now a Ghaf (Prosopis cineraria). The reader who added it gave the species through Edit tree. The tree is theirs, so their word goes in, and their photograph fits it: long weeping branches of fine leaves on a thick, twisted trunk. The page's FAQ answer and the place text no longer say the species is unknown. No translation carries Dubai. Taken in with `reader_edits.py --done`. No mail, since the page changing is the answer.
+- Nothing else waited: no copyright notices, queue photographs, reports, note checks, new notes, feedback, tips or mailed photographs. The 12 leads in _sightings.json with no hold are still all our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-30 reader judge: the Perth ambassador's line on the Brown's Lake red gum
 
 - **What changed in the product:** the Twin-Trunked Red Gum of Brown's Lake (perth/per_015) now ends "Managed by the City of Bayswater." The ambassador of Perth sent it through Suggest an edit (report 1000255): our story, word for word, plus that one sentence. Bedford is in the City of Bayswater, so nothing was wrong and it went in as written, named in `verified_sources`. No translation carries this tree. Closed `changed`; no mail, since the page changing is the answer.
