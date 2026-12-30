@@ -31,6 +31,7 @@ import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ours  # noqa: E402
 from inbox import SUPA, load_key  # noqa: E402
 
 LABELS = {
@@ -102,7 +103,8 @@ def counted_answers(rows, robot_times=None):
         except Exception:
             robot_times = []
     skip |= robot_rows(rows, robot_times)
-    return [r for r in rows if r.get("created_at") not in skip]
+    return [r for r in rows if r.get("created_at") not in skip
+            and not ours.is_robot_words(r.get("idea"), r.get("other_text"))]
 
 
 def waitlist_count(key):

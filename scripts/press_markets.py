@@ -630,8 +630,8 @@ def digest_parts():
     talks = interviews()
     # Only markets that answered on the face; the full table folds away.
     unread = len(unread_replies() - replies())
-    lines = ["<p>%d mailed, %d answered, %d reply%s not read yet, %d interview%s%s.</p>" % (
-        mailed, total, unread, "" if unread == 1 else "s (often an automatic receipt)",
+    lines = ["<p>%d mailed, %d answered, %d repl%s not read yet, %d interview%s%s.</p>" % (
+        mailed, total, unread, "y" if unread == 1 else "ies (often an automatic receipt)",
         len(talks), "" if len(talks) == 1 else "s",
         (": " + ", ".join(h.escape(t) for t in talks)) if talks else "")]
     full = ["<table><tr><th>market</th><th>desk</th><th>named</th><th>LinkedIn</th></tr>"]
