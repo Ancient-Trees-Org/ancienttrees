@@ -27723,9 +27723,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: looking up the whole oak in winter, a single straight dark trunk rising from behind temporary metal fencing into a wide bare crown of crooked limbs, brick houses and a church tower behind, daylight, colour, sharp. Wivenhoe's King George Oak, which the Ancient Tree Inventory (270789) and the Stop the Chop campaign the reader linked confirm. Live as wivenhoe/wvn_001, pin from the photograph's GPS.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "wivenhoe/wvn_001"
   }
  ]
 }

@@ -974,6 +974,34 @@
    "agreed": null
   },
   {
+   "id": "lead:46591488-4259-4ceb-a953-a0f7e5500600",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "King George Oak tree",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_f0928aeb25ec62a35e302db8/46591488-4259-4CEB-A953-A0F7E5500600.jpg",
+   "reader_note": "The tree was accused contributing to subsidence. Town council planned to fell the tree. Local people campaigned to save it. https://stopthechop.co.uk/\n\nhttps://ati.woodlandtrust.org.uk/tree-search/tree?treeid=270789#/",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole oak, bare crown over temporary fencing, daylight, colour, sharp. Wivenhoe's King George Oak, confirmed by the Ancient Tree Inventory (270789, 3.00 m) and the Stop the Chop campaign; standing under a High Court injunction. Live as wivenhoe/wvn_001 on the photograph's GPS.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

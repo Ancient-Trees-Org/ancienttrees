@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 reader judge: the King George Oak of Wivenhoe goes live
+
+- **New on the map: Wivenhoe (Essex), one tree, wivenhoe/wvn_001 The King George Oak**, a reader's app photograph with the photo's own GPS (confirmed pin). The oak in the King George V car park off the High Street that the town council agreed to fell over subsidence in 2025; the Stop the Chop campaign won an interim High Court injunction (December 2025) and a judicial review (February 2026). Ancient Tree Inventory 270789 gives a hybrid sessile and English oak, 3.00 m round; ages 150 to 180 from the press, over 170 by the reader. Photograph viewed: the whole bare crown over temporary fencing, sharp. Campaign updates to March 2026 and today's photograph show it standing. The council's solicitors mentioned Acute Oak Decline in February 2026: in verify_notes, not in the story. Titles in eight languages; the congratulation mail goes after the deploy.
+- The first build used id wvh_001, which is Wolverhampton's Tettenhall Yews; caught by tree_titles and rebuilt as wvn_001.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam": storage still answers HTTP 400, so it is not judged blind. The For-Hidde line from earlier runs stands.
+- Nothing open in copyright notices, reports, note checks, new notes, reader edits or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-30 reader judge (20:00 UTC): nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**

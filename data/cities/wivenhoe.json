@@ -1,0 +1,85 @@
+{
+  "city": "Wivenhoe",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Wivenhoe is a small town on the River Colne just south-east of Colchester, in Essex. In the car park of its King George V playing field, off the High Street, stands an oak of about 150 to 180 years, 3.00 metres round. In 2025 the town council agreed to fell it over subsidence claims, more than 200 people gathered to protest, and a campaign called Stop the Chop took the case to the High Court, which granted an interim injunction against the felling in December 2025.",
+  "meta_description": "The King George Oak in Wivenhoe, Essex: a 150 to 180 year old oak in the High Street car park, kept from felling so far by a campaign and the High Court.",
+  "hero_tree_id": "wvn_001",
+  "oldest_tree_id": "wvn_001",
+  "trees": [
+    {
+      "id": "wvn_001",
+      "name": "The King George Oak",
+      "species": "Hybrid Oak (Quercus x rosacea)",
+      "age_estimate": "about 150 to 180 years; over 170 by a reader's estimate",
+      "age_min": 150,
+      "age_max": 180,
+      "age_basis": "source",
+      "girth_cm": 300,
+      "location": {
+        "address": "King George V playing field car park, High Street, Wivenhoe, Essex",
+        "latitude": 51.85668,
+        "longitude": 0.95833,
+        "neighbourhood": "Wivenhoe"
+      },
+      "story": "In January 2025 Wivenhoe Town Council agreed to fell this oak after a buildings insurer blamed it for subsidence in houses on Clifton Terrace, and more than 200 people gathered round it in protest. Campaigners kept a day-and-night vigil beside it under the name Stop the Chop. In December 2025 the High Court granted an interim injunction against felling it, and in February 2026 the court allowed a judicial review of the council's decision.\n\nIt stands in the car park of the King George V playing field off Wivenhoe High Street, overlooking the children's play area. The Woodland Trust's Ancient Tree Inventory records it as a hybrid of sessile and English oak, 3.00 metres round. Estimates of its age run from about 150 to 180 years; a visitor puts it at over 170.",
+      "how_to_recognise": "The one big oak in the King George V car park off Wivenhoe High Street, a single straight dark trunk under a wide crown of crooked limbs, beside the children's play area.",
+      "verified_sources": [
+        "https://ati.woodlandtrust.org.uk/tree-search/tree?treeid=270789 (Woodland Trust Ancient Tree Inventory 270789: hybrid sessile and English oak, Quercus x rosacea, maiden, standing and alive, girth 3.00 m at 1.05 m, notable tree, grid reference TM0382821692, public open access, urban; first recorded and last visited 12/01/2025)",
+        "https://stopthechop.co.uk/ (Stop the Chop campaign: Wivenhoe's King George Oak in the High Street car park, 170+ years old, under threat of felling over subsidence claims, protected by an interim High Court injunction)",
+        "https://www.eadt.co.uk/news/24850699.wivenhoe-town-council-wants-remove-king-george-oak-tree/ (East Anglian Daily Times, 2025-01-12: more than 200 campaigners gathered against plans to fell the King George oak, estimated 180 years old, in the town car park overlooking the children's play area; the council agreed to remove it after the insurer of houses on Clifton Terrace blamed it for subsidence)",
+        "https://www.gazette-news.co.uk/news/24860202.wivenhoe-tree-campaigners-eleventh-half-hour/ (Colchester Gazette, 2025-01-16: a 150-year-old oak in the King George V playing field car park; Stop the Chop campaigners keep a 24-hour vigil)",
+        "https://www.change.org/p/save-wivenhoe-s-old-king-george-oak-tree (campaign updates: temporary injunction granted by the High Court, December 2025; judicial review permission granted, February 2026)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-30 through the app (46591488-4259-4ceb-a953-a0f7e5500600), with the photograph's own GPS fix in the car park: the oak standing"
+      ],
+      "access": "Free. In the public car park of the King George V playing field off Wivenhoe High Street.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "46591488-4259-4ceb-a953-a0f7e5500600",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "46591488-4259-4ceb-a953-a0f7e5500600",
+        "date": "2026-12-30"
+      },
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (46591488-4259-4ceb-a953-a0f7e5500600) with the photograph's own GPS fix, named 'King George Oak tree', species 'Oak', girth 300 cm and age '170 +', with a note linking the Stop the Chop campaign and the Ancient Tree Inventory record. Photograph viewed: looking up the whole oak in winter, a single straight dark trunk rising from behind temporary metal fencing into a wide bare crown of crooked limbs, brick houses and a church tower behind, daylight, colour, sharp. No sign at the tree readable in it. The fix lies in the King George V car park off Wivenhoe High Street, within a few metres of the inventory's grid reference TM0382821692. Girth 300 cm is the inventory's measurement (at 1.05 m), which the reader's figure matches. Ages: 150 (Colchester Gazette), 170+ (campaign), 180 (EADT), over 170 by the reader. Life: campaign updates to March 2026 report it standing under the injunction; the council's solicitors said in February 2026 that reports suggest Acute Oak Decline (not put in the story, unconfirmed). The reader's photograph, sent today, shows it standing in bare winter crown. No register entry within 100 m. The photograph carries no date, so no month.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wvn_001-king-george-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f0928aeb25ec62a35e302db8",
+        "sighting_id": "46591488-4259-4ceb-a953-a0f7e5500600",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved by the reader judge on 2026-12-30: looking up the whole oak in winter, a single straight dark trunk rising from behind temporary metal fencing into a wide bare crown of crooked limbs, brick houses and a church tower behind, daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ],
+  "question_meta": "The King George Oak in Wivenhoe, Essex: where it stands, how old it is and why the town fought to keep it.",
+  "question_answer": "The King George Oak stands in the car park of the King George V playing field off Wivenhoe High Street, Essex. It is a hybrid oak 3.00 metres round, about 150 to 180 years old, and a High Court injunction has stopped the town council felling it.",
+  "question_context": "Wivenhoe is a small riverside town on the Colne, a few kilometres south-east of Colchester. Its King George V playing field has a car park off the High Street, and in that car park, overlooking the children's play area, grows an oak that the Woodland Trust's Ancient Tree Inventory records as a hybrid of sessile and English oak, 3.00 metres round. Newspapers and campaigners put its age at between about 150 and 180 years. In January 2025 Wivenhoe Town Council agreed to remove it, with two other trees, after the insurer of houses on Clifton Terrace blamed the oak for subsidence there. More than 200 people gathered round it in protest, and campaigners under the name Stop the Chop kept watch beside it day and night. In December 2025 the High Court granted an interim injunction that bars the council from felling it, and in February 2026 the court allowed a judicial review of the council's decision. The car park is public, so anyone can walk up to the tree. If you know more about its history, you can add it on the tree's page.",
+  "faq": [
+    {
+      "q": "Where is the King George Oak in Wivenhoe?",
+      "a": "In the car park of the King George V playing field off Wivenhoe High Street, overlooking the children's play area."
+    },
+    {
+      "q": "Can I visit the King George Oak?",
+      "a": "Yes. It stands in a public car park, free and open to anyone."
+    },
+    {
+      "q": "Why was the King George Oak going to be felled?",
+      "a": "In 2025 the town council agreed to remove it after an insurer blamed it for subsidence in nearby houses. A High Court injunction granted in December 2025 stops the felling for now."
+    }
+  ]
+}
