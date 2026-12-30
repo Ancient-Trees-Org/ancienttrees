@@ -68,7 +68,65 @@
         "sighting_id": "11b7178e-f125-4a6f-b9e1-32ce8bcadbc5",
         "note": "Photographed by a reader and sent through the app (2009-10-30); a viewing pass approved it on 2026-12-10: The Gresford Yew: an enormous red trunk inside a ring of iron railings in the churchyard, church window behind, two men stretching their arms round it and others beyond. The trunk dwarfs them, as nearly nine metres should. Species seen: red-brown yew bark, yew needles, yew litter on the ground. Fits the description: a churchyard yew far bigger than anything around it, inside railings.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "people_subject": true
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gfd_001-gresford-yew-a17f2b41.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "held",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_bad91986a037bdabdbf055f1",
+          "sighting_id": "a17f2b41-7277-42da-a1bd-0575ea023ca2",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: A close-up inside the hollow of an ancient yew: two fluted, stringy trunk sections either side of the cavity, a weathered inner stem with green-stained deadwood between them. In the gallery behind the lead; the same send also has a whole view and a look up the trunk, judged with reader_extras.py. Species seen: reddish, flaking, stringy yew bark and the fluted, hollowed trunk of an old Taxus; yew needles on the ground. Fits the description: a hollow trunk of very great size, the inside of an ancient churchyard yew; photo GPS 63 m from our approximate pin in All Saints' churchyard. Beside the photographs on the page: Ours shows the huge trunk inside its round iron cage with people holding hands around it; the new one is inside the hollow, so no outline of the trunk to compare. Both an ancient hollow yew; the GPS fix sits in the churchyard 63 m from our approximate pin. Nothing speaks against it... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py). Held 2026-12-30: neither the judge nor the blind look can match this send to the trunk on the page, and in the send's whole view the trunk looks narrower than the Gresford Yew's; asked Hidde (ask_hidde.py) before it goes up."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/gfd_001-gresford-yew-a17f2b41-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "held",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bad91986a037bdabdbf055f1",
+          "sighting_id": "a17f2b41-7277-42da-a1bd-0575ea023ca2-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere. Held 2026-12-30: neither the judge nor the blind look can match this send to the trunk on the page, and in the send's whole view the trunk looks narrower than the Gresford Yew's; asked Hidde (ask_hidde.py) before it goes up."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/gfd_001-gresford-yew-a17f2b41-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "held",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bad91986a037bdabdbf055f1",
+          "sighting_id": "a17f2b41-7277-42da-a1bd-0575ea023ca2-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere. Held 2026-12-30: neither the judge nor the blind look can match this send to the trunk on the page, and in the send's whole view the trunk looks narrower than the Gresford Yew's; asked Hidde (ask_hidde.py) before it goes up."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/gfd_001-gresford-yew-a17f2b41-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "held",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bad91986a037bdabdbf055f1",
+          "sighting_id": "a17f2b41-7277-42da-a1bd-0575ea023ca2-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere. Held 2026-12-30: neither the judge nor the blind look can match this send to the trunk on the page, and in the send's whole view the trunk looks narrower than the Gresford Yew's; asked Hidde (ask_hidde.py) before it goes up.",
+          "people_shown": true
+        }
+      ]
     }
   ]
 }
