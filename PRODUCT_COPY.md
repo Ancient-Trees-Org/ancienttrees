@@ -177,10 +177,9 @@ Hidde, 2026-12-29, on the text for iPhone 1.1.1: "rare text zeg".
 
 The first tells how the software behaves, a repaired fault as if it were news, and a feature only new people see. Name what an existing user will notice, as you would tell a friend, in two or three sentences. Two true lines beat five. A new picture is not news; name the change in two or three words where they say it.
 
-> bad **Tell me when it's here** (the button under Leaderboards, 2026-12-30: "ik vind de tekst van de knop ook niet heel goed, ik ga niet mensen contacten")
-> good **I'm interested**, and after the press **Thanks, that helps.**
-
-A button that promises a message needs somebody who sends it. Otherwise it only asks for the person's opinion.
+> bad **Tell me when it's here** (the button under Leaderboards, 2026-12-30: "ik vind de tekst van de knop ook niet heel goed")
+> bad **I'm interested** (my second try, the same day)
+> good **Keep me posted**, in Dutch **Hou me op de hoogte** (his words)
 
 ## Before it ships
 

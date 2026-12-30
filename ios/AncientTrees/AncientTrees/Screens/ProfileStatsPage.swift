@@ -487,16 +487,16 @@ struct LeaderboardSoon: View {
                 }
                 .background(Brand.surface, in: .rect(cornerRadius: 12))
                 if onList {
-                    Label("Thanks, that helps.", systemImage: "checkmark")
+                    Label("You're on the list", systemImage: "checkmark")
                         .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
                         .frame(minHeight: 44)
                         .accessibilityIdentifier("leaderboard-listed")
                 } else {
                     // The light button (Hidde, 2026-12-30: as words alone it was
                     // "een onduidelijke knop"; full green was "te heftig" on
-                    // 2026-12-22). It promises no message (same day: "ik ga niet mensen
-                    // contacten"). The answer takes its place.
-                    Button(String(localized: "I'm interested")) { press() }
+                    // 2026-12-22). The words are his ("Hou me op de hoogte").
+                    // The answer takes its place.
+                    Button(String(localized: "Keep me posted")) { press() }
                         .buttonStyle(SheetButtonStyle(kind: .onTint))
                         .disabled(busy)
                         .accessibilityIdentifier("leaderboard-tellme")

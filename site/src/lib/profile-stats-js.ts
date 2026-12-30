@@ -50,7 +50,7 @@ export const PROFILE_STATS_JS = `
         row.hidden = false;
         window.dispatchEvent(new Event('resize'));   // the phone sheet measures its header
         row.onclick = function() { track('stats-open', name ? 'other' : 'mine'); open(s); };
-        // Back from signing in after "I'm interested": the press is finished.
+        // Back from signing in after "Keep me posted": the press is finished.
         if (window.atPendingPlus) { window.atPendingPlus = null; open(s); tell(); }
       }).catch(function() {});
 

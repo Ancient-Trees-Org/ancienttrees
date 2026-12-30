@@ -40290,54 +40290,54 @@
         }
       }
     },
-    "I'm interested": {
+    "Keep me posted": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interessiert mich"
+            "value": "Halt mich auf dem Laufenden"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Me interesa"
+            "value": "Mantenme al tanto"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ça m’intéresse"
+            "value": "Tenez-moi au courant"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mi interessa"
+            "value": "Tienimi al corrente"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "興味があります"
+            "value": "最新情報を受け取る"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "관심 있어요"
+            "value": "소식 받기"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ik heb interesse"
+            "value": "Hou me op de hoogte"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tenho interesse"
+            "value": "Mantém-me a par"
           }
         }
       }
