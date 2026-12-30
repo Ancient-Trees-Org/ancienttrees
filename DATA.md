@@ -33,10 +33,6 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 **North star: 649 people have uploaded a tree or photo of their own (+77 this week); 154 of them did it on more than one day (+28). 1294 of 7079 trees have a photograph of their own (+156 this week); 1019 only a stock photo, 4766 none.**
 
-**Where did they come from?** (a country far above its normal day, and articles about us)
-
-- Google Alert: [Among the Ancient Trees (2025) by Sasan Amir - For Sale | Artsy](https://www.artsy.net/artwork/sasan-amir-among-the-ancient-trees) (2026-12-28)
-
 **The numbers that matter** (this week against the week before; strangers only)
 
 | Number | Why | This week | Week before |
