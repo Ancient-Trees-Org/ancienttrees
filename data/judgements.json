@@ -264,6 +264,28 @@
    "agreed": null
   },
   {
+   "id": "sight:cd3a1276-427d-4342-9b26-b7039658d5ac",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Bonsai Ginkgo of Na Slupi",
+   "city": "Prague",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/cd3a1276-427d-4342-9b26-b7039658d5ac.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "the Na Slupi ginkgo itself, bare in December: the short swollen trunk, twisting low limbs and drooping crown by the glasshouses, as the recognition line says; first photograph on the page, leads; two wider views of the same trunk in the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

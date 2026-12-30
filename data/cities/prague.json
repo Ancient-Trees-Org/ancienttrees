@@ -582,10 +582,18 @@
       "access": "Free, the outdoor garden of the university botanical garden is open daily with seasonal closing times; the greenhouses beside the tree are ticketed, the tree itself is not",
       "transport": "5 min walk from the Botanicka zahrada tram stop (lines 6, 18, 24), or 10 min south from Karlovo namesti metro (Line B)",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1143,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+        "sighting_id": "cd3a1276-427d-4342-9b26-b7039658d5ac",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The Na Slupi ginkgo in the botanical garden yard, bare in December daylight: a short, hugely swollen trunk with twisting low limbs and a wide drooping crown, a label stake at its foot, the glasshouses behind. The page had no photograph; this one leads. Species seen: bare grey twigs crowded with short spur shoots, deeply furrowed pale trunk, wide irregular crown: a ginkgo in winter. Fits the description: a trunk far thicker than its height suggests, only a few metres tall before it breaks into contorted limbs that spread and droop, standing beside the greenhouse doors, exactly as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Vyznamny strom number 5, registered 2013, not a pamatny strom. Two independent sources: prazskestromy.cz (Agentura Koniklec) gives 340 cm measured at 80 cm above ground in 2015 and an age of about 150, and the Prague 2 district encyclopedia gives 343 cm at 1 m, a height of only 5 m, a planting date of about 1860 to 1870 and an age of 155 to 160 as of 2021. A third figure of about 130 years circulates and is the outlier, hence the range used here. Flagged on the Foglar attribution, which both sources treat as a tradition rather than a documented fact and which the district encyclopedia explicitly offers alongside a rival candidate, the older ginkgo in Riegrovy sady; the story keeps that hedge rather than dropping it. The pin is the OpenStreetMap node named for this individual tree with its cultivar, 'Jinan dvoulalocny Praga', which agrees with the register's description of the position by the greenhouse entrance. Note this is Prague's second ginkgo on the page, the first being prg_006 in Stromovka, 4.5 km north; no size or age comparison between the two is made because neither source ranks them.",
@@ -595,7 +603,35 @@
         "name": "Významné stromy Prahy (Pražské stromy), no. 5",
         "url": "https://www.prazskestromy.cz/stromy/vyznamne-stromy/5-jinan-dvoulalocny-v-botanicke-zahrade-uk-v-praze/"
       },
-      "height_m": 5
+      "height_m": 5,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+          "sighting_id": "cd3a1276-427d-4342-9b26-b7039658d5ac-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/prg_013-the-bonsai-ginkgo-of-na-slupi-cd3a1276-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+          "sighting_id": "cd3a1276-427d-4342-9b26-b7039658d5ac-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
     },
     {
       "id": "prg_014",

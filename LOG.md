@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 reader judge: the Bonsai Ginkgo of Na Slupi gets its first photographs
+
+- **What changed in the product:** the Bonsai Ginkgo of Na Slupi in Prague (prague/prg_013) had no photograph at all. Now it has three, all sent from the app by one reader today (sighting cd3a1276). They show the tree bare in December sun: the short, hugely swollen trunk, the twisting low limbs and the wide drooping crown by the glasshouse doors, just as the recognition line describes. The portrait frame leads because the tree fills it. The two wider views of the same trunk are in the gallery, matched on the long low limb to the left. All three are filed as `bare`. The label at its foot is too small to read, so nothing was taken from it. The photo-live mail is queued and goes out after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips, mailed photos, readers' words or copyright notices. The 12 open leads in _sightings.json are still our own account's. The backlog was empty at the start and at the end. qa source checks found nothing to fix, preflight 0 problems, i18ncheck clean.
+
 ## 2026-12-30 session with Hidde: a warning before the photograph storage is full
 
 - **Nothing changed for readers.** The file storage at Supabase is measured every day with the digest. From 70% of the 100 GB in the plan it is red in health.py and stands under "Open for you" in the digest (Hidde: "Bouw de waarschuwing"). It should have been there before the large copies went on for everybody on 28 December.
