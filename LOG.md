@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 reader judge: nothing new to judge, the King George Oak's note read
+
+- Nothing changed in the product this run.
+- One new note, under wivenhoe/wvn_001 The King George Oak, written by the reader who added it: it links the campaign and the inventory record. Both are already the page's sources and the felling story is already told, so the fields stay as they are. Nothing in it doubts the tree or falls under the hide list. Marked read.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam": `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. The For-Hidde line from earlier runs stands: a session should look at the app's upload path.
+- Nothing open in copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-30 reader judge: the King George Oak of Wivenhoe goes live
 
 - **New on the map: Wivenhoe (Essex), one tree, wivenhoe/wvn_001 The King George Oak**, a reader's app photograph with the photo's own GPS (confirmed pin). The oak in the King George V car park off the High Street that the town council agreed to fell over subsidence in 2025; the Stop the Chop campaign won an interim High Court injunction (December 2025) and a judicial review (February 2026). Ancient Tree Inventory 270789 gives a hybrid sessile and English oak, 3.00 m round; ages 150 to 180 from the press, over 170 by the reader. Photograph viewed: the whole bare crown over temporary fencing, sharp. Campaign updates to March 2026 and today's photograph show it standing. The council's solicitors mentioned Acute Oak Decline in February 2026: in verify_notes, not in the story. Titles in eight languages; the congratulation mail goes after the deploy.
