@@ -332,7 +332,10 @@
    "verdict": "publish",
    "reason": "A big fig in Talat Noi, its trunk wrapped in coloured cloth under curtains of aerial roots, beside the So Heng Tai mansion on a public lane; plain spectacle, photo GPS fix. Live as bangkok/bkk_007, species as the genus. Further photos 1 and 2 show a second wrapped fig (no match, judge and blind look), left off as other_tree and kept as a lead.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "lead:7a17a89b-e521-4330-bae3-e02112f6c2c2",
@@ -361,7 +364,10 @@
    "verdict": "publish",
    "reason": "A lone oak about 2.5 m round by the reader's measure, wide crooked crown holding brown winter leaves, at a field edge on the eastern edge of Castelo Branco; device GPS fix. Visibly big for the place, so live as castelo-branco/ccb_001; genus only (Pyrenean oak more likely than pedunculate there); access unknown, a farm track passes close, unsure means live.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "lead:9ca76254-70bb-4092-9776-99b7b798c502",
@@ -1119,8 +1125,11 @@
    },
    "verdict": "hold",
    "reason": "doubt_photo for Hidde: the Party Tree from the hill across the lake, our pine by every sign, but the blind look could not match the trunk at that distance and its coordinate is 135 m from our confirmed pin; asked in the digest, no question to the reader",
-   "hidde": null,
-   "agreed": null
+   "hidde": "yeah its sthe same tree put it up",
+   "agreed": true,
+   "shown": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "lead:659ba007-67e2-4eb5-bb92-b432ea73b1f9",
@@ -53143,7 +53152,8 @@
    "hidde": null,
    "agreed": null,
    "shown": [
-    "2026-10-21"
+    "2026-10-21",
+    "2026-12-29"
    ]
   },
   {

@@ -50,15 +50,23 @@
       "age_min": null,
       "age_max": null,
       "photo": {
+        "url": "https://ancienttrees.app/photos/mmt_001-the-party-tree-3fc933c7.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "taken_month": 9,
+        "source": "contributor",
+        "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+        "sighting_id": "3fc933c7-dd80-46c1-81e9-da2fcc755594",
+        "note": "Photographed by a reader and sent through the app (2026-09-08); a viewing pass approved it on 2026-12-30: The whole pine in one frame beside the lake, in daylight and colour; stronger than our view of the lower trunk alone. Hidde looked and said it is the same tree. Species seen: A big spreading pine: grey fissured stems, long needles in dark clumps at the branch ends, evergreen beside bare poplars. Fits the description: The big living pine beside the lake on the Hobbiton Movie Set, the Party Field in front of it. Beside the photographs on the page: Both show a thick short trunk that breaks low into several steep stems, with long heavy limbs sweeping out near the ground on the left, on open grass at the film set. The same trunk by: heavy low limb leaving the trunk on the left just above the ground, under the point where the trunk splits into steep stems. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photo_replaced": {
         "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245231760/large.jpg",
         "license": "CC BY 4.0",
         "attribution": "Richard Littauer, via iNaturalist",
-        "attribution_url": "https://www.inaturalist.org/observations/143000984",
-        "status": "approved",
-        "width": 1024,
-        "height": 768,
-        "taken_month": 11,
-        "taken_month_basis": "the observation's date, 2022-11-23"
+        "status": "approved"
       }
     }
   ]
