@@ -497,10 +497,18 @@
       "access": "Free, public park (Dienzenhoferovy sady), open at all times",
       "transport": "2 min walk from the Zborovska tram stop (lines 4, 5, 12, 15, 20), at the Jirasek Bridge end of the gardens",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/prg_011-the-oak-of-dienzenhofer-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+        "sighting_id": "201319f0-37d7-45ba-a027-3440fc5ec400",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The Dienzenhofer Gardens oak in December daylight: one short massive trunk opening into a huge spreading bare crown far wider than it is tall, standing on a grass island with traffic lights, cars and a bridge balustrade on the right and tall apartment houses behind. The page had no photograph; this one leads. A small red and white protected-tree emblem at its foot, too small to read. Species seen: bare winter crown of crooked, zigzagging, angular branches, rugged furrowed grey bark, broad low dome: an oak in winter. Fits the description: a crown wider than the tree is tall, on a green corner with traffic around it by a bridge approach, as the story says (crown 23 m across, traffic on three sides, on the way to the Jirasek Bridge).. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Registered pamatny strom (registry 104828/12507), protected 17 February 2005. Two independent sources: the USOP-derived record (girth 350 cm in 2004, 375 in 2009, 378 in 2013; height 20 m; crown 23 m; age about 155 years as of 2018) and prazskestromy.cz, the Agentura Koniklec register (girth 378 cm in 2013, age about 160). The 2017 Koniklec printed map gives 393 cm, which is the figure used in the story as the most recent. The botanical-garden claim is the register's own and is stated as such rather than as established fact; the street name V Botanice corroborates that a garden stood here, nothing found dates it. Photo viewed at full size before approval: bright winter daylight, blue sky, the oak fills the frame with trunk and the whole spreading crown readable, and it holds the centre band of a wide card crop. It is leafless, which the Cadiz standard permits (only night shots and black-and-white are excluded) and which suits a tree whose low sideways limbs are the point. This is the same file the Czech Wikipedia article on this tree uses, so the identification is not a guess.",
@@ -643,7 +651,8 @@
           "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
           "sighting_id": "aa12b94c-b845-47bf-bb0e-cf59bc9ad30a",
           "note": "Photographed by a reader and sent through the app (2026-12-30); in the strip since 2026-12-30, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-12-30"
+          "live_first_on": "2026-12-30",
+          "season_seen": "bare"
         }
       ]
     },

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: the Dienzenhofer Gardens oak in Prague gets its first photograph
+
+- **What changed in the product:** the Oak of Dienzenhofer Gardens (prague/prg_011) had no photograph. Now a reader's photograph leads its page: the bare December oak, its crown wider than it is tall, on the grass island with traffic around it by the bridge approach, just as the story describes. The pin was already confirmed. The photo is filed as `bare`.
+- **The Bonsai Ginkgo of Na Slupi** (prg_013): the same reader's second photograph, a wider view across the lawn, had been in the strip since it arrived ("live first"). It shows the same trunk, and the blind look agrees: the hollow in the trunk and the sprout at its foot match. It stays in the gallery, because the reader's closer frame still shows the tree better and keeps the lead.
+- Nothing else waited: no copyright notices, reports, note checks, readers' edits, new notes, feedback or tips. The backlog was empty at the start and at the end. The 12 leads in _sightings.json without a hold are from September and October, mostly our own account (never auto-published); this run did not judge them again. Preflight 0 problems, i18ncheck clean, qa source checks found nothing to fix. The photo-live mail goes through flush_mail().
+
 ## 2026-12-30 reader judge: a eucalyptus in Scopello goes live, the Siamese Kauri gets a reader's photograph
 
 - **What changed in the product:** a new place, Scopello in western Sicily (scopello/scp_001, the Eucalyptus of the Scopello Baglio). A reader sent it through the app with the phone's own GPS fix: a big eucalyptus with a trunk that flares into thick ribbed roots over the paving, in the middle of the baglio courtyard at the heart of the hamlet (OpenStreetMap puts the fix on Baglio Isonzo). Anyone can walk into the courtyard. The species is given as the genus. No register entry and no written source about the tree; FAI's Luoghi del Cuore lists a low, branching fig in the same courtyard, which is a different tree. The pin is confirmed, the photograph leads, and there are titles in the eight app languages. The congratulation mail goes once the deploy is out (tree_approved.py).

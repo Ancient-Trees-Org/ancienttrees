@@ -1756,6 +1756,15 @@
      "city_slug": "prague",
      "display_name": null,
      "live": "2026-12-30"
+    },
+    {
+     "sighting_id": "201319f0-37d7-45ba-a027-3440fc5ec400",
+     "tree_id": "prg_011",
+     "tree_name": "The Oak of Dienzenhofer Gardens",
+     "city": "Prague",
+     "city_slug": "prague",
+     "display_name": null,
+     "live": "2026-12-30"
     }
    ],
    "sent": [
