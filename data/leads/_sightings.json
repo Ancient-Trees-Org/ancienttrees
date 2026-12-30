@@ -27661,6 +27661,37 @@
    "seen": "2026-12-30",
    "judged": "2026-12-30",
    "published_as": "dickerson/dck_002"
+  },
+  {
+   "sighting_id": "d3f160f0-4393-48da-b6c4-96a6b59d637b",
+   "user_id": "p_a39bb19b68081dab8573d63f",
+   "mine": false,
+   "name": "Horse Chestnut in Mountain Brook",
+   "unsure_among": null,
+   "species": "Horse Chestnut",
+   "age": null,
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 33.4546826566825,
+   "longitude": -86.7551386752946,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a39bb19b68081dab8573d63f/D3F160F0-4393-48DA-B6C4-96A6B59D637B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-30"
   }
  ]
 }
