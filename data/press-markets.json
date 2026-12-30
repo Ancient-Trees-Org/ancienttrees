@@ -276,7 +276,7 @@
    "web_30d": 4,
    "press_mails": 11,
    "press_replies": 0,
-   "last_sourced": "2026-12-28",
+   "last_sourced": "2026-12-31",
    "history": [
     {
      "date": "2026-12-11",
@@ -285,6 +285,11 @@
     {
      "date": "2026-12-19",
      "batch": "press-nz-2026-12-19"
+    },
+    {
+     "date": "2026-12-31",
+     "batch": "press-nz-2026-12-31",
+     "note": "dry: 4 new"
     }
    ]
   },
