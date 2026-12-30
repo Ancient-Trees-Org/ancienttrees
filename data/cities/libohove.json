@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "lbh_001",
+  "oldest_tree_id": "lbh_001",
+  "city": "Libohovë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Libohovë is a small town in the Gjirokastër region, in the south of Albania. The old tree of Libohovë is the Plane of Libohovë, an oriental plane 7 metres round and 32 metres tall. Its age is given as about 500 years, by local tradition. It stands in the town centre by the bend in the main road, with a fountain beside it.",
+  "meta_description": "Albania. The old tree of Libohovë is the Plane of Libohovë, an oriental plane 7 metres round and 32 metres tall.",
+  "question_meta": "The old tree of Libohovë is the Plane of Libohovë, an oriental plane 7 metres round and 32 metres tall.",
+  "question_answer": "The old tree of Libohovë is the Plane of Libohovë, an oriental plane 7 metres round and 32 metres tall. Free, in the town centre, with café tables under it.",
+  "question_context": "Café tables stand in the shade of this plane, which covers about 600 square metres. The trunk is seven metres round and the tree is 32 metres high. In Libohovë they say it was planted in the 16th century, and some name a local barber as the man who did it. A stream and a fountain run beside it. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Libohovë?",
+      "a": "About 500 years, by local tradition."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7 metres round and 32 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the town centre, with café tables under it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lbh_001",
+      "name": "The Plane of Libohovë",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 500 years, by local tradition",
+      "age_min": 450,
+      "age_max": 600,
+      "girth_cm": 700,
+      "height_m": 32,
+      "age_basis": "source",
+      "location": {
+        "address": "Libohovë, Albania",
+        "latitude": 40.0306721,
+        "longitude": 20.2636729,
+        "neighbourhood": "Libohovë"
+      },
+      "story": "Café tables stand in the shade of this plane, which covers about 600 square metres. The trunk is seven metres round and the tree is 32 metres high. In Libohovë they say it was planted in the 16th century, and some name a local barber as the man who did it. A stream and a fountain run beside it.",
+      "how_to_recognise": "You can recognise it by its size and by the sign fixed to the trunk. It stands in the town centre by the bend in the main road, with a fountain beside it.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, in the town centre, with café tables under it.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 12071961847 (natural_monument, circumference 7)",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Libohovës' (p146). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2024, looked at on 2026-12-30. Also: iNaturalist observation of Platanus orientalis in full leaf at the tree (2025-06-02). Doubts: himara.net gives 7 m as diameter; IYP and OSM say circumference. Canopy figures differ (600 vs 1,100 m2). iNaturalist photo is CC BY-NC, not usable.",
+      "verified_sources": [
+        "https://www.inyourpocket.com/libohova/libohova-plane-tree_169983v",
+        "https://himara.net/blog/libohove-guide",
+        "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+        "https://www.openstreetmap.org/node/12071961847",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

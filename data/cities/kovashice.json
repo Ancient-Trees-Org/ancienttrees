@@ -1,0 +1,56 @@
+{
+  "hero_tree_id": "kvh_001",
+  "oldest_tree_id": "kvh_001",
+  "city": "Kovashicë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Kovashicë is a village near Shupenzë in the municipality of Bulqizë, in the north-east of Albania. The old tree of Kovashicë is the Turkey Oak of Kovashicë, a Turkey oak. You can recognise it by its place, alone on the open ground between the houses and the road.",
+  "meta_description": "Albania. The old tree of Kovashicë is the Turkey Oak of Kovashicë, a Turkey oak.",
+  "question_meta": "The old tree of Kovashicë is the Turkey Oak of Kovashicë, a Turkey oak.",
+  "question_answer": "The old tree of Kovashicë is the Turkey Oak of Kovashicë, a Turkey oak. Free, on open ground in the village.",
+  "question_context": "This Turkey oak has a patch of open ground to itself among the houses of Kovashicë. Its crown is about 20 metres across, and Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Turkey Oak of Kovashicë?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on open ground in the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kvh_001",
+      "name": "The Turkey Oak of Kovashicë",
+      "species": "Turkey Oak (Quercus cerris)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Kovashicë, Albania",
+        "latitude": 41.567014,
+        "longitude": 20.396291,
+        "neighbourhood": "Kovashicë"
+      },
+      "story": "This Turkey oak has a patch of open ground to itself among the houses of Kovashicë. Its crown is about 20 metres across, and Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by its place, alone on the open ground between the houses and the road.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, on open ground in the village.",
+      "location_precision": "confirmed",
+      "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of September 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Qarri  I Kovashices' (p51). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2025, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

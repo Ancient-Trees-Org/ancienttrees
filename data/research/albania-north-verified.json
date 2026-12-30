@@ -1,0 +1,329 @@
+[
+ {
+  "ref": "a282",
+  "name": "The Plane of Piraj",
+  "local_name": "Rrapi i Pirajve (Rrapi i Dashurisë)",
+  "village": "Piraj",
+  "county": "Lezhë",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 730,
+  "height_m": 23,
+  "age_estimate": "over 400 years",
+  "age_min": 400,
+  "age_basis": "historian Paulin Zefi, quoted by Shqiptarja (19 Feb 2023)",
+  "latitude": 41.863688,
+  "longitude": 19.652816,
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 5528060931 'Rrapi i Dashurise', on the single large crown in Esri imagery of 2025-04-28; 7 m from the state list area centre",
+  "access": "Village of Piraj, about 10 km from Lezhë; open ground beside a track. No fee mentioned by any source.",
+  "facts": [
+   {
+    "fact": "Height 23 m, trunk girth 7.3 m, crown 40 m across; more than 400 years old; natural monument",
+    "url": "https://www.starplus-tv.com/rrapi-shekullor-ne-piraj-te-lezhes/"
+   },
+   {
+    "fact": "Legend: an Albanian horseman fighting the Turks stopped to drink at the nearby spring, drove the stick he whipped his horse with into the ground, and it grew. The legend also has the tree coming from South America (not possible for a plane; leave out)",
+    "url": "https://shqiptarja.com/lajm/rrapi-shekullor-ne-piraj-te-lezhes-legjenda-pema-eshte-mbjell-rastesisht-nga-nje-kalores-qe-ishte-ndalur-per-te-pire-uje"
+   },
+   {
+    "fact": "Weddings, family gatherings, cultural events and election meetings are held under it",
+    "url": "https://shqiptarja.com/lajm/rrapi-shekullor-ne-piraj-te-lezhes-legjenda-pema-eshte-mbjell-rastesisht-nga-nje-kalores-qe-ishte-ndalur-per-te-pire-uje"
+   },
+   {
+    "fact": "Lightning broke branches and narrowed the crown to 33.5 m",
+    "url": "https://shqiptarja.com/lajm/rrapi-shekullor-ne-piraj-te-lezhes-legjenda-pema-eshte-mbjell-rastesisht-nga-nje-kalores-qe-ishte-ndalur-per-te-pire-uje"
+   }
+  ],
+  "recognise": "A very wide single crown standing in open meadow with a spring nearby (Shqiptarja)",
+  "alive_evidence": {
+   "what": "Full crown visible on Esri World Imagery at the point (seen in this pass)",
+   "date": "2025-04-28",
+   "url": "https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer"
+  },
+  "verified_sources": [
+   "https://shqiptarja.com/lajm/rrapi-shekullor-ne-piraj-te-lezhes-legjenda-pema-eshte-mbjell-rastesisht-nga-nje-kalores-qe-ishte-ndalur-per-te-pire-uje",
+   "https://www.starplus-tv.com/rrapi-shekullor-ne-piraj-te-lezhes/",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "Species: sources say rrap (plane); Latin name is the standard reading of rrap. Age is one historian's figure."
+ },
+ {
+  "ref": "off-list",
+  "name": "Skanderbeg's Olive",
+  "local_name": "Ulliri i Skënderbeut",
+  "village": "Krujë Castle",
+  "county": "Durrës",
+  "species": "Olive (Olea europaea)",
+  "age_estimate": "about 500 years, by local tradition",
+  "age_basis": "tradition that Skanderbeg (15th century) planted it; repeated by travel writers, not measured",
+  "latitude": 41.506175,
+  "longitude": 19.792738,
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 5776753685; matches the Dollma Tekke coordinates on English Wikipedia",
+  "access": "Inside the walls of Krujë castle, among the graves in front of the Dollma Tekke (Bektashi shrine); the castle quarter is lived in and walked freely. No fee or hours found for the tree.",
+  "facts": [
+   {
+    "fact": "A knobby olive among the graves in front of the Tekke of Dollmë; believed planted by Skanderbeg himself, not confirmed",
+    "url": "https://trespasser-on-earth.org/albania/kruje/"
+   },
+   {
+    "fact": "Said to be 500 years old; legend says Skanderbeg planted it on his wedding day, and that this started the custom of newlyweds planting olives (published 2021, updated January 2025)",
+    "url": "https://sailingstonetravel.com/visiting-kruje%CC%88-castle/"
+   },
+   {
+    "fact": "The Dollma family has kept the tekke since 1789",
+    "url": "https://trespasser-on-earth.org/albania/kruje/"
+   },
+   {
+    "fact": "The tekke stands at the southern corner of the fortress",
+    "url": "https://en.wikipedia.org/wiki/Dollma_Tekke"
+   }
+  ],
+  "recognise": "The gnarled olive among the graves at the tekke door (trespasser-on-earth)",
+  "alive_evidence": {
+   "what": "Travel page describing the standing tree, last updated January 2025; no dated photo or observation of the tree itself seen",
+   "date": "2025-01-21",
+   "url": "https://sailingstonetravel.com/visiting-kruje%CC%88-castle/"
+  },
+  "verified_sources": [
+   "https://trespasser-on-earth.org/albania/kruje/",
+   "https://sailingstonetravel.com/visiting-kruje%CC%88-castle/",
+   "https://en.wikipedia.org/wiki/Dollma_Tekke",
+   "https://www.openstreetmap.org/node/5776753685"
+  ],
+  "doubts": "Girth and height not found. Age is legend. Not found on the state list. Under 40 m from state ref p73 (Rrapi i Taslloit, a plane): different tree.",
+  "photo_candidate": "Not viewed, may or may not show the olive: https://commons.wikimedia.org/wiki/File:Teqja_e_dollmes,_varre.jpg and https://commons.wikimedia.org/wiki/File:Oborr_i_brendshem_teqeja_dollme.jpg (licence unchecked)"
+ },
+ {
+  "ref": "p273",
+  "name": "The Hoxhë Dheut Plane",
+  "local_name": "Çinari Hoxhë Dheut",
+  "village": "Shkodër city",
+  "county": "Shkodër",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "not documented",
+  "latitude": 42.068507,
+  "longitude": 19.509654,
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 3973744773, on a large crown in Esri imagery of 2022-10-02",
+  "access": "In a built-up street of Shkodër; OSM tags it as open 24/7 and wheelchair accessible",
+  "facts": [
+   {
+    "fact": "State natural monument, listed as Rrapi i Hoxhë Dheut",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   },
+   {
+    "fact": "Mapped as a tourist attraction, open at all hours",
+    "url": "https://www.openstreetmap.org/node/3973744773"
+   }
+  ],
+  "alive_evidence": {
+   "what": "Full crown visible on Esri World Imagery at the point (seen in this pass)",
+   "date": "2022-10-02",
+   "url": "https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer"
+  },
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.openstreetmap.org/node/3973744773"
+  ],
+  "doubts": "flagged: register only; no girth, age or story found; alive evidence is 2022."
+ },
+ {
+  "ref": "p247",
+  "name": "The Tophana Plane",
+  "local_name": "Çinari i Tophanës",
+  "village": "Shkodër city",
+  "county": "Shkodër",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "not documented",
+  "latitude": 42.062071,
+  "longitude": 19.503366,
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 3979187260, on a crown standing in the street in Esri imagery of 2022-10-02",
+  "access": "Street tree in the Tophana quarter of Shkodër",
+  "facts": [
+   {
+    "fact": "State natural monument",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   },
+   {
+    "fact": "Stands in the street as a mapped natural monument",
+    "url": "https://www.openstreetmap.org/node/3979187260"
+   }
+  ],
+  "alive_evidence": {
+   "what": "Full crown visible on Esri World Imagery at the point (seen in this pass)",
+   "date": "2022-10-02",
+   "url": "https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer"
+  },
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.openstreetmap.org/node/3979187260"
+  ],
+  "doubts": "flagged: register only; no girth, age or story found; alive evidence is 2022."
+ },
+ {
+  "ref": "a291",
+  "name": "The Plane at the Church of Our Lady",
+  "local_name": "Çinari i Kishës së Zojës",
+  "village": "Shkodër (below the castle)",
+  "county": "Shkodër",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "not documented",
+  "latitude": 42.044379,
+  "longitude": 19.490576,
+  "location_precision": "approximate",
+  "pin_source": "state list area centre (0.01 ha), falls on a large crown beside the church in Esri imagery of 2022-10-02",
+  "access": "Beside the church by the main road",
+  "facts": [
+   {
+    "fact": "State natural monument, an area of 0.01 ha beside the church",
+    "url": "Albania, natural monuments (Monumente Natyre), National Agency of Protected Areas AKZM, map layers of the National Territorial Planning Agency AKPT (data/research/albania-monuments.json)"
+   }
+  ],
+  "alive_evidence": {
+   "what": "Full crown visible on Esri World Imagery at the point (seen in this pass)",
+   "date": "2022-10-02",
+   "url": "https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer"
+  },
+  "verified_sources": [
+   "data/research/albania-monuments.json (state list)"
+  ],
+  "doubts": "flagged: register only; several trees stand close, which crown is the plane is not proven."
+ },
+ {
+  "ref": "p235",
+  "name": "The Plane of Kaçinar",
+  "local_name": "Rrapi i Kaçinarit (Çinari)",
+  "village": "Kaçinar, Mirditë",
+  "county": "Lezhë",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "not documented; old enough to have named the village",
+  "age_basis": "sources call the age unknown",
+  "latitude": 41.892667,
+  "longitude": 19.90319,
+  "location_precision": "approximate",
+  "pin_source": "state list point",
+  "access": "Village centre, near the church. About 23 km from Rrëshen, over an hour by road",
+  "facts": [
+   {
+    "fact": "The village name is said to come from the tree: travellers to Shkodër answered that they went 'ka çinari', by the plane; the name Kaçinari is attested from the 15th century",
+    "url": "https://sq.wikipedia.org/wiki/Rrapi_i_Ka%C3%A7inarit"
+   },
+   {
+    "fact": "Assemblies met in its shade, including in the independence period; Mirdita chiefs were photographed there with Bajram Curri",
+    "url": "https://sq.wikipedia.org/wiki/Rrapi_i_Ka%C3%A7inarit"
+   },
+   {
+    "fact": "Stands in the village, an old church nearby",
+    "url": "https://pine.al/activity/natyre/rrapi-i-kacinarit?lang=en"
+   }
+  ],
+  "alive_evidence": {
+   "what": "Trees present at the point on Esri imagery; the plane itself not singled out; current-tense description online, undated",
+   "date": "2025-06-15",
+   "url": "https://pine.al/activity/natyre/rrapi-i-kacinarit?lang=en"
+  },
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Rrapi_i_Ka%C3%A7inarit",
+   "https://pine.al/activity/natyre/rrapi-i-kacinarit?lang=en",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "flagged: no dated sign of life for this tree; no measurements. Access time from a telegrafi.com search result, not fetched."
+ },
+ {
+  "ref": "p53",
+  "name": "The Plane of Patin",
+  "local_name": "Rrapi i Çelës",
+  "village": "Patin, Klos (Mat)",
+  "county": "Dibër",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 250,
+  "height_m": 18,
+  "age_estimate": "about 220 years",
+  "age_min": 220,
+  "age_basis": "AKZM Dibër, quoted 2022",
+  "access": "Village centre of Patin, on a hill; road Burrel - Klos - Patin",
+  "facts": [
+   {
+    "fact": "18 m high, trunk 80 cm across and 250 cm round, 220 years old, pyramid-shaped crown, at 592 m altitude; two branches broken in cold weather and a hollow in the trunk; a village meeting place",
+    "url": "https://observerkult.com/rrapi-220-vjecar-qe-po-i-cmend-turistet-monument-natyre/"
+   }
+  ],
+  "alive_evidence": {
+   "what": "Protected-areas agency reporting on an inspection of its condition",
+   "date": "2022-05-21",
+   "url": "https://observerkult.com/rrapi-220-vjecar-qe-po-i-cmend-turistet-monument-natyre/"
+  },
+  "verified_sources": [
+   "https://observerkult.com/rrapi-220-vjecar-qe-po-i-cmend-turistet-monument-natyre/",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "Modest tree (250 cm).",
+  "latitude": 41.556882,
+  "longitude": 20.113894,
+  "location_precision": "approximate",
+  "pin_source": "state list point"
+ },
+ {
+  "ref": "p73",
+  "name": "The Taslloi Plane",
+  "local_name": "Rrapi i Taslloit",
+  "village": "Krujë, below the north wall of the castle",
+  "county": "Durrës",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 471,
+  "age_estimate": "not documented",
+  "access": "Small square with a spring, houses around; stone steps lead up into the castle. Public",
+  "latitude": 41.506314,
+  "longitude": 19.792377,
+  "location_precision": "approximate",
+  "pin_source": "state list point",
+  "facts": [
+   {
+    "fact": "Right by the north wall of Krujë castle, houses and a spring that does not run dry nearby; stone steps climb from the little square into the castle; visitors rest in its shade in summer",
+    "url": "https://www.zeriislam.com/artikulli.php?id=3350"
+   },
+   {
+    "fact": "Trunk about 1.5 m wide, hollowed by fire",
+    "url": "https://www.zeriislam.com/artikulli.php?id=3350"
+   }
+  ],
+  "recognise": "A plane by the spring under the north wall, its trunk hollowed by fire",
+  "verified_sources": [
+   "https://www.zeriislam.com/artikulli.php?id=3350",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "flagged: one descriptive source, undated, apparently copying an older text; girth derived from the 1.5 m width; no dated sign of life. Needs a photo or visit before shipping as alive."
+ },
+ {
+  "ref": "p56",
+  "name": "The Plane of Marqeth",
+  "local_name": "Rrapi i Marqethit",
+  "village": "near Lis (Mat)",
+  "county": "Dibër",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 393,
+  "height_m": 20,
+  "age_estimate": "over 180 years",
+  "age_min": 180,
+  "age_basis": "descriptive text quoted by Zëri Islam",
+  "access": "At about 800 m, reached by the road Burrel - Shoshaj - Lis",
+  "latitude": 41.627776,
+  "longitude": 20.091736,
+  "location_precision": "approximate",
+  "pin_source": "state list point",
+  "facts": [
+   {
+    "fact": "A lone plane with an umbrella crown, 20 m high, trunk 120 to 130 cm across, more than 180 years old; visited by many people",
+    "url": "https://www.zeriislam.com/artikulli.php?id=3350"
+   }
+  ],
+  "recognise": "Lone tree with an umbrella-shaped crown",
+  "verified_sources": [
+   "https://www.zeriislam.com/artikulli.php?id=3350",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "flagged: one undated source; girth derived from 125 cm diameter; no dated sign of life."
+ }
+]

@@ -1,0 +1,88 @@
+{
+  "hero_tree_id": "krj_001",
+  "oldest_tree_id": "krj_001",
+  "city": "Krujë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Krujë is the castle town of Skanderbeg, in the hills north of Tirana. The old trees of Krujë are Skanderbeg's Olive and the Taslloi Plane. You find how to reach them with each tree.",
+  "meta_description": "Albania. The old trees of Krujë are Skanderbeg's Olive and the Taslloi Plane.",
+  "question_meta": "The old trees of Krujë are Skanderbeg's Olive and the Taslloi Plane.",
+  "question_answer": "The old trees of Krujë are Skanderbeg's Olive and the Taslloi Plane. Inside the walls of Krujë castle, where people live and visitors walk freely. It stands among graves.",
+  "question_context": "Legend says that Skanderbeg planted this olive on his wedding day, and that newlyweds in Albania have planted olives ever since. That would make it more than 550 years old, and nobody has proved it. The tree stands among the graves in front of the Dollma Tekke, a Bektashi shrine inside the castle that the Dollma family has looked after since 1789. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is Skanderbeg's Olive?",
+      "a": "About 550 years, by legend."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Inside the walls of Krujë castle, where people live and visitors walk freely. It stands among graves."
+    }
+  ],
+  "trees": [
+    {
+      "id": "krj_001",
+      "name": "Skanderbeg's Olive",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "about 550 years, by legend",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Krujë, Albania",
+        "latitude": 41.506175,
+        "longitude": 19.792738,
+        "neighbourhood": "Krujë"
+      },
+      "story": "Legend says that Skanderbeg planted this olive on his wedding day, and that newlyweds in Albania have planted olives ever since. That would make it more than 550 years old, and nobody has proved it. The tree stands among the graves in front of the Dollma Tekke, a Bektashi shrine inside the castle that the Dollma family has looked after since 1789.",
+      "how_to_recognise": "You can recognise it by the knotted trunk. It stands among the graves in front of the Dollma Tekke, at the southern corner of the castle.",
+      "access": "Inside the walls of Krujë castle, where people live and visitors walk freely. It stands among graves.",
+      "location_precision": "confirmed",
+      "pin_source": "OSM tree node 5776753685; matches the Dollma Tekke coordinates on English Wikipedia",
+      "curation_status": "flagged",
+      "verify_notes": "Also: Travel page describing the standing tree, last updated January 2025; no dated photo or observation of the tree itself seen (2025-01-21). Doubts: Girth and height not found. Age is legend. Not found on the state list. Under 40 m from state ref p73 (Rrapi i Taslloit, a plane): different tree.",
+      "verified_sources": [
+        "https://trespasser-on-earth.org/albania/kruje/",
+        "https://sailingstonetravel.com/visiting-kruje%CC%88-castle/",
+        "https://en.wikipedia.org/wiki/Dollma_Tekke",
+        "https://www.openstreetmap.org/node/5776753685"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    },
+    {
+      "id": "krj_002",
+      "name": "The Taslloi Plane",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Krujë, Albania",
+        "latitude": 41.506314,
+        "longitude": 19.792377,
+        "neighbourhood": "Krujë"
+      },
+      "story": "Fire has hollowed out this plane under the wall of Krujë castle. The trunk is about a metre and a half across. A spring runs beside it, and stone steps climb from the little square into the castle.",
+      "how_to_recognise": "You can recognise it by the trunk, hollowed by fire. It stands on a small square with a spring, below the castle wall.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, on a small square below the castle.",
+      "location_precision": "approximate",
+      "pin_source": "state list point",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Taslloit' (p73). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of January 2024, looked at on 2026-12-30. Doubts: flagged: one descriptive source, undated, apparently copying an older text; girth derived from the 1.5 m width; no dated sign of life. Needs a photo or visit before shipping as alive.",
+      "verified_sources": [
+        "https://www.zeriislam.com/artikulli.php?id=3350",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

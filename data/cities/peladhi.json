@@ -1,0 +1,56 @@
+{
+  "hero_tree_id": "pld_001",
+  "oldest_tree_id": "pld_001",
+  "city": "Peladhi",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Peladhi is a village near Zerqan in the municipality of Bulqizë, in the north-east of Albania. The old tree of Peladhi is the Turkey Oak of Peladhi, a Turkey oak. It stands on its own where two dirt roads meet.",
+  "meta_description": "Albania. The old tree of Peladhi is the Turkey Oak of Peladhi, a Turkey oak.",
+  "question_meta": "The old tree of Peladhi is the Turkey Oak of Peladhi, a Turkey oak.",
+  "question_answer": "The old tree of Peladhi is the Turkey Oak of Peladhi, a Turkey oak. Free, beside the road.",
+  "question_context": "Two dirt roads meet under this Turkey oak in Peladhi. Its crown is more than 25 metres across. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Turkey Oak of Peladhi?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pld_001",
+      "name": "The Turkey Oak of Peladhi",
+      "species": "Turkey Oak (Quercus cerris)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Peladhi, Albania",
+        "latitude": 41.515104,
+        "longitude": 20.336156,
+        "neighbourhood": "Peladhi"
+      },
+      "story": "Two dirt roads meet under this Turkey oak in Peladhi. Its crown is more than 25 metres across. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, more than 25 metres across. It stands on its own where two dirt roads meet.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, beside the road.",
+      "location_precision": "confirmed",
+      "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of September 2022.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Qarri  I Peladhise' (p52). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2022, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

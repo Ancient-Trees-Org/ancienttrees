@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "brh_001",
+  "oldest_tree_id": "brh_001",
+  "city": "Bërzeshtë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Bërzeshtë is a village in the hills near Qukës, in the east of Albania. The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall. Its age is given as about 560 years, by local reckoning. The pin is on the village restaurant that carries the tree's name.",
+  "meta_description": "Albania. The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall.",
+  "question_meta": "The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall.",
+  "question_answer": "The old tree of Bërzeshtë is the Plane of Bërzeshtë, an oriental plane 8.2 metres round and 26 metres tall. In the village, reached by the country road from Qukës.",
+  "question_context": "The village of Bërzeshtë holds a summer festival around this plane. It is 8.2 metres round and 26 metres high, and villagers used to meet under it to talk things over. When heavy rain damaged the wall that holds up its roots in December 2017, the mayor asked for help to save it. Its age is given as about 560 years. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Bërzeshtë?",
+      "a": "About 560 years, by local reckoning."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.2 metres round and 26 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the village, reached by the country road from Qukës."
+    }
+  ],
+  "trees": [
+    {
+      "id": "brh_001",
+      "name": "The Plane of Bërzeshtë",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 560 years, by local reckoning",
+      "age_min": 500,
+      "age_max": 600,
+      "girth_cm": 820,
+      "height_m": 26,
+      "age_basis": "source",
+      "location": {
+        "address": "Bërzeshtë, Albania",
+        "latitude": 41.05207,
+        "longitude": 20.45387,
+        "neighbourhood": "Bërzeshtë"
+      },
+      "story": "The village of Bërzeshtë holds a summer festival around this plane. It is 8.2 metres round and 26 metres high, and villagers used to meet under it to talk things over. When heavy rain damaged the wall that holds up its roots in December 2017, the mayor asked for help to save it. Its age is given as about 560 years.",
+      "how_to_recognise": "You can recognise it by the enormous trunk, 8.2 metres round, with a retaining wall at its foot. The pin is on the village restaurant that carries the tree's name.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "In the village, reached by the country road from Qukës.",
+      "location_precision": "approximate",
+      "pin_source": "The restaurant Rrapi Bërzeshtes in OpenStreetMap, named after the tree. The state list point lies 500 metres north, among houses.",
+      "curation_status": "flagged",
+      "verify_notes": "Two points 500 m apart. The restaurant was chosen because it carries the tree's name; the wood around it hides which crown is the plane. On the state list as 'Rrapi i Bërzeshtës' (p86). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2024, looked at on 2026-12-30. Also: Described as a standing attraction, 26 m, on the arti-vista village page with audio guide (2023-08-28). Doubts: Pin unsettled: state point 41.056489,20.455636 is among houses with no outstanding crown on Esri 2024-09-29; the OSM feature 500 m away is a restaurant named after the tree (not a tree node), on a building. Needs a photo geotag before the pin is trusted. Diameter given as 280 cm.",
+      "verified_sources": [
+        "https://eujournal.org/index.php/esj/article/download/4161/3997",
+        "https://dritare.net/magjia-e-festes-se-rrapit-te-berzeshtes-ne-librazhd",
+        "https://arti-vista.org/2023/08/28/berzeshta-djepi-i-kultures/",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

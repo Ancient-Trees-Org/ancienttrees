@@ -1,0 +1,64 @@
+{
+  "hero_tree_id": "gjr_001",
+  "oldest_tree_id": "gjr_001",
+  "city": "Gjinar",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Gjinar is a mountain village at 900 metres, about 22 kilometres from Elbasan. The old tree of Gjinar is the Church Oak of Gjinar, an oak 6.7 metres round and 22 metres tall. Its age is given as about 300 years, by a 2014 study. It stands beside the village church.",
+  "meta_description": "Albania. The old tree of Gjinar is the Church Oak of Gjinar, an oak 6.7 metres round and 22 metres tall.",
+  "question_meta": "The old tree of Gjinar is the Church Oak of Gjinar, an oak 6.7 metres round and 22 metres tall.",
+  "question_answer": "The old tree of Gjinar is the Church Oak of Gjinar, an oak 6.7 metres round and 22 metres tall. Beside the village church.",
+  "question_context": "Nine branches come off the trunk of this oak beside the church of Gjinar. In 2014 it was measured at 6.7 metres round and 22 metres high, and put at about 300 years. The village lies at 900 metres, about 22 kilometres from Elbasan. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Church Oak of Gjinar?",
+      "a": "About 300 years, by a 2014 study."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.7 metres round and 22 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Beside the village church."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gjr_001",
+      "name": "The Church Oak of Gjinar",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 300 years, by a 2014 study",
+      "age_min": 250,
+      "age_max": 350,
+      "girth_cm": 670,
+      "height_m": 22,
+      "age_basis": "source",
+      "location": {
+        "address": "Gjinar, Albania",
+        "latitude": 41.031766,
+        "longitude": 20.187397,
+        "neighbourhood": "Gjinar"
+      },
+      "story": "Nine branches come off the trunk of this oak beside the church of Gjinar. In 2014 it was measured at 6.7 metres round and 22 metres high, and put at about 300 years. The village lies at 900 metres, about 22 kilometres from Elbasan.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.7 metres round, and its nine branches. It stands beside the village church.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Beside the village church.",
+      "location_precision": "approximate",
+      "pin_source": "State list point",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Dushku i Kishës Gjinar' (p77). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of November 2024, looked at on 2026-12-30. Also: A large crown stands at the point on Esri World Imagery captured 2024-11-03 (support only, not proof of health) (2024-11-03). Doubts: One published source (2014) plus the state list. Imagery does not single out the trunk.",
+      "verified_sources": [
+        "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

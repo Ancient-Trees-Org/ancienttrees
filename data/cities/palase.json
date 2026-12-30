@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "pls_001",
+  "oldest_tree_id": "pls_001",
+  "city": "Palasë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Palasë is a village on the Albanian Riviera, below the Llogara pass. The old tree of Palasë is the Plane of Palasë, an oriental plane. Its age is given as about 400 years, by local reckoning. It is the one big tree in the middle of the village.",
+  "meta_description": "Albania. The old tree of Palasë is the Plane of Palasë, an oriental plane. Its age is given as about 400 years, by local reckoning.",
+  "question_meta": "The old tree of Palasë is the Plane of Palasë, an oriental plane.",
+  "question_answer": "The old tree of Palasë is the Plane of Palasë, an oriental plane. Free, in the village centre.",
+  "question_context": "The village of Palasë is built around this plane, which is said to be about 400 years old. Seen from the air, its crown is about 30 metres across and reaches over the roofs beside it. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Palasë?",
+      "a": "About 400 years, by local reckoning."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the village centre."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pls_001",
+      "name": "The Plane of Palasë",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 400 years, by local reckoning",
+      "age_min": 300,
+      "age_max": 500,
+      "age_basis": "source",
+      "location": {
+        "address": "Palasë, Albania",
+        "latitude": 40.166704,
+        "longitude": 19.62415,
+        "neighbourhood": "Palasë"
+      },
+      "story": "The village of Palasë is built around this plane, which is said to be about 400 years old. Seen from the air, its crown is about 30 metres across and reaches over the roofs beside it.",
+      "how_to_recognise": "You can recognise it by the massive trunk behind a low railing. It is the one big tree in the middle of the village.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, in the village centre.",
+      "location_precision": "confirmed",
+      "pin_source": "state list point on a single large crown in Esri imagery 2025-07-25",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Palases' (p316). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-07-25).",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Palas%C3%AB",
+        "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Rrapi_i_Palas%C3%ABs.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Genti Mile",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_i_Palas%C3%ABs.jpg",
+        "status": "approved",
+        "width": 2592,
+        "height": 3888,
+        "taken_month": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "hero_tree_id": "elb_001",
+  "oldest_tree_id": "elb_001",
+  "city": "Elbasan",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Elbasan is a city in the middle of Albania, with an old castle quarter at its heart. The old tree of Elbasan is the Plane of the Bezistan, an oriental plane 7 metres round and 20 metres tall. Its age is given as more than 500 years, by local reckoning. It stands outside the castle gate, next to the old fountain and the remains of the basilica.",
+  "meta_description": "Albania. The old tree of Elbasan is the Plane of the Bezistan, an oriental plane 7 metres round and 20 metres tall.",
+  "question_meta": "The old tree of Elbasan is the Plane of the Bezistan, an oriental plane 7 metres round and 20 metres tall.",
+  "question_answer": "The old tree of Elbasan is the Plane of the Bezistan, an oriental plane 7 metres round and 20 metres tall. Free, on the public square by the castle gate.",
+  "question_context": "Fire has burned this trunk hollow in places, and it still carries a round crown on four great branches. It is seven metres round. The plane shaded the old market square of Elbasan, the Bezistan, where traders met. It is thought to be more than 500 years old. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of the Bezistan?",
+      "a": "More than 500 years, by local reckoning."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7 metres round and 20 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the public square by the castle gate."
+    }
+  ],
+  "trees": [
+    {
+      "id": "elb_001",
+      "name": "The Plane of the Bezistan",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "more than 500 years, by local reckoning",
+      "age_min": 500,
+      "age_max": null,
+      "girth_cm": 700,
+      "height_m": 20,
+      "age_basis": "source",
+      "location": {
+        "address": "Elbasan, Albania",
+        "latitude": 41.112429,
+        "longitude": 20.081628,
+        "neighbourhood": "Elbasan"
+      },
+      "story": "Fire has burned this trunk hollow in places, and it still carries a round crown on four great branches. It is seven metres round. The plane shaded the old market square of Elbasan, the Bezistan, where traders met. It is thought to be more than 500 years old.",
+      "how_to_recognise": "You can recognise it by the open, burned-out trunk with four great branches. It stands outside the castle gate, next to the old fountain and the remains of the basilica.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, on the public square by the castle gate.",
+      "location_precision": "confirmed",
+      "pin_source": "State list point; Commons photo File:Rrapi I Bezistanit.jpg is geotagged 4 m from it and the municipal tourist-spot coordinate agrees (41.112417, 20.081528)",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Bezistanit' (p87). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2024, looked at on 2026-12-30. Also: TV Klan report presents the Bezistan plane as a standing attraction visitors photograph (2025-08-28). Doubts: akt.gov.al gives trunk diameter 110 cm with circumference 700 cm, which do not agree. Age is tradition.",
+      "verified_sources": [
+        "https://akt.gov.al/en/nature/Bezistan-plane-tree/",
+        "https://pine.al/activity/objekte-kulti/bezistani-i-qytetit-shatervani-rrapi-dhe-kalldremi-i-elbasan?lang=en",
+        "https://tvklan.al/histori-dhe-tradite-monumentet-natyrore-te-elbasanit-terheqin-turiste",
+        "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Rrapi_I_Bezistanit.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Leli Celi",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_I_Bezistanit.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 9
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "vlo_001",
+  "oldest_tree_id": "vlo_001",
+  "city": "Vlorë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Vlorë is a port city in the south-west of Albania. The old tree of Vlorë is the Plane of the Muradie Mosque, an oriental plane. You can recognise it by its place, on the grass a few steps from the minaret of the Muradie Mosque.",
+  "meta_description": "Albania. The old tree of Vlorë is the Plane of the Muradie Mosque, an oriental plane.",
+  "question_meta": "The old tree of Vlorë is the Plane of the Muradie Mosque, an oriental plane.",
+  "question_answer": "The old tree of Vlorë is the Plane of the Muradie Mosque, an oriental plane. Free, on the public square beside the mosque.",
+  "question_context": "This plane grows next to the Muradie Mosque in the centre of Vlorë, and its crown is wider than the dome. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of the Muradie Mosque?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the public square beside the mosque."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vlo_001",
+      "name": "The Plane of the Muradie Mosque",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Vlorë, Albania",
+        "latitude": 40.469163,
+        "longitude": 19.490719,
+        "neighbourhood": "Vlorë"
+      },
+      "story": "This plane grows next to the Muradie Mosque in the centre of Vlorë, and its crown is wider than the dome. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by its place, on the grass a few steps from the minaret of the Muradie Mosque.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, on the public square beside the mosque.",
+      "location_precision": "approximate",
+      "pin_source": "state list point, crown in Esri 2024-11-03 beside the mosque",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Xhamise (Vlore)' (p320). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of November 2024, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2024-11-03). Doubts: Register only; which crown is the listed plane is not certain.",
+      "verified_sources": [
+        "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

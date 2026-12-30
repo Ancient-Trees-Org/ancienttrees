@@ -1,0 +1,893 @@
+{
+ "_note": "Looked at by eye on 2026-12-30, Esri World Imagery zoom 18, about 80 m across. A crown shows something living stood there on the image date, not that it is the listed tree. \"No crown seen\" is not proof of death: the state point can be tens of metres off.",
+ "trees": [
+  {
+   "ref": "p1",
+   "name": "Arra e Madhe e Zhepës",
+   "image_date": "20200204",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p3",
+   "name": "Frasheri i Dervish Kamberit",
+   "image_date": "20250420",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p5",
+   "name": "Lisi i Baba Fetahut",
+   "image_date": "20210715",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p6",
+   "name": "Lisi i Çezmës së Prokopisë",
+   "image_date": "20250707",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p7",
+   "name": "Lisi i Mbolanit",
+   "image_date": "20250707",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p8",
+   "name": "Lisi i Mbreshtanit",
+   "image_date": "20250619",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p10",
+   "name": "Rrapi (Lisi) i Veseshtes",
+   "image_date": "20230610",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p11",
+   "name": "Rrapi Burimit Paftal",
+   "image_date": "20250619",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p12",
+   "name": "Rrapi i Veleshnjës",
+   "image_date": "20250707",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p13",
+   "name": "Rrapi i Zhitomit",
+   "image_date": "20250707",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p14",
+   "name": "Rrapi ne lagjen Jani Vruho",
+   "image_date": "20250707",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p23",
+   "name": "Ulliri i Dobronikut  Palikesht",
+   "image_date": "20250707",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p24",
+   "name": "Ahu Blliçes",
+   "image_date": "20200626",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p35",
+   "name": "Lisi i Bershinit",
+   "image_date": "20230629",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p36",
+   "name": "Lisi i Dobit",
+   "image_date": "20250801",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p37",
+   "name": "Lisi i Fushe Lores(Barbullej)",
+   "image_date": "20250216",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p38",
+   "name": "Lisi i Kodrës së Varreve - Urxuall",
+   "image_date": "20250216",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p39",
+   "name": "Lisi i Macukull(varri i mire)",
+   "image_date": "20250725",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p40",
+   "name": "Lisi i Qafe Shenkollit",
+   "image_date": "20250216",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p41",
+   "name": "Lisi i Qershizes",
+   "image_date": "20250615",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p42",
+   "name": "Lisi i Teqes se Domit",
+   "image_date": "20250615",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p43",
+   "name": "Lisi i Tushës, Frankth",
+   "image_date": "20250615",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p44",
+   "name": "Lisi Kabe",
+   "image_date": "20210925",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p45",
+   "name": "Lisi në Varret e Kurmetës - Shqefën",
+   "image_date": "20250216",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p46",
+   "name": "Lisi te varet e Shqypit(Barbulle)",
+   "image_date": "20250216",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p47",
+   "name": "Pisha  Zogje",
+   "image_date": "20250905",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p48",
+   "name": "Pisha e Blliçes",
+   "image_date": "20200626",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p50",
+   "name": "Qarri  I  Muharremit",
+   "image_date": "20250905",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p51",
+   "name": "Qarri  I Kovashices",
+   "image_date": "20250905",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p52",
+   "name": "Qarri  I Peladhise",
+   "image_date": "20220907",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p53",
+   "name": "Rrapi i Celes(Patin)",
+   "image_date": "20230629",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p54",
+   "name": "Rrapi i Çidhnës",
+   "image_date": "20250801",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p55",
+   "name": "Rrapi i Kërçishtit",
+   "image_date": "20230809",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p56",
+   "name": "Rrapi i Marqethit(Lis)",
+   "image_date": "20250216",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p57",
+   "name": "Rrapi Zabelit(Gurre e Madhe)",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p68",
+   "name": "Çinari i Balliasit",
+   "image_date": "20230525",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p70",
+   "name": "Rrapi i Ballabanecit",
+   "image_date": "20240111",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p71",
+   "name": "Rrapi i Buranit",
+   "image_date": "20240111",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p72",
+   "name": "Rrapi i Rubjekës",
+   "image_date": "20230525",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p73",
+   "name": "Rrapi i Taslloit",
+   "image_date": "20240111",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p74",
+   "name": "Rrapi Kryeshkoze",
+   "image_date": "20240111",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p75",
+   "name": "Selvia e Teqesë (Fushë Krujë)",
+   "image_date": "20220315",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p77",
+   "name": "Dushku i Kishës Gjinar",
+   "image_date": "20241103",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p78",
+   "name": "Dushku i Lleshanit",
+   "image_date": "20241103",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p79",
+   "name": "Frashëri i Madh Polis - Valë",
+   "image_date": "20241103",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p82",
+   "name": "Lisi Babaliut",
+   "image_date": "20240723",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p83",
+   "name": "Mani i Çupit",
+   "image_date": "20220729",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p84",
+   "name": "Mani i Zi i Joronishtit",
+   "image_date": "20241103",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p86",
+   "name": "Rrapi i Bërzeshtës",
+   "image_date": "20240929",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p87",
+   "name": "Rrapi i Bezistanit",
+   "image_date": "20241017",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p88",
+   "name": "Rrapi i Gurrës së Labinotit",
+   "image_date": "20241103",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p89",
+   "name": "Rrapi i Haskos",
+   "image_date": "20250604",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p90",
+   "name": "Rrapi i Taksimit",
+   "image_date": "20220907",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p91",
+   "name": "Rrapi i Uruçaj",
+   "image_date": "20250604",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p92",
+   "name": "Rrapi i Vojvodës",
+   "image_date": "20241017",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p107",
+   "name": "Vidhi i Tabakut",
+   "image_date": "20250604",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p112",
+   "name": "Lisi i Cfirit",
+   "image_date": "20230413",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p113",
+   "name": "Lisi i Vakëfit (i Njomë)",
+   "image_date": "20250707",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p114",
+   "name": "Lisi Lapulecit",
+   "image_date": "20250420",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p115",
+   "name": "Lisi Vakefit ( Çerileres)",
+   "image_date": "20250707",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p116",
+   "name": "Pisha e Egër në oazin e Divjakës",
+   "image_date": "20250806",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p117",
+   "name": "Rrapi i Ballshit",
+   "image_date": "20250420",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p118",
+   "name": "Rrapi i Pazarit te Cakranit (Caire)",
+   "image_date": "20250419",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p119",
+   "name": "Rrapi i Ujit Drizar",
+   "image_date": "20250920",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p120",
+   "name": "Rrapi i Zhugrit",
+   "image_date": "20250420",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p121",
+   "name": "Rrapi i zonjes Bubullime",
+   "image_date": "20250419",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p133",
+   "name": "Gështenja e Nepravishtës",
+   "image_date": "20250625",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p134",
+   "name": "Gështenja e Teqesë - Frashër",
+   "image_date": "20200204",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p136",
+   "name": "Lisi i Levanit",
+   "image_date": "20250707",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p137",
+   "name": "Lisi i Luzatit",
+   "image_date": "20250725",
+   "verdict": "crown about 15 m south of the point"
+  },
+  {
+   "ref": "p140",
+   "name": "Përralli i Bodrishtës",
+   "image_date": "20251012",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p143",
+   "name": "Rrapi i Dhoksatit",
+   "image_date": "20250420",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p144",
+   "name": "Rrapi i Fushë-Bardhës",
+   "image_date": "20250920",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p145",
+   "name": "Rrapi i Hormovës",
+   "image_date": "20250420",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p146",
+   "name": "Rrapi i Libohovës",
+   "image_date": "20240716",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p147",
+   "name": "Rrapi i Manastirit Stegopul",
+   "image_date": "20230621",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p148",
+   "name": "Rrapi i Ndëranit",
+   "image_date": "20230621",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p149",
+   "name": "Rrapi i Poliçanit",
+   "image_date": "20230621",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p150",
+   "name": "Rrapi i Progonatit",
+   "image_date": "20250920",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p151",
+   "name": "Rrapi i Selam Musait",
+   "image_date": "20250920",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p152",
+   "name": "Rrapi i shkollës Sheper",
+   "image_date": "20230621",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p158",
+   "name": "Selvia e Kishës në Leusë",
+   "image_date": "20230621",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p164",
+   "name": "Rrapi i Qytetit (Shënmëria)",
+   "image_date": "20210831",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p171",
+   "name": "Bredhi i Vishnjës",
+   "image_date": "20240329",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p173",
+   "name": "Selvia e kishës Fjetja e Shën Mërisë në qytetin e Pogradecit",
+   "image_date": "20250813",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p178",
+   "name": "Mani i Shen Marenes",
+   "image_date": "20210813",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p181",
+   "name": "Rrapi i Rrodokalit",
+   "image_date": "20250923",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p182",
+   "name": "Rrapi i Selces se Siperme",
+   "image_date": "20250829",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p183",
+   "name": "Bredhi i Shtikës",
+   "image_date": "20240329",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p185",
+   "name": "Rrapi i Leskovikut",
+   "image_date": "20240409",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p186",
+   "name": "Rrapi i Mbreshtanit",
+   "image_date": "20241002",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p201",
+   "name": "Dafina e Cerckes",
+   "image_date": "20240409",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p203",
+   "name": "Arra e Dragobisë",
+   "image_date": "20180831",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p224",
+   "name": "Pisha e Gjegjanit",
+   "image_date": "20230714",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p225",
+   "name": "Pisha e Gjinajve",
+   "image_date": "20230714",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p231",
+   "name": "Lisi Markatonajt",
+   "image_date": "20250419",
+   "verdict": "crown about 20 m south of the point, in the cemetery"
+  },
+  {
+   "ref": "p232",
+   "name": "Qarri Vedhe",
+   "image_date": "20250604",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p233",
+   "name": "Rrapi i Daulles",
+   "image_date": "20230618",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p234",
+   "name": "Rrapi i Grykës",
+   "image_date": "20250419",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p235",
+   "name": "Rrapi i Kaçinarit",
+   "image_date": "20250615",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p240",
+   "name": "Arra e Madhe (Zagore)",
+   "image_date": "20241022",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p241",
+   "name": "Bliri Bzhetës",
+   "image_date": "20241022",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p242",
+   "name": "Bliri te ura e Shales",
+   "image_date": "20220315",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p245",
+   "name": "Caraca e Vrithit",
+   "image_date": "20241022",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p246",
+   "name": "Cinari (foljeta) Ganjollit",
+   "image_date": "20250419",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p247",
+   "name": "Çinari Tophanës",
+   "image_date": "20221002",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p249",
+   "name": "Geshtenja e Mgullit",
+   "image_date": "20190325",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p250",
+   "name": "Geshtenje e Rrapes",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p258",
+   "name": "Mani i Zi",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p259",
+   "name": "Mriza (Ahu) e Treimadh",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p260",
+   "name": "Mrizi (ahu) i pleshtit (Boge)",
+   "image_date": "20250828",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p261",
+   "name": "Mrizi (ahu) Qaf Boshit",
+   "image_date": "20150729",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p262",
+   "name": "Mrizi (panja) Gagut",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p263",
+   "name": "Mrizi i Memajve",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p264",
+   "name": "Mrizi i Nderlugjeve",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p265",
+   "name": "Mrizi( Ahu) Pejdana",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p266",
+   "name": "Panja e Qafes se Barit",
+   "image_date": "20250216",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p267",
+   "name": "Pisha e Dardhes",
+   "image_date": "20250515",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p268",
+   "name": "Pisha e Shejzës",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p269",
+   "name": "Pisha Flamur e qafës së Pejës",
+   "image_date": "20230913",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p273",
+   "name": "Rrapi ose Çinari Hoxhë Dheut",
+   "image_date": "20221002",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p294",
+   "name": "Rrapi i Kom Ka",
+   "image_date": "20250907",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p295",
+   "name": "Rrapi i Kranes",
+   "image_date": "20250906",
+   "verdict": "no crown seen at the point"
+  },
+  {
+   "ref": "p296",
+   "name": "Rrapi i Ndroqit",
+   "image_date": "20250419",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p297",
+   "name": "Rrapi i Priskes",
+   "image_date": "20250906",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p298",
+   "name": "Rrapi i Zall Dajtit",
+   "image_date": "20250222",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p308",
+   "name": "Pisha Flamur, Llogora",
+   "image_date": "20250725",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p309",
+   "name": "Qiparisi i Kambanores se Kishes se Vunoit",
+   "image_date": "20250606",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p310",
+   "name": "Rrapi i cezmes - Mifol",
+   "image_date": "20250606",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p311",
+   "name": "Rrapi i Dhivrit",
+   "image_date": "20220517",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p312",
+   "name": "Rrapi i Kalases",
+   "image_date": "20250920",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p313",
+   "name": "Rrapi i Kosmarit Kudhes",
+   "image_date": "20250920",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p314",
+   "name": "Rrapi i Muzines",
+   "image_date": "20250625",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p315",
+   "name": "Rrapi i Nivices",
+   "image_date": "20250717",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p316",
+   "name": "Rrapi i Palases",
+   "image_date": "20250725",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p317",
+   "name": "Rrapi i Shenvarvares (Velce)",
+   "image_date": "20250725",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p318",
+   "name": "Rrapi i Shenvasise",
+   "image_date": "20250717",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p319",
+   "name": "Rrapi i Shkolles Nr.1",
+   "image_date": "20241103",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "p320",
+   "name": "Rrapi i Xhamise (Vlore)",
+   "image_date": "20241103",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "p340",
+   "name": "Tisi plak",
+   "image_date": "20250725",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "a90",
+   "name": "Pisha e Fushë Kuqes Gjinar",
+   "image_date": "20241103",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "a261",
+   "name": "Geshtenja e vjeter Selite",
+   "image_date": "20250604",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "a263",
+   "name": "Frasheri  Kurbin Skuraj",
+   "image_date": "20250604",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "a270",
+   "name": "Mrizi i Shnaprenës",
+   "image_date": "20250615",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "a282",
+   "name": "Rrapi i Pirajve",
+   "image_date": "20250428",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "a291",
+   "name": "Cinari i Kishes se Zojes",
+   "image_date": "20221002",
+   "verdict": "crown at the point"
+  },
+  {
+   "ref": "a304",
+   "name": "Lisi i Cilikojve",
+   "image_date": "20220706",
+   "verdict": "not decidable from the image"
+  },
+  {
+   "ref": "a322",
+   "name": "Mrizat e gurrës së pletkave",
+   "image_date": "20210824",
+   "verdict": "not decidable from the image"
+  }
+ ]
+}

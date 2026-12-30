@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "prj_001",
+  "oldest_tree_id": "prj_001",
+  "city": "Piraj",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Piraj is a village about 10 kilometres from Lezhë, in the north of Albania. The old tree of Piraj is the Plane of Piraj, an oriental plane 7.3 metres round and 23 metres tall. Its age is given as more than 400 years, by a local historian. It stands in open meadow at Piraj, near a spring.",
+  "meta_description": "Albania. The old tree of Piraj is the Plane of Piraj, an oriental plane 7.3 metres round and 23 metres tall.",
+  "question_meta": "The old tree of Piraj is the Plane of Piraj, an oriental plane 7.3 metres round and 23 metres tall.",
+  "question_answer": "The old tree of Piraj is the Plane of Piraj, an oriental plane 7.3 metres round and 23 metres tall. Open ground beside a track in the village, about 10 kilometres from Lezhë.",
+  "question_context": "Weddings are held under this plane, and so are election meetings. The trunk is 7.3 metres round and the crown was 40 metres across before lightning broke some of its branches. The legend is that a horseman fighting the Turks stopped to drink at the spring here and pushed his riding stick into the ground, and that the stick grew. The historian Paulin Zefi puts it at more than 400 years. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Piraj?",
+      "a": "More than 400 years, by a local historian."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.3 metres round and 23 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Open ground beside a track in the village, about 10 kilometres from Lezhë."
+    }
+  ],
+  "trees": [
+    {
+      "id": "prj_001",
+      "name": "The Plane of Piraj",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "more than 400 years, by a local historian",
+      "age_min": 400,
+      "age_max": null,
+      "girth_cm": 730,
+      "height_m": 23,
+      "age_basis": "source",
+      "location": {
+        "address": "Piraj, Albania",
+        "latitude": 41.863688,
+        "longitude": 19.652816,
+        "neighbourhood": "Piraj"
+      },
+      "story": "Weddings are held under this plane, and so are election meetings. The trunk is 7.3 metres round and the crown was 40 metres across before lightning broke some of its branches. The legend is that a horseman fighting the Turks stopped to drink at the spring here and pushed his riding stick into the ground, and that the stick grew. The historian Paulin Zefi puts it at more than 400 years.",
+      "how_to_recognise": "You can recognise it by the very wide single crown. It stands in open meadow at Piraj, near a spring.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Open ground beside a track in the village, about 10 kilometres from Lezhë.",
+      "location_precision": "confirmed",
+      "pin_source": "OSM tree node 5528060931 'Rrapi i Dashurise', on the single large crown in Esri imagery of 2025-04-28; 7 m from the state list area centre",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Pirajve' (a282). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2025, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2025-04-28). Doubts: Species: sources say rrap (plane); Latin name is the standard reading of rrap. Age is one historian's figure.",
+      "verified_sources": [
+        "https://shqiptarja.com/lajm/rrapi-shekullor-ne-piraj-te-lezhes-legjenda-pema-eshte-mbjell-rastesisht-nga-nje-kalores-qe-ishte-ndalur-per-te-pire-uje",
+        "https://www.starplus-tv.com/rrapi-shekullor-ne-piraj-te-lezhes/",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

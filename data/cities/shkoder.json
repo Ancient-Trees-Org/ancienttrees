@@ -1,0 +1,122 @@
+{
+  "hero_tree_id": "shk_001",
+  "oldest_tree_id": "shk_001",
+  "city": "Shkodër",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Shkodër is the largest city in the north of Albania. Three of its planes have been listed by the state, two of them less than a kilometre apart. The old trees of Shkodër are the Hoxhë Dheut Plane, the Tophana Plane and the Plane at the Church of Our Lady. You find how to reach them with each tree.",
+  "meta_description": "Albania. The old trees of Shkodër are the Hoxhë Dheut Plane, the Tophana Plane and the Plane at the Church of Our Lady.",
+  "question_meta": "The old trees of Shkodër are the Hoxhë Dheut Plane, the Tophana Plane and the Plane at the Church of Our Lady.",
+  "question_answer": "The old trees of Shkodër are the Hoxhë Dheut Plane, the Tophana Plane and the Plane at the Church of Our Lady. Free, in the street, at all hours.",
+  "question_context": "This plane fills a whole street corner in Shkodër, with a crown of more than 30 metres between the houses. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Hoxhë Dheut Plane?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the street, at all hours."
+    }
+  ],
+  "trees": [
+    {
+      "id": "shk_001",
+      "name": "The Hoxhë Dheut Plane",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Shkodër, Albania",
+        "latitude": 42.068507,
+        "longitude": 19.509654,
+        "neighbourhood": "Shkodër"
+      },
+      "story": "This plane fills a whole street corner in Shkodër, with a crown of more than 30 metres between the houses. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, more than 30 metres across, over the street and the parked cars. No other tree near it comes close.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, in the street, at all hours.",
+      "location_precision": "confirmed",
+      "pin_source": "OSM tree node 3973744773, on a large crown in Esri imagery of 2022-10-02",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi ose Çinari Hoxhë Dheut' (p273). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2022, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2022-10-02). Doubts: flagged: register only; no girth, age or story found; alive evidence is 2022.",
+      "verified_sources": [
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+        "https://www.openstreetmap.org/node/3973744773",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    },
+    {
+      "id": "shk_002",
+      "name": "The Tophana Plane",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Shkodër, Albania",
+        "latitude": 42.062071,
+        "longitude": 19.503366,
+        "neighbourhood": "Shkodër"
+      },
+      "story": "The street in the Tophana quarter runs around this plane, which grows between the houses. Albania has listed it as a natural monument, and the Hoxhë Dheut Plane is less than a kilometre away.",
+      "how_to_recognise": "You can recognise it by its place, in the street itself, between the houses of the Tophana quarter.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, in the street.",
+      "location_precision": "confirmed",
+      "pin_source": "OSM tree node 3979187260, on a crown standing in the street in Esri imagery of 2022-10-02",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Çinari Tophanës' (p247). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2022, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2022-10-02). Doubts: flagged: register only; no girth, age or story found; alive evidence is 2022.",
+      "verified_sources": [
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+        "https://www.openstreetmap.org/node/3979187260",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    },
+    {
+      "id": "shk_003",
+      "name": "The Plane at the Church of Our Lady",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Shkodër, Albania",
+        "latitude": 42.044379,
+        "longitude": 19.490576,
+        "neighbourhood": "Shkodër"
+      },
+      "story": "Below the castle of Shkodër this plane stands between a church and the main road. Albania has listed it as a natural monument, together with the small patch of ground around it.",
+      "how_to_recognise": "You can recognise it by its place, between the red roofs of the church and the main road. It is the plane closest to the road.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, beside the main road.",
+      "location_precision": "approximate",
+      "pin_source": "state list area centre (0.01 ha), falls on a large crown beside the church in Esri imagery of 2022-10-02",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Cinari i Kishes se Zojes' (a291). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2022, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2022-10-02). Doubts: flagged: register only; several trees stand close, which crown is the plane is not proven.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

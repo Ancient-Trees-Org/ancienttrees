@@ -1,0 +1,58 @@
+{
+  "hero_tree_id": "kcn_001",
+  "oldest_tree_id": "kcn_001",
+  "city": "Kaçinar",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Kaçinar is a village in Mirditë, in the mountains of northern Albania. The old tree of Kaçinar is the Plane of Kaçinar, an oriental plane. You can recognise it as the great plane of the village, near the church.",
+  "meta_description": "Albania. The old tree of Kaçinar is the Plane of Kaçinar, an oriental plane.",
+  "question_meta": "The old tree of Kaçinar is the Plane of Kaçinar, an oriental plane.",
+  "question_answer": "The old tree of Kaçinar is the Plane of Kaçinar, an oriental plane. In the village, near the church.",
+  "question_context": "This village is said to be named after its plane. People travelling to Shkodër would say they were going \"ka çinari\", by the plane, and the name Kaçinari is on record from the 15th century. Assemblies met in its shade, and the chiefs of Mirdita were photographed under it with Bajram Curri. Nobody knows how old it is. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Kaçinar?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the village, near the church."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kcn_001",
+      "name": "The Plane of Kaçinar",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Kaçinar, Albania",
+        "latitude": 41.892667,
+        "longitude": 19.90319,
+        "neighbourhood": "Kaçinar"
+      },
+      "story": "This village is said to be named after its plane. People travelling to Shkodër would say they were going \"ka çinari\", by the plane, and the name Kaçinari is on record from the 15th century. Assemblies met in its shade, and the chiefs of Mirdita were photographed under it with Bajram Curri. Nobody knows how old it is.",
+      "how_to_recognise": "You can recognise it as the great plane of the village, near the church.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "In the village, near the church.",
+      "location_precision": "approximate",
+      "pin_source": "state list point",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Kaçinarit' (p235). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of June 2025, looked at on 2026-12-30. Also: Trees present at the point on Esri imagery; the plane itself not singled out; current-tense description online, undated (2025-06-15). Doubts: flagged: no dated sign of life for this tree; no measurements. Access time from a telegrafi.com search result, not fetched.",
+      "verified_sources": [
+        "https://sq.wikipedia.org/wiki/Rrapi_i_Ka%C3%A7inarit",
+        "https://pine.al/activity/natyre/rrapi-i-kacinarit?lang=en",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

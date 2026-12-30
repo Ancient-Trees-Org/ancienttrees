@@ -1,0 +1,72 @@
+{
+  "hero_tree_id": "lvk_001",
+  "oldest_tree_id": "lvk_001",
+  "city": "Leskovik",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Leskovik is a mountain town at 900 metres in the south-east of Albania. The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall. Its age is given as about 300 years, by the municipality. It is the biggest tree on the square in the centre of Leskovik.",
+  "meta_description": "Albania. The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall. Its age is given as about 300 years, by the municipality.",
+  "question_meta": "The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall.",
+  "question_answer": "The old tree of Leskovik is the Plane of Leskovik, an oriental plane 18 metres tall. Free, in the town centre beside the main road.",
+  "question_context": "Leskovik lies 900 metres up, and its main street runs towards this plane. The tree is 18 metres high under a crown shaped like a dome. The town calls it 300 years old. One account gives the trunk as 4.4 metres round and another as 6.9. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Leskovik?",
+      "a": "About 300 years, by the municipality."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 18 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the town centre beside the main road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lvk_001",
+      "name": "The Plane of Leskovik",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 300 years, by the municipality",
+      "age_min": 220,
+      "age_max": 300,
+      "height_m": 18,
+      "age_basis": "source",
+      "location": {
+        "address": "Leskovik, Albania",
+        "latitude": 40.152664,
+        "longitude": 20.599163,
+        "neighbourhood": "Leskovik"
+      },
+      "story": "Leskovik lies 900 metres up, and its main street runs towards this plane. The tree is 18 metres high under a crown shaped like a dome. The town calls it 300 years old. One account gives the trunk as 4.4 metres round and another as 6.9.",
+      "how_to_recognise": "You can recognise it by the wide, dome-shaped crown. It is the biggest tree on the square in the centre of Leskovik.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, in the town centre beside the main road.",
+      "location_precision": "confirmed",
+      "pin_source": "State point, OSM tree node 9796948250 and a single large crown on the square on Esri imagery of 2024-04-09",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Leskovikut' (p185). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2024, looked at on 2026-12-30. Also: Wikimapia note with April 2022 photos of the old plane in the town centre (2022-04). Doubts: A second figure set (32 m, 692 cm, 220 years) appears at https://www.zeriislam.com/artikulli.php?id=3350 and conflicts.",
+      "verified_sources": [
+        "https://sq.wikipedia.org/wiki/Rrapi_i_Leskovikut",
+        "https://www.kolonja.gov.al/kolonja-info/",
+        "https://gazetadielli.com/kolonja-si-atraksion-turistik/",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Rrapi_i_Leskovikut.jpg",
+        "license": "CC0",
+        "attribution": "Albinfo",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_i_Leskovikut.jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 2079,
+        "taken_month": 5
+      }
+    }
+  ]
+}

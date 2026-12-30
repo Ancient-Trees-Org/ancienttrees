@@ -1,0 +1,56 @@
+{
+  "hero_tree_id": "frt_001",
+  "oldest_tree_id": "frt_001",
+  "city": "Frankth",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Frankth is a village in Mat, in the north of Albania. The old tree of Frankth is the Tusha Oak of Frankth, an oak. It stands beside the lane with small groups of graves around it.",
+  "meta_description": "Albania. The old tree of Frankth is the Tusha Oak of Frankth, an oak.",
+  "question_meta": "The old tree of Frankth is the Tusha Oak of Frankth, an oak.",
+  "question_answer": "The old tree of Frankth is the Tusha Oak of Frankth, an oak. Beside the lane, at a small cemetery. Keep off the graves.",
+  "question_context": "A handful of graves lie around this oak in Frankth. Its crown is about 25 metres across, and Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Tusha Oak of Frankth?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Beside the lane, at a small cemetery. Keep off the graves."
+    }
+  ],
+  "trees": [
+    {
+      "id": "frt_001",
+      "name": "The Tusha Oak of Frankth",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Frankth, Albania",
+        "latitude": 41.561568,
+        "longitude": 19.979559,
+        "neighbourhood": "Frankth"
+      },
+      "story": "A handful of graves lie around this oak in Frankth. Its crown is about 25 metres across, and Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, about 25 metres across. It stands beside the lane with small groups of graves around it.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Beside the lane, at a small cemetery. Keep off the graves.",
+      "location_precision": "confirmed",
+      "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of June 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Lisi i Tushës, Frankth' (p43). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of June 2025, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "pdc_001",
+  "oldest_tree_id": "pdc_001",
+  "city": "Pogradec",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Pogradec is a town on Lake Ohrid, in the east of Albania. The old tree of Pogradec is the Cypress of the Dormition Church, a Mediterranean cypress 18 metres tall. Its age is given as about 230 years, by the municipal tourism site. It is the single cypress in the courtyard of the Church of the Dormition.",
+  "meta_description": "Albania. The old tree of Pogradec is the Cypress of the Dormition Church, a Mediterranean cypress 18 metres tall.",
+  "question_meta": "The old tree of Pogradec is the Cypress of the Dormition Church, a Mediterranean cypress 18 metres tall.",
+  "question_answer": "The old tree of Pogradec is the Cypress of the Dormition Church, a Mediterranean cypress 18 metres tall. In the church courtyard, five minutes on foot from the centre.",
+  "question_context": "Many cypresses were once planted here, and this is the only one left. It is 18 metres high, with a trunk about a metre across, and thought to be about 230 years old. It stands in the courtyard of the Church of the Dormition, five minutes' walk from the centre of Pogradec. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Cypress of the Dormition Church?",
+      "a": "About 230 years, by the municipal tourism site."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 18 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the church courtyard, five minutes on foot from the centre."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pdc_001",
+      "name": "The Cypress of the Dormition Church",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "age_estimate": "about 230 years, by the municipal tourism site",
+      "age_min": 200,
+      "age_max": 250,
+      "height_m": 18,
+      "location_site": {
+        "name": "Courtyard of the Church of the Dormition",
+        "radius_m": 30
+      },
+      "age_basis": "source",
+      "location": {
+        "address": "Pogradec, Albania",
+        "latitude": 40.902606,
+        "longitude": 20.652218,
+        "neighbourhood": "Pogradec"
+      },
+      "story": "Many cypresses were once planted here, and this is the only one left. It is 18 metres high, with a trunk about a metre across, and thought to be about 230 years old. It stands in the courtyard of the Church of the Dormition, five minutes' walk from the centre of Pogradec.",
+      "how_to_recognise": "You can recognise it by the tall, narrow cone. It is the single cypress in the courtyard of the Church of the Dormition.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "In the church courtyard, five minutes on foot from the centre.",
+      "location_precision": "approximate",
+      "pin_source": "State list point",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Selvia e kishës Fjetja e Shën Mërisë në qytetin e Pogradecit' (p173). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of August 2025, looked at on 2026-12-30. Also: Municipal tourism portal: very good condition (page undated) (undated). Doubts: Girth is the stated diameter of about 1 m times pi. No dated sign of life.",
+      "verified_sources": [
+        "https://go2pogradec.al/atraksione/trashegimia-natyrore-3/selvia-e-kishes--fjetja-e-shen-marise---pogradec-18/",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

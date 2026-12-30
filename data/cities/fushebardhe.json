@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "fsb_001",
+  "oldest_tree_id": "fsb_001",
+  "city": "Fushëbardhë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Fushëbardhë is a village in the municipality of Gjirokastër, in the south of Albania. The old tree of Fushëbardhë is the Plane of Fushëbardhë, an oriental plane. It stands at the edge of the open square in the village.",
+  "meta_description": "Albania. The old tree of Fushëbardhë is the Plane of Fushëbardhë, an oriental plane.",
+  "question_meta": "The old tree of Fushëbardhë is the Plane of Fushëbardhë, an oriental plane.",
+  "question_answer": "The old tree of Fushëbardhë is the Plane of Fushëbardhë, an oriental plane. At the village square.",
+  "question_context": "The open square of Fushëbardhë ends under this plane, whose crown is about 25 metres across. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Fushëbardhë?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "At the village square."
+    }
+  ],
+  "trees": [
+    {
+      "id": "fsb_001",
+      "name": "The Plane of Fushëbardhë",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Fushëbardhë, Albania",
+        "latitude": 40.09903,
+        "longitude": 19.997383,
+        "neighbourhood": "Fushëbardhë"
+      },
+      "story": "The open square of Fushëbardhë ends under this plane, whose crown is about 25 metres across. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the dark crown, about 25 metres across. It stands at the edge of the open square in the village.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "At the village square.",
+      "location_precision": "confirmed",
+      "pin_source": "state list point on one large dark crown, Esri imagery 2025-09-20",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Fushë-Bardhës' (p144). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-09-20). Doubts: Register only.",
+      "verified_sources": [
+        "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

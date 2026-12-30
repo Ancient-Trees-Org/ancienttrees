@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "nvb_001",
+  "oldest_tree_id": "nvb_001",
+  "city": "Nivicë-Bubar",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Nivicë-Bubar is a village above the southern coast of Albania, in the municipality of Himarë. The old tree of Nivicë-Bubar is the Plane of Nivicë-Bubar, an oriental plane. It stands where the village lanes meet.",
+  "meta_description": "Albania. The old tree of Nivicë-Bubar is the Plane of Nivicë-Bubar, an oriental plane.",
+  "question_meta": "The old tree of Nivicë-Bubar is the Plane of Nivicë-Bubar, an oriental plane.",
+  "question_answer": "The old tree of Nivicë-Bubar is the Plane of Nivicë-Bubar, an oriental plane. Free, where the village lanes meet.",
+  "question_context": "The lanes of Nivicë-Bubar come together at this plane. It has a round crown about 20 metres across, and Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Nivicë-Bubar?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, where the village lanes meet."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nvb_001",
+      "name": "The Plane of Nivicë-Bubar",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Nivicë-Bubar, Albania",
+        "latitude": 39.94779,
+        "longitude": 19.968271,
+        "neighbourhood": "Nivicë-Bubar"
+      },
+      "story": "The lanes of Nivicë-Bubar come together at this plane. It has a round crown about 20 metres across, and Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the round crown, about 20 metres across. It stands where the village lanes meet.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, where the village lanes meet.",
+      "location_precision": "confirmed",
+      "pin_source": "state list point on one large round crown, Esri imagery 2025-07-17",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Nivices' (p315). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-07-17). Doubts: Register only. Not Nivica in Tepelenë.",
+      "verified_sources": [
+        "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

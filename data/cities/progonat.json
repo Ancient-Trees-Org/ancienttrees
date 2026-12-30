@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "pgn_001",
+  "oldest_tree_id": "pgn_001",
+  "city": "Progonat",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Progonat is a mountain village in Kurvelesh, in the south of Albania. The old tree of Progonat is the Plane of Progonat, an oriental plane. It stands beside the road in the middle of the village.",
+  "meta_description": "Albania. The old tree of Progonat is the Plane of Progonat, an oriental plane.",
+  "question_meta": "The old tree of Progonat is the Plane of Progonat, an oriental plane.",
+  "question_answer": "The old tree of Progonat is the Plane of Progonat, an oriental plane. Free, beside the village road.",
+  "question_context": "Seen from the air, the crown of this plane is wider than the houses next to it, more than 30 metres across. It stands beside the road in Progonat, a mountain village in Kurvelesh. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Progonat?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the village road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pgn_001",
+      "name": "The Plane of Progonat",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Progonat, Albania",
+        "latitude": 40.213864,
+        "longitude": 19.945224,
+        "neighbourhood": "Progonat"
+      },
+      "story": "Seen from the air, the crown of this plane is wider than the houses next to it, more than 30 metres across. It stands beside the road in Progonat, a mountain village in Kurvelesh. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, more than 30 metres across. It stands beside the road in the middle of the village.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, beside the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "state list point on a large crown at the roadside, Esri imagery 2025-09-20",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Progonatit' (p150). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-09-20). Doubts: Register only. Two adjoining crowns visible.",
+      "verified_sources": [
+        "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

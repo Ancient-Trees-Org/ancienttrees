@@ -1,0 +1,56 @@
+{
+  "hero_tree_id": "pjv_001",
+  "oldest_tree_id": "pjv_001",
+  "city": "Pajovë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Pajovë is a village in the municipality of Peqin, in the middle of Albania. The old tree of Pajovë is the Elm of Tabaku, an elm. It stands in the middle of the cemetery.",
+  "meta_description": "Albania. The old tree of Pajovë is the Elm of Tabaku, an elm.",
+  "question_meta": "The old tree of Pajovë is the Elm of Tabaku, an elm.",
+  "question_answer": "The old tree of Pajovë is the Elm of Tabaku, an elm. In a village cemetery. Keep to the paths between the graves.",
+  "question_context": "The graves of a village cemetery near Pajovë lie in a ring around this elm. Its crown is more than 25 metres across. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Elm of Tabaku?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In a village cemetery. Keep to the paths between the graves."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pjv_001",
+      "name": "The Elm of Tabaku",
+      "species": "Elm (Ulmus sp.)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Pajovë, Albania",
+        "latitude": 41.049165,
+        "longitude": 19.828455,
+        "neighbourhood": "Pajovë"
+      },
+      "story": "The graves of a village cemetery near Pajovë lie in a ring around this elm. Its crown is more than 25 metres across. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the wide crown, the largest among the graves. It stands in the middle of the cemetery.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "In a village cemetery. Keep to the paths between the graves.",
+      "location_precision": "confirmed",
+      "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of June 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Vidhi i Tabakut' (p107). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of June 2025, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

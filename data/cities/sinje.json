@@ -1,0 +1,88 @@
+{
+  "hero_tree_id": "snj_001",
+  "oldest_tree_id": "snj_001",
+  "city": "Sinjë",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Sinjë is a village in the hills of the municipality of Berat. Its two old oaks stand about two and a half kilometres apart. The old trees of Sinjë are the Oak of the Prokopi Fountain and the Oak of Mbolan. You find how to reach them with each tree.",
+  "meta_description": "Albania. The old trees of Sinjë are the Oak of the Prokopi Fountain and the Oak of Mbolan.",
+  "question_meta": "The old trees of Sinjë are the Oak of the Prokopi Fountain and the Oak of Mbolan.",
+  "question_answer": "The old trees of Sinjë are the Oak of the Prokopi Fountain and the Oak of Mbolan. Free, beside the road between Sinjë and Mbreshtan.",
+  "question_context": "This oak is named after a fountain. It shades one side of a paved terrace on the road between Sinjë and Mbreshtan, with a crown of more than 25 metres. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Oak of the Prokopi Fountain?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the road between Sinjë and Mbreshtan."
+    }
+  ],
+  "trees": [
+    {
+      "id": "snj_001",
+      "name": "The Oak of the Prokopi Fountain",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Sinjë, Albania",
+        "latitude": 40.67149,
+        "longitude": 19.88065,
+        "neighbourhood": "Sinjë"
+      },
+      "story": "This oak is named after a fountain. It shades one side of a paved terrace on the road between Sinjë and Mbreshtan, with a crown of more than 25 metres. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, more than 25 metres across, over the corner of a paved terrace. It stands beside the road.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, beside the road between Sinjë and Mbreshtan.",
+      "location_precision": "confirmed",
+      "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of July 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Lisi i Çezmës së Prokopisë' (p6). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    },
+    {
+      "id": "snj_002",
+      "name": "The Oak of Mbolan",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Sinjë, Albania",
+        "latitude": 40.651556,
+        "longitude": 19.891951,
+        "neighbourhood": "Sinjë"
+      },
+      "story": "The road into Mbolan runs up to this oak, which spreads almost 30 metres. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, almost 30 metres across, the widest in the village. It stands where the dirt road reaches the houses.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Beside the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of July 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Lisi i Mbolanit' (p7). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+[
+ {
+  "ref": "p146",
+  "name": "The Plane of Libohovë",
+  "local_name": "Rrapi i Libohovës",
+  "village": "Libohovë",
+  "county": "Gjirokaster",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 40.0306721,
+  "longitude": 20.2636729,
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 12071961847 (natural_monument, circumference 7)",
+  "verified_sources": [
+   "https://www.inyourpocket.com/libohova/libohova-plane-tree_169983v",
+   "https://himara.net/blog/libohove-guide",
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.openstreetmap.org/node/12071961847"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   },
+   {
+    "fact": "32 m high, trunk 7 m in circumference, shade of about 600 square metres; stream and fountain beside it.",
+    "url": "https://www.inyourpocket.com/libohova/libohova-plane-tree_169983v"
+   },
+   {
+    "fact": "Local account: planted in the 16th century, some say by a local barber; Lord Byron is assumed (not proven) to have rested under it.",
+    "url": "https://www.inyourpocket.com/libohova/libohova-plane-tree_169983v"
+   },
+   {
+    "fact": "Canopy said to cover more than 1,000 square metres.",
+    "url": "https://shqiptarja.com/lajm/hasan-spahiu-i-libohoves"
+   }
+  ],
+  "girth_cm": 700,
+  "height_m": 32,
+  "age_estimate": "about 500 years",
+  "age_min": 450,
+  "age_max": 600,
+  "age_basis": "In Your Pocket says planted in the 16th century, 500 years old; himara.net says about 560; a 2023 Shqiptarja article says five centuries.",
+  "access": "Free, public: town centre by the bend in the main road (Rr. Avni Rustemi), cafe tables under it.",
+  "recognise": "Very large plane in the town centre with a sign screwed to the trunk, fountain beside it.",
+  "alive_evidence": {
+   "what": "iNaturalist observation of Platanus orientalis in full leaf at the tree",
+   "date": "2025-06-02",
+   "url": "https://www.inaturalist.org/observations/286263955"
+  },
+  "doubts": "himara.net gives 7 m as diameter; IYP and OSM say circumference. Canopy figures differ (600 vs 1,100 m2). iNaturalist photo is CC BY-NC, not usable."
+ },
+ {
+  "ref": "p316",
+  "name": "The Plane of Palasë",
+  "local_name": "Rrapi i Palases",
+  "village": "Palasë",
+  "county": "Vlore",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 40.166704,
+  "longitude": 19.62415,
+  "location_precision": "confirmed",
+  "pin_source": "state list point on a single large crown in Esri imagery 2025-07-25",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Palas%C3%AB",
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   },
+   {
+    "fact": "The village is built around the plane, which is central to village life.",
+    "url": "https://en.wikipedia.org/wiki/Palas%C3%AB"
+   }
+  ],
+  "age_estimate": "about 400 years",
+  "age_min": 300,
+  "age_max": 500,
+  "age_basis": "English Wikipedia: the village is built around a 400-year-old plane tree.",
+  "access": "Free: village centre.",
+  "recognise": "Massive dark trunk forking into pale limbs, inside a low green metal railing, beside an old ruined stone building (2014 photo).",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2025-07-25",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "photo_candidate": "https://commons.wikimedia.org/wiki/File:Rrapi_i_Palas%C3%ABs.jpg (CC BY-SA 4.0, taken 2014-05-11)"
+ },
+ {
+  "ref": "p318",
+  "name": "The Plane of Shën Vasil",
+  "local_name": "Rrapi i Shenvasise",
+  "village": "Shën Vasil",
+  "county": "Vlore",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 39.9594473,
+  "longitude": 19.9622192,
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 8026492600 (genus Platanus, source gps), 5 m from the state point",
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.openstreetmap.org/node/8026492600"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Free: beside the road and open square in the village centre (from aerial view).",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2025-07-17",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "doubts": "Register only; no girth, age or story found."
+ },
+ {
+  "ref": "p311",
+  "name": "The Plane of Dhivër",
+  "local_name": "Rrapi i Dhivrit",
+  "village": "Dhivër",
+  "county": "Vlore",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 39.83879,
+  "longitude": 20.168119,
+  "location_precision": "confirmed",
+  "pin_source": "state list point on one large crown, Esri imagery 2022-05-17",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Free: in the village by the lane (from aerial view).",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2022-05-17",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "doubts": "Register only; imagery from 2022."
+ },
+ {
+  "ref": "p315",
+  "name": "The Plane of Nivicë-Bubar",
+  "local_name": "Rrapi i Nivices",
+  "village": "Nivicë-Bubar",
+  "county": "Vlore",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 39.94779,
+  "longitude": 19.968271,
+  "location_precision": "confirmed",
+  "pin_source": "state list point on one large round crown, Esri imagery 2025-07-17",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Free: village square (from aerial view).",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2025-07-17",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "doubts": "Register only. Not Nivica in Tepelenë."
+ },
+ {
+  "ref": "p144",
+  "name": "The Plane of Fushëbardhë",
+  "local_name": "Rrapi i Fushë-Bardhës",
+  "village": "Fushëbardhë",
+  "county": "Gjirokaster",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 40.09903,
+  "longitude": 19.997383,
+  "location_precision": "confirmed",
+  "pin_source": "state list point on one large dark crown, Esri imagery 2025-09-20",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Village centre by an open square (from aerial view); not confirmed by a source.",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2025-09-20",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "doubts": "Register only."
+ },
+ {
+  "ref": "p150",
+  "name": "The Plane of Progonat",
+  "local_name": "Rrapi i Progonatit",
+  "village": "Progonat",
+  "county": "Gjirokaster",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 40.213864,
+  "longitude": 19.945224,
+  "location_precision": "confirmed",
+  "pin_source": "state list point on a large crown at the roadside, Esri imagery 2025-09-20",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Free: beside the village road (from aerial view).",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2025-09-20",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "doubts": "Register only. Two adjoining crowns visible."
+ },
+ {
+  "ref": "p137",
+  "name": "The Tree of Luzat",
+  "local_name": "Lisi i Luzatit",
+  "village": "Luzat",
+  "county": "Gjirokaster",
+  "latitude": 40.26197,
+  "longitude": 20.037527,
+  "location_precision": "approximate",
+  "pin_source": "state list point on one isolated large crown, Esri 2025-07-25",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Stands alone beside a winding road (from aerial view).",
+  "alive_evidence": {
+   "what": "iNaturalist Platanus orientalis observation about 70 m from the point; large crown in Esri 2025-07-25",
+   "date": "2026-03-14",
+   "url": "https://www.inaturalist.org/observations/342877910"
+  },
+  "doubts": "Species conflict: the list calls it Lisi (oak), the iNaturalist record near it is a plane (and is not proven to be this tree). Settle species before shipping."
+ },
+ {
+  "ref": "p158",
+  "name": "The Cypresses of the Church of Leusë",
+  "local_name": "Selvia e Kishës në Leusë",
+  "village": "Leusë",
+  "county": "Gjirokaster",
+  "species": "Mediterranean Cypress (Cupressus sempervirens)",
+  "latitude": 40.219522,
+  "longitude": 20.357159,
+  "location_precision": "approximate",
+  "pin_source": "state list point; iNaturalist cypress photo within 20 m",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "location_site": {
+   "name": "Church of Leusë",
+   "radius_m": 40
+  },
+  "access": "At the village church (churchyard).",
+  "recognise": "Tall dark columnar cypresses by the stone church.",
+  "alive_evidence": {
+   "what": "iNaturalist photo of tall green cypresses at the spot",
+   "date": "2025-05-31",
+   "url": "https://www.inaturalist.org/observations/285750442"
+  },
+  "doubts": "Register names Selvia (singular) but several cypresses stand there; which is the protected one is unknown. Photo CC BY-NC."
+ },
+ {
+  "ref": "p136",
+  "name": "The Oak of Levan",
+  "local_name": "Lisi i Levanit",
+  "village": "Levan",
+  "county": "Gjirokaster",
+  "species": "Oak (Quercus)",
+  "latitude": 40.4777115,
+  "longitude": 19.8982974,
+  "location_precision": "approximate",
+  "pin_source": "OpenStreetMap tree node 10749287577 (name Lisi i Levanit, height 17, source AKZM)",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.openstreetmap.org/node/10749287577"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   },
+   {
+    "fact": "Height 17 m, recorded from the protected areas agency.",
+    "url": "https://www.openstreetmap.org/node/10749287577"
+   }
+  ],
+  "height_m": 17,
+  "alive_evidence": {
+   "what": "Crown visible at the point, Esri imagery (small, support only)",
+   "date": "2025-07-07",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "access": "Beside a lane next to houses; whether it is in a private plot is unchecked.",
+  "doubts": "Access unchecked; crown small; oak species unknown."
+ },
+ {
+  "ref": "p308",
+  "name": "The Flag Pine of Llogara",
+  "local_name": "Pisha Flamur, Llogora",
+  "village": "Llogara Pass",
+  "county": "Vlore",
+  "species": "Black Pine (Pinus nigra)",
+  "latitude": 40.200703,
+  "longitude": 19.589616,
+  "location_precision": "approximate",
+  "pin_source": "state list point; matches pine.al plus code 6H2Q+8VW",
+  "verified_sources": [
+   "https://pine.al/activity/natyre/pisha-flamur-llogara?lang=en",
+   "https://akt.gov.al/en/natural-monuments/pine-flag-account/",
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   },
+   {
+    "fact": "Bent into the shape of a flag by strong wind; 910 m altitude; about 20 m high, trunk diameter 75 cm, about 100 years old.",
+    "url": "https://pine.al/activity/natyre/pisha-flamur-llogara?lang=en"
+   },
+   {
+    "fact": "One of the park's best known symbols, on the Llogara to Dhërmi road.",
+    "url": "https://akt.gov.al/en/natural-monuments/pine-flag-account/"
+   },
+   {
+    "fact": "A guide describes a grove of wind-bent pines (black and Bosnian pine) on a short signed path.",
+    "url": "https://himara.net/blog/llogara-national-park-day-trip-from-himara"
+   }
+  ],
+  "girth_cm": 236,
+  "height_m": 20,
+  "age_estimate": "roughly 100 years",
+  "age_min": 80,
+  "age_max": 150,
+  "age_basis": "pine.al: about 100 years old; himara.net: over 100.",
+  "access": "Free: inside Llogara National Park, right of the main road on the Vlorë side of the pass road (km 31 of the Vlorë-Saranda road); short flat path.",
+  "recognise": "Trunk and crown bent sideways like a flag in the wind.",
+  "alive_evidence": {
+   "what": "2026 visitor guide describes the trail and the flag pines; no dated photo of this pine seen",
+   "date": "2026",
+   "url": "https://himara.net/blog/llogara-national-park-day-trip-from-himara"
+  },
+  "doubts": "Several flag-shaped pines stand there; no open photo found; girth computed from 75 cm diameter. 2025 fires and processionary moth reported in the area, none names this tree."
+ },
+ {
+  "ref": "p320",
+  "name": "The Plane of the Muradie Mosque",
+  "local_name": "Rrapi i Xhamise (Vlore)",
+  "village": "Vlorë",
+  "county": "Vlore",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 40.469163,
+  "longitude": 19.490719,
+  "location_precision": "approximate",
+  "pin_source": "state list point, crown in Esri 2024-11-03 beside the mosque",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Free: public square beside the Muradie Mosque.",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2024-11-03",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "doubts": "Register only; which crown is the listed plane is not certain."
+ },
+ {
+  "ref": "p321",
+  "name": "The Planes of Delvinë",
+  "local_name": "Rrepet e Delvines",
+  "village": "Delvinë",
+  "county": "Vlore",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "latitude": 39.947949,
+  "longitude": 20.099829,
+  "location_precision": "approximate",
+  "pin_source": "state list point on a group of crowns by the memorial circle, Esri 2021-03-03",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc"
+  ],
+  "facts": [
+   {
+    "fact": "On Albania's state list of natural monuments.",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "access": "Free: town, beside the road and memorial.",
+  "alive_evidence": {
+   "what": "Esri World Imagery shows a large crown at the point (support only)",
+   "date": "2021-03-03",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  },
+  "doubts": "Register only; a group (Rrepet); imagery 2021 and crowns there may include conifers."
+ }
+]

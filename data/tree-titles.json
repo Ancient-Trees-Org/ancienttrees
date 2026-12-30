@@ -7950,6 +7950,17 @@
 "ja": "ベルトルムのヨーロッパグリ",
 "ko": "벨트륌의 밤나무"
 },
+"bls_001": {
+"en": "The Plane of Ballsh",
+"nl": "De plataan van Ballsh",
+"de": "Die Platane von Ballsh",
+"fr": "Le platane de Ballsh",
+"es": "El plátano de Ballsh",
+"it": "Il platano di Ballsh",
+"pt": "O plátano de Ballsh",
+"ja": "バルシュのプラタナス",
+"ko": "발시의 플라타너스"
+},
 "blt_001": {
 "en": "The Beltingham Yew",
 "nl": "De taxus van Beltingham",
@@ -9965,14 +9976,14 @@
 },
 "brh_001": {
 "en": "The pine on the church roof, Nerežišća",
-"nl": "De den op het kerkdak, Nerežišća",
-"de": "Die Kiefer auf dem Kirchendach, Nerežišća",
-"fr": "Le pin sur le toit de l'église, Nerežišća",
-"es": "El pino del tejado de la iglesia, Nerežišća",
-"it": "Il pino sul tetto della chiesa, Nerežišća",
-"pt": "O pinheiro no telhado da igreja, Nerežišća",
-"ja": "ネレジシュチャの教会の屋根の上の松",
-"ko": "네레지슈차 교회 지붕 위의 소나무"
+"nl": "De plataan van Bërzeshtë",
+"de": "Die Platane von Bërzeshtë",
+"fr": "Le platane de Bërzeshtë",
+"es": "El plátano de Bërzeshtë",
+"it": "Il platano di Bërzeshtë",
+"pt": "O plátano de Bërzeshtë",
+"ja": "バルゼシュタのプラタナス",
+"ko": "버르제슈터의 플라타너스"
 },
 "bri_001": {
 "en": "The Domesday Oak",
@@ -18917,6 +18928,17 @@
 "ja": "デン・ハウトの聖なるオーク",
 "ko": "덴하우트의 신성한 참나무"
 },
+"dhv_001": {
+"en": "The Plane of Dhivër",
+"nl": "De plataan van Dhivër",
+"de": "Die Platane von Dhivër",
+"fr": "Le platane de Dhivër",
+"es": "El plátano de Dhivër",
+"it": "Il platano di Dhivër",
+"pt": "O plátano de Dhivër",
+"ja": "ジヴァルのプラタナス",
+"ko": "디버르의 플라타너스"
+},
 "din_001": {
 "en": "Dinder Yew",
 "nl": "De taxus van Dinder",
@@ -21216,6 +21238,17 @@
 "ja": "ケトル・モレーン本部のブラックチェリー",
 "ko": "케틀 모레인 본부 세로티나벚나무"
 },
+"elb_001": {
+"en": "The Plane of the Bezistan",
+"nl": "De plataan van de Bezistan",
+"de": "Die Platane am Bezistan",
+"fr": "Le platane du Bezistan",
+"es": "El plátano del Bezistan",
+"it": "Il platano del Bezistan",
+"pt": "O plátano do Bezistan",
+"ja": "ベジスタンのプラタナス",
+"ko": "베지스탄의 플라타너스"
+},
 "elh_001": {
 "en": "Elleholmseken (The Oak of Elleholm)",
 "nl": "Elleholmseken (de eik van Elleholm)",
@@ -23109,15 +23142,15 @@
 "ko": "웨이벌리 수도원 주목"
 },
 "frt_001": {
-"en": "The Monkey Thorn on the Riverbed",
-"nl": "De apendoorn in de rivierbedding",
-"de": "Der Affendorn im Flussbett",
-"fr": "L'acacia du lit de la rivière",
-"es": "La acacia del lecho del río",
-"it": "L'acacia nel letto del fiume",
-"pt": "A acácia-espinho-de-macaco no leito do rio",
-"ja": "河床のモンキーソーン",
-"ko": "강바닥 멍키손"
+"en": "The Tusha Oak of Frankth",
+"nl": "De Tusha-eik van Frankth",
+"de": "Die Tusha-Eiche von Frankth",
+"fr": "Le chêne Tusha de Frankth",
+"es": "El roble Tusha de Frankth",
+"it": "La quercia Tusha di Frankth",
+"pt": "O carvalho Tusha de Frankth",
+"ja": "フランクスのトゥシャのオーク",
+"ko": "프랑크스의 투샤 참나무"
 },
 "frx_001": {
 "en": "The Chapel Lime of Franchimont",
@@ -23140,6 +23173,17 @@
 "pt": "A faia junto ao reservatório de água",
 "ja": "配水池のそばのブナ",
 "ko": "배수지 옆 너도밤나무"
+},
+"fsb_001": {
+"en": "The Plane of Fushëbardhë",
+"nl": "De plataan van Fushëbardhë",
+"de": "Die Platane von Fushëbardhë",
+"fr": "Le platane de Fushëbardhë",
+"es": "El plátano de Fushëbardhë",
+"it": "Il platano di Fushëbardhë",
+"pt": "O plátano de Fushëbardhë",
+"ja": "フシャバルザのプラタナス",
+"ko": "푸셔바르더의 플라타너스"
 },
 "fsh_001": {
 "en": "Pando",
@@ -25318,6 +25362,17 @@
 "pt": "O ginkgo de Hamel em Byeongyeong",
 "ja": "兵営のハメルのイチョウ",
 "ko": "병영 하멜 은행나무"
+},
+"gjr_001": {
+"en": "The Church Oak of Gjinar",
+"nl": "De kerkeik van Gjinar",
+"de": "Die Kircheneiche von Gjinar",
+"fr": "Le chêne de l'église de Gjinar",
+"es": "El roble de la iglesia de Gjinar",
+"it": "La quercia della chiesa di Gjinar",
+"pt": "O carvalho da igreja de Gjinar",
+"ja": "ジナルの教会のオーク",
+"ko": "지나르 교회의 참나무"
 },
 "gkg_001": {
 "en": "The Bishop Wood of Xinzhuang",
@@ -33932,6 +33987,17 @@
 "ja": "ヴェイル邸のアメリカハグマノキ",
 "ko": "베일 저택 미국안개나무"
 },
+"kcn_001": {
+"en": "The Plane of Kaçinar",
+"nl": "De plataan van Kaçinar",
+"de": "Die Platane von Kaçinar",
+"fr": "Le platane de Kaçinar",
+"es": "El plátano de Kaçinar",
+"it": "Il platano di Kaçinar",
+"pt": "O plátano de Kaçinar",
+"ja": "カチナルのプラタナス",
+"ko": "카치나르의 플라타너스"
+},
 "kcr_001": {
 "en": "The Walnut of Kočevska Reka",
 "nl": "De walnoot van Kočevska Reka",
@@ -35219,6 +35285,17 @@
 "ja": "第88小学校のストローブマツ",
 "ko": "제88초등학교의 스트로브잣나무"
 },
+"krc_001": {
+"en": "The Plane of Kërçisht",
+"nl": "De plataan van Kërçisht",
+"de": "Die Platane von Kërçisht",
+"fr": "Le platane de Kërçisht",
+"es": "El plátano de Kërçisht",
+"it": "Il platano di Kërçisht",
+"pt": "O plátano de Kërçisht",
+"ja": "カルチシュトのプラタナス",
+"ko": "커르치슈트의 플라타너스"
+},
 "krd_001": {
 "en": "The Oaks of Egelunden",
 "nl": "De eiken van Egelunden",
@@ -35251,6 +35328,28 @@
 "pt": "O velho mestre",
 "ja": "老大家",
 "ko": "늙은 거장"
+},
+"krj_001": {
+"en": "Skanderbeg's Olive",
+"nl": "De olijfboom van Skanderbeg",
+"de": "Skanderbegs Olivenbaum",
+"fr": "L'olivier de Skanderbeg",
+"es": "El olivo de Skanderbeg",
+"it": "L'olivo di Scanderbeg",
+"pt": "A oliveira de Skanderbeg",
+"ja": "スカンデルベグのオリーブ",
+"ko": "스칸데르베우의 올리브나무"
+},
+"krj_002": {
+"en": "The Taslloi Plane",
+"nl": "De Taslloi-plataan",
+"de": "Die Taslloi-Platane",
+"fr": "Le platane de Taslloi",
+"es": "El plátano de Taslloi",
+"it": "Il platano di Taslloi",
+"pt": "O plátano de Taslloi",
+"ja": "タスロイのプラタナス",
+"ko": "타슬로이의 플라타너스"
 },
 "krk_001": {
 "en": "The Wishing Oak of Karkur",
@@ -35658,6 +35757,17 @@
 "pt": "Barlinda, o teixo de Varaldsøy",
 "ja": "ヴァラルソイのイチイ「バルリンダ」",
 "ko": "바랄쇠위 주목 바를린다"
+},
+"kvh_001": {
+"en": "The Turkey Oak of Kovashicë",
+"nl": "De moseik van Kovashicë",
+"de": "Die Zerreiche von Kovashicë",
+"fr": "Le chêne chevelu de Kovashicë",
+"es": "El roble turco de Kovashicë",
+"it": "Il cerro di Kovashicë",
+"pt": "O carvalho-turco de Kovashicë",
+"ja": "コヴァシツァのトルコオーク",
+"ko": "코바시처의 터키참나무"
 },
 "kvm_001": {
 "en": "The Old Oak at Tolo",
@@ -36450,6 +36560,17 @@
 "pt": "A tília judaica de Liberec",
 "ja": "リベレツのユダヤのシナノキ",
 "ko": "리베레츠의 유대인 피나무"
+},
+"lbh_001": {
+"en": "The Plane of Libohovë",
+"nl": "De plataan van Libohovë",
+"de": "Die Platane von Libohovë",
+"fr": "Le platane de Libohovë",
+"es": "El plátano de Libohovë",
+"it": "Il platano di Libohovë",
+"pt": "O plátano de Libohovë",
+"ja": "リボホヴァのプラタナス",
+"ko": "리보호버의 플라타너스"
 },
 "lbi_001": {
 "en": "The Oak of Katuri, Labin",
@@ -37542,14 +37663,14 @@
 },
 "lgr_001": {
 "en": "The Lough Gur Oak",
-"nl": "De eik van Lough Gur",
-"de": "Die Eiche von Lough Gur",
-"fr": "Le chêne de Lough Gur",
-"es": "El roble de Lough Gur",
-"it": "La quercia di Lough Gur",
-"pt": "O carvalho de Lough Gur",
-"ja": "ガー湖のオーク",
-"ko": "거 호수 참나무"
+"nl": "De vlagden van Llogara",
+"de": "Die Fahnenkiefer von Llogara",
+"fr": "Le pin drapeau de Llogara",
+"es": "El pino bandera de Llogara",
+"it": "Il pino bandiera di Llogara",
+"pt": "O pinheiro-bandeira de Llogara",
+"ja": "ロガラの旗の松",
+"ko": "로가라의 깃발 소나무"
 },
 "lgt_001": {
 "en": "Chandelier Tree",
@@ -40808,15 +40929,15 @@
 "ko": "화이트 홀 옆의 털가시나무"
 },
 "lvk_001": {
-"en": "The Kjose Oak",
-"nl": "De eik van Kjose",
-"de": "Die Eiche von Kjose",
-"fr": "Le chêne de Kjose",
-"es": "El roble de Kjose",
-"it": "La quercia di Kjose",
-"pt": "O carvalho de Kjose",
-"ja": "ヒョーセのオーク",
-"ko": "쇼세 참나무"
+"en": "The Plane of Leskovik",
+"nl": "De plataan van Leskovik",
+"de": "Die Platane von Leskovik",
+"fr": "Le platane de Leskovik",
+"es": "El plátano de Leskovik",
+"it": "Il platano di Leskovik",
+"pt": "O plátano de Leskovik",
+"ja": "レスコヴィクのプラタナス",
+"ko": "레스코비크의 플라타너스"
 },
 "lvk_002": {
 "en": "The Commandant's Oaks of Stavern",
@@ -49297,6 +49418,17 @@
 "ja": "ニュエネンの村のボダイジュ",
 "ko": "뉘넌 마을 피나무"
 },
+"nvb_001": {
+"en": "The Plane of Nivicë-Bubar",
+"nl": "De plataan van Nivicë-Bubar",
+"de": "Die Platane von Nivicë-Bubar",
+"fr": "Le platane de Nivicë-Bubar",
+"es": "El plátano de Nivicë-Bubar",
+"it": "Il platano di Nivicë-Bubar",
+"pt": "O plátano de Nivicë-Bubar",
+"ja": "ニヴィツァ＝ブバルのプラタナス",
+"ko": "니비처부바르의 플라타너스"
+},
 "nvc_001": {
 "en": "Grandpa Capilano",
 "nl": "Grandpa Capilano",
@@ -53697,6 +53829,17 @@
 "ja": "ポジェブラディの草地のポプラ",
 "ko": "포데브라디의 초원 포플러"
 },
+"pdc_001": {
+"en": "The Cypress of the Dormition Church",
+"nl": "De cipres van de Ontslapeniskerk",
+"de": "Die Zypresse der Entschlafenskirche",
+"fr": "Le cyprès de l'église de la Dormition",
+"es": "El ciprés de la iglesia de la Dormición",
+"it": "Il cipresso della chiesa della Dormizione",
+"pt": "O cipreste da igreja da Dormição",
+"ja": "生神女就寝教会のイトスギ",
+"ko": "성모 안식 교회의 사이프러스"
+},
 "pdj_001": {
 "en": "The Lime of Erasmus",
 "nl": "De linde van Erasmus",
@@ -54226,15 +54369,15 @@
 "ko": "가우레 참나무"
 },
 "pgn_001": {
-"en": "The Beautiful Oak of Plauginiai Forest",
-"nl": "De mooie eik van het Plauginiai-bos",
-"de": "Die schöne Eiche im Wald von Plauginiai",
-"fr": "Le beau chêne de la forêt de Plauginiai",
-"es": "El hermoso roble del bosque de Plauginiai",
-"it": "La bella quercia della foresta di Plauginiai",
-"pt": "O belo carvalho da floresta de Plauginiai",
-"ja": "プラウギニャイの森の美しいオーク",
-"ko": "플라우기냐이 숲의 아름다운 참나무"
+"en": "The Plane of Progonat",
+"nl": "De plataan van Progonat",
+"de": "Die Platane von Progonat",
+"fr": "Le platane de Progonat",
+"es": "El plátano de Progonat",
+"it": "Il platano di Progonat",
+"pt": "O plátano de Progonat",
+"ja": "プロゴナトのプラタナス",
+"ko": "프로고나트의 플라타너스"
 },
 "pgn_002": {
 "en": "Mikalojaus Daukša Oak, Betygala",
@@ -54621,6 +54764,17 @@
 "ja": "ウェスティングハウス公園の証人の木、クヌギ",
 "ko": "웨스팅하우스 공원 증인 상수리나무"
 },
+"pjv_001": {
+"en": "The Elm of Tabaku",
+"nl": "De iep van Tabaku",
+"de": "Die Ulme von Tabaku",
+"fr": "L'orme de Tabaku",
+"es": "El olmo de Tabaku",
+"it": "L'olmo di Tabaku",
+"pt": "O ulmeiro de Tabaku",
+"ja": "タバクのニレ",
+"ko": "타바쿠의 느릅나무"
+},
 "pky_001": {
 "en": "McKinney Kauri",
 "nl": "De McKinney-kauri",
@@ -54664,6 +54818,17 @@
 "pt": "Polchower Linde",
 "ja": "ポルヒョウのボダイジュ",
 "ko": "폴호 피나무"
+},
+"pld_001": {
+"en": "The Turkey Oak of Peladhi",
+"nl": "De moseik van Peladhi",
+"de": "Die Zerreiche von Peladhi",
+"fr": "Le chêne chevelu de Peladhi",
+"es": "El roble turco de Peladhi",
+"it": "Il cerro di Peladhi",
+"pt": "O carvalho-turco de Peladhi",
+"ja": "ペラジのトルコオーク",
+"ko": "펠라디의 터키참나무"
 },
 "plf_001": {
 "en": "The Big Tree of Peel Forest",
@@ -54884,6 +55049,17 @@
 "pt": "A sequoia-gigante do Parc Henri Sellier",
 "ja": "アンリ・セリエ公園のセコイアオスギ",
 "ko": "앙리 셀리에 공원의 자이언트세쿼이아"
+},
+"pls_001": {
+"en": "The Plane of Palasë",
+"nl": "De plataan van Palasë",
+"de": "Die Platane von Palasë",
+"fr": "Le platane de Palasë",
+"es": "El plátano de Palasë",
+"it": "Il platano di Palasë",
+"pt": "O plátano de Palasë",
+"ja": "パラサのプラタナス",
+"ko": "팔라서의 플라타너스"
 },
 "plw_001": {
 "en": "The Platteville Campus Catalpa",
@@ -56457,6 +56633,17 @@
 "pt": "O abeto do parque de Kliošiai",
 "ja": "クリョーシャイ公園のモミ",
 "ko": "클리오샤이 공원 전나무"
+},
+"prj_001": {
+"en": "The Plane of Piraj",
+"nl": "De plataan van Piraj",
+"de": "Die Platane von Piraj",
+"fr": "Le platane de Piraj",
+"es": "El plátano de Piraj",
+"it": "Il platano di Piraj",
+"pt": "O plátano de Piraj",
+"ja": "ピライのプラタナス",
+"ko": "피라이의 플라타너스"
 },
 "prk_001": {
 "en": "The Lime of Praskolesy",
@@ -63211,6 +63398,39 @@
 "ja": "熊野速玉大社の神木ナギ",
 "ko": "구마노하야타마타이샤 신목 나기나무"
 },
+"shk_001": {
+"en": "The Hoxhë Dheut Plane",
+"nl": "De Hoxhë Dheut-plataan",
+"de": "Die Hoxhë-Dheut-Platane",
+"fr": "Le platane de Hoxhë Dheut",
+"es": "El plátano de Hoxhë Dheut",
+"it": "Il platano di Hoxhë Dheut",
+"pt": "O plátano de Hoxhë Dheut",
+"ja": "ホジャ・ゼウトのプラタナス",
+"ko": "호저 데우트의 플라타너스"
+},
+"shk_002": {
+"en": "The Tophana Plane",
+"nl": "De plataan van Tophana",
+"de": "Die Tophana-Platane",
+"fr": "Le platane de Tophana",
+"es": "El plátano de Tophana",
+"it": "Il platano di Tophana",
+"pt": "O plátano de Tophana",
+"ja": "トプハナのプラタナス",
+"ko": "토프하나의 플라타너스"
+},
+"shk_003": {
+"en": "The Plane at the Church of Our Lady",
+"nl": "De plataan bij de Onze-Lieve-Vrouwekerk",
+"de": "Die Platane an der Liebfrauenkirche",
+"fr": "Le platane de l'église Notre-Dame",
+"es": "El plátano de la iglesia de Nuestra Señora",
+"it": "Il platano della chiesa di Nostra Signora",
+"pt": "O plátano da igreja de Nossa Senhora",
+"ja": "聖母教会のプラタナス",
+"ko": "성모 교회의 플라타너스"
+},
 "sho_001": {
 "en": "The Shokawa-zakura",
 "nl": "De Shokawa-zakura",
@@ -64508,6 +64728,28 @@
 "pt": "O zimbro de Bennett",
 "ja": "ベネット・ジュニパー",
 "ko": "베넷 향나무"
+},
+"snj_001": {
+"en": "The Oak of the Prokopi Fountain",
+"nl": "De eik van de Prokopi-bron",
+"de": "Die Eiche am Prokopi-Brunnen",
+"fr": "Le chêne de la fontaine Prokopi",
+"es": "El roble de la fuente Prokopi",
+"it": "La quercia della fontana Prokopi",
+"pt": "O carvalho da fonte Prokopi",
+"ja": "プロコピの泉のオーク",
+"ko": "프로코피 샘의 참나무"
+},
+"snj_002": {
+"en": "The Oak of Mbolan",
+"nl": "De eik van Mbolan",
+"de": "Die Eiche von Mbolan",
+"fr": "Le chêne de Mbolan",
+"es": "El roble de Mbolan",
+"it": "La quercia di Mbolan",
+"pt": "O carvalho de Mbolan",
+"ja": "ムボランのオーク",
+"ko": "음볼란의 참나무"
 },
 "snm_001": {
 "en": "The Grandmother Tree",
@@ -74188,6 +74430,17 @@
 "ja": "アンタカルニスのスイスマツ",
 "ko": "안타칼니스 스위스잣나무"
 },
+"vlo_001": {
+"en": "The Plane of the Muradie Mosque",
+"nl": "De plataan van de Muradie-moskee",
+"de": "Die Platane der Muradie-Moschee",
+"fr": "Le platane de la mosquée Muradie",
+"es": "El plátano de la mezquita Muradie",
+"it": "Il platano della moschea Muradie",
+"pt": "O plátano da mesquita Muradie",
+"ja": "ムラディエ・モスクのプラタナス",
+"ko": "무라디에 모스크의 플라타너스"
+},
 "vlp_001": {
 "en": "Philemon",
 "nl": "Philemon",
@@ -77696,6 +77949,17 @@
 "pt": "O ácer da rua Sokolovská",
 "ja": "ソコロフスカー通りのカエデ",
 "ko": "소콜로브스카 거리 단풍나무"
+},
+"zjm_001": {
+"en": "The Markatonaj Oak",
+"nl": "De eik van Markatonaj",
+"de": "Die Markatonaj-Eiche",
+"fr": "Le chêne de Markatonaj",
+"es": "El roble de Markatonaj",
+"it": "La quercia di Markatonaj",
+"pt": "O carvalho de Markatonaj",
+"ja": "マルカトナイのオーク",
+"ko": "마르카토나이의 참나무"
 },
 "zlt_001": {
 "en": "The Plane of Zlatolist",

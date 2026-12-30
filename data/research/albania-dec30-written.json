@@ -1,0 +1,1039 @@
+[
+ {
+  "place": "libohove",
+  "id": "lbh_001",
+  "name": "The Plane of Libohovë",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 500 years, by local tradition",
+  "age_min": 450,
+  "age_max": 600,
+  "girth_cm": 700,
+  "height_m": 32,
+  "age_basis": "source",
+  "location": {
+   "address": "Libohovë, Albania",
+   "latitude": 40.0306721,
+   "longitude": 20.2636729,
+   "neighbourhood": "Libohovë"
+  },
+  "story": "Café tables stand in the shade of this plane, which covers about 600 square metres. The trunk is seven metres round and the tree is 32 metres high. In Libohovë they say it was planted in the 16th century, and some name a local barber as the man who did it. A stream and a fountain run beside it.",
+  "how_to_recognise": "You can recognise it by its size and by the sign fixed to the trunk. It stands in the town centre by the bend in the main road, with a fountain beside it.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, in the town centre, with café tables under it.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 12071961847 (natural_monument, circumference 7)",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Libohovës' (p146). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2024, looked at on 2026-12-30. Also: iNaturalist observation of Platanus orientalis in full leaf at the tree (2025-06-02). Doubts: himara.net gives 7 m as diameter; IYP and OSM say circumference. Canopy figures differ (600 vs 1,100 m2). iNaturalist photo is CC BY-NC, not usable.",
+  "verified_sources": [
+   "https://www.inyourpocket.com/libohova/libohova-plane-tree_169983v",
+   "https://himara.net/blog/libohove-guide",
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.openstreetmap.org/node/12071961847",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "piraj",
+  "id": "prj_001",
+  "name": "The Plane of Piraj",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "more than 400 years, by a local historian",
+  "age_min": 400,
+  "age_max": null,
+  "girth_cm": 730,
+  "height_m": 23,
+  "age_basis": "source",
+  "location": {
+   "address": "Piraj, Albania",
+   "latitude": 41.863688,
+   "longitude": 19.652816,
+   "neighbourhood": "Piraj"
+  },
+  "story": "Weddings are held under this plane, and so are election meetings. The trunk is 7.3 metres round and the crown was 40 metres across before lightning broke some of its branches. The legend is that a horseman fighting the Turks stopped to drink at the spring here and pushed his riding stick into the ground, and that the stick grew. The historian Paulin Zefi puts it at more than 400 years.",
+  "how_to_recognise": "You can recognise it by the very wide single crown. It stands in open meadow at Piraj, near a spring.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Open ground beside a track in the village, about 10 kilometres from Lezhë.",
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 5528060931 'Rrapi i Dashurise', on the single large crown in Esri imagery of 2025-04-28; 7 m from the state list area centre",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Pirajve' (a282). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2025, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2025-04-28). Doubts: Species: sources say rrap (plane); Latin name is the standard reading of rrap. Age is one historian's figure.",
+  "verified_sources": [
+   "https://shqiptarja.com/lajm/rrapi-shekullor-ne-piraj-te-lezhes-legjenda-pema-eshte-mbjell-rastesisht-nga-nje-kalores-qe-ishte-ndalur-per-te-pire-uje",
+   "https://www.starplus-tv.com/rrapi-shekullor-ne-piraj-te-lezhes/",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "elbasan",
+  "id": "elb_001",
+  "name": "The Plane of the Bezistan",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "more than 500 years, by local reckoning",
+  "age_min": 500,
+  "age_max": null,
+  "girth_cm": 700,
+  "height_m": 20,
+  "age_basis": "source",
+  "location": {
+   "address": "Elbasan, Albania",
+   "latitude": 41.112429,
+   "longitude": 20.081628,
+   "neighbourhood": "Elbasan"
+  },
+  "story": "Fire has burned this trunk hollow in places, and it still carries a round crown on four great branches. It is seven metres round. The plane shaded the old market square of Elbasan, the Bezistan, where traders met. It is thought to be more than 500 years old.",
+  "how_to_recognise": "You can recognise it by the open, burned-out trunk with four great branches. It stands outside the castle gate, next to the old fountain and the remains of the basilica.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, on the public square by the castle gate.",
+  "location_precision": "confirmed",
+  "pin_source": "State list point; Commons photo File:Rrapi I Bezistanit.jpg is geotagged 4 m from it and the municipal tourist-spot coordinate agrees (41.112417, 20.081528)",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Bezistanit' (p87). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2024, looked at on 2026-12-30. Also: TV Klan report presents the Bezistan plane as a standing attraction visitors photograph (2025-08-28). Doubts: akt.gov.al gives trunk diameter 110 cm with circumference 700 cm, which do not agree. Age is tradition.",
+  "verified_sources": [
+   "https://akt.gov.al/en/nature/Bezistan-plane-tree/",
+   "https://pine.al/activity/objekte-kulti/bezistani-i-qytetit-shatervani-rrapi-dhe-kalldremi-i-elbasan?lang=en",
+   "https://tvklan.al/histori-dhe-tradite-monumentet-natyrore-te-elbasanit-terheqin-turiste",
+   "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Rrapi_I_Bezistanit.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Leli Celi",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_I_Bezistanit.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 9
+  }
+ },
+ {
+  "place": "berzeshte",
+  "id": "brh_001",
+  "name": "The Plane of Bërzeshtë",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 560 years, by local reckoning",
+  "age_min": 500,
+  "age_max": 600,
+  "girth_cm": 820,
+  "height_m": 26,
+  "age_basis": "source",
+  "location": {
+   "address": "Bërzeshtë, Albania",
+   "latitude": 41.05207,
+   "longitude": 20.45387,
+   "neighbourhood": "Bërzeshtë"
+  },
+  "story": "The village of Bërzeshtë holds a summer festival around this plane. It is 8.2 metres round and 26 metres high, and villagers used to meet under it to talk things over. When heavy rain damaged the wall that holds up its roots in December 2017, the mayor asked for help to save it. Its age is given as about 560 years.",
+  "how_to_recognise": "You can recognise it by the enormous trunk, 8.2 metres round, with a retaining wall at its foot. The pin is on the village restaurant that carries the tree's name.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "In the village, reached by the country road from Qukës.",
+  "location_precision": "approximate",
+  "pin_source": "The restaurant Rrapi Bërzeshtes in OpenStreetMap, named after the tree. The state list point lies 500 metres north, among houses.",
+  "curation_status": "flagged",
+  "verify_notes": "Two points 500 m apart. The restaurant was chosen because it carries the tree's name; the wood around it hides which crown is the plane. On the state list as 'Rrapi i Bërzeshtës' (p86). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2024, looked at on 2026-12-30. Also: Described as a standing attraction, 26 m, on the arti-vista village page with audio guide (2023-08-28). Doubts: Pin unsettled: state point 41.056489,20.455636 is among houses with no outstanding crown on Esri 2024-09-29; the OSM feature 500 m away is a restaurant named after the tree (not a tree node), on a building. Needs a photo geotag before the pin is trusted. Diameter given as 280 cm.",
+  "verified_sources": [
+   "https://eujournal.org/index.php/esj/article/download/4161/3997",
+   "https://dritare.net/magjia-e-festes-se-rrapit-te-berzeshtes-ne-librazhd",
+   "https://arti-vista.org/2023/08/28/berzeshta-djepi-i-kultures/",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "gjinar",
+  "id": "gjr_001",
+  "name": "The Church Oak of Gjinar",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 300 years, by a 2014 study",
+  "age_min": 250,
+  "age_max": 350,
+  "girth_cm": 670,
+  "height_m": 22,
+  "age_basis": "source",
+  "location": {
+   "address": "Gjinar, Albania",
+   "latitude": 41.031766,
+   "longitude": 20.187397,
+   "neighbourhood": "Gjinar"
+  },
+  "story": "Nine branches come off the trunk of this oak beside the church of Gjinar. In 2014 it was measured at 6.7 metres round and 22 metres high, and put at about 300 years. The village lies at 900 metres, about 22 kilometres from Elbasan.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.7 metres round, and its nine branches. It stands beside the village church.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Beside the village church.",
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Dushku i Kishës Gjinar' (p77). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of November 2024, looked at on 2026-12-30. Also: A large crown stands at the point on Esri World Imagery captured 2024-11-03 (support only, not proof of health) (2024-11-03). Doubts: One published source (2014) plus the state list. Imagery does not single out the trunk.",
+  "verified_sources": [
+   "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "leskovik",
+  "id": "lvk_001",
+  "name": "The Plane of Leskovik",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 300 years, by the municipality",
+  "age_min": 220,
+  "age_max": 300,
+  "height_m": 18,
+  "age_basis": "source",
+  "location": {
+   "address": "Leskovik, Albania",
+   "latitude": 40.152664,
+   "longitude": 20.599163,
+   "neighbourhood": "Leskovik"
+  },
+  "story": "Leskovik lies 900 metres up, and its main street runs towards this plane. The tree is 18 metres high under a crown shaped like a dome. The town calls it 300 years old. One account gives the trunk as 4.4 metres round and another as 6.9.",
+  "how_to_recognise": "You can recognise it by the wide, dome-shaped crown. It is the biggest tree on the square in the centre of Leskovik.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, in the town centre beside the main road.",
+  "location_precision": "confirmed",
+  "pin_source": "State point, OSM tree node 9796948250 and a single large crown on the square on Esri imagery of 2024-04-09",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Leskovikut' (p185). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2024, looked at on 2026-12-30. Also: Wikimapia note with April 2022 photos of the old plane in the town centre (2022-04). Doubts: A second figure set (32 m, 692 cm, 220 years) appears at https://www.zeriislam.com/artikulli.php?id=3350 and conflicts.",
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Rrapi_i_Leskovikut",
+   "https://www.kolonja.gov.al/kolonja-info/",
+   "https://gazetadielli.com/kolonja-si-atraksion-turistik/",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Rrapi_i_Leskovikut.jpg",
+   "license": "CC0",
+   "attribution": "Albinfo",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_i_Leskovikut.jpg",
+   "status": "approved",
+   "width": 3264,
+   "height": 2079,
+   "taken_month": 5
+  }
+ },
+ {
+  "place": "pogradec",
+  "id": "pdc_001",
+  "name": "The Cypress of the Dormition Church",
+  "species": "Mediterranean Cypress (Cupressus sempervirens)",
+  "age_estimate": "about 230 years, by the municipal tourism site",
+  "age_min": 200,
+  "age_max": 250,
+  "height_m": 18,
+  "location_site": {
+   "name": "Courtyard of the Church of the Dormition",
+   "radius_m": 30
+  },
+  "age_basis": "source",
+  "location": {
+   "address": "Pogradec, Albania",
+   "latitude": 40.902606,
+   "longitude": 20.652218,
+   "neighbourhood": "Pogradec"
+  },
+  "story": "Many cypresses were once planted here, and this is the only one left. It is 18 metres high, with a trunk about a metre across, and thought to be about 230 years old. It stands in the courtyard of the Church of the Dormition, five minutes' walk from the centre of Pogradec.",
+  "how_to_recognise": "You can recognise it by the tall, narrow cone. It is the single cypress in the courtyard of the Church of the Dormition.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "In the church courtyard, five minutes on foot from the centre.",
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Selvia e kishës Fjetja e Shën Mërisë në qytetin e Pogradecit' (p173). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of August 2025, looked at on 2026-12-30. Also: Municipal tourism portal: very good condition (page undated) (undated). Doubts: Girth is the stated diameter of about 1 m times pi. No dated sign of life.",
+  "verified_sources": [
+   "https://go2pogradec.al/atraksione/trashegimia-natyrore-3/selvia-e-kishes--fjetja-e-shen-marise---pogradec-18/",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "llogara",
+  "id": "lgr_001",
+  "name": "The Flag Pine of Llogara",
+  "species": "Austrian Pine (Pinus nigra)",
+  "age_estimate": "about 100 years",
+  "age_min": 80,
+  "age_max": 150,
+  "height_m": 20,
+  "age_basis": "source",
+  "location": {
+   "address": "Llogara, Albania",
+   "latitude": 40.200703,
+   "longitude": 19.589616,
+   "neighbourhood": "Llogara"
+  },
+  "story": "The wind has bent this pine into the shape of a flag. It stands at 910 metres on the Llogara pass, is about 20 metres high and only about a hundred years old. More trees around it have been bent the same way, and a short path with signs runs past them.",
+  "how_to_recognise": "You can recognise it by the trunk and crown, both bent sideways like a flag. It stands on the Vlorë side of the pass, a short flat walk from the road.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, in Llogara National Park, on a short flat path from the road between Vlorë and Dhërmi.",
+  "location_precision": "approximate",
+  "pin_source": "state list point; matches pine.al plus code 6H2Q+8VW",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Pisha Flamur, Llogora' (p308). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30. Also: 2026 visitor guide describes the trail and the flag pines; no dated photo of this pine seen (2026). Doubts: Several flag-shaped pines stand there; no open photo found; girth computed from 75 cm diameter. 2025 fires and processionary moth reported in the area, none names this tree.",
+  "verified_sources": [
+   "https://pine.al/activity/natyre/pisha-flamur-llogara?lang=en",
+   "https://akt.gov.al/en/natural-monuments/pine-flag-account/",
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "palase",
+  "id": "pls_001",
+  "name": "The Plane of Palasë",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 400 years, by local reckoning",
+  "age_min": 300,
+  "age_max": 500,
+  "age_basis": "source",
+  "location": {
+   "address": "Palasë, Albania",
+   "latitude": 40.166704,
+   "longitude": 19.62415,
+   "neighbourhood": "Palasë"
+  },
+  "story": "The village of Palasë is built around this plane, which is said to be about 400 years old. Seen from the air, its crown is about 30 metres across and reaches over the roofs beside it.",
+  "how_to_recognise": "You can recognise it by the massive trunk behind a low railing. It is the one big tree in the middle of the village.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, in the village centre.",
+  "location_precision": "confirmed",
+  "pin_source": "state list point on a single large crown in Esri imagery 2025-07-25",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Palases' (p316). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-07-25).",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Palas%C3%AB",
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Rrapi_i_Palas%C3%ABs.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Genti Mile",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_i_Palas%C3%ABs.jpg",
+   "status": "approved",
+   "width": 2592,
+   "height": 3888,
+   "taken_month": 5
+  }
+ },
+ {
+  "place": "kruje",
+  "id": "krj_001",
+  "name": "Skanderbeg's Olive",
+  "species": "Olive (Olea europaea)",
+  "age_estimate": "about 550 years, by legend",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "location": {
+   "address": "Krujë, Albania",
+   "latitude": 41.506175,
+   "longitude": 19.792738,
+   "neighbourhood": "Krujë"
+  },
+  "story": "Legend says that Skanderbeg planted this olive on his wedding day, and that newlyweds in Albania have planted olives ever since. That would make it more than 550 years old, and nobody has proved it. The tree stands among the graves in front of the Dollma Tekke, a Bektashi shrine inside the castle that the Dollma family has looked after since 1789.",
+  "how_to_recognise": "You can recognise it by the knotted trunk. It stands among the graves in front of the Dollma Tekke, at the southern corner of the castle.",
+  "access": "Inside the walls of Krujë castle, where people live and visitors walk freely. It stands among graves.",
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 5776753685; matches the Dollma Tekke coordinates on English Wikipedia",
+  "curation_status": "flagged",
+  "verify_notes": "Also: Travel page describing the standing tree, last updated January 2025; no dated photo or observation of the tree itself seen (2025-01-21). Doubts: Girth and height not found. Age is legend. Not found on the state list. Under 40 m from state ref p73 (Rrapi i Taslloit, a plane): different tree.",
+  "verified_sources": [
+   "https://trespasser-on-earth.org/albania/kruje/",
+   "https://sailingstonetravel.com/visiting-kruje%CC%88-castle/",
+   "https://en.wikipedia.org/wiki/Dollma_Tekke",
+   "https://www.openstreetmap.org/node/5776753685"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "kruje",
+  "id": "krj_002",
+  "name": "The Taslloi Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Krujë, Albania",
+   "latitude": 41.506314,
+   "longitude": 19.792377,
+   "neighbourhood": "Krujë"
+  },
+  "story": "Fire has hollowed out this plane under the wall of Krujë castle. The trunk is about a metre and a half across. A spring runs beside it, and stone steps climb from the little square into the castle.",
+  "how_to_recognise": "You can recognise it by the trunk, hollowed by fire. It stands on a small square with a spring, below the castle wall.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, on a small square below the castle.",
+  "location_precision": "approximate",
+  "pin_source": "state list point",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Taslloit' (p73). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of January 2024, looked at on 2026-12-30. Doubts: flagged: one descriptive source, undated, apparently copying an older text; girth derived from the 1.5 m width; no dated sign of life. Needs a photo or visit before shipping as alive.",
+  "verified_sources": [
+   "https://www.zeriislam.com/artikulli.php?id=3350",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "kacinar",
+  "id": "kcn_001",
+  "name": "The Plane of Kaçinar",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Kaçinar, Albania",
+   "latitude": 41.892667,
+   "longitude": 19.90319,
+   "neighbourhood": "Kaçinar"
+  },
+  "story": "This village is said to be named after its plane. People travelling to Shkodër would say they were going \"ka çinari\", by the plane, and the name Kaçinari is on record from the 15th century. Assemblies met in its shade, and the chiefs of Mirdita were photographed under it with Bajram Curri. Nobody knows how old it is.",
+  "how_to_recognise": "You can recognise it as the great plane of the village, near the church.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "In the village, near the church.",
+  "location_precision": "approximate",
+  "pin_source": "state list point",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Kaçinarit' (p235). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of June 2025, looked at on 2026-12-30. Also: Trees present at the point on Esri imagery; the plane itself not singled out; current-tense description online, undated (2025-06-15). Doubts: flagged: no dated sign of life for this tree; no measurements. Access time from a telegrafi.com search result, not fetched.",
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Rrapi_i_Ka%C3%A7inarit",
+   "https://pine.al/activity/natyre/rrapi-i-kacinarit?lang=en",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "ballsh",
+  "id": "bls_001",
+  "name": "The Plane of Ballsh",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Ballsh, Albania",
+   "latitude": 40.600076,
+   "longitude": 19.735502,
+   "neighbourhood": "Ballsh"
+  },
+  "story": "Between the flat roofs of Ballsh one green crown stands out, about 25 metres across. It belongs to this plane in the middle of the town, which Albania has listed as a natural monument.",
+  "how_to_recognise": "You can recognise it by the broad crown, far wider than the street trees around it. It stands among the buildings off Bulevardi Rrapo Hekali.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, in the town centre.",
+  "location_precision": "confirmed",
+  "pin_source": "State point, OSM node 9402488397 (Rrapi i Ballsh-it) 5 m away, and a single large crown there on Esri imagery",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Ballshit' (p117). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2025, looked at on 2026-12-30. Also: A large crown stands at the point on Esri World Imagery captured 2025-04-20 (support only, not proof of health) (2025-04-20). Doubts: No age, girth or story found. Register only.",
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.openstreetmap.org/node/9402488397",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "progonat",
+  "id": "pgn_001",
+  "name": "The Plane of Progonat",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Progonat, Albania",
+   "latitude": 40.213864,
+   "longitude": 19.945224,
+   "neighbourhood": "Progonat"
+  },
+  "story": "Seen from the air, the crown of this plane is wider than the houses next to it, more than 30 metres across. It stands beside the road in Progonat, a mountain village in Kurvelesh. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, more than 30 metres across. It stands beside the road in the middle of the village.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, beside the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "state list point on a large crown at the roadside, Esri imagery 2025-09-20",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Progonatit' (p150). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-09-20). Doubts: Register only. Two adjoining crowns visible.",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "fushebardhe",
+  "id": "fsb_001",
+  "name": "The Plane of Fushëbardhë",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Fushëbardhë, Albania",
+   "latitude": 40.09903,
+   "longitude": 19.997383,
+   "neighbourhood": "Fushëbardhë"
+  },
+  "story": "The open square of Fushëbardhë ends under this plane, whose crown is about 25 metres across. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the dark crown, about 25 metres across. It stands at the edge of the open square in the village.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "At the village square.",
+  "location_precision": "confirmed",
+  "pin_source": "state list point on one large dark crown, Esri imagery 2025-09-20",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Fushë-Bardhës' (p144). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-09-20). Doubts: Register only.",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "nivice-bubar",
+  "id": "nvb_001",
+  "name": "The Plane of Nivicë-Bubar",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Nivicë-Bubar, Albania",
+   "latitude": 39.94779,
+   "longitude": 19.968271,
+   "neighbourhood": "Nivicë-Bubar"
+  },
+  "story": "The lanes of Nivicë-Bubar come together at this plane. It has a round crown about 20 metres across, and Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the round crown, about 20 metres across. It stands where the village lanes meet.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, where the village lanes meet.",
+  "location_precision": "confirmed",
+  "pin_source": "state list point on one large round crown, Esri imagery 2025-07-17",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Nivices' (p315). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2025-07-17). Doubts: Register only. Not Nivica in Tepelenë.",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "dhiver",
+  "id": "dhv_001",
+  "name": "The Plane of Dhivër",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Dhivër, Albania",
+   "latitude": 39.83879,
+   "longitude": 20.168119,
+   "neighbourhood": "Dhivër"
+  },
+  "story": "This plane reaches over the lane in Dhivër with a crown of more than 20 metres. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, more than 20 metres across, reaching over the lane.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, beside the lane in the village.",
+  "location_precision": "confirmed",
+  "pin_source": "state list point on one large crown, Esri imagery 2022-05-17",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Dhivrit' (p311). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of May 2022, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2022-05-17). Doubts: Register only; imagery from 2022.",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "zejmen",
+  "id": "zjm_001",
+  "name": "The Markatonaj Oak",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Zejmen, Albania",
+   "latitude": 41.716361,
+   "longitude": 19.687277,
+   "neighbourhood": "Zejmen"
+  },
+  "story": "The graves of Zejmen run right up to the edge of this oak. Its crown is more than 30 metres across. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, more than 30 metres across, the largest at the cemetery. It stands on the edge of the graves.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "At the village cemetery. Keep to the paths between the graves.",
+  "location_precision": "approximate",
+  "pin_source": "State list point moved about 16 metres south onto the one large crown in Esri World Imagery of April 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Lisi Markatonajt' (p231). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2025, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "pajove",
+  "id": "pjv_001",
+  "name": "The Elm of Tabaku",
+  "species": "Elm (Ulmus sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Pajovë, Albania",
+   "latitude": 41.049165,
+   "longitude": 19.828455,
+   "neighbourhood": "Pajovë"
+  },
+  "story": "The graves of a village cemetery near Pajovë lie in a ring around this elm. Its crown is more than 25 metres across. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the wide crown, the largest among the graves. It stands in the middle of the cemetery.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "In a village cemetery. Keep to the paths between the graves.",
+  "location_precision": "confirmed",
+  "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of June 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Vidhi i Tabakut' (p107). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of June 2025, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "peladhi",
+  "id": "pld_001",
+  "name": "The Turkey Oak of Peladhi",
+  "species": "Turkey Oak (Quercus cerris)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Peladhi, Albania",
+   "latitude": 41.515104,
+   "longitude": 20.336156,
+   "neighbourhood": "Peladhi"
+  },
+  "story": "Two dirt roads meet under this Turkey oak in Peladhi. Its crown is more than 25 metres across. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, more than 25 metres across. It stands on its own where two dirt roads meet.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, beside the road.",
+  "location_precision": "confirmed",
+  "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of September 2022.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Qarri  I Peladhise' (p52). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2022, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "kovashice",
+  "id": "kvh_001",
+  "name": "The Turkey Oak of Kovashicë",
+  "species": "Turkey Oak (Quercus cerris)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Kovashicë, Albania",
+   "latitude": 41.567014,
+   "longitude": 20.396291,
+   "neighbourhood": "Kovashicë"
+  },
+  "story": "This Turkey oak has a patch of open ground to itself among the houses of Kovashicë. Its crown is about 20 metres across, and Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by its place, alone on the open ground between the houses and the road.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, on open ground in the village.",
+  "location_precision": "confirmed",
+  "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of September 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Qarri  I Kovashices' (p51). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of September 2025, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "frankth",
+  "id": "frt_001",
+  "name": "The Tusha Oak of Frankth",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Frankth, Albania",
+   "latitude": 41.561568,
+   "longitude": 19.979559,
+   "neighbourhood": "Frankth"
+  },
+  "story": "A handful of graves lie around this oak in Frankth. Its crown is about 25 metres across, and Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, about 25 metres across. It stands beside the lane with small groups of graves around it.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Beside the lane, at a small cemetery. Keep off the graves.",
+  "location_precision": "confirmed",
+  "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of June 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Lisi i Tushës, Frankth' (p43). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of June 2025, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "sinje",
+  "id": "snj_001",
+  "name": "The Oak of the Prokopi Fountain",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Sinjë, Albania",
+   "latitude": 40.67149,
+   "longitude": 19.88065,
+   "neighbourhood": "Sinjë"
+  },
+  "story": "This oak is named after a fountain. It shades one side of a paved terrace on the road between Sinjë and Mbreshtan, with a crown of more than 25 metres. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, more than 25 metres across, over the corner of a paved terrace. It stands beside the road.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, beside the road between Sinjë and Mbreshtan.",
+  "location_precision": "confirmed",
+  "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of July 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Lisi i Çezmës së Prokopisë' (p6). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "sinje",
+  "id": "snj_002",
+  "name": "The Oak of Mbolan",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Sinjë, Albania",
+   "latitude": 40.651556,
+   "longitude": 19.891951,
+   "neighbourhood": "Sinjë"
+  },
+  "story": "The road into Mbolan runs up to this oak, which spreads almost 30 metres. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, almost 30 metres across, the widest in the village. It stands where the dirt road reaches the houses.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Beside the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of July 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Lisi i Mbolanit' (p7). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "kercisht",
+  "id": "krc_001",
+  "name": "The Plane of Kërçisht",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Kërçisht, Albania",
+   "latitude": 41.586462,
+   "longitude": 20.504897,
+   "neighbourhood": "Kërçisht"
+  },
+  "story": "In Kërçisht the lanes bend around this plane. Its crown is about 25 metres across and fills the space between the houses. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, about 25 metres across. It stands between the houses where the lanes meet.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, where the lanes meet.",
+  "location_precision": "confirmed",
+  "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of August 2023.",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Kërçishtit' (p55). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of August 2023, looked at on 2026-12-30.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "vlore",
+  "id": "vlo_001",
+  "name": "The Plane of the Muradie Mosque",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Vlorë, Albania",
+   "latitude": 40.469163,
+   "longitude": 19.490719,
+   "neighbourhood": "Vlorë"
+  },
+  "story": "This plane grows next to the Muradie Mosque in the centre of Vlorë, and its crown is wider than the dome. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by its place, on the grass a few steps from the minaret of the Muradie Mosque.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, on the public square beside the mosque.",
+  "location_precision": "approximate",
+  "pin_source": "state list point, crown in Esri 2024-11-03 beside the mosque",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi i Xhamise (Vlore)' (p320). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of November 2024, looked at on 2026-12-30. Also: Esri World Imagery shows a large crown at the point (support only) (2024-11-03). Doubts: Register only; which crown is the listed plane is not certain.",
+  "verified_sources": [
+   "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "shkoder",
+  "id": "shk_001",
+  "name": "The Hoxhë Dheut Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Shkodër, Albania",
+   "latitude": 42.068507,
+   "longitude": 19.509654,
+   "neighbourhood": "Shkodër"
+  },
+  "story": "This plane fills a whole street corner in Shkodër, with a crown of more than 30 metres between the houses. Albania has listed it as a natural monument.",
+  "how_to_recognise": "You can recognise it by the crown, more than 30 metres across, over the street and the parked cars. No other tree near it comes close.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, in the street, at all hours.",
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 3973744773, on a large crown in Esri imagery of 2022-10-02",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Rrapi ose Çinari Hoxhë Dheut' (p273). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2022, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2022-10-02). Doubts: flagged: register only; no girth, age or story found; alive evidence is 2022.",
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.openstreetmap.org/node/3973744773",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "shkoder",
+  "id": "shk_002",
+  "name": "The Tophana Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Shkodër, Albania",
+   "latitude": 42.062071,
+   "longitude": 19.503366,
+   "neighbourhood": "Shkodër"
+  },
+  "story": "The street in the Tophana quarter runs around this plane, which grows between the houses. Albania has listed it as a natural monument, and the Hoxhë Dheut Plane is less than a kilometre away.",
+  "how_to_recognise": "You can recognise it by its place, in the street itself, between the houses of the Tophana quarter.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, in the street.",
+  "location_precision": "confirmed",
+  "pin_source": "OSM tree node 3979187260, on a crown standing in the street in Esri imagery of 2022-10-02",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Çinari Tophanës' (p247). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2022, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2022-10-02). Doubts: flagged: register only; no girth, age or story found; alive evidence is 2022.",
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.openstreetmap.org/node/3979187260",
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "shkoder",
+  "id": "shk_003",
+  "name": "The Plane at the Church of Our Lady",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Shkodër, Albania",
+   "latitude": 42.044379,
+   "longitude": 19.490576,
+   "neighbourhood": "Shkodër"
+  },
+  "story": "Below the castle of Shkodër this plane stands between a church and the main road. Albania has listed it as a natural monument, together with the small patch of ground around it.",
+  "how_to_recognise": "You can recognise it by its place, between the red roofs of the church and the main road. It is the plane closest to the road.",
+  "official_register": {
+   "name": "Albanian state list of natural monuments",
+   "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+  },
+  "access": "Free, beside the main road.",
+  "location_precision": "approximate",
+  "pin_source": "state list area centre (0.01 ha), falls on a large crown beside the church in Esri imagery of 2022-10-02",
+  "curation_status": "flagged",
+  "verify_notes": "On the state list as 'Cinari i Kishes se Zojes' (a291). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of October 2022, looked at on 2026-12-30. Also: Full crown visible on Esri World Imagery at the point (seen in this pass) (2022-10-02). Doubts: flagged: register only; several trees stand close, which crown is the plane is not proven.",
+  "verified_sources": [
+   "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ }
+]

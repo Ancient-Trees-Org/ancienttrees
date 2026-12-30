@@ -1,0 +1,481 @@
+[
+ {
+  "ref": "p87",
+  "name": "The Plane of the Bezistan",
+  "local_name": "Rrapi i Bezistanit",
+  "village": "Elbasan",
+  "county": "Elbasan",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 700,
+  "height_m": 20,
+  "age_estimate": "over 500 years, by local reckoning",
+  "age_min": 500,
+  "age_basis": "The national tourism agency page says it is thought to be over 500 years old; no measurement of age",
+  "latitude": 41.112429,
+  "longitude": 20.081628,
+  "location_precision": "confirmed",
+  "pin_source": "State list point; Commons photo File:Rrapi I Bezistanit.jpg is geotagged 4 m from it and the municipal tourist-spot coordinate agrees (41.112417, 20.081528)",
+  "access": "Public square in the city centre by the castle gate, beside the Byzantine-era basilica remains and the old fountain; free",
+  "facts": [
+   {
+    "fact": "Stands in central Elbasan near the castle gate, about 20 m high, trunk circumference reaching 700 cm, round crown on four large branches, thought over 500 years old",
+    "url": "https://akt.gov.al/en/nature/Bezistan-plane-tree/"
+   },
+   {
+    "fact": "It shaded the old Bezistan market square, meeting place of traders and townspeople",
+    "url": "https://akt.gov.al/en/nature/Bezistan-plane-tree/"
+   },
+   {
+    "fact": "The trunk has been damaged by fires and is hollow in places",
+    "url": "https://pine.al/activity/objekte-kulti/bezistani-i-qytetit-shatervani-rrapi-dhe-kalldremi-i-elbasan?lang=en"
+   }
+  ],
+  "recognise": "The big four-branched plane on the Bezistan square next to the old fountain and the excavated basilica, outside the castle gate; partly hollow trunk",
+  "alive_evidence": {
+   "what": "TV Klan report presents the Bezistan plane as a standing attraction visitors photograph",
+   "date": "2025-08-28",
+   "url": "https://tvklan.al/histori-dhe-tradite-monumentet-natyrore-te-elbasanit-terheqin-turiste"
+  },
+  "verified_sources": [
+   "https://akt.gov.al/en/nature/Bezistan-plane-tree/",
+   "https://pine.al/activity/objekte-kulti/bezistani-i-qytetit-shatervani-rrapi-dhe-kalldremi-i-elbasan?lang=en",
+   "https://tvklan.al/histori-dhe-tradite-monumentet-natyrore-te-elbasanit-terheqin-turiste",
+   "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026"
+  ],
+  "photo_candidate": "https://commons.wikimedia.org/wiki/File:Rrapi_I_Bezistanit.jpg (CC BY-SA 4.0, taken 2018-09-26, geotag 41.112462, 20.081614)",
+  "doubts": "akt.gov.al gives trunk diameter 110 cm with circumference 700 cm, which do not agree. Age is tradition."
+ },
+ {
+  "ref": "p185",
+  "name": "The Plane of Leskovik",
+  "local_name": "Rrapi i Leskovikut",
+  "village": "Leskovik",
+  "county": "Korce",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 440,
+  "height_m": 18,
+  "age_estimate": "roughly 300 years",
+  "age_basis": "Albanian Wikipedia and a Kolonje article give 300 years; the municipality says 300-year-old big plane",
+  "latitude": 40.152664,
+  "longitude": 20.599163,
+  "location_precision": "confirmed",
+  "pin_source": "State point, OSM tree node 9796948250 and a single large crown on the square on Esri imagery of 2024-04-09",
+  "access": "Town centre of Leskovik beside the main road, public; free",
+  "facts": [
+   {
+    "fact": "A single plane with a dome-shaped crown near the municipal centre of Leskovik, 900 m above sea level; 18 m high, 440 cm in circumference, 300 years old",
+    "url": "https://sq.wikipedia.org/wiki/Rrapi_i_Leskovikut"
+   },
+   {
+    "fact": "The county information page mentions the big 300-year-old plane in the town centre",
+    "url": "https://www.kolonja.gov.al/kolonja-info/"
+   }
+  ],
+  "recognise": "The large dome-crowned plane in the middle of Leskovik, near the municipality building",
+  "alive_evidence": {
+   "what": "Wikimapia note with April 2022 photos of the old plane in the town centre",
+   "date": "2022-04",
+   "url": "http://wikimapia.org/11341820/Leskovik-s-plane-Rrapi-i-Leskovikut"
+  },
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Rrapi_i_Leskovikut",
+   "https://www.kolonja.gov.al/kolonja-info/",
+   "https://gazetadielli.com/kolonja-si-atraksion-turistik/"
+  ],
+  "photo_candidate": "https://commons.wikimedia.org/wiki/File:Rrapi_i_Leskovikut.jpg (CC0, taken 2014-05)",
+  "doubts": "A second figure set (32 m, 692 cm, 220 years) appears at https://www.zeriislam.com/artikulli.php?id=3350 and conflicts."
+ },
+ {
+  "ref": "p86",
+  "local_name": "Rrapi i Bërzeshtës",
+  "county": "Elbasan",
+  "latitude": 41.056489,
+  "longitude": 20.455636,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Plane of Bërzeshtë",
+  "village": "Bërzeshtë (Qukës, Prrenjas)",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 820,
+  "height_m": 26,
+  "age_estimate": "about 560 years, by local reckoning",
+  "age_basis": "Published age in a 2014 district study and in Albanian media; not measured",
+  "access": "Village tree, residents gather around it for a yearly summer festival; reached by the rural road from Qukës. A restaurant named Rrapi Bërzeshtes is mapped in OSM at 41.05207, 20.45387",
+  "facts": [
+   {
+    "fact": "26 m high, 820 cm circumference, about 560 years old, crown circumference 110 m; villagers used it as a place for talks and gatherings",
+    "url": "https://eujournal.org/index.php/esj/article/download/4161/3997"
+   },
+   {
+    "fact": "In July 2018 the village held its Plane Tree festival around it, a tradition",
+    "url": "https://dritare.net/magjia-e-festes-se-rrapit-te-berzeshtes-ne-librazhd"
+   },
+   {
+    "fact": "In December 2017 rain damaged its retaining wall and the mayor asked for help",
+    "url": "https://abcnews.al/reshjet-rrezikojne-rrapin-560-vjecar-te-berzeshtes-ne-prrenjas/"
+   }
+  ],
+  "recognise": "The very large plane in Bërzeshtë village with a retaining wall around its foot",
+  "alive_evidence": {
+   "what": "Described as a standing attraction, 26 m, on the arti-vista village page with audio guide",
+   "date": "2023-08-28",
+   "url": "https://arti-vista.org/2023/08/28/berzeshta-djepi-i-kultures/"
+  },
+  "verified_sources": [
+   "https://eujournal.org/index.php/esj/article/download/4161/3997",
+   "https://dritare.net/magjia-e-festes-se-rrapit-te-berzeshtes-ne-librazhd",
+   "https://arti-vista.org/2023/08/28/berzeshta-djepi-i-kultures/"
+  ],
+  "doubts": "Pin unsettled: state point 41.056489,20.455636 is among houses with no outstanding crown on Esri 2024-09-29; the OSM feature 500 m away is a restaurant named after the tree (not a tree node), on a building. Needs a photo geotag before the pin is trusted. Diameter given as 280 cm."
+ },
+ {
+  "ref": "p92",
+  "local_name": "Rrapi i Vojvodës",
+  "county": "Elbasan",
+  "latitude": 41.116472,
+  "longitude": 20.090617,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Vojvoda Plane",
+  "village": "Elbasan",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "600 to 700 years, by local tradition",
+  "age_min": 600,
+  "age_max": 700,
+  "age_basis": "Municipality-linked tradition says about 700; a 2014 article says 600",
+  "height_m": 23,
+  "access": "Roadside at the eastern exit of Elbasan near the Martyrs Cemetery, opposite Rinia park; public",
+  "facts": [
+   {
+    "fact": "Named after the Ottoman military commander (vojvoda) said to have rested under it; a meeting point for caravans at the city edge",
+    "url": "https://elbasani.gov.al/trashegimia-kulturore/"
+   },
+   {
+    "fact": "2014: trunk hollow, damaged by people and nature, cut back above 3 m, with drying blamed on concrete around the roots",
+    "url": "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026"
+   }
+  ],
+  "recognise": "The hollow, cut-back old plane at the eastern entrance of Elbasan, fenced by the municipality",
+  "alive_evidence": {
+   "what": "TV Klan report names it as an attraction, without saying how healthy it is",
+   "date": "2025-08-28",
+   "url": "https://tvklan.al/histori-dhe-tradite-monumentet-natyrore-te-elbasanit-terheqin-turiste"
+  },
+  "verified_sources": [
+   "https://elbasani.gov.al/trashegimia-kulturore/",
+   "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026",
+   "https://tvklan.al/histori-dhe-tradite-monumentet-natyrore-te-elbasanit-terheqin-turiste"
+  ],
+  "doubts": "Condition is the open question: in 2014 it was hollow, truncated and drying. Trunk figures published (173 cm diameter, 180 cm circumference) contradict each other, so no girth recorded. Deep shadow on imagery, crown not confirmed. Get a recent photo before publishing."
+ },
+ {
+  "ref": "p93",
+  "local_name": "Rrepet e Hotolishtit",
+  "county": "Elbasan",
+  "latitude": 41.161812,
+  "longitude": 20.397954,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Plane of Hotolisht",
+  "village": "Hotolisht",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "girth_cm": 600,
+  "height_m": 25,
+  "age_estimate": "about 500 years, per a 2014 study",
+  "age_basis": "Published figure, not measured",
+  "access": "Village of Hotolisht; a 2014 study says reachable on foot from the municipal centre; villagers gather beneath it",
+  "facts": [
+   {
+    "fact": "25 m high, 600 cm circumference, about 500 years, crown circumference 94 m, used for village assemblies",
+    "url": "https://eujournal.org/index.php/esj/article/download/4161/3997"
+   }
+  ],
+  "verified_sources": [
+   "https://eujournal.org/index.php/esj/article/download/4161/3997"
+  ],
+  "doubts": "One source, 2014, no newer sign of life. The state point falls on a road bend with no large crown on Esri imagery of 2015; recent road works in the Hotolisht area. Pin not trustworthy. Published diameter (300 cm) does not fit the circumference."
+ },
+ {
+  "ref": "p77",
+  "local_name": "Dushku i Kishës Gjinar",
+  "county": "Elbasan",
+  "latitude": 41.031766,
+  "longitude": 20.187397,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Church Oak of Gjinar",
+  "village": "Gjinar",
+  "species": "Oak (Quercus)",
+  "girth_cm": 670,
+  "height_m": 22,
+  "age_estimate": "about 300 years, per a 2014 article",
+  "age_basis": "Published figure, not measured",
+  "access": "Near the village church of Gjinar, 900 m above sea level, about 22 km from Elbasan; exact approach not sourced",
+  "facts": [
+   {
+    "fact": "Beside the village church of Gjinar: 22 m high, 670 cm circumference, about 300 years, nine branches, crown circumference 82 m, some natural damage",
+    "url": "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026"
+   }
+  ],
+  "verified_sources": [
+   "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026"
+  ],
+  "recognise": "The great oak by the Gjinar village church",
+  "alive_evidence": {
+   "what": "A large crown stands at the point on Esri World Imagery captured 2024-11-03 (support only, not proof of health)",
+   "date": "2024-11-03",
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+  },
+  "doubts": "One published source (2014) plus the state list. Imagery does not single out the trunk."
+ },
+ {
+  "ref": "p117",
+  "local_name": "Rrapi i Ballshit",
+  "county": "Fier",
+  "latitude": 40.600076,
+  "longitude": 19.735502,
+  "location_precision": "confirmed",
+  "pin_source": "State point, OSM node 9402488397 (Rrapi i Ballsh-it) 5 m away, and a single large crown there on Esri imagery",
+  "name": "The Plane of Ballsh",
+  "village": "Ballsh",
+  "species": "Plane (Platanus)",
+  "access": "In the town centre of Ballsh off Bulevardi Rrapo Hekali; public",
+  "facts": [
+   {
+    "fact": "State-listed natural monument, mapped in OpenStreetMap as a monument under its own name",
+    "url": "https://www.openstreetmap.org/node/9402488397"
+   }
+  ],
+  "recognise": "The one big broad crown among the buildings by the Rrapo Hekali boulevard",
+  "alive_evidence": {
+   "what": "A large crown stands at the point on Esri World Imagery captured 2025-04-20 (support only, not proof of health)",
+   "date": "2025-04-20",
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+  },
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+   "https://www.openstreetmap.org/node/9402488397"
+  ],
+  "doubts": "No age, girth or story found. Register only."
+ },
+ {
+  "ref": "p118",
+  "local_name": "Rrapi i Pazarit te Cakranit (Caire)",
+  "county": "Fier",
+  "latitude": 40.599387,
+  "longitude": 19.620801,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Plane of Cakran Bazaar",
+  "village": "Cakran",
+  "species": "Plane (Platanus)",
+  "access": "In the built-up centre of Cakran beside the streets; public as far as the imagery shows",
+  "recognise": "The single big crown among the buildings in the centre of Cakran",
+  "alive_evidence": {
+   "what": "A large crown stands at the point on Esri World Imagery captured 2019-10-04 (support only, not proof of health)",
+   "date": "2019-10-04",
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+  },
+  "facts": [
+   {
+    "fact": "State-listed as the plane of the Cakran bazaar",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "Register only; imagery from 2019; no figures."
+ },
+ {
+  "ref": "p121",
+  "local_name": "Rrapi i zonjes Bubullime",
+  "county": "Fier",
+  "latitude": 40.818545,
+  "longitude": 19.648161,
+  "location_precision": "confirmed",
+  "pin_source": "A lone tree in a field exactly at the state point on Esri imagery",
+  "name": "The Lady's Plane of Bubullimë",
+  "village": "Bubullimë",
+  "species": "Plane (Platanus)",
+  "access": "Stands in farmland about 50 m from a village road; seen from the road, the field itself may be private",
+  "recognise": "The only large tree standing alone in the field",
+  "alive_evidence": {
+   "what": "A large crown stands at the point on Esri World Imagery captured 2025-04-19 (support only, not proof of health)",
+   "date": "2025-04-19",
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+  },
+  "facts": [
+   {
+    "fact": "State-listed as the Lady's plane (Rrapi i Zonjës) of Bubullimë",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "Register only. No figures; access across the field unknown. The crown is modest."
+ },
+ {
+  "ref": "p173",
+  "local_name": "Selvia e kishës Fjetja e Shën Mërisë në qytetin e Pogradecit",
+  "county": "Korce",
+  "latitude": 40.902606,
+  "longitude": 20.652218,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Cypress of the Dormition Church, Pogradec",
+  "village": "Pogradec",
+  "species": "Cypress (Cupressus sempervirens)",
+  "girth_cm": 314,
+  "height_m": 18,
+  "age_estimate": "about 230 years, per the municipal tourism portal",
+  "age_basis": "Municipal portal: thought to be about 230 years",
+  "access": "Courtyard of the church Fjetja e Shën Marisë, Lagjja e Burimave, a 5-minute walk from the centre of Pogradec; churchyard",
+  "facts": [
+   {
+    "fact": "The only one left of many cypresses planted here; conical crown, 18 m, trunk about 1 m across, thought about 230 years old, in very good condition",
+    "url": "https://go2pogradec.al/atraksione/trashegimia-natyrore-3/selvia-e-kishes--fjetja-e-shen-marise---pogradec-18/"
+   }
+  ],
+  "recognise": "The single tall conical cypress in the churchyard",
+  "location_site": {
+   "name": "Churchyard of Fjetja e Shën Marisë",
+   "radius_m": 30
+  },
+  "alive_evidence": {
+   "what": "Municipal tourism portal: very good condition (page undated)",
+   "url": "https://go2pogradec.al/atraksione/trashegimia-natyrore-3/selvia-e-kishes--fjetja-e-shen-marise---pogradec-18/"
+  },
+  "verified_sources": [
+   "https://go2pogradec.al/atraksione/trashegimia-natyrore-3/selvia-e-kishes--fjetja-e-shen-marise---pogradec-18/"
+  ],
+  "doubts": "Girth is the stated diameter of about 1 m times pi. No dated sign of life."
+ },
+ {
+  "ref": "a98",
+  "local_name": "Rrepet e Byshekut",
+  "county": "Elbasan",
+  "latitude": 41.100395,
+  "longitude": 20.124805,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Planes of Byshek",
+  "village": "Shushicë",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "height_m": 22,
+  "age_estimate": "500 to 600 years, per a 2014 article",
+  "age_min": 500,
+  "age_max": 600,
+  "age_basis": "Published figure; the tourism agency says several centuries",
+  "access": "Spring-side picnic spot in the Shkumbin valley south-east of Elbasan; public, visited in summer",
+  "facts": [
+   {
+    "fact": "A compact group of old planes over about 0.4 ha beside cold karst springs, where people picnic in summer",
+    "url": "https://akt.gov.al/en/nature/the-turnips-of-the-bush/"
+   },
+   {
+    "fact": "18 to 22 m high, trunk diameters 50 to 90 cm, fire and natural damage",
+    "url": "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026"
+   }
+  ],
+  "recognise": "The plane grove at the Byshek springs",
+  "alive_evidence": {
+   "what": "National tourism agency presents it as a visitable spot (page undated)",
+   "url": "https://akt.gov.al/en/nature/the-turnips-of-the-bush/"
+  },
+  "verified_sources": [
+   "https://akt.gov.al/en/nature/the-turnips-of-the-bush/",
+   "https://richtmann.org/journal/index.php/jesr/article/download/2804/2767/11026"
+  ],
+  "doubts": "A group, not one tree; trunks are modest for the claimed age."
+ },
+ {
+  "ref": "p23",
+  "local_name": "Ulliri i Dobronikut  Palikesht",
+  "county": "Berat",
+  "latitude": 40.694638,
+  "longitude": 19.912238,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Olive of Drobonik",
+  "village": "Drobonik / Palikësht",
+  "species": "Olive (Olea europaea)",
+  "age_estimate": "said to be 2,000 years; unverified",
+  "age_basis": "Local media claim; no dating or measurement found",
+  "access": "About 5 km from Berat among olive groves; ownership and path not sourced",
+  "facts": [
+   {
+    "fact": "Local media call it the oldest olive in the Balkans at 2,000 years; a claim, not a dating",
+    "url": "https://berati.tv/ne-berat-ndodhet-ulliri-me-i-vjeter-ne-ballkan-eshte-2000-vjecar/"
+   }
+  ],
+  "alive_evidence": {
+   "what": "Berati.TV item on the tree",
+   "date": "2019-11-13",
+   "url": "https://berati.tv/ne-berat-ndodhet-ulliri-me-i-vjeter-ne-ballkan-eshte-2000-vjecar/"
+  },
+  "verified_sources": [
+   "https://berati.tv/ne-berat-ndodhet-ulliri-me-i-vjeter-ne-ballkan-eshte-2000-vjecar/",
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "No girth or height. Imagery (2019-10-04) shows one large dark crown at the state point among planted olives; which trunk it is needs a photo."
+ },
+ {
+  "ref": "p124",
+  "local_name": "Selvite e Manastirit Ardenice",
+  "county": "Fier",
+  "latitude": 40.818687,
+  "longitude": 19.593813,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Cypresses of Ardenica Monastery",
+  "village": "Ardenicë",
+  "species": "Cypress (Cupressus sempervirens)",
+  "access": "At the Ardenica monastery, a visitable monument between Lushnjë and Fier; visiting hours not officially sourced",
+  "facts": [
+   {
+    "fact": "State-listed as the cypresses of Ardenica monastery",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "alive_evidence": {
+   "what": "A large crown stands at the point on Esri World Imagery captured 2025-06-06 (support only, not proof of health)",
+   "date": "2025-06-06",
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+  },
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "Register only: no number, size or age; group by the approach road, long shadows on imagery.",
+  "photo_candidate": "https://commons.wikimedia.org/wiki/File:Ardenica_Monastery_(by_Pudelek).JPG (monastery view; licence and whether the cypresses show not checked)"
+ },
+ {
+  "ref": "p13",
+  "local_name": "Rrapi i Zhitomit",
+  "county": "Berat",
+  "latitude": 40.626009,
+  "longitude": 19.994379,
+  "location_precision": "approximate",
+  "pin_source": "State list point",
+  "name": "The Plane of Zhitom",
+  "village": "Zhitom",
+  "species": "Plane (Platanus)",
+  "access": "Beside a dirt road on open ground; rural",
+  "facts": [
+   {
+    "fact": "State-listed as the plane of Zhitom",
+    "url": "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+   }
+  ],
+  "alive_evidence": {
+   "what": "A large crown stands at the point on Esri World Imagery captured 2019-10-04 (support only, not proof of health)",
+   "date": "2019-10-04",
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+  },
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+  ],
+  "doubts": "Register only, imagery from 2019, no figures. One big crown at the point."
+ }
+]

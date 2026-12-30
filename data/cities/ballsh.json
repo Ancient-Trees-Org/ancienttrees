@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "bls_001",
+  "oldest_tree_id": "bls_001",
+  "city": "Ballsh",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Ballsh is a town in Mallakastër, in the south-west of Albania. The old tree of Ballsh is the Plane of Ballsh, an oriental plane. It stands among the buildings off Bulevardi Rrapo Hekali.",
+  "meta_description": "Albania. The old tree of Ballsh is the Plane of Ballsh, an oriental plane.",
+  "question_meta": "The old tree of Ballsh is the Plane of Ballsh, an oriental plane.",
+  "question_answer": "The old tree of Ballsh is the Plane of Ballsh, an oriental plane. Free, in the town centre.",
+  "question_context": "Between the flat roofs of Ballsh one green crown stands out, about 25 metres across. It belongs to this plane in the middle of the town, which Albania has listed as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Ballsh?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the town centre."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bls_001",
+      "name": "The Plane of Ballsh",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Ballsh, Albania",
+        "latitude": 40.600076,
+        "longitude": 19.735502,
+        "neighbourhood": "Ballsh"
+      },
+      "story": "Between the flat roofs of Ballsh one green crown stands out, about 25 metres across. It belongs to this plane in the middle of the town, which Albania has listed as a natural monument.",
+      "how_to_recognise": "You can recognise it by the broad crown, far wider than the street trees around it. It stands among the buildings off Bulevardi Rrapo Hekali.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, in the town centre.",
+      "location_precision": "confirmed",
+      "pin_source": "State point, OSM node 9402488397 (Rrapi i Ballsh-it) 5 m away, and a single large crown there on Esri imagery",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Ballshit' (p117). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2025, looked at on 2026-12-30. Also: A large crown stands at the point on Esri World Imagery captured 2025-04-20 (support only, not proof of health) (2025-04-20). Doubts: No age, girth or story found. Register only.",
+      "verified_sources": [
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri",
+        "https://www.openstreetmap.org/node/9402488397",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

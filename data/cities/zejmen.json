@@ -1,0 +1,56 @@
+{
+  "hero_tree_id": "zjm_001",
+  "oldest_tree_id": "zjm_001",
+  "city": "Zejmen",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Zejmen is a village in the municipality of Lezhë, in the north of Albania. The old tree of Zejmen is the Markatonaj Oak, an oak. It stands on the edge of the graves.",
+  "meta_description": "Albania. The old tree of Zejmen is the Markatonaj Oak, an oak.",
+  "question_meta": "The old tree of Zejmen is the Markatonaj Oak, an oak.",
+  "question_answer": "The old tree of Zejmen is the Markatonaj Oak, an oak. At the village cemetery. Keep to the paths between the graves.",
+  "question_context": "The graves of Zejmen run right up to the edge of this oak. Its crown is more than 30 metres across. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Markatonaj Oak?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "At the village cemetery. Keep to the paths between the graves."
+    }
+  ],
+  "trees": [
+    {
+      "id": "zjm_001",
+      "name": "The Markatonaj Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Zejmen, Albania",
+        "latitude": 41.716361,
+        "longitude": 19.687277,
+        "neighbourhood": "Zejmen"
+      },
+      "story": "The graves of Zejmen run right up to the edge of this oak. Its crown is more than 30 metres across. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, more than 30 metres across, the largest at the cemetery. It stands on the edge of the graves.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "At the village cemetery. Keep to the paths between the graves.",
+      "location_precision": "approximate",
+      "pin_source": "State list point moved about 16 metres south onto the one large crown in Esri World Imagery of April 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Lisi Markatonajt' (p231). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of April 2025, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

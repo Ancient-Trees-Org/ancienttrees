@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "lgr_001",
+  "oldest_tree_id": "lgr_001",
+  "city": "Llogara",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Llogara is the mountain pass on the road between Vlorë and the Albanian Riviera, inside a national park. The old tree of Llogara is the Flag Pine of Llogara, an Austrian pine 20 metres tall. Its age is given as about 100 years. It stands on the Vlorë side of the pass, a short flat walk from the road.",
+  "meta_description": "Albania. The old tree of Llogara is the Flag Pine of Llogara, an Austrian pine 20 metres tall. Its age is given as about 100 years.",
+  "question_meta": "The old tree of Llogara is the Flag Pine of Llogara, an Austrian pine 20 metres tall.",
+  "question_answer": "The old tree of Llogara is the Flag Pine of Llogara, an Austrian pine 20 metres tall. Free, in Llogara National Park, on a short flat path from the road between Vlorë and Dhërmi.",
+  "question_context": "The wind has bent this pine into the shape of a flag. It stands at 910 metres on the Llogara pass, is about 20 metres high and only about a hundred years old. More trees around it have been bent the same way, and a short path with signs runs past them. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Flag Pine of Llogara?",
+      "a": "About 100 years."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 20 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in Llogara National Park, on a short flat path from the road between Vlorë and Dhërmi."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lgr_001",
+      "name": "The Flag Pine of Llogara",
+      "species": "Austrian Pine (Pinus nigra)",
+      "age_estimate": "about 100 years",
+      "age_min": 80,
+      "age_max": 150,
+      "height_m": 20,
+      "age_basis": "source",
+      "location": {
+        "address": "Llogara, Albania",
+        "latitude": 40.200703,
+        "longitude": 19.589616,
+        "neighbourhood": "Llogara"
+      },
+      "story": "The wind has bent this pine into the shape of a flag. It stands at 910 metres on the Llogara pass, is about 20 metres high and only about a hundred years old. More trees around it have been bent the same way, and a short path with signs runs past them.",
+      "how_to_recognise": "You can recognise it by the trunk and crown, both bent sideways like a flag. It stands on the Vlorë side of the pass, a short flat walk from the road.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, in Llogara National Park, on a short flat path from the road between Vlorë and Dhërmi.",
+      "location_precision": "approximate",
+      "pin_source": "state list point; matches pine.al plus code 6H2Q+8VW",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Pisha Flamur, Llogora' (p308). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of July 2025, looked at on 2026-12-30. Also: 2026 visitor guide describes the trail and the flag pines; no dated photo of this pine seen (2026). Doubts: Several flag-shaped pines stand there; no open photo found; girth computed from 75 cm diameter. 2025 fires and processionary moth reported in the area, none names this tree.",
+      "verified_sources": [
+        "https://pine.al/activity/natyre/pisha-flamur-llogara?lang=en",
+        "https://akt.gov.al/en/natural-monuments/pine-flag-account/",
+        "https://tirana.al/uploads/publications/vkm/VKMnr.676date20.12.doc",
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

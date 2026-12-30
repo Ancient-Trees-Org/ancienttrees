@@ -1,0 +1,56 @@
+{
+  "hero_tree_id": "krc_001",
+  "oldest_tree_id": "krc_001",
+  "city": "Kërçisht",
+  "country": "Albania",
+  "status": "needs_curation",
+  "intro": "Kërçisht is a village near Maqellarë in the municipality of Dibër, in the north-east of Albania. The old tree of Kërçisht is the Plane of Kërçisht, an oriental plane. It stands between the houses where the lanes meet.",
+  "meta_description": "Albania. The old tree of Kërçisht is the Plane of Kërçisht, an oriental plane.",
+  "question_meta": "The old tree of Kërçisht is the Plane of Kërçisht, an oriental plane.",
+  "question_answer": "The old tree of Kërçisht is the Plane of Kërçisht, an oriental plane. Free, where the lanes meet.",
+  "question_context": "In Kërçisht the lanes bend around this plane. Its crown is about 25 metres across and fills the space between the houses. Albania has listed it as a natural monument. Albania's government keeps one list of natural monuments, and single trees stand on it beside caves, springs and rock formations. The list dates from December 2002 and was renewed in December 2026.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Kërçisht?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, where the lanes meet."
+    }
+  ],
+  "trees": [
+    {
+      "id": "krc_001",
+      "name": "The Plane of Kërçisht",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Kërçisht, Albania",
+        "latitude": 41.586462,
+        "longitude": 20.504897,
+        "neighbourhood": "Kërçisht"
+      },
+      "story": "In Kërçisht the lanes bend around this plane. Its crown is about 25 metres across and fills the space between the houses. Albania has listed it as a natural monument.",
+      "how_to_recognise": "You can recognise it by the crown, about 25 metres across. It stands between the houses where the lanes meet.",
+      "official_register": {
+        "name": "Albanian state list of natural monuments",
+        "url": "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70"
+      },
+      "access": "Free, where the lanes meet.",
+      "location_precision": "confirmed",
+      "pin_source": "Point on the Albanian state list of natural monuments, on a single large crown in Esri World Imagery of August 2023.",
+      "curation_status": "flagged",
+      "verify_notes": "On the state list as 'Rrapi i Kërçishtit' (p55). A new list was approved on 2026-12-24 with 59 objects struck off, among them cut and dried trees; the names were not published where we could read them, so this tree may have left the list. Life: Esri World Imagery of August 2023, looked at on 2026-12-30.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=8e661184dd1f482a9b3b309af9e13f70",
+        "https://sq.wikipedia.org/wiki/Lista_e_monumenteve_natyrore_n%C3%AB_Shqip%C3%ABri"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}
