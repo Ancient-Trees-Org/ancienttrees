@@ -15615,8 +15615,10 @@
    "date": "2026-12-30"
   },
   "d3f160f0-4393-48da-b6c4-96a6b59d637b": {
-   "outcome": "lead",
-   "date": "2026-12-30"
+   "outcome": "held",
+   "date": "2026-12-30",
+   "judged": "2026-12-30",
+   "why": "not_public: the same private garden as 7698f3b3, not shown to be visible from the street"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

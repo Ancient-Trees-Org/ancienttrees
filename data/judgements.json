@@ -946,6 +946,34 @@
    "agreed": null
   },
   {
+   "id": "lead:d3f160f0-4393-48da-b6c4-96a6b59d637b",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "Horse Chestnut in Mountain Brook",
+   "city": null,
+   "species": "Horse Chestnut",
+   "photo": "p_a39bb19b68081dab8573d63f/D3F160F0-4393-48DA-B6C4-96A6B59D637B.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut"
+   },
+   "verdict": "hold",
+   "reason": "not_public: a wide low-limbed tree on a private lawn; the phone's GPS lands on the same house plot as the same reader's held oak 7698f3b3, nothing shows it can be seen from the street. That reader was already asked; their answer reopens both.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

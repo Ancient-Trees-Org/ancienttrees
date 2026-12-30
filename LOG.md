@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 reader judge: a second Mountain Brook garden tree held, Amsterdam still waits for its photograph
+
+- **Nothing went live.** One new tree was judged: lead d3f160f0, "Horse Chestnut in Mountain Brook", a wide low-limbed tree on a mown lawn. The phone's GPS lands on the same house plot as that reader's Southern red oak (7698f3b3, held 2026-12-28), and the photograph is taken from inside the private lawn with a fence and house behind. Held `not_public` under hard rule 10, with `not_public_evidence`. No second mail: that reader was already asked whether the garden can be seen from the street (row 3242), and their answer reopens both.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. The For-Hidde line stands: a session looks at how the app uploads photographs.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits, tips, feedback or readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end. Preflight 0 problems, qa source checks and i18ncheck clean.
+
 ## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**
