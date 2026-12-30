@@ -1,0 +1,33 @@
+{
+  "buckets": {
+    "avatars": {
+      "bytes": 11138038,
+      "files": 149
+    },
+    "feed": {
+      "bytes": 523159309,
+      "files": 3080
+    },
+    "photos": {
+      "bytes": 3470011099,
+      "files": 14203
+    },
+    "shared-sightings": {
+      "bytes": 1483724075,
+      "files": 1718
+    },
+    "shared-thumbs": {
+      "bytes": 146444194,
+      "files": 1717
+    },
+    "sightings": {
+      "bytes": 2595662089,
+      "files": 3052
+    },
+    "sightings-large": {
+      "bytes": 43014839,
+      "files": 13
+    }
+  },
+  "day": "2026-12-30"
+}

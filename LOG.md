@@ -7,6 +7,28 @@
 - **Signing in:** "Check your email" shows only the button to the mail app; "Use the code instead" opens the code on its own step. iPhone, Android and website, every language.
 - iPhone: in the next 1.1.1 build, for his phone, not sent to Apple. Android: in the build after 21. Website: live with this push.
 
+## 2026-12-30 reader judge: the Bonsai Ginkgo of Na Slupi gets its first photographs
+
+- **What changed in the product:** the Bonsai Ginkgo of Na Slupi in Prague (prague/prg_013) had no photograph at all. Now it has three, all sent from the app by one reader today (sighting cd3a1276). They show the tree bare in December sun: the short, hugely swollen trunk, the twisting low limbs and the wide drooping crown by the glasshouse doors, just as the recognition line describes. The portrait frame leads because the tree fills it. The two wider views of the same trunk are in the gallery, matched on the long low limb to the left. All three are filed as `bare`. The label at its foot is too small to read, so nothing was taken from it. The photo-live mail is queued and goes out after the deploy.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback, tips, mailed photos, readers' words or copyright notices. The 12 open leads in _sightings.json are still our own account's. The backlog was empty at the start and at the end. qa source checks found nothing to fix, preflight 0 problems, i18ncheck clean.
+
+## 2026-12-30 session with Hidde: a warning before the photograph storage is full
+
+- **Nothing changed for readers.** The file storage at Supabase is measured every day with the digest. From 70% of the 100 GB in the plan it is red in health.py and stands under "Open for you" in the digest (Hidde: "Bouw de waarschuwing"). It should have been there before the large copies went on for everybody on 28 December.
+- **Today: 8.3 GB, 8%**, over seven buckets; the large copies are 13 files, 0.04 GB. The 2.54 GB named on 28 December was readers' own photographs alone.
+- Tried with a made-up 73 GB: red in both places. A measurement that stops for more than three days is red too. `scripts/storage_room.py`, with a test, held in place by qa.
+- **Not covered**: traffic (250 GB a month in the plan). Our key cannot read it. Nothing downloads the large copies yet; look at it before the apps show them.
+
+## 2026-12-30 reader judge: one note read, nothing else waiting
+
+- **What changed in the product:** nothing. The only new item was a note under the Cypresses of Vipolže (vipolze/vpz_001), written by the reader who added the tree. It gives no measurement or age. Its claim that the trees are among Europe's oldest comes only as hearsay, so it stays off the page, and what the page already says about the missing age and Slovenia's oldest cypresses still holds. Note check closed `holds`, note marked read, no answer.
+- Nothing else waited: no photographs, leads, reports, readers' edits, tips, feedback, mailed photos, readers' words or copyright notices. The 12 open leads in _sightings.json are still our own account's and stay as they are. The backlog was empty at the start and at the end. qa source checks found nothing to fix, preflight 0 problems, i18ncheck clean.
+
+## 2026-12-30 reader judge: an empty frame from Amsterdam held
+
+- **What changed in the product:** nothing went live. The one waiting app tree, "A tree in Amsterdam" (sighting 6bc74b78), has a photograph with no tree in it at all: a smooth gradient from pale blue to dark navy, most likely the lens pointed at the sky or covered. It has a GPS fix from the photo, but with nothing in the frame there is no particular tree for that fix to find, and nothing to show it is special. Held `bad_frame`. The standard bad_frame mail (submission 3302) asks for a photo of the whole tree and goes at the next knock. The reader sent nothing else.
+- Nothing else waited: no photographs of our trees, no reports, no note checks, no readers' edits, no new notes, no feedback, no mailed photos, no copyright notices. The backlog is empty at the start and the end.
+
 ## 2026-12-30 reader judge: the Cypress in the Wall moves from Elba to Sesto Fiorentino
 
 - **What changed in the product:** the cypress grown through a stone wall, live since yesterday as a tree on Elba, really stands near Florence. The reader who added it reported the pin wrong (report 1000256) and gave the address next to it: Via di Chiosina 3, in the hills of Collina above Sesto Fiorentino. Their own tree, their move: it is now the Cypress in the Wall of Via di Chiosina, place Sesto Fiorentino, pinned on that address (approximate, an address, not the trunk). The story, intro, place texts and FAQ no longer mention Elba; the photograph fits too (a mortared stone wall with a rendered top, as in the Florentine hills). Same id, so saves and the reader's sighting stay linked. Titles in the app's eight languages, search names for Sesto Fiorentino.

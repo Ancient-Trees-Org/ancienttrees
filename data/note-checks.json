@@ -1603,6 +1603,19 @@
    "outcome": "holds",
    "what": "A champion claim the writer heard second-hand; no source for it, so it stays their note and out of our fields and story (already recorded in verify_notes).",
    "closed": "2026-12-29"
+  },
+  "p_295caeff712bf82da1299717|vpz_001": {
+   "tree_id": "vpz_001",
+   "city": "vipolze",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-30T10:21:16.257693+00:00",
+   "flagged": "2026-12-30T10:23:45",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "the adder's own note; no measurement or age in it, the missing age and the oldest-cypress claim are already on the page, a Europe-wide claim offered as hearsay stays off",
+   "closed": "2026-12-30"
   }
  }
 }
