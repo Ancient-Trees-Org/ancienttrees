@@ -512,6 +512,11 @@
       "Gemeen Arnem",
       "Gemeente Arnhem"
     ],
+    "artigas": [
+      "アルティガス",
+      "아르티가스",
+      "Artigasas"
+    ],
     "aruba": [
       "アルバ",
       "아루바",
@@ -775,6 +780,14 @@
       "밸러랫",
       "Balaratas",
       "Balarat"
+    ],
+    "ballsh": [
+      "Balshi",
+      "バルシュ",
+      "발시",
+      "Ballshi",
+      "Balšis",
+      "Ballş"
     ],
     "ballyseedy-wood": [
       "Ballyseedy",
@@ -1256,6 +1269,9 @@
     "bojnice": [
       "보이니체",
       "Bajmóc"
+    ],
+    "bolduresti": [
+      "Comuna Boldurești"
     ],
     "bollene": [
       "Bolena"
@@ -2157,6 +2173,20 @@
       "Y Waun",
       "Čerkas"
     ],
+    "chisinau": [
+      "Quixinau",
+      "キシナウ",
+      "키시너우",
+      "Kiszyniów",
+      "Kišiněv",
+      "Kišiňov",
+      "Kišinjev",
+      "Kišiniovas",
+      "Kišiņeva",
+      "Císineá",
+      "Kisíná",
+      "Kishinau"
+    ],
     "chojna": [
       "호이나",
       "Choina",
@@ -2680,6 +2710,10 @@
     "devonport-tasmania": [
       "デボンポート"
     ],
+    "dhiver": [
+      "Dhivra",
+      "Divri"
+    ],
     "digne-les-bains": [
       "ディーニュ＝レ＝バン",
       "디뉴레뱅",
@@ -2708,6 +2742,10 @@
     ],
     "dolni-dragoycha": [
       "Dolni Dragoicea"
+    ],
+    "donduseni": [
+      "돈두셰니",
+      "Dondušenis"
     ],
     "doneraile": [
       "Dún ar Aill"
@@ -2928,6 +2966,13 @@
     "el-tiemblo": [
       "Tiemblo"
     ],
+    "elbasan": [
+      "Elbasani",
+      "エルバサン",
+      "엘바산",
+      "Elbasanis",
+      "Neocastrum"
+    ],
     "emmen": [
       "エメン",
       "에먼",
@@ -2962,6 +3007,12 @@
       "Ensxede",
       "Gemeente Enschede",
       "Ynskedee"
+    ],
+    "entebbe": [
+      "エンテベ",
+      "엔테베",
+      "Entebė",
+      "Enetepe"
     ],
     "eraul": [
       "Valle de Yerri",
@@ -3328,6 +3379,10 @@
     "furnaux": [
       "Furnå"
     ],
+    "fushebardhe": [
+      "Ismail Kadaré",
+      "Fushëbardha"
+    ],
     "galway": [
       "ゴールウェイ",
       "골웨이",
@@ -3573,11 +3628,19 @@
       "Heróna",
       "Ĝirono"
     ],
+    "giurgiulesti": [
+      "Curculeşti"
+    ],
     "gjerdrum": [
       "Gjerdrums kommun",
       "Gjerdrum kommune",
       "Gjerdrum község",
       "Kommun Gjerdrum"
+    ],
+    "gjinar": [
+      "Gmina Gjinar",
+      "Njësia administrative Gjinar",
+      "Komuna e Gjinarit"
     ],
     "glasgow": [
       "グラスゴー",
@@ -4869,6 +4932,10 @@
       "Granivicus",
       "Jüväskülä"
     ],
+    "kacinar": [
+      "Komuna e Kaçinarit",
+      "Njësia administrative Kaçinar"
+    ],
     "kaga": [
       "加賀市",
       "가가시",
@@ -4882,6 +4949,10 @@
       "Kagosima-chhī",
       "Kagoŝimo",
       "Kaqoşima"
+    ],
+    "kalishta": [
+      "Kalichta",
+      "Kalishti"
     ],
     "kamakura": [
       "鎌倉市",
@@ -5072,6 +5143,14 @@
     "kennett-square": [
       "케넷 스퀘어"
     ],
+    "kercisht": [
+      "Maqellarë",
+      "Maqellara",
+      "Gmina Maqellarë",
+      "Makiler",
+      "Njësia administrative Maqellarë",
+      "Komuna e Maqellarës"
+    ],
     "keren": [
       "Cheren",
       "ケレン",
@@ -5192,6 +5271,10 @@
       "Königslutter",
       "Luttera Regalis"
     ],
+    "koleshino": [
+      "Koleshina",
+      "Kolechino"
+    ],
     "komjatice": [
       "Komját"
     ],
@@ -5290,6 +5373,10 @@
     "kristiansand": [
       "Kristiansanna"
     ],
+    "krivogashtani": [
+      "Krivogachtani",
+      "Krivogashtani"
+    ],
     "krka-national-park": [
       "Nationaal park Krka",
       "Nationalpark Krka",
@@ -5310,6 +5397,16 @@
       "Kromeržyžas",
       "Kromeržīža",
       "Cremsirium"
+    ],
+    "kruje": [
+      "Kruja",
+      "Cruja",
+      "クルヤ",
+      "크루여",
+      "Akçahisar",
+      "Croia",
+      "Kroja",
+      "Kruya"
     ],
     "ksiaz": [
       "Slot Fürstenstein",
@@ -5620,6 +5717,9 @@
       "Lesaca",
       "レサカ"
     ],
+    "leskovik": [
+      "Leskoviku"
+    ],
     "letenye": [
       "Letina",
       "Letinja"
@@ -5677,6 +5777,10 @@
       "Liberija",
       "Liberii"
     ],
+    "libohove": [
+      "Libohova",
+      "リボホヴァ"
+    ],
     "liege": [
       "Luik",
       "Lüttich",
@@ -5714,6 +5818,10 @@
       "Ligang Xiang",
       "Lí-káng-hiong",
       "Lî-kóng-hiông"
+    ],
+    "likoshan": [
+      "Likošane",
+      "Likashani"
     ],
     "lima": [
       "リマ",
@@ -5791,6 +5899,10 @@
       "Lipanai",
       "Lipani"
     ],
+    "lipcani": [
+      "Lipkany",
+      "Lipkanai"
+    ],
     "lisbon": [
       "Lissabon",
       "Lisbonne",
@@ -5856,6 +5968,18 @@
     ],
     "llanfihangel-nant-melan": [
       "Llanfihangel Nant Melan"
+    ],
+    "llogara": [
+      "Llogarapas",
+      "Llogara-Pass",
+      "Col de Llogara",
+      "Passo di Llogara",
+      "Llogarapasset",
+      "Qafa e Llogorasë",
+      "Llogaran sola",
+      "Llogarský průsmyk",
+      "Llogara-hágó",
+      "Qafa e Llogarasë"
     ],
     "lodz": [
       "Lodz",
@@ -6145,6 +6269,10 @@
       "Maebashi Shi",
       "Maebasi-chhī"
     ],
+    "magarevo": [
+      "Magarewo",
+      "Magarova"
+    ],
     "magescq": [
       "Magesc"
     ],
@@ -6155,6 +6283,11 @@
       "Manlianum",
       "Magliano sa Toscana",
       "Maglianu n Tuscana"
+    ],
+    "mahajanga": [
+      "マジュンガ",
+      "마하장가",
+      "Mahadzanga"
     ],
     "maibara": [
       "米原市",
@@ -6659,6 +6792,14 @@
     "morlanwelz": [
       "Marlanwé"
     ],
+    "morodvis": [
+      "Morodvisz",
+      "Morodvisi"
+    ],
+    "morondava": [
+      "モロンダバ",
+      "모론다바"
+    ],
     "moss": [
       "Mossen",
       "Laubmoose",
@@ -7158,6 +7299,10 @@
       "Nísia Floresta Brasileira Augusta",
       "Dionysia Gonçalves Pinto"
     ],
+    "nisporeni": [
+      "니스포레니",
+      "Nisporenis"
+    ],
     "niyodogawa": [
       "仁淀川町",
       "니요도가와정",
@@ -7379,6 +7524,19 @@
     "ohey": [
       "Ohè"
     ],
+    "ohrid": [
+      "Ocrida",
+      "オフリド",
+      "오흐리드",
+      "Ochryda",
+      "Ochrid",
+      "Ohrida",
+      "Ohri",
+      "Ochridas",
+      "Achrida",
+      "Agrida",
+      "Oxrid"
+    ],
     "oisterwijk": [
       "Gemeente Oisterwijk",
       "Oisterwiek"
@@ -7578,6 +7736,10 @@
       "Olle Pekel",
       "Ouwe Pekela"
     ],
+    "outapi": [
+      "Uutapi",
+      "ウタピ"
+    ],
     "overberg": [
       "Overberrehe"
     ],
@@ -7637,6 +7799,12 @@
     "painswick": [
       "ペインスウィック"
     ],
+    "pajove": [
+      "Komuna e Pajovës",
+      "Gmina Pajovë",
+      "Pajova",
+      "Njësia administrative Pajovë"
+    ],
     "pajuris": [
       "Pojurze",
       "Pajūre"
@@ -7647,6 +7815,9 @@
       "Palatianus",
       "Palagianu",
       "Palasciane"
+    ],
+    "palase": [
+      "Palasa"
     ],
     "palazzolo-acreide": [
       "パラッツォーロ・アクレイデ",
@@ -7945,6 +8116,16 @@
       "Podium Renaticum",
       "Al Puz"
     ],
+    "pogradec": [
+      "ポグラデツ",
+      "포그라데츠",
+      "Pogradeț",
+      "Pogradaş",
+      "Pogradecis",
+      "Pogradeci",
+      "Poqradez",
+      "Pugradets"
+    ],
     "poleski-national-park": [
       "Nationaal Park Poleski",
       "Nationalpark Polesie",
@@ -8094,6 +8275,13 @@
       "Princetonia",
       "Prinston"
     ],
+    "prizren": [
+      "プリズレン",
+      "프리즈렌",
+      "Prizreni",
+      "Prizrenas",
+      "Prizrena"
+    ],
     "providence": [
       "プロビデンス",
       "프로비던스",
@@ -8212,6 +8400,15 @@
       "ラドムスコ",
       "라돔스코",
       "Radomskas"
+    ],
+    "radovish": [
+      "라도비시",
+      "Radovisj",
+      "Radowisz",
+      "Radovišas",
+      "Radovishti",
+      "Radovij",
+      "Radovish"
     ],
     "rambynas": [
       "Rambyno kalnas",
@@ -9144,6 +9341,18 @@
       "Sheffild",
       "Şeffild"
     ],
+    "sheki": [
+      "Şəki",
+      "Chaki",
+      "Shaki",
+      "Xaqui",
+      "シャキ",
+      "섀키",
+      "Şäki",
+      "Szeki",
+      "Šeki",
+      "Historijski grad Šaki"
+    ],
     "shikokuchuo": [
       "四国中央市",
       "시코쿠추오시",
@@ -9172,6 +9381,20 @@
       "紫波町",
       "시와정",
       "Shiwa-chō"
+    ],
+    "shkoder": [
+      "Shkodra",
+      "Escútari",
+      "Scutari",
+      "Escodra",
+      "シュコドラ",
+      "슈코더르",
+      "Szkodra",
+      "Skadar",
+      "Skader",
+      "İşkodra",
+      "Škoderis",
+      "Škodra"
     ],
     "shodoshima": [
       "小豆島",
@@ -9230,6 +9453,12 @@
       "Singapori",
       "Singapoer",
       "Hingapoa"
+    ],
+    "sinje": [
+      "Gmina Sinjë",
+      "Sinja",
+      "Njësia administrative Sinjë",
+      "Komuna e Sinjës"
     ],
     "sint-jansteen": [
       "Sintjanstēna",
@@ -9937,8 +10166,21 @@
       "Teneryf",
       "Tenerėfė"
     ],
+    "teovo": [
+      "Teova"
+    ],
     "tepla": [
       "Město Teplá"
+    ],
+    "tetovo": [
+      "テトヴォ",
+      "테토보",
+      "Tetowo",
+      "Kalkandelen",
+      "Tetovas",
+      "Tetova",
+      "Tetovë",
+      "Oaeneum"
     ],
     "tewkesbury": [
       "튜크스베리",
@@ -10671,6 +10913,9 @@
       "Vilyandi",
       "Viländi"
     ],
+    "villa-soriano": [
+      "Soriano"
+    ],
     "villafranca-del-bierzo": [
       "ビジャフランカ・デル・ビエルソ",
       "Vilafranca do Bierzo"
@@ -10718,6 +10963,20 @@
     "visoko": [
       "Visoko i Varaždin",
       "Comuna Visoko"
+    ],
+    "vlore": [
+      "Vlora",
+      "Valona",
+      "ヴロラ",
+      "블로러",
+      "Wlora",
+      "Avlonya",
+      "Vliorė",
+      "Aulona",
+      "Avlona",
+      "Bulore",
+      "Valone",
+      "Valónn-a"
     ],
     "vodnjan": [
       "Dignano",
@@ -11187,6 +11446,10 @@
       "ゼーデニック",
       "Cēdenika"
     ],
+    "zejmen": [
+      "Komuna e Zejmenit",
+      "Njësia administrative Zejmen"
+    ],
     "zentsuji": [
       "善通寺市",
       "젠쓰지시",
@@ -11249,6 +11512,7 @@
     "adelaide": "Adelaide",
     "adlestrop": "Adlestrop",
     "aga": "Aga, Niigata",
+    "agraciada": "Agraciada",
     "agrigento": "Agrigento",
     "aguas-de-moura": "Águas de Moura",
     "aguascalientes": "Aguascalientes",
@@ -11309,6 +11573,7 @@
     "armagh": "Armagh",
     "arnhem": "Arnhem",
     "arrouquelas": "Arrouquelas",
+    "artigas": "Artigas, Uruguay",
     "aruba": "Aruba",
     "asago": "Asago, Hyōgo",
     "asenovgrad": "Asenovgrad",
@@ -11343,6 +11608,7 @@
     "balfron": "Balfron",
     "bali": "Bali",
     "ballarat": "Ballarat",
+    "ballsh": "Ballsh",
     "ballyseedy-wood": "Ballyseedy",
     "balmerino": "Balmerino",
     "baltimore": "Baltimore",
@@ -11415,6 +11681,7 @@
     "bogota": "Bogotá",
     "boise": "Boise, Idaho",
     "bojnice": "Bojnice",
+    "bolduresti": "Boldurești",
     "bollene": "Bollène",
     "bologna": "Bologna",
     "bonnerue": "Houffalize",
@@ -11551,6 +11818,7 @@
     "chilcompton": "Chilcompton",
     "chimay": "Chimay",
     "chirk": "Chirk",
+    "chisinau": "Chișinău",
     "chojna": "Chojna",
     "christchurch": "Christchurch",
     "cieza": "Cieza, Murcia",
@@ -11562,6 +11830,7 @@
     "cleveland": "Cleveland",
     "clonegal": "Clonegal",
     "clonfert": "Clonfert",
+    "cobilea": "Cobîlea",
     "coeur-dalene": "Coeur d'Alene, Idaho",
     "cofton-hackett": "Cofton Hackett",
     "cogne": "Cogne",
@@ -11614,6 +11883,7 @@
     "daejeon": "Daejeon",
     "dagda": "Dagda, Latvia",
     "daintree": "Daintree Rainforest",
+    "dalaba": "Dalaba",
     "dallas": "Dallas",
     "dangjin": "Dangjin",
     "darmstadt": "Darmstadt",
@@ -11637,6 +11907,7 @@
     "derby-derbyshire": "Derby",
     "deventer": "Deventer",
     "devonport-tasmania": "Devonport, Tasmania",
+    "dhiver": "Dhivër",
     "digne-les-bains": "Digne-les-Bains",
     "dinder": "Dinder",
     "divonne-les-bains": "Divonne-les-Bains",
@@ -11644,6 +11915,7 @@
     "dokkum": "Dokkum",
     "dolni-dragoycha": "Dolni Dragoycha",
     "dolni-moravice": "Dolní Moravice",
+    "donduseni": "Dondușeni",
     "doneraile": "Doneraile",
     "doornenburg": "Doornenburg",
     "dordrecht": "Dordrecht",
@@ -11678,12 +11950,14 @@
     "eksjo": "Eksjö",
     "el-hierro": "El Hierro",
     "el-tiemblo": "El Tiemblo",
+    "elbasan": "Elbasan",
     "elleholm": "Elleholm",
     "emmen": "Emmen, Netherlands",
     "emo": "Emo",
     "enghien": "Enghien",
     "enniskerry": "Enniskerry",
     "enschede": "Enschede",
+    "entebbe": "Entebbe",
     "eraul": "Valle de Yerri / Deierri",
     "espoo": "Espoo",
     "essaouira": "Essaouira",
@@ -11744,6 +12018,7 @@
     "fukutsu": "Fukutsu",
     "fulufjallet": "Fulufjället National Park",
     "furnaux": "Furnaux",
+    "fushebardhe": "Fushëbardhë",
     "gabrene": "Gabrene",
     "galenbeck": "Galenbeck",
     "galway": "Galway",
@@ -11775,7 +12050,9 @@
     "gimje": "Gimje",
     "ginosar": "Ginosar",
     "girona": "Girona",
+    "giurgiulesti": "Giurgiulești",
     "gjerdrum": "Gjerdrum",
+    "gjinar": "Gjinar",
     "glasgow": "Glasgow",
     "glastonbury": "Glastonbury",
     "glen-affric": "Glen Affric",
@@ -11983,9 +12260,11 @@
     "jurgaiciai": "Jurgaičiai",
     "jurmala": "Jūrmala",
     "jyvaskyla": "Jyväskylä",
+    "kacinar": "Kaçinar",
     "kadyny": "Kadyny",
     "kaga": "Kaga, Ishikawa",
     "kagoshima": "Kagoshima",
+    "kalishta": "Kališta",
     "kamakura": "Kamakura",
     "kamenna-riksa": "Kamenna Riksa",
     "kamiita": "Kamiita",
@@ -12018,6 +12297,7 @@
     "kefalonia": "Cephalonia",
     "kemble": "Kemble, Gloucestershire",
     "kennett-square": "Kennett Square, Pennsylvania",
+    "kercisht": "Maqellarë",
     "keren": "Keren, Eritrea",
     "kerikeri": "Kerikeri",
     "key-west": "Key West",
@@ -12041,6 +12321,7 @@
     "kocevska-reka": "Kočevska Reka",
     "kochi": "Kochi",
     "koenigslutter": "Königslutter",
+    "koleshino": "Kolešino",
     "komjatice": "Komjatice",
     "kopcany": "Kopčany",
     "koriyama": "Kōriyama",
@@ -12059,9 +12340,11 @@
     "krasnystaw": "Krasnystaw",
     "kremnica": "Kremnica",
     "kristiansand": "Kristiansand",
+    "krivogashtani": "Krivogaštani",
     "krka-national-park": "Krka National Park",
     "krodsherad": "Krødsherad",
     "kromeriz": "Kroměříž",
+    "kruje": "Krujë",
     "ksiaz": "Książ Castle",
     "kuldiga": "Kuldīga",
     "kumamoto": "Kumamoto",
@@ -12118,6 +12401,7 @@
     "les-clayes-sous-bois": "Les Clayes-sous-Bois",
     "les-iffs": "Les Iffs",
     "lesaka": "Lesaka",
+    "leskovik": "Leskovik",
     "letenye": "Letenye",
     "leuven": "Leuven",
     "lewes": "Lewes",
@@ -12125,12 +12409,14 @@
     "leydsdorp": "Leydsdorp",
     "liberec": "Liberec",
     "liberia-costa-rica": "Liberia, Costa Rica",
+    "libohove": "Libohovë",
     "liege": "Liège",
     "liepaja": "Liepāja",
     "liernu": "Liernu",
     "liffre": "Liffré",
     "ligang": "Ligang",
     "lightning-ridge": "Lightning Ridge, New South Wales",
+    "likoshan": "Likoshan",
     "lima": "Lima",
     "limbazi": "Limbaži",
     "limbourg": "Limbourg",
@@ -12140,6 +12426,7 @@
     "linkoping": "Linköping",
     "linton-herefordshire": "Herefordshire",
     "lipany": "Lipany",
+    "lipcani": "Lipcani",
     "lisbon": "Lisbon",
     "liskiava": "Liškiava",
     "lismore": "Lismore, County Waterford",
@@ -12149,6 +12436,7 @@
     "llanerfyl": "Llanerfyl",
     "llanfihangel-nant-melan": "Llanfihangel Nant Melan",
     "llangernyw": "Llangernyw",
+    "llogara": "Llogara Pass",
     "lo": "Lo, Belgium",
     "lodsworth": "Lodsworth",
     "lodz": "Łódź",
@@ -12195,8 +12483,10 @@
     "madrid": "Madrid",
     "maebashi": "Maebashi",
     "mafra": "Mafra",
+    "magarevo": "Magarevo",
     "magescq": "Magescq",
     "magliano-in-toscana": "Magliano in Toscana",
+    "mahajanga": "Mahajanga",
     "maibara": "Maibara, Shiga",
     "maidstone": "Maidstone",
     "mainau": "Mainau",
@@ -12291,6 +12581,8 @@
     "morioka": "Morioka",
     "morlanwelz": "Morlanwelz",
     "morlon": "Morlon",
+    "morodvis": "Morodvis",
+    "morondava": "Morondava",
     "moss": "Moss",
     "moss-vale": "Moss Vale",
     "mossel-bay": "Mossel Bay",
@@ -12300,6 +12592,7 @@
     "mountrath": "Mountrath",
     "mouriscas": "Mouriscas",
     "msecke-zehrovice": "Mšecké Žehrovice",
+    "mubende": "Mubende",
     "mudeford": "Mudeford",
     "muhltal": "Mühltal",
     "mula": "Mula, Spain",
@@ -12362,6 +12655,7 @@
     "nikaho": "Nikaho, Akita",
     "nishio": "Nishio",
     "nisia-floresta": "Nísia Floresta",
+    "nisporeni": "Nisporeni",
     "niyodogawa": "Niyodogawa",
     "norfolk-island": "Norfolk Island",
     "norre-lyndelse": "Nørre Lyndelse",
@@ -12395,6 +12689,7 @@
     "ogre": "Ogre",
     "oguni": "Oguni, Kumamoto",
     "ohey": "Ohey",
+    "ohrid": "Ohrid",
     "oisterwijk": "Oisterwijk",
     "oita": "Ōita Prefecture",
     "okinawa": "Okinawa Island",
@@ -12431,6 +12726,7 @@
     "otsu": "Ōtsu",
     "ottawa": "Ottawa",
     "oude-pekela": "Oude Pekela",
+    "outapi": "Outapi",
     "overberg": "Overberg, Netherlands",
     "overton-on-dee": "Overton-on-Dee",
     "oxford": "Oxford",
@@ -12441,14 +12737,17 @@
     "pahi": "Pahi, New Zealand",
     "paimpont": "Paimpont",
     "painswick": "Painswick",
+    "pajove": "Pajovë",
     "pajuris": "Pajūris",
     "palagiano": "Palagiano",
+    "palase": "Palasë",
     "palazzolo-acreide": "Palazzolo Acreide",
     "palermo": "Palermo",
     "palm-beach": "Palm Beach, Florida",
     "palma-de-mallorca": "Palma de Mallorca",
     "palo-alto": "Palo Alto, California",
     "pamplona": "Pamplona",
+    "parata": "Pîrîta",
     "pardes-hanna-karkur": "Pardes Hanna-Karkur",
     "pargas": "Pargas",
     "paris": "Paris",
@@ -12490,6 +12789,7 @@
     "pocheon": "Pocheon",
     "podebrady": "Poděbrady",
     "poggio-renatico": "Poggio Renatico",
+    "pogradec": "Pogradec",
     "polchow": "Pölchow",
     "poleski-national-park": "Polesian National Park",
     "polkovnik-dyakovo": "Polkovnik Dyakovo",
@@ -12514,6 +12814,8 @@
     "prety": "Préty",
     "priekule": "Priekulė, Lithuania",
     "princeton-new-jersey": "Princeton, New Jersey",
+    "prizren": "Prizren",
+    "progonat": "Progonat",
     "providence": "Providence, Rhode Island",
     "przeworsk": "Przeworsk",
     "przybudki": "Przybudki",
@@ -12530,6 +12832,7 @@
     "rab": "Rab (island)",
     "radece": "Radeče",
     "radomsko": "Radomsko",
+    "radovish": "Radoviš",
     "raelingen": "Rælingen",
     "raesfeld": "Raesfeld",
     "rahier": "Rahier",
@@ -12679,12 +12982,14 @@
     "seydisfjordur": "Seyðisfjörður",
     "shanghai": "Shanghai",
     "sheffield": "Sheffield",
+    "sheki": "Shaki, Azerbaijan",
     "shikokuchuo": "Shikokuchūō",
     "shimizu": "Shimizu-ku, Shizuoka",
     "shingu": "Shingū, Wakayama",
     "shinkamigoto": "Shin-Kamigotō",
     "shishijima": "Shishijima",
     "shiwa": "Shiwa, Iwate",
+    "shkoder": "Shkodër",
     "shodoshima": "Shōdoshima",
     "shokawa": "Shokawa",
     "sierra-espuna": "Sierra Espuña",
@@ -12695,6 +13000,7 @@
     "silton": "Silton",
     "simsbury": "Simsbury, Connecticut",
     "singapore": "Singapore",
+    "sinje": "Sinjë",
     "sint-jansteen": "Sint Jansteen",
     "sintra": "Sintra",
     "siquijor": "Siquijor",
@@ -12809,7 +13115,9 @@
     "teleci": "Telecí",
     "telgte": "Telgte",
     "tenerife": "Tenerife",
+    "teovo": "Teovo",
     "tepla": "Teplá",
+    "tetovo": "Tetovo",
     "tewkesbury": "Tewkesbury",
     "thalmassing": "Thalmassing",
     "thann": "Thann, Haut-Rhin",
@@ -12936,6 +13244,7 @@
     "vilafant": "Vilafant",
     "viljandi": "Viljandi",
     "villa-del-rosario": "Villa del Rosario, Norte de Santander",
+    "villa-soriano": "Villa Soriano",
     "villafranca-del-bierzo": "Villafranca del Bierzo",
     "villeneuve": "Villeneuve, Fribourg",
     "vilnius": "Vilnius",
@@ -12947,6 +13256,7 @@
     "virove": "Virove",
     "visingso": "Visingsö",
     "visoko": "Visoko, Croatia",
+    "vlore": "Vlorë",
     "vodnjan": "Vodnjan",
     "vojens": "Vojens",
     "vorden": "Vorden",
@@ -13026,6 +13336,7 @@
     "zaube": "Zaube",
     "zeddam": "Zeddam",
     "zehdenick": "Zehdenick",
+    "zejmen": "Zejmen",
     "zentsuji": "Zentsūji, Kagawa",
     "zierenberg": "Zierenberg",
     "zilina": "Žilina",
@@ -13037,6 +13348,7 @@
   "no_other_names": {
     "aberford": "Aberford",
     "adlestrop": "Adlestrop",
+    "agraciada": "Agraciada",
     "aguas-de-moura": "Águas de Moura",
     "albertinia": "Albertinia",
     "alstonville": "Alstonville, New South Wales",
@@ -13086,6 +13398,7 @@
     "chiapa-de-corzo": "Chiapa de Corzo",
     "chikubushima": "Chikubushima",
     "chilcompton": "Chilcompton",
+    "cobilea": "Cobîlea",
     "cofton-hackett": "Cofton Hackett",
     "coldwaltham": "Coldwaltham",
     "colindres": "Colindres",
@@ -13103,6 +13416,7 @@
     "cusop": "Cusop",
     "czarny-potok": "Czarny Potok, Lesser Poland Voivodeship",
     "dagda": "Dagda, Latvia",
+    "dalaba": "Dalaba",
     "dartington": "Dartington",
     "daruvar": "Daruvar",
     "defynnog": "Defynnog",
@@ -13238,6 +13552,7 @@
     "mottisfont": "Mottisfont",
     "mouriscas": "Mouriscas",
     "msecke-zehrovice": "Mšecké Žehrovice",
+    "mubende": "Mubende",
     "mudeford": "Mudeford",
     "mula": "Mula, Spain",
     "nedvedice": "Nedvědice",
@@ -13257,6 +13572,7 @@
     "otari-wiltons-bush": "Ōtari-Wilton's Bush",
     "otorohanga": "Ōtorohanga",
     "pahi": "Pahi, New Zealand",
+    "parata": "Pîrîta",
     "parry-kauri-park": "Warkworth & District Museum",
     "patagonia-arizona": "Patagonia, Arizona",
     "peel-forest": "Peel Forest",
@@ -13271,6 +13587,7 @@
     "poynette": "Poynette, Wisconsin",
     "praesto": "Præstø",
     "prety": "Préty",
+    "progonat": "Progonat",
     "pureora-forest-park": "Pureora Forest Park",
     "raelingen": "Rælingen",
     "raesfeld": "Raesfeld",
@@ -13363,6 +13680,8 @@
     "albertshausen": "no article within 40 km, tried Albertshausen; Albertshausen, Germany; search: Raccoon; search: Bad Wildungen; search: Bad Kissingen (Bad Kissingen, title does not match)",
     "alkai": "no article within 40 km, tried Alkai; Alkai, Lithuania; search: Lithuanian mythology; search: Romuva (religion); search: Lithuanian grammar",
     "altamont": "no article within 40 km, tried Altamont Gardens; Altamont Gardens, Ireland; search: Killing of Meredith Hunter; search: Peter Browne, 2nd Earl of Altamont; search: List of Ireland-related topics",
+    "altyn-emel": "no article within 40 km, tried Altyn-Emel; Altyn-Emel, Kazakhstan; Altynemel (Altynemel, 54 km away); search: List of national parks of Kazakhstan; search: Ili River; search: Big Almaty Lake",
+    "aprokumase": "no article within 40 km, tried Aprokumase; Aprokumase, Ghana",
     "ards": "no article within 40 km, tried Ards (Ards, no coordinates, disambiguation page); Ards, Ireland; search: Newtownards; search: High King of Ireland; search: Ards Peninsula",
     "arnas": "no article within 40 km, tried Årnäs (Årnäs, 182 km away); Årnäs, Sweden (Årnäs, Sweden, no coordinates, disambiguation page); search: Årnäs; search: Heroes of the City; search: Arna",
     "askekarr": "no article within 40 km, tried Äskekärr; Äskekärr, Sweden; search: Knarr; search: Kinnekulle Line; search: Viking ship replica",
@@ -13379,7 +13698,9 @@
     "beglezh": "no article within 40 km, tried Beglezh; Beglezh, Bulgaria; search: Pleven Municipality (Pleven Municipality, title does not match)",
     "begovo": "no article within 40 km, tried Begovo; Begovo, Bulgaria; search: Bulgarian Orthodox church municipality, Giannitsa; search: Razhevo (Razhevo, title does not match); search: Kruševac",
     "belashtitsa": "no article within 40 km, tried Belashtitsa; Belashtitsa, Bulgaria; search: Tsvetelina Yaneva; search: Cosmas and Damian; search: List of Eastern Orthodox monasteries",
+    "beli": "no article within 40 km, tried Beli (Beli, no coordinates, disambiguation page); Beli, North Macedonia; search: Beli, Kočani; search: Manastir (disambiguation); search: Battle of Monastir",
     "belton": "no article within 40 km, tried Belton (Belton, no coordinates, disambiguation page); Belton, United Kingdom; search: Nocebo (film); search: Kingdom of Sardinia (1720–1861); search: ChatGPT",
+    "berzeshte": "no article within 40 km, tried Bërzeshtë; Bërzeshtë, Albania; search: Albanian dialects; search: Gjergj Arianiti",
     "bilu": "no article within 40 km, tried Bilu (Bilu, no coordinates, disambiguation page); Bilu, Taiwan; search: List of mountains in Taiwan; search: Jewish population by country; search: List of islands by population",
     "boetersheim": "no article within 40 km, tried Boetersheim; Boetersheim, Germany",
     "bohunovice": "no article within 40 km, tried Bohunovice (Bohuňovice, no coordinates, disambiguation page); Bohunovice, Czech Republic; search: List of municipalities in the Czech Republic; search: List of airports in the Czech Republic; search: List of German names for places in the Czech Republic",
@@ -13390,6 +13711,7 @@
     "brook-kent": "no article within 40 km, tried Brook (Brook, no coordinates, disambiguation page); Brook, United Kingdom; search: London; search: Brookings list of metropolitan economies in the United Kingdom; search: Mountain Brook, Alabama",
     "bryn-coed": "no article within 40 km, tried Bryn Coed Preserve; Bryn Coed Preserve, United States; search: Women's colleges in the United States; search: Second-wave feminism; search: History of women in the United States",
     "brzoza": "no article within 40 km, tried Brzoza (Brzoza, no coordinates, disambiguation page); Brzoza, Poland; search: Invasion of Poland; search: History of Poland; search: Communist Party of Poland",
+    "bukosh": "no article within 40 km, tried Bukosh (Bukosh, no coordinates, disambiguation page); Bukosh, Kosovo; search: List of populated places in Kosovo; search: Vushtrri (Vushtrri, title does not match); search: District of Prizren",
     "bukovec": "no article within 40 km, tried Bukovec (Bukovec, no coordinates, disambiguation page); Bukovec, Czech Republic; search: List of municipalities in the Czech Republic; search: List of German names for places in the Czech Republic; search: Plzeň",
     "byhult": "no article within 40 km, tried Byhult; Byhult, Sweden",
     "casta": "no article within 40 km, tried Časta; Časta, Slovakia; search: List of castles in Slovakia; search: List of Lepidoptera of Slovakia; search: Slovak heraldry",
@@ -13447,6 +13769,7 @@
     "fotinovo-kirkovo": "no article within 40 km, tried Fotinovo (Fotinovo, no coordinates, disambiguation page); Fotinovo, Bulgaria; search: Batak, Bulgaria",
     "franchimont": "no article within 40 km, tried Franchimont; Franchimont, Belgium; search: List of massacres in Belgium; search: Six hundred Franchimontois; search: Republic of Liège",
     "frankenthal-sachsen": "no article within 40 km, tried Frankenthal (Frankenthal, 447 km away); Frankenthal, Germany (Frankenthal, 447 km away); search: Frankenthal; search: List of cities and towns in Germany; search: Frankenthal (disambiguation)",
+    "frankth": "no article within 40 km, tried Frankth; Frankth, Albania",
     "froderyd": "no article within 40 km, tried Fröderyd; Fröderyd, Sweden; search: Vetlanda Municipality (Vetlanda Municipality, title does not match)",
     "fulltofta": "no article within 40 km, tried Fulltofta; Fulltofta, Sweden; search: Eric Trolle (diplomat)",
     "galiche": "no article within 40 km, tried Galiche; Galiche, Bulgaria",
@@ -13456,6 +13779,7 @@
     "gorna-arda": "no article within 40 km, tried Gorna Arda; Gorna Arda, Bulgaria; search: 2018–19 Second Professional Football League (Bulgaria); search: Smolyan (Smolyan, title does not match); search: Kardzhali",
     "gortalovo": "no article within 40 km, tried Gortalovo; Gortalovo, Bulgaria; search: Pleven Municipality (Pleven Municipality, title does not match)",
     "gosford": "no article within 40 km, tried Gosford (Gosford, 17117 km away); Gosford, United Kingdom; search: Gosford (disambiguation); search: William IV; search: Archibald Acheson, 2nd Earl of Gosford",
+    "grootfontein": "no article within 40 km, tried Grootfontein (Grootfontein, 79 km away); Grootfontein, Namibia; search: Grootfontein; search: White Namibians; search: List of cities and towns in Namibia",
     "grybiskes": "no article within 40 km, tried Grybiskes; Grybiskes, Lithuania",
     "guilhafonso": "no article within 40 km, tried Guilhafonso; Guilhafonso, Portugal",
     "hagerum": "no article within 40 km, tried Hägerum; Hägerum, Sweden",
@@ -13487,6 +13811,7 @@
     "knappfors": "no article within 40 km, tried Knappfors; Knappfors, Sweden",
     "knezice-u-susice": "no article within 40 km, tried Kněžice (Kněžice, no coordinates, disambiguation page); Kněžice, Czech Republic; search: List of municipalities in the Czech Republic; search: List of German names for places in the Czech Republic; search: Jihlava District",
     "koshov": "no article within 40 km, tried Koshov; Koshov, Bulgaria; search: 1899–1900 peasant unrest in Bulgaria; search: Ivanovo Municipality (Ivanovo Municipality, title does not match)",
+    "kovashice": "no article within 40 km, tried Kovashicë; Kovashicë, Albania; search: 41st Infantry Division \"Firenze\"",
     "krastava": "no article within 40 km, tried Krastava (List of fictional countries set on Earth, no coordinates); Krastava, Bulgaria",
     "kruger-national-park": "no article within 40 km, tried Kruger National Park (Kruger National Park, 75 km away); Kruger National Park, South Africa; search: Kruger National Park; search: Addo Elephant National Park; search: Kruger Mpumalanga International Airport",
     "kybarciai": "no article within 40 km, tried Kybarciai; Kybarciai, Lithuania",
@@ -13498,6 +13823,7 @@
     "lecina": "no article within 40 km, tried Lecina; Lecina, Spain; search: Results breakdown of the 1936 Spanish general election; search: Results breakdown of the 1931 Spanish general election; search: Results breakdown of the 1933 Spanish general election",
     "leonstein": "no article within 40 km, tried Leonstein; Leonstein, Austria; search: Pörtschach am Wörthersee; search: Steyr Valley Railway (Steyr Valley Railway, title does not match); search: Dürnstein Castle",
     "leshnitsa-sandanski": "no article within 40 km, tried Leshnitsa (Leshnitsa, no coordinates, disambiguation page); Leshnitsa, Bulgaria; search: Kazanlak; search: Paulician dialect; search: Osam",
+    "lesnovo": "no article within 40 km, tried Lesnovo (Lesnovo, no coordinates, disambiguation page); Lesnovo, North Macedonia",
     "lexington-massachusetts": "no article within 40 km, tried Lexington (Lexington, no coordinates, disambiguation page); Lexington, United States (Lexington, no coordinates, disambiguation page); search: List of United States cities by population; search: Lexington, Virginia; search: Lexington, Kentucky",
     "libeek": "no article within 40 km, tried Libeek; Libeek, Netherlands; search: List of cities, towns and villages in Limburg (Netherlands)",
     "linkaiciai": "no article within 40 km, tried Linkaičiai; Linkaičiai, Lithuania; search: Šiauliai Ghetto (Šiauliai Ghetto, title does not match); search: Radviliškis–Daugavpils Railway; search: List of military headstamps",
@@ -13526,6 +13852,7 @@
     "newtown": "no article within 40 km, tried Newtown (Newtown, no coordinates, disambiguation page); Newtown, United Kingdom; search: Newtown; search: New York City; search: Racism in the United Kingdom",
     "nicolet-national-forest": "no article within 40 km, tried Nicolet National Forest (Chequamegon–Nicolet National Forest, no coordinates); Nicolet National Forest, United States; search: Chequamegon–Nicolet National Forest; search: List of national forests of the United States; search: Pisgah National Forest",
     "nisramont": "no article within 40 km, tried Nisramont; Nisramont, Belgium; search: La Roche-en-Ardenne (La Roche-en-Ardenne, title does not match); search: Ourthe; search: 51st (Highland) Division",
+    "nivice-bubar": "no article within 40 km, tried Nivicë-Bubar; Nivicë-Bubar, Albania; Nivicëbubar; search: Islamization of Albania; search: Eastern Orthodoxy in Albania; search: Himarë (Himarë, title does not match)",
     "noceda-de-cabrera": "no article within 40 km, tried Noceda de Cabrera; Noceda de Cabrera, Spain; search: Luis María de Llauder y de Dalmases; search: Province of León; search: List of people from the Dominican Republic",
     "nordegg": "no article within 40 km, tried Nordegg (Nordegg, 59 km away); Nordegg, Canada; search: Nordegg; search: Martin Nordegg; search: List of postal codes of Canada: T",
     "novo-selo": "no article within 40 km, tried Novo Selo (Novo Selo, no coordinates, disambiguation page); Novo Selo, Bulgaria (Novo Selo, Vidin Province, 240 km away); search: Novo Selo-Petrich; search: Novo Selo Municipality, Bulgaria; search: Vidin Province",
@@ -13534,17 +13861,21 @@
     "ono": "no article within 40 km, tried Ono (Ono, no coordinates, disambiguation page); Ono, Japan (Ono, Hyōgo, 580 km away); search: Jiro Ono; search: Masanosuke Ono; search: Yoko Ono",
     "ono-fukui": "no article within 40 km, tried Ono (Ono, no coordinates, disambiguation page); Ono, Japan (Ono, Hyōgo, 190 km away); search: Jiro Ono; search: Yoko Ono; search: Masanosuke Ono",
     "ora": "no article within 40 km, tried Ora (Ora, no coordinates, disambiguation page); Ora, Japan; search: Rita Ora; search: Ora (Rita Ora album); search: Phoenix (Rita Ora album)",
+    "orashac": "no article within 40 km, tried Orašac (Orašac, no coordinates, disambiguation page); Orašac, North Macedonia; search: Kumanovo Municipality (Kumanovo Municipality, title does not match); search: Matejče Monastery; search: Church of St. Nicholas, Kumanovo (Church of St. Nicholas, Kumanovo, title does not match)",
     "orroroo": "no article within 40 km, tried Orroroo (Orroroo, no coordinates, disambiguation page); Orroroo, Australia; search: List of libraries in South Australia; search: List of places in South Australia by population; search: List of cities and towns in South Australia",
     "osikovitsa": "no article within 40 km, tried Osikovitsa; Osikovitsa, Bulgaria; search: I-3 road (Bulgaria)",
     "ottendorf-gaedheim": "no article within 40 km, tried Ottendorf (Ottendorf, no coordinates, disambiguation page); Ottendorf, Germany; search: List of dialling codes in Germany; search: Gaildorf; search: Ottendorf an der Rittschein",
     "paco-de-sousa": "no article within 40 km, tried Paço de Sousa; Paço de Sousa, Portugal; search: F.C. Paços de Ferreira; search: Paredes, Portugal (Paredes, Portugal, title does not match); search: Paços de Ferreira (Paços de Ferreira, title does not match)",
     "pagramantis-regional-park": "no article within 40 km, tried Pagramantis Regional Park; Pagramantis Regional Park, Lithuania; search: List of regional parks of Lithuania",
     "palmar": "no article within 40 km, tried Palmar (Palmar, no coordinates, disambiguation page); Palmar, Colombia; search: List of cities and towns in Colombia; search: 2026 Colombia earthquake; search: Colombia",
+    "paulesti": "no article within 40 km, tried Păulești (Păulești, no coordinates, disambiguation page); Păulești, Moldova; search: List of localities in Moldova; search: Păulești, Călărași; search: Călărași, Moldova (Călărași, Moldova, title does not match)",
     "peesten": "no article within 40 km, tried Peesten; Peesten, Germany",
+    "peladhi": "no article within 40 km, tried Peladhi; Peladhi, Albania",
     "pesselieres": "no article within 40 km, tried Pesselieres; Pesselieres, France; search: Charles IX's grand tour of France; search: List of castles in the Centre-Val de Loire region",
     "petkovo-smolyan": "no article within 40 km, tried Petkovo; Petkovo, Bulgaria; search: Smolyan (Smolyan, title does not match)",
     "petrovice": "no article within 40 km, tried Petrovice (Petrovice, no coordinates, disambiguation page); Petrovice, Czech Republic; search: List of cities and towns in the Czech Republic; search: List of municipalities in the Czech Republic; search: Petrovice (Prague)",
     "peucang-island": "no article within 40 km, tried Peucang Island; Peucang Island, Indonesia; search: List of beaches in Indonesia; search: Ujung Kulon National Park (Ujung Kulon National Park, title does not match)",
+    "piraj": "no article within 40 km, tried Piraj; Piraj, Albania; search: Zadrima (Zadrima, title does not match); search: List of the oldest people by country",
     "pirangi": "no article within 40 km, tried Pirangi (Pirangi, 2225 km away); Pirangi, Brazil; search: Pirangi; search: São Paulo; search: French invasions of Brazil",
     "plauginiai-forest": "no article within 40 km, tried Plauginiai Forest; Plauginiai Forest, Lithuania",
     "ploksciai": "no article within 40 km, tried Plokščiai; Plokščiai, Lithuania; search: Plokštinė missile base; search: Elderships of Lithuania; search: 1935 Suvalkija farmers' strike",
@@ -13633,8 +13964,10 @@
     "xhoris": "no article within 40 km, tried Xhoris; Xhoris, Belgium; search: List of castles and châteaux in Belgium; search: Theroigne de Mericourt; search: List of former municipalities in Wallonia",
     "yeongdong": "no article within 40 km, tried Yeongdong (Yeongdong, no coordinates, disambiguation page); Yeongdong, South Korea; search: Yeongdong (region); search: Demographics of South Korea; search: Regions of Korea",
     "zadeikoniai": "no article within 40 km, tried Žadeikoniai; Žadeikoniai, Lithuania",
+    "zahorna": "no article within 40 km, tried Zahorna (Zahorna, no coordinates, disambiguation page); Zahorna, Moldova",
     "zalgiriai": "no article within 40 km, tried Žalgiriai; Žalgiriai, Lithuania; search: List of schools in Lithuania; search: Vincas Pietaris",
     "zarzecze": "no article within 40 km, tried Zarzecze (Zarzecze, no coordinates, disambiguation page); Zarzecze, Poland; search: Zarzecze; search: Zarzecze, Katowice; search: LGBT-free zone",
+    "zharkent": "no article within 40 km, tried Zharkent (Jarkent, no coordinates); Zharkent, Kazakhstan",
     "ziar": "no article within 40 km, tried Žiar (Žiar, no coordinates, disambiguation page); Žiar, Slovakia; search: Žiar nad Hronom; search: List of cities and towns in Slovakia; search: Mestský štadión Žiar nad Hronom",
     "zlatolist": "no article within 40 km, tried Zlatolist (Zlatolist, no coordinates, disambiguation page); Zlatolist, Bulgaria; search: Krumovgrad; search: Sandanski (Sandanski, title does not match); search: Pettus Glacier",
     "zwieslerwaldhaus": "no article within 40 km, tried Zwieslerwaldhaus; Zwieslerwaldhaus, Germany"
