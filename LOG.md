@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 reader judge (20:00 UTC): nothing to judge, Amsterdam still waits for its photograph
+
+- **Nothing changed in the product; this run did nothing useful beyond checking.**
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam" (pin placed by hand, so it needs its photograph to go live). Storage still answers HTTP 400, now about six hours after it was sent, so it is not judged blind. **For Hidde**: this is no longer an upload still under way; a session should find out why the app's photograph never reached storage.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits, tips or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**
