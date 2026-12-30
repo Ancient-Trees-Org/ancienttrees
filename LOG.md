@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 reader judge: the Westbourne Douglas fir held, Amsterdam still has no photograph
+
+- **Nothing changed in the product.**
+- **Held `not_special`**: "Douglas Fir in Bournemouth" (lead d6809b1b). It comes from the same sender as the Corsican grove held earlier today. It stands on the same strip behind lock-up garages, 35 m away, and was photographed in mist from the same flats. It is a tall fir, but ordinary for a mature Douglas fir among Bournemouth's wooded streets. The sender's own words say the strip has no way in. No mail. It is a judgement call, so it is on his inspect page; a yes there puts it live.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". Storage still answers HTTP 400 for its photograph, so it stays unjudged rather than judged blind. The earlier For-Hidde line about the app's upload path stands.
+- Nothing open in copyright notices, reports, note checks, reader edits, new notes, feedback or readers' words. The backlog was empty at the start and at the end. Preflight 0 problems, qa source clean, i18ncheck clean.
+
 ## 2026-12-30 reader judge: the Acton Park chestnut has its first photograph
 
 - **The Acton Park Sweet Chestnut (Wrexham)** now has a lead photograph, a reader's winter shot of the whole tree. Its pin moved 29 m to their phone's fix and is now confirmed. Someone walking a dog is small at the edge, so the photo is marked `people_shown`.

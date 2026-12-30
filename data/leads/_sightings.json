@@ -27623,9 +27623,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "held",
+   "why": "LOOKED 2026-12-30 (not_special): a tall conifer, likely the Douglas fir it is sent as, beside a second tall conifer, seen in mist from a block of flats over lock-up garage roofs. It stands on the same strip as the four Corsican pines of lead fbba6c29 (35 m off, same sender, also seen from the flats), a strip the sender's own words say has no way in. Tall, but of ordinary size for a mature Douglas fir in Bournemouth's wooded streets; nothing in the photograph sets this trunk apart from its neighbours, and nobody can walk to it.",
+   "seen": "2026-12-30",
+   "hold": "not_special",
+   "judged": "2026-12-30"
   }
  ]
 }
