@@ -7433,6 +7433,22 @@
     "species": null
    }
   },
+  "c0a9853c-9b7c-4c40-af0d-0952de76ddbd": {
+   "seen_at": "2026-12-30T01:10:38",
+   "tree": "melbourne/mel_030",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -37.831308,
+    "lng": 144.98056,
+    "months": [
+     12
+    ],
+    "name": "The Leaning Fig over the Boardwalk",
+    "note": null,
+    "species": null
+   }
+  },
   "c1046494-aeff-40b3-81da-d0f3fc7ac3e4": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "chiang-mai/cnx_002",
