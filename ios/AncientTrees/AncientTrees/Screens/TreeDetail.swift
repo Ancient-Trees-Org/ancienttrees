@@ -125,7 +125,6 @@ struct TreeDetail: View {
     @State private var geocodedPlace: String?
     /// Its country, for the share card's place line only.
     @State private var geocodedCountry: String?
-    @State private var confirmingDiscard = false
     /// The name of the tree just saved, while its confirmation sheet shows.
     /// It was a "Tree saved" HUD for a second and a half (DoneHUD.swift), over
     /// a page that barely changes, and Hidde did not see a confirmation at all
@@ -133,8 +132,6 @@ struct TreeDetail: View {
     /// have some confirmation in between"). Now the same moment collecting one
     /// of ours gets: CollectSheet's "You found" sheet, icon, title, one line,
     /// Done, and you are on your tree.
-    @State private var savedName: String?
-    @State private var shareAfterSave = false
     @State private var extraCamera = false
     @State private var extraLibrary = false
     @State private var photoCamera = false
@@ -142,8 +139,6 @@ struct TreeDetail: View {
     @State private var photoRefused: Permission?
     @State private var pendingShot: UIImage?
     @State private var pendingPicked: LibraryPicker.Picked?
-    /// "Merge with another tree" from the ⋯ menu (MergeChooser).
-    @State private var merging = false
     // NOTES FROM VISITORS (2026-10-24, Kit/TreeNotes.swift): the list, the
     // sheet that writes one, and the sign-in it asks for first.
     @State private var notes = TreeNotes()
@@ -163,8 +158,7 @@ struct TreeDetail: View {
     @State private var translation = ContentTranslation()
     @Environment(Profiles.self) private var profiles
 
-    /// The live record, so a draft that is saved on this page turns into a
-    /// saved tree on this page without being opened again.
+    /// The live record, so an edit shows at once.
     private var live: Sightings.Sighting? {
         mine.flatMap { m in sightings.all.first { $0.id == m.id } ?? m }
     }
@@ -180,43 +174,7 @@ struct TreeDetail: View {
     }
     /// The row Edit tree opens: your own page's, or your tree on ours.
     private var editable: Sightings.Sighting? { live ?? ownRow }
-    /// A tree still being added (Sightings.Sighting.draft): Save at the foot,
-    /// no "added" status yet, and leaving asks first.
-    private var isDraft: Bool { live?.draft == true }
-    /// "I'm not sure which" (Hidde, 2026-12-01: "dan moet je gewoon doorgaan met
-    /// de flow"): the draft page with the shortlist on top and Send at the foot.
-    private var isUnsure: Bool { isDraft && live?.isUnsure == true }
-    private var unsureAmong: [Tree] { (live?.unsureOf ?? []).compactMap { catalogue.tree($0) } }
-    @State private var sentUnsure = false
-    /// What is being typed on a tree still being added (DraftFields).
-    @State private var entry = DraftEntry()
-
-    /// Send on the unsure page: the photograph and what was added go to your
-    /// log as before (no tree named, nothing ticked), and the "could not tell
-    /// which tree" report carries the shortlist and their line beside it, from
-    /// "app:collect-unsure" as it always came (Android's Collector.saveUnsure).
-    private func sendUnsure() {
-        entry.commit(to: sightings)
-        guard let m = live, let s = sightings.commit(m.id) else { return }
-        let among = unsureAmong
-        let city = catalogue.nearest(to: s.lat, s.lng, limit: 1, withinKm: 30).first?.tree.city ?? ""
-        sentUnsure = true
-        Task {
-            var d = Submission.Draft()
-            d.kind = .correction
-            d.tree = s.id.uuidString
-            d.city = city
-            d.locationHint = String(format: "%.5f, %.5f (%@)", s.lat, s.lng, s.fixNote ?? "")
-            let apart = s.note.trimmingCharacters(in: .whitespacesAndNewlines)
-            d.why = "could not tell which tree: "
-                + among.map { "\($0.name) (\($0.id))" }.joined(separator: "; ")
-                + (apart.isEmpty ? "" : "\nTells it apart: \(apart)")
-            _ = await Submission.send(d, from: "app:collect-unsure",
-                                      token: await account.freshToken())
-        }
-    }
-
-    /// The link and the card, for the button at the foot and the sheet after Save.
+    /// The link and the card, for the button at the foot.
     private func shareMine() {
         guard let m = live ?? mine, !preparing else { return }
         preparing = true
@@ -228,14 +186,6 @@ struct TreeDetail: View {
                 photo: sightings.thumbnail(m, maxPixel: 1600), name: tree.name,
                 place: minePlaceLine, species: tree.species)])
         }
-    }
-
-    private func saveDraft() {
-        entry.commit(to: sightings)
-        guard let m = live, let s = sightings.commit(m.id) else { return }
-        savedName = s.name
-        let city = catalogue.nearest(to: s.lat, s.lng, limit: 1, withinKm: 30).first?.tree.city
-        Task { await Submission.offer(s, city: city, account: account, sightings: sightings) }
     }
 
     /// How far the white page lies over the picture's foot.
@@ -305,7 +255,7 @@ struct TreeDetail: View {
                     // instantiating the page's one huge nested view type). AnyView around
                     // each section keeps that type shallow. TreeDetailDepthTests.
                     AnyView(photographerLine)
-                    if !isDraft || isUnsure { AnyView(header) }
+                    AnyView(header)
                     // THE CONFIRMATION, WHERE YOU LAND (Hidde, 2026-09-01: "ook
                     // krijg je geen bevestiging dat iets is opgeslagen"). It
                     // sat under the story, which is below the fold on every
@@ -320,7 +270,7 @@ struct TreeDetail: View {
                     // A toast alone would not do: it leaves no trace, and
                     // somebody opening this page an hour later has no way to
                     // ask what happened to their tree.
-                    if mine != nil && !isDraft { AnyView(mineStatus) }
+                    if mine != nil { AnyView(mineStatus) }
                     if mine == nil && suggestionPending { AnyView(suggestionCard) }
                     // ONE BLOCK, because it answers one question: what a
                     // person needs to know before setting off (2026-09-04,
@@ -336,7 +286,7 @@ struct TreeDetail: View {
                     // own blue rather than gold: gold means paid-by-us
                     // everywhere in this app, and sharing it made a garden's
                     // entrance fee read as one of our own tiers (2026-08-25).
-                    if mine == nil { AnyView(facts) } else if isDraft { AnyView(draftFields) } else { AnyView(ownFacts) }
+                    if mine == nil { AnyView(facts) } else { AnyView(ownFacts) }
                     }
                     .task(id: tree.id + (account.session?.userId ?? "") + (pageShown ? "+" : "")) {
                         guard pageShown else { return }
@@ -370,8 +320,8 @@ struct TreeDetail: View {
                     // worth the visit is a question to nobody, and the access
                     // and transport lines are ours to research, not blanks for
                     // you to fill about a tree you already stood at.
-                    if mine == nil || (!isDraft && !tree.story.isEmpty) { AnyView(story) }
-                    if mine != nil, !isDraft { AnyView(morePhotosRow) }
+                    if mine == nil || !tree.story.isEmpty { AnyView(story) }
+                    if mine != nil { AnyView(morePhotosRow) }
                     // THE ORDER OF THE REFERENCES (2026-10-24, AllTrails,
                     // Google Maps, komoot): the practical rows before the
                     // contributions, the contributions before the sources.
@@ -441,58 +391,25 @@ struct TreeDetail: View {
             // buttons floating on it; the white band above our photo was the
             // navigation bar's own area doing nothing.
             .ignoresSafeArea(edges: .top)
-            // A field you typed in lets go as you scroll on (DraftFields; the
+            // A field you typed in lets go as you scroll on (the
             // number pad has no Return).
             .scrollDismissesKeyboard(.interactively)
             .modifier(HeroBarBackground()))
             AnyView(actionBar
                 // The snackbar ("Added to Want to visit") stands on this bar.
                 .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { barHeight = $0 }
-                .preference(key: SnackLift.self, value: barHeight)
-                // On the bar and not on the page: the page already carries the
-                // Remove dialog, and SwiftUI shows only one dialog per view, so
-                // a second one there never appeared (2026-09-26). An alert,
-                // because iOS 26 draws a dialog as a popover from its anchor
-                // and drops the cancel button with it.
-                .sheet(isPresented: $confirmingDiscard) {
-                    BrandSheet(
-                        title: String(localized: "Discard this tree?"),
-                        message: String(localized: "You will lose the photograph and what you have filled in."),
-                        buttons: [
-                            .destructive(String(localized: "Discard"), id: "discard-confirm") {
-                                confirmingDiscard = false
-                                if let m = live { sightings.remove(m.id) }
-                                leave()
-                            },
-                            .secondary(String(localized: "Keep editing"), id: "draft-keep-editing") { confirmingDiscard = false },
-                        ])
-                })
+                .preference(key: SnackLift.self, value: barHeight))
         }
         .brandGround()
         // ITS OWN BUTTONS ON THE MAP (TreeRise): back, share and report ride
         // the page up out of the card, drawn by the layer above the page.
         .onAppear {
-            if let close = sheetClose, !isDraft { cardRise?.bar = AnyView(riseBar(close)) }
+            if let close = sheetClose { cardRise?.bar = AnyView(riseBar(close)) }
         }
         // The name renders once, in the body's own heading; a second copy in
         // the bar was the "title twice" mess from the findings list.
         .navigationTitle("")
         .navigationBarTitleDisplayMode(.inline)
-        // A draft asks before it is thrown away, so the system back (and its
-        // swipe) gives way to one that asks.
-        .navigationBarBackButtonHidden(isDraft)
-        .toolbar {
-            if isDraft {
-                ToolbarItem(placement: .topBarLeading) {
-                    Button { confirmingDiscard = true } label: {
-                        Image(systemName: "chevron.left")
-                    }
-                    .accessibilityLabel("Back")
-                    .accessibilityIdentifier("draft-back")
-
-                }
-            }
-        }
         .fullScreenCover(isPresented: $photoCamera, onDismiss: openFlowWithPhoto) {
             CameraPicker { image in pendingShot = image }.ignoresSafeArea()
         }
@@ -597,81 +514,18 @@ struct TreeDetail: View {
                     .accessibilityLabel("Report a problem")
                 }
             } else {
-                // AN ELLIPSIS, TOP RIGHT, which he asked me to check rather
-                // than assume (Hidde, 2026-08-25: "is het niet meer conventie om
-                // 3 puntjes rechtsboven te doen en dan allerlei aanpas en
-                // verwijder opties te geven? not sure check it please").
-                //
-                // It is. Photos, Notes, Files and Apple Maps all keep "what else
-                // can I do to this thing" behind `ellipsis.circle` in the
-                // navigation bar, and all of them put the destructive item last
-                // and marked, behind a confirmation. So this is that menu and
-                // nothing invented: the three fields you can fill, then Remove.
-                //
-                // Removing was not possible at all before this. A tree you added
-                // could be edited and never taken back, which for a photograph
-                // of your own garden is the wrong way round.
-                if !isDraft {
+                // THE PENCIL, straight to Edit tree (Hidde, 2026-12-30: "die merge
+                // trees te veel aandacht"): with Merge moved in there the menu held
+                // one line, and a menu of one is a tap for nothing.
                 ToolbarItem(placement: .topBarTrailing) {
-                    Menu {
-                        mineMenuItems
-                    } label: {
-                        Image(systemName: "ellipsis.circle")
+                    Button { editingTree = true } label: {
+                        Image(systemName: "pencil")
                             .font(.system(size: 17, weight: .semibold))
                     }
-                    .accessibilityIdentifier("mine-menu")
-                    .accessibilityLabel("More")
-                }
+                    .accessibilityIdentifier("mine-edit")
+                    .accessibilityLabel("Edit tree")
                 }
             }
-        }
-        .sheet(isPresented: Binding(get: { savedName != nil }, set: { if !$0 { savedName = nil } }), onDismiss: {
-            // The system share sheet, once this one is gone; without it, the question
-            // about hearing when this tree is on the map (Kit/Push.swift Why).
-            if shareAfterSave { shareAfterSave = false; shareMine() }
-            else { Push.shared.did(.added, tree.shownName) }
-        }) {
-            BrandSheet(
-                // The name under the title, not in it: a tree not yet named
-                // is "A tree in Amsterdam", and "You added A tree in
-                // Amsterdam" reads wrong. No "with your photograph": a tree
-                // can be saved without one.
-                // "Saved", the word on the button just pressed, and Done in green:
-                // with Share there a reader thought sharing was the saving (Hidde, 2026-12-29).
-                title: String(localized: "Your tree is saved"),
-                buttons: [.primary(String(localized: "Done"), id: "saved-done") { savedName = nil },
-                          .secondary(String(localized: "Share your tree"), "square.and.arrow.up", id: "saved-share") { shareAfterSave = true; savedName = nil }],
-                // WHAT HAPPENS NEXT (Hidde, 2026-12-14, his words chosen from
-                // three: the Perth ambassador thought her tree had gone). Ink,
-                // not the name's grey, so it reads as the sentence it is.
-                extra: {
-                    if let m = mine {
-                        Image(uiImage: ShareCard.render(photo: sightings.thumbnail(m, maxPixel: 1600), name: tree.name,
-                                                        place: minePlaceLine, species: tree.species))
-                            .resizable().scaledToFit()
-                            // Smaller on a short screen, so Done stays in sight.
-                            .frame(height: pageSize.height < 700 ? 220 : 330)
-                            .clipShape(.rect(cornerRadius: 18))
-                            .shadow(color: .black.opacity(0.18), radius: 14, y: 6)
-                            .padding(.top, 18)
-                    }
-                    Text(String(localized: "We'll look into its species, age and story. If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way."))
-                        .font(.system(size: 15))
-                        .foregroundStyle(Brand.ink)
-                        .multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .padding(.top, 14)
-                        .accessibilityIdentifier("saved-next")
-                })
-        }
-        // AFTER SEND on the unsure page: the thank-you it always had, and Done
-        // closes the page (nothing was added to your trees as a tree of yours).
-        .sheet(isPresented: $sentUnsure, onDismiss: { leave() }) {
-            BrandSheet(
-                icon: "paperplane.fill",
-                title: String(localized: "Thank you, that helps"),
-                message: String(localized: "We will work out which tree it is from your photograph, and your log will show it once we know."),
-                buttons: [.primary(String(localized: "Done"), id: "collect-unsure-done") { sentUnsure = false }])
         }
         .fullScreenCover(isPresented: $showingPhoto) {
             if let p = tree.photo {
@@ -749,16 +603,13 @@ struct TreeDetail: View {
                 EditTree(sighting: m, catalogue: catalogue, nearbySpecies: nearbySpecies, onRemove: {
                     sightings.remove(m.id)
                     leave()
-                }, published: mine == nil ? tree : nil, onSuggested: suggested, startAt: editAt)
+                }, published: mine == nil ? tree : nil, onSuggested: suggested,
+                // Not on an approved tree, which is ours by then, nor on one
+                // already folded into ours.
+                onMerge: live != nil && m.treeId == nil && m.status != .published && !m.isUnsure ? { merge(m, into: $0) } : nil,
+                startAt: editAt)
                 .environment(sightings)
                 .environment(account)
-            }
-        }
-        .sheet(isPresented: $merging) {
-            if let m = live {
-                MergeChooser(catalogue: catalogue, origin: (m.lat, m.lng)) { t in
-                    merge(m, into: t)
-                }
             }
         }
         .sheet(isPresented: $choosingSpecies) {
@@ -1244,8 +1095,6 @@ struct TreeDetail: View {
     }
 
     private var heroHeight: CGFloat {
-        // Shorter while you add, so every line below it is in view.
-        if isDraft { return min(220, max(170, pageSize.height * 0.26)) }
         guard pageSize.width > 0, let r = heroFrame, r > 0 else { return 300 }
         return min(pageSize.width / CGFloat(r), pageSize.height * 0.6).rounded()
     }
@@ -1381,51 +1230,11 @@ struct TreeDetail: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: 8) {
-            // "I'M NOT SURE WHICH" (Hidde, 2026-12-01; Android's DraftTree): no
-            // name to give, so the title says what this is and the shortlist
-            // stands where the place line would.
-            Text(isUnsure ? String(localized: "Not sure which") : (tree.titles?[SpeciesShown.language] != nil ? tree.shownName : translation.shown(tree.name)))
+            Text(tree.titles?[SpeciesShown.language] != nil ? tree.shownName : translation.shown(tree.name))
                 .font(.brand(30, .bold, relativeTo: .largeTitle))
                 .foregroundStyle(Brand.ink)
-            if isUnsure { unsureCard } else if !isDraft { summaryLine }
+            summaryLine
         }
-    }
-
-    /// "You weren't sure which of these it is": the trees from the list you came
-    /// from, each with its photo or its species mark. Nothing in it is a button:
-    /// which trunk it is, we work out (drafts/design-2026-12-01-which-tree, C).
-    private var unsureCard: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            Text("You weren't sure which of these it is")
-                .font(.brand(16, .bold)).foregroundStyle(Brand.ink)
-            Text("We'll work it out from your photo.")
-                .font(.system(size: 14)).foregroundStyle(Brand.inkSoft)
-                .padding(.top, 2).padding(.bottom, 6)
-            ForEach(Array(unsureAmong.enumerated()), id: \.element.id) { i, t in
-                if i > 0 { Divider() }
-                HStack(spacing: 10) {
-                    Group {
-                        if let p = t.photo, let url = p.card {
-                            TreePhoto(url: url) { Brand.surfaceMuted }
-                        } else {
-                            SpeciesMark(species: t.commonName, color: Brand.moss)
-                        }
-                    }
-                    .frame(width: 36, height: 36)
-                    .background(Brand.surfaceMuted)
-                    .clipShape(.rect(cornerRadius: 8))
-                    Text(t.shownName)
-                        .font(.brand(15, .bold)).foregroundStyle(Brand.ink)
-                        .lineLimit(2)
-                }
-                .frame(minHeight: 48)
-            }
-        }
-        .padding(.horizontal, 16).padding(.vertical, 12)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline, lineWidth: 1))
-        .accessibilityElement(children: .combine)
-        .accessibilityIdentifier("unsure-card")
     }
 
     /// ONE SMALL LINE OF LINKS under the name, which is how AllTrails opens a
@@ -1897,18 +1706,6 @@ struct TreeDetail: View {
         }
         .frame(minHeight: 54)
         .contentShape(.rect)
-    }
-
-    @ViewBuilder private var draftFields: some View {
-        if let m = live {
-            let extras = sightings.extraImages(m)
-            DraftFields(entry: entry, sighting: m, unsure: isUnsure,
-                        photos: [sightings.thumbnail(m, maxPixel: 600), sightings.signImage(m)].compactMap { $0 } + extras,
-                        room: extras.count < Sightings.maxExtras,
-                        onSpecies: { choosingSpecies = true }, onPin: { placing = true },
-                        onCamera: { if CameraPicker.isRefused { photoRefused = .camera } else { extraCamera = true } },
-                        onLibrary: { extraLibrary = true })
-        }
     }
 
     private var factsBlock: some View {
@@ -2396,8 +2193,7 @@ struct TreeDetail: View {
             // WHY GO is gone from both surfaces (2026-09-12). It printed a
             // compression of the story's own opening directly above the story.
             if tree.story.isEmpty, mine != nil {
-                blank(isUnsure ? String(localized: "Anything that tells it apart?")
-                               : String(localized: "What makes this tree special?"), .story)
+                blank(String(localized: "What makes this tree special?"), .story)
             } else {
                 // WHOLE UP TO 150 WORDS, past that five lines (StoryFold;
                 // Hidde, 2026-12-22, as on the website). A short story never
@@ -2646,7 +2442,7 @@ struct TreeDetail: View {
         return Sightings.pending(m, seen: ours?.seen)
     }
 
-    /// MERGING A TREE OF YOURS INTO ONE OF OURS, from the ⋯ menu
+    /// MERGING A TREE OF YOURS INTO ONE OF OURS, from Edit tree
     /// (MergeChooser). It was a box on the page itself for a day (2026-10-18)
     /// and Hidde called it "hell intrusive flow for how rare it is"
     /// (2026-10-19); the menu is Google Maps' place for a duplicate. Instant,
@@ -3328,30 +3124,6 @@ struct TreeDetail: View {
         }
     }
 
-    @ViewBuilder private var mineMenuItems: some View {
-                    // ONE EDIT TREE (Hidde, 2026-11-30: "edit tree, en dat
-                    // je dan alles kan aanpassen, in plaats van dat je alle
-                    // opties onder die drie puntjes doet"): iNaturalist's
-                    // Edit Observation, Polarsteps' Edit step, AllTrails'
-                    // Edit activity. The five field lines and Remove moved
-                    // into it (Screens/EditTree.swift).
-                    Button { editingTree = true } label: {
-                        Label("Edit tree", systemImage: "pencil")
-                    }
-                    .accessibilityIdentifier("mine-menu-edit")
-                    // "Stop sharing the link" left this menu on 2026-10-30
-                    // (Hidde: "Deze functie begrijp ik niet; die zou ik
-                    // liever niet hebben"). Removing the tree still takes
-                    // its link down.
-                    // Not on an approved tree, which is ours by then,
-                    // nor on one already folded into ours.
-                    if let m = live, m.treeId == nil, m.status != .published, !isUnsure {
-                        Button { merging = true } label: {
-                            Label("Merge with another tree", systemImage: "arrow.triangle.merge")
-                        }
-                    }
-    }
-
     @ViewBuilder private var oursMenuItems: some View {
         // SUGGEST AN EDIT, first (Hidde, 2026-11-30): Google Maps',
         // komoot's and AllTrails' word for changing a place
@@ -3403,16 +3175,17 @@ struct TreeDetail: View {
             .accessibilityIdentifier("pin-page-back")
             Spacer()
             if mine != nil {
-                // Yours: the ellipsis with Edit tree, as the pushed page has.
-                Menu { mineMenuItems } label: {
-                    Image(systemName: "ellipsis")
+                // Yours: the pencil to Edit tree, as the pushed page has.
+                Button { editingTree = true } label: {
+                    Image(systemName: "pencil")
                         .font(.system(size: 17, weight: .semibold))
                         .frame(width: 44, height: 44)
                         .riseGlass(.circle)
                         .contentShape(.circle)
                 }
-                .accessibilityIdentifier("mine-menu")
-                .accessibilityLabel("More")
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("mine-edit")
+                .accessibilityLabel("Edit tree")
             } else {
             HStack(spacing: 0) {
                 ShareLink(item: Shared.tag(URL(string: "https://ancienttrees.app" + tree.url)!, from: "tree"),
@@ -3702,7 +3475,7 @@ struct TreeDetail: View {
     }
 
     @ViewBuilder private var actionBar: some View {
-        if mine == nil, !isDraft { floatingBar } else { ownBar }
+        if mine == nil { floatingBar } else { ownBar }
     }
 
     private var floatingBar: some View {
@@ -3771,26 +3544,7 @@ struct TreeDetail: View {
             // which is what Apple Maps does on a place with several actions and
             // no single primary one. See CONVENTIONS.md, "Landing after you
             // have added something".
-            if isUnsure {
-                // SEND, when you were not sure which of ours it is: nothing is
-                // added to your trees, so the act is sending it to us.
-                Button { sendUnsure() } label: {
-                    Label("Send", systemImage: "paperplane.fill")
-                        .lineLimit(1)
-                }
-                .buttonStyle(BrandButtonStyle())
-                .accessibilityIdentifier("draft-save")
-            } else if isDraft {
-                // SAVE, on a tree still being added (Hidde, 2026-09-26: the
-                // form before this page asked the same things, so the page is
-                // the form). After it the page stays and this becomes Share.
-                Button { saveDraft() } label: {
-                    Label("Save tree", systemImage: "checkmark")
-                        .lineLimit(1)
-                }
-                .buttonStyle(BrandButtonStyle())
-                .accessibilityIdentifier("draft-save")
-            } else if mine != nil {
+            if mine != nil {
                 // ONE ACTION, AND IT IS SHARE (Hidde, 2026-09-01: "all cta's
                 // below dont make sense, i think the only thing that makes
                 // sense below is a share button for people to share their tree

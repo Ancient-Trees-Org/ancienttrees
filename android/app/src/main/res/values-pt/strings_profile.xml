@@ -23,7 +23,10 @@
     <string name="signin_again">Enviar outro email</string>
     <string name="signin_check_sent_to">Toca no link mágico do email que enviámos para %1$s.</string>
     <string name="signin_check_sent_again">Enviámos um novo email para %1$s. Toca no link mágico do mais recente.</string>
-    <string name="signin_or_code">Ou escreve o código do email</string>
+    <string name="signin_use_code">Usar o código</string>
+    <string name="signin_code_title">Escreve o código</string>
+    <string name="signin_code_sub">Está no email que enviámos para %1$s.</string>
+    <string name="signin_use_link">Usar o link mágico</string>
     <string name="signin_check_spam">Não o encontras? Vê na pasta de spam.</string>
     <string name="signin_suggest">Querias dizer %1$s?</string>
     <string name="signin_change">Usar outro endereço</string>

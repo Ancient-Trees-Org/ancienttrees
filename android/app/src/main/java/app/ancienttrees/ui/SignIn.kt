@@ -462,6 +462,9 @@ internal fun CheckYourEmail(account: Account, to: String) {
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
     var code by remember(to) { mutableStateOf("") }
+    // "Use the code instead" was tapped: the code's own step (SignIn.swift codeOpen).
+    var codeOpen by remember(to) { mutableStateOf(false) }
+    val codeFocus = remember { androidx.compose.ui.focus.FocusRequester() }
     var checking by remember { mutableStateOf(false) }
     val context = androidx.compose.ui.platform.LocalContext.current
     val mail = remember(to) { mailApp(context, to) }
@@ -489,13 +492,13 @@ internal fun CheckYourEmail(account: Account, to: String) {
         SheetIconTile(Sym.MailFill)
         Spacer(Modifier.height(8.dp))
         Text(
-            stringResource(R.string.signin_check_title), fontFamily = BrandFace, fontWeight = FontWeight.Bold,
+            stringResource(if (codeOpen) R.string.signin_code_title else R.string.signin_check_title), fontFamily = BrandFace, fontWeight = FontWeight.Bold,
             fontSize = 26.sp, lineHeight = 31.sp, color = brand.ink, textAlign = TextAlign.Center, style = headlineStyle(),
         )
         // THE WHOLE ADDRESS (SignIn.swift, 2026-11-16): a typo before the @
         // only the person can catch, if the step names where the link went.
         val sentTo = stringResource(
-            if (account.mailedAgain(to)) R.string.signin_check_sent_again else R.string.signin_check_sent_to, to)
+            if (codeOpen) R.string.signin_code_sub else if (account.mailedAgain(to)) R.string.signin_check_sent_again else R.string.signin_check_sent_to, to)
         val at = sentTo.indexOf(to)
         Text(
             buildAnnotatedString {
@@ -504,80 +507,92 @@ internal fun CheckYourEmail(account: Account, to: String) {
             },
             fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
         )
-        // Where a link that is not in the inbox usually is (Hidde, 2026-11-20).
-        Text(stringResource(R.string.signin_check_spam), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center)
     }
-    // THE LINK LEADS, THE CODE IS THE SPARE (SignIn.swift; Hidde, 2026-12-30): the button
-    // to the mail app first, the field small under it, no keyboard until it is tapped.
-    mail?.let { (label, open) ->
+    // ONE WAY IN AT A TIME (SignIn.swift; Hidde, 2026-12-30): the way to the mail stands
+    // alone, and the code opens its own step from a line of text.
+    if (codeOpen) {
+        LaunchedEffect(Unit) { runCatching { codeFocus.requestFocus() } }
+        // The eight digits, centred and large (SignIn.swift: title2, monospaced
+        // digits, semibold, a capsule on the muted surface); the eighth digit sends.
+        BasicTextField(
+            value = code,
+            onValueChange = { new ->
+                val digits = new.filter(Char::isDigit).take(AppSwitches.codeLength)
+                // A ninth digit changes nothing, so it sends nothing.
+                val changed = digits != code
+                if (!checking) code = digits
+                if (changed && digits.length == AppSwitches.codeLength) submit()
+            },
+            singleLine = true,
+            textStyle = sfStyle(fontSize = 22.sp, color = brand.ink).copy(
+                fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center,
+                fontFeatureSettings = "tnum", letterSpacing = 2.sp,
+            ),
+            cursorBrush = SolidColor(brand.moss),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword, imeAction = ImeAction.Go, autoCorrectEnabled = false),
+            keyboardActions = KeyboardActions(onGo = { submit() }),
+            modifier = Modifier.fillMaxWidth().focusRequester(codeFocus).testTag("signin-code-field"),
+            decorationBox = { inner ->
+                Box(
+                    Modifier.fillMaxWidth().height(56.dp).background(brand.surfaceMuted, RoundedCornerShape(50)).padding(horizontal = 18.dp),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    if (code.isEmpty()) Text(
+                        "12345678".take(AppSwitches.codeLength), fontSize = 22.sp, fontWeight = FontWeight.SemiBold,
+                        color = brand.inkSoft.copy(alpha = 0.5f), textAlign = TextAlign.Center,
+                    )
+                    inner()
+                }
+            },
+        )
+        // Only once there is something to send: one loud button at a time.
+        if (code.isNotEmpty()) Box(
+            Modifier.fillMaxWidth().height(52.dp).clip(RoundedCornerShape(50)).background(brand.moss.copy(alpha = if (checking) 0.5f else 1f))
+                .clickable(enabled = !checking, role = Role.Button) { submit() }.testTag("signin-code-send"),
+            contentAlignment = Alignment.Center,
+        ) {
+            if (checking) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(18.dp))
+            else Text(stringResource(R.string.signin_code_go), color = brand.onMoss, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
+        }
+    } else mail?.let { (label, open) ->
         Box(Modifier.testTag("signin-open-mail")) {
-            SheetButtonView(SheetButton(stringResource(label), if (code.isEmpty()) SheetKind.PRIMARY else SheetKind.SECONDARY) {
+            SheetButtonView(SheetButton(stringResource(label), SheetKind.PRIMARY) {
                 Measure.signInStep("open_mail")
                 open()
             })
         }
     }
-    Text(
-        stringResource(R.string.signin_or_code), fontSize = 15.sp, color = brand.inkSoft,
-        textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
-    )
-    // The eight digits, centred and large (SignIn.swift: title2, monospaced
-    // digits, semibold, a capsule on the muted surface); the eighth digit sends.
-    BasicTextField(
-        value = code,
-        onValueChange = { new ->
-            val digits = new.filter(Char::isDigit).take(AppSwitches.codeLength)
-            // A ninth digit changes nothing, so it sends nothing.
-            val changed = digits != code
-            if (!checking) code = digits
-            if (changed && digits.length == AppSwitches.codeLength) submit()
-        },
-        singleLine = true,
-        textStyle = sfStyle(fontSize = 22.sp, color = brand.ink).copy(
-            fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center,
-            fontFeatureSettings = "tnum", letterSpacing = 2.sp,
-        ),
-        cursorBrush = SolidColor(brand.moss),
-        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword, imeAction = ImeAction.Go, autoCorrectEnabled = false),
-        keyboardActions = KeyboardActions(onGo = { submit() }),
-        modifier = Modifier.fillMaxWidth().testTag("signin-code-field"),
-        decorationBox = { inner ->
-            Box(
-                Modifier.fillMaxWidth().height(56.dp).background(brand.surfaceMuted, RoundedCornerShape(50)).padding(horizontal = 18.dp),
-                contentAlignment = Alignment.Center,
-            ) {
-                if (code.isEmpty()) Text(
-                    "12345678".take(AppSwitches.codeLength), fontSize = 22.sp, fontWeight = FontWeight.SemiBold,
-                    color = brand.inkSoft.copy(alpha = 0.5f), textAlign = TextAlign.Center,
-                )
-                inner()
-            }
-        },
-    )
-    // Only once there is something to send: one loud button at a time.
-    if (code.isNotEmpty()) Box(
-        Modifier.fillMaxWidth().height(52.dp).clip(RoundedCornerShape(50)).background(brand.moss.copy(alpha = if (checking) 0.5f else 1f))
-            .clickable(enabled = !checking, role = Role.Button) { submit() }.testTag("signin-code-send"),
-        contentAlignment = Alignment.Center,
-    ) {
-        if (checking) CircularProgressIndicator(color = Color.White, strokeWidth = 2.dp, modifier = Modifier.size(18.dp))
-        else Text(stringResource(R.string.signin_code_go), color = brand.onMoss, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
-    }
     account.problem?.let { Text(problemText(it), fontSize = 13.sp, color = Color(0xFFFF3B30), textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth()) }
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.padding(top = 4.dp)) {
-        SheetButtonView(SheetButton(stringResource(R.string.signin_again), SheetKind.SECONDARY) {
+    Text(
+        stringResource(if (codeOpen) R.string.signin_use_link else R.string.signin_use_code), fontSize = 15.sp, fontWeight = FontWeight.SemiBold,
+        color = brand.moss, textAlign = TextAlign.Center,
+        modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) {
+            Measure.signInStep(if (codeOpen) "link_instead" else "code_instead")
             code = ""
+            codeOpen = !codeOpen
+        }.padding(vertical = 13.dp).testTag("signin-use-code"),
+    )
+    // For when nothing came: quiet, and together at the foot.
+    Column(Modifier.fillMaxWidth().padding(top = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        // Where a link that is not in the inbox usually is (Hidde, 2026-11-20).
+        Text(stringResource(R.string.signin_check_spam), fontSize = 13.sp, color = brand.inkSoft, textAlign = TextAlign.Center, modifier = Modifier.padding(bottom = 4.dp))
+        FootLink(stringResource(R.string.signin_again)) {
+            code = ""
+            codeOpen = false
             Measure.signInStep("mail_again")
             scope.launch { account.sendLink(to) }
-        })
+        }
+        // Back to the field, the address still in it (SignIn.swift "Use a different address").
+        FootLink(stringResource(R.string.signin_change), Modifier.testTag("signin-change-address")) { account.useDifferentAddress() }
     }
-    // Back to the field, the address still in it (SignIn.swift "Use a different address").
+}
+
+@Composable
+private fun FootLink(text: String, modifier: Modifier = Modifier, go: () -> Unit) {
     Text(
-        stringResource(R.string.signin_change), fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
-        color = brand.inkSoft, textDecoration = androidx.compose.ui.text.style.TextDecoration.Underline,
-        textAlign = TextAlign.Center,
-        modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { account.useDifferentAddress() }
-            .testTag("signin-change-address"),
+        text, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Brand.colors.inkSoft, textAlign = TextAlign.Center,
+        textDecoration = androidx.compose.ui.text.style.TextDecoration.Underline,
+        modifier = modifier.fillMaxWidth().clickable(role = Role.Button, onClick = go).padding(vertical = 14.dp),
     )
 }
 

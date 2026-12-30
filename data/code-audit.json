@@ -2622,6 +2622,17 @@
    "found_by": "hidde",
    "test": "ios/AncientTrees/AncientTreesUITests/SignInWallWalk.swift::testACodeCanBeTypedAndAWrongOneStays",
    "fixed_in": "0ad09df7a"
+  },
+  {
+   "id": "ESC-2026-12-30-adding-a-tree-once-in-the-search-of-our-",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/CollectSheet.swift",
+   "summary": "Adding a tree: once in the search of our trees there was no way back to adding a new one",
+   "first_seen": "2026-12-30",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "AddSearchWalk (iPhone), FlowWalk theSearchLeavesTheWayToANewTree (Android)"
   }
  ]
 }

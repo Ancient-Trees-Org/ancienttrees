@@ -120,7 +120,7 @@
     <string name="own_photo_no">아니요</string>
     <string name="cf_is_it_one">이 나무인가요?</string>
     <string name="cf_is_it_these">이 중에 있나요?</string>
-    <string name="cf_yes_add">네, 이 나무를 추가할게요</string>
+    <string name="cf_yes_add">새 나무 추가</string>
     <string name="cf_no_new">아니요, 새 나무예요</string>
     <string name="cf_none_new">이 중에 없어요, 새 나무예요</string>
     <string name="cf_in_metres">미터 단위</string>

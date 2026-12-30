@@ -13709,58 +13709,6 @@
         }
       }
     },
-    "More": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mehr"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Más"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Plus"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Altro"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "その他"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "더보기"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Meer"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mais"
-          }
-        }
-      }
-    },
     "More about %@": {
       "localizations": {
         "de": {
@@ -29116,54 +29064,210 @@
         }
       }
     },
-    "Or type the code from the email": {
+    "Use the code instead": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oder gib den Code aus der E-Mail ein"
+            "value": "Stattdessen den Code eingeben"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "O escribe el código del correo"
+            "value": "Usar el código"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ou saisissez le code reçu par e-mail"
+            "value": "Utiliser le code"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oppure inserisci il codice dell'email"
+            "value": "Usa il codice"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "またはメールのコードを入力"
+            "value": "代わりにコードを入力"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "또는 메일에 있는 코드 입력"
+            "value": "대신 코드 입력"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Of typ de code uit de mail"
+            "value": "Gebruik de code"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ou escreve o código do email"
+            "value": "Usar o código"
+          }
+        }
+      }
+    },
+    "Type the code": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib den Code ein"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe el código"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez le code"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci il codice"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コードを入力"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "코드 입력"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typ de code"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escreve o código"
+          }
+        }
+      }
+    },
+    "It is in the email we sent to %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er steht in der E-Mail, die wir an %@ geschickt haben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Está en el correo que hemos enviado a %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il est dans l'e-mail envoyé à %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È nell'email che abbiamo inviato a %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@に送ったメールに書かれています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@(으)로 보낸 메일에 있어요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die staat in de mail die we naar %@ hebben gestuurd."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Está no email que enviámos para %@."
+          }
+        }
+      }
+    },
+    "Use the magic link instead": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stattdessen den Magic Link nutzen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar el enlace mágico"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser le lien magique"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa il magic link"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代わりにマジックリンクを使う"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대신 매직 링크 사용"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruik de magic link"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar o link mágico"
           }
         }
       }
@@ -31454,58 +31558,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sim, %@ valeu a visita"
-          }
-        }
-      }
-    },
-    "Yes, add this tree": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ja, diesen Baum hinzufügen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sí, añadir este árbol"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oui, ajouter cet arbre"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sì, aggiungi questo albero"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "はい、この木を追加"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "네, 이 나무를 추가할게요"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ja, voeg deze boom toe"
-          }
-        },
-        "pt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sim, adicionar esta árvore"
           }
         }
       }

@@ -192,9 +192,9 @@ final class FlowWalk: XCTestCase {
                  // Beside the Hortus and Wertheimpark: four of ours within 80 m,
                  // so the list leads and "I'm not sure which" is there.
                  args: ["-collect", "-collect-identify", "-at=52.3666,4.9084"] + signedIn, steps: [
-                Step(name: "compare-a-candidate") { Self.tap($0, "collect-compare-0") },
+                Step(name: "compare-a-candidate") { Self.tap($0, "collect-candidate-0") },
                 Step(name: "back-to-the-list") { Self.tap($0, "collect-back-to-list") },
-                Step(name: "compare-it-again") { Self.tap($0, "collect-compare-0") },
+                Step(name: "compare-it-again") { Self.tap($0, "collect-candidate-0") },
                 Step(name: "say-it-is-the-one") { Self.tap($0, "collect-this-is-the-one") },
                 // Then Done. "I am not sure it was this one" is gone since
                 // 2026-10-14: you picked it yourself a tap ago.
@@ -213,7 +213,7 @@ final class FlowWalk: XCTestCase {
                 // Typed on the page itself, and Save straight from the field: the
                 // words still being typed have to be on the tree (2026-12-23).
                 Step(name: "type-the-age") {
-                    let age = $0.textFields["draft-age"]
+                    let age = $0.textFields["edit-tree-age"]
                     XCTAssertTrue(age.waitForExistence(timeout: 10), "no Age field on the page")
                     age.tap()
                     $0.typeText("150 years")
@@ -221,7 +221,15 @@ final class FlowWalk: XCTestCase {
                 Step(name: "save-it") { Self.tap($0, "draft-save") },
                 Step(name: "confirmed") {
                     XCTAssertTrue($0.buttons["saved-share"].waitForExistence(timeout: 20), "no Share on the card after Save")
+                    let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot()); a.name = "7-saved"; a.lifetime = .keepAlways
+                    XCTContext.runActivity(named: "saved") { $0.add(a) }
                     Self.tap($0, "saved-done")
+                    // Among your own trees, not on the page it was filled in on (2026-12-30).
+                    XCTAssertTrue($0.descendants(matching: .any)["collect-lane"].firstMatch.waitForExistence(timeout: 10), "Save did not land on your trees")
+                    XCTAssertFalse($0.buttons["draft-save"].exists, "the page it was filled in on is still there")
+                    let b = XCTAttachment(screenshot: XCUIScreen.main.screenshot()); b.name = "8-landed"; b.lifetime = .keepAlways
+                    XCTContext.runActivity(named: "landed") { $0.add(b) }
+                    Self.tap($0, "mine-tile")
                     let age = $0.descendants(matching: .any)["own-age"].firstMatch
                     XCTAssertTrue(age.waitForExistence(timeout: 10), "no Age line on the saved page")
                     XCTAssertTrue("\(age.label) \(age.value ?? "")".contains("150"), "the age still being typed was lost on Save: \(age.label)")

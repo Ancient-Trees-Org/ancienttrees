@@ -359,6 +359,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // a tree of yours goes from your pin to ours with no moment without either.
     val mappedIds = remember(catalogue) { catalogue?.byId?.keys }
     androidx.compose.runtime.SideEffect { if (myTrees.mapped !== mappedIds) myTrees.mapped = mappedIds }
+    // The tree just saved, its card over your trees; each one opens them afresh, at full height.
+    var savedTree by remember { mutableStateOf<Collector.Draft?>(null) }
+    var savedRound by remember { mutableIntStateOf(0) }
     var myLane by remember { mutableStateOf(if (launch.laneWant) app.ancienttrees.ui.TreesLane.WANT else app.ancienttrees.ui.TreesLane.SEEN) }
     // The tree page's thumb and reports (WorthIt.swift): memory only.
     val votes = remember { app.ancienttrees.account.MyVotes() }
@@ -935,7 +938,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         }
         if (launch.collectOpen) collectStart = app.ancienttrees.ui.CollectStart()
         // The sweep's stand-ins for an account (debug builds only, nothing sent).
-        if (launch.mineDemo) myTrees.seedDemo(launch.at?.first ?: DAM_SQUARE.lat, launch.at?.second ?: DAM_SQUARE.lng, status = launch.mineStatus, of = launch.mineOf)
+        if (launch.mineDemo) myTrees.seedDemo(launch.at?.first ?: DAM_SQUARE.lat, launch.at?.second ?: DAM_SQUARE.lng, status = launch.mineStatus, of = launch.mineOf, here = launch.mineHere)
         if (launch.collectedIds.isNotEmpty() || launch.savedIds.isNotEmpty()) saves.seed(launch.collectedIds, launch.savedIds)
         launch.args.firstOrNull { it.startsWith("-approved=") }?.let { arg ->
             myTrees.demoApproved(arg.removePrefix("-approved=").split(",").filter { it.isNotEmpty() }.toSet())
@@ -1567,7 +1570,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                 },
                             ),
                         ) {
-                            androidx.compose.runtime.key(myLane) {
+                            androidx.compose.runtime.key(myLane, savedRound) {
                                 app.ancienttrees.ui.MyTreesScreen(
                                     scrollTop = mineTop,
                                     catalogue = cat,
@@ -1578,7 +1581,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                     email = myEmail,
                                     saves = saves,
                                     mine = myTrees,
-                                    initialSheet = if (launch.sheetFull) app.ancienttrees.ui.SheetHeight.FULL else app.ancienttrees.ui.SheetHeight.HALF,
+                                    initialSheet = if (launch.sheetFull || (savedRound > 0 && myLane == app.ancienttrees.ui.TreesLane.SEEN)) app.ancienttrees.ui.SheetHeight.FULL else app.ancienttrees.ui.SheetHeight.HALF,
                                     initialLane = myLane,
                                     onUseMyLocation = { if (refused) recovering = true else askLocation() },
                                     active = nav.tab == 2,
@@ -1960,15 +1963,17 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                         scope.launch { if (!Collector.saveDraft(account, saved, city)) collectFailed = true else myTrees.load(force = true) }
                     },
                     onDiscard = { draft = null },
-                    // Saved here, then the page stays as your tree with Share (TreeDetail.swift, mine).
                     account = account,
                     mine = myTrees,
-                    onMerged = { t ->
+                    // You land among your trees, the card to share over them (SavedTree.kt;
+                    // ContentView savedTree).
+                    onSaved = { d ->
                         draft = null
-                        if (t.id !in saves.collected) app.ancienttrees.ui.Haptics.success(view)
-                        saves.noteCollected(t.id)
-                        snack = app.ancienttrees.ui.Snack(mergedText, icon = Sym.Verified)
-                        scope.launch { myTrees.load(force = true) }
+                        nav.clear(2)
+                        myLane = app.ancienttrees.ui.TreesLane.SEEN
+                        savedRound++
+                        nav.tab = 2
+                        savedTree = d
                     },
                     onCity = { slug, name ->
                         val t = cat.trees(slug).firstOrNull()
@@ -1977,6 +1982,11 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                     },
                 )
             }
+        }
+        if (cat != null) savedTree?.let { d ->
+            app.ancienttrees.ui.SavedTreeSheet(d, cat, onDone = { savedTree = null }, onShare = {
+                scope.launch { if (!app.ancienttrees.ui.shareSaved(context, d, myTrees, cat)) collectFailed = true }
+            })
         }
         app.ancienttrees.ui.LingeringIf(collectFailed) { CollectFailedSheet(onDismiss = { collectFailed = false }) }
         app.ancienttrees.ui.LingeringIf(showAccount && signedIn) {

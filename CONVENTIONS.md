@@ -34,7 +34,7 @@ written down; treat those as weaker and re-check before leaning on them.
 Hidde, on his iPhone: the mail leads with the magic link and the code is the backup, "zo moet dat scherm er ook uitzien". Slack, Notion and Medium put the way to the mail app first and the code under it (from memory, not read today).
 
 - **The words.** "Tap the magic link in the email we sent to ...", and "Email me a magic link" on the send button: the mail says magic link too (Hidde: "dont call it the button - but magic link", "people understand that").
-- **The apps.** Open Gmail or Open Mail is the loud button, chosen by the address. The code field stands under "Or type the code from the email", without opening the number pad; Sign in shows once a digit is typed. The website has no mail app to open: words first, field under them.
+- **One way in at a time** (the same day, a mockup he chose: with the empty field beside the button "lijkt het als je snel kijkt alsof je dat moet"). "Check your email" carries only Open Gmail or Open Mail, chosen by the address; the green words "Use the code instead" open "Type the code", with the field, the number pad and "Use the magic link instead". The spam line, Send another email and Use a different address stand small at the foot. The website has no mail app to open: the words, and the field behind the same line.
 - **The code stays.** Since 23 December 227 of 318 phones that asked for a mail typed the code and 27 came back through the link.
 - **After signing out** behind the wall every page closes and the next account starts on the map.
 
@@ -3519,6 +3519,12 @@ Breadcrumbs sit in one thin line under the site header, visible on a phone. Then
 
 **Changed 2026-12-29, both apps (a reader through Hidde: why fill it in when you look it up anyway; "het is hem ook niet duidelijk of die nou opgeslagen is of niet, die deel knop lijkt er teveel op").** Under the name a draft says "Fill in what you know. We'll look into the rest after you save." The sheet after Save is titled "Your tree is saved", with Done in green and "Share your tree" grey under it, the order the payoff of collecting has. On the saved page the state is a moss tick, "Saved in your trees", and Share is grey: a green pill where Save tree had just stood read as a save still to do.
 
+**Changed 2026-12-30, both apps: adding and editing are one screen** (Hidde: "cant we just use that one twice so we keep it consistent"), as Contacts uses one for New contact and Edit contact. "Add new tree" on the list opens Edit tree's form with Cancel, "Add new tree" and Save: photographs, where it stands, about the tree. The draft page of 23 December is gone. EditTree.swift; TreeForm in EditTree.kt.
+
+**And Save lands on your own trees** (Hidde: "it would make more sense that your profile is at the background of that overlay"): the form closes, Profile opens on Collected with the new tree first, and "Your tree is saved" stands over it, small enough that the tree shows above it. iNaturalist's Me page, above. SavedTreeSheet.swift, SavedTree.kt.
+
+**The search has a way back** (Hidde: "im not able to go back to adding a new tree"): an arrow where the magnifying glass was, as in the map's own bar. A row is one button with a chevron, and a tree of your own at the spot leads the question, also when one of ours stands further on.
+
 ---
 
 ## More than one photograph when adding a tree (2026-09-26)
@@ -4323,7 +4329,7 @@ Hidde: "I am not sure which" ended the flow ("we gaan het voor je uitzoeken, maa
 
 **What we do** (design drafts/design-2026-12-01-which-tree, his copy word for word): the title and the close button on one line; your photo as a wide strip labelled "Your photo", never a tile like the trees (it matters most for a library photo days later); the search always. Within 80 m of one of ours (`CollectRules.LIST_LEADS_METRES`, the distance a tree is ticked off at without asking) "Which one is it?", "N of our trees stand within D of it. Is it one of the trees below? Or is it a new tree?", the list, then at the foot a green "Add new tree" (his call: green in both states) and the quiet "I'm not sure which". Further: "A new tree?", "The nearest tree in our database is D from it, so this is probably a new tree.", "Or is it one of ours?" over the nearest three, and the green button alone. "I'm not sure which" goes on to the new-tree page in a not-sure mode: "Not sure which", a card "You weren't sure which of these it is / We'll work it out from your photo." with the shortlist, the facts, "Anything that tells it apart?", Send, then the old thank-you; no tick and no new tree (`Collector.saveUnsure`). Android first (build 10); the iPhone took the same for build 49 (2026-12-06: CollectSheet.swift identifyTitle/identifyState/identifyFoot, TreeDetail.swift `isUnsure`, `sendUnsure`; WhichOneTests).
 
-**Changed 2026-12-23, both apps:** the title asks what you can answer: "Is it this one?" with one of ours near, "Is it one of these?" with more, "A new tree?" with none. The button answers it: "No, it's a new tree", "None of these, it's a new tree", "Yes, add this tree". With none near, your own photograph is large and ours wait behind one grey line, "Or is it one of ours?": three of ours under it drew the tap. A tap on a tree of ours always compares first and never picks.
+**Changed 2026-12-23, both apps:** the title asks what you can answer: "Is it this one?" with one of ours near, "Is it one of these?" with more, "A new tree?" with none. The button answers it: "No, it's a new tree", "None of these, it's a new tree", "Add new tree" (12-30, was "Yes, add this tree": "vaag"). An open search has Back where its magnifying glass was, as on the map: it clears the search and folds ours away again (12-30: "im not able to go back to adding a new tree"). With none near, your own photograph is large and ours wait behind one grey line, "Or is it one of ours?": three of ours under it drew the tap. A tap on a tree of ours always compares first and never picks.
 
 ## Adding a tree that is already on the map (2026-10-18, from memory)
 
@@ -4819,6 +4825,8 @@ Hidde, after feedback 1488 (the Tortworth chestnut listed under Westonbirt, "no 
 | Google Maps | "Suggest an edit", one form with every field of a place | | Pending, Accepted, Not accepted; no recall (support.google.com/maps 7055486) |
 
 What they share: one entry ("Edit ..."), one screen with every field, Save or Done to close it, delete at the foot of that screen. What is only yours is live at once; facts other people rely on go through a review. Proposal of 11-30: drafts/design-2026-11-30-edit-tree/ (claude.ai/artifact/BaF7zJN57mHrmxySewDmBg); undecided by Hidde as of this date.
+
+**Changed 2026-12-30, both apps** (Hidde, on Merge under Edit tree in the menu: "te veel aandacht"): on a tree of your own a pencil top right opens Edit tree at once, iNaturalist's way, and "Merge with another tree" stands above Remove at the foot of that screen.
 
 ## How long the bar at the bottom stays, and Undo after deleting a note (2026-11-30, from memory, not re-read)
 

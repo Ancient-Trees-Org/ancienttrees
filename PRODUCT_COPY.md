@@ -181,6 +181,9 @@ The first tells how the software behaves, a repaired fault as if it were news, a
 > bad **I'm interested** (my second try, the same day)
 > good **Keep me posted**, in Dutch **Hou me op de hoogte** (his words)
 
+> bad **Yes, add this tree** (the green button when none of ours stands near, 2026-12-30: "vaag")
+> good **Add new tree** (his words): the button names what happens, not an answer to a question above it.
+
 ## Before it ships
 
 `python3 scripts/copycheck.py` greps every user-facing string for these tics.

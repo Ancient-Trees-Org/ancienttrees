@@ -360,7 +360,6 @@ struct CollectSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            if stage == .place { closeRow }
             if stage == .intro {
                 // The intro FILLS the sheet so its one action sits where a
                 // thumb already is, which is what Airbnb does with any sheet
@@ -614,15 +613,6 @@ struct CollectSheet: View {
 
     private func closeTapped() {
         if hasWork { confirmingDiscard = true } else { dismiss() }
-    }
-
-    private var closeRow: some View {
-        HStack {
-            Spacer()
-            closeButton
-        }
-        .padding(.horizontal, 12)
-        .padding(.top, 4)
     }
 
     /// The circle stays 30 points; the finger gets 44.
@@ -973,9 +963,8 @@ struct CollectSheet: View {
     /// translations, ours and theirs.
     private var placeState: some View {
         VStack(alignment: .leading, spacing: 0) {
+            stepTitle(String(localized: "Where does it stand?"))
             VStack(alignment: .leading, spacing: 6) {
-                Text("Where does it stand?")
-                    .font(.brand(24, .heavy)).foregroundStyle(Brand.ink)
                 // TWO DIFFERENT REASONS, and they must not share a sentence.
                 // A screenshot genuinely carries no location; a refused library
                 // means we were not allowed to read the one it has. The second
@@ -1046,7 +1035,7 @@ struct CollectSheet: View {
     /// The line under the photo, in his words (drafts/design-2026-12-01-which-tree).
     private var identifyIntro: String? {
         let here = at ?? origin
-        if candidates.isEmpty && !ownNear.isEmpty {
+        if yoursLead {
             return String(localized: "You added a tree right here before. If this is the same one, your photo goes with it.")
         }
         let near = nothingNear ? [] : shortlist
@@ -1075,17 +1064,38 @@ struct CollectSheet: View {
     /// OUR TREES FURTHER THAN 80 M WAIT BEHIND ONE GREY LINE (Hidde, 2026-12-23:
     /// three of ours under a photograph drew the tap, and one tap picked one).
     @State private var showOurs = ProcessInfo.processInfo.arguments.contains("-show-ours")
-    private var nearCount: Int { candidates.isEmpty ? ownNear.count : (nothingNear ? 0 : shortlist.count) }
+    @FocusState private var searchFocused: Bool
+    /// The search is open: Back stands where the magnifying glass was, as in the
+    /// map's own bar, and leads to where you came from (Hidde, 2026-12-30: "im
+    /// not able to go back to adding a new tree").
+    private var searching: Bool {
+        searchFocused || !query.isEmpty || (!leads && showOurs)
+    }
+    private func leaveSearch() {
+        searchFocused = false
+        withAnimation(.snappy) { query = ""; showOurs = false }
+    }
+    /// A tree of yours right here is the question, also when one of ours stands further
+    /// on: "We don't have a tree here yet" stood above it (2026-12-30).
+    private var yoursLead: Bool { !leads && !ownNear.isEmpty }
+    private var nearCount: Int { (leads ? shortlist.count : 0) + ownNear.count }
     /// The green button answers the title: it is a new one, not one of ours.
+    /// "Add new tree" (Hidde, 2026-12-30: "Yes, add this tree" was "vaag", and
+    /// while searching it read as the tree you had just looked up).
     private var footLabel: String {
-        guard leads || (candidates.isEmpty && !ownNear.isEmpty) else { return String(localized: "Yes, add this tree") }
+        guard leads || yoursLead else { return String(localized: "Add new tree") }
         return nearCount == 1 ? String(localized: "No, it's a new tree") : String(localized: "None of these, it's a new tree")
     }
     private var identifyTitle: some View {
+        stepTitle(leads || yoursLead
+                  ? (nearCount == 1 ? String(localized: "Is it this one?") : String(localized: "Is it one of these?"))
+                  : String(localized: "A new tree?"))
+    }
+
+    /// The title and the cross on one line, the same on every full-height step.
+    private func stepTitle(_ text: String) -> some View {
         HStack(alignment: .center) {
-            Text(leads || (candidates.isEmpty && !ownNear.isEmpty)
-                 ? (nearCount == 1 ? String(localized: "Is it this one?") : String(localized: "Is it one of these?"))
-                 : String(localized: "A new tree?"))
+            Text(text)
                 .font(.brand(26, .heavy)).foregroundStyle(Brand.ink)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
@@ -1107,7 +1117,7 @@ struct CollectSheet: View {
             // Not the test hook's one-pixel stand-in (Android: size > 1).
             if let shot, shot.size.width > 1 {
                 Color.clear
-                    .frame(height: leads ? 128 : 300)
+                    .frame(height: leads || searching ? 128 : 300)
                     .frame(maxWidth: .infinity)
                     .overlay { Image(uiImage: shot).resizable().aspectRatio(contentMode: .fill) }
                     .clipShape(.rect(cornerRadius: 16))
@@ -1159,31 +1169,12 @@ struct CollectSheet: View {
                     .padding(.top, 4)
             }
             ForEach(Array(candidates.enumerated()), id: \.element.id) { i, t in
-                // TAPPING A ROW PICKS IT (Hidde, 2026-10-12: "only go through the
-                // is this the tree flow if you're unsure yourself"); the
-                // comparison is the info button on the row. Two sibling buttons
-                // rather than one inside the other: a button laid over a button
-                // is folded into it by iOS (FlowWalk caught it).
-                ZStack(alignment: .topTrailing) {
-                    Button {
-                        // A far tree is asked about once more, on the compare
-                        // screen, because picking it also says our pin is wrong.
-                        // A tap compares, it never picks (Hidde, 2026-12-23).
-                        withAnimation(.snappy) { stage = .compare(t.id) }
-                    } label: { row(t) }
-                        .buttonStyle(.plain)
-                        .accessibilityIdentifier("collect-candidate-\(i)")
-                    Button { withAnimation(.snappy) { stage = .compare(t.id) } } label: {
-                        Image(systemName: "info.circle")
-                            .font(.system(size: 20))
-                            .foregroundStyle(Brand.moss)
-                            .frame(width: 44, height: 44)
-                            .contentShape(.rect)
-                    }
+                // ONE ROW, ONE BUTTON: a tap compares, it never picks (Hidde,
+                // 2026-12-23). The info disc beside it did the same thing and is a
+                // chevron now (2026-12-30, "erg slordig").
+                Button { withAnimation(.snappy) { stage = .compare(t.id) } } label: { row(t) }
                     .buttonStyle(.plain)
-                    .accessibilityLabel("Compare \(t.shownName)")
-                    .accessibilityIdentifier("collect-compare-\(i)")
-                }
+                    .accessibilityIdentifier("collect-candidate-\(i)")
             }
             }
         }
@@ -1216,8 +1207,21 @@ struct CollectSheet: View {
     /// tree (CONVENTIONS.md, "Search"). Same surface as the rows.
     @ViewBuilder private var searchField: some View {
         HStack(spacing: 8) {
-            Image(systemName: "magnifyingglass").foregroundStyle(Brand.inkSoft)
+            if searching {
+                Button { leaveSearch() } label: {
+                    Image(systemName: "arrow.left")
+                        .font(.system(size: 17, weight: .semibold)).foregroundStyle(Brand.ink)
+                        .frame(width: 22, height: 44)
+                        .contentShape(Rectangle().inset(by: -12))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Back")
+                .accessibilityIdentifier("collect-search-back")
+            } else {
+                Image(systemName: "magnifyingglass").foregroundStyle(Brand.inkSoft).frame(width: 22)
+            }
             TextField("Search our trees by name", text: $query)
+                .focused($searchFocused)
                 .font(.system(size: 16))
                 .foregroundStyle(Brand.ink)
                 .autocorrectionDisabled()
@@ -1257,7 +1261,7 @@ struct CollectSheet: View {
         }
         // GOES ON (Hidde, 2026-12-01: "dan moet je gewoon doorgaan met de flow,
         // net zoals bij de rest"): to the page a new tree opens on, the
-        // shortlist on top and Send at the foot (TreeDetail's unsure page,
+        // shortlist on top and Send (EditTree's unsure stand,
         // `sendUnsure`, which files the "could not tell which tree" report the
         // web's worth-it chip also files). Still no tick and no new tree; the
         // shortlist is the trees near you, whatever was typed into the search.
@@ -1275,7 +1279,7 @@ struct CollectSheet: View {
         extraMonths = []
         shot = nil
         dismiss()
-        navigator.push = .mine(s.id)
+        navigator.adding = s.id
     }
 
     /// Same shape as the other two payoffs, and deliberately not a checkmark:
@@ -1365,9 +1369,7 @@ struct CollectSheet: View {
                         .font(.system(size: 15)).foregroundStyle(Brand.ink)
                         .fixedSize(horizontal: false, vertical: true)
                 }
-                .padding(14)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .background(Brand.surface, in: .rect(cornerRadius: 14))
                 .padding(.top, 18)
             }
 
@@ -1425,10 +1427,12 @@ struct CollectSheet: View {
                     .font(.footnote)
                     .foregroundStyle(Brand.inkSoft)
             }
-            Spacer(minLength: 32)
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.right")
+                .font(.system(size: 14, weight: .semibold)).foregroundStyle(Brand.moss)
+                .frame(height: 56)
         }
-        .padding(12)
-        .background(Brand.surface, in: .rect(cornerRadius: 14))
+        .contentShape(.rect)
     }
 
     /// The photograph joins the tree you already added, and its page opens.
@@ -1488,10 +1492,12 @@ struct CollectSheet: View {
                         .foregroundStyle(Brand.inkSoft)
                 }
             }
-            Spacer(minLength: 32)
+            Spacer(minLength: 8)
+            Image(systemName: "chevron.right")
+                .font(.system(size: 14, weight: .semibold)).foregroundStyle(Brand.moss)
+                .frame(height: 56)
         }
-        .padding(12)
-        .background(Brand.surface, in: .rect(cornerRadius: 14))
+        .contentShape(.rect)
     }
 
     @ViewBuilder private func thumb(_ t: Tree) -> some View {
@@ -1708,7 +1714,7 @@ struct CollectSheet: View {
         // iNaturalist and Strava both end the capture on the thing itself with
         // Save below it; CONVENTIONS.md, "Adding a tree: straight to its page".
         dismiss()
-        navigator.push = .mine(s.id)
+        navigator.adding = s.id
     }
 
     /// Best guess at which of our cities the person is in, for the triage

@@ -76,21 +76,23 @@ final class SignInWallWalk: XCTestCase {
         XCTAssertTrue(field.waitForExistence(timeout: 5), "email field did not open")
         field.tap()
         field.typeText("walk@example.org\n")
-        let code = app.textFields["signin-code-field"]
-        XCTAssertTrue(code.waitForExistence(timeout: 20), "no field for the code in the mail")
-        // THE LINK LEADS (Hidde, 2026-12-30): the button to the mail app above the
-        // field, and no number pad over it until the field is tapped.
+        // ONE WAY IN AT A TIME (Hidde, 2026-12-30): the button to the mail app alone,
+        // the code behind a line of text, and no number pad until that is tapped.
+        let code = app.textFields["signin-code-field"], instead = app.buttons["signin-use-code"]
+        XCTAssertTrue(instead.waitForExistence(timeout: 20), "no way to the code in the mail")
         let mail = app.buttons["signin-open-mail"]
         XCTAssertTrue(mail.isHittable, "no button to the mail app")
-        XCTAssertLessThan(mail.frame.maxY, code.frame.minY, "the code stands above the way to the mail")
-        XCTAssertFalse(app.keyboards.firstMatch.waitForExistence(timeout: 2), "the number pad came by itself")
-        let go = app.buttons["signin-code-send"]
-        XCTAssertFalse(go.exists, "Sign in shows with nothing to send")
+        XCTAssertFalse(code.exists, "the code field stands there before anybody asked for it")
+        XCTAssertFalse(app.keyboards.firstMatch.exists, "the number pad came by itself")
         let link = XCTAttachment(screenshot: app.screenshot())
         link.lifetime = .keepAlways
         link.name = "link-step"
         add(link)
-        code.tap()
+        instead.tap()
+        XCTAssertTrue(code.waitForExistence(timeout: 5), "no field for the code in the mail")
+        XCTAssertFalse(mail.exists, "two ways in at once")
+        let go = app.buttons["signin-code-send"]
+        XCTAssertFalse(go.exists, "Sign in shows with nothing to send")
         XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5), "no number pad for the code")
         XCTAssertTrue(code.isHittable, "the number pad covers the field")
         code.typeText("8765")
@@ -110,7 +112,7 @@ final class SignInWallWalk: XCTestCase {
         // A second mail says which one to use.
         let again = app.buttons["Send another email"]
         if !again.isHittable {
-            let title = app.staticTexts["Check your email"]
+            let title = app.staticTexts[code.exists ? "Type the code" : "Check your email"]
             title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
                 .press(forDuration: 0.05, thenDragTo: title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: -4)))
         }
@@ -130,7 +132,7 @@ final class SignInWallWalk: XCTestCase {
         if !other.isHittable {
             // From the title, never app.swipeUp(): on an iPhone SE with iOS 26 that
             // one starts on the number pad, which scrolls nothing (2026-12-15).
-            let title = app.staticTexts["Check your email"]
+            let title = app.staticTexts[code.exists ? "Type the code" : "Check your email"]
             title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
                 .press(forDuration: 0.05, thenDragTo: title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: -4)))
         }

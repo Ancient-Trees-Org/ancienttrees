@@ -47,6 +47,8 @@ struct SignInSheet: View {
 
     @State private var address = ""
     @State private var code = ""
+    /// "Use the code instead" was tapped: the code's own step (codeEntry).
+    @State private var codeOpen = false
     /// The field just dropped a digit too many and stands as it was.
     @State private var putBack = false
     @State private var merged: Int?
@@ -594,46 +596,96 @@ struct SignInSheet: View {
             VStack(spacing: 8) {
                 SheetIconTile(symbol: "envelope.fill")
                     .padding(.bottom, 16)
-                Text("Check your email")
+                Text(codeOpen ? "Type the code" : "Check your email")
                     .font(.brand(26, .bold, relativeTo: .title2))
                     .foregroundStyle(Brand.ink)
                     .multilineTextAlignment(.center)
                 // THE WHOLE ADDRESS (2026-11-16, CONVENTIONS.md "A mistyped
                 // email address"): a typo before the @ no list can catch, but
                 // the person can, if the step names where the mail went.
-                (account.mailedAgain(to)
+                (codeOpen
+                    ? Text("It is in the email we sent to \(Text(to).bold()).")
+                    : account.mailedAgain(to)
                     ? Text("We sent a new email to \(Text(to).bold()). Tap the magic link in the newest one.")
                     : Text("Tap the magic link in the email we sent to \(Text(to).bold())."))
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
-                // Where a link that is not in the inbox usually is (Hidde,
-                // 2026-11-20, after Guardian-day sign-ups never got in).
-                Text("Not there? Look in your spam folder.")
-                    .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                    .multilineTextAlignment(.center)
             }
             .frame(maxWidth: .infinity)
             .padding(.horizontal, 22)
             .padding(.top, 6)
 
-            // THE LINK LEADS, THE CODE IS THE SPARE (Hidde, 2026-12-30), in the
-            // mail's own order since 12-23: the button to the mail app first,
-            // the field small under it, and no number pad until it is tapped.
-            if let mail = Self.mailApp {
+            // ONE WAY IN AT A TIME (Hidde, 2026-12-30: beside the button the empty
+            // field still looked "alsof je dat moet"): the way to the mail stands
+            // alone, and the code opens its own step from a line of text.
+            if codeOpen { codeField(to) } else if let mail = Self.mailApp {
                 Button(mail.label) {
                     step("open_mail")
                     UIApplication.shared.open(mail.url)
                 }
-                .buttonStyle(SheetButtonStyle(kind: code.isEmpty ? .primary : .secondary))
+                .buttonStyle(SheetButtonStyle(kind: .primary))
                 .accessibilityIdentifier("signin-open-mail")
             }
 
-            VStack(spacing: 10) {
-            Text("Or type the code from the email")
-                .font(.subheadline).foregroundStyle(Brand.inkSoft)
-                .multilineTextAlignment(.center)
-                .padding(.top, 6)
+            Button(codeOpen ? "Use the magic link instead" : "Use the code instead") {
+                step(codeOpen ? "link_instead" : "code_instead")
+                code = ""
+                codeOpen.toggle()
+                focus = codeOpen ? .code : nil
+            }
+            .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
+            .frame(minHeight: 44)
+            .accessibilityIdentifier("signin-use-code")
+            // A second mail that failed to go says so here; on the code's step under the field.
+            if !codeOpen { problemLine }
+
+            // For when nothing came: quiet, and together at the foot.
+            VStack(spacing: 2) {
+                // Where a link that is not in the inbox usually is (Hidde,
+                // 2026-11-20, after Guardian-day sign-ups never got in).
+                Text("Not there? Look in your spam folder.")
+                    .font(.footnote).foregroundStyle(Brand.inkSoft)
+                    .multilineTextAlignment(.center)
+                    .padding(.bottom, 4)
+                footLink("Send another email") {
+                    step("mail_again")
+                    code = ""
+                    codeOpen = false
+                    focus = nil
+                    Task { await account.sendCode(to: to) }
+                }
+                .disabled(account.state == .working)
+                // Back to the field, the address still in it, as the website's
+                // "Use a different address" on the same step.
+                footLink("Use a different address") {
+                    step("different_address")
+                    address = to
+                    code = ""
+                    codeOpen = false
+                    mailedTo = nil
+                    suggestionHeldFor = nil
+                    emailOpen = true
+                    account.useDifferentAddress()
+                    focus = .email
+                }
+                .accessibilityIdentifier("signin-change-address")
+            }
+            .padding(.top, 20)
+        }
+        .onAppear { mailedTo = to }
+    }
+
+    private func footLink(_ text: LocalizedStringKey, _ go: @escaping () -> Void) -> some View {
+        Button(action: go) {
+            Text(text).font(.footnote.weight(.semibold)).foregroundStyle(Brand.inkSoft).underline()
+                .frame(minHeight: 44).contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+    }
+
+    @ViewBuilder private func codeField(_ to: String) -> some View {
+        VStack(spacing: 10) {
             TextField(String("12345678".prefix(Account.codeLength)), text: $code)
                 .keyboardType(.numberPad)
                 .textContentType(.oneTimeCode)
@@ -658,10 +710,9 @@ struct SignInSheet: View {
                 }
             // Under the field it is about, so the number pad never covers it.
             problemLine
-            }
-
-            // Only once there is something to send: one loud button at a time.
-            if !code.isEmpty {
+        }
+        // Only once there is something to send.
+        if !code.isEmpty {
             Button {
                 tryCode(to)
             } label: {
@@ -677,36 +728,7 @@ struct SignInSheet: View {
             .buttonStyle(.plain)
             .disabled(account.state == .working)
             .accessibilityIdentifier("signin-code-send")
-            }
-
-            // The sheet's own secondary pill, as every other sheet's second
-            // action (BrandSheet), not a loose green footnote.
-            Button("Send another email") {
-                step("mail_again")
-                code = ""
-                Task { await account.sendCode(to: to) }
-            }
-            .disabled(account.state == .working)
-            .buttonStyle(SheetButtonStyle(kind: .secondary))
-            .padding(.top, 4)
-
-            // Back to the field, the address still in it, as the website's
-            // "Use a different address" on the same step.
-            Button("Use a different address") {
-                step("different_address")
-                address = to
-                code = ""
-                mailedTo = nil
-                suggestionHeldFor = nil
-                emailOpen = true
-                account.useDifferentAddress()
-                focus = .email
-            }
-            .font(.footnote.weight(.semibold)).foregroundStyle(Brand.inkSoft)
-            .underline()
-            .accessibilityIdentifier("signin-change-address")
         }
-        .onAppear { mailedTo = to }
     }
 
     private func tryCode(_ to: String) {

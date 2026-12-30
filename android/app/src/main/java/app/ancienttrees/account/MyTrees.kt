@@ -449,7 +449,7 @@ class MyTrees(private val account: Account) {
     /** -approved=<id,id>: Approved on the demo grid, for the sweep (Collect.swift's argument). */
     fun demoApproved(ids: Set<String>) { approved = ids }
 
-    fun seedDemo(lat: Double, lng: Double, name: String? = "test", status: String = "mine", of: String? = null) {
+    fun seedDemo(lat: Double, lng: Double, name: String? = "test", status: String = "mine", of: String? = null, here: Boolean = false) {
         if (demoSeeded) return
         demoSeeded = true
         val now = System.currentTimeMillis()
@@ -458,8 +458,8 @@ class MyTrees(private val account: Account) {
                 id = id,
                 treeId = null,
                 name = listOf("The oak on my street", "The lime by the water")[i],
-                lat = lat + 0.004 * (i + 1),
-                lng = lng + 0.006 * (i + 1),
+                lat = lat + 0.004 * (if (here) i else i + 1),
+                lng = lng + 0.006 * (if (here) i else i + 1),
                 date = now + i,
                 demo = i,
                 status = if (i == 0) status else "mine",

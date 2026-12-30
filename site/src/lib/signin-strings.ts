@@ -87,8 +87,8 @@ export interface SignInStrings {
   /** The field for the code in the mail (SignInCode.astro, 2026-12-15): its
    *  label, its button, and what it says to a short or a wrong code. The apps'
    *  words (Localizable.xcstrings); codeShort's %s is the number of digits. */
-  /** Above the code field: the link in the mail leads, the code is the spare (Hidde, 2026-12-30). */
-  orCode: string;
+  /** Opens the code field: the link in the mail leads, the code is the second way (Hidde, 2026-12-30). */
+  useCode: string;
   codeLabel: string;
   codeGo: string;
   codeShort: string;
@@ -158,7 +158,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "Use a different address",
     close: "Close",
     emailLabel: "Email address",
-    orCode: "Or type the code from the email",
+    useCode: "Use the code instead",
     codeLabel: "Sign-in code",
     codeGo: "Sign in",
     codeShort: "That code is %s digits.",
@@ -202,7 +202,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "Usar otra dirección",
     close: "Cerrar",
     emailLabel: "Dirección de email",
-    orCode: "O escribe el código del correo",
+    useCode: "Usar el código",
     codeLabel: "Código de acceso",
     codeGo: "Iniciar sesión",
     codeShort: "Ese código tiene %s dígitos.",
@@ -243,7 +243,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "Usa un altro indirizzo",
     close: "Chiudi",
     emailLabel: "Indirizzo email",
-    orCode: "Oppure inserisci il codice dell'email",
+    useCode: "Usa il codice",
     codeLabel: "Codice di accesso",
     codeGo: "Accedi",
     codeShort: "Il codice ha %s cifre.",
@@ -284,7 +284,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "Ander adres gebruiken",
     close: "Sluiten",
     emailLabel: "E-mailadres",
-    orCode: "Of typ de code uit de mail",
+    useCode: "Gebruik de code",
     codeLabel: "Inlogcode",
     codeGo: "Inloggen",
     codeShort: "Die code heeft %s cijfers.",
@@ -325,7 +325,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "Andere Adresse verwenden",
     close: "Schließen",
     emailLabel: "E-Mail-Adresse",
-    orCode: "Oder gib den Code aus der E-Mail ein",
+    useCode: "Stattdessen den Code eingeben",
     codeLabel: "Anmeldecode",
     codeGo: "Anmelden",
     codeShort: "Der Code hat %s Ziffern.",
@@ -366,7 +366,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "Usar outro endereço",
     close: "Fechar",
     emailLabel: "Endereço de email",
-    orCode: "Ou escreve o código do email",
+    useCode: "Usar o código",
     codeLabel: "Código de acesso",
     codeGo: "Iniciar sessão",
     codeShort: "O código tem %s dígitos.",
@@ -407,7 +407,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "Utiliser une autre adresse",
     close: "Fermer",
     emailLabel: "Adresse e-mail",
-    orCode: "Ou saisissez le code reçu par e-mail",
+    useCode: "Utiliser le code",
     codeLabel: "Code de connexion",
     codeGo: "Se connecter",
     codeShort: "Ce code compte %s chiffres.",
@@ -448,7 +448,7 @@ export const SIGNIN: Record<Lang, SignInStrings> = {
     change: "別のアドレスを使う",
     close: "閉じる",
     emailLabel: "メールアドレス",
-    orCode: "またはメールのコードを入力",
+    useCode: "代わりにコードを入力",
     codeLabel: "ログインコード",
     codeGo: "ログイン",
     codeShort: "コードは%s桁です。",

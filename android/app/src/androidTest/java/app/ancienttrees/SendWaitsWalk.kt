@@ -59,7 +59,7 @@ class SendWaitsWalk {
         val rows = Collections.synchronizedList(mutableListOf<String>())
         Supa.testAnswer = { Supa.Reply(0, "") }
         openApp(launch()).use { app ->
-            tap("collect-compare-0")
+            tap("collect-candidate-0")
             tap("collect-this-is-the-one")
             rule.waitUntilAtLeastOneExists(hasTestTag("collect-send-state"), 30_000)
             rule.waitUntilAtLeastOneExists(says(ctx.getString(R.string.cf_waiting)), 30_000)

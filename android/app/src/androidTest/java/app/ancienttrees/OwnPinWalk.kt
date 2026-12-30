@@ -7,6 +7,7 @@
 package app.ancienttrees
 
 import android.content.Intent
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
@@ -37,10 +38,10 @@ class OwnPinWalk {
     /** A tree still being added: the reader's own case. */
     @Test fun aTreeBeingAddedMovesWithItsPin() {
         open("-collect", "-collect-describe")
-        tap(hasTestTag("draft-pin"))
+        tap(hasTestTag("edit-tree-move-pin"))
         goTo(SPOT)
         send()
-        tap(hasTestTag("draft-pin"))
+        tap(hasTestTag("edit-tree-move-pin"))
         goTo(SPOT)
         rule.onNode(SEND).assertIsNotEnabled()
     }
@@ -58,6 +59,15 @@ class OwnPinWalk {
         rule.onNode(SEND).assertIsNotEnabled()
     }
 
+    /** Merge is inside Edit tree, above Remove (Hidde, 2026-12-30; OwnPinWalk testMergeIsInEditTree). */
+    @Test fun mergeIsInEditTree() {
+        open("-mine-demo", "-tab=0", "-open=mine:00000000-0000-0000-0000-0000000000a1")
+        tap(hasTestTag("mine-edit"))
+        waitFor(hasTestTag("edit-tree-merge"))
+        rule.onNode(hasTestTag("edit-tree-merge")).performScrollTo().performClick()
+        waitFor(hasText("Merge with"))
+    }
+
     private fun open(vararg args: String) {
         scenario = openApp(Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
             .putExtra("args", arrayOf("-no-wall", "-signed-in", "-AppleLocale=en_NL", "-no-location-ask", "-no-cover",
@@ -65,8 +75,7 @@ class OwnPinWalk {
     }
 
     private fun openEditPin() {
-        tap(hasContentDescription("More"))
-        tap(hasText("Edit tree"))
+        tap(hasTestTag("mine-edit"))
         tap(hasTestTag("edit-tree-move-pin"))
     }
 

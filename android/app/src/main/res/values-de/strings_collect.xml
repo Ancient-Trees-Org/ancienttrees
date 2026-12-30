@@ -110,7 +110,7 @@
     <string name="own_photo_no">Nein</string>
     <string name="cf_is_it_one">Ist es dieser?</string>
     <string name="cf_is_it_these">Ist es einer von diesen?</string>
-    <string name="cf_yes_add">Ja, diesen Baum hinzufügen</string>
+    <string name="cf_yes_add">Neuen Baum hinzufügen</string>
     <string name="cf_no_new">Nein, es ist ein neuer Baum</string>
     <string name="cf_none_new">Keiner davon, es ist ein neuer</string>
     <string name="cf_in_metres">In Metern</string>

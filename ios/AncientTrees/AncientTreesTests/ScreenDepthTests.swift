@@ -87,7 +87,6 @@ final class ScreenDepthTests: XCTestCase {
         check(CountryFlag.self)
         check(CountryList.self)
         check(DoneHUD.self)
-        check(DraftFields.self)
         check(DroppedPinBody.self)
         check(DroppedPinHeader.self)
         check(EarlyAdopterBadge.self)

@@ -286,6 +286,14 @@ struct CollectView: View {
         navigator.openWantToVisit = false
         lane = .want
     }
+    /// The tree you just saved stands first under Collected, with your name and
+    /// your counts in sight above the sheet over them.
+    private func takeSavedTree() {
+        guard navigator.savedTree != nil else { return }
+        lane = .seen; country = nil; selectedTree = nil
+        sheetHeight = .full
+        scrollTopToken = UUID()
+    }
 
     /// The sighting behind the selected pin when it is one of yours, and only
     /// while that same pin is still the one selected.
@@ -354,6 +362,7 @@ struct CollectView: View {
         .toolbar(.hidden, for: .navigationBar)
         .onAppear {
             takeWantToVisit()
+            takeSavedTree()
             // SIGNED OUT ON A SMALL PHONE, ONE STOP HIGHER (2026-10-12). Half
             // is 52 percent of the screen, and on an iPhone SE that left the
             // Sign in button, the only thing this page offers signed out,
@@ -364,6 +373,8 @@ struct CollectView: View {
             }
         }
         .onChange(of: navigator.openWantToVisit) { _, _ in takeWantToVisit() }
+        .onChange(of: navigator.savedTree) { _, _ in takeSavedTree() }
+        .modifier(SavedTreeSheet(catalogue: catalogue))
         // Keyed on WHO is signed in, so a sign-in or a sign-out while this tab
         // is open asks the server again at once.
         .task(id: account.isSignedIn ? (account.session?.userId ?? "") : nil) {
@@ -746,6 +757,7 @@ struct CollectView: View {
                         switch item {
                         case .mine(let s):
                             SheetLink(route: .mine(s.id)) { CollectedTile(kind: .mine(s), city: cityOf(item).map(PlaceShown.name), pending: s.awaitsLook).clipShape(Self.tileShape) }
+                                .accessibilityIdentifier("mine-tile")
                         case .sent(let t):
                             CollectedTile(kind: .sent(t), city: PlaceShown.name(t.city), pending: t.status == .sent).clipShape(Self.tileShape)
                         case .tree(let t, _):

@@ -4205,7 +4205,7 @@
 {
 "t": "Button",
 "id": "collect-none-of-these",
-"label": "Yes, add this tree",
+"label": "Add new tree",
 "y": 784.0,
 "h": 48.0,
 "x": 20.0,

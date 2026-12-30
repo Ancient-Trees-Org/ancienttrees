@@ -632,17 +632,23 @@ export const SIGNIN_JS = `
       if (d.length === digits) tryCode();
     });
     cf.addEventListener('submit', function(ev) { ev.preventDefault(); tryCode(); });
+    el('code-open').addEventListener('click', function() {
+      this.hidden = true;
+      el('code-box').hidden = false;
+      field.focus();
+      try { at.track('signin-code', 'opened'); } catch (e) {}
+    });
   }
-  // A mail just went out: an empty field with the cursor in it.
+  // A mail just went out: the code step closed and empty.
   window.atCodeStep = function(p) {
     var f = document.getElementById(p + '-code');
     if (!f) return;
     f.value = '';
     f.dispatchEvent(new Event('input'));
     document.getElementById(p + '-code-no').hidden = true;
-    // Not on a phone: the magic link in the mail leads there, and the number pad would
-    // cover the words that say so (Hidde, 2026-12-30). A laptop types the code.
-    if (matchMedia('(hover: hover) and (pointer: fine)').matches) f.focus();
+    // Closed again: the magic link leads, the code opens from its own line (Hidde, 2026-12-30).
+    document.getElementById(p + '-code-box').hidden = true;
+    document.getElementById(p + '-code-open').hidden = false;
   };
   wire('signin');
   wire('acct');

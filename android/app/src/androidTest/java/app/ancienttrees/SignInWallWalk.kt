@@ -143,6 +143,8 @@ class SignInWallWalk {
             rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
             rule.waitForIdle()
             rule.tapInSight("signin-email-send", slow)
+            rule.waitUntilAtLeastOneExists(hasTestTag("signin-use-code"), slow)
+            rule.onNodeWithTag("signin-use-code").performClick()
             rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
             rule.onNodeWithTag("signin-code-field").performTextInput("12345678")
             rule.waitUntil(slow) { !exists("signin-wall") }
@@ -197,6 +199,8 @@ class SignInWallWalk {
         rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
         rule.waitForIdle()
         rule.tapInSight("signin-email-send", slow)
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-use-code"), slow)
+        rule.onNodeWithTag("signin-use-code").performClick()
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
         rule.onNodeWithTag("signin-code-field").performTextInput("12345678")
         rule.waitUntil(slow) { !exists("signin-wall") }

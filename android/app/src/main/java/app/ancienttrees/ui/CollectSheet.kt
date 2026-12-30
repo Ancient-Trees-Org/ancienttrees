@@ -70,6 +70,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
@@ -855,11 +856,21 @@ private fun FitStep(onClose: () -> Unit, content: @Composable ColumnScope.() -> 
     }
 }
 
+/**
+ * The title and the X on one line, the same on every full-height step (CollectSheet.swift
+ * stepTitle). The X's middle 40 under the sheet's top, as the iPhone's: 18 above its 44 box;
+ * this box is 48, so 11 here (android_spacing, night QA 2026-12-08).
+ */
 @Composable
-private fun CloseRow(onClose: () -> Unit) {
-    // closeRow: 12 in and a 44 box, the 30 circle 19 from the edge; this 48 box
-    // takes 10 to put it there (it stood at 11).
-    Row(Modifier.fillMaxWidth().padding(horizontal = 10.dp), horizontalArrangement = Arrangement.End) {
+private fun StepTitle(text: String, onClose: () -> Unit) {
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 10.dp, top = 11.dp),
+    ) {
+        Text(
+            text, fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, lineHeight = 30.sp,
+            color = Brand.colors.ink, modifier = Modifier.weight(1f),
+        )
         SheetCloseButton(onClose)
     }
 }
@@ -903,9 +914,8 @@ private fun PlaceStep(
     var typing by remember { mutableStateOf(false) }
     val ready = wide || mayPlace
     Column(Modifier.fillMaxSize()) {
-        CloseRow(onClose)
-        Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(stringResource(R.string.cf_where), fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp, color = brand.ink)
+        StepTitle(stringResource(R.string.cf_where), onClose)
+        Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 12.dp)) {
             Text(stringResource(R.string.cf_place_reason), fontSize = 15.sp, color = brand.inkSoft)
         }
         Box(Modifier.fillMaxWidth().weight(1f)) {
@@ -997,10 +1007,19 @@ private fun IdentifyStep(
     val near = if (nothingNear) emptyList() else shortlist
     val leads = CollectRules.listLeads(here.lat, here.lng, near)
     var showOurs by remember { mutableStateOf(false) }
-    val yoursLead = candidates.isEmpty() && ownNear.isNotEmpty()
-    val nearCount = if (candidates.isEmpty()) ownNear.size else near.size
+    // The search is open: Back where the magnifying glass was, as in the map's own
+    // bar, to where you came from (CollectSheet.swift `searching`; Hidde, 2026-12-30).
+    val searchFocus = androidx.compose.ui.platform.LocalFocusManager.current
+    var searchFocused by remember { mutableStateOf(false) }
+    val searching = searchFocused || query.isNotEmpty() || (!leads && showOurs)
+    fun leaveSearch() { searchFocus.clearFocus(); searchKeyboard?.hide(); onQuery(""); showOurs = false }
+    androidx.activity.compose.BackHandler(enabled = searching) { leaveSearch() }
+    // A tree of yours right here is the question, also when one of ours stands further on
+    // (CollectSheet.swift yoursLead, 2026-12-30).
+    val yoursLead = !leads && ownNear.isNotEmpty()
+    val nearCount = (if (leads) near.size else 0) + ownNear.size
     val intro = when {
-        candidates.isEmpty() && ownNear.isNotEmpty() -> stringResource(R.string.cf_blurb_yours)
+        yoursLead -> stringResource(R.string.cf_blurb_yours)
         leads && near.size == 1 -> stringResource(R.string.cf_near_one,
             CollectRules.distance(CollectRules.withinMetres(here.lat, here.lng, near), Units.now))
         leads -> stringResource(R.string.cf_near_many,
@@ -1011,21 +1030,7 @@ private fun IdentifyStep(
         }
     }
     Column(Modifier.fillMaxSize()) {
-        // THE CLOSE BUTTON ON THE TITLE'S LINE (it floated 44 above it).
-        // The X's middle 40 under the sheet's top, as the iPhone's (identifyTitle:
-        // 18 above its 44 box; this box is 48, so 11 here). At 4 the title and X
-        // stood 7 higher than the iPhone's (android_spacing, night QA 2026-12-08).
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            modifier = Modifier.fillMaxWidth().padding(start = 20.dp, end = 10.dp, top = 11.dp),
-        ) {
-            Text(
-                stringResource(if (!leads && !yoursLead) R.string.cf_new_tree_q else if (nearCount == 1) R.string.cf_is_it_one else R.string.cf_is_it_these),
-                fontFamily = BrandFace, fontWeight = FontWeight.ExtraBold, fontSize = 26.sp, lineHeight = 30.sp,
-                color = brand.ink, modifier = Modifier.weight(1f),
-            )
-            SheetCloseButton(onClose)
-        }
+        StepTitle(stringResource(if (!leads && !yoursLead) R.string.cf_new_tree_q else if (nearCount == 1) R.string.cf_is_it_one else R.string.cf_is_it_these), onClose)
         Column(
             verticalArrangement = Arrangement.spacedBy(14.dp),
             modifier = Modifier
@@ -1037,7 +1042,7 @@ private fun IdentifyStep(
         ) {
             val photo = remember(shot) { shot?.takeIf { it.size > 1 }?.let { android.graphics.BitmapFactory.decodeByteArray(it, 0, it.size) } }
             if (photo != null) {
-                Box(Modifier.fillMaxWidth().height(if (leads) 128.dp else 300.dp).clip(RoundedCornerShape(16.dp)).testTag("collect-your-photo")) {
+                Box(Modifier.fillMaxWidth().height(if (leads || searching) 128.dp else 300.dp).clip(RoundedCornerShape(16.dp)).testTag("collect-your-photo")) {
                     androidx.compose.foundation.Image(
                         photo.asImageBitmap(), null,
                         contentScale = androidx.compose.ui.layout.ContentScale.Crop, modifier = Modifier.fillMaxSize(),
@@ -1080,7 +1085,15 @@ private fun IdentifyStep(
                         .background(brand.surfaceMuted, RoundedCornerShape(14.dp))
                         .padding(horizontal = 12.dp),
                 ) {
-                    Icon(Sym.Search, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp))
+                    if (searching) {
+                        val backSaid = stringResource(R.string.back)
+                        Box(
+                            contentAlignment = Alignment.Center,
+                            modifier = Modifier.size(width = 22.dp, height = 44.dp)
+                                .clickable(interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }, indication = null, role = Role.Button) { leaveSearch() }
+                                .semantics { contentDescription = backSaid }.testTag("collect-search-back"),
+                        ) { Icon(Sym.ArrowBack, null, tint = brand.ink, modifier = Modifier.size(22.dp)) }
+                    } else Icon(Sym.Search, null, tint = brand.inkSoft, modifier = Modifier.size(20.dp))
                     Spacer(Modifier.width(8.dp))
                     Box(Modifier.weight(1f)) {
                         BasicTextField(
@@ -1093,7 +1106,7 @@ private fun IdentifyStep(
                             // (CollectSheet.swift: .autocorrectionDisabled, .submitLabel(.search)).
                             keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(autoCorrectEnabled = false, imeAction = androidx.compose.ui.text.input.ImeAction.Search),
                             keyboardActions = androidx.compose.foundation.text.KeyboardActions(onSearch = { searchKeyboard?.hide() }),
-                            modifier = Modifier.fillMaxWidth().testTag("collect-search"),
+                            modifier = Modifier.fillMaxWidth().onFocusChanged { searchFocused = it.isFocused }.testTag("collect-search"),
                         )
                         if (query.isEmpty()) Text(stringResource(R.string.cf_search), fontSize = 16.sp, color = brand.inkSoft)
                     }
@@ -1108,22 +1121,8 @@ private fun IdentifyStep(
                     modifier = Modifier.padding(top = 4.dp))
             }
             if (leads || showOurs) candidates.forEachIndexed { i, t ->
-                Box {
-                    CandidateRow(t, here, located, compass, Modifier.clickable(role = Role.Button) { onCompare(t) }.testTag("collect-candidate-$i"))
-                    val label = stringResource(R.string.cf_compare_named, t.shownName)
-                    Box(
-                        contentAlignment = Alignment.Center,
-                        modifier = Modifier
-                            .align(Alignment.TopEnd)
-                            .size(44.dp)
-                            .clickable(role = Role.Button) { onCompare(t) }
-                            .semantics { contentDescription = label }
-                            .testTag("collect-compare-$i"),
-                    ) {
-                        // info.circle at 20 (CollectSheet.swift:961).
-                        Icon(Sym.Info, null, tint = brand.moss, modifier = Modifier.size(27.dp))
-                    }
-                }
+                // One row, one button: a tap compares (CollectSheet.swift, 2026-12-30).
+                CandidateRow(t, here, located, compass, Modifier.clickable(role = Role.Button) { onCompare(t) }.testTag("collect-candidate-$i"))
             }
         }
         // THE FOOT, always in reach: one green button, and the quiet way out while
@@ -1156,10 +1155,8 @@ private fun OwnRow(s: OwnSighting, here: Here, mine: MyTrees, modifier: Modifier
         verticalAlignment = Alignment.Top,
         modifier = Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(14.dp))
-            .background(brand.surface)
             .then(modifier)
-            .padding(12.dp),
+            .padding(vertical = 4.dp),
     ) {
         OwnPhoto(s, mine, Modifier.size(56.dp).clip(RoundedCornerShape(11.dp)), maxSide = 168) {
             Box(Modifier.size(56.dp).clip(RoundedCornerShape(11.dp)).background(brand.surfaceMuted))
@@ -1170,7 +1167,8 @@ private fun OwnRow(s: OwnSighting, here: Here, mine: MyTrees, modifier: Modifier
             val metres = (Geo.km(here.lat, here.lng, s.lat, s.lng) * 1000).toInt()
             Text(stringResource(R.string.cf_your_tree_at, CollectRules.distance(metres, Units.now)), fontSize = 13.sp, color = brand.inkSoft)
         }
-        Spacer(Modifier.width(32.dp))
+        Spacer(Modifier.width(8.dp))
+        Box(Modifier.height(56.dp), contentAlignment = Alignment.Center) { Icon(Sym.ChevronRight, null, tint = brand.moss, modifier = Modifier.size(20.dp)) }
     }
 }
 
@@ -1191,10 +1189,8 @@ private fun CandidateRow(t: Tree, here: Here, located: Boolean, compass: Array<S
         verticalAlignment = Alignment.Top,
         modifier = Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(14.dp))
-            .background(brand.surface)
             .then(modifier)
-            .padding(12.dp),
+            .padding(vertical = 4.dp),
     ) {
         val p = t.photo
         Box(Modifier.size(56.dp).clip(RoundedCornerShape(11.dp)).background(brand.surfaceMuted), contentAlignment = Alignment.Center) {
@@ -1213,7 +1209,8 @@ private fun CandidateRow(t: Tree, here: Here, located: Boolean, compass: Array<S
                 Text(stringResource(R.string.cf_rough_row), fontSize = 13.sp, color = brand.inkSoft)
             }
         }
-        Spacer(Modifier.width(32.dp))
+        Spacer(Modifier.width(8.dp))
+        Box(Modifier.height(56.dp), contentAlignment = Alignment.Center) { Icon(Sym.ChevronRight, null, tint = brand.moss, modifier = Modifier.size(20.dp)) }
     }
 }
 
@@ -1233,9 +1230,7 @@ private fun ColumnScope.CompareStep(t: Tree, here: Here, located: Boolean, onThi
             verticalArrangement = Arrangement.spacedBy(4.dp),
             modifier = Modifier
                 .padding(top = 18.dp)
-                .fillMaxWidth()
-                .background(brand.surface, RoundedCornerShape(14.dp))
-                .padding(14.dp),
+                .fillMaxWidth(),
         ) {
             Text(stringResource(R.string.cf_how_find), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 13.sp, color = brand.inkSoft)
             Text(t.howToRecognise, fontSize = 15.sp, color = brand.ink)

@@ -770,7 +770,7 @@ private fun LaneContent(
                 Grid(Modifier.padding(top = 2.dp), shown.map<TimelineItem, @Composable () -> Unit> { item ->
                     @Composable {
                         when (item) {
-                            is TimelineItem.Mine -> CollectedTile(cityOf(item)?.let(PlaceShown::name), Modifier.clickable { actions.openMine(item.s.id) }, pending = item.s.awaitsLook) {
+                            is TimelineItem.Mine -> CollectedTile(cityOf(item)?.let(PlaceShown::name), Modifier.clickable { actions.openMine(item.s.id) }.testTag("mine-tile"), pending = item.s.awaitsLook) {
                                 OwnPhoto(item.s, mine, Modifier.fillMaxSize(), maxSide = 480) { Named(item.s.name) }
                             }
                             // A tip sent through the website's form, not yet answered (Submission.Sent.status .sent on iOS).

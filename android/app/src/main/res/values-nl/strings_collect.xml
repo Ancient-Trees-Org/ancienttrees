@@ -110,7 +110,7 @@
     <string name="own_photo_no">Nee</string>
     <string name="cf_is_it_one">Is het deze?</string>
     <string name="cf_is_it_these">Is het een van deze?</string>
-    <string name="cf_yes_add">Ja, voeg deze boom toe</string>
+    <string name="cf_yes_add">Nieuwe boom toevoegen</string>
     <string name="cf_no_new">Nee, het is een nieuwe boom</string>
     <string name="cf_none_new">Geen van deze, het is een nieuwe</string>
     <string name="cf_in_metres">In meters</string>

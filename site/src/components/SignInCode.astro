@@ -14,8 +14,11 @@ const T = signInCopy(lang);
 const n = codeLength();
 ---
 <form id={`${prefix}-code-form`} class="signin-form signin-code" data-digits={n} data-short={T.codeShort.replace("%s", String(n))} data-wrong={T.codeWrong} novalidate>
-  <p class="signin-or">{T.orCode}</p>
+  {/* One way in at a time (Hidde, 2026-12-30): the field opens from this line. */}
+  <button type="button" class="signin-change signin-use-code" id={`${prefix}-code-open`}>{T.useCode}</button>
+  <div class="signin-code-box" id={`${prefix}-code-box`} hidden>
   <input type="text" id={`${prefix}-code`} inputmode="numeric" autocomplete="one-time-code" placeholder={"12345678".slice(0, n)} aria-label={T.codeLabel} aria-describedby={`${prefix}-code-no`}>
   <p class="signin-code-no" id={`${prefix}-code-no`} role="alert" hidden></p>
   <button type="submit" class="oauth-btn oauth-quiet"><span>{T.codeGo}</span></button>
+  </div>
 </form>

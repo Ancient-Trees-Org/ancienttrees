@@ -63,6 +63,11 @@ class SignInFormWalk {
         assertTrue("the send never asked /auth/v1/otp", synchronized(asked) { asked.isNotEmpty() })
     }
 
+    private fun openCode() {
+        rule.onNodeWithTag("signin-use-code").performScrollTo().performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
+    }
+
     private fun codeInField(): String = rule.onNodeWithTag("signin-code-field").fetchSemanticsNode()
         .config[androidx.compose.ui.semantics.SemanticsProperties.EditableText].text
 
@@ -116,15 +121,17 @@ class SignInFormWalk {
         rule.waitForIdle()
         rule.tapInSight("signin-email-send", slow)
 
-        rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
-        // THE LINK LEADS (Hidde, 2026-12-30): the way to the mail stands above the field,
-        // and Sign in only shows once there is something to send.
+        // ONE WAY IN AT A TIME (Hidde, 2026-12-30): the way to the mail stands alone, the
+        // code opens from a line of text, and Sign in shows once there is something to send.
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-use-code"), slow)
         rule.onNode(androidx.compose.ui.test.hasText("Tap the magic link in the email", substring = true)).assertExists()
-        val mail = rule.onNodeWithTag("signin-open-mail").fetchSemanticsNode().boundsInWindow
-        val field = rule.onNodeWithTag("signin-code-field").fetchSemanticsNode().boundsInWindow
-        assertTrue("the code stands above the way to the mail", mail.height > 0f && mail.bottom <= field.top)
-        assertTrue("Sign in shows with nothing to send", rule.onAllNodes(hasTestTag("signin-code-send")).fetchSemanticsNodes().isEmpty())
+        rule.onNodeWithTag("signin-open-mail").assertExists()
+        rule.onNodeWithTag("signin-code-field").assertDoesNotExist()
         shot("link-step")
+        openCode()
+        rule.onNodeWithTag("signin-open-mail").assertDoesNotExist()
+        assertTrue("Sign in shows with nothing to send", rule.onAllNodes(hasTestTag("signin-code-send")).fetchSemanticsNodes().isEmpty())
+        shot("code-step")
         rule.onNodeWithTag("signin-code-field").performTextInput("11111111")
         rule.waitUntil(slow) { synchronized(asked) { asked.isNotEmpty() } }
         // A REFUSED CODE LEAVES THE FIELD EMPTY (2026-12-17, PostHog: it stayed, and every
@@ -138,9 +145,9 @@ class SignInFormWalk {
         // A second mail says which one to use.
         rule.onNode(androidx.compose.ui.test.hasText("Send another", substring = true)).performScrollTo().performClick()
         rule.waitUntilAtLeastOneExists(androidx.compose.ui.test.hasText("the newest one", substring = true), slow)
-        rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
         rule.waitForIdle()
         shot("code-second-mail")
+        openCode()
 
         right = true
         rule.onNodeWithTag("signin-code-field").performTextInput("12345678")

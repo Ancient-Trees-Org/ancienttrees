@@ -897,6 +897,23 @@ final class Sightings {
         if all[i].draft != true { Self.syncOne?(all[i]) }
     }
 
+    /// Where a tree only you have stands among ours: the nearest place we publish
+    /// within `ourPlaceKm`.
+    static func ownPlace(_ lat: Double, _ lng: Double, in catalogue: Catalogue) -> (name: String, slug: String, country: String?)? {
+        catalogue.nearest(to: lat, lng, limit: 1, withinKm: ourPlaceKm).first.map { ($0.tree.city, $0.tree.citySlug, $0.tree.country) }
+    }
+
+    /// The pin of a tree still being added, moved: a name we made from the old
+    /// place ("A tree in Amsterdam") follows it to the new one.
+    func moveDraft(_ id: UUID, to at: (lat: Double, lng: Double), place: String?) {
+        guard let i = all.firstIndex(where: { $0.id == id }), all[i].draft == true else { return }
+        let madeUp = !all[i].hasOwnName
+        all[i].lat = at.lat; all[i].lng = at.lng
+        all[i].place = place
+        if madeUp { all[i].name = Self.fallbackName(species: all[i].species, place: place) }
+        persist()
+    }
+
     /// The town the phone named for a tree only you have (TreeDetail's
     /// reverse geocode), kept with the tree so My trees and its name say
     /// Knaresborough rather than the nearest place we map. See `townNamed`.
@@ -1522,6 +1539,13 @@ final class Sightings {
 
 extension Sightings.Sighting {
     /// A name somebody gave it, not the one we made up from species and place.
+    /// The town out of the stored "in Baarn", in the reader's own language: the
+    /// phrase is English and belongs inside a name, not on a line of its own.
+    var placeName: String? {
+        guard let p = place?.trimmingCharacters(in: .whitespaces), !p.isEmpty else { return nil }
+        return PlaceShown.name(p.hasPrefix("in ") ? String(p.dropFirst(3)) : p)
+    }
+
     var hasOwnName: Bool {
         !name.isEmpty && name != Sightings.unnamed && name != Sightings.fallbackName(species: species, place: place)
             && name != Sightings.fallbackName(species: nil, place: place)

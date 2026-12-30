@@ -59,7 +59,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.core.content.FileProvider
 import app.ancienttrees.R
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.account.Collector
@@ -95,6 +94,8 @@ fun EditTree(
     account: app.ancienttrees.account.Account? = null,
     /** The text went: the page shows its Pending card and the snackbar. */
     onSuggested: () -> Unit = {},
+    /** Merge with one of ours, above Remove (EditTree.swift onMerge, 2026-12-30); null where it cannot. */
+    onMerge: ((app.ancienttrees.feed.Tree) -> Unit)? = null,
     /** Opened from one line on your own page: the cursor stands in that field (EditTree.swift startAt). */
     startAt: EditableField? = null,
 ) {
@@ -121,7 +122,7 @@ fun EditTree(
     var viewing by remember { mutableStateOf<Int?>(null) } // -1 the lead, n a further one
     var discarding by remember { mutableStateOf(false) }
     var removing by remember { mutableStateOf(false) }
-    var addMenu by remember { mutableStateOf(false) }
+    var merging by remember { mutableStateOf(false) }
     val cursor = remember { FocusRequester() }
     fun Modifier.at(f: EditableField) = if (f == startAt) focusRequester(cursor) else this
     if (startAt != null) {
@@ -206,109 +207,42 @@ fun EditTree(
         floating = false,
         modifier = Modifier.statusBarsPadding(),
     ) {
-        Column(Modifier.fillMaxWidth().fillMaxHeight().imePadding().testTag("edit-tree")) {
-            SheetNavBar(
-                full = true,
-                leading = stringResource(R.string.cancel) to { cancel() },
-                title = stringResource(R.string.et_title),
-                trailing = stringResource(R.string.ot_save) to { send() },
-                trailingEnabled = !sending,
-                leadingTag = "edit-tree-cancel",
-                trailingTag = "edit-tree-save",
-            )
-            Column(
-                Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(top = 20.dp, bottom = 40.dp).navigationBarsPadding(),
-                verticalArrangement = Arrangement.spacedBy(26.dp),
-            ) {
-                // PHOTOS
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Heading(stringResource(R.string.et_photos))
-                    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        if (live.extras.size < MyTrees.MAX_EXTRAS) {
-                            Box {
-                                Tile(stringResource(R.string.et_add), Modifier.clickable(role = Role.Button) { addMenu = true }.testTag("edit-tree-add-photo")) {
-                                    Box(
-                                        Modifier.size(92.dp).border(1.5.dp, brand.hairline, RoundedCornerShape(14.dp)),
-                                        contentAlignment = Alignment.Center,
-                                    ) { Icon(Sym.Add, null, tint = brand.moss, modifier = Modifier.size(30.dp)) }
-                                }
-                                DropdownMenu(expanded = addMenu, onDismissRequest = { addMenu = false }, containerColor = brand.surface) {
-                                    DropdownMenuItem(
-                                        text = { MenuText(stringResource(R.string.collect_camera), brand.ink) },
-                                        leadingIcon = { Icon(Sym.PhotoCamera, null, tint = brand.ink) },
-                                        onClick = { addMenu = false; runCatching { camera.launch(shot) } },
-                                    )
-                                    DropdownMenuItem(
-                                        text = { MenuText(stringResource(R.string.cf_choose), brand.ink) },
-                                        leadingIcon = { Icon(Sym.PhotoLibrary, null, tint = brand.ink) },
-                                        onClick = { addMenu = false; library() },
-                                    )
-                                }
-                            }
-                        }
-                        if (live.photo != null || live.demo != null) {
-                            val c = Calendar.getInstance().apply { timeInMillis = live.date }
-                            Tile("${monthShort(c.get(Calendar.MONTH) + 1)} ${c.get(Calendar.YEAR)}",
-                                Modifier.clickable(role = Role.Button) { viewing = -1 }.testTag("edit-tree-photo-0")) {
-                                OwnPhoto(live, mine, Modifier.size(92.dp).clip(RoundedCornerShape(14.dp)), maxSide = 300) {}
-                            }
-                        }
-                        live.extras.forEachIndexed { n, path ->
-                            Tile(live.extraMonths.getOrNull(n)?.let { monthShort(it) } ?: " ",
-                                Modifier.clickable(role = Role.Button) { viewing = n }.testTag("edit-tree-photo-${n + 1}")) {
-                                OwnPhoto(live.copy(photo = path, demo = null), mine, Modifier.size(92.dp).clip(RoundedCornerShape(14.dp)), maxSide = 300) {}
-                            }
-                        }
-                    }
+        TreeForm(
+            title = stringResource(R.string.et_title), save = stringResource(R.string.ot_save), saving = sending,
+            onCancel = { cancel() }, onSave = { send() }, cancelTag = "edit-tree-cancel", saveTag = "edit-tree-save",
+            photoCount = 1 + live.extras.size,
+            caption = { n ->
+                if (n == 0) Calendar.getInstance().apply { timeInMillis = live.date }.let { "${monthShort(it.get(Calendar.MONTH) + 1)} ${it.get(Calendar.YEAR)}" }
+                else live.extraMonths.getOrNull(n - 1)?.let { monthShort(it) } ?: " "
+            },
+            photo = { n, m -> OwnPhoto(if (n == 0) live else live.copy(photo = live.extras[n - 1], demo = null), mine, m, maxSide = 300) {} },
+            onPhoto = { n -> viewing = n - 1 },
+            room = live.extras.size < MyTrees.MAX_EXTRAS,
+            onCamera = { runCatching { camera.launch(shot) } }, onLibrary = { library() },
+            lat = lat, lng = lng, place = remember(lat, lng, catalogue) { minePlace(catalogue, lat, lng)?.first }, onPin = { placing = true },
+            name = name, onName = { name = it }, namePrompt = stringResource(R.string.et_name_prompt),
+            species = species, onSpecies = { choosingSpecies = true },
+            age = age, onAge = { age = it }, girth = girth, onGirth = { girth = it }, note = note, onNote = { note = it },
+            cursor = { f -> Modifier.at(f) },
+            description = {
+                if (published != null && account != null && published.story.isNotEmpty()) {
+                    FormField(story, { story = it }, stringResource(R.string.et_description), Modifier.fillMaxWidth().testTag("edit-tree-description"),
+                        singleLine = false, minLines = 4)
                 }
-                // WHERE IT STANDS
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Heading(stringResource(R.string.et_where))
-                    MapInset(lat, lng, side = null, height = 150.dp, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        val place = remember(lat, lng, catalogue) { minePlace(catalogue, lat, lng)?.first }
-                        Text(place ?: stringResource(R.string.et_your_pin), fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
-                        Row(
-                            Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { placing = true }.testTag("edit-tree-move-pin"),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(4.dp),
-                        ) {
-                            Icon(Sym.PinDrop, null, tint = brand.moss, modifier = Modifier.size(18.dp))
-                            Text(stringResource(R.string.ot_move_pin), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
-                        }
-                    }
-                }
-                // ABOUT THE TREE
-                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                    Heading(stringResource(R.string.et_about))
-                    FormField(name, { name = it }, stringResource(R.string.et_name), Modifier.fillMaxWidth().testTag("edit-tree-name"),
-                        placeholder = stringResource(R.string.et_name_prompt))
-                    FormField(
-                        if (species.isEmpty()) stringResource(R.string.et_not_sure) else SpeciesShown.name(species.substringBefore("(").trim()),
-                        {}, stringResource(R.string.et_species), Modifier.fillMaxWidth().testTag("edit-tree-species"),
-                        trailingIcon = Sym.ChevronRight, onClick = { choosingSpecies = true },
-                    )
-                    FormField(age, { age = it }, stringResource(R.string.et_age), Modifier.fillMaxWidth().at(EditableField.AGE).testTag("edit-tree-age"),
-                        placeholder = stringResource(R.string.et_age_prompt))
-                    FormField(girth, { girth = it }, stringResource(R.string.et_girth), Modifier.fillMaxWidth().at(EditableField.GIRTH).testTag("edit-tree-girth"),
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                        placeholder = stringResource(R.string.et_girth_prompt))
-                    if (published != null && account != null && published.story.isNotEmpty()) {
-                        FormField(story, { story = it }, stringResource(R.string.et_description), Modifier.fillMaxWidth().testTag("edit-tree-description"),
-                            singleLine = false, minLines = 4)
-                    }
-                    FormField(note, { note = it }, stringResource(R.string.et_special), Modifier.fillMaxWidth().at(EditableField.STORY).testTag("edit-tree-note"),
-                        singleLine = false, minLines = 4, placeholder = stringResource(R.string.et_special_prompt))
-                    Text(stringResource(R.string.et_hint), fontSize = 13.sp, color = brand.inkSoft, modifier = Modifier.padding(horizontal = 2.dp))
-                    if (failed) Text(stringResource(R.string.et_failed), fontSize = 13.sp, color = brand.dangerText)
-                }
+            },
+            failed = failed,
+            foot = {
+                if (onMerge != null) Box(
+                    Modifier.fillMaxWidth().heightIn(min = 50.dp).clickable(role = Role.Button) { merging = true }.testTag("edit-tree-merge"),
+                    contentAlignment = Alignment.Center,
+                ) { Text(stringResource(R.string.ot_merge), fontSize = 17.sp, color = brand.ink) }
                 // REMOVE, last and marked (Polarsteps' Delete step, iNaturalist's Delete).
                 Box(
                     Modifier.fillMaxWidth().heightIn(min = 50.dp).clickable(role = Role.Button) { removing = true }.testTag("edit-tree-remove"),
                     contentAlignment = Alignment.Center,
                 ) { Text(stringResource(R.string.et_remove), fontSize = 17.sp, color = brand.dangerText) }
-            }
-        }
+            },
+        )
     }
 
     if (choosingSpecies) {
@@ -358,6 +292,10 @@ fun EditTree(
             ),
         )
     }
+    if (merging) MergeChooser(
+        catalogue = catalogue, lat = sighting.lat, lng = sighting.lng,
+        onMerge = { t -> onClose(); onMerge?.invoke(t) }, onClose = { merging = false },
+    )
     if (removing) {
         BrandSheet(
             title = stringResource(R.string.ot_remove_title, OwnSighting.oneLine(sighting.name)),
@@ -372,6 +310,115 @@ fun EditTree(
                 SheetButton(stringResource(R.string.ot_keep), SheetKind.SECONDARY) { removing = false },
             ),
         )
+    }
+}
+
+/**
+ * EVERYTHING ABOUT A TREE YOU HAVE, ON ONE SCREEN: Edit tree and Add new tree are this
+ * same form (EditTree.swift; Hidde, 2026-12-30: "cant we just use that one twice so we
+ * keep it consistent"), as Contacts uses one screen for a new contact and an old one.
+ */
+@Composable
+fun TreeForm(
+    title: String, save: String, saving: Boolean,
+    onCancel: () -> Unit, onSave: () -> Unit, cancelTag: String, saveTag: String,
+    /** The photograph it began with first, then the further ones. */
+    photoCount: Int, caption: (Int) -> String, photo: @Composable (Int, Modifier) -> Unit, onPhoto: ((Int) -> Unit)?,
+    room: Boolean, onCamera: () -> Unit, onLibrary: () -> Unit,
+    lat: Double, lng: Double, place: String?, onPin: () -> Unit,
+    name: String, onName: (String) -> Unit, namePrompt: String,
+    species: String, onSpecies: () -> Unit,
+    age: String, onAge: (String) -> Unit, girth: String, onGirth: (String) -> Unit, note: String, onNote: (String) -> Unit,
+    /** They could not say which of ours it is: no name to give, and the words only reach us. */
+    unsure: Boolean = false,
+    cursor: (EditableField) -> Modifier = { Modifier },
+    top: (@Composable () -> Unit)? = null,
+    description: @Composable () -> Unit = {},
+    failed: Boolean = false,
+    foot: (@Composable () -> Unit)? = null,
+) {
+    val brand = Brand.colors
+    var addMenu by remember { mutableStateOf(false) }
+    Column(Modifier.fillMaxWidth().fillMaxHeight().imePadding().testTag("edit-tree")) {
+        SheetNavBar(
+            full = true, leading = stringResource(R.string.cancel) to onCancel, title = title,
+            trailing = save to onSave, trailingEnabled = !saving, leadingTag = cancelTag, trailingTag = saveTag,
+        )
+        Column(
+            Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(top = 20.dp, bottom = 40.dp).navigationBarsPadding(),
+            verticalArrangement = Arrangement.spacedBy(26.dp),
+        ) {
+            top?.invoke()
+            // PHOTOS: yours first, then the plus.
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Heading(stringResource(R.string.et_photos))
+                Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    for (n in 0 until photoCount) {
+                        Tile(caption(n), (if (onPhoto != null) Modifier.clickable(role = Role.Button) { onPhoto(n) } else Modifier).testTag("edit-tree-photo-$n")) {
+                            photo(n, Modifier.size(92.dp).clip(RoundedCornerShape(14.dp)))
+                        }
+                    }
+                    if (room) Box {
+                        Tile(stringResource(R.string.et_add), Modifier.clickable(role = Role.Button) { addMenu = true }.testTag("edit-tree-add-photo")) {
+                            Box(
+                                Modifier.size(92.dp).border(1.5.dp, brand.hairline, RoundedCornerShape(14.dp)),
+                                contentAlignment = Alignment.Center,
+                            ) { Icon(Sym.Add, null, tint = brand.moss, modifier = Modifier.size(30.dp)) }
+                        }
+                        DropdownMenu(expanded = addMenu, onDismissRequest = { addMenu = false }, containerColor = brand.surface) {
+                            DropdownMenuItem(
+                                text = { MenuText(stringResource(R.string.collect_camera), brand.ink) },
+                                leadingIcon = { Icon(Sym.PhotoCamera, null, tint = brand.ink) },
+                                onClick = { addMenu = false; onCamera() },
+                            )
+                            DropdownMenuItem(
+                                text = { MenuText(stringResource(R.string.cf_choose), brand.ink) },
+                                leadingIcon = { Icon(Sym.PhotoLibrary, null, tint = brand.ink) },
+                                onClick = { addMenu = false; onLibrary() },
+                            )
+                        }
+                    }
+                }
+            }
+            // WHERE IT STANDS
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Heading(stringResource(R.string.et_where))
+                MapInset(lat, lng, side = null, height = 150.dp, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(place ?: stringResource(R.string.et_your_pin), fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+                    Row(
+                        Modifier.heightIn(min = 44.dp).clickable(role = Role.Button, onClick = onPin).testTag("edit-tree-move-pin"),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
+                    ) {
+                        Icon(Sym.PinDrop, null, tint = brand.moss, modifier = Modifier.size(18.dp))
+                        Text(stringResource(R.string.ot_move_pin), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
+                    }
+                }
+            }
+            // ABOUT THE TREE
+            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Heading(stringResource(R.string.et_about))
+                if (!unsure) FormField(name, onName, stringResource(R.string.et_name), Modifier.fillMaxWidth().testTag("edit-tree-name"), placeholder = namePrompt)
+                FormField(
+                    if (species.isEmpty()) stringResource(R.string.et_not_sure) else SpeciesShown.name(species.substringBefore("(").trim()),
+                    {}, stringResource(R.string.et_species), Modifier.fillMaxWidth().testTag("edit-tree-species"),
+                    trailingIcon = Sym.ChevronRight, onClick = onSpecies,
+                )
+                FormField(age, onAge, stringResource(R.string.et_age), Modifier.fillMaxWidth().then(cursor(EditableField.AGE)).testTag("edit-tree-age"),
+                    placeholder = stringResource(R.string.et_age_prompt))
+                FormField(girth, onGirth, stringResource(R.string.et_girth), Modifier.fillMaxWidth().then(cursor(EditableField.GIRTH)).testTag("edit-tree-girth"),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+                    placeholder = stringResource(R.string.et_girth_prompt))
+                description()
+                FormField(note, onNote, stringResource(if (unsure) R.string.cf_tells_apart else R.string.et_special),
+                    Modifier.fillMaxWidth().then(cursor(EditableField.STORY)).testTag("edit-tree-note"),
+                    singleLine = false, minLines = 4, placeholder = stringResource(R.string.et_special_prompt))
+                if (!unsure) Text(stringResource(R.string.et_hint), fontSize = 13.sp, color = brand.inkSoft, modifier = Modifier.padding(horizontal = 2.dp))
+                if (failed) Text(stringResource(R.string.et_failed), fontSize = 13.sp, color = brand.dangerText)
+            }
+            foot?.invoke()
+        }
     }
 }
 

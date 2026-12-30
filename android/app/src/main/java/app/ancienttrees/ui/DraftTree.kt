@@ -5,8 +5,8 @@
 // FieldEditor, and Screens/SpeciesChooser.swift.
 //
 // The draft lives in memory until Save (data/cross-device.json: unsent drafts
-// are the device's); Save sends it to the account and to us as a tree, and the
-// page then stays as your tree (OwnTree.kt) with Share at the foot.
+// are the device's); Save sends it to the account and to us as a tree, and you
+// land on your own trees (SavedTree.kt).
 
 package app.ancienttrees.ui
 
@@ -23,6 +23,8 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -118,12 +120,12 @@ fun girthCm(text: String): Int? {
 
 /**
  * [account] and [mine] given: Save sends the tree here and, once the account
- * holds it, THE PAGE STAYS AS YOUR TREE with Share at the foot (TreeDetail's
- * `live`: "a draft that is saved on this page turns into a saved tree on this
- * page without being opened again"), under the "Added to your trees" sheet.
+ * holds it, [onSaved] lands on your own trees with the card to share over them
+ * (SavedTree.kt; Hidde, 2026-12-30).
  * Without them Save hands the draft to [onSave] and the page closes, as before.
- * [onDiscard] also closes the saved page. [onCity] makes the city a link.
+ * [onCity] makes the city a link.
  */
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
 fun DraftTree(
     initial: Collector.Draft,
@@ -133,8 +135,8 @@ fun DraftTree(
     account: Account? = null,
     mine: MyTrees? = null,
     onCity: ((slug: String, name: String) -> Unit)? = null,
-    /** Merged into one of ours (MergeChooser): the tick and "Trees merged" are the root's. */
-    onMerged: ((Tree) -> Unit)? = null,
+    /** The account holds it: the root closes this page and lands on your trees (SavedTree.kt). */
+    onSaved: (Collector.Draft) -> Unit = {},
 ) {
     val brand = Brand.colors
     val context = LocalContext.current
@@ -159,9 +161,6 @@ fun DraftTree(
     var placing by remember { mutableStateOf(false) }
     var saving by remember { mutableStateOf(false) }
     var saveFailed by remember { mutableStateOf(false) }
-    var savedId by remember { mutableStateOf<String?>(null) }
-    var justSaved by remember { mutableStateOf(false) }
-    var shareTick by remember { mutableStateOf(0) }
     // "I'M NOT SURE WHICH" (Hidde, 2026-12-01): the same page with the shortlist on
     // top, Send at the foot, and the thank-you after it (Collector.saveUnsure).
     val among = remember(draft.unsureOf, catalogue) { draft.unsureOf.mapNotNull { catalogue.byId[it] } }
@@ -170,61 +169,6 @@ fun DraftTree(
     // placeLink: the nearest city we publish within 30 km, as on your saved tree.
     val place = remember(draft.lat, draft.lng, catalogue) { minePlace(catalogue, draft.lat, draft.lng) }
     val city = place?.first
-
-    // SAVED: the same page, now your tree, read from the account.
-    val saved = savedId?.let { id -> mine?.takeIf { it.byId(id) != null } }
-    if (saved != null) {
-        // Merge moved here with the menu: a page still being filled in has none (TreeDetail.swift).
-        OwnTree(savedId!!, saved, catalogue, onBack = onDiscard, onCity = { slug, n -> onCity?.invoke(slug, n) },
-            account = account, onMerged = onMerged, shareTick = shareTick)
-        if (justSaved) {
-            // THE CARD TO SHARE, WHERE YOU LAND (TreeDetail.swift; Hidde, 2026-12-23).
-            val country = place?.let { p -> catalogue.trees.firstOrNull { it.citySlug == p.second }?.country }
-            val card by androidx.compose.runtime.produceState<android.graphics.Bitmap?>(null) {
-                value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
-                    runCatching {
-                        ShareCard.render(context, draft.jpeg?.takeIf { it.size > 1 }?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }, name,
-                            place?.let { ShareCard.place(it.first, country) } ?: species.substringBefore("(").trim().ifEmpty { null }, species.ifEmpty { null })
-                    }.getOrNull()
-                }
-            }
-            // Put away without sharing: the question about hearing when this tree is on the
-            // map (TreeDetail.swift; account/Push.kt Why).
-            fun putAway() {
-                justSaved = false
-                app.ancienttrees.account.Push.did(app.ancienttrees.account.Push.Why.ADDED, name)
-            }
-            BrandSheet(
-                title = stringResource(R.string.cf_added_title),
-                onDismiss = { putAway() },
-                buttons = listOf(
-                    // Done in green, Share grey: a reader took Share for the save (TreeDetail.swift; Hidde, 2026-12-29).
-                    SheetButton(stringResource(R.string.cf_done), SheetKind.PRIMARY, tag = "saved-done") { putAway() },
-                    SheetButton(stringResource(R.string.cf_share_yours), SheetKind.SECONDARY, Sym.ShareSemibold, tag = "saved-share") { justSaved = false; shareTick++ },
-                ),
-                extra = {
-                    // Smaller under large text or on a short screen, so Done and Share stay in sight.
-                    val short = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < 700
-                    val tall = if (short || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) 220.dp else 330.dp
-                    Box(Modifier.padding(top = 18.dp).height(tall), contentAlignment = Alignment.Center) {
-                        card?.let {
-                            Image(it.asImageBitmap(), null, contentScale = ContentScale.Fit,
-                                modifier = Modifier.height(tall).shadow(10.dp, RoundedCornerShape(18.dp)).clip(RoundedCornerShape(18.dp)).testTag("saved-card"))
-                        }
-                    }
-                    // What happens next (TreeDetail.swift saved-next; Hidde, 2026-12-14).
-                    Text(
-                        stringResource(R.string.ot_added_next),
-                        fontSize = 15.sp,
-                        color = Brand.colors.ink,
-                        textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-                        modifier = Modifier.fillMaxWidth().padding(top = 14.dp).testTag("saved-next"),
-                    )
-                },
-            )
-        }
-        return
-    }
 
     fun save() {
         val d = draft.copy(name = name, note = story, species = species.ifEmpty { null }, age = age.ifEmpty { null },
@@ -255,7 +199,7 @@ fun DraftTree(
                             draft.jpeg?.takeIf { it.size > 1 }?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }
                         }?.let { keepOwnPhoto(path, it) }
                     }
-                    savedId = d.id; justSaved = true
+                    onSaved(d)
                 }
                 ok -> onDiscard()
                 else -> saveFailed = true
@@ -295,58 +239,43 @@ fun DraftTree(
 
     BackHandler { if (!saving) confirmingDiscard = true }
 
-    Box(Modifier.fillMaxSize().background(brand.ground)) {
-        Column(Modifier.fillMaxSize().imePadding().verticalScroll(rememberScrollState())) {
-            val bmp = remember(draft.jpeg) {
-                draft.jpeg?.takeIf { it.size > 1 }?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }
-            }
-            // Shorter while you add, so every field below it is in view (TreeDetail.swift heroHeight).
-            val screen = androidx.compose.ui.platform.LocalConfiguration.current
-            val heroH = (screen.screenHeightDp * 0.26f).coerceIn(170f, 220f).dp
-            Box(Modifier.fillMaxWidth().height(heroH)) {
-                if (bmp != null) {
-                    Image(bmp.asImageBitmap(), null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
-                }
-            }
-            Column(
-                verticalArrangement = Arrangement.spacedBy(20.dp),
-                modifier = Modifier.padding(horizontal = 20.dp).padding(top = 20.dp),
-            ) {
-                if (unsure) {
-                    Text(
-                        stringResource(R.string.cf_unsure_title),
-                        fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, lineHeight = 35.sp, color = brand.ink,
-                    )
-                    UnsureCard(among)
-                }
-                DraftFields(
-                    typed = typed, onTyped = { typed = it }, madeUp = madeUp, unsure = unsure,
-                    species = SpeciesShown.name(species.substringBefore("(").trim()), onSpecies = { choosingSpecies = true },
-                    age = age, onAge = { age = it }, girth = girth, onGirth = { girth = it }, story = story, onStory = { story = it },
-                    photos = remember(bmp, extras) { listOfNotNull(bmp) + extras.mapNotNull { BitmapFactory.decodeByteArray(it, 0, it.size) } },
-                    room = extras.size < Collector.MAX_EXTRAS,
-                    onPin = { placing = true },
-                    onCamera = { runCatching { extraCamera.launch(shotFile) } },
-                    onLibrary = { extraLibrary() },
-                )
-                Spacer(Modifier.height(90.dp).navigationBarsPadding())
-            }
-        }
-
-        // The back circle, which asks before anything is thrown away. No menu: every
-        // field stands on the page (TreeDetail.swift, 2026-12-23).
-        DraftBack { if (!saving) confirmingDiscard = true }
-
-        // SAVE, on a tree still being added: the bar at the foot. After it the
-        // page stays and this becomes Share (OwnTree above).
-        Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().background(brand.ground)) {
-            HorizontalDivider(color = brand.hairline)
-            SheetButtonView(
-                if (unsure) SheetButton(stringResource(if (saving) R.string.cf_adding else R.string.send), SheetKind.PRIMARY, Sym.SendFill) { save() }
-                else SheetButton(stringResource(if (saving) R.string.cf_adding else R.string.cf_save_tree), SheetKind.PRIMARY, Sym.Check) { save() },
-                Modifier.padding(horizontal = 20.dp, vertical = 10.dp).navigationBarsPadding().testTag("draft-save"),
-            )
-        }
+    val shots = remember(draft.jpeg, extras) {
+        (listOfNotNull(draft.jpeg?.takeIf { it.size > 1 }) + extras).mapNotNull { BitmapFactory.decodeByteArray(it, 0, it.size) }
+    }
+    val first = if ((draft.jpeg?.size ?: 0) > 1) 1 else 0
+    // EDIT TREE'S OWN SCREEN (TreeForm; Hidde, 2026-12-30), over whatever you came from.
+    Box(
+        // Nothing under it takes a finger. Never clickable: that makes the whole form one
+        // button to TalkBack, and its fields lose their own names (FlowWalk addATreeDraft).
+        Modifier.fillMaxSize().background(brand.ground)
+            .pointerInput(Unit) { detectTapGestures { } }
+            .windowInsetsPadding(androidx.compose.foundation.layout.WindowInsets.statusBarsIgnoringVisibility),
+    ) {
+        TreeForm(
+            title = stringResource(if (unsure) R.string.cf_unsure_title else R.string.cf_yes_add),
+            save = stringResource(if (unsure) R.string.send else R.string.ot_save), saving = saving,
+            onCancel = { if (!saving) confirmingDiscard = true }, onSave = { save() }, cancelTag = "draft-back", saveTag = "draft-save",
+            photoCount = shots.size,
+            caption = { n ->
+                if (n < first) java.util.Calendar.getInstance().apply { time = draft.taken ?: java.util.Date() }
+                    .let { "${monthShort(it.get(java.util.Calendar.MONTH) + 1)} ${it.get(java.util.Calendar.YEAR)}" }
+                else extraMonths.getOrNull(n - first)?.let { monthShort(it) } ?: " "
+            },
+            photo = { n, m -> Image(shots[n].asImageBitmap(), null, contentScale = ContentScale.Crop, modifier = m) },
+            onPhoto = null,
+            room = extras.size < Collector.MAX_EXTRAS,
+            onCamera = { runCatching { extraCamera.launch(shotFile) } }, onLibrary = { extraLibrary() },
+            lat = draft.lat, lng = draft.lng, place = city, onPin = { placing = true },
+            name = typed, onName = { typed = it }, namePrompt = madeUp,
+            species = species, onSpecies = { choosingSpecies = true },
+            age = age, onAge = { age = it }, girth = girth, onGirth = { girth = it }, note = story, onNote = { story = it },
+            unsure = unsure,
+            top = {
+                if (unsure) UnsureCard(among)
+                // The fields are not homework (Hidde, 2026-12-29).
+                else Text(stringResource(R.string.ot_we_look), fontSize = 15.sp, color = brand.ink, modifier = Modifier.testTag("draft-we-look"))
+            },
+        )
     }
     if (saveFailed) CollectFailedSheet(onDismiss = { saveFailed = false })
     // After Send: today's thank-you, and Done closes the page (nothing was added
@@ -410,23 +339,6 @@ fun DraftTree(
                 SheetButton(stringResource(R.string.cf_keep_editing), SheetKind.SECONDARY) { confirmingDiscard = false },
             ),
         )
-    }
-}
-
-/** The back circle on a draft, which asks before it leaves. */
-@Composable
-@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun DraftBack(onBack: () -> Unit) {
-    val back = stringResource(R.string.cf_back)
-    // At the top of the safe area, as the iPhone's toolbar (BackButton {16, 62}).
-    Box(Modifier.windowInsetsPadding(androidx.compose.foundation.layout.WindowInsets.statusBarsIgnoringVisibility).padding(horizontal = 16.dp).padding(top = TopRow.TOP)) {
-        Box(
-            Modifier.size(TopRow.SIZE).softDisc()
-                .clickable(role = Role.Button, onClick = onBack).semantics { contentDescription = back }.testTag("draft-back"),
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(Sym.ArrowBack, null, tint = Brand.colors.moss, modifier = Modifier.size(20.dp))
-        }
     }
 }
 

@@ -18,6 +18,7 @@
 
 import SwiftUI
 import MapKit
+import CoreLocation
 
 struct EditTree: View {
     let sighting: Sightings.Sighting
@@ -32,8 +33,17 @@ struct EditTree: View {
     var published: Tree? = nil
     /// The text went: the page shows its Pending card and the snackbar.
     var onSuggested: () -> Void = {}
+    /// MERGE WITH ONE OF OURS, above Remove (Hidde, 2026-12-30: in the page's menu it took
+    /// "te veel aandacht"; one merge on record in two months). Nil where it cannot.
+    var onMerge: ((Tree) -> Void)? = nil
     /// Opened from one line on your own page: the cursor stands in that field.
     var startAt: Field? = nil
+    /// A TREE STILL BEING ADDED, on this same screen (Hidde, 2026-12-30: "cant we
+    /// just use that one twice so we keep it consistent"), as Contacts uses one
+    /// screen for a new contact and for changing one. Called when it was saved,
+    /// with the line under its name on the share card; `isUnsure` when they could
+    /// not say which of ours it is.
+    var onAdded: ((Sightings.Sighting, _ place: String?) -> Void)? = nil
 
     enum Field: Hashable { case name, age, girth, note }
     @FocusState private var focus: Field?
@@ -63,6 +73,14 @@ struct EditTree: View {
     @State private var viewing: PhotoRef?
     @State private var confirmingDiscard = false
     @State private var confirmingRemove = false
+    @State private var merging = false
+    @State private var mergeInto: Tree?
+    @State private var sentUnsure = false
+    /// The town the phone names, where no place of ours is near.
+    @State private var town: (name: String, country: String?)?
+
+    private var adding: Bool { onAdded != nil }
+    private var unsure: Bool { adding && live.isUnsure }
 
     /// One of the tree's photographs: the lead (`extra` nil) or a further one.
     struct PhotoRef: Identifiable {
@@ -91,10 +109,32 @@ struct EditTree: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 26) {
+                    if unsure {
+                        UnsureCard(among: (live.unsureOf ?? []).compactMap { catalogue.tree($0) })
+                    } else if adding {
+                        // The fields are not homework (Hidde, 2026-12-29, after a reader asked
+                        // why they fill in what we look up anyway).
+                        Text("Fill in what you know. We'll look into the rest after you save.")
+                            .font(.subheadline).foregroundStyle(Brand.ink)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .accessibilityIdentifier("draft-we-look")
+                    }
                     photos
                     place
                     about
-                    Button(role: .destructive) { confirmingRemove = true } label: {
+                    if onMerge != nil {
+                        Button { merging = true } label: {
+                            Text("Merge with another tree")
+                                .font(.body).foregroundStyle(Brand.ink)
+                                .frame(maxWidth: .infinity, minHeight: 50)
+                                .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline))
+                                .contentShape(.rect)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("edit-tree-merge")
+                        .padding(.bottom, -14)
+                    }
+                    if !adding { Button(role: .destructive) { confirmingRemove = true } label: {
                         Text("Remove this tree")
                             .font(.body)
                             .foregroundStyle(Brand.dangerText)
@@ -103,7 +143,7 @@ struct EditTree: View {
                             .contentShape(.rect)
                     }
                     .buttonStyle(.plain)
-                    .accessibilityIdentifier("edit-tree-remove")
+                    .accessibilityIdentifier("edit-tree-remove") }
                 }
                 .padding(.horizontal, 20)
                 .padding(.top, 20)
@@ -111,17 +151,27 @@ struct EditTree: View {
             }
             .scrollDismissesKeyboard(.interactively)
             .background(Brand.ground)
-            .navigationTitle("Edit tree")
+            .navigationTitle(unsure ? "Not sure which" : adding ? "Add new tree" : "Edit tree")
             .navigationBarTitleDisplayMode(.inline)
+            // Solid: words sliding under a see-through bar read as a smear (2026-12-30).
+            .toolbarBackground(Brand.ground, for: .navigationBar)
+            .toolbarBackgroundVisibility(.visible, for: .navigationBar)
             .toolbar {
+                // Shrinks before it is cut: "Neuen Baum hinzufügen" on the small iPhone.
+                ToolbarItem(placement: .principal) {
+                    Text(unsure ? "Not sure which" : adding ? "Add new tree" : "Edit tree")
+                        .font(.headline).foregroundStyle(Brand.ink)
+                        .lineLimit(1).minimumScaleFactor(0.7)
+                        .accessibilityAddTraits(.isHeader)
+                }
                 ToolbarItem(placement: .topBarLeading) {
-                    Button("Cancel") { if dirty { confirmingDiscard = true } else { dismiss() } }
-                        .accessibilityIdentifier("edit-tree-cancel")
+                    Button("Cancel") { if adding || dirty { confirmingDiscard = true } else { dismiss() } }
+                        .accessibilityIdentifier(adding ? "draft-back" : "edit-tree-cancel")
                 }
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button { send() } label: { Text("Save").bold() }
+                    Button { if unsure { sendUnsure() } else if adding { add() } else { send() } } label: { Text(unsure ? "Send" : "Save").bold() }
                         .disabled(sending)
-                        .accessibilityIdentifier("edit-tree-save")
+                        .accessibilityIdentifier(adding ? "draft-save" : "edit-tree-save")
                 }
             }
         }
@@ -130,7 +180,8 @@ struct EditTree: View {
         .onAppear {
             guard !loaded else { return }
             loaded = true
-            name = sighting.name
+            // A name we made up is the prompt of an empty field, so typing replaces it.
+            name = adding && !sighting.hasOwnName ? "" : sighting.name
             species = sighting.species ?? ""
             age = sighting.age ?? ""
             girth = girthText
@@ -145,14 +196,32 @@ struct EditTree: View {
             try? await Task.sleep(for: .milliseconds(450))
             focus = startAt
         }
+        .task(id: adding ? [lat, lng] : []) { await nameTheTown() }
         .sheet(isPresented: $choosingSpecies) {
             SpeciesChooser(catalogue: catalogue, nearby: nearbySpecies,
-                           current: Tree.commonName(of: species)) { picked in species = picked }
+                           current: Tree.commonName(of: species)) { picked in
+                species = picked
+                // The made-up name follows it: "Oak in Nara".
+                if adding { sightings.update(sighting.id, species: picked) }
+            }
         }
         .fullScreenCover(isPresented: $placing) {
             PlacePin(tree: pinTree, catalogue: catalogue,
-                     onPlaced: { c in lat = c.latitude; lng = c.longitude })
+                     onPlaced: { c in
+                         lat = c.latitude; lng = c.longitude
+                         if adding {
+                             let n = catalogue.nearest(to: lat, lng, limit: 1, withinKm: 30).first
+                             sightings.moveDraft(sighting.id, to: (lat, lng), place: Sightings.placePhrase(nearestCity: n?.tree.city, km: n?.km))
+                         }
+                     })
                 .environment(account)
+        }
+        .sheet(isPresented: $sentUnsure, onDismiss: { dismiss() }) {
+            BrandSheet(
+                icon: "paperplane.fill",
+                title: String(localized: "Thank you, that helps"),
+                message: String(localized: "We will work out which tree it is from your photograph, and your log will show it once we know."),
+                buttons: [.primary(String(localized: "Done"), id: "collect-unsure-done") { sentUnsure = false }])
         }
         .fullScreenCover(isPresented: $camera) {
             CameraPicker { image in
@@ -171,14 +240,22 @@ struct EditTree: View {
         .sheet(item: $refused) { which in PermissionRecovery(permission: which, onDecline: nil) }
         .sheet(item: $viewing) { ref in photoSheet(ref) }
         .sheet(isPresented: $confirmingDiscard) {
-            BrandSheet(title: String(localized: "Discard your changes?"),
+            BrandSheet(title: adding ? String(localized: "Discard this tree?") : String(localized: "Discard your changes?"),
+                       message: adding ? String(localized: "You will lose the photograph and what you have filled in.") : nil,
                        buttons: [
-                        .destructive(String(localized: "Discard", comment: "button: throw away edits"), id: "edit-tree-discard") {
+                        .destructive(String(localized: "Discard", comment: "button: throw away edits"), id: adding ? "discard-confirm" : "edit-tree-discard") {
                             confirmingDiscard = false
                             dismiss()
+                            if adding { sightings.remove(sighting.id) }
                         },
-                        .secondary(String(localized: "Keep editing")) { confirmingDiscard = false },
+                        .secondary(String(localized: "Keep editing"), id: "draft-keep-editing") { confirmingDiscard = false },
                        ])
+        }
+        .sheet(isPresented: $merging, onDismiss: {
+            // Once the chooser is down: this screen closes and the page merges.
+            if let t = mergeInto { mergeInto = nil; dismiss(); onMerge?(t) }
+        }) {
+            MergeChooser(catalogue: catalogue, origin: (sighting.lat, sighting.lng)) { t in mergeInto = t }
         }
         .sheet(isPresented: $confirmingRemove) {
             BrandSheet(
@@ -208,6 +285,20 @@ struct EditTree: View {
             heading("Photos")
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(alignment: .top, spacing: 10) {
+                    if let lead = sightings.image(s) {
+                        Button { viewing = PhotoRef(extra: nil) } label: {
+                            tile(caption: Self.monthYear(s.date)) { picture(lead) }
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("edit-tree-photo-0")
+                    }
+                    ForEach(Array(extras.enumerated()), id: \.offset) { n, x in
+                        Button { viewing = PhotoRef(extra: n) } label: {
+                            tile(caption: x.month.map(Self.monthName) ?? " ") { picture(x.image) }
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("edit-tree-photo-\(n + 1)")
+                    }
                     if (s.extraPhotos?.count ?? 0) < Sightings.maxExtras {
                         Menu {
                             Button {
@@ -227,20 +318,6 @@ struct EditTree: View {
                         }
                         .buttonStyle(.plain)
                         .accessibilityIdentifier("edit-tree-add-photo")
-                    }
-                    if let lead = sightings.image(s) {
-                        Button { viewing = PhotoRef(extra: nil) } label: {
-                            tile(caption: Self.monthYear(s.date)) { picture(lead) }
-                        }
-                        .buttonStyle(.plain)
-                        .accessibilityIdentifier("edit-tree-photo-0")
-                    }
-                    ForEach(Array(extras.enumerated()), id: \.offset) { n, x in
-                        Button { viewing = PhotoRef(extra: n) } label: {
-                            tile(caption: x.month.map(Self.monthName) ?? " ") { picture(x.image) }
-                        }
-                        .buttonStyle(.plain)
-                        .accessibilityIdentifier("edit-tree-photo-\(n + 1)")
                     }
                 }
             }
@@ -274,7 +351,7 @@ struct EditTree: View {
             heading("Where it stands")
             editMap(lat: lat, lng: lng)
             HStack {
-                Text(live.place.flatMap { $0.isEmpty ? nil : $0 } ?? String(localized: "Your pin"))
+                Text(live.placeName ?? String(localized: "Your pin"))
                     .font(.subheadline)
                     .foregroundStyle(Brand.ink)
                 Spacer()
@@ -294,12 +371,15 @@ struct EditTree: View {
         VStack(alignment: .leading, spacing: 10) {
             heading("About the tree")
             VStack(spacing: 0) {
-                field("Name") {
-                    TextField("What do you call it?", text: $name)
-                        .focused($focus, equals: .name)
-                        .accessibilityIdentifier("edit-tree-name")
+                if !unsure {
+                    field("Name") {
+                        TextField("", text: $name, prompt: adding ? Text(live.name) : Text("What do you call it?"))
+                            .focused($focus, equals: .name)
+                            .accessibilityLabel("Name")
+                            .accessibilityIdentifier("edit-tree-name")
+                    }
+                    Divider().overlay(Brand.hairline)
                 }
-                Divider().overlay(Brand.hairline)
                 Button { choosingSpecies = true } label: {
                     field("Species") {
                         HStack {
@@ -331,7 +411,7 @@ struct EditTree: View {
                     editDescription($story, id: "edit-tree-description")
                     Divider().overlay(Brand.hairline)
                 }
-                field("What makes it special") {
+                field(unsure ? "Anything that tells it apart?" : "What makes it special") {
                     TextField("A story, what you saw, why it is worth the walk", text: $note, axis: .vertical)
                         .lineLimit(4...10)
                         .focused($focus, equals: .note)
@@ -341,10 +421,13 @@ struct EditTree: View {
             .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline))
             // Said where it is typed (Hidde, 2026-11-15: "zeg dus ook dat het
             // openbaar wordt"), the same line as the field it replaces.
-            Text("Your words show on the tree's page with your profile name.")
-                .font(.footnote)
-                .foregroundStyle(Brand.inkSoft)
-                .padding(.horizontal, 2)
+            // Not when unsure, whose words only reach us.
+            if !unsure {
+                Text("Your words show on the tree's page with your profile name.")
+                    .font(.footnote)
+                    .foregroundStyle(Brand.inkSoft)
+                    .padding(.horizontal, 2)
+            }
             if failed {
                 Text("That did not go through. Try again in a moment.")
                     .font(.footnote).foregroundStyle(Brand.dangerText)
@@ -386,8 +469,61 @@ struct EditTree: View {
         }
     }
 
-    private func save() {
-        let s = sighting
+    // MARK: - a tree still being added
+
+    private func nameTheTown() async {
+        guard adding, lat != 0 || lng != 0, Sightings.ownPlace(lat, lng, in: catalogue) == nil else { town = nil; return }
+        let mark = try? await CLGeocoder().reverseGeocodeLocation(CLLocation(latitude: lat, longitude: lng)).first
+        guard !Task.isCancelled, let mark else { return }
+        town = (mark.locality ?? mark.administrativeArea).map { ($0, mark.country) }
+        // "A tree in Knaresborough", never "near Ripon" (Plus answer, 2026-11-22).
+        if let t = mark.locality { sightings.namePlace(sighting.id, town: t) }
+    }
+
+    /// "Nara, Japan" on the share card, or the species where nobody can name the place.
+    private var placeLine: String? {
+        if let p = Sightings.ownPlace(lat, lng, in: catalogue) { return ShareCard.place(p.name, p.country) }
+        if let town { return ShareCard.place(town.name, town.country) }
+        return species.isEmpty ? nil : SpeciesShown.name(Tree.commonName(of: species))
+    }
+
+    private func add() {
+        write()
+        guard let s = sightings.commit(sighting.id) else { return }
+        let city = catalogue.nearest(to: s.lat, s.lng, limit: 1, withinKm: 30).first?.tree.city
+        Task { await Submission.offer(s, city: city, account: account, sightings: sightings) }
+        onAdded?(s, placeLine)
+        dismiss()
+    }
+
+    /// Send when they could not say which: the photograph and what was added go to
+    /// your log (no tree named, nothing ticked), and the "could not tell which tree"
+    /// report carries the shortlist and their line beside it, from
+    /// "app:collect-unsure" as it always came (Android's Collector.saveUnsure).
+    private func sendUnsure() {
+        let among = (live.unsureOf ?? []).compactMap { catalogue.tree($0) }
+        write()
+        guard let s = sightings.commit(sighting.id) else { return }
+        let city = catalogue.nearest(to: s.lat, s.lng, limit: 1, withinKm: 30).first?.tree.city ?? ""
+        sentUnsure = true
+        Task {
+            var d = Submission.Draft()
+            d.kind = .correction
+            d.tree = s.id.uuidString
+            d.city = city
+            d.locationHint = String(format: "%.5f, %.5f (%@)", s.lat, s.lng, s.fixNote ?? "")
+            let apart = s.note.trimmingCharacters(in: .whitespacesAndNewlines)
+            d.why = "could not tell which tree: "
+                + among.map { "\($0.name) (\($0.id))" }.joined(separator: "; ")
+                + (apart.isEmpty ? "" : "\nTells it apart: \(apart)")
+            _ = await Submission.send(d, from: "app:collect-unsure", token: await account.freshToken())
+        }
+    }
+
+    private func save() { write(); dismiss() }
+
+    private func write() {
+        let s = live
         let girthCm: Int? = {
             guard girth != girthText else { return nil }
             if girth.trimmingCharacters(in: .whitespaces).isEmpty { return 0 }
@@ -403,7 +539,6 @@ struct EditTree: View {
                          girthCm: girthCm,
                          note: note != s.note ? note : nil,
                          at: moved ? (lat, lng) : nil)
-        dismiss()
     }
 
     // MARK: - months
@@ -600,6 +735,9 @@ struct SuggestEdit: View {
             .background(Brand.ground)
             .navigationTitle("Suggest an edit")
             .navigationBarTitleDisplayMode(.inline)
+            // Solid: words sliding under a see-through bar read as a smear (2026-12-30).
+            .toolbarBackground(Brand.ground, for: .navigationBar)
+            .toolbarBackgroundVisibility(.visible, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     Button("Cancel") { if changes.isEmpty { dismiss() } else { confirmingDiscard = true } }
@@ -778,6 +916,46 @@ struct AddFacts: View {
             sending = false
             if ok { dismiss(); onSent() } else { failed = true }
         }
+    }
+}
+
+/// "You weren't sure which of these it is": the trees from the list you came
+/// from, each with its photo or its species mark. Nothing in it is a button:
+/// which trunk it is, we work out (drafts/design-2026-12-01-which-tree, C).
+private struct UnsureCard: View {
+    let among: [Tree]
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text("You weren't sure which of these it is")
+                .font(.brand(16, .bold)).foregroundStyle(Brand.ink)
+            Text("We'll work it out from your photo.")
+                .font(.system(size: 14)).foregroundStyle(Brand.inkSoft)
+                .padding(.top, 2).padding(.bottom, 6)
+            ForEach(Array(among.enumerated()), id: \.element.id) { i, t in
+                if i > 0 { Divider() }
+                HStack(spacing: 10) {
+                    Group {
+                        if let p = t.photo, let url = p.card {
+                            TreePhoto(url: url) { Brand.surfaceMuted }
+                        } else {
+                            SpeciesMark(species: t.commonName, color: Brand.moss)
+                        }
+                    }
+                    .frame(width: 36, height: 36)
+                    .background(Brand.surfaceMuted)
+                    .clipShape(.rect(cornerRadius: 8))
+                    Text(t.shownName)
+                        .font(.brand(15, .bold)).foregroundStyle(Brand.ink)
+                        .lineLimit(2)
+                }
+                .frame(minHeight: 48)
+            }
+        }
+        .padding(.horizontal, 16).padding(.vertical, 12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .overlay(RoundedRectangle(cornerRadius: 16).stroke(Brand.hairline, lineWidth: 1))
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("unsure-card")
     }
 }
 

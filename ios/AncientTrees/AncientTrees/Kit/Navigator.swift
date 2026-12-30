@@ -39,6 +39,17 @@ public final class Navigator {
     /// Set together with selectTab = 2, cleared by Collect when it switches.
     public var openWantToVisit = false
 
+    /// A tree of your own was just saved: the root closes its page and goes to
+    /// your trees, where SavedTreeSheet shows the card to share. `place` is the
+    /// card's line under the name, which the page had already looked up.
+    struct SavedTree: Equatable { let id: UUID; let place: String? }
+    var savedTree: SavedTree?
+    /// A tree just photographed, to fill in and save on Edit tree's own screen:
+    /// the root opens it once the add sheet is down (AddTreeCover).
+    var adding: UUID?
+    /// That screen is up: the card to share waits for it to go.
+    var addScreenUp = false
+
     /// THE MAP TAKES THE SCREEN (Hidde, 2026-11-08, Airbnb, build 42): the map
     /// tab's list is down to its count bar, so the root hides the tab bar
     /// until a tap or a swipe brings the list back. Set by MapTab only.

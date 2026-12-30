@@ -110,7 +110,7 @@
     <string name="own_photo_no">いいえ</string>
     <string name="cf_is_it_one">この木ですか？</string>
     <string name="cf_is_it_these">この中のどれかですか？</string>
-    <string name="cf_yes_add">はい、この木を追加</string>
+    <string name="cf_yes_add">新しい木を追加</string>
     <string name="cf_no_new">いいえ、新しい木です</string>
     <string name="cf_none_new">どれでもない、新しい木です</string>
     <string name="cf_in_metres">メートルで</string>

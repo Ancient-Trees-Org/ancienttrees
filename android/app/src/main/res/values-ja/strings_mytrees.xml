@@ -33,7 +33,6 @@
     <string name="ot_we_look">わかることだけ入力してください。残りは保存後に私たちが調べます。</string>
     <string name="ot_story_hint">木のページにプロフィール名と一緒に表示されます。</string>
     <string name="ot_save">保存</string>
-    <string name="ot_more">その他</string>
     <string name="ot_change_name">名前を変更</string>
     <string name="ot_change_species">種を変更</string>
     <string name="ot_change_age">樹齢を変更</string>

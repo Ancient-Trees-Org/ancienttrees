@@ -373,9 +373,9 @@ class FlowWalk {
     // Beside the Hortus and Wertheimpark, four of ours within 80 m, so the list leads (as the iPhone's walk).
     // WHICH ONE IS IT: compare, come back without committing, pick it, done.
     @Test fun whichOneIsIt() = walk("which-one-is-it", listOf("-collect", "-collect-identify", "-at=52.3666,4.9084") + signedIn,
-        Step("compare-a-candidate") { tap("collect-compare-0") },
+        Step("compare-a-candidate") { tap("collect-candidate-0") },
         Step("back-to-the-list") { tap("Back to the list") },
-        Step("compare-it-again") { tap("collect-compare-0") },
+        Step("compare-it-again") { tap("collect-candidate-0") },
         Step("say-it-is-the-one") { tap("collect-this-is-the-one") },
         Step("done") { tap("collect-done") },
     )
@@ -388,12 +388,15 @@ class FlowWalk {
         // Typed on the page itself, and Save straight from the field: the words
         // still being typed have to be on the tree (2026-12-23).
         Step("type-the-age") {
-            waitFor("draft-age")
-            rule.onNode(hasSetTextAction() and hasAnyAncestor(hasTestTag("draft-age")), useUnmergedTree = true).performTextInput("150 years")
+            waitFor("edit-tree-age")
+            rule.onNode(hasSetTextAction() and hasAnyAncestor(hasTestTag("edit-tree-age")), useUnmergedTree = true).performTextInput("150 years")
         },
         Step("save-it") { tap("draft-save"); waitFor("saved-share") },
         Step("confirmed") {
             tap("saved-done")
+            // Among your own trees, not on the page it was filled in on (2026-12-30).
+            waitFor("mine-tile")
+            tap("mine-tile")
             waitFor("own-age")
             assertTrue("the age still being typed was lost on Save", exists("150 years"))
         },
@@ -403,6 +406,22 @@ class FlowWalk {
     @Test fun addNewTreeFromTheList() = walk("add-new-tree-from-the-list", listOf("-collect", "-collect-identify") + signedIn,
         Step("it-is-none-of-these") { tap("collect-none-of-these") },
         Step("the-draft-page") { tap("draft-save") },
+    )
+
+    // Your own tree right here is the question, also with one of ours further on
+    // (AddFlowWalk, 2026-12-30).
+    @Test fun yourOwnTreeHereLeads() = walk("your-own-tree-here", listOf("-collect", "-collect-identify", "-mine-demo", "-mine-here", "-at=52.2110,5.2890") + signedIn,
+        Step("yours-first") {
+            waitFor("collect-yours-0")
+            assertTrue("asks about a new tree with yours at 0 m", !exists(words(R.string.cf_new_tree_q)))
+        },
+    )
+
+    // Search leaves its own way back to the tree you are adding (AddSearchWalk; Hidde, 2026-12-30).
+    @Test fun theSearchLeavesTheWayToANewTree() = walk("add-search-and-back", listOf("-collect", "-collect-identify", "-at=52.3666,4.9084") + signedIn,
+        Step("search") { type("collect-search", "lime") },
+        Step("back") { tap("collect-search-back"); waitFor("collect-none-of-these") },
+        Step("add") { tap("collect-none-of-these"); waitFor("draft-save") },
     )
 
     @Test fun addNewTreeFromTheFarList() = walk("add-new-tree-from-the-far-list",
@@ -689,7 +708,7 @@ class FlowWalk {
                 tap("add-extra-photo")
                 tap("Take a photograph")
                 shootAndUse()
-                rule.waitUntilAtLeastOneExists(hasTestTag("draft-extra-photo"), slow)
+                rule.waitUntilAtLeastOneExists(hasTestTag("edit-tree-photo-1"), slow)
                 assertTrue("the tree being added was lost after a further photograph", exists("draft-back"))
             },
         )

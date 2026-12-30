@@ -15,10 +15,10 @@ final class OwnPinWalk: XCTestCase {
     @MainActor
     func testATreeBeingAddedMovesWithItsPin() {
         let app = open(["-collect", "-collect-describe"])
-        tap(app, "draft-pin")
+        tap(app, "edit-tree-move-pin")
         goTo(app)
         send(app)
-        tap(app, "draft-pin")
+        tap(app, "edit-tree-move-pin")
         goTo(app)
         XCTAssertFalse(app.buttons["place-pin-send"].isEnabled, "the tree being added did not move with its pin")
     }
@@ -45,9 +45,22 @@ final class OwnPinWalk: XCTestCase {
         return app
     }
 
+    /// MERGE IS INSIDE EDIT TREE (Hidde, 2026-12-30), and Cancel there leaves the edit standing.
+    @MainActor func testMergeIsInEditTree() {
+        let app = open(["-mine-demo", "-open=mine:00000000-0000-0000-0000-0000000000a1"])
+        tap(app, "mine-edit")
+        let merge = app.buttons["edit-tree-merge"]
+        XCTAssertTrue(merge.waitForExistence(timeout: 10), "no way to merge in Edit tree")
+        for _ in 0..<4 where !merge.isHittable { app.swipeUp() }
+        let a = XCTAttachment(screenshot: app.screenshot()); a.name = "f-edit-merge"; a.lifetime = .keepAlways; add(a)
+        merge.tap()
+        XCTAssertTrue(app.navigationBars["Merge with"].waitForExistence(timeout: 10), "the list to merge with did not open")
+        app.navigationBars["Merge with"].buttons["Cancel"].tap()
+        XCTAssertTrue(merge.waitForExistence(timeout: 5), "Cancel left Edit tree too")
+    }
+
     @MainActor private func openEditPin(_ app: XCUIApplication) {
-        tap(app, "mine-menu")
-        tap(app, "mine-menu-edit")
+        tap(app, "mine-edit")
         tap(app, "edit-tree-move-pin")
     }
 

@@ -59,6 +59,8 @@ struct ContentView: View {
     @State private var rootSheet: RootSheet?
     @Environment(\.scenePhase) private var scenePhase
     @State private var slowStart = false
+    /// Counts the add sheet (or any root sheet) going fully down (AddTreeCover).
+    @State private var rootSheetDown = 0
     /// One path per tab, so tapping the tab you are already on can empty it.
     ///
     /// FOUR SEPARATE ARRAYS, not a dictionary keyed by tab. The dictionary
@@ -910,6 +912,17 @@ struct ContentView: View {
         .onChange(of: navigator.openWantToVisit) { _, want in
             if want { path(2).wrappedValue = [] }
         }
+        // A NEW TREE LANDS AMONG YOUR TREES (Hidde, 2026-12-30: "your profile at
+        // the background of that overlay ... not the editing screen"), while the
+        // add screen still covers them.
+        .onChange(of: navigator.savedTree) { _, saved in
+            guard let saved else { return }
+            var still = Transaction(); still.disablesAnimations = true
+            withTransaction(still) {
+                collectPath = []
+                tab = 2
+            }
+        }
         .onChange(of: navigator.selectTab) { _, new in
             // ONLY A TAB THAT EXISTS. A selection matching no tag
             // leaves the TabView showing its first page with our bar
@@ -961,7 +974,9 @@ struct ContentView: View {
         // silently never appeared. The ask is presented from the root so
         // that a tick on a tree page and a third save on the map land in
         // the same sheet rather than in two near-identical ones.
-        .sheet(item: $rootSheet) { which in
+        .modifier(AddTreeCover(catalogue: cat, objects: { AnyView($0.appObjects(self)) }, sheetDown: rootSheetDown,
+                                navigator: navigator, sightings: sightings))
+        .sheet(item: $rootSheet, onDismiss: { rootSheetDown += 1 }) { which in
             Group {
                 switch which {
                 case .signIn(let reason):

@@ -120,10 +120,8 @@ fun OwnTree(
     account: app.ancienttrees.account.Account? = null,
     /** Merged into one of ours: the tick's haptic and "Trees merged" are the root's. */
     onMerged: ((Tree) -> Unit)? = null,
-    /** A new number shares the tree: "Share your tree" on the sheet after Save (DraftTree). */
-    shareTick: Int = 0,
 ) {
-    PlainText { OwnTreeInner(id, mine, catalogue, onBack, onCity, account, onMerged, shareTick) }
+    PlainText { OwnTreeInner(id, mine, catalogue, onBack, onCity, account, onMerged) }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -136,7 +134,6 @@ private fun OwnTreeInner(
     onCity: (slug: String, name: String) -> Unit,
     account: app.ancienttrees.account.Account?,
     onMerged: ((Tree) -> Unit)?,
-    shareTick: Int,
 ) {
     val brand = Brand.colors
     val context = LocalContext.current
@@ -159,7 +156,6 @@ private fun OwnTreeInner(
     var editingTree by remember { mutableStateOf(false) }
     // The field Edit tree opens in, from a line on this page.
     var editAt by remember { mutableStateOf<EditableField?>(null) }
-    var merging by remember { mutableStateOf(false) }
     var preparing by remember { mutableStateOf(false) }
     var shareFailed by remember { mutableStateOf(false) }
     val place = remember(s.lat, s.lng, catalogue) { minePlace(catalogue, s.lat, s.lng) }
@@ -190,7 +186,7 @@ private fun OwnTreeInner(
         CollectRules.renameForTown(s.name, madeUp, renamed)?.let { mine.update(s.id, name = it) }
     }
 
-    // The link and the card, for the button at the foot and the sheet after Save (TreeDetail.shareMine).
+    // The link and the card, for the button at the foot (TreeDetail.shareMine).
     fun share() {
         if (preparing) return
         preparing = true
@@ -213,7 +209,6 @@ private fun OwnTreeInner(
             )
         }
     }
-    LaunchedEffect(shareTick) { if (shareTick > 0) share() }
 
     BoxWithConstraints(Modifier.fillMaxSize().background(brand.ground)) {
         // heroHeight: the photograph's shape across the page, stopped at 60 percent of
@@ -308,9 +303,6 @@ private fun OwnTreeInner(
             glassState = ownGlass,
             onBack = onBack,
             onEditTree = { editingTree = true },
-            // The iPhone's second line: not on an approved tree, which is ours by
-            // then, nor on one already folded into ours (TreeDetail.swift, live).
-            onMerge = if (account != null && s.treeId == null && !s.published) ({ merging = true }) else null,
         )
 
         // ONE ACTION, AND IT IS SHARE (Hidde, 2026-09-01): the unlisted page, made on the tap.
@@ -402,15 +394,16 @@ private fun OwnTreeInner(
             },
         )
     }
-    // MERGE WITH ANOTHER TREE (TreeDetail.merge): instant, because it only changes the
-    // person's own tree (MyTrees.fold); the tick follows, and further than 400 m it is
-    // also the pin correction CollectSheet.reportPin sends.
-    if (merging && account != null) {
-        MergeChooser(
+    if (editingTree) {
+        EditTree(
+            sighting = s,
+            mine = mine,
             catalogue = catalogue,
-            lat = s.lat,
-            lng = s.lng,
-            onMerge = { t ->
+            startAt = editAt,
+            // MERGE (TreeDetail.merge): instant, because it only changes the person's own tree
+            // (MyTrees.fold); further than 400 m it is also the pin correction
+            // CollectSheet.reportPin sends. Not on an approved tree, nor on one folded in.
+            onMerge = if (account == null || s.treeId != null || s.published) null else { t ->
                 kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch {
                     val metres = (Geo.km(s.lat, s.lng, t.lat, t.lng) * 1000).toInt()
                     if (metres > 400) {
@@ -426,15 +419,6 @@ private fun OwnTreeInner(
                     if (mine.fold(s.id, t.id, t.name)) onMerged?.invoke(t)
                 }
             },
-            onClose = { merging = false },
-        )
-    }
-    if (editingTree) {
-        EditTree(
-            sighting = s,
-            mine = mine,
-            catalogue = catalogue,
-            startAt = editAt,
             onClose = { editingTree = false; editAt = null },
             onRemove = {
                 // Not the page's scope (ESC-2026-11-28): leaving must not cancel the removal.
@@ -637,12 +621,11 @@ private fun MorePhotos(s: OwnSighting, mine: MyTrees) {
     }
 }
 
-/** Back, and the ellipsis menu: the fields you can fill, then Remove, last and marked. */
+/** Back, and the pencil to Edit tree. */
 @Composable
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
-private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEditTree: () -> Unit, onMerge: (() -> Unit)? = null) {
+private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: () -> Unit, onEditTree: () -> Unit) {
     val brand = Brand.colors
-    var menu by remember { mutableStateOf(false) }
     Row(
         // At the top of the safe area, as the iPhone's toolbar (BackButton {16, 62}).
         Modifier.fillMaxWidth().windowInsetsPadding(androidx.compose.foundation.layout.WindowInsets.statusBarsIgnoringVisibility).padding(horizontal = 16.dp).padding(top = TopRow.TOP),
@@ -658,33 +641,13 @@ private fun OwnTopButtons(glassState: dev.chrisbanes.haze.HazeState?, onBack: ()
             Icon(Sym.ArrowBack, null, tint = brand.moss, modifier = Modifier.size(20.dp))
         }
         Spacer(Modifier.weight(1f))
-        val more = stringResource(R.string.ot_more)
-        Box {
-            Box(
-                Modifier.size(TopRow.SIZE).shadow(2.dp, CircleShape).glass(glassState, CircleShape, brand.surface)
-                    .clickable(role = Role.Button) { menu = true }.semantics { contentDescription = more },
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(Sym.MoreVert, null, tint = brand.moss, modifier = Modifier.size(22.dp)) // overflow: Android's form
-            }
-            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, containerColor = brand.surface) {
-                @Composable
-                fun item(label: Int, icon: androidx.compose.ui.graphics.vector.ImageVector, danger: Boolean = false, go: () -> Unit) =
-                    DropdownMenuItem(
-                        text = { MenuText(stringResource(label), if (danger) brand.dangerText else brand.ink) },
-                        leadingIcon = { Icon(icon, null, tint = if (danger) brand.dangerText else brand.ink, modifier = Modifier.size(20.dp)) },
-                        onClick = {
-                            menu = false
-                            go()
-                        },
-                    )
-                // ONE EDIT TREE (Hidde, 2026-11-30), as the iPhone's menu: the field lines
-                // and Remove moved into EditTree.kt; Merge is its second line (2026-12-06,
-                // Hidde: "Ja, Merge erbij", one design on every platform).
-                item(R.string.et_menu, Sym.Edit) { onEditTree() }
-                if (onMerge != null) item(R.string.ot_merge, Sym.Merge) { onMerge() }
-            }
-        }
+        // The pencil, straight to Edit tree (TreeDetail.swift mine-edit; Hidde, 2026-12-30).
+        val edit = stringResource(R.string.et_menu)
+        Box(
+            Modifier.size(TopRow.SIZE).shadow(2.dp, CircleShape).glass(glassState, CircleShape, brand.surface)
+                .clickable(role = Role.Button, onClick = onEditTree).semantics { contentDescription = edit }.testTag("mine-edit"),
+            contentAlignment = Alignment.Center,
+        ) { Icon(Sym.Edit, null, tint = brand.moss, modifier = Modifier.size(20.dp)) }
     }
 }
 

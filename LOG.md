@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 session with Hidde: adding a tree is one screen, and lands on your own trees
+
+- **What changed in the product:** "Add new tree" (it said "Yes, add this tree") opens the same screen as Edit tree, so there is one screen to fill in and not two. After Save you stand on your own profile with the new tree first, and "Your tree is saved" lies over it. The search of our trees has a way back. A tree of your own at the spot is asked about first. One row is one button with an arrow, and every step has the same title line.
+- **Merge with another tree** left the menu on a tree of your own ("te veel aandacht") and stands above Remove in Edit tree. One merge is on record since November; nearby ones leave no trace, so there may be more. The menu then held one line, so it is a pencil that opens Edit tree straight away. iPhone and Android.
+- **Signing in:** "Check your email" shows only the button to the mail app; "Use the code instead" opens the code on its own step. iPhone, Android and website, every language.
+- iPhone: in the next 1.1.1 build, for his phone, not sent to Apple. Android: in the build after 21. Website: live with this push.
+
 ## 2026-12-30 reader judge: the Cypress in the Wall moves from Elba to Sesto Fiorentino
 
 - **What changed in the product:** the cypress grown through a stone wall, live since yesterday as a tree on Elba, really stands near Florence. The reader who added it reported the pin wrong (report 1000256) and gave the address next to it: Via di Chiosina 3, in the hills of Collina above Sesto Fiorentino. Their own tree, their move: it is now the Cypress in the Wall of Via di Chiosina, place Sesto Fiorentino, pinned on that address (approximate, an address, not the trunk). The story, intro, place texts and FAQ no longer mention Elba; the photograph fits too (a mortared stone wall with a rendered top, as in the Florentine hills). Same id, so saves and the reader's sighting stay linked. Titles in the app's eight languages, search names for Sesto Fiorentino.

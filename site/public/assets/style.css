@@ -2575,7 +2575,9 @@ footer { border-top: 1px solid var(--cream-dark); }
 .signin-form.signin-code input { text-align: center; font-size: 22px; font-weight: 600; letter-spacing: 0.08em;
   font-variant-numeric: tabular-nums; }
 .signin-code[aria-busy] .oauth-btn { opacity: 0.6; }
-.signin-dialog .signin-or, .signin-or { margin: 0.4rem 0 0; font-size: 14px; color: var(--ink-light); text-align: center; }
+.signin-use-code { justify-self: center; align-self: center; min-height: 44px; font-size: 15px; }
+.signin-code-box { display: grid; gap: 0.6rem; }
+.signin-code-box[hidden], .signin-use-code[hidden] { display: none; }
 .signin-dialog .signin-code-no, .signin-code-no { margin: 0; font-size: 13px; color: #B3261E; }
 .signin-code-no[hidden] { display: none; }
 .signin-dialog #signin-sent > p { margin-bottom: 1.1rem; }
