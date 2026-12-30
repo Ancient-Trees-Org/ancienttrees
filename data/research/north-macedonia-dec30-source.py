@@ -56,7 +56,7 @@ T = [
  "People kept pruning this plane until its trunk was bare to 15 metres, and all three of its great limbs start above that. It is the largest tree in Tetovo, 27 metres high and 6.3 metres round. It stands just above the Arabati Baba Tekke, beside the Muslim cemetery. A study in 2021 put it at about 447 years.",
  "You can recognise it by the long trunk that only branches at 15 metres. It stands inside a metal fence just above the Arabati Baba Tekke.",
  "By the road above the Arabati Baba Tekke. The tree itself is behind a fence.", dict(girth_cm=630, height_m=27, age_estimate="about 447 years, by a 2021 study", age_min=400, age_max=500), "Тетовски чинар", RAR),
-("magarevo", "mgq_001", "The Church Plane of Magarevo", PLANE, 41.044094, 21.235645, "approximate", "GPS of a photograph taken under the planes of the churchyard in June 2025 (Commons, Црква Св. Димитриј - Магарево 15).",
+("magarevo", "mgq_001", "The Church Plane of Magarevo", PLANE, 41.044094, 21.235645, "approximate", "The churchyard, at the spot where a photograph was taken under its planes in June 2025 (Commons, Црква Св. Димитриј - Магарево 15). Which of the planes is the oldest one is not settled by it.",
  "The branches of this plane twist and fork like antlers, six metres above the churchyard of Magarevo. In summer the village sits in its shade. It is 5.4 metres round and the oldest of the planes around the church. A study counted its rings from a core and came to about 420 years.",
  "You can recognise it by the stone wall around its trunk, 5.4 metres round. It is the largest plane in the churchyard, on the right-hand side near the basin.",
  "In the churchyard of Saint Demetrius.", dict(girth_cm=540, height_m=20, age_estimate="about 420 years, by a core study", age_min=380, age_max=460, location_site=dict(name="Churchyard of Saint Demetrius", radius_m=40)), "Магаревски чинар", RAR),
@@ -80,7 +80,7 @@ T = [
  "A sign in front of this plane says it is 870 years old. People believe it is as old as the first monks here. It leans over the courtyard of Kališta Monastery, on the shore of Lake Ohrid.",
  "You can recognise it by the leaning trunk with a great swollen foot and the sign in front of it. It stands in the monastery courtyard, against the guest house.",
  "In the monastery courtyard.", dict(age_estimate="870 years, by the sign at the tree"), "Калишки чинар", MONU),
-("morodvis", "mdq_001", "The Planes of Morodvis", PLANE, 41.849667, 22.414139, "approximate", "Published point beside the Morodvis stream, on Esri World Imagery of July 2020; the five trees stand in a row along it.",
+("morodvis", "mzv_001", "The Planes of Morodvis", PLANE, 41.849667, 22.414139, "approximate", "Published point beside the Morodvis stream, on Esri World Imagery of July 2020; the five trees stand in a row along it.",
  "Five old planes follow the stream through the village of Morodvis. The thickest is 6.7 metres round and the thinnest 3.4. They are between 14 and 18 metres high.",
  "You can recognise them as the row of broad planes along the stream in the village. The thickest trunk is 6.7 metres round.",
  "Free, beside the stream.", dict(girth_cm=670, height_m=18, age_estimate="more than 100 years", age_min=100, age_max=None), "Мородвишки платани", RAR),
@@ -149,7 +149,7 @@ N = {
 "bzk_001": ["De eik van het klooster van Beli", "Die Eiche des Klosters Beli", "Le chêne du monastère de Beli", "El roble del monasterio de Beli", "La quercia del monastero di Beli", "O carvalho do mosteiro de Beli", "ベリ修道院のオーク", "벨리 수도원의 참나무"],
 "osq_001": ["De eik van Orašac", "Die Eiche von Orašac", "Le chêne d'Orašac", "El roble de Orašac", "La quercia di Orašac", "O carvalho de Orašac", "オラシャツのオーク", "오라샤츠의 참나무"],
 "kaq_001": ["De plataan van het klooster van Kališta", "Die Platane des Klosters Kališta", "Le platane du monastère de Kališta", "El plátano del monasterio de Kališta", "Il platano del monastero di Kališta", "O plátano do mosteiro de Kališta", "カリシュタ修道院のプラタナス", "칼리슈타 수도원의 플라타너스"],
-"mdq_001": ["De platanen van Morodvis", "Die Platanen von Morodvis", "Les platanes de Morodvis", "Los plátanos de Morodvis", "I platani di Morodvis", "Os plátanos de Morodvis", "モロドヴィスのプラタナス", "모로드비스의 플라타너스"],
+"mzv_001": ["De platanen van Morodvis", "Die Platanen von Morodvis", "Les platanes de Morodvis", "Los plátanos de Morodvis", "I platani di Morodvis", "Os plátanos de Morodvis", "モロドヴィスのプラタナス", "모로드비스의 플라타너스"],
 }
 assert set(N) == {t["id"] for t in out}
 titles = {l: {i: n[k] for i, n in N.items()} for k, l in enumerate("nl de fr es it pt ja ko".split())}

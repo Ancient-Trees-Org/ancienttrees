@@ -17,7 +17,7 @@
   "bzk_001": "De eik van het klooster van Beli",
   "osq_001": "De eik van Orašac",
   "kaq_001": "De plataan van het klooster van Kališta",
-  "mdq_001": "De platanen van Morodvis"
+  "mzv_001": "De platanen van Morodvis"
  },
  "de": {
   "ohq_001": "Die alte Platane von Ohrid",
@@ -37,7 +37,7 @@
   "bzk_001": "Die Eiche des Klosters Beli",
   "osq_001": "Die Eiche von Orašac",
   "kaq_001": "Die Platane des Klosters Kališta",
-  "mdq_001": "Die Platanen von Morodvis"
+  "mzv_001": "Die Platanen von Morodvis"
  },
  "fr": {
   "ohq_001": "Le vieux platane d'Ohrid",
@@ -57,7 +57,7 @@
   "bzk_001": "Le chêne du monastère de Beli",
   "osq_001": "Le chêne d'Orašac",
   "kaq_001": "Le platane du monastère de Kališta",
-  "mdq_001": "Les platanes de Morodvis"
+  "mzv_001": "Les platanes de Morodvis"
  },
  "es": {
   "ohq_001": "El viejo plátano de Ohrid",
@@ -77,7 +77,7 @@
   "bzk_001": "El roble del monasterio de Beli",
   "osq_001": "El roble de Orašac",
   "kaq_001": "El plátano del monasterio de Kališta",
-  "mdq_001": "Los plátanos de Morodvis"
+  "mzv_001": "Los plátanos de Morodvis"
  },
  "it": {
   "ohq_001": "Il vecchio platano di Ocrida",
@@ -97,7 +97,7 @@
   "bzk_001": "La quercia del monastero di Beli",
   "osq_001": "La quercia di Orašac",
   "kaq_001": "Il platano del monastero di Kališta",
-  "mdq_001": "I platani di Morodvis"
+  "mzv_001": "I platani di Morodvis"
  },
  "pt": {
   "ohq_001": "O velho plátano de Ohrid",
@@ -117,7 +117,7 @@
   "bzk_001": "O carvalho do mosteiro de Beli",
   "osq_001": "O carvalho de Orašac",
   "kaq_001": "O plátano do mosteiro de Kališta",
-  "mdq_001": "Os plátanos de Morodvis"
+  "mzv_001": "Os plátanos de Morodvis"
  },
  "ja": {
   "ohq_001": "オフリドの古いプラタナス",
@@ -137,7 +137,7 @@
   "bzk_001": "ベリ修道院のオーク",
   "osq_001": "オラシャツのオーク",
   "kaq_001": "カリシュタ修道院のプラタナス",
-  "mdq_001": "モロドヴィスのプラタナス"
+  "mzv_001": "モロドヴィスのプラタナス"
  },
  "ko": {
   "ohq_001": "오흐리드의 오래된 플라타너스",
@@ -157,6 +157,6 @@
   "bzk_001": "벨리 수도원의 참나무",
   "osq_001": "오라샤츠의 참나무",
   "kaq_001": "칼리슈타 수도원의 플라타너스",
-  "mdq_001": "모로드비스의 플라타너스"
+  "mzv_001": "모로드비스의 플라타너스"
  }
 }

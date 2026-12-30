@@ -42667,14 +42667,14 @@
 },
 "mdq_001": {
 "en": "The Yew of Horvat's Steps",
-"nl": "De platanen van Morodvis",
-"de": "Die Platanen von Morodvis",
-"fr": "Les platanes de Morodvis",
-"es": "Los plátanos de Morodvis",
-"it": "I platani di Morodvis",
-"pt": "Os plátanos de Morodvis",
-"ja": "モロドヴィスのプラタナス",
-"ko": "모로드비스의 플라타너스"
+"nl": "De taxus van de Horvattrappen",
+"de": "Die Eibe an der Horvat-Treppe",
+"fr": "L'if des marches de Horvat",
+"es": "El tejo de los escalones de Horvat",
+"it": "Il tasso dei gradini di Horvat",
+"pt": "O teixo dos degraus de Horvat",
+"ja": "ホルヴァトの階段のイチイ",
+"ko": "호르바트 계단의 주목"
 },
 "mdr_001": {
 "en": "The Ginkgo of the Botanical Garden",
@@ -47129,6 +47129,17 @@
 "pt": "O zimbro-bravo de Cañada de la Cruz",
 "ja": "カニャーダ・デ・ラ・クルスのケードネズ",
 "ko": "카냐다 데 라 크루스의 케이드향나무"
+},
+"mzv_001": {
+"en": "The Planes of Morodvis",
+"nl": "De platanen van Morodvis",
+"de": "Die Platanen von Morodvis",
+"fr": "Les platanes de Morodvis",
+"es": "Los plátanos de Morodvis",
+"it": "I platani di Morodvis",
+"pt": "Os plátanos de Morodvis",
+"ja": "モロドヴィスのプラタナス",
+"ko": "모로드비스의 플라타너스"
 },
 "nag_001": {
 "en": "Nago no Hinpun Gajumaru",

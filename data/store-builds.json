@@ -35,6 +35,10 @@
   "state": "READY_FOR_SALE",
   "version": "1.0.9"
  },
+ "57": {
+  "state": "PREPARE_FOR_SUBMISSION",
+  "version": "1.1.1"
+ },
  "9": {
   "state": "READY_FOR_SALE",
   "version": "1.0"

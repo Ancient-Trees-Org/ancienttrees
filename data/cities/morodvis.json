@@ -1,6 +1,6 @@
 {
-  "hero_tree_id": "mdq_001",
-  "oldest_tree_id": "mdq_001",
+  "hero_tree_id": "mzv_001",
+  "oldest_tree_id": "mzv_001",
   "city": "Morodvis",
   "country": "North Macedonia",
   "status": "needs_curation",
@@ -21,7 +21,7 @@
   ],
   "trees": [
     {
-      "id": "mdq_001",
+      "id": "mzv_001",
       "name": "The Planes of Morodvis",
       "species": "Oriental Plane (Platanus orientalis)",
       "age_estimate": "more than 100 years",
