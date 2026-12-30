@@ -6069,19 +6069,15 @@
    ]
   },
   "p_bad91986a037bdabdbf055f1": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-30",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "f11e69eb-4db6-479f-8d68-3e4d463869eb",
      "tree_id": "fdn_001",
-     "tree_name": "Farndon Yew",
-     "city": "Farndon",
-     "city_slug": "farndon",
-     "display_name": null,
-     "live": "2026-12-30"
+     "mailed": "2026-12-30"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
