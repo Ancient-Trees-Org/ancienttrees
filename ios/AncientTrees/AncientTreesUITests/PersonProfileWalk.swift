@@ -38,7 +38,10 @@ final class PersonProfileWalk: XCTestCase {
         XCTAssertTrue(tell.exists, "no leaderboard card under the numbers")
         let oldest = app.descendants(matching: .any)["stats-oldest"].firstMatch
         XCTAssertTrue(oldest.exists, "no oldest tree")
-        for _ in 0..<5 where !oldest.isHittable { app.swipeUp() }
+        // Clear of the bottom edge, not only peeking over it: a tap there is the
+        // home indicator's (2026-12-30, when the button above grew four points).
+        let floor = app.windows.firstMatch.frame.maxY - 120
+        for _ in 0..<5 where !oldest.isHittable || oldest.frame.midY > floor { app.swipeUp() }
         oldest.tap()
         let gone = NSPredicate(format: "exists == false")
         expectation(for: gone, evaluatedWith: app.staticTexts["stats-title"])

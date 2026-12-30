@@ -55,7 +55,7 @@ import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
 
 /** SheetButton.Kind: what a button in a sheet looks like. */
-enum class SheetKind { PRIMARY, SECONDARY, DESTRUCTIVE, DESTRUCTIVE_QUIET, QUIET }
+enum class SheetKind { PRIMARY, SECONDARY, DESTRUCTIVE, DESTRUCTIVE_QUIET, QUIET, ON_TINT }
 
 class SheetHead(val picture: @Composable () -> Unit, val action: () -> Unit)
 
@@ -85,6 +85,7 @@ fun SheetButtonView(
     val fg = when (b.kind) {
         SheetKind.PRIMARY -> brand.onMoss
         SheetKind.SECONDARY -> brand.ink
+        SheetKind.ON_TINT -> brand.moss
         SheetKind.DESTRUCTIVE -> Color.White
         SheetKind.DESTRUCTIVE_QUIET -> brand.dangerText
         SheetKind.QUIET -> brand.inkSoft
@@ -92,6 +93,8 @@ fun SheetButtonView(
     val bg = when (b.kind) {
         SheetKind.PRIMARY -> brand.moss
         SheetKind.SECONDARY -> brand.creamDark
+        // The light button inside a green box, where grey goes muddy (Leaderboards).
+        SheetKind.ON_TINT -> brand.surface
         SheetKind.DESTRUCTIVE -> brand.danger
         else -> Color.Transparent
     }

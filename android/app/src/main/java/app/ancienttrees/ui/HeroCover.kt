@@ -55,9 +55,9 @@ import kotlin.concurrent.thread
 internal object Heroes {
     private val names = listOf(R.drawable.hero_1, R.drawable.hero_2, R.drawable.hero_3)
     /** The credit a licence obliges us to show; none for CC0 or Unsplash. */
-    // General Sherman (CC BY-SA 2.0) went on 2026-12-08: CC 1.0 to 3.0 are off. hero_2, a
-    // reader's Stanmer yew, and hero_3, the Lietzensee plane (CC0), since 2026-12-28.
-    private val credits = emptyMap<Int, String>()
+    // Hidde's own three since 2026-12-30 (Heroes.swift): hero_1 the Atsuta camphor, CC BY-SA;
+    // hero_2 the Mirbat baobab and hero_3 the Painswick yews, both sent by readers.
+    private val credits = mapOf(0 to "Tomio344456, CC BY-SA 4.0")
     private var current: Int? = null
 
     /** The one for this launch, resolved once so a redraw cannot swap it mid-scroll. */

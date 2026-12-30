@@ -545,12 +545,10 @@ private fun LeaderboardSoon(host: PeopleHost) {
                 Text(stringResource(R.string.plus_listed), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
             }
         } else {
-            // A quiet line, as "See all" (ProfileStatsPage.swift).
-            Box(Modifier.heightIn(min = 44.dp).clickable(enabled = !busy, role = Role.Button) {
+            // The light button (ProfileStatsPage.swift, 2026-12-30).
+            SheetButtonView(SheetButton(stringResource(R.string.board_tell), SheetKind.ON_TINT, tag = "leaderboard-tellme", enabled = !busy) {
                 if (host.userId == null) { wanting = true; host.signIn(SignInReason.Feedback) } else join()
-            }.testTag("leaderboard-tellme"), contentAlignment = Alignment.CenterStart) {
-                Text(stringResource(R.string.board_tell), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss)
-            }
+            })
         }
     }
 }

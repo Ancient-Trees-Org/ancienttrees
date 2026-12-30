@@ -492,12 +492,11 @@ struct LeaderboardSoon: View {
                         .frame(minHeight: 44)
                         .accessibilityIdentifier("leaderboard-listed")
                 } else {
-                    // A quiet line, as "See all" (Hidde, 2026-12-22: the green
-                    // button was "te heftig"); the answer takes its place.
+                    // The light button (Hidde, 2026-12-30: as words alone it was
+                    // "een onduidelijke knop"; full green was "te heftig" on
+                    // 2026-12-22). The answer takes its place.
                     Button(String(localized: "Tell me when it's here")) { press() }
-                        .font(.subheadline.weight(.semibold)).foregroundStyle(Brand.moss)
-                        .multilineTextAlignment(.leading)
-                        .frame(minHeight: 44).contentShape(.rect)
+                        .buttonStyle(SheetButtonStyle(kind: .onTint))
                         .disabled(busy)
                         .accessibilityIdentifier("leaderboard-tellme")
                 }

@@ -54,7 +54,7 @@ const COUNTS = [
           <li><Fragment set:html={icon("globe-hemisphere-east", "bold", "ic")} /><b>Worldwide</b><i aria-hidden="true">#00</i></li>
           <li><span id="ps-land-flag"><Fragment set:html={icon("flag", "bold", "ic")} /></span><b id="ps-land">Your country</b><i aria-hidden="true">#00</i></li>
         </ul>
-        <button type="button" class="ps-all" id="ps-tell">Tell me when it's here</button>
+        <button type="button" class="ps-tell" id="ps-tell">Tell me when it's here</button>
         <p class="ps-listed" id="ps-listed" role="status" hidden><Fragment set:html={icon("check", "bold", "ic")} />You're on the list</p>
       </div>
     )}
@@ -139,6 +139,8 @@ const COUNTS = [
   .ps-ranks i { font-size: 22px; font-style: normal; font-weight: 700; color: var(--moss); filter: blur(6px); user-select: none; }
   .ps-board p.ps-listed { display: flex; align-items: center; gap: 6px; min-height: 44px; margin: 0; font-weight: 600; color: var(--moss); }
   .ps-board p.ps-listed[hidden] { display: none; }
-  .ps-board .ps-all { margin: 0; align-self: flex-start; }
+  /* The light button (2026-12-30): white in the green box, the shape of the sheets' own. */
+  .ps-tell { display: block; width: 100%; min-height: 48px; padding: 8px 16px; border: 0; border-radius: 999px; background: #fff; font: inherit; font-size: 16px; font-weight: 600; color: var(--moss); cursor: pointer; }
+  .ps-tell[hidden] { display: none; }
   .ps-listed svg { width: 16px; height: 16px; }
 </style>

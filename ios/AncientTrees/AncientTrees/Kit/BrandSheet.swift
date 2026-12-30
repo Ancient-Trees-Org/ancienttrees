@@ -23,7 +23,7 @@ import UIKit
 /// hope you do (at most one per sheet), grey the other choices, red removes or
 /// deletes something, quiet is the polite way out ("Not now").
 struct SheetButton: Identifiable {
-    enum Kind { case primary, secondary, destructive, destructiveQuiet, quiet }
+    enum Kind { case primary, secondary, destructive, destructiveQuiet, quiet, onTint }
     let id = UUID()
     let label: String
     var systemImage: String? = nil
@@ -73,6 +73,7 @@ struct SheetButtonStyle: ButtonStyle {
         switch kind {
         case .primary: Brand.onMoss
         case .secondary: Brand.ink
+        case .onTint: Brand.moss
         case .destructive: .white
         case .destructiveQuiet: Brand.dangerText
         case .quiet: Brand.inkSoft
@@ -82,6 +83,8 @@ struct SheetButtonStyle: ButtonStyle {
         switch kind {
         case .primary: Brand.moss
         case .secondary: Brand.creamDark
+        // The light button inside a green box, where grey goes muddy (Leaderboards).
+        case .onTint: Brand.surface
         // TEXT, NOT A BUTTON SHAPE (Hidde, 2026-10-12: "should the remove
         // from collection button be less big than the other two options, its
         // least likely right"). The least likely act sits last as red text,

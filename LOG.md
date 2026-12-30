@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 session with Hidde: three new opening photographs, and a real button under Leaderboards
+
+- The app opens with Hidde's three: the baobab of Mirbat in Oman, the camphor of Atsuta Shrine in Nagoya, the clipped yews of Painswick. The camphor carries its maker's name, as its licence asks. The files we hold are 1,500 to 1,600 pixels high, so they are a little soft on the biggest phones. iPhone and Android.
+- "Tell me when it's here" under Leaderboards is a white button in the green box, no longer loose words. iPhone, Android and website.
+- Large copies of photographs: since the switch went on for everybody (28 December, 19:38) only iPhone build 53 sends them, and all three people on it who sent a photograph did. Build 52 and older and Android 16 cannot. So most new photographs have none yet, and it grows as people update. One gap closed on iPhone: somebody who had just signed in was skipped until the app had been away and back.
+
 ## 2026-12-30 session with Hidde: the magic link leads when you sign in, and signing out starts over
 
 - **What changed in the product:** after you ask for a sign-in mail, the iPhone app now says "Tap the magic link in the email we sent to ..." with Open Gmail or Open Mail as the big button; the code from the mail stands under it as the spare. Hidde, on his phone: the mail leads with the link and the screen led with the code. The same on Android and the website, in every language.

@@ -115,6 +115,26 @@ extension WithTheNetworkTakenAway {
             }
         }
 
+        /// Signed out at launch, then in: the first photograph of a new account
+        /// was never kept large until the app had been away and back (2026-12-30).
+        @Test func openAsSoonAsSomebodySignsIn() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("version.json", json: ["switches": ["large_photos": true, "large_photos_share": 100]])
+            await AppSwitches.shared.refresh()
+            #expect(AppSwitches.shared.largePhotos)
+            let (_, mine, account, dir, _) = await setUp()
+            defer { try? FileManager.default.removeItem(at: dir) }
+            Faults.stub("/rest/v1/rpc/large_photo_bucket", body: Data("42".utf8))
+            let l = LargePhotos(folder: dir.appendingPathComponent("new"))
+            await l.refresh(Account(restoring: nil), mine)
+            #expect(!l.on, "on with nobody signed in")
+            await l.refresh(account, mine)
+            #expect(l.on, "still closed after signing in")
+            Faults.reset()
+            Faults.stub("version.json", json: ["switches": ["large_photos": false]])
+            await AppSwitches.shared.refresh()
+        }
+
         @Test func neverOverMobileData() {
             let r = LargePhotos.request("a.jpg", Session(accessToken: "a", refreshToken: "r",
                 expiresAt: Date(), userId: "u", email: nil))

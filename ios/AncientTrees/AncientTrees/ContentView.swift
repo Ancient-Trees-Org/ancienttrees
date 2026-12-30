@@ -1195,7 +1195,7 @@ struct ContentView: View {
         .onChange(of: account.isSignedIn) { _, now in
             Measure.signedIn = now
             Measure.account = now ? account.session?.userId : nil
-            if now { Push.shared.arrived(); Task { await reloadTheAccount(); await Push.shared.refresh(account) } }
+            if now { Push.shared.arrived(); Task { await reloadTheAccount(); await Push.shared.refresh(account); await LargePhotos.shared.refresh(account, sightings) } }
             else { forgetIfSignedOut(); Push.shared.signedOut() }
         }
         // A launch with no signal reads nothing; coming back to the app with

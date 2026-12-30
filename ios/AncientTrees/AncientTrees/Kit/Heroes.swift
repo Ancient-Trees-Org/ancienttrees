@@ -67,12 +67,20 @@ import UIKit
 //           camphor (1200 x 1500) it replaced. Gamma 0.66: it measured 62.
 //   hero-3  the Lietzensee Plane, Berlin (ber_016), Leonhard Lenz on Wikimedia
 //           Commons, CC0, cut from a 5584 x 8368 original. Gamma 0.85.
+//
+// HIDDE'S OWN THREE, 2026-12-30 ("beter deze splashscreens"), all cut from files of
+// 1,500 or 1,600 pixels high, so a little soft on the biggest phones:
+//   hero-1  the Camphor of Atsuta Shrine, Nagoya (ngy_002), Tomio344456 on Wikimedia
+//           Commons, CC BY-SA 4.0: credited on the cover. Cropped, gamma 0.8.
+//   hero-2  the Great Baobab of Mirbat, Oman (mrb_001), sent by a reader; a new
+//           person sees this one first. Gamma 0.8.
+//   hero-3  the clipped yews of Painswick (pns_001), sent by a reader.
 public enum Heroes {
     public static let names = ["hero-1", "hero-2", "hero-3"]
 
     /// The credit a licence obliges us to show, per photograph; nil where the
     /// licence asks for none (our own, Unsplash).
-    public static let credits: [String: String] = [:]
+    public static let credits: [String: String] = ["hero-1": "Tomio344456, CC BY-SA 4.0"]
     public static var credit: String? { credits[current] }
 
     private static let key = "hero.index.v1"
