@@ -34,6 +34,14 @@ def main():
         bad.append("a robot's Plus answer was counted")
     if got != ["walks", "season", "log"]:
         bad.append(f"people's answers were dropped: kept {got}")
+    import ours
+    robot = ours.REVIEW_ADDRESS
+    if not ours.is_robot_words(robot, "") or ours.is_robot_words("", None) or ours.is_robot_words(robot, "More oaks"):
+        bad.append("is_robot_words() does not tell the robot's words from a person's")
+    typed = [{"created_at": "2026-12-29T21:53:01+00:00", "surface": "app", "choices": ["walks"], "idea": robot},
+             {"created_at": "2026-12-29T22:00:00+00:00", "surface": "app", "choices": ["log"], "idea": "More oaks"}]
+    if [r["choices"][0] for r in pa.counted_answers(typed, robot_times=[])] != ["log"]:
+        bad.append("a Plus answer holding only the store reviewer's address was counted")
     nc = pa.not_counted()
     if len(nc.get("robots") or []) < 9:
         bad.append("the nine robot rows of 2026-11-18 to 12-07 left data/plus-answers-not-counted.json")

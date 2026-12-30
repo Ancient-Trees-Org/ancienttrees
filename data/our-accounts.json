@@ -44,6 +44,11 @@
       "sha1": "88299f14c7ccb3a36569fbff7faf6b358963c2c2",
       "who": "Hidde's account on his agency address (his word, 2026-12-20)",
       "ref": "p_17ccf4aba85dedbeeade1cde"
+    },
+    {
+      "sha1": "19c9860c8a657899e2a943c303e4551d88bd8d59",
+      "who": "a Google Play test robot (2026-12-29): made minutes before, typed the store reviewer's address as a note and as feedback, and sent a placeholder picture of a house",
+      "ref": "p_146c0df3beab979f077e71bd"
     }
   ]
 }
