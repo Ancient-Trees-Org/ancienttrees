@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 reader judge: nothing to judge, the two Amsterdam trees still have no photograph
+
+- **Nothing changed in the product; this run did nothing useful.** No copyright notices, queued photographs, reports, note checks, readers' edits, new notes or feedback were open.
+- **Still waiting:** the two Amsterdam trees sent at 13:50 and 13:52 UTC (sighting 619afc1b / tip 3310, hand-placed pin; tip 3311 for 9849d17a, the phone's GPS). Storage still answers HTTP 400 for the first photograph at 14:23 UTC, and the second still has no photograph. Not judged blind. `reader_backlog.py --unjudged` is empty because both are under the 45-minute mark; if they pass it with no photograph, the next run judges 9849d17a on its GPS fix and asks for a picture.
+
 ## 2026-12-30 reader judge: two Edinburgh pin moves kept, Amsterdam still uploading
 
 - **Nothing changed in the product.** Small run: two pin reports and one note.
