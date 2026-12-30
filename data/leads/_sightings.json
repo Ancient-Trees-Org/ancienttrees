@@ -27333,6 +27333,55 @@
    "seen": "2026-12-30",
    "judged": "2026-12-30",
    "published_as": "scopello/scp_001"
+  },
+  {
+   "sighting_id": "867a3751-e94d-4d00-8aaf-9fc8e61ca655",
+   "user_id": "p_602ee350069d3265c04c9dc1",
+   "mine": false,
+   "name": "Torsebro beech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "Tall, straight, enormous beech tree with a perfectly fluted crown.",
+   "latitude": 56.107150069817,
+   "longitude": 14.1277103670636,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_602ee350069d3265c04c9dc1/867A3751-E94D-4D00-8AAF-9FC8E61CA655.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/867a3751-e94d-4d00-8aaf-9fc8e61ca655-extra-1.jpg",
+    "out/sightings/867a3751-e94d-4d00-8aaf-9fc8e61ca655-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    null
+   ],
+   "nearest_published_m": 162,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 11 m away (sweden-skane-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 56.107243,
+      "lng": 14.127668,
+      "source": "sweden-skane-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, county inventory",
+      "name": "",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 550,
+      "height_m": null,
+      "distance_m": 10.7
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-30"
   }
  ]
 }
