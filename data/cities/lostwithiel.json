@@ -1,0 +1,98 @@
+{
+  "city": "Lostwithiel",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "On the lane up to Restormel Castle, just north of Lostwithiel in Cornwall, stands a sessile oak about 400 years old and 5.54 metres round. There was fighting around it and the castle in 1644, during the Civil War, and in 2022 it was one of 70 ancient trees across the United Kingdom dedicated to Queen Elizabeth II for her Platinum Jubilee. It grows on the bank of the lane in the Fowey Valley, and you see it from the road.",
+  "meta_description": "The Restormel Sessile Oak near Lostwithiel, Cornwall: about 400 years old, 5.54 metres round, on the lane below Restormel Castle.",
+  "hero_tree_id": "lwt_001",
+  "oldest_tree_id": "lwt_001",
+  "trees": [
+    {
+      "id": "lwt_001",
+      "name": "The Restormel Sessile Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 400 years",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 554,
+      "location": {
+        "address": "Lane below Restormel Castle, Fowey Valley, near Lostwithiel, Cornwall",
+        "latitude": 50.420455,
+        "longitude": -4.66979166666667,
+        "neighbourhood": "Restormel"
+      },
+      "story": "There was fighting around this oak and Restormel Castle, just up the lane, in 1644, during the Civil War. It is a sessile oak about 400 years old and 5.54 metres round, a maiden tree that has always grown on its one trunk, never coppiced or pollarded. In 2022 it was one of 70 ancient trees across the United Kingdom dedicated to Queen Elizabeth II for her Platinum Jubilee. It stands on the bank of the lane in the Fowey Valley, close to Restormel Manor.",
+      "how_to_recognise": "A broad oak on the hedgebank of the lane below Restormel Castle, its short trunk thick with ivy and moss, a wooden field gate right beside it, and a wide crown of twisting limbs reaching over the road.",
+      "access": "Free. Seen from the public lane below Restormel Castle; the field behind it is private.",
+      "verified_sources": [
+        "https://shop.queensgreencanopy.org/ancient-trees-and-ancient-woodland/70-ancient-trees/ (The Queen's Green Canopy, 70 Ancient Trees: Restormel Sessile Oak, Quercus petraea, on a lane in the Fowey Valley beside Restormel Castle and close to Restormel Manor; a 5.54 m maiden oak, about 400 years old; fighting around the tree and the castle in 1644)",
+        "https://letstalk.cornwall.gov.uk/tehidy/news_feed/tehidy-s-twisted-beech-joins-the-queen-s-ancient-canopy (Cornwall Council: the network of 70 Ancient Trees dedicated for the Platinum Jubilee)",
+        "Reader's photographs, sent to Ancient Trees 2026-12-30 through the app (34c84716-9242-4828-91a8-292e2eb4919c): a big old oak on a lane bank by a field gate, with the photograph's own GPS fix about 300 m south of Restormel Castle"
+      ],
+      "found_by_reader": {
+        "sighting_id": "34c84716-9242-4828-91a8-292e2eb4919c",
+        "date": "2026-12-30"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "34c84716-9242-4828-91a8-292e2eb4919c",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (34c84716-9242-4828-91a8-292e2eb4919c) with the photograph's own GPS fix, named 'Oak', with a note that it is part of the Queen's Green Canopy, one of 70 ancient trees dedicated for the 2022 Platinum Jubilee. Photographs viewed: (1) the whole oak on the bank of a narrow lane, a short ivy-clad trunk with a field gate beside it, a wide bare crown of twisting limbs against a blue sky, a grassy field rising behind, daylight, colour, sharp. (2) closer, the ivy-clad trunk and the twisting limbs, the gate at its foot; (3) the same picture as (1), a duplicate. The QGC list of 70 Ancient Trees has one tree here, the Restormel Sessile Oak on a lane in the Fowey Valley beside Restormel Castle (read 2026-12-30 via its shop.queensgreencanopy.org copy; the main queensgreencanopy.org address now redirects to an unrelated site, not followed). The fix is on Restormel Road about 300 m south of the castle. Girth and age are the QGC's. Species: the QGC names it sessile; the bare winter photographs cannot tell sessile from pedunculate. No register entry within 100 m (corroborate.py). Public: on the bank of a public lane; the gate beside it leads into a private field.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lwt_001-restormel-sessile-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d05c2701963f916cbfb9bb2a",
+        "sighting_id": "34c84716-9242-4828-91a8-292e2eb4919c",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved by the reader judge on 2026-12-30: the whole oak on the bank of a narrow lane, a short ivy-clad trunk with a field gate beside it, a wide bare crown of twisting limbs against a blue sky, a grassy field rising behind, daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lwt_001-the-restormel-sessile-oak-34c84716-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_d05c2701963f916cbfb9bb2a",
+          "sighting_id": "34c84716-9242-4828-91a8-292e2eb4919c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Restormel Sessile Oak near Lostwithiel, Cornwall: where it stands, how old it is and how to find it.",
+  "question_answer": "The Restormel Sessile Oak stands on the bank of the lane below Restormel Castle, just north of Lostwithiel in Cornwall. It is about 400 years old, 5.54 metres round, and seen from the road.",
+  "question_context": "Lostwithiel is a small town on the River Fowey in Cornwall, and Restormel Castle stands on the hill above the valley just north of it. On the lane that runs below the castle, close to Restormel Manor, grows a sessile oak that the Queen's Green Canopy puts at about 400 years old. Its trunk is 5.54 metres round, and it is a maiden tree: it has always grown on its one trunk and was never coppiced or pollarded. In 1644, during the Civil War, there was fighting around the tree and the castle. In 2022 the oak was chosen as one of 70 ancient trees across the United Kingdom dedicated to Queen Elizabeth II for her Platinum Jubilee. The oak grows on the hedgebank of the lane with a field gate beside it, its short trunk wrapped in ivy and moss, and its crown of twisting limbs reaches out over the road. The field behind it is private, but the tree is in plain view from the lane. A visitor sent us its photograph in December 2026. If you have measured it or know more about it, you can add it on the tree's page.",
+  "faq": [
+    {
+      "q": "Where is the Restormel Sessile Oak?",
+      "a": "On the bank of the lane below Restormel Castle, in the Fowey Valley just north of Lostwithiel, close to Restormel Manor."
+    },
+    {
+      "q": "Can I visit the Restormel Sessile Oak?",
+      "a": "Yes. It stands beside the public lane and you see it from the road; the field behind it is private."
+    },
+    {
+      "q": "How old is the Restormel Sessile Oak?",
+      "a": "About 400 years old, by the Queen's Green Canopy, which dedicated it in 2022 for the Platinum Jubilee."
+    }
+  ]
+}

@@ -33624,6 +33624,39 @@
 "pt": "A zelkova de Yasue Sumiyoshi",
 "ko": "야스에스미요시 신사 느티나무"
 },
+"kar_001": {
+"en": "The Sequoia on the Lawn, Botanical Garden",
+"nl": "De mammoetboom op het gazon, Botanische Tuin",
+"de": "Der Mammutbaum auf der Wiese, Botanischer Garten",
+"fr": "Le séquoia de la pelouse, Jardin botanique",
+"es": "La secuoya del césped, Jardín Botánico",
+"it": "La sequoia del prato, Orto botanico",
+"pt": "A sequoia do relvado, Jardim Botânico",
+"ja": "植物園の芝生のジャイアントセコイア",
+"ko": "식물원 잔디밭의 자이언트세쿼이아"
+},
+"kar_002": {
+"en": "The Sequoia by the Pond, Botanical Garden",
+"nl": "De mammoetboom bij de vijver, Botanische Tuin",
+"de": "Der Mammutbaum am Teich, Botanischer Garten",
+"fr": "Le séquoia du bassin, Jardin botanique",
+"es": "La secuoya del estanque, Jardín Botánico",
+"it": "La sequoia della vasca, Orto botanico",
+"pt": "A sequoia do lago, Jardim Botânico",
+"ja": "植物園の池のほとりのジャイアントセコイア",
+"ko": "식물원 연못가의 자이언트세쿼이아"
+},
+"kar_003": {
+"en": "The Weeping Beech of the Botanical Garden",
+"nl": "De treurbeuk van de Botanische Tuin",
+"de": "Die Hängebuche im Botanischen Garten",
+"fr": "Le hêtre pleureur du Jardin botanique",
+"es": "El haya llorona del Jardín Botánico",
+"it": "Il faggio pendulo dell'Orto botanico",
+"pt": "A faia-chorona do Jardim Botânico",
+"ja": "植物園のシダレブナ",
+"ko": "식물원의 처진너도밤나무"
+},
 "kas_001": {
 "en": "The Leaf-Seed Ginkgo of Inada Gobo",
 "nl": "De ohatsuki-ginkgo van Inada Gobo",
@@ -40960,6 +40993,17 @@
 "pt": "O carvalho de Macedon da Cruden Farm",
 "ja": "クルーデン・ファームのマケドニアナラ",
 "ko": "크루던 팜 마케도니아참나무"
+},
+"lwt_001": {
+"en": "The Restormel Sessile Oak",
+"nl": "De wintereik van Restormel",
+"de": "Die Traubeneiche von Restormel",
+"fr": "Le chêne sessile de Restormel",
+"es": "El roble albar de Restormel",
+"it": "La rovere di Restormel",
+"pt": "O carvalho-albar de Restormel",
+"ja": "レストーメルのフユナラ",
+"ko": "레스토멜의 세실참나무"
 },
 "lxg_001": {
 "en": "The Morell House Sycamore",

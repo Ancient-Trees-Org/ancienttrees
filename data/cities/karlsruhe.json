@@ -1,0 +1,178 @@
+{
+  "city": "Karlsruhe",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "The Botanical Garden beside Karlsruhe Palace, laid out for Margrave Karl Friedrich of Baden, is free to walk into every day from six in the morning until dusk. Among its older trees stand several giant sequoias: one alone on the lawn, about four metres round, and one in a dense dark column by a round pond, taller than the copper dome beside it. Near the former orangery a weeping beech hangs its branches to the ground all round.",
+  "meta_description": "Two giant sequoias and a great weeping beech in the Botanical Garden beside Karlsruhe Palace: where they stand and how to find them.",
+  "hero_tree_id": "kar_002",
+  "oldest_tree_id": "kar_001",
+  "trees": [
+    {
+      "id": "kar_001",
+      "name": "The Sequoia on the Lawn, Botanical Garden",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "location": {
+        "address": "Botanischer Garten, Hans-Thoma-Straße, Karlsruhe",
+        "latitude": 49.0133666131381,
+        "longitude": 8.40096283192492,
+        "neighbourhood": "Botanical Garden"
+      },
+      "story": "A giant sequoia about four metres round, as a visitor measured it, on the lawn of the Botanical Garden beside Karlsruhe Palace. The garden was laid out for Margrave Karl Friedrich of Baden and keeps several sequoias among its older trees.",
+      "how_to_recognise": "A tall sequoia standing alone on the lawn, its thick red fibrous trunk flaring at the foot, with a low modern building with long windows behind it.",
+      "access": "Free. In the Botanical Garden beside Karlsruhe Palace, open daily from 6 in the morning until dusk.",
+      "verified_sources": [
+        "https://www.wochenblatt-reporter.de/karlsruhe/c-ausgehen-geniessen/auszeit-in-der-gruenen-oase_a398816 (Wochenblatt Reporter: the Botanical Garden of Karlsruhe, laid out under Karl Friedrich of Baden, sequoias among its trees, grounds free and open from 6 am until dusk)",
+        "https://www.schloesser-und-gaerten.de/fileadmin/Presse/pressemeldungen/19_karlsruhe_bg/ssg_karlsruhe-botanischer-garten_sonderfuehrung_suche-mammut_210718.pdf (Staatliche Schlösser und Gärten Baden-Württemberg: several sequoias, 'mehrere Mammutbäume', in the Botanical Garden Karlsruhe)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-30 through the app (9aae0905-2bf4-4ec0-be89-4b4eaec46473): a big sequoia on a lawn in the Botanical Garden, girth given as 400 cm"
+      ],
+      "found_by_reader": {
+        "sighting_id": "9aae0905-2bf4-4ec0-be89-4b4eaec46473",
+        "date": "2026-12-30"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "9aae0905-2bf4-4ec0-be89-4b4eaec46473",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (9aae0905-2bf4-4ec0-be89-4b4eaec46473) with the phone's own GPS fix, no name, girth 400 cm (theirs, in the story, not in girth_cm). Photograph viewed: the whole tree on a lawn, a thick red fibrous trunk flaring at the foot under a tall open crown of upturned branches, a low modern building behind, bare trees around, overcast daylight, colour, sharp. Red fibrous spongy bark and flared base of a giant sequoia; a coast redwood is not ruled out from one photograph, readers may correct. No register entry within 100 m (corroborate.py). The fix is inside the Botanical Garden beside Karlsruhe Palace.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kar_001-sequoia-on-the-lawn.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a33018c5580704aca3b10a4d",
+        "sighting_id": "9aae0905-2bf4-4ec0-be89-4b4eaec46473",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved by the reader judge on 2026-12-30: the whole tree on a lawn, a thick red fibrous trunk flaring at the foot under a tall open crown of upturned branches, a low modern building behind, bare trees around, overcast daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    },
+    {
+      "id": "kar_002",
+      "name": "The Sequoia by the Pond, Botanical Garden",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "location": {
+        "address": "Botanischer Garten, Hans-Thoma-Straße, Karlsruhe",
+        "latitude": 49.0130769445035,
+        "longitude": 8.39987051320947,
+        "neighbourhood": "Botanical Garden"
+      },
+      "story": "A giant sequoia that grows in one dense dark column, taller than the green copper dome of the garden building beside it. It stands by a round pond in the Botanical Garden next to Karlsruhe Palace, one of several sequoias there.",
+      "how_to_recognise": "A narrow, dense dark green sequoia on the grass between a round stone pond and a building crowned with a green copper dome.",
+      "access": "Free. In the Botanical Garden beside Karlsruhe Palace, open daily from 6 in the morning until dusk.",
+      "verified_sources": [
+        "https://www.wochenblatt-reporter.de/karlsruhe/c-ausgehen-geniessen/auszeit-in-der-gruenen-oase_a398816 (Wochenblatt Reporter: the Botanical Garden of Karlsruhe, sequoias among its trees, grounds free and open from 6 am until dusk)",
+        "https://www.schloesser-und-gaerten.de/fileadmin/Presse/pressemeldungen/19_karlsruhe_bg/ssg_karlsruhe-botanischer-garten_sonderfuehrung_suche-mammut_210718.pdf (Staatliche Schlösser und Gärten Baden-Württemberg: several sequoias in the Botanical Garden Karlsruhe)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-30 through the app (f38c2523-0793-44e3-b107-568c9c81dfaa): a tall sequoia by a pond and a domed building in the Botanical Garden"
+      ],
+      "found_by_reader": {
+        "sighting_id": "f38c2523-0793-44e3-b107-568c9c81dfaa",
+        "date": "2026-12-30"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f38c2523-0793-44e3-b107-568c9c81dfaa",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (f38c2523-0793-44e3-b107-568c9c81dfaa) with the phone's own GPS fix, no name, age, girth or note. Photograph viewed: the whole tree, a dense dark green column with a red trunk showing through, beside a round stone pond and a gravel path, a domed building with a green copper roof on the right, overcast daylight, colour, sharp. Dense columnar habit and red trunk of a giant sequoia. No register entry within 100 m (corroborate.py).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kar_002-sequoia-by-the-pond.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a33018c5580704aca3b10a4d",
+        "sighting_id": "f38c2523-0793-44e3-b107-568c9c81dfaa",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved by the reader judge on 2026-12-30: the whole tree, a dense dark green column with a red trunk showing through, beside a round stone pond and a gravel path, a domed building with a green copper roof on the right, overcast daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    },
+    {
+      "id": "kar_003",
+      "name": "The Weeping Beech of the Botanical Garden",
+      "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+      "location": {
+        "address": "Botanischer Garten, Hans-Thoma-Straße, Karlsruhe",
+        "latitude": 49.0130884571475,
+        "longitude": 8.40027159943769,
+        "neighbourhood": "Botanical Garden"
+      },
+      "story": "A weeping beech whose branches hang to the ground all the way round, closing off a shady room beneath the crown. It stands near the former orangery in the Botanical Garden beside Karlsruhe Palace.",
+      "how_to_recognise": "A wide mound of hanging branches across the lawn, brown with last year's leaves in winter, with a low wire fence round its foot.",
+      "access": "Free. In the Botanical Garden beside Karlsruhe Palace, open daily from 6 in the morning until dusk. A low fence keeps visitors back from the beech; you see it from the lawn.",
+      "verified_sources": [
+        "https://www.wochenblatt-reporter.de/karlsruhe/c-ausgehen-geniessen/auszeit-in-der-gruenen-oase_a398816 (Wochenblatt Reporter: a large weeping beech, 'nahe der ehemaligen Orangerie', whose branches reach the ground and form an almost enclosed space)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-30 through the app (916cc21e-d3a2-4955-8f93-381c784de1a0): a big weeping beech across a lawn in the Botanical Garden"
+      ],
+      "found_by_reader": {
+        "sighting_id": "916cc21e-d3a2-4955-8f93-381c784de1a0",
+        "date": "2026-12-30"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "916cc21e-d3a2-4955-8f93-381c784de1a0",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (916cc21e-d3a2-4955-8f93-381c784de1a0) with the phone's own GPS fix, no name, age, girth or note. Photograph viewed: a broad weeping beech across a lawn, its branches hanging to the ground all round in a brown curtain of last year's leaves, a low wire fence with small signs at its foot, overcast daylight, colour, sharp. Weeping habit with marcescent brown beech leaves. The camera stood on the lawn some way off; the pin is the fix. Wochenblatt Reporter describes a large weeping beech near the former orangery whose branches reach the ground; taken as this tree. No register entry within 100 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kar_003-weeping-beech.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a33018c5580704aca3b10a4d",
+        "sighting_id": "916cc21e-d3a2-4955-8f93-381c784de1a0",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved by the reader judge on 2026-12-30: a broad weeping beech across a lawn, its branches hanging to the ground all round in a brown curtain of last year's leaves, a low wire fence with small signs at its foot, overcast daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "season_seen": "bare"
+      }
+    }
+  ],
+  "question_meta": "The remarkable trees we map in Karlsruhe: two giant sequoias and a weeping beech in the Botanical Garden beside the palace.",
+  "question_answer": "In Karlsruhe we map three trees in the Botanical Garden beside the palace: a giant sequoia about four metres round on the lawn, a second sequoia by a round pond, and a weeping beech near the former orangery.",
+  "question_context": "Karlsruhe grew up around its palace, and the Botanical Garden lies right beside it, laid out for Margrave Karl Friedrich of Baden. The outdoor garden is free and open every day from six in the morning until dusk; the glasshouses open at weekends and on public holidays for a small fee. Among the garden's older trees are several giant sequoias, the Californian giants that German gardens planted widely in the nineteenth century. One stands alone on the lawn, its red, fibrous trunk about four metres round, as a visitor measured it. Another grows in a dense dark column by a round stone pond, taller than the green copper dome of the building next to it. Between them, near the former orangery, is a weeping beech whose branches hang to the ground all the way round, so that the space beneath it is almost closed off; a low fence keeps visitors back, and you see it best from the lawn. In winter it keeps a brown curtain of last year's leaves. All three are a few minutes' walk apart. We do not yet know when they were planted; if you do, you can add it on the tree's page.",
+  "faq": [
+    {
+      "q": "Where are the big trees in Karlsruhe's Botanical Garden?",
+      "a": "Beside Karlsruhe Palace: one sequoia on the lawn, one by the round pond near the domed building, and the weeping beech near the former orangery, all a few minutes' walk apart."
+    },
+    {
+      "q": "Is the Botanical Garden in Karlsruhe free?",
+      "a": "Yes. The outdoor garden is free and open every day from 6 in the morning until dusk; the glasshouses charge a small fee and open at weekends and on public holidays."
+    },
+    {
+      "q": "How old are the sequoias in Karlsruhe's Botanical Garden?",
+      "a": "We do not know yet. If you know when they were planted, you can add it on the tree's page."
+    }
+  ]
+}

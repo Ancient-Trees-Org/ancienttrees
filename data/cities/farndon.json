@@ -33,8 +33,8 @@
       "girth_cm": 622,
       "location": {
         "address": "St Chad's churchyard, High Street, Farndon, Chester",
-        "latitude": 53.08358,
-        "longitude": -2.87781,
+        "latitude": 53.084422,
+        "longitude": -2.877425,
         "neighbourhood": "Farndon, Cheshire West and Chester"
       },
       "location_site": {
@@ -54,14 +54,44 @@
       "access": "Free. Open churchyard of St Chad's on the High Street.",
       "transport": "No railway station. Farndon is on the River Dee about 12 km south of Chester; check the local bus operator for buses from Chester.",
       "how_to_recognise": "You can recognise it by a rock about 18 centimetres across caught in its trunk, roughly eight feet up. It stands near the porch on the north side of St Chad's church.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/fdn_001-farndon-yew.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_bad91986a037bdabdbf055f1",
+        "sighting_id": "f11e69eb-4db6-479f-8d68-3e4d463869eb",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The whole old yew in the churchyard beside the path, a squat fluted red trunk under a dense spreading crown, a gravestone at the left, the church path and gate at the right, daylight, colour. The same send shows the rock caught in the trunk that the page's recognition line names. Species seen: flat dark green needles in sprays and peeling red-purple bark of a yew. Fits the description: an old churchyard yew by the church path, and in the reader's second picture a dark rock about the size of a hand-span lodged in the trunk, the rock the page describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f11e69eb-4db6-479f-8d68-3e4d463869eb",
+        "moved_m": 97,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fdn_001-farndon-yew-f11e69eb-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bad91986a037bdabdbf055f1",
+          "sighting_id": "f11e69eb-4db6-479f-8d68-3e4d463869eb-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-30 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

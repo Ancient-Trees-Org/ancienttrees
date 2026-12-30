@@ -5256,6 +5256,24 @@
      "city_slug": "cardiff",
      "display_name": null,
      "live": "2026-12-27"
+    },
+    {
+     "sighting_id": "2f7c0961-3507-4665-b450-ad67041f065d",
+     "tree_id": "crd_005",
+     "tree_name": "Old Man's Wood Beech, Bute Park",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-30"
+    },
+    {
+     "sighting_id": "c3078bfc-2dd8-4602-a5e9-5f24ddd2308a",
+     "tree_id": "crd_004",
+     "tree_name": "The Blackfriars Champion Plane",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-30"
     }
    ],
    "sent": [
@@ -6049,6 +6067,21 @@
      "mailed": "2026-12-30"
     }
    ]
+  },
+  "p_bad91986a037bdabdbf055f1": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "f11e69eb-4db6-479f-8d68-3e4d463869eb",
+     "tree_id": "fdn_001",
+     "tree_name": "Farndon Yew",
+     "city": "Farndon",
+     "city_slug": "farndon",
+     "display_name": null,
+     "live": "2026-12-30"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

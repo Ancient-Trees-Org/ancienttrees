@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-30 reader judge: the Restormel Sessile Oak and three Karlsruhe trees go live, the Farndon Yew gets its first photograph
+
+- **What changed in the product:** 4 readers' trees are live in 2 new places, and 3 trees we map have readers' photographs.
+- **The Restormel Sessile Oak (lostwithiel/lwt_001), new place Lostwithiel.** A big oak on the bank of the lane below Restormel Castle, with the photograph's GPS. The reader's note said it was one of the Queen's Green Canopy's 70 ancient trees. The QGC list has the Restormel Sessile Oak on a lane in the Fowey Valley beside the castle: 5.54 m round, about 400 years old, fighting around it in 1644. Girth and age are from that list. Their close view is in the gallery; their third picture repeated the first. The main queensgreencanopy.org address now redirects to an unrelated site, so I read the shop.queensgreencanopy.org copy and did not follow the redirect.
+- **Karlsruhe, new place, three trees from one reader, each with the phone's GPS, in the Botanical Garden beside the palace:** a giant sequoia alone on the lawn, 4 m round by the reader (kar_001); a dense columnar sequoia by the round pond and the domed building (kar_002); and a weeping beech hanging to the ground, seen from the lawn behind a low fence (kar_003). Free, open from 6 am until dusk. Species from the photographs (giant sequoia, weeping beech), open to readers' correction.
+- **The Farndon Yew (farndon/fdn_001)** has its first photograph, the whole tree by the church path. The same reader's close-up of the rock caught in the trunk, the thing the recognition line names, is in the gallery. The pin moved 97 m to the photograph's GPS and is confirmed now.
+- **Cardiff:** readers' photographs of Old Man's Wood Beech (crd_005, looking up the trunk) and the Blackfriars Champion Plane (crd_004, close wide view among the friary walls) are in the galleries behind the leads. For both, my look and the blind look were cannot_tell: different angles, nothing conflicting. The leads stay the page's whole-tree photographs.
+- Titles in the eight app languages for the 4 new trees. One note under the Torsebro Beech read: a plain description, nothing to hide. No reports, note checks, readers' edits or feedback were open.
+- **Waiting:** two Amsterdam trees sent around 13:50 UTC (sighting 619afc1b, tip 3311 for 9849d17a). Storage still answers HTTP 400 for the first photograph after four tries over 40 minutes, and the second has no sighting row with a photograph yet. That looks like an upload still under way from the phone, so I left both for the next run and did not judge them blind. The lead names no closed reason, which preflight notes but does not fail.
+
 ## 2026-12-30 session: the red Android check, after this morning's add screen
 
 - **Nothing changed in the product, and nothing was broken in it.** Android was red on main because the checks still expected the old add screen. Build 21 in the store never had that screen.

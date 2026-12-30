@@ -178,7 +178,23 @@
         "url": "https://www.cardiffparks.org.uk/trees/bute/platanus-x-hispanica3.php (council grid reference ST 17804 76667, converted OSGB36 to WGS84 by Helmert transform; accurate to a few metres of the grid reference, which itself is to 1 m)",
         "date": "2026-10-10",
         "moved_m": 104
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/crd_004-the-blackfriars-champion-plane-c3078bfc.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+          "sighting_id": "c3078bfc-2dd8-4602-a5e9-5f24ddd2308a",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: A massive burred, buttressed plane trunk dividing into many upright limbs, bare crown against a blue sky, the low brick-edged beds of the Blackfriars friary site around it, daylight, colour, sharp. In the gallery behind the page's lead. Species seen: flaking burred bark and bare spreading crown of an old London plane. Fits the description: a huge old plane beside the low brick walls of the Blackfriars friary site in Bute Park, as the page describes. Beside the photographs on the page: Both a massive burred, buttressed plane among the low brick-edged beds of the friary site; the new one is close and wide, ours from further off with two main stems showing. The angles differ too much to match one fork, and nothing conflicts... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "crd_005",
@@ -238,7 +254,23 @@
         "moved_m": 3,
         "date": "2026-12-24",
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/crd_005-old-man-s-wood-beech-bute-park-2f7c0961.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+          "sighting_id": "2f7c0961-3507-4665-b450-ad67041f065d",
+          "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: Looking straight up a single smooth grey beech trunk with knobbly branch stubs and long limbs, bare winter crown, daylight, colour. A beech of the right build for the 34 m Old Man's Wood beech; the page's lead shows the whole tree and stays the lead, this one goes in the gallery. Species seen: smooth grey bark, slender bare twigs of a beech. Fits the description: one tall straight smooth trunk rising high before it branches, like the tall beech on the page. Beside the photographs on the page: Both one straight smooth single beech stem with knobbly stubs where the first limbs leave it; the new one looks up from the foot, ours stands back in the wood, so no one stub can be matched. Nothing conflicts: same species, same single-stem habit, a dark conifer to the right in both... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "crd_006",

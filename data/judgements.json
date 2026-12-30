@@ -541,6 +541,220 @@
    "agreed": null
   },
   {
+   "id": "lead:619afc1b-242f-40c7-8d89-e8ae816c0ddf",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Amsterdam",
+   "city": null,
+   "species": null,
+   "photo": "p_097508dfb1a7c57e717560e1/619AFC1B-242F-40C7-8D89-E8AE816C0DDF.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 80 m away (amsterdam-bijzondere-bomen): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 52.3665845,
+      "lng": 4.8739896,
+      "source": "amsterdam-bijzondere-bomen",
+      "designation": "",
+      "name": "",
+      "species": "Iep (cultuurvarieteit)",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 79.6
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:3310",
+   "seen": "2026-12-30",
+   "kind": "a tip without a photograph",
+   "tree": "619AFC1B-242F-40C7-8D89-E8AE816C0DDF",
+   "city": "Amsterdam",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:3311",
+   "seen": "2026-12-30",
+   "kind": "a tip without a photograph",
+   "tree": "9849D17A-0F30-47F9-8FDF-86E8ED27DDEB",
+   "city": "Amsterdam",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:34c84716-9242-4828-91a8-292e2eb4919c",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "Oak",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_d05c2701963f916cbfb9bb2a/34C84716-9242-4828-91A8-292E2EB4919C.jpg",
+   "reader_note": "Part of the Queen’s Green Canopy, one of 70 ancient trees dedicated for the 2022 Platinum Jubilee",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a big old oak on a lane bank by a field gate, ivy-clad trunk, wide crown of twisting limbs. The Queen's Green Canopy's Restormel Sessile Oak, about 400 years and 5.54 m round, on the lane below Restormel Castle. Live as lostwithiel/lwt_001 on the photograph's GPS.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2f7c0961-3507-4665-b450-ad67041f065d",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "Old Man's Wood Beech, Bute Park",
+   "city": "Cardiff",
+   "species": "European Beech (Fagus sylvatica)",
+   "photo": "out/sightings/2f7c0961-3507-4665-b450-ad67041f065d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 194,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable"
+   },
+   "verdict": "strip",
+   "reason": "Looking up a single smooth grey beech trunk with knobbly stubs, bare crown, daylight. Same species and habit as the page's lead; neither look could match one stub, nothing conflicts. In the gallery behind the whole-tree lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c3078bfc-2dd8-4602-a5e9-5f24ddd2308a",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Blackfriars Champion Plane",
+   "city": "Cardiff",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/c3078bfc-2dd8-4602-a5e9-5f24ddd2308a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 163,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "strip",
+   "reason": "A massive burred plane among the friary's low brick walls, as on the page; neither look could match one fork, nothing conflicts. In the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:9aae0905-2bf4-4ec0-be89-4b4eaec46473",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Karlsruhe",
+   "city": null,
+   "species": null,
+   "photo": "p_a33018c5580704aca3b10a4d/9AAE0905-2BF4-4EC0-BE89-4B4EAEC46473.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 400,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big giant sequoia alone on a lawn in Karlsruhe's Botanical Garden, about 4 m round by the reader. Live as karlsruhe/kar_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:916cc21e-d3a2-4955-8f93-381c784de1a0",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Karlsruhe",
+   "city": null,
+   "species": null,
+   "photo": "p_a33018c5580704aca3b10a4d/916CC21E-D3A2-4955-8F93-381C784DE1A0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad weeping beech hanging to the ground all round, seen from the lawn in Karlsruhe's Botanical Garden. Live as karlsruhe/kar_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f38c2523-0793-44e3-b107-568c9c81dfaa",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Karlsruhe",
+   "city": null,
+   "species": null,
+   "photo": "p_a33018c5580704aca3b10a4d/F38C2523-0793-44E3-B107-568C9C81DFAA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall dense giant sequoia by a round pond and a domed building in Karlsruhe's Botanical Garden. Live as karlsruhe/kar_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",
@@ -55295,6 +55509,28 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:f11e69eb-4db6-479f-8d68-3e4d463869eb",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "Farndon Yew",
+   "city": "Farndon",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/f11e69eb-4db6-479f-8d68-3e4d463869eb.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 97,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable"
+   },
+   "verdict": "approve",
+   "reason": "The whole old yew by the church path, and in the same send the rock caught in its trunk that the page's recognition line names. Leads the page; pin moved 97 m to the photograph's GPS.",
    "hidde": null,
    "agreed": null
   }

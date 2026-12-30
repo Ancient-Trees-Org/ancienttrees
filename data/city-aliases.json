@@ -4972,6 +4972,12 @@
       "Thermae Carolinae",
       "Karlowé Warë"
     ],
+    "karlsruhe": [
+      "カールスルーエ",
+      "카를스루에",
+      "Karlsrūe",
+      "Carolsruha"
+    ],
     "karshalevo": [
       "Kyrszalewo",
       "Kărșalevo"
@@ -5938,6 +5944,9 @@
       "Las Anjiliiz",
       "Los Anceles",
       "Los Andželes"
+    ],
+    "lostwithiel": [
+      "Lostwydhyel"
     ],
     "lough-gur": [
       "Loch Goir",
@@ -11992,6 +12001,7 @@
     "karczew": "Karczew",
     "karlova-studanka": "Karlova Studánka",
     "karlovy-vary": "Karlovy Vary",
+    "karlsruhe": "Karlsruhe",
     "karshalevo": "Karshalevo",
     "karystos": "Karystos",
     "kasama": "Kasama, Ibaraki",
@@ -12153,6 +12163,7 @@
     "lorca": "Lorca, Spain",
     "los-alerces-national-park": "Los Alerces National Park",
     "los-angeles": "Los Angeles",
+    "lostwithiel": "Lostwithiel",
     "lough-gur": "Lough Gur",
     "lough-key": "Lough Key",
     "loughcrew": "Loughcrew",
