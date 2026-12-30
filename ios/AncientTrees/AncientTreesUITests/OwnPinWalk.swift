@@ -16,6 +16,9 @@ final class OwnPinWalk: XCTestCase {
     func testATreeBeingAddedMovesWithItsPin() {
         let app = open(["-collect", "-collect-describe"])
         tap(app, "edit-tree-move-pin")
+        // The screen is still rising, and a tap can land beside the button (once in some
+        // twenty runs, 2026-12-30). A second must open it: a button that stays dead is the app's fault.
+        if !app.textFields["pin-address"].firstMatch.waitForExistence(timeout: 5) { tap(app, "edit-tree-move-pin") }
         goTo(app)
         send(app)
         tap(app, "edit-tree-move-pin")
