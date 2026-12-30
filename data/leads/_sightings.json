@@ -27255,6 +27255,49 @@
    "why": "Photograph viewed 2026-12-30: no tree in it at all, only a smooth gradient from pale blue at the left to dark navy at the right (likely the lens pointed at sky or covered). Nothing to recognise, so the GPS fix finds no particular tree and nothing shows it is special. bad_frame under the closed list; the standard bad_frame mail asks for a photo of the whole tree.",
    "seen": "2026-12-30",
    "judged": "2026-12-30"
+  },
+  {
+   "sighting_id": "26be78d1-4081-4098-be36-548ce2c1e62b",
+   "user_id": "p_602ee350069d3265c04c9dc1",
+   "mine": false,
+   "name": "The Torsebro bruk oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "300-500",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 56.1084625098255,
+   "longitude": 14.1281833970309,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_602ee350069d3265c04c9dc1/26BE78D1-4081-4098-BE36-548CE2C1E62B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 22 m away (sweden-skane-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 56.108539,
+      "lng": 14.128512,
+      "source": "sweden-skane-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, county inventory",
+      "name": "",
+      "species": "Oak (Quercus sp.)",
+      "girth_cm": 622,
+      "height_m": null,
+      "distance_m": 22.1
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-30"
   }
  ]
 }
