@@ -3,6 +3,12 @@
 ## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. Its photograph has been missing since 13:50 UTC; the For-Hidde line stands: a session looks at the app's upload path tomorrow.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits, tips, mailed photos or feedback. The backlog was empty at the start and at the end.
+
+## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
+
+- **Nothing changed in the product; this run did nothing useful beyond checking.**
 - **Still waiting**: lead 619afc1b, "A tree in Amsterdam". `fetch_waiting_photos.py` still gets HTTP 400 from storage, so it is not judged blind. The For-Hidde line stands: if it is still missing tomorrow, a session looks at the app's upload path.
 - The other 12 waiting leads in data/leads/_sightings.json are our own photographs (`mine`), not reader work.
 - Nothing open in copyright notices, the sighting queue, reports, note checks, new notes, reader edits, tips or feedback. The backlog was empty at the start and at the end.
