@@ -6125,6 +6125,22 @@
     "species": null
    }
   },
+  "a4549fc5-a970-410f-8b11-be1b99d8d749": {
+   "seen_at": "2026-12-30T16:21:20",
+   "tree": "dickerson/dck_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 39.270612,
+    "lng": -77.376442,
+    "months": [
+     12
+    ],
+    "name": "A tree in Adamstown",
+    "note": "eb68445a237ec7c5",
+    "species": null
+   }
+  },
   "a46be0d0-19b1-4990-b50d-50477dbcb706": {
    "seen_at": "2026-12-29T17:12:09",
    "tree": "dickerson/dck_001",
