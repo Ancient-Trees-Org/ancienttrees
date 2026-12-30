@@ -1,0 +1,59 @@
+{
+  "hero_tree_id": "lksq_001",
+  "oldest_tree_id": "lksq_001",
+  "city": "Likoshan",
+  "country": "Kosovo",
+  "status": "needs_curation",
+  "intro": "Likoshan is a village near Drenas, in the Drenica region of Kosovo. The famous old trees of Likoshan are the Six Oaks of Likoshan. They stand on a lawn beside a path in the village. Six oaks grow here out of a single root, packed so close that people call them the crowded six. They have been a protected natural monument since 2006.",
+  "meta_description": "The famous old trees of Likoshan are the Six Oaks of Likoshan.",
+  "question_meta": "The famous old trees of Likoshan are the Six Oaks of Likoshan.",
+  "question_answer": "The famous old trees of Likoshan are the Six Oaks of Likoshan. Free, beside the road in the village.",
+  "question_context": "Six oaks grow here out of a single root, packed so close that people call them the crowded six. They have been a protected natural monument since 2006. On 28 February 1998 the Kosovo Liberation Army fought its first battle beside them. You can recognise them by the six trunks that rise side by side from one foot. They stand on a lawn beside a path in the village. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface. Many feet press that soil hard.",
+  "faq": [
+    {
+      "q": "How old are the Six Oaks of Likoshan?",
+      "a": "No age is on record."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Free, beside the road in the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lksq_001",
+      "name": "The Six Oaks of Likoshan",
+      "species": "Downy Oak (Quercus pubescens)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Likoshan, Kosovo",
+        "latitude": 42.702293,
+        "longitude": 20.900982,
+        "neighbourhood": "Likoshan"
+      },
+      "story": "Six oaks grow here out of a single root, packed so close that people call them the crowded six. They have been a protected natural monument since 2006. On 28 February 1998 the Kosovo Liberation Army fought its first battle beside them.",
+      "how_to_recognise": "You can recognise them by the six trunks that rise side by side from one foot. They stand on a lawn beside a path in the village.",
+      "access": "Free, beside the road in the village.",
+      "location_precision": "approximate",
+      "pin_source": "The place marked 6 Lisat in OpenStreetMap; the trees stand on the grass near the road.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Six_Oaks_of_Likoshan",
+        "https://www.ammk-rks.net/assets/cms/uploads/files/Biodiversiteti/Zonat_e_Mbrojtura_2020.pdf"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/6LisaLikoshan3.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Drenisa",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:6LisaLikoshan3.jpg",
+        "status": "approved",
+        "width": 385,
+        "height": 684,
+        "taken_month": 4
+      }
+    }
+  ]
+}

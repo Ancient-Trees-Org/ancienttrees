@@ -1,0 +1,63 @@
+{
+  "hero_tree_id": "shkq_001",
+  "oldest_tree_id": "shkq_001",
+  "city": "Sheki",
+  "country": "Azerbaijan",
+  "status": "needs_curation",
+  "intro": "Sheki is an old silk town at the foot of the Caucasus, in the north-west of Azerbaijan. The famous old trees of Sheki are the Khan's Planes. One stands right beside the square pool. These two planes were here long before the palace behind them. They are said to have been planted in 1530, and the khan's summer palace came more than two centuries later.",
+  "meta_description": "The famous old trees of Sheki are the Khan's Planes.",
+  "question_meta": "The famous old trees of Sheki are the Khan's Planes.",
+  "question_answer": "The famous old trees of Sheki are the Khan's Planes. In the garden of the Palace of the Sheki Khans. The palace has a ticket booth.",
+  "question_context": "These two planes were here long before the palace behind them. They are said to have been planted in 1530, and the khan's summer palace came more than two centuries later. Of the old garden only they are left. The one called the Khan's Plane is 34 metres high. You can recognise them by their sheer size, in the garden in front of the painted palace. One stands right beside the square pool. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface. Many feet press that soil hard.",
+  "faq": [
+    {
+      "q": "How old are the Khan's Planes?",
+      "a": "Planted in 1530, by tradition."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "In the garden of the Palace of the Sheki Khans. The palace has a ticket booth."
+    }
+  ],
+  "trees": [
+    {
+      "id": "shkq_001",
+      "name": "The Khan's Planes",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "planted in 1530, by tradition",
+      "age_min": 450,
+      "age_max": 496,
+      "height_m": 34,
+      "age_basis": "source",
+      "location": {
+        "address": "Sheki, Azerbaijan",
+        "latitude": 41.204272,
+        "longitude": 47.197664,
+        "neighbourhood": "Sheki"
+      },
+      "story": "These two planes were here long before the palace behind them. They are said to have been planted in 1530, and the khan's summer palace came more than two centuries later. Of the old garden only they are left. The one called the Khan's Plane is 34 metres high.",
+      "how_to_recognise": "You can recognise them by their sheer size, in the garden in front of the painted palace. One stands right beside the square pool.",
+      "access": "In the garden of the Palace of the Sheki Khans. The palace has a ticket booth.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 3184712492 (Iki Cinar, two planes), in front of the palace.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://az.wikipedia.org/wiki/Xan_%C3%87inar%C4%B1_(%C5%9E%C9%99ki)",
+        "https://sheki.heritage.org.az/heritage/1",
+        "https://wuf13.az/en/treasures-of-azerbaijan/nature/0071/Oriental-Plane-Tree",
+        "https://www.openstreetmap.org/node/3184712492"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/IMG-Sheki.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "İmirisil",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:IMG-Sheki.jpg",
+        "status": "approved",
+        "width": 1536,
+        "height": 2560,
+        "taken_month": 9
+      }
+    }
+  ]
+}

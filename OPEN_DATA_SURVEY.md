@@ -3994,7 +3994,7 @@ data.gov.tw/license, translated: agencies "license users to use the data without
 
 ## Famous single trees in countries where we have none, 2026-12-30
 
-No register needed: Wikidata holds named trees with their own item in some 24 countries where our map is empty, among them the Tree of Life in Bahrain, the Ombalantu Baobab in Namibia, the Nakayima tree in Uganda and the Sahabi Tree in Jordan. The list is data/research/famous-trees-empty-countries-2026-12-30.json. Leads only: life, access and safety are not checked. Also learned today: the Wikipedia of the country's own language can hold an article per protected tree, with sizes and a point (North Macedonia), and the scanned survey behind a list can hold the measurements (Moldova).
+No register needed: Wikidata holds named trees with their own item in some 24 countries where our map is empty, among them the Tree of Life in Bahrain, the Ombalantu Baobab in Namibia, the Nakayima tree in Uganda and the Sahabi Tree in Jordan. The list is data/research/famous-trees-empty-countries-2026-12-30.json. Run the same day: 17 trees in nine countries went to the app, and what was skipped is in data/leads/_famous-single-trees.json. Also learned today: the Wikipedia of the country's own language can hold an article per protected tree, with sizes and a point (North Macedonia), and the scanned survey behind a list can hold the measurements (Moldova).
 
 ## Albania and the countries we lack, 2026-12-30
 

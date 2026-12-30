@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "gfnq_001",
+  "oldest_tree_id": "gfnq_001",
+  "city": "Grootfontein",
+  "country": "Namibia",
+  "status": "needs_curation",
+  "intro": "Grootfontein is a farming town in the north of Namibia. The famous old tree of Grootfontein is Tree 1063, 18.5 metres round and 12 metres tall. It stands among thorn trees at the end of a footpath. This giant goes by a number. Tree 1063 was the first baobab in Namibia to be made a national monument, in 1951, when it was the largest one known on the country's farmland.",
+  "meta_description": "The famous old tree of Grootfontein is Tree 1063, 18.5 metres round and 12 metres tall.",
+  "question_meta": "The famous old tree of Grootfontein is Tree 1063, 18.5 metres round and 12 metres tall.",
+  "question_answer": "The famous old tree of Grootfontein is Tree 1063, 18.5 metres round and 12 metres tall. On a private farm, open to visitors who keep to the path. A sign points the way, about 700 metres or ten minutes on foot. No camping and no fires.",
+  "question_context": "This giant goes by a number. Tree 1063 was the first baobab in Namibia to be made a national monument, in 1951, when it was the largest one known on the country's farmland. It is more than 12 metres high and 18.5 metres round. You can recognise it by the short, very wide trunk with a stone marker beside it. It stands among thorn trees at the end of a footpath. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface. Many feet press that soil hard.",
+  "faq": [
+    {
+      "q": "How old is Tree 1063?",
+      "a": "No age is on record."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 18.5 metres round and 12 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On a private farm, open to visitors who keep to the path. A sign points the way, about 700 metres or ten minutes on foot. No camping and no fires."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gfnq_001",
+      "name": "Tree 1063",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 1850,
+      "height_m": 12,
+      "location": {
+        "address": "Grootfontein, Namibia",
+        "latitude": -18.886302,
+        "longitude": 18.327199,
+        "neighbourhood": "Grootfontein"
+      },
+      "story": "This giant goes by a number. Tree 1063 was the first baobab in Namibia to be made a national monument, in 1951, when it was the largest one known on the country's farmland. It is more than 12 metres high and 18.5 metres round.",
+      "how_to_recognise": "You can recognise it by the short, very wide trunk with a stone marker beside it. It stands among thorn trees at the end of a footpath.",
+      "access": "On a private farm, open to visitors who keep to the path. A sign points the way, about 700 metres or ten minutes on foot. No camping and no fires.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 899364019, 21 metres from the point in Wikidata.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://tracks4africa.co.za/listings/item/w204887/giant-baobab-tree-tree-1063/",
+        "https://www.myguidenamibia.com/baobab-trees",
+        "https://www.openstreetmap.org/node/899364019",
+        "https://commons.wikimedia.org/wiki/File:Namibia_-_Baobab_Tree_01.jpg"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Namibia_-_Baobab_Tree_03.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "National Heritage Council of Namibia",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Namibia_-_Baobab_Tree_03.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 533
+      }
+    }
+  ]
+}

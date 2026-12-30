@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "otpq_001",
+  "oldest_tree_id": "otpq_001",
+  "city": "Outapi",
+  "country": "Namibia",
+  "status": "needs_curation",
+  "intro": "Outapi is a town in the far north of Namibia, close to the border with Angola. The famous old tree of Outapi is the Ombalantu Baobab, 26.5 metres round and 28 metres tall. Its age is given as about 800 years. It stands inside the heritage centre in the middle of Outapi. This baobab has a door. The hollow trunk has room for about 35 people, and over the years it has been a chapel, a post office, a house and a hiding place.",
+  "meta_description": "The famous old tree of Outapi is the Ombalantu Baobab, 26.5 metres round and 28 metres tall. Its age is given as about 800 years.",
+  "question_meta": "The famous old tree of Outapi is the Ombalantu Baobab, 26.5 metres round and 28 metres tall.",
+  "question_answer": "The famous old tree of Outapi is the Ombalantu Baobab, 26.5 metres round and 28 metres tall. Inside the Ombalantu Baobab Tree Heritage Centre in the town, which also has a campsite.",
+  "question_context": "This baobab has a door. The hollow trunk has room for about 35 people, and over the years it has been a chapel, a post office, a house and a hiding place. It is 28 metres tall and 26.5 metres round, and its age is put at about 800 years. Since 2004 a small heritage centre tells its story, and that of Namibia's fight for independence. You can recognise it by the door in the enormous grey trunk. It stands inside the heritage centre in the middle of Outapi. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface.",
+  "faq": [
+    {
+      "q": "How old is the Ombalantu Baobab?",
+      "a": "About 800 years."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 26.5 metres round and 28 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Inside the Ombalantu Baobab Tree Heritage Centre in the town, which also has a campsite."
+    }
+  ],
+  "trees": [
+    {
+      "id": "otpq_001",
+      "name": "The Ombalantu Baobab",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "about 800 years",
+      "age_min": 640,
+      "age_max": 960,
+      "girth_cm": 2650,
+      "height_m": 28,
+      "age_basis": "source",
+      "location": {
+        "address": "Outapi, Namibia",
+        "latitude": -17.511884,
+        "longitude": 14.987744,
+        "neighbourhood": "Outapi"
+      },
+      "story": "This baobab has a door. The hollow trunk has room for about 35 people, and over the years it has been a chapel, a post office, a house and a hiding place. It is 28 metres tall and 26.5 metres round, and its age is put at about 800 years. Since 2004 a small heritage centre tells its story, and that of Namibia's fight for independence.",
+      "how_to_recognise": "You can recognise it by the door in the enormous grey trunk. It stands inside the heritage centre in the middle of Outapi.",
+      "access": "Inside the Ombalantu Baobab Tree Heritage Centre in the town, which also has a campsite.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 2023080833, on the widest crown at the heritage centre on Esri World Imagery of February 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Ombalantu_baobab_tree",
+        "https://www.republikein.com.na/nuus/ombalantu-baobab-recommended-as-national-heritage-site",
+        "https://www.openstreetmap.org/node/2023080833"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

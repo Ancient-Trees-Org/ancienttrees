@@ -1,0 +1,100 @@
+{
+ "mubq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/The_Nakayima_tree_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Eustusm10",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:The_Nakayima_tree_03.jpg",
+  "status": "approved",
+  "width": 1200,
+  "height": 800,
+  "taken_month": 10
+ },
+ "entq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/OMUTI_GWE_DEMBE._Freedom_tree.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Alvinategyeka",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:OMUTI_GWE_DEMBE._Freedom_tree.jpg",
+  "status": "approved",
+  "width": 3024,
+  "height": 4032,
+  "taken_month": 10
+ },
+ "shkq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/IMG-Sheki.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "İmirisil",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:IMG-Sheki.jpg",
+  "status": "approved",
+  "width": 1536,
+  "height": 2560,
+  "taken_month": 9
+ },
+ "bkoq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/LisiBukosh_06.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Drenisa",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:LisiBukosh_06.jpg",
+  "status": "approved",
+  "width": 3120,
+  "height": 4160,
+  "taken_month": 5
+ },
+ "lksq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/6LisaLikoshan3.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Drenisa",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:6LisaLikoshan3.jpg",
+  "status": "approved",
+  "width": 385,
+  "height": 684,
+  "taken_month": 4
+ },
+ "dlbq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Kouratier.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Aboubacarkhoraa",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Kouratier.jpg",
+  "status": "approved",
+  "width": 4608,
+  "height": 3072,
+  "taken_month": 11
+ },
+ "gfnq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Namibia_-_Baobab_Tree_03.jpg",
+  "license": "CC BY 4.0",
+  "attribution": "National Heritage Council of Namibia",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Namibia_-_Baobab_Tree_03.jpg",
+  "status": "approved",
+  "width": 800,
+  "height": 533
+ },
+ "mvdq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Baobab_amoureux_%C3%A0_Madagascar.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Kam1jwiki",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Baobab_amoureux_%C3%A0_Madagascar.jpg",
+  "status": "approved",
+  "width": 1911,
+  "height": 2873
+ },
+ "pzrq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rrapi_Prizren1.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Mergim.emini",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_Prizren1.jpg",
+  "status": "approved",
+  "width": 5837,
+  "height": 3786,
+  "taken_month": 6
+ },
+ "akmq_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Big_Oda_Tree_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "SAgbley",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Big_Oda_Tree_2.jpg",
+  "status": "approved",
+  "width": 2080,
+  "height": 4160,
+  "taken_month": 5
+ }
+}

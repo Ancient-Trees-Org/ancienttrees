@@ -1506,6 +1506,12 @@
    "country": "Moldova",
    "status": "found",
    "note": "Law 1538 of 1998, annex 3: 433 trees at 158 sites, 77 of them gone by 2015. Read through Romanian Wikipedia; Wikidata has 92 points and 55 photographs; the Botanical Garden surveys of 2011 and 2012 (Internet Archive) give girth, height, crown and age for about 25. RUN 2026-12-30: 14 trees in 10 places, app first; the rest in data/leads/_moldova-register.json."
+  },
+  {
+   "place": "Famous single trees in empty countries",
+   "country": "several",
+   "status": "found",
+   "note": "No register: Wikidata named trees. RUN 2026-12-30: 17 trees in 17 places in Namibia, Uganda, Uruguay, Kosovo, Ghana, Madagascar, Kazakhstan, Azerbaijan and Guinea, app first; what was skipped and why in data/leads/_famous-single-trees.json."
   }
  ],
  "out_of_focus": {

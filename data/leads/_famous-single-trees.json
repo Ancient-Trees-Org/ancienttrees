@@ -1,0 +1,50 @@
+{
+ "note": "Famous single trees looked at on 2026-12-30 and not put on the map. Facts and the 24-country list: data/research/famous-trees-empty-countries-2026-12-30.json.",
+ "candidates": [
+  {
+   "name": "Tree of Life",
+   "country": "Bahrain",
+   "why": "Alive (cafe beside it in early 2026) but the Dutch travel advice is red since July 2026. First to add when it turns yellow. 25.9941, 50.58307."
+  },
+  {
+   "name": "Sahabi Tree",
+   "country": "Jordan",
+   "why": "The province of Mafraq is orange in the Dutch travel advice (September 2026), and no recent proof of life was found. 32.06612, 37.14781."
+  },
+  {
+   "name": "Wilhelminaboom",
+   "country": "Suriname",
+   "why": "Cedar of 1898 on the Onafhankelijkheidsplein; no dated proof that it still stands after 2011. 5.82675, -55.151917. A photograph from a reader settles it."
+  },
+  {
+   "name": "Basqal plane (Pir Cinar)",
+   "country": "Azerbaijan",
+   "why": "Planted in 1563 by inscription, in the yard of the Sheikh Muhammad mosque; no point found."
+  },
+  {
+   "name": "Arbol de la Cultura",
+   "country": "Uruguay",
+   "why": "Montevideo, -34.907710, -56.148573; no source says what it is."
+  },
+  {
+   "name": "Lady Knutsford tree",
+   "country": "Ghana",
+   "why": "Aburi Botanical Gardens; fell in July 2020."
+  },
+  {
+   "name": "Trungu i dushkut, Prelloc",
+   "country": "Kosovo",
+   "why": "Protected oak near Skenderaj, 2007; no point."
+  },
+  {
+   "name": "Brazza tree",
+   "country": "Republic of the Congo",
+   "why": "Carved EB 1887, near Dolisie; no point."
+  },
+  {
+   "name": "Songo baobab",
+   "country": "Mozambique",
+   "why": "No article and no point."
+  }
+ ]
+}

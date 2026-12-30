@@ -527,6 +527,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2c/Big_Oda_Tree_2.jpg": {
+   "base": "akmq_001-the-big-tree-of-oda",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/akw_001-ardkinglas-grand-fir.jpg": {
    "base": "akw_001-ardkinglas-grand-fir",
    "widths": [
@@ -2932,6 +2938,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d3/LisiBukosh_06.jpg": {
+   "base": "bkoq_001-the-bukoshi-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/61/Fraxinus_in_Burgas_Q106523330_2.jpg": {
    "base": "brx_001-the-ash-of-burgas",
    "widths": [
@@ -4963,6 +4975,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/58/Kouratier.jpg": {
+   "base": "dlbq_001-the-kouratier-of-dalaba",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/63103485/medium.jpg": {
    "base": "dal_012-the-post-oak-grove-of-pioneer-park-cemetery",
    "widths": [
@@ -5201,6 +5219,12 @@
   },
   "https://ancienttrees.app/photos/dck_001-the-sycamore-on-the-potomac-at-dickerson-a46be0d0-x2.jpg": {
    "base": "dck_001-the-sycamore-on-the-potomac-at-dickerson-a46be0d0-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dck_002-twin-trunks-of-sugarloaf-mountain.jpg": {
+   "base": "dck_002-twin-trunks-of-sugarloaf-mountain",
    "widths": [
     500
    ]
@@ -5898,6 +5922,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/fd/Enschede_Ledeboerpark_Giant_Sequioa_20050628.jpg": {
    "base": "ens_001-the-wellingtonia-of-the-ledeboerpark",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b4/OMUTI_GWE_DEMBE._Freedom_tree.jpg": {
+   "base": "entq_001-the-freedom-tree",
    "widths": [
     500
    ]
@@ -7607,6 +7637,12 @@
   },
   "https://ancienttrees.app/photos/gro_020-the-pollarded-lindens-of-the-pepergasthuis.jpg": {
    "base": "gro_020-the-pollarded-lindens-of-the-pepergasthuis",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b8/Namibia_-_Baobab_Tree_03.jpg": {
+   "base": "gfnq_001-tree-1063",
    "widths": [
     500
    ]
@@ -10403,6 +10439,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/aa/6LisaLikoshan3.jpg": {
+   "base": "lksq_001-the-six-oaks-of-likoshan",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/63/Olivo_patrimonial_de_San_Isidro_19.jpg": {
    "base": "lim_002-the-olive-of-san-martin-de-porres",
    "widths": [
@@ -12944,6 +12986,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2e/Baobab_amoureux_%C3%A0_Madagascar.jpg": {
+   "base": "mvdq_001-the-baobabs-in-love",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mvv_001-the-canary-island-pine-of-leighton-gardens.jpg": {
    "base": "mvv_001-the-canary-island-pine-of-leighton-gardens",
    "widths": [
@@ -12970,6 +13018,12 @@
   },
   "https://ancienttrees.app/photos/mrk_001-the-pear-tree-in-the-middle-of-the-field.jpg": {
    "base": "mrk_001-the-pear-tree-in-the-middle-of-the-field",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7e/The_Nakayima_tree_03.jpg": {
+   "base": "mubq_001-the-nakayima-tree",
    "widths": [
     500
    ]
@@ -15859,6 +15913,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rrapi_Prizren1.jpg": {
+   "base": "pzrq_001-the-marash-plane",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5c/Buk_lesn%C3%AD_v_Prose%C4%8Di_pod_Je%C5%A1t%C4%9Bdem_%281%29.jpg": {
    "base": "ppj_001-buk-lesn-v-prose-i-pod-je-t-dem",
    "widths": [
@@ -17334,6 +17394,12 @@
   },
   "https://ancienttrees.app/photos/shf_002-vernon-oak.jpg": {
    "base": "shf_002-vernon-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/41/IMG-Sheki.jpg": {
+   "base": "shkq_001-the-khan-s-planes",
    "widths": [
     500
    ]

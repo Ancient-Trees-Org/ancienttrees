@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "mvdq_001",
+  "oldest_tree_id": "mvdq_001",
+  "city": "Morondava",
+  "country": "Madagascar",
+  "status": "needs_curation",
+  "intro": "Morondava is a town on the west coast of Madagascar, near the Avenue of the Baobabs. The famous old trees of Morondava are the Baobabs in Love. They stand in a sandy clearing in the bush. Two baobabs stand here wound around each other like a couple. The story goes that they were a boy and a girl who were not allowed to marry, and who asked the gods to keep them together.",
+  "meta_description": "The famous old trees of Morondava are the Baobabs in Love.",
+  "question_meta": "The famous old trees of Morondava are the Baobabs in Love.",
+  "question_answer": "The famous old trees of Morondava are the Baobabs in Love. Down a sandy track off the road north from Morondava. A small fee may be asked.",
+  "question_context": "Two baobabs stand here wound around each other like a couple. The story goes that they were a boy and a girl who were not allowed to marry, and who asked the gods to keep them together. Couples come to ask a blessing. They stand a few kilometres from the famous Avenue of the Baobabs. You can recognise them by the two smooth trunks twisted around each other. They stand in a sandy clearing in the bush. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface. Many feet press that soil hard.",
+  "faq": [
+    {
+      "q": "How old are the Baobabs in Love?",
+      "a": "No age is on record."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Down a sandy track off the road north from Morondava. A small fee may be asked."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mvdq_001",
+      "name": "The Baobabs in Love",
+      "species": "Baobab (Adansonia sp.)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Morondava, Madagascar",
+        "latitude": -20.21154,
+        "longitude": 44.399963,
+        "neighbourhood": "Morondava"
+      },
+      "story": "Two baobabs stand here wound around each other like a couple. The story goes that they were a boy and a girl who were not allowed to marry, and who asked the gods to keep them together. Couples come to ask a blessing. They stand a few kilometres from the famous Avenue of the Baobabs.",
+      "how_to_recognise": "You can recognise them by the two smooth trunks twisted around each other. They stand in a sandy clearing in the bush.",
+      "access": "Down a sandy track off the road north from Morondava. A small fee may be asked.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 893144649, 17 metres from the GPS of a photograph of the tree (Commons, August 2021).",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://wondermondo.com/baobab-amoureux-baobabs-in-love",
+        "https://www.lonelyplanet.com/points-of-interest/baobab-amoureux/1628499",
+        "https://www.vivytravel.com/?p=16447",
+        "https://www.openstreetmap.org/node/893144649"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Baobab_amoureux_%C3%A0_Madagascar.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Kam1jwiki",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Baobab_amoureux_%C3%A0_Madagascar.jpg",
+        "status": "approved",
+        "width": 1911,
+        "height": 2873
+      }
+    }
+  ]
+}

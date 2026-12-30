@@ -1,0 +1,59 @@
+{
+  "hero_tree_id": "zhkq_001",
+  "oldest_tree_id": "zhkq_001",
+  "city": "Zharkent",
+  "country": "Kazakhstan",
+  "status": "needs_curation",
+  "intro": "Zharkent is a town in the south-east of Kazakhstan, near the border with China. The famous old tree of Zharkent is Auliyeagash, the Holy Tree, 6.5 metres round. Its age is given as more than 700 years, by tradition. You can recognise it by the huge trunk in a grove of younger elms, reached by a paved path with benches.",
+  "meta_description": "The famous old tree of Zharkent is Auliyeagash, the Holy Tree, 6.5 metres round. Its age is given as more than 700 years, by tradition.",
+  "question_meta": "The famous old tree of Zharkent is Auliyeagash, the Holy Tree, 6.5 metres round.",
+  "question_answer": "The famous old tree of Zharkent is Auliyeagash, the Holy Tree, 6.5 metres round. Free, along a paved path. It is a holy place, about 12 kilometres from the village of Koktal.",
+  "question_context": "A merchant called Baibosyn is said to have pushed his staff into the ground here for the night, and by morning it was a young tree. That is the story of this elm on the old Silk Road. People say it is more than 700 years old. It takes five or six people to reach around it, and a keeper looks after it and tells visitors its story. You can recognise it by the huge trunk in a grove of younger elms, reached by a paved path with benches. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface.",
+  "faq": [
+    {
+      "q": "How old is Auliyeagash, the Holy Tree?",
+      "a": "More than 700 years, by tradition."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.5 metres round."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, along a paved path. It is a holy place, about 12 kilometres from the village of Koktal."
+    }
+  ],
+  "trees": [
+    {
+      "id": "zhkq_001",
+      "name": "Auliyeagash, the Holy Tree",
+      "species": "Elm (Ulmus sp.)",
+      "age_estimate": "more than 700 years, by tradition",
+      "age_min": 300,
+      "age_max": 700,
+      "girth_cm": 650,
+      "age_basis": "source",
+      "location": {
+        "address": "Zharkent, Kazakhstan",
+        "latitude": 44.23781,
+        "longitude": 79.84513,
+        "neighbourhood": "Zharkent"
+      },
+      "story": "A merchant called Baibosyn is said to have pushed his staff into the ground here for the night, and by morning it was a young tree. That is the story of this elm on the old Silk Road. People say it is more than 700 years old. It takes five or six people to reach around it, and a keeper looks after it and tells visitors its story.",
+      "how_to_recognise": "You can recognise it by the huge trunk in a grove of younger elms, reached by a paved path with benches.",
+      "access": "Free, along a paved path. It is a holy place, about 12 kilometres from the village of Koktal.",
+      "location_precision": "approximate",
+      "pin_source": "OpenStreetMap attraction node 6604540285 (Kieli Agash) at the edge of the grove, 75 metres from the point in Wikidata.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://archaeology.kz/eng/heritages/440-aulie-agash",
+        "https://welcome.kz/en/info-cities/zhetysu-oblast/aulie-agash",
+        "https://www.openstreetmap.org/node/6604540285"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

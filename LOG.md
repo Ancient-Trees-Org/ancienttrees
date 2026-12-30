@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-30 Nine more countries open with their famous trees: 17 trees, in the app
+
+- **What changed in the product:** the app gets 17 trees in nine countries where the map was empty: Namibia (2), Uganda (2), Uruguay (3), Kosovo (3), Ghana, Madagascar (2), Kazakhstan (2), Azerbaijan and Guinea. Ten have a photograph. App first, no web pages. Hidde: "Ja, zoek ze uit".
+- **Not added, on purpose:** the Tree of Life in Bahrain (Dutch travel advice red), the Sahabi Tree in Jordan (orange, no proof of life), the Wilhelminaboom in Paramaribo (no proof that it still stands), the Lady Knutsford tree in Ghana (fell in 2020). All with their reason in data/leads/_famous-single-trees.json.
+- **Least certain:** six pins are approximate (Nakayima, the Ibirapitá in Artigas, Bukosh, Likoshan, the Big Tree of Oda, Auliyeagash). At the Nakayima Tree a branch killed five people in 2024; the shrine is open again but nobody may go up to the tree, and the access line says so.
+- **Photographs:** a recent picture named after the baobab of Mahajanga shows another baobab 700 metres away, so it was not used.
+- To undo: scripts/build_famous_2026_12_30.py says how.
+
+
 ## 2026-12-30 reader judge: nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**

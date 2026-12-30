@@ -1,0 +1,49 @@
+"""Merge the famous single trees of 2026-12-30 into data/cities/.
+
+    python3 scripts/build_famous_2026_12_30.py [--check]
+    python3 scripts/tree_titles.py --apply data/research/famous-dec30-titles.json
+
+To take a tree out: remove its object from data/research/famous-dec30-written.json
+(and its place from -places.json when it was the only one there) and from data/cities.
+
+Trees people know by name, in nine countries where the map was empty. Sources are named per
+tree. That a tree lives was checked on Esri World Imagery or in recent reports. APP FIRST.
+Re-runnable: a tree already in its place is left alone.
+"""
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+R, CITIES = os.path.join(ROOT, "data", "research"), os.path.join(ROOT, "data", "cities")
+
+
+def main():
+    trees = json.load(open(os.path.join(R, "famous-dec30-written.json"), encoding="utf-8"))
+    places = json.load(open(os.path.join(R, "famous-dec30-places.json"), encoding="utf-8"))
+    bad = [t["id"] for t in trees if len(t["how_to_recognise"]) >= 240 or "\u2014" in json.dumps(t, ensure_ascii=False)]
+    if bad or "--check" in sys.argv:
+        print("BAD", bad)
+        sys.exit(1 if bad else 0)
+    by = {}
+    for t in trees:
+        by.setdefault(t.pop("place"), []).append(t)
+    for slug, ts in by.items():
+        path = os.path.join(CITIES, slug + ".json")
+        if os.path.exists(path):
+            d = json.load(open(path, encoding="utf-8"))
+            assert d["country"] == places[slug]["country"], path
+        else:
+            oldest = max(ts, key=lambda t: t.get("age_min") or 0)
+            d = dict(hero_tree_id=ts[0]["id"], oldest_tree_id=oldest["id"], trees=[])
+        d = dict(d, **places.get(slug, {}))
+        have = {x["id"] for x in d["trees"]}
+        d["trees"] = d.pop("trees") + [t for t in ts if t["id"] not in have]
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    print(len(by), "places,", len(trees), "trees")
+
+
+if __name__ == "__main__":
+    main()

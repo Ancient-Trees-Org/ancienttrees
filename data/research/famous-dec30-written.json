@@ -1,0 +1,608 @@
+[
+ {
+  "place": "outapi",
+  "id": "otpq_001",
+  "name": "The Ombalantu Baobab",
+  "species": "Baobab (Adansonia digitata)",
+  "age_estimate": "about 800 years",
+  "age_min": 640,
+  "age_max": 960,
+  "girth_cm": 2650,
+  "height_m": 28,
+  "age_basis": "source",
+  "location": {
+   "address": "Outapi, Namibia",
+   "latitude": -17.511884,
+   "longitude": 14.987744,
+   "neighbourhood": "Outapi"
+  },
+  "story": "This baobab has a door. The hollow trunk has room for about 35 people, and over the years it has been a chapel, a post office, a house and a hiding place. It is 28 metres tall and 26.5 metres round, and its age is put at about 800 years. Since 2004 a small heritage centre tells its story, and that of Namibia's fight for independence.",
+  "how_to_recognise": "You can recognise it by the door in the enormous grey trunk. It stands inside the heritage centre in the middle of Outapi.",
+  "access": "Inside the Ombalantu Baobab Tree Heritage Centre in the town, which also has a campsite.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 2023080833, on the widest crown at the heritage centre on Esri World Imagery of February 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Ombalantu_baobab_tree",
+   "https://www.republikein.com.na/nuus/ombalantu-baobab-recommended-as-national-heritage-site",
+   "https://www.openstreetmap.org/node/2023080833"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "grootfontein",
+  "id": "gfnq_001",
+  "name": "Tree 1063",
+  "species": "Baobab (Adansonia digitata)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1850,
+  "height_m": 12,
+  "location": {
+   "address": "Grootfontein, Namibia",
+   "latitude": -18.886302,
+   "longitude": 18.327199,
+   "neighbourhood": "Grootfontein"
+  },
+  "story": "This giant goes by a number. Tree 1063 was the first baobab in Namibia to be made a national monument, in 1951, when it was the largest one known on the country's farmland. It is more than 12 metres high and 18.5 metres round.",
+  "how_to_recognise": "You can recognise it by the short, very wide trunk with a stone marker beside it. It stands among thorn trees at the end of a footpath.",
+  "access": "On a private farm, open to visitors who keep to the path. A sign points the way, about 700 metres or ten minutes on foot. No camping and no fires.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 899364019, 21 metres from the point in Wikidata.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://tracks4africa.co.za/listings/item/w204887/giant-baobab-tree-tree-1063/",
+   "https://www.myguidenamibia.com/baobab-trees",
+   "https://www.openstreetmap.org/node/899364019",
+   "https://commons.wikimedia.org/wiki/File:Namibia_-_Baobab_Tree_01.jpg"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Namibia_-_Baobab_Tree_03.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "National Heritage Council of Namibia",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Namibia_-_Baobab_Tree_03.jpg",
+   "status": "approved",
+   "width": 800,
+   "height": 533
+  }
+ },
+ {
+  "place": "mubende",
+  "id": "mubq_001",
+  "name": "The Nakayima Tree",
+  "species": "Mubende Witch Tree (Pterygota mildbraedii)",
+  "age_estimate": "more than 350 years, by tradition",
+  "age_min": 350,
+  "age_max": 650,
+  "height_m": 40,
+  "age_basis": "source",
+  "location": {
+   "address": "Mubende, Uganda",
+   "latitude": 0.575625,
+   "longitude": 31.379224,
+   "neighbourhood": "Mubende"
+  },
+  "story": "Nakayima was a priestess, and people here believe she vanished into this tree. Its roots stand up like walls and form nine rooms, each kept for a spirit. People come to pray for health, children or good fortune. The tree is about 40 metres high and said to be more than 350 years old. Its kind is even named after the place, the Mubende witch tree.",
+  "how_to_recognise": "You can recognise it by the tall, thin roots that stand out from the trunk like walls. It stands on top of Mubende hill, four kilometres from the town.",
+  "access": "A place of prayer with a small entrance fee. A falling branch killed five people here in 2024, and since the reopening nobody may go right up to the tree. Look from a distance and follow the caretakers.",
+  "location_precision": "approximate",
+  "pin_source": "Published point on the hill; several large crowns stand within 60 metres of it on Esri World Imagery of May 2024.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Nakayima_Tree",
+   "https://apps.worldagroforestry.org/usefultrees/pdflib/Pterygota_mildbraedii_UGA.pdf",
+   "https://www.monitor.co.ug/uganda/news/national/nakayima-tree-shrine-reopens-to-devotees-amid-safety-concerns-4937060",
+   "https://nilepost.co.ug/news/244317/mubende-district-sets-tough-conditions-ahead-of-reopening-nakayima-tree-to-visitors"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/The_Nakayima_tree_03.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Eustusm10",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:The_Nakayima_tree_03.jpg",
+   "status": "approved",
+   "width": 1200,
+   "height": 800,
+   "taken_month": 10
+  }
+ },
+ {
+  "place": "entebbe",
+  "id": "entq_001",
+  "name": "The Freedom Tree",
+  "species": "Antiaris (Antiaris toxicaria)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Entebbe, Uganda",
+   "latitude": 0.06887,
+   "longitude": 32.47551,
+   "neighbourhood": "Entebbe"
+  },
+  "story": "Under this tree the clerks of Entebbe decided to go to work barefoot. Their king had been sent into exile in 1953, and they would wear no shoes until he came back, which he did in 1955. On Saturday afternoons a car drove round the town ringing bells, and people gathered here to talk about independence. Uganda became independent in 1962, and people still call it Omuti gw'Eddembe, the freedom tree.",
+  "how_to_recognise": "You can recognise it by the tall pale trunk that flares into ridges at the foot, with a round stone plaque in front. It stands alone on a lawn in the town.",
+  "access": "Free, on a grass field in the middle of Entebbe.",
+  "location_precision": "confirmed",
+  "pin_source": "The middle of a single very wide crown on Esri World Imagery of January 2026, 15 metres from the point in Wikidata.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://www.newvision.co.ug/news/1226374/tree-peace-bimeeza-evolved",
+   "https://crossculturalfoundation.or.ug/?p=5027",
+   "https://www.wikidata.org/wiki/Q121501044",
+   "https://apps.worldagroforestry.org/usefultrees/pdflib/Antiaris_toxicaria_UGA.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/OMUTI_GWE_DEMBE._Freedom_tree.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Alvinategyeka",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:OMUTI_GWE_DEMBE._Freedom_tree.jpg",
+   "status": "approved",
+   "width": 3024,
+   "height": 4032,
+   "taken_month": 10
+  }
+ },
+ {
+  "place": "artigas",
+  "id": "atgq_001",
+  "name": "The Ibirapitá of Artigas",
+  "species": "Yellow Poinciana (Peltophorum dubium)",
+  "age_estimate": "a shoot planted in 1915",
+  "age_min": 111,
+  "age_max": 116,
+  "age_basis": "source",
+  "location": {
+   "address": "Artigas, Uruguay",
+   "latitude": -30.40481,
+   "longitude": -56.46471,
+   "neighbourhood": "Artigas"
+  },
+  "story": "They lit bonfires around this tree at night to keep it alive. It came in 1915 as a young shoot from Paraguay, from the tree that José Artigas, Uruguay's national hero, is said to have sat under in exile. The north of Uruguay was cold for it, so it got its fires, and later a new spot by the station. It flowered for the first time in 1942.",
+  "how_to_recognise": "You can recognise it by the low, very wide crown behind a chain, with a bust of Artigas beside it. It stands opposite the bus terminal.",
+  "access": "Free, on the corner in front of the bus terminal.",
+  "location_precision": "approximate",
+  "pin_source": "The large crown in front of the bus terminal on Esri World Imagery of July 2024; the sources give the corner, not a point.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://es.wikipedia.org/wiki/Ibirapit%C3%A1_de_Artigas",
+   "https://www.gub.uy/ministerio-educacion-cultura/patrimonio-uruguay/guia-actividades-dia-del-patrimonio-2025/region-norte/artigas"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "villa-soriano",
+  "id": "vsrq_001",
+  "name": "The Timbó of Villa Soriano",
+  "species": "Pacara Earpod Tree (Enterolobium contortisiliquum)",
+  "age_estimate": "planted in 1904",
+  "age_min": 122,
+  "age_max": 122,
+  "age_basis": "source",
+  "location": {
+   "address": "Villa Soriano, Uruguay",
+   "latitude": -33.404333,
+   "longitude": -58.325222,
+   "neighbourhood": "Villa Soriano"
+  },
+  "story": "This tree has become the emblem of its village. It was planted in 1904, on a corner plot in Villa Soriano, and it has grown much wider than it is high.",
+  "how_to_recognise": "You can recognise it by the wide, low dome of its crown. It has a grassy corner plot to itself at the edge of the village.",
+  "access": "Easy to see from the street, behind a low fence.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, in the middle of a single wide crown on Esri World Imagery of October 2020.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://www.xn--lamaana-7za.uy/?p=56076",
+   "https://www.wikidata.org/wiki/Q42993416",
+   "https://commons.wikimedia.org/wiki/File:TIMBO..1...VILLA_SORIANO..SORIANO..URUGUAY.JPG"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "agraciada",
+  "id": "agrq_001",
+  "name": "The Fig of the Thirty-Three",
+  "species": "Higueron (Ficus luschnathiana)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Agraciada, Uruguay",
+   "latitude": -33.814988,
+   "longitude": -58.427979,
+   "neighbourhood": "Agraciada"
+  },
+  "story": "On 19 April 1825 a small band of men landed on this beach to free their country from Brazil. Uruguay calls them the Thirty-Three, and a fig tree stood where they came ashore. The beach and its fig are a national monument. The tree you see now is said to be a shoot of the old one.",
+  "how_to_recognise": "You can recognise it by the flat, spreading crown on a short trunk. It stands alone in a circle of grass, with the road looping around it.",
+  "access": "Free, a short walk from the beach.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 3243016885, on the only crown inside a loop of the road on Esri World Imagery of October 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://es.wikipedia.org/wiki/Playa_de_la_Agraciada",
+   "https://impo.com.uy/bases/resoluciones-originales/988-1976",
+   "https://jardinbotanico.montevideo.gub.uy/node/88/ficus-luschnathiana-miq-miq",
+   "https://www.openstreetmap.org/node/3243016885"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "prizren",
+  "id": "pzrq_001",
+  "name": "The Marash Plane",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "over 400 years",
+  "age_min": 400,
+  "age_max": 500,
+  "height_m": 21,
+  "age_basis": "source",
+  "location": {
+   "address": "Prizren, Kosovo",
+   "latitude": 42.212035,
+   "longitude": 20.745553,
+   "neighbourhood": "Prizren"
+  },
+  "story": "The man who founded the dervish lodge here is said to have planted this plane himself. The lodge is gone, but the tree still shades the little park by the river. It is over 400 years old and nearly 21 metres high, and it has been protected since 1959.",
+  "how_to_recognise": "You can recognise it by the swollen foot of the trunk and one thick limb that reaches out low. It stands behind a red fence in the Marash park.",
+  "access": "Free, in the park beside the river, a walk upstream from the old centre.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 9726437617, 9 metres from the point in Wikidata.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Marash_Maple",
+   "https://www.wikidata.org/wiki/Q31666614",
+   "https://www.openstreetmap.org/node/9726437617"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rrapi_Prizren1.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Mergim.emini",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Rrapi_Prizren1.jpg",
+   "status": "approved",
+   "width": 5837,
+   "height": 3786,
+   "taken_month": 6
+  }
+ },
+ {
+  "place": "bukosh",
+  "id": "bkoq_001",
+  "name": "The Bukoshi Oak",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "a sapling around 1870, by tradition",
+  "age_min": 150,
+  "age_max": 165,
+  "girth_cm": 310,
+  "height_m": 22,
+  "age_basis": "source",
+  "location": {
+   "address": "Bukosh, Kosovo",
+   "latitude": 42.803972,
+   "longitude": 20.925889,
+   "neighbourhood": "Bukosh"
+  },
+  "story": "People in Bukosh tell the age of this oak by the railway. When work on the line to Mitrovica began, they say, it was a sapling beside a spring, and the line was finished in 1874. The spring has become a well. For years herds waited out the midday heat in its shade. It is now 22 metres high and 3.1 metres round.",
+  "how_to_recognise": "You can recognise it by the straight dark trunk and tall crown, with a well close by. It stands at the edge of a field in Bukosh.",
+  "access": "In open country at the edge of the village.",
+  "location_precision": "approximate",
+  "pin_source": "Published point at the edge of a group of trees on Esri World Imagery of August 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://sq.wikipedia.org/wiki/Lisi_i_Bukoshit",
+   "https://www.ammk-rks.net/assets/cms/uploads/files/Biodiversiteti/Zonat_e_Mbrojtura_2020.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/LisiBukosh_06.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Drenisa",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:LisiBukosh_06.jpg",
+   "status": "approved",
+   "width": 3120,
+   "height": 4160,
+   "taken_month": 5
+  }
+ },
+ {
+  "place": "likoshan",
+  "id": "lksq_001",
+  "name": "The Six Oaks of Likoshan",
+  "species": "Downy Oak (Quercus pubescens)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Likoshan, Kosovo",
+   "latitude": 42.702293,
+   "longitude": 20.900982,
+   "neighbourhood": "Likoshan"
+  },
+  "story": "Six oaks grow here out of a single root, packed so close that people call them the crowded six. They have been a protected natural monument since 2006. On 28 February 1998 the Kosovo Liberation Army fought its first battle beside them.",
+  "how_to_recognise": "You can recognise them by the six trunks that rise side by side from one foot. They stand on a lawn beside a path in the village.",
+  "access": "Free, beside the road in the village.",
+  "location_precision": "approximate",
+  "pin_source": "The place marked 6 Lisat in OpenStreetMap; the trees stand on the grass near the road.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Six_Oaks_of_Likoshan",
+   "https://www.ammk-rks.net/assets/cms/uploads/files/Biodiversiteti/Zonat_e_Mbrojtura_2020.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/6LisaLikoshan3.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Drenisa",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:6LisaLikoshan3.jpg",
+   "status": "approved",
+   "width": 385,
+   "height": 684,
+   "taken_month": 4
+  }
+ },
+ {
+  "place": "aprokumase",
+  "id": "akmq_001",
+  "name": "The Big Tree of Oda",
+  "species": "Baku (Tieghemella heckelii)",
+  "age_estimate": "over 400 years, by estimate",
+  "age_min": 400,
+  "age_max": 500,
+  "height_m": 66,
+  "age_basis": "source",
+  "location": {
+   "address": "Aprokumase, Ghana",
+   "latitude": 5.840667,
+   "longitude": -0.820361,
+   "neighbourhood": "Aprokumase"
+  },
+  "story": "People say only one branch has ever fallen from this tree, in 1962. It stands in the rainforest and is about 66 metres high. In Ghana it is known as the biggest tree in West Africa. A hunter is said to have found it in 1606, following strange voices. People still leave coins and schnapps at its foot and pray.",
+  "how_to_recognise": "You can recognise it by the straight, pale trunk that rises far above the forest. It stands at the end of a trail from the visitor centre.",
+  "access": "In the Esen Epam forest reserve, along a trail that starts opposite the visitor centre near Aprokumase.",
+  "location_precision": "approximate",
+  "pin_source": "Point given with two photographs of the tree from 2014; under closed forest it cannot be told apart from above.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://www.graphic.com.gh/features/opinion/ghana-news-the-big-tree-a-living-monument-in-ghana.html",
+   "https://voyagesafriq.com/2021/06/24/tourism-minister-targets-3000-visitors-yearly-redeveloped-big-tree-tourist-site/",
+   "https://en.wikipedia.org/wiki/The_Big_Tree_(Oda)"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Big_Oda_Tree_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "SAgbley",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Big_Oda_Tree_2.jpg",
+   "status": "approved",
+   "width": 2080,
+   "height": 4160,
+   "taken_month": 5
+  }
+ },
+ {
+  "place": "mahajanga",
+  "id": "mjgq_001",
+  "name": "The Great Baobab of Mahajanga",
+  "species": "Baobab (Adansonia digitata)",
+  "age_estimate": "about 275 years, by radiocarbon dating",
+  "age_min": 250,
+  "age_max": 300,
+  "girth_cm": 2123,
+  "age_basis": "source",
+  "location": {
+   "address": "Mahajanga, Madagascar",
+   "latitude": -15.721582,
+   "longitude": 46.305038,
+   "neighbourhood": "Mahajanga"
+  },
+  "story": "Traffic in Mahajanga goes around this baobab, and so do its visitors, seven times by custom. Touching it is taboo. It is 21 metres round and long passed for 700 years or more. In 2023 scientists dated its wood and came to about 275 years. The trunk turned out to be six stems that have grown into one.",
+  "how_to_recognise": "You can recognise it by the massive, folded trunk in the middle of a roundabout. It stands at the end of the avenue by the sea.",
+  "access": "Free, on a roundabout near the seafront. Do not touch the trunk.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 672951291, on the wide crown at the roundabout on Esri World Imagery of May 2025.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://studia.reviste.ubbcluj.ro/index.php/chemia/article/view/7726",
+   "https://agritrop.cirad.fr/604217",
+   "https://www.openstreetmap.org/node/672951291"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "morondava",
+  "id": "mvdq_001",
+  "name": "The Baobabs in Love",
+  "species": "Baobab (Adansonia sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Morondava, Madagascar",
+   "latitude": -20.21154,
+   "longitude": 44.399963,
+   "neighbourhood": "Morondava"
+  },
+  "story": "Two baobabs stand here wound around each other like a couple. The story goes that they were a boy and a girl who were not allowed to marry, and who asked the gods to keep them together. Couples come to ask a blessing. They stand a few kilometres from the famous Avenue of the Baobabs.",
+  "how_to_recognise": "You can recognise them by the two smooth trunks twisted around each other. They stand in a sandy clearing in the bush.",
+  "access": "Down a sandy track off the road north from Morondava. A small fee may be asked.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 893144649, 17 metres from the GPS of a photograph of the tree (Commons, August 2021).",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://wondermondo.com/baobab-amoureux-baobabs-in-love",
+   "https://www.lonelyplanet.com/points-of-interest/baobab-amoureux/1628499",
+   "https://www.vivytravel.com/?p=16447",
+   "https://www.openstreetmap.org/node/893144649"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Baobab_amoureux_%C3%A0_Madagascar.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Kam1jwiki",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Baobab_amoureux_%C3%A0_Madagascar.jpg",
+   "status": "approved",
+   "width": 1911,
+   "height": 2873
+  }
+ },
+ {
+  "place": "zharkent",
+  "id": "zhkq_001",
+  "name": "Auliyeagash, the Holy Tree",
+  "species": "Elm (Ulmus sp.)",
+  "age_estimate": "more than 700 years, by tradition",
+  "age_min": 300,
+  "age_max": 700,
+  "girth_cm": 650,
+  "age_basis": "source",
+  "location": {
+   "address": "Zharkent, Kazakhstan",
+   "latitude": 44.23781,
+   "longitude": 79.84513,
+   "neighbourhood": "Zharkent"
+  },
+  "story": "A merchant called Baibosyn is said to have pushed his staff into the ground here for the night, and by morning it was a young tree. That is the story of this elm on the old Silk Road. People say it is more than 700 years old. It takes five or six people to reach around it, and a keeper looks after it and tells visitors its story.",
+  "how_to_recognise": "You can recognise it by the huge trunk in a grove of younger elms, reached by a paved path with benches.",
+  "access": "Free, along a paved path. It is a holy place, about 12 kilometres from the village of Koktal.",
+  "location_precision": "approximate",
+  "pin_source": "OpenStreetMap attraction node 6604540285 (Kieli Agash) at the edge of the grove, 75 metres from the point in Wikidata.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://archaeology.kz/eng/heritages/440-aulie-agash",
+   "https://welcome.kz/en/info-cities/zhetysu-oblast/aulie-agash",
+   "https://www.openstreetmap.org/node/6604540285"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "altyn-emel",
+  "id": "alyq_001",
+  "name": "The Willow of Kosbastau",
+  "species": "Willow (Salix sp.)",
+  "age_estimate": "700 years, by tradition",
+  "age_min": 300,
+  "age_max": 700,
+  "girth_cm": 1500,
+  "age_basis": "source",
+  "location": {
+   "address": "Altyn-Emel, Kazakhstan",
+   "latitude": 43.922644,
+   "longitude": 78.790055,
+   "neighbourhood": "Altyn-Emel"
+  },
+  "story": "This willow is so old that its trunks need props to stay up. Together they measure 15 metres round. It grows by a spring in the desert, next to a ranger post, and people here hold it sacred. They say it is 700 years old, and harming it is a grave offence.",
+  "how_to_recognise": "You can recognise it by the thick, crooked trunks that lean on supports. It stands beside the ranger's house at the Kosbastau spring.",
+  "access": "Inside Altyn-Emel National Park. You need a permit from the visitor centre in Basshi.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 4901660907, beside the ranger post on Esri World Imagery of March 2026.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://welcome.kz/en/info-cities/zhetysu-oblast/kosbastau-tract",
+   "https://wildticketasia.com/644-700-year-old-willow-in-altyn-emel-park.html",
+   "https://www.openstreetmap.org/node/4901660907"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "sheki",
+  "id": "shkq_001",
+  "name": "The Khan's Planes",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "planted in 1530, by tradition",
+  "age_min": 450,
+  "age_max": 496,
+  "height_m": 34,
+  "age_basis": "source",
+  "location": {
+   "address": "Sheki, Azerbaijan",
+   "latitude": 41.204272,
+   "longitude": 47.197664,
+   "neighbourhood": "Sheki"
+  },
+  "story": "These two planes were here long before the palace behind them. They are said to have been planted in 1530, and the khan's summer palace came more than two centuries later. Of the old garden only they are left. The one called the Khan's Plane is 34 metres high.",
+  "how_to_recognise": "You can recognise them by their sheer size, in the garden in front of the painted palace. One stands right beside the square pool.",
+  "access": "In the garden of the Palace of the Sheki Khans. The palace has a ticket booth.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 3184712492 (Iki Cinar, two planes), in front of the palace.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://az.wikipedia.org/wiki/Xan_%C3%87inar%C4%B1_(%C5%9E%C9%99ki)",
+   "https://sheki.heritage.org.az/heritage/1",
+   "https://wuf13.az/en/treasures-of-azerbaijan/nature/0071/Oriental-Plane-Tree",
+   "https://www.openstreetmap.org/node/3184712492"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/IMG-Sheki.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "İmirisil",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:IMG-Sheki.jpg",
+   "status": "approved",
+   "width": 1536,
+   "height": 2560,
+   "taken_month": 9
+  }
+ },
+ {
+  "place": "dalaba",
+  "id": "dlbq_001",
+  "name": "The Kouratier of Dalaba",
+  "species": "Guinea Plum (Parinari excelsa)",
+  "age_estimate": "over 100 years",
+  "age_min": 100,
+  "age_max": 200,
+  "age_basis": "source",
+  "location": {
+   "address": "Dalaba, Guinea",
+   "latitude": 10.688466,
+   "longitude": -12.265697,
+   "neighbourhood": "Dalaba"
+  },
+  "story": "This tree has a balcony. It stands on the edge of a hill behind the Hôtel du Fouta, and a white balustrade runs around its foot, with the valleys of the Fouta Djallon below. It is over a hundred years old, and kouratier is the local name for its kind, the Guinea plum.",
+  "how_to_recognise": "You can recognise it by the wide, round crown above a white balustrade. It stands at the end of a path behind the hotel.",
+  "access": "Behind the Hôtel du Fouta, on foot or by car from the centre of Dalaba.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 13915036788, beside a single wide crown on Esri World Imagery of December 2023.",
+  "curation_status": "flagged",
+  "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+  "verified_sources": [
+   "https://fr.wikipedia.org/wiki/Kouratier",
+   "https://commons.wikimedia.org/wiki/Category:Kouratier",
+   "https://www.openstreetmap.org/node/13915036788"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Kouratier.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Aboubacarkhoraa",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Kouratier.jpg",
+   "status": "approved",
+   "width": 4608,
+   "height": 3072,
+   "taken_month": 11
+  }
+ }
+]

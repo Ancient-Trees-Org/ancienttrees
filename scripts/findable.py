@@ -208,6 +208,9 @@ OWN_RESEARCH_PAUSED = True
 # closed the same day: 29 trees.
 # North Macedonia, from the same plan, 2026-12-30, done and closed the same day: 18 trees.
 # Moldova, from the same plan, 2026-12-30, done and closed the same day: 14 trees.
+# One to three famous single trees each in nine empty countries, 2026-12-30 (Hidde: "Ja,
+# zoek ze uit"), done and closed the same day: Namibia, Uganda, Uruguay, Kosovo, Ghana,
+# Madagascar, Kazakhstan, Azerbaijan and Guinea, 17 trees.
 RESEARCH_OPEN_COUNTRIES = {"Poland"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"

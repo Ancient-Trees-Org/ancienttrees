@@ -1,0 +1,59 @@
+{
+  "hero_tree_id": "alyq_001",
+  "oldest_tree_id": "alyq_001",
+  "city": "Altyn-Emel",
+  "country": "Kazakhstan",
+  "status": "needs_curation",
+  "intro": "Altyn-Emel is a national park of desert and bare mountains in the south-east of Kazakhstan. The famous old tree of Altyn-Emel is the Willow of Kosbastau, 15 metres round. Its age is given as 700 years, by tradition. It stands beside the ranger's house at the Kosbastau spring. This willow is so old that its trunks need props to stay up.",
+  "meta_description": "The famous old tree of Altyn-Emel is the Willow of Kosbastau, 15 metres round. Its age is given as 700 years, by tradition.",
+  "question_meta": "The famous old tree of Altyn-Emel is the Willow of Kosbastau, 15 metres round.",
+  "question_answer": "The famous old tree of Altyn-Emel is the Willow of Kosbastau, 15 metres round. Inside Altyn-Emel National Park. You need a permit from the visitor centre in Basshi.",
+  "question_context": "This willow is so old that its trunks need props to stay up. Together they measure 15 metres round. It grows by a spring in the desert, next to a ranger post, and people here hold it sacred. They say it is 700 years old, and harming it is a grave offence. You can recognise it by the thick, crooked trunks that lean on supports. It stands beside the ranger's house at the Kosbastau spring. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface. Many feet press that soil hard.",
+  "faq": [
+    {
+      "q": "How old is the Willow of Kosbastau?",
+      "a": "700 years, by tradition."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 15 metres round."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Inside Altyn-Emel National Park. You need a permit from the visitor centre in Basshi."
+    }
+  ],
+  "trees": [
+    {
+      "id": "alyq_001",
+      "name": "The Willow of Kosbastau",
+      "species": "Willow (Salix sp.)",
+      "age_estimate": "700 years, by tradition",
+      "age_min": 300,
+      "age_max": 700,
+      "girth_cm": 1500,
+      "age_basis": "source",
+      "location": {
+        "address": "Altyn-Emel, Kazakhstan",
+        "latitude": 43.922644,
+        "longitude": 78.790055,
+        "neighbourhood": "Altyn-Emel"
+      },
+      "story": "This willow is so old that its trunks need props to stay up. Together they measure 15 metres round. It grows by a spring in the desert, next to a ranger post, and people here hold it sacred. They say it is 700 years old, and harming it is a grave offence.",
+      "how_to_recognise": "You can recognise it by the thick, crooked trunks that lean on supports. It stands beside the ranger's house at the Kosbastau spring.",
+      "access": "Inside Altyn-Emel National Park. You need a permit from the visitor centre in Basshi.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 4901660907, beside the ranger post on Esri World Imagery of March 2026.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://welcome.kz/en/info-cities/zhetysu-oblast/kosbastau-tract",
+        "https://wildticketasia.com/644-700-year-old-willow-in-altyn-emel-park.html",
+        "https://www.openstreetmap.org/node/4901660907"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

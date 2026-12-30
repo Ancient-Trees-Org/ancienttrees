@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "akmq_001",
+  "oldest_tree_id": "akmq_001",
+  "city": "Aprokumase",
+  "country": "Ghana",
+  "status": "needs_curation",
+  "intro": "Aprokumase is a village near Akyem Manso, in the Eastern Region of Ghana. The famous old tree of Aprokumase is the Big Tree of Oda, 66 metres tall. Its age is given as over 400 years, by estimate. It stands at the end of a trail from the visitor centre. People say only one branch has ever fallen from this tree, in 1962.",
+  "meta_description": "The famous old tree of Aprokumase is the Big Tree of Oda, 66 metres tall. Its age is given as over 400 years, by estimate.",
+  "question_meta": "The famous old tree of Aprokumase is the Big Tree of Oda, 66 metres tall.",
+  "question_answer": "The famous old tree of Aprokumase is the Big Tree of Oda, 66 metres tall. In the Esen Epam forest reserve, along a trail that starts opposite the visitor centre near Aprokumase.",
+  "question_context": "People say only one branch has ever fallen from this tree, in 1962. It stands in the rainforest and is about 66 metres high. In Ghana it is known as the biggest tree in West Africa. A hunter is said to have found it in 1606, following strange voices. People still leave coins and schnapps at its foot and pray. You can recognise it by the straight, pale trunk that rises far above the forest. It stands at the end of a trail from the visitor centre. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface.",
+  "faq": [
+    {
+      "q": "How old is the Big Tree of Oda?",
+      "a": "Over 400 years, by estimate."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 66 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the Esen Epam forest reserve, along a trail that starts opposite the visitor centre near Aprokumase."
+    }
+  ],
+  "trees": [
+    {
+      "id": "akmq_001",
+      "name": "The Big Tree of Oda",
+      "species": "Baku (Tieghemella heckelii)",
+      "age_estimate": "over 400 years, by estimate",
+      "age_min": 400,
+      "age_max": 500,
+      "height_m": 66,
+      "age_basis": "source",
+      "location": {
+        "address": "Aprokumase, Ghana",
+        "latitude": 5.840667,
+        "longitude": -0.820361,
+        "neighbourhood": "Aprokumase"
+      },
+      "story": "People say only one branch has ever fallen from this tree, in 1962. It stands in the rainforest and is about 66 metres high. In Ghana it is known as the biggest tree in West Africa. A hunter is said to have found it in 1606, following strange voices. People still leave coins and schnapps at its foot and pray.",
+      "how_to_recognise": "You can recognise it by the straight, pale trunk that rises far above the forest. It stands at the end of a trail from the visitor centre.",
+      "access": "In the Esen Epam forest reserve, along a trail that starts opposite the visitor centre near Aprokumase.",
+      "location_precision": "approximate",
+      "pin_source": "Point given with two photographs of the tree from 2014; under closed forest it cannot be told apart from above.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://www.graphic.com.gh/features/opinion/ghana-news-the-big-tree-a-living-monument-in-ghana.html",
+        "https://voyagesafriq.com/2021/06/24/tourism-minister-targets-3000-visitors-yearly-redeveloped-big-tree-tourist-site/",
+        "https://en.wikipedia.org/wiki/The_Big_Tree_(Oda)"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Big_Oda_Tree_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "SAgbley",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Big_Oda_Tree_2.jpg",
+        "status": "approved",
+        "width": 2080,
+        "height": 4160,
+        "taken_month": 5
+      }
+    }
+  ]
+}

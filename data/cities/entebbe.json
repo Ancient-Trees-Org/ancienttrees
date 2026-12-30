@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "entq_001",
+  "oldest_tree_id": "entq_001",
+  "city": "Entebbe",
+  "country": "Uganda",
+  "status": "needs_curation",
+  "intro": "Entebbe is a town on Lake Victoria, south of Kampala, and most visitors to Uganda land here. The famous old tree of Entebbe is the Freedom Tree. It stands alone on a lawn in the town. Under this tree the clerks of Entebbe decided to go to work barefoot. Their king had been sent into exile in 1953, and they would wear no shoes until he came back, which he did in 1955.",
+  "meta_description": "The famous old tree of Entebbe is the Freedom Tree.",
+  "question_meta": "The famous old tree of Entebbe is the Freedom Tree.",
+  "question_answer": "The famous old tree of Entebbe is the Freedom Tree. Free, on a grass field in the middle of Entebbe.",
+  "question_context": "Under this tree the clerks of Entebbe decided to go to work barefoot. Their king had been sent into exile in 1953, and they would wear no shoes until he came back, which he did in 1955. On Saturday afternoons a car drove round the town ringing bells, and people gathered here to talk about independence. Uganda became independent in 1962, and people still call it Omuti gw'Eddembe, the freedom tree. You can recognise it by the tall pale trunk that flares into ridges at the foot, with a round stone plaque in front. It stands alone on a lawn in the town. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down.",
+  "faq": [
+    {
+      "q": "How old is the Freedom Tree?",
+      "a": "No age is on record."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on a grass field in the middle of Entebbe."
+    }
+  ],
+  "trees": [
+    {
+      "id": "entq_001",
+      "name": "The Freedom Tree",
+      "species": "Antiaris (Antiaris toxicaria)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Entebbe, Uganda",
+        "latitude": 0.06887,
+        "longitude": 32.47551,
+        "neighbourhood": "Entebbe"
+      },
+      "story": "Under this tree the clerks of Entebbe decided to go to work barefoot. Their king had been sent into exile in 1953, and they would wear no shoes until he came back, which he did in 1955. On Saturday afternoons a car drove round the town ringing bells, and people gathered here to talk about independence. Uganda became independent in 1962, and people still call it Omuti gw'Eddembe, the freedom tree.",
+      "how_to_recognise": "You can recognise it by the tall pale trunk that flares into ridges at the foot, with a round stone plaque in front. It stands alone on a lawn in the town.",
+      "access": "Free, on a grass field in the middle of Entebbe.",
+      "location_precision": "confirmed",
+      "pin_source": "The middle of a single very wide crown on Esri World Imagery of January 2026, 15 metres from the point in Wikidata.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://www.newvision.co.ug/news/1226374/tree-peace-bimeeza-evolved",
+        "https://crossculturalfoundation.or.ug/?p=5027",
+        "https://www.wikidata.org/wiki/Q121501044",
+        "https://apps.worldagroforestry.org/usefultrees/pdflib/Antiaris_toxicaria_UGA.pdf"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/OMUTI_GWE_DEMBE._Freedom_tree.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Alvinategyeka",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:OMUTI_GWE_DEMBE._Freedom_tree.jpg",
+        "status": "approved",
+        "width": 3024,
+        "height": 4032,
+        "taken_month": 10
+      }
+    }
+  ]
+}

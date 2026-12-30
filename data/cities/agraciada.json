@@ -1,0 +1,54 @@
+{
+  "hero_tree_id": "agrq_001",
+  "oldest_tree_id": "agrq_001",
+  "city": "Agraciada",
+  "country": "Uruguay",
+  "status": "needs_curation",
+  "intro": "Agraciada is a village near the river Uruguay, in the west of the country, and its beach is a national monument. The famous old tree of Agraciada is the Fig of the Thirty-Three. It stands alone in a circle of grass, with the road looping around it. On 19 April 1825 a small band of men landed on this beach to free their country from Brazil.",
+  "meta_description": "The famous old tree of Agraciada is the Fig of the Thirty-Three.",
+  "question_meta": "The famous old tree of Agraciada is the Fig of the Thirty-Three.",
+  "question_answer": "The famous old tree of Agraciada is the Fig of the Thirty-Three. Free, a short walk from the beach.",
+  "question_context": "On 19 April 1825 a small band of men landed on this beach to free their country from Brazil. Uruguay calls them the Thirty-Three, and a fig tree stood where they came ashore. The beach and its fig are a national monument. The tree you see now is said to be a shoot of the old one. You can recognise it by the flat, spreading crown on a short trunk. It stands alone in a circle of grass, with the road looping around it. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface.",
+  "faq": [
+    {
+      "q": "How old is the Fig of the Thirty-Three?",
+      "a": "No age is on record."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, a short walk from the beach."
+    }
+  ],
+  "trees": [
+    {
+      "id": "agrq_001",
+      "name": "The Fig of the Thirty-Three",
+      "species": "Higueron (Ficus luschnathiana)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Agraciada, Uruguay",
+        "latitude": -33.814988,
+        "longitude": -58.427979,
+        "neighbourhood": "Agraciada"
+      },
+      "story": "On 19 April 1825 a small band of men landed on this beach to free their country from Brazil. Uruguay calls them the Thirty-Three, and a fig tree stood where they came ashore. The beach and its fig are a national monument. The tree you see now is said to be a shoot of the old one.",
+      "how_to_recognise": "You can recognise it by the flat, spreading crown on a short trunk. It stands alone in a circle of grass, with the road looping around it.",
+      "access": "Free, a short walk from the beach.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 3243016885, on the only crown inside a loop of the road on Esri World Imagery of October 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://es.wikipedia.org/wiki/Playa_de_la_Agraciada",
+        "https://impo.com.uy/bases/resoluciones-originales/988-1976",
+        "https://jardinbotanico.montevideo.gub.uy/node/88/ficus-luschnathiana-miq-miq",
+        "https://www.openstreetmap.org/node/3243016885"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

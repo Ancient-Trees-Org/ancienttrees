@@ -1,0 +1,59 @@
+{
+  "hero_tree_id": "mjgq_001",
+  "oldest_tree_id": "mjgq_001",
+  "city": "Mahajanga",
+  "country": "Madagascar",
+  "status": "needs_curation",
+  "intro": "Mahajanga is a port on the north-west coast of Madagascar. The famous old tree of Mahajanga is the Great Baobab of Mahajanga, 21.2 metres round. Its age is given as about 275 years, by radiocarbon dating. It stands at the end of the avenue by the sea. Traffic in Mahajanga goes around this baobab, and so do its visitors, seven times by custom.",
+  "meta_description": "The famous old tree of Mahajanga is the Great Baobab of Mahajanga, 21.2 metres round. Its age is given as about 275 years, by radiocarbon dating.",
+  "question_meta": "The famous old tree of Mahajanga is the Great Baobab of Mahajanga, 21.2 metres round.",
+  "question_answer": "The famous old tree of Mahajanga is the Great Baobab of Mahajanga, 21.2 metres round. Free, on a roundabout near the seafront. Do not touch the trunk.",
+  "question_context": "Traffic in Mahajanga goes around this baobab, and so do its visitors, seven times by custom. Touching it is taboo. It is 21 metres round and long passed for 700 years or more. In 2023 scientists dated its wood and came to about 275 years. The trunk turned out to be six stems that have grown into one. You can recognise it by the massive, folded trunk in the middle of a roundabout. It stands at the end of the avenue by the sea. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface.",
+  "faq": [
+    {
+      "q": "How old is the Great Baobab of Mahajanga?",
+      "a": "About 275 years, by radiocarbon dating."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 21.2 metres round."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on a roundabout near the seafront. Do not touch the trunk."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mjgq_001",
+      "name": "The Great Baobab of Mahajanga",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "about 275 years, by radiocarbon dating",
+      "age_min": 250,
+      "age_max": 300,
+      "girth_cm": 2123,
+      "age_basis": "source",
+      "location": {
+        "address": "Mahajanga, Madagascar",
+        "latitude": -15.721582,
+        "longitude": 46.305038,
+        "neighbourhood": "Mahajanga"
+      },
+      "story": "Traffic in Mahajanga goes around this baobab, and so do its visitors, seven times by custom. Touching it is taboo. It is 21 metres round and long passed for 700 years or more. In 2023 scientists dated its wood and came to about 275 years. The trunk turned out to be six stems that have grown into one.",
+      "how_to_recognise": "You can recognise it by the massive, folded trunk in the middle of a roundabout. It stands at the end of the avenue by the sea.",
+      "access": "Free, on a roundabout near the seafront. Do not touch the trunk.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 672951291, on the wide crown at the roundabout on Esri World Imagery of May 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://studia.reviste.ubbcluj.ro/index.php/chemia/article/view/7726",
+        "https://agritrop.cirad.fr/604217",
+        "https://www.openstreetmap.org/node/672951291"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

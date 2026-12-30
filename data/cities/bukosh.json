@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "bkoq_001",
+  "oldest_tree_id": "bkoq_001",
+  "city": "Bukosh",
+  "country": "Kosovo",
+  "status": "needs_curation",
+  "intro": "Bukosh is a village near Vushtrri, in the north of Kosovo. The famous old tree of Bukosh is the Bukoshi Oak, 3.1 metres round and 22 metres tall. It stands at the edge of a field in Bukosh. People in Bukosh tell the age of this oak by the railway. When work on the line to Mitrovica began, they say, it was a sapling beside a spring, and the line was finished in 1874.",
+  "meta_description": "The famous old tree of Bukosh is the Bukoshi Oak, 3.1 metres round and 22 metres tall.",
+  "question_meta": "The famous old tree of Bukosh is the Bukoshi Oak, 3.1 metres round and 22 metres tall.",
+  "question_answer": "The famous old tree of Bukosh is the Bukoshi Oak, 3.1 metres round and 22 metres tall. In open country at the edge of the village.",
+  "question_context": "People in Bukosh tell the age of this oak by the railway. When work on the line to Mitrovica began, they say, it was a sapling beside a spring, and the line was finished in 1874. The spring has become a well. For years herds waited out the midday heat in its shade. It is now 22 metres high and 3.1 metres round. You can recognise it by the straight dark trunk and tall crown, with a well close by. It stands at the edge of a field in Bukosh. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down.",
+  "faq": [
+    {
+      "q": "How old is the Bukoshi Oak?",
+      "a": "A sapling around 1870, by tradition."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3.1 metres round and 22 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In open country at the edge of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bkoq_001",
+      "name": "The Bukoshi Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "a sapling around 1870, by tradition",
+      "age_min": 150,
+      "age_max": 165,
+      "girth_cm": 310,
+      "height_m": 22,
+      "age_basis": "source",
+      "location": {
+        "address": "Bukosh, Kosovo",
+        "latitude": 42.803972,
+        "longitude": 20.925889,
+        "neighbourhood": "Bukosh"
+      },
+      "story": "People in Bukosh tell the age of this oak by the railway. When work on the line to Mitrovica began, they say, it was a sapling beside a spring, and the line was finished in 1874. The spring has become a well. For years herds waited out the midday heat in its shade. It is now 22 metres high and 3.1 metres round.",
+      "how_to_recognise": "You can recognise it by the straight dark trunk and tall crown, with a well close by. It stands at the edge of a field in Bukosh.",
+      "access": "In open country at the edge of the village.",
+      "location_precision": "approximate",
+      "pin_source": "Published point at the edge of a group of trees on Esri World Imagery of August 2025.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://sq.wikipedia.org/wiki/Lisi_i_Bukoshit",
+        "https://www.ammk-rks.net/assets/cms/uploads/files/Biodiversiteti/Zonat_e_Mbrojtura_2020.pdf"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/LisiBukosh_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Drenisa",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:LisiBukosh_06.jpg",
+        "status": "approved",
+        "width": 3120,
+        "height": 4160,
+        "taken_month": 5
+      }
+    }
+  ]
+}

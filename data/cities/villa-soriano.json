@@ -1,0 +1,54 @@
+{
+  "hero_tree_id": "vsrq_001",
+  "oldest_tree_id": "vsrq_001",
+  "city": "Villa Soriano",
+  "country": "Uruguay",
+  "status": "needs_curation",
+  "intro": "Villa Soriano is one of the oldest villages of Uruguay, in the west of the country. The famous old tree of Villa Soriano is the Timbó of Villa Soriano. It has a grassy corner plot to itself at the edge of the village. This tree has become the emblem of its village. It was planted in 1904, on a corner plot in Villa Soriano, and it has grown much wider than it is high.",
+  "meta_description": "The famous old tree of Villa Soriano is the Timbó of Villa Soriano.",
+  "question_meta": "The famous old tree of Villa Soriano is the Timbó of Villa Soriano.",
+  "question_answer": "The famous old tree of Villa Soriano is the Timbó of Villa Soriano. Easy to see from the street, behind a low fence.",
+  "question_context": "This tree has become the emblem of its village. It was planted in 1904, on a corner plot in Villa Soriano, and it has grown much wider than it is high. You can recognise it by the wide, low dome of its crown. It has a grassy corner plot to itself at the edge of the village. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down. The ground around an old tree is part of it, because the finest roots lie just under the surface. Many feet press that soil hard. Stay on the path where there is one, and leave the bark as it is.",
+  "faq": [
+    {
+      "q": "How old is the Timbó of Villa Soriano?",
+      "a": "Planted in 1904."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Easy to see from the street, behind a low fence."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vsrq_001",
+      "name": "The Timbó of Villa Soriano",
+      "species": "Pacara Earpod Tree (Enterolobium contortisiliquum)",
+      "age_estimate": "planted in 1904",
+      "age_min": 122,
+      "age_max": 122,
+      "age_basis": "source",
+      "location": {
+        "address": "Villa Soriano, Uruguay",
+        "latitude": -33.404333,
+        "longitude": -58.325222,
+        "neighbourhood": "Villa Soriano"
+      },
+      "story": "This tree has become the emblem of its village. It was planted in 1904, on a corner plot in Villa Soriano, and it has grown much wider than it is high.",
+      "how_to_recognise": "You can recognise it by the wide, low dome of its crown. It has a grassy corner plot to itself at the edge of the village.",
+      "access": "Easy to see from the street, behind a low fence.",
+      "location_precision": "confirmed",
+      "pin_source": "Published point, in the middle of a single wide crown on Esri World Imagery of October 2020.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://www.xn--lamaana-7za.uy/?p=56076",
+        "https://www.wikidata.org/wiki/Q42993416",
+        "https://commons.wikimedia.org/wiki/File:TIMBO..1...VILLA_SORIANO..SORIANO..URUGUAY.JPG"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

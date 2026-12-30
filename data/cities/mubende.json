@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "mubq_001",
+  "oldest_tree_id": "mubq_001",
+  "city": "Mubende",
+  "country": "Uganda",
+  "status": "needs_curation",
+  "intro": "Mubende is a town on the road from Kampala to Fort Portal, in the middle of Uganda. The famous old tree of Mubende is the Nakayima Tree, 40 metres tall. Its age is given as more than 350 years, by tradition. It stands on top of Mubende hill, four kilometres from the town. Nakayima was a priestess, and people here believe she vanished into this tree.",
+  "meta_description": "The famous old tree of Mubende is the Nakayima Tree, 40 metres tall. Its age is given as more than 350 years, by tradition.",
+  "question_meta": "The famous old tree of Mubende is the Nakayima Tree, 40 metres tall.",
+  "question_answer": "The famous old tree of Mubende is the Nakayima Tree, 40 metres tall. A place of prayer with a small entrance fee. A falling branch killed five people here in 2024, and since the reopening nobody may go right up to the tree. Look from a distance and follow the caretakers.",
+  "question_context": "Nakayima was a priestess, and people here believe she vanished into this tree. Its roots stand up like walls and form nine rooms, each kept for a spirit. People come to pray for health, children or good fortune. The tree is about 40 metres high and said to be more than 350 years old. Its kind is even named after the place, the Mubende witch tree. You can recognise it by the tall, thin roots that stand out from the trunk like walls. It stands on top of Mubende hill, four kilometres from the town. Ages of famous trees are often stories passed on by the people who live near them, and a number that sounds exact can still be a guess. A thick trunk alone says little about age, because some trees grow fast in a warm, wet place and others hardly at all in a dry one. Many trees that people know by name stand where people already came together, beside a church or a shrine, on a square, at a spring or along an old road. That is often why nobody cut them down.",
+  "faq": [
+    {
+      "q": "How old is the Nakayima Tree?",
+      "a": "More than 350 years, by tradition."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 40 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "A place of prayer with a small entrance fee. A falling branch killed five people here in 2024, and since the reopening nobody may go right up to the tree. Look from a distance and follow the caretakers."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mubq_001",
+      "name": "The Nakayima Tree",
+      "species": "Mubende Witch Tree (Pterygota mildbraedii)",
+      "age_estimate": "more than 350 years, by tradition",
+      "age_min": 350,
+      "age_max": 650,
+      "height_m": 40,
+      "age_basis": "source",
+      "location": {
+        "address": "Mubende, Uganda",
+        "latitude": 0.575625,
+        "longitude": 31.379224,
+        "neighbourhood": "Mubende"
+      },
+      "story": "Nakayima was a priestess, and people here believe she vanished into this tree. Its roots stand up like walls and form nine rooms, each kept for a spirit. People come to pray for health, children or good fortune. The tree is about 40 metres high and said to be more than 350 years old. Its kind is even named after the place, the Mubende witch tree.",
+      "how_to_recognise": "You can recognise it by the tall, thin roots that stand out from the trunk like walls. It stands on top of Mubende hill, four kilometres from the town.",
+      "access": "A place of prayer with a small entrance fee. A falling branch killed five people here in 2024, and since the reopening nobody may go right up to the tree. Look from a distance and follow the caretakers.",
+      "location_precision": "approximate",
+      "pin_source": "Published point on the hill; several large crowns stand within 60 metres of it on Esri World Imagery of May 2024.",
+      "curation_status": "flagged",
+      "verify_notes": "One of the famous single trees of 2026-12-30. Life: aerial photograph of the date named in pin_source, or recent reports in the sources. Travel advice of the Dutch government read the same day: yellow or green for this area.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Nakayima_Tree",
+        "https://apps.worldagroforestry.org/usefultrees/pdflib/Pterygota_mildbraedii_UGA.pdf",
+        "https://www.monitor.co.ug/uganda/news/national/nakayima-tree-shrine-reopens-to-devotees-amid-safety-concerns-4937060",
+        "https://nilepost.co.ug/news/244317/mubende-district-sets-tough-conditions-ahead-of-reopening-nakayima-tree-to-visitors"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/The_Nakayima_tree_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Eustusm10",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:The_Nakayima_tree_03.jpg",
+        "status": "approved",
+        "width": 1200,
+        "height": 800,
+        "taken_month": 10
+      }
+    }
+  ]
+}

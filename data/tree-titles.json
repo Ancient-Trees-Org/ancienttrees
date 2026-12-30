@@ -582,6 +582,17 @@
 "ja": "インマコラータ聖堂のモートンベイイチジク",
 "ko": "임마콜라타 대성전 모턴베이무화과나무"
 },
+"agrq_001": {
+"en": "The Fig of the Thirty-Three",
+"nl": "De vijgenboom van de Drieëndertig",
+"de": "Der Feigenbaum der Dreiunddreißig",
+"fr": "Le figuier des Trente-Trois",
+"es": "El higuerón de los Treinta y Tres",
+"it": "Il fico dei Trentatré",
+"pt": "A figueira dos Trinta e Três",
+"ja": "三十三人のイチジク",
+"ko": "33인의 무화과나무"
+},
 "ags_001": {
 "en": "The Mesquite at the La Pona Car Park",
 "nl": "De mesquite op de parkeerplaats van La Pona",
@@ -834,6 +845,17 @@
 "pt": "A figueira de Auckland Domain",
 "ja": "オークランド・ドメインのモートンベイイチジク",
 "ko": "오클랜드 도메인의 모턴베이무화과나무"
+},
+"akmq_001": {
+"en": "The Big Tree of Oda",
+"nl": "De Grote Boom van Oda",
+"de": "Der Große Baum von Oda",
+"fr": "Le Grand Arbre d'Oda",
+"es": "El Gran Árbol de Oda",
+"it": "Il Grande Albero di Oda",
+"pt": "A Grande Árvore de Oda",
+"ja": "オダの大木",
+"ko": "오다의 큰 나무"
 },
 "akq_001": {
 "en": "The Lady of the Sycamore",
@@ -1472,6 +1494,17 @@
 "pt": "Os carvalhos de Glück",
 "ja": "グリュックのオーク",
 "ko": "글뤼크의 참나무"
+},
+"alyq_001": {
+"en": "The Willow of Kosbastau",
+"nl": "De wilg van Kosbastau",
+"de": "Die Weide von Kosbastau",
+"fr": "Le saule de Kosbastau",
+"es": "El sauce de Kosbastau",
+"it": "Il salice di Kosbastau",
+"pt": "O salgueiro de Kosbastau",
+"ja": "コスバスタウのヤナギ",
+"ko": "코스바스타우의 버드나무"
 },
 "amb_001": {
 "en": "Ambrosius-egen",
@@ -3232,6 +3265,17 @@
 "pt": "O filho da árvore que é dona de si mesma",
 "ja": "自分自身を所有する木の子",
 "ko": "자기 자신을 소유한 나무의 자식"
+},
+"atgq_001": {
+"en": "The Ibirapitá of Artigas",
+"nl": "De ibirapitá van Artigas",
+"de": "Der Ibirapitá von Artigas",
+"fr": "L'ibirapitá d'Artigas",
+"es": "El ibirapitá de Artigas",
+"it": "L'ibirapitá di Artigas",
+"pt": "O ibirapitá de Artigas",
+"ja": "アルティガスのイビラピタ",
+"ko": "아르티가스의 이비라피타"
 },
 "ath_001": {
 "en": "The Sacred Olive Tree of the Acropolis",
@@ -7696,6 +7740,17 @@
 "pt": "O choupo-negro oco de Brook",
 "ja": "ブルックの空洞のあるクロポプラ",
 "ko": "브룩의 속이 빈 유럽흑포플러"
+},
+"bkoq_001": {
+"en": "The Bukoshi Oak",
+"nl": "De eik van Bukosh",
+"de": "Die Eiche von Bukosh",
+"fr": "Le chêne de Bukosh",
+"es": "El roble de Bukosh",
+"it": "La quercia di Bukosh",
+"pt": "O carvalho de Bukosh",
+"ja": "ブコシュのオーク",
+"ko": "부코시의 참나무"
 },
 "bkp_001": {
 "en": "Baikushev's Pine (Baikushevata Mura)",
@@ -19082,6 +19137,17 @@
 "ja": "ドキョフツィのターキーオーク",
 "ko": "도쿄프치의 터키참나무"
 },
+"dlbq_001": {
+"en": "The Kouratier of Dalaba",
+"nl": "De kouratier van Dalaba",
+"de": "Der Kouratier von Dalaba",
+"fr": "Le kouratier de Dalaba",
+"es": "El kouratier de Dalaba",
+"it": "Il kouratier di Dalaba",
+"pt": "O kouratier de Dalaba",
+"ja": "ダラバのクラティエ",
+"ko": "달라바의 쿠라티에"
+},
 "dld_001": {
 "en": "The Hungarian Oak of Dolni Dragoycha",
 "nl": "De Hongaarse eik van Dolni Dragoycha",
@@ -21633,6 +21699,17 @@
 "pt": "O plátano de Klokkenplas",
 "ja": "クロッケンプラスのプラタナス",
 "ko": "클로컨플라스 플라타너스"
+},
+"entq_001": {
+"en": "The Freedom Tree",
+"nl": "De vrijheidsboom",
+"de": "Der Freiheitsbaum",
+"fr": "L'arbre de la liberté",
+"es": "El árbol de la libertad",
+"it": "L'albero della libertà",
+"pt": "A árvore da liberdade",
+"ja": "自由の木",
+"ko": "자유의 나무"
 },
 "erd_001": {
 "en": "The Châtaignier de l'Éraudière",
@@ -25208,6 +25285,17 @@
 "pt": "A floresta torta (Krzywy Las)",
 "ja": "曲がった森",
 "ko": "굽은 숲"
+},
+"gfnq_001": {
+"en": "Tree 1063",
+"nl": "Boom 1063",
+"de": "Baum 1063",
+"fr": "L'arbre 1063",
+"es": "El árbol 1063",
+"it": "L'albero 1063",
+"pt": "A árvore 1063",
+"ja": "1063番の木",
+"ko": "1063번 나무"
 },
 "ggl_001": {
 "en": "The Chestnut of the Giaglione Passion Play",
@@ -38574,6 +38662,17 @@
 "ja": "レスコヴィクのプラタナス",
 "ko": "레스코비크의 플라타너스"
 },
+"lksq_001": {
+"en": "The Six Oaks of Likoshan",
+"nl": "De zes eiken van Likoshan",
+"de": "Die sechs Eichen von Likoshan",
+"fr": "Les six chênes de Likoshan",
+"es": "Los seis robles de Likoshan",
+"it": "Le sei querce di Likoshan",
+"pt": "Os seis carvalhos de Likoshan",
+"ja": "リコシャンの六本のオーク",
+"ko": "리코샨의 여섯 참나무"
+},
 "lkv_001": {
 "en": "The Spruce of Kynžvart",
 "nl": "De spar van Kynžvart",
@@ -44227,6 +44326,17 @@
 "ja": "白幡山八幡宮のお葉付きイチョウ",
 "ko": "시라하타야마하치만구 잎에 열매 맺는 은행나무"
 },
+"mjgq_001": {
+"en": "The Great Baobab of Mahajanga",
+"nl": "De grote baobab van Mahajanga",
+"de": "Der große Baobab von Mahajanga",
+"fr": "Le grand baobab de Majunga",
+"es": "El gran baobab de Mahajanga",
+"it": "Il grande baobab di Mahajanga",
+"pt": "O grande baobá de Mahajanga",
+"ja": "マハジャンガの大バオバブ",
+"ko": "마하장가의 큰 바오바브"
+},
 "mke_001": {
 "en": "The Prospect Avenue Elm",
 "nl": "De iep van Prospect Avenue",
@@ -46097,6 +46207,17 @@
 "ja": "レーヴェンベルクのトロールたち",
 "ko": "뢰벤베르크의 트롤들"
 },
+"mubq_001": {
+"en": "The Nakayima Tree",
+"nl": "De Nakayimaboom",
+"de": "Der Nakayima-Baum",
+"fr": "L'arbre de Nakayima",
+"es": "El árbol de Nakayima",
+"it": "L'albero di Nakayima",
+"pt": "A árvore de Nakayima",
+"ja": "ナカイマの木",
+"ko": "나카이마 나무"
+},
 "muc_001": {
 "en": "The Röth-Linde",
 "de": "Die Röth-Linde",
@@ -46843,6 +46964,17 @@
 "pt": "O grande carvalho-pubescente de Murs",
 "ja": "ミュールの大きなダウニーオーク",
 "ko": "뮈르의 큰 솜털참나무"
+},
+"mvdq_001": {
+"en": "The Baobabs in Love",
+"nl": "De verliefde baobabs",
+"de": "Die verliebten Baobabs",
+"fr": "Les baobabs amoureux",
+"es": "Los baobabs enamorados",
+"it": "I baobab innamorati",
+"pt": "Os baobás apaixonados",
+"ja": "愛し合うバオバブ",
+"ko": "사랑에 빠진 바오바브"
 },
 "mvq_001": {
 "en": "The Stone Pines of Karojba",
@@ -52079,6 +52211,17 @@
 "pt": "Huipūtea",
 "ja": "フイプーテア",
 "ko": "후이푸테아"
+},
+"otpq_001": {
+"en": "The Ombalantu Baobab",
+"nl": "De baobab van Ombalantu",
+"de": "Der Ombalantu-Baobab",
+"fr": "Le baobab d'Ombalantu",
+"es": "El baobab de Ombalantu",
+"it": "Il baobab di Ombalantu",
+"pt": "O baobá de Ombalantu",
+"ja": "オンバランツのバオバブ",
+"ko": "옴발란투의 바오바브"
 },
 "ots_001": {
 "en": "The Pine of Ukimidō",
@@ -58152,6 +58295,17 @@
 "ja": "大カラマツ、ルー・メルゼ・グロ",
 "ko": "큰 낙엽송 루 메르제 그로"
 },
+"pzrq_001": {
+"en": "The Marash Plane",
+"nl": "De plataan van Marash",
+"de": "Die Platane von Marash",
+"fr": "Le platane de Marash",
+"es": "El plátano de Marash",
+"it": "Il platano di Marash",
+"pt": "O plátano de Marash",
+"ja": "マラシュのプラタナス",
+"ko": "마라시의 플라타너스"
+},
 "pzw_001": {
 "en": "King Sobieski's Lime",
 "nl": "De linde van koning Sobieski",
@@ -63815,6 +63969,17 @@
 "pt": "O plátano da igreja de Nossa Senhora",
 "ja": "聖母教会のプラタナス",
 "ko": "성모 교회의 플라타너스"
+},
+"shkq_001": {
+"en": "The Khan's Planes",
+"nl": "De platanen van de khan",
+"de": "Die Platanen des Khans",
+"fr": "Les platanes du khan",
+"es": "Los plátanos del kan",
+"it": "I platani del khan",
+"pt": "Os plátanos do cã",
+"ja": "ハーンのプラタナス",
+"ko": "칸의 플라타너스"
 },
 "sho_001": {
 "en": "The Shokawa-zakura",
@@ -75387,6 +75552,17 @@
 "ja": "ヴィェストニョヴィツェの大カエデ",
 "ko": "베스토뇨비체의 큰 단풍나무"
 },
+"vsrq_001": {
+"en": "The Timbó of Villa Soriano",
+"nl": "De timbó van Villa Soriano",
+"de": "Der Timbó von Villa Soriano",
+"fr": "Le timbó de Villa Soriano",
+"es": "El timbó de Villa Soriano",
+"it": "Il timbó di Villa Soriano",
+"pt": "O timbó de Villa Soriano",
+"ja": "ビジャ・ソリアノのティンボ",
+"ko": "비야 소리아노의 팀보"
+},
 "vst_001": {
 "en": "The Sequoia of Varshets",
 "nl": "De mammoetboom van Varshets",
@@ -78323,6 +78499,17 @@
 "pt": "O carvalho Bartek (Dąb Bartek)",
 "ja": "バルテクのオーク",
 "ko": "바르테크 참나무"
+},
+"zhkq_001": {
+"en": "Auliyeagash, the Holy Tree",
+"nl": "Auliyeagash, de heilige boom",
+"de": "Auliyeagash, der heilige Baum",
+"fr": "Auliyeagash, l'arbre sacré",
+"es": "Auliyeagash, el árbol sagrado",
+"it": "Auliyeagash, l'albero sacro",
+"pt": "Auliyeagash, a árvore sagrada",
+"ja": "聖なる木アウリエアガシュ",
+"ko": "성스러운 나무 아울리에아가시"
 },
 "zhq_001": {
 "en": "The Hilltop Oak of Zahorna",
