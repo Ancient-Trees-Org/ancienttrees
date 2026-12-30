@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-30 reader judge: the Twin Trunks of Sugarloaf Mountain go live under Dickerson
+
+- **What changed in the product:** a new reader's tree, dickerson/dck_002, "The Twin Trunks of Sugarloaf Mountain" (lead a4549fc5). It shows two tall straight trunks rising from one base beside the yellow-blazed Saddleback Horse Trail, with the trail blaze on the trunk itself. The pin is the phone's own fix and is confirmed. OpenStreetMap puts that spot on the trail inside the Sugarloaf Mountain reserve (Stronghold Inc., free, open 8:00 to sunset), so it is public. The photograph leads (bare, December).
+- **Why under Dickerson:** the park's address is Dickerson, MD, and the same reader's sycamore (dck_001) is there, about 12 km south-west. Dickerson's intro, meta, question texts and FAQ now speak of two trees.
+- **Species left unconfirmed:** the reader asked "poplar maybe?". The bare bark fits a tulip tree but could be an oak, so the page asks. The story stays short because no girth, height or age is known. Titles are in the app's eight languages. The congratulation mail goes through tell-readers once the page is live.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". Storage still answers HTTP 400 for its photograph, so it is not judged blind. The earlier For-Hidde line about the app's upload path stands.
+- Nothing open in copyright notices, the sighting queue, reports, note checks, reader edits or new notes. The backlog was empty at the start. Preflight 0 problems, qa source clean, i18ncheck clean.
+
 ## 2026-12-30 session with Hidde: Moldova opens, 14 trees in 10 places
 
 - **What changed in the product:** the app has its first trees in Moldova, the third country of the plan Hidde said yes to today. Stephen the Great's Oak in Cobîlea, 7.66 metres round with a legend of church treasure in the hollow; the Schinoasa Oak in the capital, 32 metres wide; the Great Oak of Pîrîta, 6.75 metres round; Old Man Andrei's Oak alone in a field. Twelve of the fourteen carry a photograph. App first, no web pages.

@@ -27628,6 +27628,39 @@
    "seen": "2026-12-30",
    "hold": "not_special",
    "judged": "2026-12-30"
+  },
+  {
+   "sighting_id": "a4549fc5-a970-410f-8b11-be1b99d8d749",
+   "user_id": "p_7000e289bb3522744b204b19",
+   "mine": false,
+   "name": "A tree in Adamstown",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Popular maybe? Tall and twin trunks ",
+   "latitude": 39.2706115974485,
+   "longitude": -77.3764416977668,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_7000e289bb3522744b204b19/A4549FC5-A970-410F-8B11-BE1B99D8D749.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: two tall straight grey trunks joined at one base, rising side by side far above the path, a yellow trail blaze low on the right-hand trunk, a gravel woodland track at the right, bare winter woods and blue sky, daylight, colour, sharp. On the Saddleback Horse Trail in the Sugarloaf Mountain reserve, open to walkers. Live as dickerson/dck_002 under the closed list; species left unconfirmed.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "dickerson/dck_002"
   }
  ]
 }

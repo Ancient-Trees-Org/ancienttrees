@@ -3,8 +3,8 @@
   "country": "United States",
   "state": "Maryland",
   "status": "needs_curation",
-  "intro": "Dickerson is a small community in the farmland of western Montgomery County, Maryland, on the Potomac across from Loudoun County, Virginia. The towpath of the Chesapeake and Ohio Canal follows the river here, and between it and the water lies Dickerson Conservation Park, a strip of floodplain woods kept by Montgomery Parks. On the bank in that park stands an American sycamore whose peeling bark leaves its upper trunk and limbs white.",
-  "meta_description": "An American sycamore on the Potomac bank in Dickerson Conservation Park, Maryland: what we know and where to find it.",
+  "intro": "Dickerson is a small community in the farmland of western Montgomery County, Maryland, on the Potomac across from Loudoun County, Virginia. Between the C&O Canal towpath and the river lies Dickerson Conservation Park, and on its bank stands an American sycamore whose peeling bark leaves its upper trunk and limbs white. A few miles north, Sugarloaf Mountain, whose park shares Dickerson's address, rises about 800 feet above the fields, and beside a trail on its eastern side two tall trunks grow from one base.",
+  "meta_description": "An American sycamore on the Potomac bank at Dickerson and a twin-trunked tree on Sugarloaf Mountain, Maryland: what we know and where to find them.",
   "hero_tree_id": "dck_001",
   "oldest_tree_id": "dck_001",
   "trees": [
@@ -75,11 +75,63 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "dck_002",
+      "name": "The Twin Trunks of Sugarloaf Mountain",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Saddleback Horse Trail, east side of Sugarloaf Mountain, Frederick County, Maryland",
+        "latitude": 39.2706115974485,
+        "longitude": -77.3764416977668,
+        "neighbourhood": "Sugarloaf Mountain"
+      },
+      "story": "Two tall trunks rise side by side from a single base at the edge of the Saddleback Horse Trail, the yellow-blazed bridle path on the eastern side of Sugarloaf Mountain. The mountain stands about 800 feet above the farmland around it, a privately owned park that anyone may walk in without paying, and it was named a National Natural Landmark in 1969 for its geology and natural history.",
+      "how_to_recognise": "Right beside the yellow-blazed Saddleback Horse Trail east of the summit: two straight grey trunks joined at the foot and climbing together well above the trees around them, a yellow trail blaze painted low on the right-hand trunk.",
+      "access": "Free, donations welcome. On a trail in Sugarloaf Mountain, a private park owned by Stronghold Inc. and open to walkers from 8 a.m. until sunset; the entrance gate closes at 4 p.m. Park only in the marked areas.",
+      "verified_sources": [
+        "Reader's photograph, sent to Ancient Trees 2026-12-30 through the app (a4549fc5-a970-410f-8b11-be1b99d8d749): two tall trunks from one base beside a yellow-blazed woodland trail, with the phone's own location at the tree",
+        "https://www.openstreetmap.org/way/38380232 (OpenStreetMap: the Saddleback Horse Trail, a yellow-blazed 7-mile bridle path, passes the reader's location; the location lies inside the Sugarloaf Mountain nature reserve, operator Stronghold Incorporated)",
+        "https://sugarloafmd.com/ (Stronghold Inc.: park hours 8:00 AM until sunset, entrance gate closed at 4:00 PM, private property, donations)",
+        "https://en.wikipedia.org/wiki/Sugarloaf_Mountain_(Maryland) (about 800 feet above the surrounding farmland; National Natural Landmark 1969; an admission-free, privately owned scenic park)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "a4549fc5-a970-410f-8b11-be1b99d8d749",
+        "date": "2026-12-30"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a4549fc5-a970-410f-8b11-be1b99d8d749",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (a4549fc5-a970-410f-8b11-be1b99d8d749) with the phone's own location (location_kind device), named 'A tree in Adamstown' by the app, with a note asking whether it is a poplar and saying it is tall with twin trunks. Photograph viewed: two tall straight grey trunks joined at one base, rising side by side far above the path, a yellow trail blaze low on the right-hand trunk, a gravel woodland track at the right, bare winter woods and blue sky, daylight, colour, sharp. Species: the bare winter photograph shows finely furrowed grey bark on two straight stems but no leaf, fruit or flower; it may be a tulip tree, as the reader's 'poplar' suggests, or an oak, so it is left unconfirmed and the page asks. No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). Public: OpenStreetMap puts the location on the yellow-blazed Saddleback Horse Trail inside the Sugarloaf Mountain reserve (access permissive, 08:00 to sunset), and the blaze shows on the trunk. Placed under Dickerson: the park's address is Dickerson, MD 20842, and the same reader's sycamore (dck_001) is there, about 12 km south-west. No girth, height or age known.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dck_002-twin-trunks-of-sugarloaf-mountain.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7000e289bb3522744b204b19",
+        "sighting_id": "a4549fc5-a970-410f-8b11-be1b99d8d749",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved by the reader judge on 2026-12-30: two tall straight grey trunks joined at one base, rising side by side far above the path, a yellow trail blaze low on the right-hand trunk, a gravel woodland track at the right, bare winter woods and blue sky, daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
     }
   ],
-  "question_meta": "A remarkable tree in Dickerson, Maryland: an American sycamore on the Potomac bank in Dickerson Conservation Park, and where it stands.",
-  "question_answer": "The tree we map in Dickerson is an American sycamore on the bank of the Potomac in Dickerson Conservation Park, between the river and the C&O Canal towpath. It is free to visit.",
-  "question_context": "Dickerson is a small unincorporated community in the west of Montgomery County, Maryland, where the county's Agricultural Reserve of farms and woods meets the Potomac River. Across the water lies Loudoun County, Virginia, and Leesburg is about twelve kilometres to the south-west. Along the Maryland bank runs the towpath of the Chesapeake and Ohio Canal, built in the nineteenth century to carry boats from Georgetown up the river valley to Cumberland and now a national historical park, walked and cycled along its whole length. A few kilometres up the towpath the canal crosses the Monocacy River on the Monocacy Aqueduct, the largest of its aqueducts. Between the towpath and the river at Dickerson lies Dickerson Conservation Park, county land kept by Montgomery Parks, a strip of floodplain woods with a path along the bank. The tree on our map is an American sycamore in that park, on the river's edge. Sycamores grow the thickest trunks of any broadleaf tree in eastern North America, and their bark peels away to leave the upper trunk and limbs white. We do not yet know this one's girth, height or age; if you have measured it, tell us on its page.",
+  "question_meta": "Remarkable trees around Dickerson, Maryland: an American sycamore on the Potomac bank and a twin-trunked tree on Sugarloaf Mountain, and where they stand.",
+  "question_answer": "We map two trees around Dickerson: an American sycamore on the bank of the Potomac in Dickerson Conservation Park, between the river and the C&O Canal towpath, and a tall twin-trunked tree beside the Saddleback Horse Trail on Sugarloaf Mountain. Both are free to visit.",
+  "question_context": "Dickerson is a small unincorporated community in the west of Montgomery County, Maryland, where the county's Agricultural Reserve of farms and woods meets the Potomac River. Along the Maryland bank runs the towpath of the Chesapeake and Ohio Canal, now a national historical park, and between the towpath and the river lies Dickerson Conservation Park, county land kept by Montgomery Parks, a strip of floodplain woods with a path along the bank. The first tree on our map is an American sycamore there, on the river's edge. Sycamores grow the thickest trunks of any broadleaf tree in eastern North America, and their bark peels away to leave the upper trunk and limbs white. About twelve kilometres to the north-east rises Sugarloaf Mountain, about 800 feet above the farmland, a privately owned park that is free to walk in and a National Natural Landmark since 1969. Beside the yellow-blazed Saddleback Horse Trail on its eastern side, two tall trunks rise together from one base. We do not yet know the girth or age of either tree; if you have measured one, tell us on its page.",
   "faq": [
     {
       "q": "Where is the sycamore in Dickerson?",
@@ -92,6 +144,10 @@
     {
       "q": "What else is near it?",
       "a": "The C&O Canal towpath passes the park, and a few kilometres up it the canal crosses the Monocacy River on the Monocacy Aqueduct."
+    },
+    {
+      "q": "Where are the twin trunks on Sugarloaf Mountain?",
+      "a": "Beside the yellow-blazed Saddleback Horse Trail on the eastern side of Sugarloaf Mountain, about 12 km north-east of the sycamore. The park is privately owned and free to enter, open from 8 a.m. until sunset."
     }
   ]
 }
