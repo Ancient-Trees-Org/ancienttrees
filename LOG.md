@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: an oak at Torsebro bruk goes live, a beech waits for its photograph
+
+- **What changed in the product:** the Torsebro Bruk Oak (knislinge/knl_002) is live. A reader sent it through the app, with the photograph of the whole oak alone on open grass beside a footpath, bare in December. The county board of Skåne's tree inventory has an oak 622 cm round 22 m from the reader's pin (LstM.45312, measured 2007), so the pin sits on the register's coordinate and is marked approximate, and the girth is the register's. The age is the reader's estimate, 300 to 500 years, in the age field. Knislinge's page now names two oaks, and the new one with its photograph leads the page. Titles in the eight app languages. The congratulation mail goes once the deploy is out (tree_approved.py).
+- **Waiting, on purpose:** the same reader sent a beech 150 m further south (submission 3305, sighting 867A3751), with words but no photograph, at 11:03. The sightings table has no row for it yet, so its photograph is probably still on the way. The pin was placed by hand and the register holds only oaks there, so without the photograph there is nothing to put it live on. The next run takes it.
+- Nothing else waited: no reports, note checks, readers' edits, new notes, feedback or copyright notices. The backlog was empty at the start and at the end. Preflight 0 problems, i18ncheck clean, qa source checks found nothing to fix.
+
 ## 2026-12-30 session with Hidde: adding a tree is one screen, and lands on your own trees
 
 - **What changed in the product:** "Add new tree" (it said "Yes, add this tree") opens the same screen as Edit tree, so there is one screen to fill in and not two. After Save you stand on your own profile with the new tree first, and "Your tree is saved" lies over it. The search of our trees has a way back. A tree of your own at the spot is asked about first. One row is one button with an arrow, and every step has the same title line.

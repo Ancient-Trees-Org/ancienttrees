@@ -27295,9 +27295,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: the whole oak standing alone on mown grass, a short massive trunk under a wide bare crown of crooked limbs, a grass path edged with small stones running past it on the right, a red wooden barn with a dark roof at the right edge, woods behind, daylight, colour. A big old oak, special in its setting; county register entry LstM.45312 (622 cm) 22 m from the pin. Live as knislinge/knl_002 on the register's coordinate.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "knislinge/knl_002"
   }
  ]
 }
