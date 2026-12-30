@@ -14735,6 +14735,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/20/Panorama_cu_stejarul_din_s.Pirita.jpg": {
+   "base": "ptq_001-the-great-oak-of-p-r-ta",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/par_002-the-cedar-of-jussieu-5e3e5985.jpg": {
    "base": "par_002-the-cedar-of-jussieu-5e3e5985",
    "widths": [
@@ -15055,6 +15061,12 @@
   },
   "https://ancienttrees.app/photos/pag_001-old-mesquite-of-north-4th-street.jpg": {
    "base": "pag_001-old-mesquite-of-north-4th-street",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/30/MD.CL.P%C4%83ule%C8%99ti_-_Platanus_%C3%97_hispanica_-_may_2017_-_03.jpg": {
+   "base": "pvq_001-the-manor-plane-of-p-ule-ti",
    "widths": [
     500
    ]
@@ -21479,6 +21491,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/dc/2025_D%C4%85b_Bartek_16.jpg": {
    "base": "zgn_001-the-bartek-oak-d-b-bartek",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3b/Stejar_secular_din_satul_Zahorna.jpg": {
+   "base": "zhq_001-the-hilltop-oak-of-zahorna",
    "widths": [
     500
    ]

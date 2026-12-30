@@ -97,7 +97,7 @@ for place, i, name, sp, la, lo, prec, pin, story, rec, access, x, src in T:
     t["photo"] = PH.get(i, dict(status="missing"))
     out.append(t); by.setdefault(place, []).append(t)
 LIST = ("Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. "
-        "The Botanical Garden in Chi\u0219in\u0103u went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. "
+        "The Botanical Garden in Chi\u0219in\u0103u went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of them had dried out, blown down or burned, and 53 more were badly damaged. "
         "The ages come from that survey and are estimates. Many of the protected trees have a low fence and a small sign, and a white-painted foot is a common sight. Several of the best stand alone in farmland.")
 places = {}
 for p, (city, first) in PLACE.items():
