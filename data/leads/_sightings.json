@@ -27250,9 +27250,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "held",
+   "hold": "bad_frame",
+   "why": "Photograph viewed 2026-12-30: no tree in it at all, only a smooth gradient from pale blue at the left to dark navy at the right (likely the lens pointed at sky or covered). Nothing to recognise, so the GPS fix finds no particular tree and nothing shows it is special. bad_frame under the closed list; the standard bad_frame mail asks for a photo of the whole tree.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30"
   }
  ]
 }

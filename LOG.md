@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-30 reader judge: an empty frame from Amsterdam held
+
+- **What changed in the product:** nothing went live. The one waiting app tree, "A tree in Amsterdam" (sighting 6bc74b78), has a photograph with no tree in it at all: a smooth gradient from pale blue to dark navy, most likely the lens pointed at the sky or covered. It has a GPS fix from the photo, but with nothing in the frame there is no particular tree for that fix to find, and nothing to show it is special. Held `bad_frame`. The standard bad_frame mail (submission 3302) asks for a photo of the whole tree and goes at the next knock. The reader sent nothing else.
+- Nothing else waited: no photographs of our trees, no reports, no note checks, no readers' edits, no new notes, no feedback, no mailed photos, no copyright notices. The backlog is empty at the start and the end.
+
 ## 2026-12-30 reader judge: the Cypress in the Wall moves from Elba to Sesto Fiorentino
 
 - **What changed in the product:** the cypress grown through a stone wall, live since yesterday as a tree on Elba, really stands near Florence. The reader who added it reported the pin wrong (report 1000256) and gave the address next to it: Via di Chiosina 3, in the hills of Collina above Sesto Fiorentino. Their own tree, their move: it is now the Cypress in the Wall of Via di Chiosina, place Sesto Fiorentino, pinned on that address (approximate, an address, not the trunk). The story, intro, place texts and FAQ no longer mention Elba; the photograph fits too (a mortared stone wall with a rendered top, as in the Florentine hills). Same id, so saves and the reader's sighting stay linked. Titles in the app's eight languages, search names for Sesto Fiorentino.

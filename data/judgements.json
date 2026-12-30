@@ -239,6 +239,31 @@
    "agreed": null
   },
   {
+   "id": "lead:6bc74b78-ea67-47ec-91a3-9786968f7b83",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Amsterdam",
+   "city": null,
+   "species": null,
+   "photo": "p_097508dfb1a7c57e717560e1/6BC74B78-EA67-47EC-91A3-9786968F7B83.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "bad_frame: no tree in the photograph, only a blue-to-navy gradient; standard bad_frame mail asks for a photo of the whole tree",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",
