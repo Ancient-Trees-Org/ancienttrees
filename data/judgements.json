@@ -363,6 +363,56 @@
    "agreed": null
   },
   {
+   "id": "sight:399b470f-7e97-445d-960e-700b808ed0d0",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Siamese Kauri",
+   "city": "Coromandel Forest Park",
+   "species": "Kauri (Agathis australis)",
+   "photo": "out/sightings/399b470f-7e97-445d-960e-700b808ed0d0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 4,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Kauri (Agathis australis)"
+   },
+   "verdict": "publish",
+   "reason": "The Siamese Kauri from its foot: the shared base forking into two kauri stems, the tree's recognition line. Photo GPS 4 m from our pin, same paired stems as our photograph. Theirs now leads, our iNaturalist photo moves to the strip.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:506c4bb1-7778-45e3-9244-850c35e0778e",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "Eucalyptus",
+   "city": null,
+   "species": "Eucalyptus",
+   "photo": "p_68147dced16a96269b614f23/506C4BB1-7778-45E3-9244-850C35E0778E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eucalyptus"
+   },
+   "verdict": "publish",
+   "reason": "A big eucalyptus with a massive flared trunk in the middle of the baglio courtyard of Scopello, Sicily, phone GPS fix. Stands out plainly in its setting, the courtyard is open to all. Live as scopello/scp_001, species as the genus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

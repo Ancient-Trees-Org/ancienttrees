@@ -27328,9 +27328,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: the whole tree in a stone-paved courtyard among low old houses: a short trunk flaring at the foot into thick ribbed roots over the paving, a broad hanging crown of narrow grey-green leaves, two people walking in the background, blue sky, daylight, colour, sharp. Live as scopello/scp_001 under the closed list.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "scopello/scp_001"
   }
  ]
 }

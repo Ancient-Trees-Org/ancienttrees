@@ -1,0 +1,75 @@
+{
+  "city": "Scopello",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Scopello is a hamlet above the coast of the Gulf of Castellammare in western Sicily, grown around an old baglio, a fortified farm courtyard that is still its heart and open to anyone who walks in. In the middle of that paved courtyard stands a big eucalyptus, its trunk flaring at the foot into thick ribbed roots over the stones and its crown hanging over the low houses around it. A visitor sent us its photograph.",
+  "meta_description": "The big eucalyptus in the baglio courtyard of Scopello, Sicily: where it stands, how to find it and what we know about it.",
+  "hero_tree_id": "scp_001",
+  "oldest_tree_id": "scp_001",
+  "trees": [
+    {
+      "id": "scp_001",
+      "name": "The Eucalyptus of the Scopello Baglio",
+      "species": "Eucalyptus (Eucalyptus sp.)",
+      "location": {
+        "address": "Baglio Isonzo, Scopello, Castellammare del Golfo, Trapani",
+        "latitude": 38.0702113872394,
+        "longitude": 12.8183098230511,
+        "neighbourhood": "Scopello"
+      },
+      "story": "In the middle of the old baglio at the heart of Scopello stands a eucalyptus whose trunk flares at its foot into thick, ribbed roots that spread over the paving stones. The baglio, a fortified farm courtyard, is what this hamlet above the Gulf of Castellammare grew around, and anyone can walk into it. The tree's crown hangs over the low houses on every side.",
+      "how_to_recognise": "The one big tree in the middle of the stone-paved baglio courtyard: a short trunk flaring into a skirt of ribbed roots over the paving, under a hanging crown of narrow grey-green leaves.",
+      "access": "Free. In the paved courtyard of the old baglio at the heart of Scopello, which anyone can walk into; restaurants and shops open onto it.",
+      "verified_sources": [
+        "https://en.wikivoyage.org/wiki/Scopello (Wikivoyage: the hamlet grew around a baglio, a fortified farm courtyard, still its heart)",
+        "https://www.openstreetmap.org/node/2627399723 (OpenStreetMap: the reader's fix lies in Baglio Isonzo, Scopello, Castellammare del Golfo)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "506c4bb1-7778-45e3-9244-850c35e0778e",
+        "date": "2026-12-30"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "506c4bb1-7778-45e3-9244-850c35e0778e",
+        "moved_m": 0,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-30 reader judge: sent by a reader through the app (sighting 506c4bb1-7778-45e3-9244-850c35e0778e) with the phone's own GPS fix, named 'Eucalyptus', no age, girth or note. Photograph viewed: the whole tree in a stone-paved courtyard among low old houses: a short trunk flaring at the foot into thick ribbed roots over the paving, a broad hanging crown of narrow grey-green leaves, two people walking in the background, blue sky, daylight, colour, sharp. Species given as the genus: narrow hanging grey-green leaves and shedding bark of a eucalyptus, the species not settled from one photograph. No register entry within 100 m and no encyclopaedia article (corroborate.py). OpenStreetMap puts the fix in Baglio Isonzo, the baglio courtyard of Scopello. FAI's Luoghi del Cuore lists the Fico del Baglio di Scopello, an old fig 'basso e ramificato' in the same courtyard: a different tree, not this one. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/scp_001-eucalyptus-of-the-scopello-baglio.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_68147dced16a96269b614f23",
+        "sighting_id": "506c4bb1-7778-45e3-9244-850c35e0778e",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": true,
+        "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved by the reader judge on 2026-12-30: the whole tree in a stone-paved courtyard among low old houses: a short trunk flaring at the foot into thick ribbed roots over the paving, a broad hanging crown of narrow grey-green leaves, two people walking in the background, blue sky, daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ],
+  "question_meta": "The big eucalyptus in the baglio courtyard of Scopello, Sicily: where it stands, how to find it and what we know about it.",
+  "question_answer": "The Eucalyptus of the Scopello Baglio stands in the middle of the old baglio courtyard at the heart of Scopello, near Castellammare del Golfo in western Sicily. The courtyard is free to walk into.",
+  "question_context": "Scopello is a small hamlet on the coast road west of Castellammare del Golfo, in the province of Trapani in western Sicily. It grew around a baglio, the fortified farm courtyard of the Sicilian countryside, and that courtyard is still the hamlet's heart: you walk in through an arch, the paving is old stone, and low houses with coloured shutters close it in on every side, several of them now restaurants and shops. In the middle of it stands a eucalyptus, the Australian gum tree planted widely across Sicily. This one has grown into a giant for a courtyard. Its trunk is short and enormously thick at the foot, flaring out into ribbed roots that spread over the paving stones, and above it a broad crown of narrow grey-green leaves hangs down towards the houses. A visitor sent us its photograph from the courtyard. We do not yet know when it was planted, how tall it is or how far round its trunk measures; if you know, you can add it on the tree's page. The same courtyard also has an old fig that people in the village are fond of, low and branching, which is a different tree.",
+  "faq": [
+    {
+      "q": "Where is the eucalyptus in Scopello?",
+      "a": "In the middle of the paved baglio courtyard at the heart of the hamlet, on Baglio Isonzo."
+    },
+    {
+      "q": "Can I visit The Eucalyptus of the Scopello Baglio?",
+      "a": "Yes. The courtyard is free to walk into, and restaurants and shops open onto it."
+    },
+    {
+      "q": "How old is the eucalyptus of Scopello?",
+      "a": "We do not know yet. If you know when it was planted, you can add it on the tree's page."
+    }
+  ]
+}

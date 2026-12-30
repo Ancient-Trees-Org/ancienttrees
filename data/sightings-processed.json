@@ -15437,8 +15437,21 @@
    "date": "2026-12-30"
   },
   "506c4bb1-7778-45e3-9244-850c35e0778e": {
-   "outcome": "lead",
-   "date": "2026-12-30"
+   "outcome": "published",
+   "date": "2026-12-30",
+   "published_as": "scopello/scp_001"
+  },
+  "399b470f-7e97-445d-960e-700b808ed0d0": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "sqk_002",
+   "city_slug": "coromandel-forest-park",
+   "file": "sqk_002-the-siamese-kauri-399b470f.jpg",
+   "reason": "The Siamese Kauri seen from the foot of the trunk: one buttressed base forks just above the ground into two tall kauri stems, which is the recognition line. Daylight and colour, sharp, the whole lower tree in frame. It shows the tree better than our iNaturalist photograph, which cuts off the base, s",
+   "lat": -36.838855,
+   "lon": 175.553313333333,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
