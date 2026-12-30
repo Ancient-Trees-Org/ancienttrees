@@ -5419,6 +5419,16 @@
         "The Montezuma Cypress of Fern Gully"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_334ef0d4b38d010fedc527e5",
+      "place_slug": "milan",
+      "place_name": "Milan",
+      "date": "2026-12-30",
+      "trees": [
+        "The Himalayan Pine of Parco Testori"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
