@@ -120,6 +120,9 @@ class SignInFormWalk {
         // THE LINK LEADS (Hidde, 2026-12-30): the way to the mail stands above the field,
         // and Sign in only shows once there is something to send.
         rule.onNode(androidx.compose.ui.test.hasText("Tap the magic link in the email", substring = true)).assertExists()
+        val mail = rule.onNodeWithTag("signin-open-mail").fetchSemanticsNode().boundsInWindow
+        val field = rule.onNodeWithTag("signin-code-field").fetchSemanticsNode().boundsInWindow
+        assertTrue("the code stands above the way to the mail", mail.height > 0f && mail.bottom <= field.top)
         assertTrue("Sign in shows with nothing to send", rule.onAllNodes(hasTestTag("signin-code-send")).fetchSemanticsNodes().isEmpty())
         shot("link-step")
         rule.onNodeWithTag("signin-code-field").performTextInput("11111111")
