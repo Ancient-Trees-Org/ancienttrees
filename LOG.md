@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: the Perth ambassador's line on the Brown's Lake red gum
+
+- **What changed in the product:** the Twin-Trunked Red Gum of Brown's Lake (perth/per_015) now ends "Managed by the City of Bayswater." The ambassador of Perth sent it through Suggest an edit (report 1000255): our story, word for word, plus that one sentence. Bedford is in the City of Bayswater, so nothing was wrong and it went in as written, named in `verified_sources`. No translation carries this tree. Closed `changed`; no mail, since the page changing is the answer.
+- The "Demo" test upload from our own account that the last run kept as an open lead (351a4a63) is now held as `wrong_subject`, like the earlier ones. I looked at the photograph: it is the same Japanese shrine camphor picture, filed from the test phone's Amsterdam point. As an open lead with no hold it would have looked like waiting work to every run. Nothing published, no mail. For Hidde: our app tests still upload to the live database (fourth day running).
+- Nothing else waited: no copyright notices, note checks, new notes, reader edits, feedback or new submissions. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-30 reader judge: a second reader photograph for the Atsuta camphor
 
 - **What changed in the product:** the Camphor of Atsuta Shrine (nagoya/ngy_002) has a new reader photograph in its gallery, the whole tree from the approach in winter sun. I matched the trunk on the moss-covered burl mound and the limbs splitting above it, and the blind look agreed. Visitors stand in front of the tree, so it is marked `people_shown` and our lead stays first. Camphor is evergreen, so it gets no season.

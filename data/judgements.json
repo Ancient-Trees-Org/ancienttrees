@@ -208,8 +208,8 @@
    ],
    "register": null,
    "measure": null,
-   "verdict": "lead",
-   "reason": "Own-account test send named Demo with a placeholder coordinate in central Amsterdam, sent for the Totteridge yew but showing a tall broadleaf behind a wooden fence with bamboo. Kept as an own lead, never published.",
+   "verdict": "hold",
+   "reason": "wrong_subject: our own UI-test account's Demo upload (the same shrine camphor picture as the earlier ones), filed from the test phone's Amsterdam point and sent for the Totteridge yew. Not a tree anybody found; never published, no mail.",
    "hidde": null,
    "agreed": null
   },

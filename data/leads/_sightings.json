@@ -27184,9 +27184,11 @@
    "extra_files": [],
    "nearest_published_m": 358114,
    "sent_for": "lon_001",
-   "status": "lead",
-   "why": "sent as a photograph of lon_001, but it shows a different tree (wrong_tree: a tall upright broadleaf with one trunk behind a wooden fence with bamboo behind, not the low many-stemmed Totteridge yew. Sent from our own account, named Demo, with a city-centre coordin), so it matches no tree we map: judge it as a new tree.",
-   "seen": "2026-12-30"
+   "status": "held",
+   "hold": "wrong_subject",
+   "why": "Photograph viewed 2026-12-30: the same Japanese shrine camphor picture our UI-test account has uploaded as 'Demo' since 2026-12-28 (burled trunk on a grass mound, wooden fence in front, small shrine at left), filed from the test phone's Amsterdam point and sent for lon_001. A test upload, not a tree anybody found: wrong_subject, never published, no mail.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30"
   }
  ]
 }
