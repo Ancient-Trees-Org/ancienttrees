@@ -123,8 +123,14 @@ def step_signin_form(browser, base):
             bad.append("sending the address asked Supabase for nothing")
         if not page.locator("#signin-sent").is_visible():
             bad.append("after sending, the sheet did not say to check your inbox")
-        elif not page.locator("#signin-code").is_visible():
-            bad.append("after sending, there is no field for the code in the mail")
+        elif not page.locator("#signin-code-open").is_visible():
+            bad.append("after sending, there is no way to the code in the mail")
+        else:
+            # The link leads, the code opens with a tap (Hidde, 2026-12-30).
+            page.click("#signin-code-open", timeout=5000)
+            page.wait_for_timeout(300)
+            if not page.locator("#signin-code").is_visible():
+                bad.append("after the tap, there is no field for the code in the mail")
         return bad
     except Exception as e:
         return ["the sign-in form step stopped: %s" % str(e).splitlines()[0][:160]]
