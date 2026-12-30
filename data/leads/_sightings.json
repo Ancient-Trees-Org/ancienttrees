@@ -27189,6 +27189,37 @@
    "why": "Photograph viewed 2026-12-30: the same Japanese shrine camphor picture our UI-test account has uploaded as 'Demo' since 2026-12-28 (burled trunk on a grass mound, wooden fence in front, small shrine at left), filed from the test phone's Amsterdam point and sent for lon_001. A test upload, not a tree anybody found: wrong_subject, never published, no mail.",
    "seen": "2026-12-30",
    "judged": "2026-12-30"
+  },
+  {
+   "sighting_id": "46b14822-4b16-415b-bf87-ad654b40e70c",
+   "user_id": "p_334ef0d4b38d010fedc527e5",
+   "mine": false,
+   "name": "A tree in Milan",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.4989696805078,
+   "longitude": 9.15505361543858,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_334ef0d4b38d010fedc527e5/46B14822-4B16-415B-BF87-AD654B40E70C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 559,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-30"
   }
  ]
 }
