@@ -5449,6 +5449,26 @@
         "The Eucalyptus of the Scopello Baglio"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_a33018c5580704aca3b10a4d",
+      "place_slug": "karlsruhe",
+      "place_name": "Karlsruhe",
+      "date": "2026-12-30",
+      "trees": [
+        "The Sequoia on the Lawn, Botanical Garden"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_d05c2701963f916cbfb9bb2a",
+      "place_slug": "lostwithiel",
+      "place_name": "Lostwithiel",
+      "date": "2026-12-30",
+      "trees": [
+        "The Restormel Sessile Oak"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
