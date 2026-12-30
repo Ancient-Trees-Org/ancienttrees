@@ -2537,6 +2537,22 @@
     "species": null
    }
   },
+  "46591488-4259-4ceb-a953-a0f7e5500600": {
+   "seen_at": "2026-12-30T22:36:21",
+   "tree": "wivenhoe/wvn_001",
+   "values": {
+    "age": "170 +",
+    "girth_cm": 300,
+    "lat": 51.85668,
+    "lng": 0.95833,
+    "months": [
+     12
+    ],
+    "name": "King George Oak tree",
+    "note": "b576a226c9b7f7cd",
+    "species": "Oak"
+   }
+  },
   "46b14822-4b16-415b-bf87-ad654b40e70c": {
    "seen_at": "2026-12-30T09:15:26",
    "tree": "milan/mil_031",
