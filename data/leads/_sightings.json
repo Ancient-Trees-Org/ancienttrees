@@ -27562,6 +27562,39 @@
    "seen": "2026-12-30",
    "published_as": "karlsruhe/kar_002",
    "judged": "2026-12-30"
+  },
+  {
+   "sighting_id": "fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0",
+   "user_id": "p_bd4b33911efb53e848c36cea",
+   "mine": false,
+   "name": "The Hidden Corsican Grove of Westbourne",
+   "unsure_among": null,
+   "species": "Corsican Pine",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "A striking group of four mature Corsican pines (Pinus nigra subsp. laricio) growing within a secluded strip of land between residential garage complexes in Westbourne, Bournemouth.\n\nTheir tall, predominantly branch-free trunks support expansive, interconnecting evergreen crowns, creating an impressive woodland skyline above the surrounding buildings.\n\nThe trees occupy an area without pedestrian access or formal landscaping, surrounded by dense undergrowth that provides a potential refuge for urb",
+   "latitude": 50.721483598744,
+   "longitude": -1.89889997166388,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 7,
+   "photo": "p_bd4b33911efb53e848c36cea/FBBA6C29-6B7C-4475-9AB0-0A703E4ECDF0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 104,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "LOOKED 2026-12-30 (not_special): four mature Corsican pines of ordinary size for Bournemouth, slender straight trunks behind a row of lock-up garages, photographed from a block of flats. Bournemouth's streets and chines carry thousands of pines like these; nothing in the photograph sets these four apart, and the strip has no way in. A group, not one tree with one place to stand.",
+   "seen": "2026-12-30",
+   "hold": "not_special",
+   "judged": "2026-12-30"
   }
  ]
 }

@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-30 reader judge: the Acton Park chestnut has its first photograph
+
+- **The Acton Park Sweet Chestnut (Wrexham)** now has a lead photograph, a reader's winter shot of the whole tree. Its pin moved 29 m to their phone's fix and is now confirmed. Someone walking a dog is small at the edge, so the photo is marked `people_shown`.
+- **The Restormel Sessile Oak (Lostwithiel)**: a second reader's view up the lane is in the gallery. I matched it on the ivied trunk forking low. The blind look said cannot_tell, no "no", and nothing in GPS spoke against it.
+- **Held `not_special`**: "The Hidden Corsican Grove of Westbourne" (Bournemouth, lead fbba6c29). Four mature Corsican pines of ordinary size behind lock-up garages, on a strip with no way in. It is a group, not one tree to walk to. No mail. The call is on his inspect page.
+- **Mail reply 3324**: thanks, plus a no to being Bournemouth's ambassador because they moved away. Recorded with `ambassador.py --declined`, so they are not asked again.
+- **Still waiting**: lead 619afc1b, "A tree in Amsterdam". Its photograph still gives HTTP 400 from the bucket, so it is not judged blind. The next run takes it.
+- Nothing open in reports, note checks, reader edits, new notes or copyright notices. The backlog was empty at the start and is empty at the end.
+
 ## 2026-12-30 session with Hidde: Android build 22 is made, not sent
 
 - **Build 21 stays at 20% and goes on teaching us** (Hidde: "lijkt me nog wel goed daar even van te leren"). Nothing of 22 went to Google; that waits for his yes.

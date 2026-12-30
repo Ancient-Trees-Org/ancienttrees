@@ -39,8 +39,8 @@
       "girth_cm": 610,
       "location": {
         "address": "Acton Park, Wrexham, Wales",
-        "latitude": 53.0619,
-        "longitude": -2.9769,
+        "latitude": 53.062019,
+        "longitude": -2.977282,
         "neighbourhood": "Acton, Wrexham"
       },
       "story": "In the hard years after the Second World War people cut down the trees of Acton Park for firewood, and this sweet chestnut was left. It also came through the storms of 2021, which brought down trees around it.\n\nLocal reports, using the council's figures, make it 480 to 484 years old. The European Tree of the Year entry says more than 500. The trunk is 6.1 metres round and the tree is 24 metres high.\n\nPeople in Acton have their picnics and parties under it. It won the UK Tree of the Year in 2023, and came tenth in Europe in 2024.",
@@ -54,15 +54,30 @@
       "access": "Free. Acton Park is an ordinary public park run by Wrexham Council, on the edge of the city centre, open at all normal park hours with no entrance fee.",
       "transport": "Acton Park sits within Wrexham city, roughly a 25 minute walk from Wrexham Central railway station.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/wrx_001-the-acton-park-sweet-chestnut.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "people_shown": true,
+        "source": "contributor",
+        "contributor_user_id": "p_bad91986a037bdabdbf055f1",
+        "sighting_id": "df89485a-2578-4937-abb1-308ad7bdda23",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-30: The whole chestnut in winter in Acton Park: a huge burred, furrowed trunk with a broad crown of heavy limbs, a railed lawn and play area behind. It is the tree's first photograph. A walker with a dog is small at the lower left. Species seen: deeply furrowed, burred trunk with spiral-tending ridges, broad open winter crown of thick limbs, chestnut leaf litter beneath. Fits the description: a very large single veteran trunk standing alone on open parkland in a public park, crown about the height the record gives.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": [],
       "curation_status": "flagged",
-      "location_precision": "approximate",
-      "height_m": 24
+      "location_precision": "confirmed",
+      "height_m": 24,
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "df89485a-2578-4937-abb1-308ad7bdda23",
+        "moved_m": 29,
+        "date": "2026-12-30",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     }
   ]
 }

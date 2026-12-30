@@ -15577,6 +15577,34 @@
    "lon": -2.97656666666667,
    "extras": 3,
    "pin_checked": "2026-12-30"
+  },
+  "fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0": {
+   "outcome": "held",
+   "date": "2026-12-30"
+  },
+  "df89485a-2578-4937-abb1-308ad7bdda23": {
+   "outcome": "published",
+   "date": "2026-12-30",
+   "tree_id": "wrx_001",
+   "city_slug": "wrexham",
+   "file": "wrx_001-the-acton-park-sweet-chestnut.jpg",
+   "reason": "The whole chestnut in winter in Acton Park: a huge burred, furrowed trunk with a broad crown of heavy limbs, a railed lawn and play area behind. It is the tree's first photograph. A walker with a dog is small at the lower left. Species seen: deeply furrowed, burred trunk with spiral-tending ridges, ",
+   "lat": 53.0620193065667,
+   "lon": -2.97728195090425,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
+  },
+  "59d12159-fd15-43ab-bb68-b499f113f726": {
+   "outcome": "added",
+   "date": "2026-12-30",
+   "tree_id": "lwt_001",
+   "city_slug": "lostwithiel",
+   "file": "lwt_001-the-restormel-sessile-oak-59d12159.jpg",
+   "reason": "The Restormel oak in winter from lower down the lane, the whole crown of twisting limbs over the road, ivy on the short trunk on the hedgebank. Species seen: native oak habit: short ivied bole, wide crown of contorted, twisting bare limbs, winter. Fits the description: a broad oak on the lane's hedg",
+   "lat": 50.4203216666667,
+   "lon": -4.66952,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

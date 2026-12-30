@@ -5388,7 +5388,11 @@
       "trees": [
         "The Irish Yew of West Cliff Baptist Church"
       ],
-      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)",
+      "closed": {
+        "date": "2026-12-30",
+        "why": "no longer lives there (mail reply 2026-12-30)"
+      }
     },
     {
       "user_id": "p_81c58c51dd7f98c91361dc6c",

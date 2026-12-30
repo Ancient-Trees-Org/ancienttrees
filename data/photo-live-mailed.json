@@ -6080,7 +6080,17 @@
   },
   "p_bad91986a037bdabdbf055f1": {
    "last": "2026-12-30",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "df89485a-2578-4937-abb1-308ad7bdda23",
+     "tree_id": "wrx_001",
+     "tree_name": "The Acton Park Sweet Chestnut",
+     "city": "Wrexham",
+     "city_slug": "wrexham",
+     "display_name": null,
+     "live": "2026-12-30"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "f11e69eb-4db6-479f-8d68-3e4d463869eb",
@@ -6088,6 +6098,21 @@
      "mailed": "2026-12-30"
     }
    ]
+  },
+  "p_d05c2701963f916cbfb9bb2a": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "59d12159-fd15-43ab-bb68-b499f113f726",
+     "tree_id": "lwt_001",
+     "tree_name": "The Restormel Sessile Oak",
+     "city": "Lostwithiel",
+     "city_slug": "lostwithiel",
+     "display_name": null,
+     "live": "2026-12-30"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
