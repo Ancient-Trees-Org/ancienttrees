@@ -36,6 +36,7 @@
 
 - **What changed in the product:** "Add new tree" (it said "Yes, add this tree") opens the same screen as Edit tree, so there is one screen to fill in and not two. After Save you stand on your own profile with the new tree first, and "Your tree is saved" lies over it. The search of our trees has a way back. A tree of your own at the spot is asked about first. One row is one button with an arrow, and every step has the same title line.
 - **Merge with another tree** left the menu on a tree of your own ("te veel aandacht") and stands above Remove in Edit tree. One merge is on record since November; nearby ones leave no trace, so there may be more. The menu then held one line, so it is a pencil that opens Edit tree straight away. iPhone and Android.
+- **Caught before the build:** the saved tree's sheet had made the profile page too deep for a phone's stack, the crash of build 47. The release's own test stopped it. Every local round since 11:14 had crashed on it too, and my summary of those rounds did not show a crash. Its two halves are now built apart.
 - **Signing in:** "Check your email" shows only the button to the mail app; "Use the code instead" opens the code on its own step. iPhone, Android and website, every language.
 - iPhone: in the next 1.1.1 build, for his phone, not sent to Apple. Android: in the build after 21. Website: live with this push.
 
