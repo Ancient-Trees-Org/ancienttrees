@@ -1,8 +1,13 @@
 # LOG
 
+## 2026-12-30 session with Hidde: the Party Tree of Hobbiton has its whole portrait
+
+- **What changed in the product:** the Party Tree (matamata/mmt_001) now leads with a reader's photograph: the whole pine beside the lake, the Party Field in front. Hidde looked and said "yeah its sthe same tree put it up". It replaces a stock view of the trunk and lower limbs, which shows the same low limb on the left and the same split into steep stems. The pin stays, since it was confirmed at the tree.
+
 ## 2026-12-30 session with Hidde: the digest without a Google test robot in it
 
 - **Nothing changed for readers.** The digest showed the store reviewer's mail address as feedback, as a note on a tree and as two Plus ideas. A Google Play test robot types that address. Its account is on our own list now, and a Plus answer holding only that address is left out (`ours.is_robot_words()`, pinned in test_play_robots.py).
+- The seven-day table always shows App Store reviews beside Play Store reviews, also in a week without any (Hidde: "app store review seem to be missing from dd"). They came in all along, the last on 19 December; a row of zeros was hidden.
 - Also off the page: an artwork on Artsy that a Google Alert took for an article about us, a line about 1.1.1 that stood there twice, and two open rows that repeated a mail already drafted.
 
 ## 2026-12-30 session: Android build 21 is live on Google Play for 20%

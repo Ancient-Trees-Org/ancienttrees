@@ -15274,12 +15274,6 @@
    "outcome": "published",
    "date": "2026-12-29"
   },
-  "3fc933c7-dd80-46c1-81e9-da2fcc755594": {
-   "outcome": "held",
-   "date": "2026-12-29",
-   "tree_id": "mmt_001",
-   "reason": "doubt_photo, for Hidde: the whole Party Tree from the hill above the Party Field (the field's poles, the lake and the thatched inn across the water in frame), which I take to be our pine, but the blind look could not match a trunk at that distance and the photo's coordinate lies 135 m from our confi"
-  },
   "659ba007-67e2-4eb5-bb92-b432ea73b1f9": {
    "outcome": "published",
    "date": "2026-12-29"
@@ -15399,6 +15393,18 @@
    "date": "2026-12-30",
    "tree_id": "lon_001",
    "reason": "wrong_subject: our own Demo test upload, held 2026-12-30. Earlier note: wrong_tree: a tall upright broadleaf with one trunk behind a wooden fence with bamboo behind, not the low many-stemmed Totteridge yew. Sent from our own account, named Demo, with a city-centre coordinate in Amsterdam, so a test send: kept as an own lead, never published."
+  },
+  "3fc933c7-dd80-46c1-81e9-da2fcc755594": {
+   "outcome": "published",
+   "date": "2026-12-30",
+   "tree_id": "mmt_001",
+   "city_slug": "matamata",
+   "file": "mmt_001-the-party-tree-3fc933c7.jpg",
+   "reason": "The whole pine in one frame beside the lake, in daylight and colour; stronger than our view of the lower trunk alone. Hidde looked and said it is the same tree. Species seen: A big spreading pine: grey fissured stems, long needles in dark clumps at the branch ends, evergreen beside bare poplars. Fit",
+   "lat": -37.8570599,
+   "lon": 175.6800101,
+   "extras": 0,
+   "pin_checked": "2026-12-30"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
