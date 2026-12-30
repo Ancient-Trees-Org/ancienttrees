@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 session with Hidde: a warning before the photograph storage is full
+
+- **Nothing changed for readers.** The file storage at Supabase is measured every day with the digest. From 70% of the 100 GB in the plan it is red in health.py and stands under "Open for you" in the digest (Hidde: "Bouw de waarschuwing"). It should have been there before the large copies went on for everybody on 28 December.
+- **Today: 8.3 GB, 8%**, over seven buckets; the large copies are 13 files, 0.04 GB. The 2.54 GB named on 28 December was readers' own photographs alone.
+- Tried with a made-up 73 GB: red in both places. A measurement that stops for more than three days is red too. `scripts/storage_room.py`, with a test, held in place by qa.
+- **Not covered**: traffic (250 GB a month in the plan). Our key cannot read it. Nothing downloads the large copies yet; look at it before the apps show them.
+
 ## 2026-12-30 reader judge: one note read, nothing else waiting
 
 - **What changed in the product:** nothing. The only new item was a note under the Cypresses of Vipolže (vipolze/vpz_001), written by the reader who added the tree. It gives no measurement or age. Its claim that the trees are among Europe's oldest comes only as hearsay, so it stays off the page, and what the page already says about the missing age and Slovenia's oldest cypresses still holds. Note check closed `holds`, note marked read, no answer.

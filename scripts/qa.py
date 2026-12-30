@@ -1952,6 +1952,23 @@ def check_nobody_reaches_the_public_repo():
     return out
 
 
+def check_the_storage_warning_is_wired():
+    """Red from 70% of Supabase's file storage (Hidde, 2026-12-30: "Bouw de
+    waarschuwing"): measured daily, read by health.py and the digest."""
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for f, want in ((".github/workflows/data-digest.yml", "scripts/storage_room.py --record"),
+                    (".github/workflows/data-digest.yml", "git add data/storage-room.json"),
+                    ("scripts/health.py", "storage_room.assess("),
+                    ("scripts/daily_digest.py", "storage_room.assess(")):
+        if want not in (root / f).read_text(encoding="utf-8"):
+            out.append("%s no longer has `%s`: nobody hears when the file storage fills up" % (f, want))
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_storage_room.py")], capture_output=True, text=True, cwd=root, timeout=60)
+    if r.returncode:
+        out.append("scripts/test_storage_room.py fails: " + (r.stdout + r.stderr).strip()[-400:])
+    return out
+
+
 def check_google_is_touched_through_one_door():
     """Nothing gets enthusiastic with Google again (Hidde, 2026-11-24: "kunnen
     we ook iets inbouwen dat we niet ergens anders enthousiast dingen met
@@ -7074,6 +7091,7 @@ def main():
         check_no_script_mails_through_google,
         check_no_address_in_a_public_log,
         check_nobody_reaches_the_public_repo,
+        check_the_storage_warning_is_wired,
         check_google_is_touched_through_one_door,
         check_one_email_domain_list,
         check_a_readers_words_go_public_only_after_the_field_said_so,

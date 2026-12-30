@@ -2233,6 +2233,13 @@ def open_for_you_section(today, cost_line=True):
     for rid, v in feedback.for_hidde():
         rows.append("| feedback %s | %s | %s |" % (rid, "your call" if v["status"] == "needs_hidde" else "doubt",
                                                     v.get("what", "").replace("|", "/")))
+    try:
+        import storage_room
+        ok, line = storage_room.assess()
+        if ok is False:
+            rows.append("| file storage | needs you | %s |" % line)
+    except Exception as e:
+        rows.append("| file storage | unreadable | %s |" % str(e)[:60])
     key = os.environ.get("SUPABASE_SERVICE_KEY")
     if key:
         try:

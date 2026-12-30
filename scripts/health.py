@@ -795,6 +795,18 @@ def main():
     except Exception as e:
         unknown.append(f"incoming mail ({e.__class__.__name__})")
 
+    # ROOM FOR THE PHOTOGRAPHS (Hidde, 2026-12-30): red from 70% of the plan.
+    try:
+        import storage_room
+        ok, line = storage_room.assess()
+        print(f"  {'File storage':20s} {('ok' if ok else 'FAILING' if ok is False else '?'):10s} {line}")
+        if ok is False:
+            problems.append("File storage: " + line)
+        elif ok is None:
+            unknown.append("file storage (never measured)")
+    except Exception as e:
+        unknown.append(f"file storage ({e.__class__.__name__})")
+
     # THE APP CRASHING ON READERS' PHONES (2026-10-16). MetricKit posts every
     # crash to the `diagnostics` table, and for three days one reader's 1.0.2
     # crashed 37 times there while nothing read it; he had to mail. A signature
