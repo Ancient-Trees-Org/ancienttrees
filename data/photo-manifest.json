@@ -4037,6 +4037,36 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/af/MD.C.C_-_Stejar_pedunculat%2C_Schinoasa-2%2C_str._Basarabiei_-_feb_2018_-_04.jpg": {
+   "base": "kiq_001-the-schinoasa-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/06/MD.C.C_-_Stejar_pedunculat_%C3%AEn_Valea_Greac%C4%83_-_feb_2018_-_04.jpg": {
+   "base": "kiq_002-the-oak-of-valea-greac",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d6/MD.C.C_-_Quercus_robur_in_the_Dendrological_Garden_of_Chi%C8%99in%C4%83u_-_jun_2017_-_04.jpg": {
+   "base": "kiq_003-the-dendrarium-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a2/MD.C.C_-_Platan_occidental_%C3%AEn_scuarul_Parlamentului_-_jun_2017_-_03.jpg": {
+   "base": "kiq_004-the-parliament-plane",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c7/MD.C.Durle%C8%99ti_-_P%C4%83r_p%C4%83dure%C8%9B%2C_str._N._Testemi%C8%9Banu_53_-_jun_2017_-_02.jpg": {
+   "base": "kiq_005-the-hollow-pear-of-durle-ti",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5f/Chojna_platan_Olbrzym_%281%29.jpg": {
    "base": "chj_001-the-giant-of-chojna-platan-olbrzym",
    "widths": [
@@ -4111,6 +4141,12 @@
   },
   "https://ancienttrees.app/photos/cvi_002-twin-crowns-over-the-paseo-m-ndez-wall.jpg": {
    "base": "cvi_002-twin-crowns-over-the-paseo-m-ndez-wall",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stejar_Stefan_cel_Mare_Cobilea_Soldanesti_%286%29.jpg": {
+   "base": "cbq_001-stephen-the-great-s-oak",
    "widths": [
     500
    ]
@@ -5219,6 +5255,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/eb/41-Horni_Moravice-lipa_Hadi_kralovna.jpg": {
    "base": "dec_001-the-snake-queen",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e9/MD.DN.Dondu%C8%99eni_-_stejar_pedunculat_pe_traseul_Dondu%C8%99eni-Plop_-_apr_2018_-_08.jpg": {
+   "base": "dqq_001-the-roadside-oak-of-dondu-eni",
    "widths": [
     500
    ]
@@ -7127,6 +7169,12 @@
   },
   "https://ancienttrees.app/photos/gir_008-the-plane-by-the-mercat-del-lle-fcda4265.jpg": {
    "base": "gir_008-the-plane-by-the-mercat-del-lle-fcda4265",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/df/Stejarul_lui_mo%C8%99_Andrei_Giurgiule%C8%99ti.jpg": {
+   "base": "gjq_001-old-man-andrei-s-oak",
    "widths": [
     500
    ]
@@ -10399,6 +10447,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/7c/2012_Lime_Tree_in_Lipany_SK.jpg": {
    "base": "lip_001-the-linden-of-lipany",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8f/Stejar_400_ani_Lipcani_Briceni_%281%29.jpg": {
+   "base": "lpq_001-the-park-oak-of-lipcani",
    "widths": [
     500
    ]

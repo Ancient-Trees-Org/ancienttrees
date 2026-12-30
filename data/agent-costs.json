@@ -18154,6 +18154,14 @@
       "tokens": 150000,
       "trees": 18,
       "note": "Estimate, no agents. The local-language Wikipedia had an article per tree with sizes, a point and a photograph."
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "verify+write",
+      "target": "moldova register",
+      "tokens": 170000,
+      "trees": 14,
+      "note": "Estimate, no agents. The scanned survey read with the text recognition of the Mac."
     }
   ]
 }

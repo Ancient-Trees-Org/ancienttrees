@@ -1,0 +1,63 @@
+{
+  "hero_tree_id": "nsq_001",
+  "oldest_tree_id": "nsq_001",
+  "city": "Nisporeni",
+  "country": "Moldova",
+  "status": "needs_curation",
+  "intro": "Nisporeni is a town in the hills west of Chișinău, in Moldova. The old tree of Nisporeni is the Service Tree of Nisporeni, 3.4 metres round and 18 metres tall. Its age is given as about 130 years, by a 2012 survey. It stands at the edge of the cemetery in the north-east of the town. The state has protected it.",
+  "meta_description": "The old tree of Nisporeni is the Service Tree of Nisporeni, 3.4 metres round and 18 metres tall. Its age is given as about 130 years, by a 2012 survey.",
+  "question_meta": "The old tree of Nisporeni is the Service Tree of Nisporeni, 3.4 metres round and 18 metres tall.",
+  "question_answer": "The old tree of Nisporeni is the Service Tree of Nisporeni, 3.4 metres round and 18 metres tall. At the edge of the town cemetery.",
+  "question_context": "The service tree is so rare in Moldova that it is in the country's Red Book. This one stands on the edge of the cemetery in Nisporeni, 18 metres high and 3.35 metres round. It had many dead branches when it was measured in 2012. Its fruits look like tiny pears or apples. Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. The Botanical Garden in Chișinău went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. The ages come from that survey and are estimates. Many of the protected trees have a low fence and a small sign, and a white-painted foot is a common sight. Several of the best stand alone in farmland.",
+  "faq": [
+    {
+      "q": "How old is the Service Tree of Nisporeni?",
+      "a": "About 130 years, by a 2012 survey."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3.4 metres round and 18 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "At the edge of the town cemetery."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nsq_001",
+      "name": "The Service Tree of Nisporeni",
+      "species": "Service Tree (Sorbus domestica)",
+      "age_estimate": "about 130 years, by a 2012 survey",
+      "age_min": 104,
+      "age_max": 156,
+      "girth_cm": 335,
+      "height_m": 18,
+      "age_basis": "source",
+      "location": {
+        "address": "Nisporeni, Moldova",
+        "latitude": 47.088528,
+        "longitude": 28.212528,
+        "neighbourhood": "Nisporeni"
+      },
+      "story": "The service tree is so rare in Moldova that it is in the country's Red Book. This one stands on the edge of the cemetery in Nisporeni, 18 metres high and 3.35 metres round. It had many dead branches when it was measured in 2012. Its fruits look like tiny pears or apples.",
+      "how_to_recognise": "You can recognise it by the feathery leaves and rough, dark trunk. It stands at the edge of the cemetery in the north-east of the town.",
+      "access": "At the edge of the town cemetery.",
+      "location_precision": "approximate",
+      "pin_source": "Published point at the edge of the cemetery; two crowns stand beside it on Esri World Imagery of August 2022.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+        "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      },
+      "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+        "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+      ],
+      "photo": {
+        "status": "missing"
+      }
+    }
+  ]
+}

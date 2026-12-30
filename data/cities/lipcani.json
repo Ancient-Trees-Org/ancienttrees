@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "lpq_001",
+  "oldest_tree_id": "lpq_001",
+  "city": "Lipcani",
+  "country": "Moldova",
+  "status": "needs_curation",
+  "intro": "Lipcani is a small town on the river Prut, in the far north of Moldova. The old tree of Lipcani is the Park Oak of Lipcani, 5.4 metres round and 24 metres tall. Its age is given as about 400 years, by a 2012 survey. It stands on the edge of the town park. The state has protected it. Few oaks in Moldova are as big all round as this one.",
+  "meta_description": "The old tree of Lipcani is the Park Oak of Lipcani, 5.4 metres round and 24 metres tall. Its age is given as about 400 years, by a 2012 survey.",
+  "question_meta": "The old tree of Lipcani is the Park Oak of Lipcani, 5.4 metres round and 24 metres tall.",
+  "question_answer": "The old tree of Lipcani is the Park Oak of Lipcani, 5.4 metres round and 24 metres tall. Free, on the edge of the town park.",
+  "question_context": "Few oaks in Moldova are as big all round as this one. It is 24 metres high, 30 metres across the crown and 5.4 metres round the trunk. It stands on the edge of the town park of Lipcani, and its age is put at about 400 years. Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. The Botanical Garden in Chișinău went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. The ages come from that survey and are estimates. Many of the protected trees have a low fence and a small sign, and a white-painted foot is a common sight. Several of the best stand alone in farmland.",
+  "faq": [
+    {
+      "q": "How old is the Park Oak of Lipcani?",
+      "a": "About 400 years, by a 2012 survey."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.4 metres round and 24 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the edge of the town park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lpq_001",
+      "name": "The Park Oak of Lipcani",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 400 years, by a 2012 survey",
+      "age_min": 320,
+      "age_max": 480,
+      "girth_cm": 536,
+      "height_m": 24,
+      "age_basis": "source",
+      "location": {
+        "address": "Lipcani, Moldova",
+        "latitude": 48.265859,
+        "longitude": 26.797556,
+        "neighbourhood": "Lipcani"
+      },
+      "story": "Few oaks in Moldova are as big all round as this one. It is 24 metres high, 30 metres across the crown and 5.4 metres round the trunk. It stands on the edge of the town park of Lipcani, and its age is put at about 400 years.",
+      "how_to_recognise": "You can recognise it by the many thick limbs that rise from low on the trunk. It stands on the edge of the town park.",
+      "access": "Free, on the edge of the town park.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 7844640516 (Stejar secular, 400 ani), 10 metres from the published point.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+        "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      },
+      "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+        "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Stejar_400_ani_Lipcani_Briceni_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Alex Prodan md",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Stejar_400_ani_Lipcani_Briceni_%281%29.jpg",
+        "status": "approved",
+        "width": 853,
+        "height": 1280,
+        "taken_month": 10
+      }
+    }
+  ]
+}

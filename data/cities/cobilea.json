@@ -1,0 +1,71 @@
+{
+  "hero_tree_id": "cbq_001",
+  "oldest_tree_id": "cbq_001",
+  "city": "Cobîlea",
+  "country": "Moldova",
+  "status": "needs_curation",
+  "intro": "Cobîlea is a village in the Șoldănești district, in the north-east of Moldova. The old tree of Cobîlea is Stephen the Great's Oak, 7.7 metres round and 17 metres tall. Its age is given as about 700 years, by a 2012 survey. You can recognise it by the huge, whitewashed trunk right beside the little stone church of Cobîlea. The state has protected it.",
+  "meta_description": "The old tree of Cobîlea is Stephen the Great's Oak, 7.7 metres round and 17 metres tall. Its age is given as about 700 years, by a 2012 survey.",
+  "question_meta": "The old tree of Cobîlea is Stephen the Great's Oak, 7.7 metres round and 17 metres tall.",
+  "question_answer": "The old tree of Cobîlea is Stephen the Great's Oak, 7.7 metres round and 17 metres tall. Free, beside the church in the village.",
+  "question_context": "Lightning tore a limb off this oak and left a hole big enough to hide things in. People are said to have hidden the church's treasures inside when raiders came, and sealed it. Whether anything is still there nobody knows, because the hole has been filled. Legend says Stephen the Great beat the Tatars near here and had a church built beside the tree. At 7.66 metres round it is the thickest protected oak in Moldova, and its age is put at about 700 years. Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. The Botanical Garden in Chișinău went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. The ages come from that survey and are estimates.",
+  "faq": [
+    {
+      "q": "How old is Stephen the Great's Oak?",
+      "a": "About 700 years, by a 2012 survey."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.7 metres round and 17 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the church in the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cbq_001",
+      "name": "Stephen the Great's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 700 years, by a 2012 survey",
+      "age_min": 560,
+      "age_max": 840,
+      "girth_cm": 766,
+      "height_m": 17,
+      "age_basis": "source",
+      "location": {
+        "address": "Cobîlea, Moldova",
+        "latitude": 47.867392,
+        "longitude": 28.660559,
+        "neighbourhood": "Cobîlea"
+      },
+      "story": "Lightning tore a limb off this oak and left a hole big enough to hide things in. People are said to have hidden the church's treasures inside when raiders came, and sealed it. Whether anything is still there nobody knows, because the hole has been filled. Legend says Stephen the Great beat the Tatars near here and had a church built beside the tree. At 7.66 metres round it is the thickest protected oak in Moldova, and its age is put at about 700 years.",
+      "how_to_recognise": "You can recognise it by the huge, whitewashed trunk right beside the little stone church of Cobîlea.",
+      "access": "Free, beside the church in the village.",
+      "location_precision": "approximate",
+      "pin_source": "Published point beside the little church; the crowns run together there on Esri World Imagery of August 2019.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+        "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      },
+      "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+        "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf",
+        "https://www.moldpres.md/eng/tourism/discover-moldova-with-moldpres-in-cobalea-soldanesti-district-centuries-old-oak-little-church-with-roots-in-era-of-stephen-the-great"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stejar_Stefan_cel_Mare_Cobilea_Soldanesti_%286%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Alex Prodan md",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Stejar_Stefan_cel_Mare_Cobilea_Soldanesti_%286%29.jpg",
+        "status": "approved",
+        "width": 1440,
+        "height": 979,
+        "taken_month": 4
+      }
+    }
+  ]
+}

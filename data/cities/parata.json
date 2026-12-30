@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "ptq_001",
+  "oldest_tree_id": "ptq_001",
+  "city": "Pîrîta",
+  "country": "Moldova",
+  "status": "needs_curation",
+  "intro": "Pîrîta is a village on the left bank of the Dniester, in the Dubăsari district of Moldova. The old tree of Pîrîta is the Great Oak of Pîrîta, 6.8 metres round and 20 metres tall. Its age is given as about 300 years, by a 2012 survey. You can recognise it by the giant trunk with a white-painted foot, in a circle of grass beside the road.",
+  "meta_description": "The old tree of Pîrîta is the Great Oak of Pîrîta, 6.8 metres round and 20 metres tall. Its age is given as about 300 years, by a 2012 survey.",
+  "question_meta": "The old tree of Pîrîta is the Great Oak of Pîrîta, 6.8 metres round and 20 metres tall.",
+  "question_answer": "The old tree of Pîrîta is the Great Oak of Pîrîta, 6.8 metres round and 20 metres tall. Free, beside the road at the edge of the village.",
+  "question_context": "This trunk is 6.75 metres round, more than two metres thick, and somebody keeps the foot of it whitewashed. Only Stephen the Great's Oak in Cobîlea is known to be thicker among the protected oaks measured in 2012. It stands on its own patch of grass at the edge of Pîrîta, near the Dniester, and is put at about 300 years. Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. The Botanical Garden in Chișinău went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. The ages come from that survey and are estimates. Many of the protected trees have a low fence and a small sign, and a white-painted foot is a common sight. Several of the best stand alone in farmland.",
+  "faq": [
+    {
+      "q": "How old is the Great Oak of Pîrîta?",
+      "a": "About 300 years, by a 2012 survey."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.8 metres round and 20 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the road at the edge of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ptq_001",
+      "name": "The Great Oak of Pîrîta",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 300 years, by a 2012 survey",
+      "age_min": 240,
+      "age_max": 360,
+      "girth_cm": 675,
+      "height_m": 20,
+      "age_basis": "source",
+      "location": {
+        "address": "Pîrîta, Moldova",
+        "latitude": 47.11239,
+        "longitude": 29.11216,
+        "neighbourhood": "Pîrîta"
+      },
+      "story": "This trunk is 6.75 metres round, more than two metres thick, and somebody keeps the foot of it whitewashed. Only Stephen the Great's Oak in Cobîlea is known to be thicker among the protected oaks measured in 2012. It stands on its own patch of grass at the edge of Pîrîta, near the Dniester, and is put at about 300 years.",
+      "how_to_recognise": "You can recognise it by the giant trunk with a white-painted foot, in a circle of grass beside the road.",
+      "access": "Free, beside the road at the edge of the village.",
+      "location_precision": "confirmed",
+      "pin_source": "Average of the GPS of four photographs taken around the tree (Commons, June 2021), 32 metres from the published point.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+        "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      },
+      "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+        "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Panorama_cu_stejarul_din_s.Pirita.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Evghenii Pitica",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Panorama_cu_stejarul_din_s.Pirita.jpg",
+        "status": "approved",
+        "width": 4208,
+        "height": 2368,
+        "taken_month": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "hero_tree_id": "pvq_001",
+  "oldest_tree_id": "pvq_001",
+  "city": "Păulești",
+  "country": "Moldova",
+  "status": "needs_curation",
+  "intro": "Păulești is a village in the Călărași district, in the wooded middle of Moldova. The old tree of Păulești is the Manor Plane of Păulești. It stands on the old manor grounds south of the village. The state has protected it. A landowner's garden once lay around this plane. The manor belonged to Dinu Russo, and close by stand old Scots pines known as the sundial.",
+  "meta_description": "The old tree of Păulești is the Manor Plane of Păulești.",
+  "question_meta": "The old tree of Păulești is the Manor Plane of Păulești.",
+  "question_answer": "The old tree of Păulești is the Manor Plane of Păulești. On the grounds of the former manor, beside a dirt path.",
+  "question_context": "A landowner's garden once lay around this plane. The manor belonged to Dinu Russo, and close by stand old Scots pines known as the sundial. The plane leans its lowest branches over the path. It is one of only two planes on Moldova's list of protected trees. Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. The Botanical Garden in Chișinău went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. The ages come from that survey and are estimates. Many of the protected trees have a low fence and a small sign, and a white-painted foot is a common sight. Several of the best stand alone in farmland.",
+  "faq": [
+    {
+      "q": "How old is the Manor Plane of Păulești?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On the grounds of the former manor, beside a dirt path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pvq_001",
+      "name": "The Manor Plane of Păulești",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Păulești, Moldova",
+        "latitude": 47.256527,
+        "longitude": 28.384683,
+        "neighbourhood": "Păulești"
+      },
+      "story": "A landowner's garden once lay around this plane. The manor belonged to Dinu Russo, and close by stand old Scots pines known as the sundial. The plane leans its lowest branches over the path. It is one of only two planes on Moldova's list of protected trees.",
+      "how_to_recognise": "You can recognise it by the massive, dark trunk and pale upper branches beside the path. It stands on the old manor grounds south of the village.",
+      "access": "On the grounds of the former manor, beside a dirt path.",
+      "location_precision": "confirmed",
+      "pin_source": "Published point, on a single wide crown on Esri World Imagery of May 2014, 30 metres from the GPS of photographs of the tree (Commons, May 2017).",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+        "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      },
+      "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/MD.CL.P%C4%83ule%C8%99ti_-_Platanus_%C3%97_hispanica_-_may_2017_-_03.jpg",
+        "license": "CC0",
+        "attribution": "Gikü",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.CL.P%C4%83ule%C8%99ti_-_Platanus_%C3%97_hispanica_-_may_2017_-_03.jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 4912,
+        "taken_month": 5
+      }
+    }
+  ]
+}

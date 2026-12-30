@@ -1,0 +1,62 @@
+{
+  "hero_tree_id": "dqq_001",
+  "oldest_tree_id": "dqq_001",
+  "city": "Dondușeni",
+  "country": "Moldova",
+  "status": "needs_curation",
+  "intro": "Dondușeni is a town in the north of Moldova. The old tree of Dondușeni is the Roadside Oak of Dondușeni. You can recognise it by its round crown right beside the road, on the corner of a side road. The state has protected it. The road from Dondușeni to Plop runs right past the trunk of this oak. It stands two kilometres outside the town, where a side road turns off.",
+  "meta_description": "The old tree of Dondușeni is the Roadside Oak of Dondușeni.",
+  "question_meta": "The old tree of Dondușeni is the Roadside Oak of Dondușeni.",
+  "question_answer": "The old tree of Dondușeni is the Roadside Oak of Dondușeni. Free, beside the road. Mind the traffic.",
+  "question_context": "The road from Dondușeni to Plop runs right past the trunk of this oak. It stands two kilometres outside the town, where a side road turns off. The state has protected it, and the survey printed in 2015 found it healthy. Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. The Botanical Garden in Chișinău went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. The ages come from that survey and are estimates. Many of the protected trees have a low fence and a small sign, and a white-painted foot is a common sight. Several of the best stand alone in farmland.",
+  "faq": [
+    {
+      "q": "How old is the Roadside Oak of Dondușeni?",
+      "a": "No age is on record for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the road. Mind the traffic."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dqq_001",
+      "name": "The Roadside Oak of Dondușeni",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Dondușeni, Moldova",
+        "latitude": 48.248912,
+        "longitude": 27.634783,
+        "neighbourhood": "Dondușeni"
+      },
+      "story": "The road from Dondușeni to Plop runs right past the trunk of this oak. It stands two kilometres outside the town, where a side road turns off. The state has protected it, and the survey printed in 2015 found it healthy.",
+      "how_to_recognise": "You can recognise it by its round crown right beside the road, on the corner of a side road.",
+      "access": "Free, beside the road. Mind the traffic.",
+      "location_precision": "confirmed",
+      "pin_source": "Published point, on a single crown at the junction on Esri World Imagery of May 2023.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+        "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      },
+      "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/MD.DN.Dondu%C8%99eni_-_stejar_pedunculat_pe_traseul_Dondu%C8%99eni-Plop_-_apr_2018_-_08.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Eco FM Moldova",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.DN.Dondu%C8%99eni_-_stejar_pedunculat_pe_traseul_Dondu%C8%99eni-Plop_-_apr_2018_-_08.jpg",
+        "status": "approved",
+        "width": 4912,
+        "height": 3264,
+        "taken_month": 4
+      }
+    }
+  ]
+}

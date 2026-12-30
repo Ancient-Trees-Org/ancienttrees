@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-30 session with Hidde: Moldova opens, 14 trees in 10 places
+
+- **What changed in the product:** the app has its first trees in Moldova, the third country of the plan Hidde said yes to today. Stephen the Great's Oak in Cobîlea, 7.66 metres round with a legend of church treasure in the hollow; the Schinoasa Oak in the capital, 32 metres wide; the Great Oak of Pîrîta, 6.75 metres round; Old Man Andrei's Oak alone in a field. Twelve of the fourteen carry a photograph. App first, no web pages.
+- **Where they come from:** the 1998 law that protects 433 trees, and two surveys by the Botanical Garden with girth, height, crown and age, found as scans in the Internet Archive.
+- **Not certain:** the sizes are from 2011 and 2012. The pins in Cobîlea, Nisporeni and Durlești are approximate.
+- **Left over:** the other sites, with their health and point where there is one, in data/leads/_moldova-register.json.
+- **Cost:** about 170k tokens, 12k a tree.
+
 ## 2026-12-30 session with Hidde: North Macedonia opens, 18 trees in 12 places
 
 - **What changed in the product:** the app has its first trees in North Macedonia, the second country of the plan Hidde said yes to today. Seven planes in Ohrid within two kilometres, led by the one Saint Clement is said to have planted; the Plane of Teovo, 7.56 metres round with benches around it; the oak of Krivogaštani where ten pairs of herons nest; a mulberry that lay down in a monastery yard and still bears fruit. Six carry a photograph. App first, no web pages.

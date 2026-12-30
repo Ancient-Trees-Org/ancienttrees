@@ -1500,6 +1500,12 @@
    "country": "North Macedonia",
    "status": "found",
    "note": "Lists of natural rarities and natural monuments, about 30 sites with trees, read on Macedonian Wikipedia (facts only). State studies of 2021 give girth, height and an age from a core. RUN 2026-12-30: 18 trees in 12 places, app first; 14 leads without a pin in data/leads/_north-macedonia-register.json."
+  },
+  {
+   "place": "Moldova",
+   "country": "Moldova",
+   "status": "found",
+   "note": "Law 1538 of 1998, annex 3: 433 trees at 158 sites, 77 of them gone by 2015. Read through Romanian Wikipedia; Wikidata has 92 points and 55 photographs; the Botanical Garden surveys of 2011 and 2012 (Internet Archive) give girth, height, crown and age for about 25. RUN 2026-12-30: 14 trees in 10 places, app first; the rest in data/leads/_moldova-register.json."
   }
  ],
  "out_of_focus": {

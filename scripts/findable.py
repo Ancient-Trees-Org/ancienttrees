@@ -207,6 +207,7 @@ OWN_RESEARCH_PAUSED = True
 # Albania from its state list, 2026-12-30 (Hidde: "Ja, begin met Albanië"), done and
 # closed the same day: 29 trees.
 # North Macedonia, from the same plan, 2026-12-30, done and closed the same day: 18 trees.
+# Moldova, from the same plan, 2026-12-30, done and closed the same day: 14 trees.
 RESEARCH_OPEN_COUNTRIES = {"Poland"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"

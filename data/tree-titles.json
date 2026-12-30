@@ -5585,6 +5585,17 @@
 "ja": "Baldersnäsの大ニレ",
 "ko": "Baldersnäs의 큰 느릅나무"
 },
+"bdq_001": {
+"en": "The Field Oak of Boldurești",
+"nl": "De veldeik van Boldurești",
+"de": "Die Feldeiche von Boldurești",
+"fr": "Le chêne des champs de Boldurești",
+"es": "El roble del campo de Boldurești",
+"it": "La quercia dei campi di Boldurești",
+"pt": "O carvalho do campo de Boldurești",
+"ja": "ボルドゥレシュティの畑のオーク",
+"ko": "볼두레슈티 들판의 참나무"
+},
 "bdr_001": {
 "en": "The Dwarf Oak of Bodrovo",
 "nl": "De dwergeik van Bodrovo",
@@ -12999,6 +13010,17 @@
 "ja": "キャッスルボロのベンチのセコイア",
 "ko": "캐슬버러 벤치 세쿼이아"
 },
+"cbq_001": {
+"en": "Stephen the Great's Oak",
+"nl": "De eik van Stefan de Grote",
+"de": "Die Eiche Stefans des Großen",
+"fr": "Le chêne d'Étienne le Grand",
+"es": "El roble de Esteban el Grande",
+"it": "La quercia di Stefano il Grande",
+"pt": "O carvalho de Estêvão, o Grande",
+"ja": "シュテファン大公のオーク",
+"ko": "슈테판 대공의 참나무"
+},
 "cbr_001": {
 "en": "The Bunya Pine of the Arcos do Jardim",
 "nl": "De bunya-araucaria van de Arcos do Jardim",
@@ -19599,6 +19621,17 @@
 "ja": "ハイス・ファン・ヘイン庭園の斑入りのカエデ",
 "ko": "하위스 판 헤인 정원 얼룩무늬 단풍나무"
 },
+"dqq_001": {
+"en": "The Roadside Oak of Dondușeni",
+"nl": "De wegeik van Dondușeni",
+"de": "Die Straßeneiche von Dondușeni",
+"fr": "Le chêne du bord de route de Dondușeni",
+"es": "El roble de la carretera de Dondușeni",
+"it": "La quercia lungo la strada di Dondușeni",
+"pt": "O carvalho da estrada de Dondușeni",
+"ja": "ドンドゥシェニの道端のオーク",
+"ko": "돈두셰니 길가의 참나무"
+},
 "drb_001": {
 "en": "The Banyan of Durban Botanic Gardens",
 "nl": "De banyan van de botanische tuin van Durban",
@@ -25395,6 +25428,17 @@
 "pt": "O ginkgo de Hamel em Byeongyeong",
 "ja": "兵営のハメルのイチョウ",
 "ko": "병영 하멜 은행나무"
+},
+"gjq_001": {
+"en": "Old Man Andrei's Oak",
+"nl": "De eik van de oude Andrei",
+"de": "Die Eiche des alten Andrei",
+"fr": "Le chêne du vieil Andrei",
+"es": "El roble del viejo Andrei",
+"it": "La quercia del vecchio Andrei",
+"pt": "O carvalho do velho Andrei",
+"ja": "アンドレイじいさんのオーク",
+"ko": "안드레이 할아버지의 참나무"
 },
 "gjr_001": {
 "en": "The Church Oak of Gjinar",
@@ -34240,6 +34284,61 @@
 "ja": "キンタイの大きなベイスギ",
 "ko": "킨타이의 큰 서양붉은삼나무"
 },
+"kiq_001": {
+"en": "The Schinoasa Oak",
+"nl": "De eik van Schinoasa",
+"de": "Die Eiche von Schinoasa",
+"fr": "Le chêne de Schinoasa",
+"es": "El roble de Schinoasa",
+"it": "La quercia di Schinoasa",
+"pt": "O carvalho de Schinoasa",
+"ja": "スキノアサのオーク",
+"ko": "스키노아사의 참나무"
+},
+"kiq_002": {
+"en": "The Oak of Valea Greacă",
+"nl": "De eik van Valea Greacă",
+"de": "Die Eiche von Valea Greacă",
+"fr": "Le chêne de Valea Greacă",
+"es": "El roble de Valea Greacă",
+"it": "La quercia di Valea Greacă",
+"pt": "O carvalho de Valea Greacă",
+"ja": "ヴァレア・グレアカのオーク",
+"ko": "발레아 그레아카의 참나무"
+},
+"kiq_003": {
+"en": "The Dendrarium Oak",
+"nl": "De eik van het dendrarium",
+"de": "Die Eiche im Dendrarium",
+"fr": "Le chêne du dendrarium",
+"es": "El roble del dendrario",
+"it": "La quercia del dendrario",
+"pt": "O carvalho do dendrário",
+"ja": "樹木園のオーク",
+"ko": "수목원의 참나무"
+},
+"kiq_004": {
+"en": "The Parliament Plane",
+"nl": "De plataan van het parlement",
+"de": "Die Parlamentsplatane",
+"fr": "Le platane du Parlement",
+"es": "El plátano del Parlamento",
+"it": "Il platano del Parlamento",
+"pt": "O plátano do Parlamento",
+"ja": "議会のプラタナス",
+"ko": "의회의 플라타너스"
+},
+"kiq_005": {
+"en": "The Hollow Pear of Durlești",
+"nl": "De holle peer van Durlești",
+"de": "Der hohle Birnbaum von Durlești",
+"fr": "Le poirier creux de Durlești",
+"es": "El peral hueco de Durlești",
+"it": "Il pero cavo di Durlești",
+"pt": "A pereira oca de Durlești",
+"ja": "ドゥルレシュティの空洞のナシ",
+"ko": "두를레슈티의 속 빈 배나무"
+},
 "kis_001": {
 "en": "The Kapok of the Kisantu Botanic Garden",
 "nl": "De kapokboom van de Botanische Tuin van Kisantu",
@@ -39530,6 +39629,17 @@
 "pt": "O plátano da Place Saint-Seurin",
 "ja": "サン・スラン広場のプラタナス",
 "ko": "생쇠랭 광장 플라타너스"
+},
+"lpq_001": {
+"en": "The Park Oak of Lipcani",
+"nl": "De parkeik van Lipcani",
+"de": "Die Parkeiche von Lipcani",
+"fr": "Le chêne du parc de Lipcani",
+"es": "El roble del parque de Lipcani",
+"it": "La quercia del parco di Lipcani",
+"pt": "O carvalho do parque de Lipcani",
+"ja": "リプカニの公園のオーク",
+"ko": "립카니 공원의 참나무"
 },
 "lpr_001": {
 "en": "The Saman of Habitation Ceron",
@@ -49396,6 +49506,17 @@
 "ko": "시오바라의 거꾸로 삼나무",
 "ja": "塩原八幡宮の逆杉"
 },
+"nsq_001": {
+"en": "The Service Tree of Nisporeni",
+"nl": "De peerlijsterbes van Nisporeni",
+"de": "Der Speierling von Nisporeni",
+"fr": "Le cormier de Nisporeni",
+"es": "El jerbo de Nisporeni",
+"it": "Il sorbo di Nisporeni",
+"pt": "A sorveira de Nisporeni",
+"ja": "ニスポレニのナナカマド",
+"ko": "니스포레니의 마가목"
+},
 "nsr_001": {
 "en": "The Milk Ginkgo of Ichosan Shrine",
 "nl": "De melkginkgo van het Ichosan-heiligdom",
@@ -57569,6 +57690,17 @@
 "ja": "ポータムナ城のイチイ",
 "ko": "포텀나 성 주목"
 },
+"ptq_001": {
+"en": "The Great Oak of Pîrîta",
+"nl": "De grote eik van Pîrîta",
+"de": "Die große Eiche von Pîrîta",
+"fr": "Le grand chêne de Pîrîta",
+"es": "El gran roble de Pîrîta",
+"it": "La grande quercia di Pîrîta",
+"pt": "O grande carvalho de Pîrîta",
+"ja": "プルタの大オーク",
+"ko": "프르타의 큰 참나무"
+},
 "ptr_001": {
 "en": "The Wonderboom",
 "nl": "De Wonderboom",
@@ -57821,6 +57953,17 @@
 "pt": "O plátano-americano de Betsey Williams",
 "ja": "ベッツィー・ウィリアムズのアメリカスズカケノキ",
 "ko": "벳시 윌리엄스의 양버즘나무"
+},
+"pvq_001": {
+"en": "The Manor Plane of Păulești",
+"nl": "De landgoedplataan van Păulești",
+"de": "Die Gutsplatane von Păulești",
+"fr": "Le platane du manoir de Păulești",
+"es": "El plátano de la casona de Păulești",
+"it": "Il platano della tenuta di Păulești",
+"pt": "O plátano do solar de Păulești",
+"ja": "パウレシュティの館のプラタナス",
+"ko": "퍼울레슈티 저택의 플라타너스"
 },
 "pvz_001": {
 "en": "The Oak of Draganska",
@@ -78169,6 +78312,17 @@
 "pt": "O carvalho Bartek (Dąb Bartek)",
 "ja": "バルテクのオーク",
 "ko": "바르테크 참나무"
+},
+"zhq_001": {
+"en": "The Hilltop Oak of Zahorna",
+"nl": "De heuveleik van Zahorna",
+"de": "Die Hügeleiche von Zahorna",
+"fr": "Le chêne de la colline de Zahorna",
+"es": "El roble de la colina de Zahorna",
+"it": "La quercia della collina di Zahorna",
+"pt": "O carvalho da colina de Zahorna",
+"ja": "ザホルナの丘のオーク",
+"ko": "자호르나 언덕의 참나무"
 },
 "zil_001": {
 "en": "The Plane Tree of Budatín Park",

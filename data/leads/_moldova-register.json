@@ -1,0 +1,1641 @@
+{
+ "country": "Moldova",
+ "note": "What the run of 2026-12-30 left out. 158 protected sites in law 1538 of 1998.",
+ "leads": [
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Hîrbovăț, Hîrbovăț, parcela 28 Gospodăria Silvică de Stat Bender",
+   "wikidata": "Q28919664",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Hîrbovăț, subparcela 59L (lângă Hîrbovăț) Întreprinderea silvică Tighina",
+   "wikidata": "Q28919666",
+   "status": "lead",
+   "health": [
+    "2 sănătoase",
+    "7 puternic afectate",
+    "8 afectate"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Hîrbovăț, Hîrbovăț, parcela 28, subparcela 24 Gospodăria Silvică de Stat Bender",
+   "wikidata": "Q28919668",
+   "status": "lead",
+   "health": [
+    "6 afectate"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Hîrbovăț, subparcela 2C (lângă Gura Bîcului) Întreprinderea silvică Tighina",
+   "wikidata": "Q28919670",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "4 sănătoase"
+   ],
+   "latitude": 46.947777777,
+   "longitude": 29.411944444,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Hîrbovăț, subparcela 2H (lângă Gura Bîcului) Întreprinderea silvică Tighina",
+   "wikidata": "Q28919672",
+   "status": "lead",
+   "health": [
+    "3 sănătoase"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Hîrbovăț, subparcela 2K (lângă Gura Bîcului) Întreprinderea silvică Tighina",
+   "wikidata": "Q28919675",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 46.945555555,
+   "longitude": 29.411111111,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Anenii Noi, Flămînda, parcela 49, subparcelele 1, 4 Gospodăria Silvică de Stat Chișinău",
+   "wikidata": "Q28919676",
+   "status": "lead",
+   "health": [
+    "2 afectate"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Hîrbovăț, subparcela 107A (lângă Hîrbovăț) Întreprinderea silvică Tighina",
+   "wikidata": "Q28919677",
+   "status": "lead",
+   "health": [
+    "4 afectate",
+    "8 sănătoase"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Anenii Noi, Flămînda, parcela 50, subparcela 1 Întreprinderea silvică Tighina",
+   "wikidata": "Q28919679",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Anenii Noi, Flămînda, parcela 53, subparcela 4 Întreprinderea silvică Tighina",
+   "wikidata": "Q28919680",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Briceni, Caracușeni, parcela 2, subparcela 39 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919681",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Briceni, trupul de pădure Caracușeni, curtea cantonului din subparcela 70C (lângă Caracușenii Vechi) Întreprinderea ",
+   "wikidata": "Q28919682",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "2 sănătoase"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Briceni, Trestieni, parcela 57, subparcela 7 Întreprinderea silvică Edineț",
+   "wikidata": "Q28919683",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Briceni, Trestieni, parcela 58, subparcela 7 Întreprinderea silvică Edineț",
+   "wikidata": "Q28919684",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Briceni, Caracușeni, parcela 39, subparcela 9 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919685",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Păr pădureț Pyrus pyraster | ocolul silvic Briceni, trupul de pădure Caracușeni, subparcela 70C, în curtea cantonului (lângă Caracușenii Vechi) Întreprinderea ",
+   "wikidata": "Q28919686",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 48.27856,
+   "longitude": 27.019698,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Briceni, trupul de pădure Rosoșeni, subparcela 19C (lângă Cotiujeni) Întreprinderea silvică Edineț",
+   "wikidata": "Q28919687",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Briceni, Rosoșeni, parcela 11, subparcela 5 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919690",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Briceni, Rosoșeni, parcela 11, subparcela 8 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919691",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Lipcani, trupul de pădure Lipcani, subparcela 19A (lângă Lipcani) Întreprinderea silvică Edineț",
+   "wikidata": "Q28919693",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 48.296111111,
+   "longitude": 26.838333333,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Lipcani, trupul de pădure Larga, subparcela 32F (lângă Slobozia-Șirăuți) Întreprinderea silvică Edineț",
+   "wikidata": "Q28919694",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 48.223055555,
+   "longitude": 26.871666666,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Rașcov, parcela 7, subparcela 5 (lângă Constantinovca, comuna Valea Adîncă) Întreprinderea silvică Rîbnița",
+   "wikidata": "Q28919697",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 47.996,
+   "longitude": 28.8697,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Rașcov, parcela 18, subparcela 10 (lângă Caterinovca) Întreprinderea silvică Rîbnița",
+   "wikidata": "Q28919699",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "1 sănătos"
+   ],
+   "latitude": 47.9574,
+   "longitude": 28.8955,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Cuhurești, Cuhurești, parcela 16, subparcela 4 Gospodăria Silvică de Stat Soroca",
+   "wikidata": "Q28919723",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați „Doi frați” Quercus robur | ocolul silvic Rașcov, trupul de pădure Bugornea, parcela 8, subparcela 27 (lângă Constantinovca, comuna Valea Adîncă) Întreprinder",
+   "wikidata": "Q28919724",
+   "status": "lead",
+   "health": [
+    "2 afectate"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | satul Cuhurești Școala tehnică profesională din Cuhurești",
+   "wikidata": "Q28919725",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Păr pădureț Pyrus pyraster | ocolul silvic Rașcov, Bugornea, parcela 7, subparcela 33 Gospodăria Silvică de Stat Rîbnița",
+   "wikidata": "Q28919726",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Plopi cenușii Populus × canescens | orașul Camenca, str. Lenin 126 Secția Raională de Gospodărire Comunală Camenca",
+   "wikidata": "Q28919729",
+   "status": "lead",
+   "health": [
+    "10 doborâte sau uscate"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Plop alb Populus alba | satul Cania, str. Iuri Gagarin Primăria satului Cania",
+   "wikidata": "Q28919730",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 46.275607,
+   "longitude": 28.226251,
+   "reason": "White poplar in Cania, photograph of 2018, no clear crown at the point on the aerial of 2022."
+  },
+  {
+   "name": "Gorun Quercus petraea | ocolul silvic Bravicea, Bravicea, parcela 57, subparcela 14 Gospodăria Silvică de Stat Călărași",
+   "wikidata": "Q28919731",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Gorun Quercus petraea | ocolul silvic Bravicea, Bravicea, parcela 69, subparcela 4 Gospodăria Silvică de Stat Călărași",
+   "wikidata": "Q28919732",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Fag Fagus sylvatica | ocolul silvic Bravicea, trupul de pădure Bravicea, subparcela 117B, la est de Bravicea Întreprinderea silvică Călărași",
+   "wikidata": "Q28919733",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.35,
+   "longitude": 28.468611111,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Frasin Fraxinus excelsior | satul Vărzăreștii Noi, pe teritoriul fostei biserici Primăria satului Vărzăreștii Noi",
+   "wikidata": "Q28919735",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.23,
+   "longitude": 28.448611111,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Hîrjauca, Hîrjauca-Sipoteni, parcela 36, subparcela 2 Gospodăria Silvică de Stat Călărași",
+   "wikidata": "Q28919736",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Fag Fagus sylvatica | ocolul silvic Hîrjauca, subparcela 42B, la est de Hîrjauca, în apropiere de mănăstirea Hîrjauca Întreprinderea silvică Călărași",
+   "wikidata": "Q28919738",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 47.316944444,
+   "longitude": 28.233333333,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | lângă satul Hîrbovăț Școala-internat Hîrbovăț",
+   "wikidata": "Q28919739",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Fagi Fagus sylvatica | ocolul silvic Hîrjauca, subparcela 42B, la est de Hîrjauca, în apropiere de mănăstirea Hîrjauca Întreprinderea silvică Călărași",
+   "wikidata": "Q28919741",
+   "status": "lead",
+   "health": [
+    "2 puternic afectate",
+    "22 sănătoase",
+    "9 doborâte sau uscate"
+   ],
+   "latitude": 47.3165,
+   "longitude": 28.23275,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Paltin de câmp Acer platanoides | ocolul silvic Hîrjauca, subparcela 42A, la est de Hîrjauca, în apropiere de Mănăstirea Hîrjauca Întreprinderea silvică Călărași",
+   "wikidata": "Q28919742",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.317222222,
+   "longitude": 28.23375,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Gorun Quercus petraea | ocolul silvic Hîrjauca, trupul de pădure Slobozia-Hoginești, subparcela 108E, la sud de Hoginești Întreprinderea silvică Călărași",
+   "wikidata": "Q28919743",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Pini de pădure Pinus sylvestris | pe teritoriul fostului conac moșieresc, la sud de satul Păulești Primăria satului Păulești",
+   "wikidata": "Q28919745",
+   "status": "lead",
+   "health": [
+    "10 afectate",
+    "10 puternic afectate",
+    "4 doborâte sau uscate"
+   ],
+   "latitude": 47.256789,
+   "longitude": 28.384978,
+   "reason": "The 24 pines called the sundial, beside the Manor Plane of Păulești; 4 fallen, 10 badly affected in 2015."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | în câmp, lângă satul Hîrbovăț Societatea pe Acțiuni „Hîrjauca”",
+   "wikidata": "Q28919747",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | în câmp, lângă satul Hîrbovăț Societatea pe Acțiuni „Hîrjauca”",
+   "wikidata": "Q28919749",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "1 puternic afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Moscovei, subparcelele 6I, 6K, 6L, la vest de Cîietu Întreprinderea silvică Cahul",
+   "wikidata": "Q28919750",
+   "status": "lead",
+   "health": [
+    "10 doborâte sau uscate",
+    "15 afectate",
+    "7 sănătoase"
+   ],
+   "latitude": 46.135833333,
+   "longitude": 28.449722222,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Criuleni, trupul de pădure Galoci, subparcela 40V, la sud-vest de Cruglic Întreprinderea silvică Chișinău",
+   "wikidata": "Q28919751",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.184722222,
+   "longitude": 28.994166666,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Criuleni, subparcela 43C, la sud de Cruglic Întreprinderea silvică Chișinău",
+   "wikidata": "Q28919752",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat",
+    "2 puternic afectate",
+    "2 sănătoase",
+    "4 afectate"
+   ],
+   "latitude": 47.189722222,
+   "longitude": 29.013055555,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Plopi de Canada Populus canadensis | pe marginea autostrăzii Chișinău – Orhei, lângă satul Măgdăcești Ministerul Infrastructurii și Dezvoltării Regionale",
+   "wikidata": "Q28919753",
+   "status": "lead",
+   "health": [
+    "7 puternic afectate"
+   ],
+   "latitude": 47.142069,
+   "longitude": 28.836404,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Aluni turcești Corylus maxima | pe teritoriul taberei de odihnă „Poienița însorită”, la sud de Drochia Primăria orașului Drochia",
+   "wikidata": "Q28919756",
+   "status": "lead",
+   "health": [
+    "5 sănătoase"
+   ],
+   "latitude": 48.006666666,
+   "longitude": 27.811111111,
+   "reason": "Turkish hazels, 313 cm, in a children's holiday camp."
+  },
+  {
+   "name": "Pin moale Pinus strobus | pe teritoriul taberei de odihnă „Poienița însorită”, la sud de Drochia Primăria orașului Drochia",
+   "wikidata": "Q28919757",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 48.006861111,
+   "longitude": 27.811416666,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Grigoriopol, Pîrîta, parcela 25, subparcela 26 Gospodăria Silvică de Stat Bender",
+   "wikidata": "Q28919758",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 47.102777777,
+   "longitude": 29.129166666,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | trupul de pădure Coșnița, în apropierea podului de la Vadul lui Vodă, la vest de Pîrîta Primăria satului Pîrîta",
+   "wikidata": "Q28919760",
+   "status": "lead",
+   "health": [
+    "4 puternic afectate",
+    "5 sănătoase",
+    "6 afectate"
+   ],
+   "latitude": 47.100279,
+   "longitude": 29.100477,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Edineț, Volodeni, parcela 40, subparcela 10 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919762",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Edineț, Volodeni, parcela 40, subparcela 18 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919763",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Edineț, Tîrnova, parcela 7, subparcela 2 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919764",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Edineț, Tîrnova, parcela 5, subparcela 11 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919766",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Edineț, rezervația peisagistică Fetești, subparcela 33D, la nord-est de Fetești Întreprinderea silvică Edineț",
+   "wikidata": "Q28919767",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 48.177222222,
+   "longitude": 27.124444444,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Fălești, Caiuceni – Nagornoe, parcela 38, subparcela 2, lângă canton Gospodăria Silvică de Stat Glodeni",
+   "wikidata": "Q28919769",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "1 doborât sau uscat"
+   ],
+   "latitude": 47.505833333,
+   "longitude": 27.605555555,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Florești, subparcela 12G, partea superioară a unui versant cu expoziție estică, la vest de Ciutulești Întreprinderea",
+   "wikidata": "Q28919770",
+   "status": "lead",
+   "health": [
+    "5 afectate"
+   ],
+   "latitude": 47.7575,
+   "longitude": 28.339166666,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Glodeni, subparcela 34B, la nord-vest de Hîjdieni Întreprinderea silvică Glodeni",
+   "wikidata": "Q28919772",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "2 puternic afectate",
+    "4 sănătoase"
+   ],
+   "latitude": 47.789444444,
+   "longitude": 27.420277777,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Păr pădureț Pyrus pyraster | ocolul silvic Glodeni, subparcela 34B, la nord-vest de Hîjdieni Întreprinderea silvică Glodeni",
+   "wikidata": "Q28919773",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": 47.787538,
+   "longitude": 27.426263,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | rezervația „Pădurea Domnească”, subparcela 19H, la vest de Balatina Rezervația „Pădurea Domnească”",
+   "wikidata": "Q28919774",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.687777777,
+   "longitude": 27.289444444,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Grigoriopol, Cernița, parcela 44, subparcela 9 Gospodăria Silvică de Stat Bender",
+   "wikidata": "Q28919776",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Logănești, subparcela 43S, la vest de Logănești Întreprinderea silvică Hîncești",
+   "wikidata": "Q28919777",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 46.880054,
+   "longitude": 28.51787,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | orașul Leova, str. Gorki 5 Primăria orașului Leova",
+   "wikidata": "Q28919778",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 46.478977,
+   "longitude": 28.25155,
+   "reason": "Leova, 390 cm, about 230 years, a clear crown on the aerial; Gorki street 5, not known whether it can be seen from the street."
+  },
+  {
+   "name": "Fag Fagus sylvatica | ocolul silvic Iurceni, Cobac, parcela 5, subparcela 3 Gospodăria Silvică de Stat Nisporeni",
+   "wikidata": "Q28919779",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Păruceni, subparcela 26N, la sud de Păruceni Întreprinderea silvică Nisporeni",
+   "wikidata": "Q28919780",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Ocnița, Lipnic, parcela 21, subparcela 43 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919783",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Ocnița, Lipnic, parcela 22, subparcela 31 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919784",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Ocnița, trupul de pădure „Împărăteasa”, subparcela 57K, la nord de Dîngeni Întreprinderea silvică Edineț",
+   "wikidata": "Q28919785",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "1 puternic afectat"
+   ],
+   "latitude": 48.363333333,
+   "longitude": 27.486666666,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Ocnița, Lipnic, parcela 23, subparcela 52 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919786",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Ocnița, Lipnic, parcela 23, subparcela 55 Gospodăria Silvică de Stat Edineț",
+   "wikidata": "Q28919787",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Otaci, subparcela 38K, la est de Călărașeuca Întreprinderea silvică Edineț",
+   "wikidata": "Q28919788",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 48.405833333,
+   "longitude": 27.826944444,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Otaci, subparcela 65C, curtea cantonului, la sud-vest de Arionești Întreprinderea silvică Edineț",
+   "wikidata": "Q28919789",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat",
+    "1 sănătos"
+   ],
+   "latitude": 48.335,
+   "longitude": 27.802777777,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | pe malurile pârâului de lângă mănăstirea Curchi Primăria comunei Vatici",
+   "wikidata": "Q28919790",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "2 sănătoase"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Vatici, Curchi, parcela 26, subparcela 7 Gospodăria Silvică de Stat Orhei",
+   "wikidata": "Q28919792",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | satul Curchi, pe teritoriul mănăstirii Curchi Primăria comunei Vatici",
+   "wikidata": "Q28919793",
+   "status": "lead",
+   "health": [
+    "1 afectat",
+    "2 sănătoase"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | satul Pripiceni-Curchi, în curtea lui Ion Țurcanu Primăria satului Pripiceni-Curchi",
+   "wikidata": "Q28919794",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 47.683333333,
+   "longitude": 28.780333333,
+   "reason": "486 cm, about 250 years; in a private yard."
+  },
+  {
+   "name": "Stejar pedunculat „Patru frați” Quercus robur | ocolul silvic Rîșcani, trupul de pădure Petrușeni, subparcela 38A, la est de Păscăuți Întreprinderea silvică Glodeni",
+   "wikidata": "Q28919795",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 47.834245,
+   "longitude": 27.297573,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați (Stejarii lui Petru) Quercus robur | ocolul silvic Rîșcani, trupul de pădure Petrușeni, subparcela 41F, la sud de Păscăuți Întreprinderea silvică Glodeni",
+   "wikidata": "Q28919796",
+   "status": "lead",
+   "health": [
+    "3 afectate"
+   ],
+   "latitude": 47.834518,
+   "longitude": 27.31658,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | „silvoparcul” Chițcani, parcela 22, subparcela 20, la nord de Merenești Silvoparcul Chițcani",
+   "wikidata": "Q28919797",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": 46.773611111,
+   "longitude": 29.53,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Copanca, Chițcani, parcela 28, subparcela 3 Gospodăria Silvică de Stat Bender",
+   "wikidata": "Q28919800",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Copanca, Gradiște, parcela 39, subparcela 11 Gospodăria Silvică de Stat Bender",
+   "wikidata": "Q28919801",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | „silvoparcul” Chițcani, la vest de Merenești Silvoparcul Chițcani",
+   "wikidata": "Q28919802",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat",
+    "4 afectate",
+    "9 puternic afectate"
+   ],
+   "latitude": 46.77375,
+   "longitude": 29.528083333,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Plop alb Populus alba | ocolul silvic Copanca, Hagimus, parcela 1, subparcela 3 Gospodăria Silvică de Stat Bender",
+   "wikidata": "Q28919804",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | lângă fostul complex de sere din satul Chițcani Primăria satului Chițcani",
+   "wikidata": "Q28919805",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 46.775194444,
+   "longitude": 29.622972222,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Soroca, Cosăuți, parcela 7, subparcela 16 Gospodăria Silvică de Stat Soroca",
+   "wikidata": "Q28919806",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Soroca, Cosăuți, parcela 8, subparcela 12 Gospodăria Silvică de Stat Soroca",
+   "wikidata": "Q28919807",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Goruni Quercus petraea | ocolul silvic Căpriana, subparcela 45F, la est de Căpriana Întreprinderea silvică Strășeni",
+   "wikidata": "Q28919808",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat",
+    "2 afectate",
+    "2 sănătoase"
+   ],
+   "latitude": 47.119542,
+   "longitude": 28.526567,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | pe un teren agricol înconjurat de păduri, la 2&nbsp;km de Micăuți Primăria comunei Micăuți",
+   "wikidata": "Q28919809",
+   "status": "lead",
+   "health": [
+    "3 sănătoase"
+   ],
+   "latitude": 47.17,
+   "longitude": 28.725611111,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Fag Fagus sylvatica | ocolul silvic Căpriana, Căpriana, parcela 17, subparcela 47 Gospodăria Silvică de Stat Strășeni",
+   "wikidata": "Q28919810",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": 47.106757,
+   "longitude": 28.484982,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Strășeni, partea inferioară a unui versant din subparcela 10K, la nord-vest de Scoreni Întreprinderea silvică Strășe",
+   "wikidata": "Q28919812",
+   "status": "lead",
+   "health": [
+    "5 afectate",
+    "5 sănătoase"
+   ],
+   "latitude": 47.093974,
+   "longitude": 28.560851,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Strășeni, într-o depresiune din subparcela 12J, la nord-vest de Scoreni Întreprinderea silvică Strășeni",
+   "wikidata": "Q28919813",
+   "status": "lead",
+   "health": [
+    "2 afectate"
+   ],
+   "latitude": 47.094722222,
+   "longitude": 28.573333333,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Strășeni, partea inferioară a unui versant din subparcela 12G, la nord-vest de Scoreni Întreprinderea silvică Strășe",
+   "wikidata": "Q28919814",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 47.090277777,
+   "longitude": 28.578888888,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | ocolul silvic Strășeni, Strășeni, parcela 17, subparcela 2 Gospodăria Silvică de Stat Strășeni",
+   "wikidata": "Q28919815",
+   "status": "lead",
+   "health": [
+    "5 afectate"
+   ],
+   "latitude": 47.090361111,
+   "longitude": 28.571222222,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat (Stejarul lui Ștefan cel Mare) Quercus robur Arborel | ocolul silvic Căpriana, Căpriana, parcela 41, subparcela 4 Gospodăria Silvică de Stat Strășeni",
+   "wikidata": "Q28919817",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": 47.090829,
+   "longitude": 28.560937,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Păr pădureț Pyrus pyraster Arborele a fost incendiat accidental. | ocolul silvic Strășeni, Strășeni, parcela 15, subparcela 13 Gospodăria Silvică de Stat Strășeni",
+   "wikidata": "Q28919818",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": 47.088284,
+   "longitude": 28.576469,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Plop alb Populus alba | pe teritoriul stației de cale ferată Strășeni Stația Strășeni a Căii Ferate din Moldova",
+   "wikidata": "Q28919819",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": 47.14962,
+   "longitude": 28.62017,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari castaneifolii Quercus castaneifolia | ocolul silvic Olănești, parcela 44A, la nord-vest de Crocmaz Întreprinderea silvică Tighina",
+   "wikidata": "Q28919824",
+   "status": "lead",
+   "health": [
+    "3 afectate"
+   ],
+   "latitude": 46.470799,
+   "longitude": 29.95271,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Olănești, partea inferioară a unui versant din trupul de pădure „Împărăteasa”, parcela 44A, la nord-vest de Crocmaz ",
+   "wikidata": "Q28919825",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 46.469166666,
+   "longitude": 29.954444444,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Talmaza, rezervația peisagistică „Grădina Turcească”, parcela 5VI, la nord-est de Leuntea Întreprinderea silvică Tig",
+   "wikidata": "Q28919826",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 46.675833333,
+   "longitude": 29.602777777,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Telenești, subparcela 48A, la nord-est de Budăi Întreprinderea silvică Telenești",
+   "wikidata": "Q28919828",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Mîndrești, subparcela 54V, la nord-vest de Hirișeni Întreprinderea silvică Telenești",
+   "wikidata": "Q28919829",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | Rezervația „Plaiul Fagului”, subparcela 19E, la est de Rădenii Vechi Rezervația „Plaiul Fagului”",
+   "wikidata": "Q28919830",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.297971944,
+   "longitude": 28.065416111,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | Vila Rădeni, parcela 10, subparcela 8, lângă drum Rezervația științifică „Plaiul Fagului”",
+   "wikidata": "Q28919831",
+   "status": "lead",
+   "health": [
+    "2 sănătoase"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | Vila Rădeni, parcela 10, subparcela 8, lângă drum Rezervația științifică „Plaiul Fagului”",
+   "wikidata": "Q28919833",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Ungheni, Costuleni – Dumbrava, parcela 35, subparcela 3, la 150 m de la canton Gospodăria Silvică de Stat Ungheni",
+   "wikidata": "Q28919834",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | ocolul silvic Ungheni, Costuleni – Dumbrava, parcela 32, subparcela 16, lângă canton Gospodăria Silvică de Stat Ungheni",
+   "wikidata": "Q28919836",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | satul Sculeni, pe teritoriul spitalului Primăria satului Sculeni",
+   "wikidata": "Q28919837",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Duzi albi Morus alba | orașul Chișinău, Grădina Publică „Ștefan cel Mare și Sfânt” Primăria municipiului Chișinău",
+   "wikidata": "Q28919841",
+   "status": "lead",
+   "health": [
+    "3 puternic afectate"
+   ],
+   "latitude": 47.025294,
+   "longitude": 28.826805,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | str. M. Kogălniceanu 62, în curtea Universității de Stat a Moldovei Primăria municipiului Chișinău",
+   "wikidata": "Q28919844",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.018401,
+   "longitude": 28.825416,
+   "reason": "440 cm; courtyard of the State University, not known whether visitors may walk in."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | str. Mălina Mare 56, partea superioară a unui versant din parcul Valea Trandafirilor Primăria municipiului Chișinău",
+   "wikidata": "Q28919846",
+   "status": "lead",
+   "health": [
+    "3 afectate"
+   ],
+   "latitude": 46.988055555,
+   "longitude": 28.839444444,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Ulmi de câmp Ulmus minor | scuarul Catedralei „Nașterea Domnului” Primăria municipiului Chișinău",
+   "wikidata": "Q28919850",
+   "status": "lead",
+   "health": [
+    "3 doborâte sau uscate"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Stejar Quercus dalechampii sau Quercus robur | orașul Codru, str. Costiujeni 3, parcul Spitalului Clinic de Psihiatrie Spitalul Clinic de Psihiatrie",
+   "wikidata": "Q28919852",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 46.953888888,
+   "longitude": 28.837222222,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Molid de Canada Picea glauca | Parcul Asociației Științifice de Producție „Vierul” Asociația Științifică Producție „Vierul”",
+   "wikidata": "Q28919854",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 46.973704,
+   "longitude": 28.834087,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Castani porcești Aesculus hippocastanum | orașul Codru, parcul Institutului de Horticultură și Tehnologii Alimentare Institutul de Horticultură și Tehnologii Alimentare",
+   "wikidata": "Q28919855",
+   "status": "lead",
+   "health": [
+    "4 afectate"
+   ],
+   "latitude": 46.972884,
+   "longitude": 28.833588,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Soforă Sophora japonica | str. M. Kogălniceanu Primăria municipiului Chișinău",
+   "wikidata": "Q28919856",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Cedri de California Calocedrus deccurrens | orașul Chișinău, Grădina Publică „Ștefan cel Mare și Sfânt” Primăria municipiului Chișinău",
+   "wikidata": "Q28919857",
+   "status": "lead",
+   "health": [
+    "2 afectate",
+    "2 sănătoase"
+   ],
+   "latitude": 47.024624,
+   "longitude": 28.827191,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur Arborele a fost puternic afectat de di | str. Pietrăriei 9, în curtea dlui Cosianciuc Constantin Primăria municipiului Chișinău",
+   "wikidata": "Q28919858",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": 47.035706,
+   "longitude": 28.850008,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur Arborele s-a prăbușit în urma ninsoril | orașul Chișinău, str. Anton Pann 19, în curtea casei-muzeu „A. Pușkin” Primăria municipiului Chișinău",
+   "wikidata": "Q28919859",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": 47.032001,
+   "longitude": 28.836367,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | orașul Chișinău, str. M. Kogălniceanu 82, Grădina Botanică a Muzeului Național de Etnografie și Istorie Naturală Primăria municipi",
+   "wikidata": "Q28919860",
+   "status": "lead",
+   "health": [],
+   "latitude": 47.023482,
+   "longitude": 28.820688,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejari pedunculați Quercus robur | orașul Codru, partea superioară a unui versant cu expoziție nord-vestică din livada Institutului de Horticultură și Tehnologii Ali",
+   "wikidata": "Q28919862",
+   "status": "lead",
+   "health": [
+    "2 afectate"
+   ],
+   "latitude": 46.973055555,
+   "longitude": 28.841666666,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Stejar pedunculat Quercus robur | orașul Chișinău, str. București 87, în fața Palatului Republicii Primăria municipiului Chișinău",
+   "wikidata": "Q28919863",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.02493,
+   "longitude": 28.823858,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Fag Fagus sylvatica | str. M. Kogălniceanu 87, Muzeul Național de Etnografie și Istorie Naturală Primăria municipiului Chișinău",
+   "wikidata": "Q28919865",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Glădiță Gleditsia triacanthos | bd. Ștefan cel Mare 152, Teatrul Național de Operă și Balet Primăria municipiului Chișinău",
+   "wikidata": "Q28919867",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Volniș (vânj) sau Ulm Ulmus laevis sau Ulmus carpinifolia | orașul Chișinău, bd. Ștefan cel Mare 152, scuarul din fața Teatrului Național de Operă și Balet „Maria Bieșu” Primăria municipiulu",
+   "wikidata": "Q28919868",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": 47.027658,
+   "longitude": 28.828612,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Tei Tilia tomentosa sau Tilia cordata Arborele a fost puternic afectat | orașul Chișinău, bd. Ștefan cel Mare 152, scuarul din fața Teatrului Național de Operă și Balet „Maria Bieșu” Primări",
+   "wikidata": "Q28919869",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": 47.027461,
+   "longitude": 28.829111,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Paltin de câmp Acer platanoides | orașul Chișinău, curtea din str. A. Mateevici 81 Primăria municipiului Chișinău",
+   "wikidata": "Q28919871",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.019038,
+   "longitude": 28.822092,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Sâmbovine Celtis occidentalis | orașul Chișinău, str. A. Mateevici 88, scuarul de la intrarea în parcul Valea Morilor Primăria municipiului Chișinău",
+   "wikidata": "Q28919872",
+   "status": "lead",
+   "health": [
+    "1 sănătos",
+    "2 afectate"
+   ],
+   "latitude": 47.023858,
+   "longitude": 28.817631,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Sâmbovine Celtis occidentalis | orașul Chișinău, scuarul Catedralei „Nașterea Domnului”, aproape de str. Pușkin Primăria municipiului Chișinău",
+   "wikidata": "Q28919874",
+   "status": "lead",
+   "health": [
+    "1 sănătos",
+    "2 afectate"
+   ],
+   "latitude": 47.025312,
+   "longitude": 28.835259,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Cireș Cerasus avium | str. A. Pușkin 1, Universitatea de Stat din Moldova Primăria municipiului Chișinău",
+   "wikidata": "Q28919876",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Maclura pomifere Maclura pomifera | orașul Codru, str. Costiujeni 14, parcul Institutului de Horticultură și Tehnologii Alimentare Institutul de Horticultură și Tehno",
+   "wikidata": "Q28919878",
+   "status": "lead",
+   "health": [
+    "2 sănătoase"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Glădiță Gleditsia triacanthos | orașul Codru, str. Costiujeni 14, parcul Institutului de Horticultură și Tehnologii Alimentare Institutul de Horticultură și Tehno",
+   "wikidata": "Q28919879",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Frasin Fraxinus excelsior | orașul Codru, str. Costiujeni 3, parcul Spitalului Clinic de Psihiatrie Spitalul Clinic de Psihiatrie",
+   "wikidata": "Q28919880",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Duglași verzi Pseudotsuga menziesii 18 arbori au fost defrișați ca urm | bd. Ștefan cel Mare 105, clădirea Parlamentului, 18 exemplare, alee; cinematograful „Patria”, 1 exemplar Primăria mun",
+   "wikidata": "Q28919881",
+   "status": "lead",
+   "health": [
+    "19 doborâte sau uscate"
+   ],
+   "latitude": 47.027611,
+   "longitude": 28.826922,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Cedri de California Calocedrus deccurrens | orașul Chișinău, str. A. Șciusev 88, în curte Primăria municipiului Chișinău",
+   "wikidata": "Q28919882",
+   "status": "lead",
+   "health": [
+    "2 afectate"
+   ],
+   "latitude": 47.022439,
+   "longitude": 28.824874,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Pin negru Pinus nigra | str. N. Iorga 22, în curte Primăria municipiului Chișinău",
+   "wikidata": "Q28919884",
+   "status": "lead",
+   "health": [
+    "1 afectat"
+   ],
+   "latitude": 47.022934,
+   "longitude": 28.824973,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Pin negru Pinus nigra | orașul Chișinău, str. A. Șciusev 88 Primăria municipiului Chișinău",
+   "wikidata": "Q28919886",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": 47.022439,
+   "longitude": 28.824874,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Pini negri Pinus nigra | orașul Chișinău, str. A. Mateevici 77, scuarul de la intrarea în parcul Valea Morilor Primăria municipiului Chișinău",
+   "wikidata": "Q28919887",
+   "status": "lead",
+   "health": [
+    "7 sănătoase"
+   ],
+   "latitude": 47.018107,
+   "longitude": 28.822056,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Pin moale Pinus strobus | str. A. Mateevici 72, Palatul Căsătoriilor Primăria municipiului Chișinău",
+   "wikidata": "Q28919888",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Brad de Caucaz Abies nordmanniana | orașul Codru, str. Costiujeni 14, parcul Institutului de Horticultură și Tehnologii Alimentare Institutul de Horticultură și Tehno",
+   "wikidata": "Q28919890",
+   "status": "lead",
+   "health": [
+    "1 sănătos"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Molid de Canada Picea glauca Arborele a fost doborât de vânt | str. N. Iorga 6, în curte Primăria municipiului Chișinău",
+   "wikidata": "Q28919891",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Molizi argintii Picea pungens | orașul Chișinău, scuarul casei de pe str. A. Pușkin 11 Primăria municipiului Chișinău",
+   "wikidata": "Q28919892",
+   "status": "lead",
+   "health": [
+    "2 sănătoase"
+   ],
+   "latitude": 47.020086,
+   "longitude": 28.82836,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Molizi argintii Picea pungens | orașul Chișinău, bd. Dacia 50/7, la intrarea centrală în Grădina Zoologică Primăria municipiului Chișinău",
+   "wikidata": "Q28919893",
+   "status": "lead",
+   "health": [
+    "2 sănătoase"
+   ],
+   "latitude": 46.974241,
+   "longitude": 28.867059,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Plop cenușiu Populus × canescens | str. M. Eminescu 7 Primăria municipiului Chișinău",
+   "wikidata": "Q28919894",
+   "status": "lead",
+   "health": [
+    "1 puternic afectat"
+   ],
+   "latitude": 47.015575,
+   "longitude": 28.827698,
+   "reason": "Has a point, not looked at closely, or stands in a dense wood."
+  },
+  {
+   "name": "Cenușar Ailanthus altissima Arborele s-a uscat | str. A. Mateevici 50 Primăria municipiului Chișinău",
+   "wikidata": "Q28919895",
+   "status": "lead",
+   "health": [
+    "1 doborât sau uscat"
+   ],
+   "latitude": null,
+   "longitude": null,
+   "reason": "No published point."
+  },
+  {
+   "name": "Oak at Curchi monastery, Orhei",
+   "status": "lead",
+   "reason": "520 cm; no point."
+  },
+  {
+   "name": "Oak 77, Otaci forest",
+   "status": "lead",
+   "reason": "562 cm, about 350 years, 48.4058, 27.8269; bare ground at the point on the aerial of 2023, a crown 30 m south."
+  },
+  {
+   "name": "Stejarul lui Ciolan",
+   "status": "lead",
+   "reason": "OpenStreetMap node 3398570558, 47.333813, 28.090366; not researched."
+  },
+  {
+   "name": "Fag secular Cabac",
+   "status": "lead",
+   "reason": "OpenStreetMap node 8281465209, natural monument, 47.184576, 28.135435; not researched."
+  }
+ ]
+}

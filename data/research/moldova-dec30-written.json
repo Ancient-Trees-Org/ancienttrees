@@ -1,0 +1,578 @@
+[
+ {
+  "place": "chisinau",
+  "id": "kiq_001",
+  "name": "The Schinoasa Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 400 years, by a 2012 survey",
+  "age_min": 320,
+  "age_max": 480,
+  "girth_cm": 445,
+  "height_m": 15,
+  "age_basis": "source",
+  "location": {
+   "address": "Chișinău, Moldova",
+   "latitude": 46.985194,
+   "longitude": 28.785556,
+   "neighbourhood": "Chișinău"
+  },
+  "story": "No tree in Moldova has a wider crown than this oak. It spreads 32 metres from side to side and stands only 15 metres high, so it is twice as wide as it is tall. The Botanical Garden measured it in 2011 and put it at about 400 years. It stands on a slope in the Schinoasa district.",
+  "how_to_recognise": "You can recognise it by the crown, twice as wide as the tree is high. It stands alone on a grassy slope beside a dirt track in Schinoasa.",
+  "access": "On an open slope beside a track off Basarabiei street.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, in the middle of a single crown over 30 metres wide on Esri World Imagery of June 2025.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821081657/https://ibn.idsi.md/sites/default/files/imag_file/Arborii%20ocrotiti%20de%20stat%20din%20municipiul%20Chi%C5%9Finau.pdf",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/MD.C.C_-_Stejar_pedunculat%2C_Schinoasa-2%2C_str._Basarabiei_-_feb_2018_-_04.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Gikü",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.C.C_-_Stejar_pedunculat%2C_Schinoasa-2%2C_str._Basarabiei_-_feb_2018_-_04.jpg",
+   "status": "approved",
+   "width": 4160,
+   "height": 3120,
+   "taken_month": 2
+  }
+ },
+ {
+  "place": "chisinau",
+  "id": "kiq_002",
+  "name": "The Oak of Valea Greacă",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 250 years, by a 2012 survey",
+  "age_min": 200,
+  "age_max": 300,
+  "girth_cm": 380,
+  "height_m": 16,
+  "age_basis": "source",
+  "location": {
+   "address": "Chișinău, Moldova",
+   "latitude": 46.983583,
+   "longitude": 28.827606,
+   "neighbourhood": "Chișinău"
+  },
+  "story": "This oak grows down in a ravine that people call the Greek Valley. In 2011 it was 3.8 metres round, with a crown of 22 metres, and its age was put at about 250 years.",
+  "how_to_recognise": "You can recognise it by its round, wide crown on a short trunk. It stands in the ravine of Valea Greacă, on the edge of Codru.",
+  "access": "In a ravine on the edge of the city, without a paved path.",
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph of the tree (Commons, February 2018), 30 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821081657/https://ibn.idsi.md/sites/default/files/imag_file/Arborii%20ocrotiti%20de%20stat%20din%20municipiul%20Chi%C5%9Finau.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/MD.C.C_-_Stejar_pedunculat_%C3%AEn_Valea_Greac%C4%83_-_feb_2018_-_04.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Gikü",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.C.C_-_Stejar_pedunculat_%C3%AEn_Valea_Greac%C4%83_-_feb_2018_-_04.jpg",
+   "status": "approved",
+   "width": 4160,
+   "height": 3120,
+   "taken_month": 2
+  }
+ },
+ {
+  "place": "chisinau",
+  "id": "kiq_003",
+  "name": "The Dendrarium Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 240 years, by a 2012 survey",
+  "age_min": 192,
+  "age_max": 288,
+  "girth_cm": 514,
+  "height_m": 23,
+  "age_basis": "source",
+  "location": {
+   "address": "Chișinău, Moldova",
+   "latitude": 47.031314,
+   "longitude": 28.816633,
+   "neighbourhood": "Chișinău"
+  },
+  "story": "This oak is thicker than the famous one in Schinoasa, across the city. It is 5.1 metres round, 23 metres high and just as wide, and it stands in the city's dendrological garden. The survey of 2011 put it at about 240 years.",
+  "how_to_recognise": "You can recognise it by the trunk, over five metres round. It stands high on the slope near the edge of the garden on George Enescu street.",
+  "access": "Inside the dendrological garden, near George Enescu street.",
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph of the tree (Commons, June 2017), 14 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821081657/https://ibn.idsi.md/sites/default/files/imag_file/Arborii%20ocrotiti%20de%20stat%20din%20municipiul%20Chi%C5%9Finau.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/MD.C.C_-_Quercus_robur_in_the_Dendrological_Garden_of_Chi%C8%99in%C4%83u_-_jun_2017_-_04.jpg",
+   "license": "CC0",
+   "attribution": "Gikü",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.C.C_-_Quercus_robur_in_the_Dendrological_Garden_of_Chi%C8%99in%C4%83u_-_jun_2017_-_04.jpg",
+   "status": "approved",
+   "width": 3120,
+   "height": 4160,
+   "taken_month": 6
+  }
+ },
+ {
+  "place": "chisinau",
+  "id": "kiq_004",
+  "name": "The Parliament Plane",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Chișinău, Moldova",
+   "latitude": 47.028069,
+   "longitude": 28.826389,
+   "neighbourhood": "Chișinău"
+  },
+  "story": "Moldova's parliament has a protected plane tree at its door. It is one of only two planes on the national list, and the surveyors of 2011 found it in good health. It stands in the small park in front of the building.",
+  "how_to_recognise": "You can recognise it by the patchy bark and the broad crown over the lawn. It stands in the park in front of the parliament on Ștefan cel Mare boulevard.",
+  "access": "In the small park in front of the parliament.",
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph of the tree (Commons, June 2017), 14 metres from the published point; a wide crown stands there on Esri World Imagery of June 2025.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821081657/https://ibn.idsi.md/sites/default/files/imag_file/Arborii%20ocrotiti%20de%20stat%20din%20municipiul%20Chi%C5%9Finau.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/MD.C.C_-_Platan_occidental_%C3%AEn_scuarul_Parlamentului_-_jun_2017_-_03.jpg",
+   "license": "CC0",
+   "attribution": "Gikü",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.C.C_-_Platan_occidental_%C3%AEn_scuarul_Parlamentului_-_jun_2017_-_03.jpg",
+   "status": "approved",
+   "width": 3120,
+   "height": 4160,
+   "taken_month": 6
+  }
+ },
+ {
+  "place": "chisinau",
+  "id": "kiq_005",
+  "name": "The Hollow Pear of Durlești",
+  "species": "Wild Pear (Pyrus pyraster)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Chișinău, Moldova",
+   "latitude": 47.019393,
+   "longitude": 28.747726,
+   "neighbourhood": "Chișinău"
+  },
+  "story": "Nearly the whole trunk of this wild pear is empty inside. The hole in it was two metres high and 80 centimetres wide when the Botanical Garden looked in 2012. It stood in full leaf at the side of a village street five years later.",
+  "how_to_recognise": "You can recognise it by the thick, hollow trunk right beside the street. It stands where Nicolae Testemițanu street forks in Durlești.",
+  "access": "Free, beside the street.",
+  "location_precision": "approximate",
+  "pin_source": "Published address point; the crown stands a few metres away on Esri World Imagery of October 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/MD.C.Durle%C8%99ti_-_P%C4%83r_p%C4%83dure%C8%9B%2C_str._N._Testemi%C8%9Banu_53_-_jun_2017_-_02.jpg",
+   "license": "CC0",
+   "attribution": "Gikü",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.C.Durle%C8%99ti_-_P%C4%83r_p%C4%83dure%C8%9B%2C_str._N._Testemi%C8%9Banu_53_-_jun_2017_-_02.jpg",
+   "status": "approved",
+   "width": 3120,
+   "height": 4160,
+   "taken_month": 6
+  }
+ },
+ {
+  "place": "cobilea",
+  "id": "cbq_001",
+  "name": "Stephen the Great's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 700 years, by a 2012 survey",
+  "age_min": 560,
+  "age_max": 840,
+  "girth_cm": 766,
+  "height_m": 17,
+  "age_basis": "source",
+  "location": {
+   "address": "Cobîlea, Moldova",
+   "latitude": 47.867392,
+   "longitude": 28.660559,
+   "neighbourhood": "Cobîlea"
+  },
+  "story": "Lightning tore a limb off this oak and left a hole big enough to hide things in. People are said to have hidden the church's treasures inside when raiders came, and sealed it. Whether anything is still there nobody knows, because the hole has been filled. Legend says Stephen the Great beat the Tatars near here and had a church built beside the tree. At 7.66 metres round it is the thickest protected oak in Moldova, and its age is put at about 700 years.",
+  "how_to_recognise": "You can recognise it by the huge, whitewashed trunk right beside the little stone church of Cobîlea.",
+  "access": "Free, beside the church in the village.",
+  "location_precision": "approximate",
+  "pin_source": "Published point beside the little church; the crowns run together there on Esri World Imagery of August 2019.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf",
+   "https://www.moldpres.md/eng/tourism/discover-moldova-with-moldpres-in-cobalea-soldanesti-district-centuries-old-oak-little-church-with-roots-in-era-of-stephen-the-great"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stejar_Stefan_cel_Mare_Cobilea_Soldanesti_%286%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Alex Prodan md",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Stejar_Stefan_cel_Mare_Cobilea_Soldanesti_%286%29.jpg",
+   "status": "approved",
+   "width": 1440,
+   "height": 979,
+   "taken_month": 4
+  }
+ },
+ {
+  "place": "lipcani",
+  "id": "lpq_001",
+  "name": "The Park Oak of Lipcani",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 400 years, by a 2012 survey",
+  "age_min": 320,
+  "age_max": 480,
+  "girth_cm": 536,
+  "height_m": 24,
+  "age_basis": "source",
+  "location": {
+   "address": "Lipcani, Moldova",
+   "latitude": 48.265859,
+   "longitude": 26.797556,
+   "neighbourhood": "Lipcani"
+  },
+  "story": "Few oaks in Moldova are as big all round as this one. It is 24 metres high, 30 metres across the crown and 5.4 metres round the trunk. It stands on the edge of the town park of Lipcani, and its age is put at about 400 years.",
+  "how_to_recognise": "You can recognise it by the many thick limbs that rise from low on the trunk. It stands on the edge of the town park.",
+  "access": "Free, on the edge of the town park.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node 7844640516 (Stejar secular, 400 ani), 10 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Stejar_400_ani_Lipcani_Briceni_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Alex Prodan md",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Stejar_400_ani_Lipcani_Briceni_%281%29.jpg",
+   "status": "approved",
+   "width": 853,
+   "height": 1280,
+   "taken_month": 10
+  }
+ },
+ {
+  "place": "zahorna",
+  "id": "zhq_001",
+  "name": "The Hilltop Oak of Zahorna",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 385 years, by a 2012 survey",
+  "age_min": 308,
+  "age_max": 462,
+  "girth_cm": 550,
+  "height_m": 15,
+  "age_basis": "source",
+  "location": {
+   "address": "Zahorna, Moldova",
+   "latitude": 47.800576,
+   "longitude": 28.551084,
+   "neighbourhood": "Zahorna"
+  },
+  "story": "This oak has a hilltop to itself, with ploughed land all around it. The Botanical Garden called its crown one of rare beauty, and found a large hole in the trunk. It is 5.5 metres round, and its age was put at about 385 years.",
+  "how_to_recognise": "You can recognise it from far off, as the only tree on the hilltop. A low fence stands around the hollow trunk.",
+  "access": "In the middle of a field at the edge of the village. Walk along the field edge when there is a crop.",
+  "location_precision": "confirmed",
+  "pin_source": "The only crown in the field on Esri World Imagery of August 2019, 9 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Stejar_secular_din_satul_Zahorna.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "IurieSvet",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Stejar_secular_din_satul_Zahorna.jpg",
+   "status": "approved",
+   "width": 2000,
+   "height": 2672,
+   "taken_month": 12
+  }
+ },
+ {
+  "place": "giurgiulesti",
+  "id": "gjq_001",
+  "name": "Old Man Andrei's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 400 years, by a 2012 survey",
+  "age_min": 320,
+  "age_max": 480,
+  "girth_cm": 410,
+  "height_m": 14,
+  "age_basis": "source",
+  "location": {
+   "address": "Giurgiulești, Moldova",
+   "latitude": 45.512069,
+   "longitude": 28.220368,
+   "neighbourhood": "Giurgiulești"
+  },
+  "story": "People here call this oak the bush of Old Man Andrei. It is no bush, but its branches start so low that you can see why. It stands alone in a field four kilometres north of Giurgiulești, near the southern tip of Moldova, and is put at about 400 years.",
+  "how_to_recognise": "You can recognise it by the low, broad crown that almost touches the ground. It is the only tree in the field.",
+  "access": "In open farmland four kilometres north of the village. Walk along the field edge when there is a crop.",
+  "location_precision": "confirmed",
+  "pin_source": "The only crown in the field on Esri World Imagery of March 2022, 18 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Stejarul_lui_mo%C8%99_Andrei_Giurgiule%C8%99ti.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Glax2007",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Stejarul_lui_mo%C8%99_Andrei_Giurgiule%C8%99ti.jpg",
+   "status": "approved",
+   "width": 875,
+   "height": 767,
+   "taken_month": 5
+  }
+ },
+ {
+  "place": "parata",
+  "id": "ptq_001",
+  "name": "The Great Oak of Pîrîta",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 300 years, by a 2012 survey",
+  "age_min": 240,
+  "age_max": 360,
+  "girth_cm": 675,
+  "height_m": 20,
+  "age_basis": "source",
+  "location": {
+   "address": "Pîrîta, Moldova",
+   "latitude": 47.11239,
+   "longitude": 29.11216,
+   "neighbourhood": "Pîrîta"
+  },
+  "story": "This trunk is 6.75 metres round, more than two metres thick, and somebody keeps the foot of it whitewashed. Only Stephen the Great's Oak in Cobîlea is known to be thicker among the protected oaks measured in 2012. It stands on its own patch of grass at the edge of Pîrîta, near the Dniester, and is put at about 300 years.",
+  "how_to_recognise": "You can recognise it by the giant trunk with a white-painted foot, in a circle of grass beside the road.",
+  "access": "Free, beside the road at the edge of the village.",
+  "location_precision": "confirmed",
+  "pin_source": "Average of the GPS of four photographs taken around the tree (Commons, June 2021), 32 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Panorama_cu_stejarul_din_s.Pirita.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Evghenii Pitica",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Panorama_cu_stejarul_din_s.Pirita.jpg",
+   "status": "approved",
+   "width": 4208,
+   "height": 2368,
+   "taken_month": 6
+  }
+ },
+ {
+  "place": "bolduresti",
+  "id": "bdq_001",
+  "name": "The Field Oak of Boldurești",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 200 years, by a 2012 survey",
+  "age_min": 160,
+  "age_max": 240,
+  "girth_cm": 490,
+  "height_m": 19,
+  "age_basis": "source",
+  "location": {
+   "address": "Boldurești, Moldova",
+   "latitude": 47.106368,
+   "longitude": 28.07176,
+   "neighbourhood": "Boldurești"
+  },
+  "story": "The Botanical Garden counted this among the most beautiful oaks in Moldova. It stands in the open, with nothing beside it to hold the crown back. It is 4.9 metres round and 19 metres high, and its age is put at about 200 years.",
+  "how_to_recognise": "You can recognise it as the biggest tree in the open land south-east of the village, with a full, round crown.",
+  "access": "In open fields to the right of the road from Nisporeni.",
+  "location_precision": "confirmed",
+  "pin_source": "A single wide crown in the field on Esri World Imagery of August 2022, 10 metres from the published point.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "nisporeni",
+  "id": "nsq_001",
+  "name": "The Service Tree of Nisporeni",
+  "species": "Service Tree (Sorbus domestica)",
+  "age_estimate": "about 130 years, by a 2012 survey",
+  "age_min": 104,
+  "age_max": 156,
+  "girth_cm": 335,
+  "height_m": 18,
+  "age_basis": "source",
+  "location": {
+   "address": "Nisporeni, Moldova",
+   "latitude": 47.088528,
+   "longitude": 28.212528,
+   "neighbourhood": "Nisporeni"
+  },
+  "story": "The service tree is so rare in Moldova that it is in the country's Red Book. This one stands on the edge of the cemetery in Nisporeni, 18 metres high and 3.35 metres round. It had many dead branches when it was measured in 2012. Its fruits look like tiny pears or apples.",
+  "how_to_recognise": "You can recognise it by the feathery leaves and rough, dark trunk. It stands at the edge of the cemetery in the north-east of the town.",
+  "access": "At the edge of the town cemetery.",
+  "location_precision": "approximate",
+  "pin_source": "Published point at the edge of the cemetery; two crowns stand beside it on Esri World Imagery of August 2022.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+   "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+  ],
+  "photo": {
+   "status": "missing"
+  }
+ },
+ {
+  "place": "donduseni",
+  "id": "dqq_001",
+  "name": "The Roadside Oak of Dondușeni",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Dondușeni, Moldova",
+   "latitude": 48.248912,
+   "longitude": 27.634783,
+   "neighbourhood": "Dondușeni"
+  },
+  "story": "The road from Dondușeni to Plop runs right past the trunk of this oak. It stands two kilometres outside the town, where a side road turns off. The state has protected it, and the survey printed in 2015 found it healthy.",
+  "how_to_recognise": "You can recognise it by its round crown right beside the road, on the corner of a side road.",
+  "access": "Free, beside the road. Mind the traffic.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, on a single crown at the junction on Esri World Imagery of May 2023.",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/MD.DN.Dondu%C8%99eni_-_stejar_pedunculat_pe_traseul_Dondu%C8%99eni-Plop_-_apr_2018_-_08.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Eco FM Moldova",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.DN.Dondu%C8%99eni_-_stejar_pedunculat_pe_traseul_Dondu%C8%99eni-Plop_-_apr_2018_-_08.jpg",
+   "status": "approved",
+   "width": 4912,
+   "height": 3264,
+   "taken_month": 4
+  }
+ },
+ {
+  "place": "paulesti",
+  "id": "pvq_001",
+  "name": "The Manor Plane of Păulești",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Păulești, Moldova",
+   "latitude": 47.256527,
+   "longitude": 28.384683,
+   "neighbourhood": "Păulești"
+  },
+  "story": "A landowner's garden once lay around this plane. The manor belonged to Dinu Russo, and close by stand old Scots pines known as the sundial. The plane leans its lowest branches over the path. It is one of only two planes on Moldova's list of protected trees.",
+  "how_to_recognise": "You can recognise it by the massive, dark trunk and pale upper branches beside the path. It stands on the old manor grounds south of the village.",
+  "access": "On the grounds of the former manor, beside a dirt path.",
+  "location_precision": "confirmed",
+  "pin_source": "Published point, on a single wide crown on Esri World Imagery of May 2014, 30 metres from the GPS of photographs of the tree (Commons, May 2017).",
+  "curation_status": "flagged",
+  "official_register": {
+   "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+   "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  },
+  "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+  "verified_sources": [
+   "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/MD.CL.P%C4%83ule%C8%99ti_-_Platanus_%C3%97_hispanica_-_may_2017_-_03.jpg",
+   "license": "CC0",
+   "attribution": "Gikü",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:MD.CL.P%C4%83ule%C8%99ti_-_Platanus_%C3%97_hispanica_-_may_2017_-_03.jpg",
+   "status": "approved",
+   "width": 3264,
+   "height": 4912,
+   "taken_month": 5
+  }
+ }
+]

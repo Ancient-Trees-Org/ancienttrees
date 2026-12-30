@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "gjq_001",
+  "oldest_tree_id": "gjq_001",
+  "city": "Giurgiulești",
+  "country": "Moldova",
+  "status": "needs_curation",
+  "intro": "Giurgiulești is the southernmost village of Moldova, close to the Danube. The old tree of Giurgiulești is Old Man Andrei's Oak, 4.1 metres round and 14 metres tall. Its age is given as about 400 years, by a 2012 survey. It is the only tree in the field. The state has protected it. People here call this oak the bush of Old Man Andrei.",
+  "meta_description": "The old tree of Giurgiulești is Old Man Andrei's Oak, 4.1 metres round and 14 metres tall. Its age is given as about 400 years, by a 2012 survey.",
+  "question_meta": "The old tree of Giurgiulești is Old Man Andrei's Oak, 4.1 metres round and 14 metres tall.",
+  "question_answer": "The old tree of Giurgiulești is Old Man Andrei's Oak, 4.1 metres round and 14 metres tall. In open farmland four kilometres north of the village. Walk along the field edge when there is a crop.",
+  "question_context": "People here call this oak the bush of Old Man Andrei. It is no bush, but its branches start so low that you can see why. It stands alone in a field four kilometres north of Giurgiulești, near the southern tip of Moldova, and is put at about 400 years. Moldova protects its old trees by law. The first list was made in 1975, and the law of 1998 names 433 trees at 158 sites. Most of them are pedunculate oaks, and more than a quarter of the sites lie in and around the capital. The Botanical Garden in Chișinău went round them all, measured the trunks and crowns and wrote down how each tree was doing. By the time the results were printed, 77 of the 433 trees had dried out, blown down or burned, and 53 more were badly damaged. The ages come from that survey and are estimates. Many of the protected trees have a low fence and a small sign, and a white-painted foot is a common sight. Several of the best stand alone in farmland.",
+  "faq": [
+    {
+      "q": "How old is Old Man Andrei's Oak?",
+      "a": "About 400 years, by a 2012 survey."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.1 metres round and 14 metres tall."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In open farmland four kilometres north of the village. Walk along the field edge when there is a crop."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gjq_001",
+      "name": "Old Man Andrei's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 400 years, by a 2012 survey",
+      "age_min": 320,
+      "age_max": 480,
+      "girth_cm": 410,
+      "height_m": 14,
+      "age_basis": "source",
+      "location": {
+        "address": "Giurgiulești, Moldova",
+        "latitude": 45.512069,
+        "longitude": 28.220368,
+        "neighbourhood": "Giurgiulești"
+      },
+      "story": "People here call this oak the bush of Old Man Andrei. It is no bush, but its branches start so low that you can see why. It stands alone in a field four kilometres north of Giurgiulești, near the southern tip of Moldova, and is put at about 400 years.",
+      "how_to_recognise": "You can recognise it by the low, broad crown that almost touches the ground. It is the only tree in the field.",
+      "access": "In open farmland four kilometres north of the village. Walk along the field edge when there is a crop.",
+      "location_precision": "confirmed",
+      "pin_source": "The only crown in the field on Esri World Imagery of March 2022, 18 metres from the published point.",
+      "curation_status": "flagged",
+      "official_register": {
+        "name": "Moldova's list of protected old trees (law 1538 of 1998, annex 3)",
+        "url": "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova"
+      },
+      "verify_notes": "Annex 3 of the law read through Romanian Wikipedia, which also gives the state of health printed in 2015; the law's own site refused us. Sizes and age from the Botanical Garden surveys of 2011 and 2012. Life: aerial photograph and, where there is one, a dated photograph.",
+      "verified_sources": [
+        "https://ro.wikipedia.org/wiki/Lista_arborilor_seculari_din_Republica_Moldova",
+        "https://web.archive.org/web/20190821082218/https://ibn.idsi.md/sites/default/files/imag_file/3.Arborii%20ocrotiti%20de%20stat%20din%20Moldova.pdf"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Stejarul_lui_mo%C8%99_Andrei_Giurgiule%C8%99ti.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Glax2007",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Stejarul_lui_mo%C8%99_Andrei_Giurgiule%C8%99ti.jpg",
+        "status": "approved",
+        "width": 875,
+        "height": 767,
+        "taken_month": 5
+      }
+    }
+  ]
+}
