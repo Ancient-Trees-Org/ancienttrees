@@ -524,7 +524,7 @@ struct SignInSheet: View {
             } label: {
                 HStack(spacing: 8) {
                     if account.state == .working { ProgressView().tint(.white) }
-                    Text("Email me a code")
+                    Text("Email me a magic link")
                 }
                 .font(.headline).foregroundStyle(.white)
                 .frame(maxWidth: .infinity).frame(height: 52)
@@ -568,6 +568,20 @@ struct SignInSheet: View {
         MailConsent.shared.pending = mailShown && mailYes ? (where: "ios-signup", words: MailConsent.boxWords) : nil
     }
 
+    /// The mail app to open from "Check your email": Gmail when it is on the
+    /// phone, else Apple's Mail; nil when neither opens (back since 2026-12-30,
+    /// first built 2026-10-14 after Slack, Notion and Medium).
+    private static var mailApp: (label: LocalizedStringKey, url: URL)? {
+        let app = UIApplication.shared
+        if let g = URL(string: "googlegmail://"), app.canOpenURL(g) { return ("Open Gmail", g) }
+        if let m = URL(string: "message://"), app.canOpenURL(m) { return ("Open Mail", m) }
+        #if targetEnvironment(simulator)
+        // The simulator has no Mail app; the step is still looked at there.
+        if let m = URL(string: "message://") { return ("Open Mail", m) }
+        #endif
+        return nil
+    }
+
     private func codeEntry(_ to: String) -> some View {
         VStack(spacing: 18) {
             // LESS IS MORE (Hidde, 2026-10-14: "way too crowded"): no mark
@@ -588,8 +602,8 @@ struct SignInSheet: View {
                 // email address"): a typo before the @ no list can catch, but
                 // the person can, if the step names where the mail went.
                 (account.mailedAgain(to)
-                    ? Text("We sent a new code to \(Text(to).bold()). Use the one in the newest email.")
-                    : Text("We sent a sign-in code to \(Text(to).bold())."))
+                    ? Text("We sent a new email to \(Text(to).bold()). Tap the magic link in the newest one.")
+                    : Text("Tap the magic link in the email we sent to \(Text(to).bold())."))
                     .font(.subheadline).foregroundStyle(Brand.inkSoft)
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
@@ -603,7 +617,23 @@ struct SignInSheet: View {
             .padding(.horizontal, 22)
             .padding(.top, 6)
 
+            // THE LINK LEADS, THE CODE IS THE SPARE (Hidde, 2026-12-30), in the
+            // mail's own order since 12-23: the button to the mail app first,
+            // the field small under it, and no number pad until it is tapped.
+            if let mail = Self.mailApp {
+                Button(mail.label) {
+                    step("open_mail")
+                    UIApplication.shared.open(mail.url)
+                }
+                .buttonStyle(SheetButtonStyle(kind: code.isEmpty ? .primary : .secondary))
+                .accessibilityIdentifier("signin-open-mail")
+            }
+
             VStack(spacing: 10) {
+            Text("Or type the code from the email")
+                .font(.subheadline).foregroundStyle(Brand.inkSoft)
+                .multilineTextAlignment(.center)
+                .padding(.top, 6)
             TextField(String("12345678".prefix(Account.codeLength)), text: $code)
                 .keyboardType(.numberPad)
                 .textContentType(.oneTimeCode)
@@ -630,6 +660,8 @@ struct SignInSheet: View {
             problemLine
             }
 
+            // Only once there is something to send: one loud button at a time.
+            if !code.isEmpty {
             Button {
                 tryCode(to)
             } label: {
@@ -645,10 +677,11 @@ struct SignInSheet: View {
             .buttonStyle(.plain)
             .disabled(account.state == .working)
             .accessibilityIdentifier("signin-code-send")
+            }
 
             // The sheet's own secondary pill, as every other sheet's second
             // action (BrandSheet), not a loose green footnote.
-            Button("Send another code") {
+            Button("Send another email") {
                 step("mail_again")
                 code = ""
                 Task { await account.sendCode(to: to) }
@@ -674,13 +707,6 @@ struct SignInSheet: View {
             .accessibilityIdentifier("signin-change-address")
         }
         .onAppear { mailedTo = to }
-        // A moment later, not in onAppear: the address field leaves the screen in
-        // the same pass and takes the keyboard with it (seen on the wall, iOS 18
-        // and 26, 2026-12-15).
-        .task {
-            try? await Task.sleep(for: .milliseconds(350))
-            focus = .code
-        }
     }
 
     private func tryCode(_ to: String) {

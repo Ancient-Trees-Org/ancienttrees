@@ -27,6 +27,15 @@
          Chromebooks and XR (Play Console, 2026-11-18). Optional, so they install it. -->
     <uses-feature android:name="android.hardware.screen.portrait" android:required="false" />
 
+    <!-- Which mail app "Check your email" may open (ui/SignIn.kt mailApp). -->
+    <queries>
+        <package android:name="com.google.android.gm" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_EMAIL" />
+        </intent>
+    </queries>
+
     <application
         android:allowBackup="false"
         android:enableOnBackInvokedCallback="true"

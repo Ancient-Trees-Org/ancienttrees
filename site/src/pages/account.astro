@@ -96,7 +96,7 @@ const canonical = `${BASE_URL}/account`;
 
   <section id="st-sent" class="acct-card" hidden>
     <h1>Check your <em>inbox</em>.</h1>
-    <p class="acct-sub"><span id="sent-lead">We sent a sign-in code to</span> <strong id="sent-to"></strong>. <span id="sent-tail">The link in the mail works too.</span></p>
+    <p class="acct-sub"><span id="sent-lead">Tap the magic link in the email we sent to</span> <strong id="sent-to"></strong>. <span id="sent-tail"></span></p>
     <SignInCode lang="en" prefix="acct" />
     <p class="acct-actions">
       <button type="button" id="resend" class="go-btn ghost" disabled>Resend (<span id="cool">30</span>)</button>
@@ -421,8 +421,8 @@ const canonical = `${BASE_URL}/account`;
     if (lastEmail) sendLink(lastEmail, function(ok) {
       // A second mail makes the first one's code worthless, so say which to use.
       if (ok !== true) return;
-      document.getElementById("sent-lead").textContent = "We sent a new code to";
-      document.getElementById("sent-tail").textContent = "Use the one in the newest email.";
+      document.getElementById("sent-lead").textContent = "We sent a new email to";
+      document.getElementById("sent-tail").textContent = "Tap the magic link in the newest one.";
       if (window.atCodeStep) window.atCodeStep("acct");
     });
     startCooldown();

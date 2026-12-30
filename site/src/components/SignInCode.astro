@@ -1,5 +1,5 @@
 ---
-// THE CODE FROM THE SIGN-IN MAIL, on the website too (Hidde, 2026-12-15: "en doe
+// THE CODE FROM THE SIGN-IN MAIL, the spare beside the magic link (Hidde, 2026-12-30), on the website too (Hidde, 2026-12-15: "en doe
 // ook gelijk web"). The mail has carried digits beside its link since 2026-11-27
 // and only the apps had somewhere to type them. Slack, Notion and Airbnb show
 // this field after sending (CONVENTIONS.md), so a mail read on the phone signs
@@ -14,7 +14,8 @@ const T = signInCopy(lang);
 const n = codeLength();
 ---
 <form id={`${prefix}-code-form`} class="signin-form signin-code" data-digits={n} data-short={T.codeShort.replace("%s", String(n))} data-wrong={T.codeWrong} novalidate>
+  <p class="signin-or">{T.orCode}</p>
   <input type="text" id={`${prefix}-code`} inputmode="numeric" autocomplete="one-time-code" placeholder={"12345678".slice(0, n)} aria-label={T.codeLabel} aria-describedby={`${prefix}-code-no`}>
   <p class="signin-code-no" id={`${prefix}-code-no`} role="alert" hidden></p>
-  <button type="submit" class="oauth-btn oauth-loud"><span>{T.codeGo}</span></button>
+  <button type="submit" class="oauth-btn oauth-quiet"><span>{T.codeGo}</span></button>
 </form>

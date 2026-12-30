@@ -158,6 +158,13 @@ Hidde, 2026-12-16, on the line under Sources on the tree page: "the sentence und
 
 The first sentence was a fragment that said "Sources" again. One plain sentence: how it was made and from what, visitors included.
 
+## The sign-in mail holds a magic link
+
+> bad **Tap the button in the email we sent to you.**
+> good **Tap the magic link in the email we sent to you.** (Hidde, 2026-12-30: "dont call it the button - but magic link", "people understand that")
+
+The mail says "magic link" too; one name for one thing, in every language, on the send button as well.
+
 ## What's new tells somebody who already has the app
 
 Hidde, 2026-12-29, on the text for iPhone 1.1.1: "rare text zeg".

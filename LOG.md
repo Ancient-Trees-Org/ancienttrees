@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 session with Hidde: the magic link leads when you sign in, and signing out starts over
+
+- **What changed in the product:** after you ask for a sign-in mail, the iPhone app now says "Tap the magic link in the email we sent to ..." with Open Gmail or Open Mail as the big button; the code from the mail stands under it as the spare. Hidde, on his phone: the mail leads with the link and the screen led with the code. The same on Android and the website, in every language.
+- **Signing out** closes every page, so the next account starts on the map. He signed out in Settings, signed in with a new account and stood in Settings again.
+- iPhone: goes into 1.1.1, not sent to Apple yet. Android: in the next build after 21. Website: live with this push.
+- He also saw "Vienna" after typing "Wenen": his app is probably in English, and names follow the language of the app. The Dutch name is in his version and in the live data.
+
 ## 2026-12-30 session with Hidde: the Party Tree of Hobbiton has its whole portrait
 
 - **What changed in the product:** the Party Tree (matamata/mmt_001) now leads with a reader's photograph: the whole pine beside the lake, the Party Field in front. Hidde looked and said "yeah its sthe same tree put it up". It replaces a stock view of the trunk and lower limbs, which shows the same low limb on the left and the same split into steep stems. The pin stays, since it was confirmed at the tree.

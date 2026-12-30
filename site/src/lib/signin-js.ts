@@ -640,7 +640,9 @@ export const SIGNIN_JS = `
     f.value = '';
     f.dispatchEvent(new Event('input'));
     document.getElementById(p + '-code-no').hidden = true;
-    f.focus();
+    // Not on a phone: the magic link in the mail leads there, and the number pad would
+    // cover the words that say so (Hidde, 2026-12-30). A laptop types the code.
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches) f.focus();
   };
   wire('signin');
   wire('acct');

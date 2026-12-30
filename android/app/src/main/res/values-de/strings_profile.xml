@@ -20,9 +20,10 @@
     <string name="signin_check_sub">Wir haben dir einen Anmeldelink geschickt.</string>
     <string name="signin_open_gmail">Gmail öffnen</string>
     <string name="signin_open_mail">Mail öffnen</string>
-    <string name="signin_again">Neuen Code senden</string>
-    <string name="signin_check_sent_to">Wir haben einen Anmeldecode an %1$s geschickt.</string>
-    <string name="signin_check_sent_again">Wir haben einen neuen Code an %1$s geschickt. Nimm den aus der neuesten E-Mail.</string>
+    <string name="signin_again">Neue E-Mail senden</string>
+    <string name="signin_check_sent_to">Tippe auf den Magic Link in der E-Mail, die wir an %1$s geschickt haben.</string>
+    <string name="signin_check_sent_again">Wir haben eine neue E-Mail an %1$s geschickt. Tippe auf den Magic Link in der neuesten.</string>
+    <string name="signin_or_code">Oder gib den Code aus der E-Mail ein</string>
     <string name="signin_check_spam">Nicht da? Schau in deinen Spam-Ordner.</string>
     <string name="signin_suggest">Meintest du %1$s?</string>
     <string name="signin_change">Andere Adresse verwenden</string>

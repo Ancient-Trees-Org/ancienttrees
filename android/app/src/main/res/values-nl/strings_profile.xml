@@ -20,9 +20,10 @@
     <string name="signin_check_sub">We hebben je een inloglink gestuurd.</string>
     <string name="signin_open_gmail">Open Gmail</string>
     <string name="signin_open_mail">Open mail</string>
-    <string name="signin_again">Stuur een nieuwe code</string>
-    <string name="signin_check_sent_to">We hebben een inlogcode gestuurd naar %1$s.</string>
-    <string name="signin_check_sent_again">We hebben een nieuwe code gestuurd naar %1$s. Gebruik de code uit de nieuwste mail.</string>
+    <string name="signin_again">Nieuwe mail sturen</string>
+    <string name="signin_check_sent_to">Tik op de magic link in de mail die we naar %1$s hebben gestuurd.</string>
+    <string name="signin_check_sent_again">We hebben een nieuwe mail gestuurd naar %1$s. Tik op de magic link in de nieuwste.</string>
+    <string name="signin_or_code">Of typ de code uit de mail</string>
     <string name="signin_check_spam">Niet gevonden? Kijk in je spammap.</string>
     <string name="signin_suggest">Bedoel je %1$s?</string>
     <string name="signin_change">Ander adres gebruiken</string>

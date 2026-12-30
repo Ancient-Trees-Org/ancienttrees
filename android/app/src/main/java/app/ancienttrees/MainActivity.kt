@@ -1122,7 +1122,12 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         editProfile = { routes.editProfile = true },
         openPrivacy = { routes.openPrivacy() },
         openNotifications = { routes.openNotifications() },
-        signedOut = { routes.clear() },
+        signedOut = {
+            routes.clear()
+            // Behind the wall nothing stays open: the next account starts on the map
+            // (ContentView.swift; Hidde, 2026-12-30: it landed in Settings again).
+            if ("-wall" in launch.args || ("-no-wall" !in launch.args && app.ancienttrees.ui.AppSwitches.signInWall)) nav.startOver()
+        },
         signInForFeedback = { signInReason = app.ancienttrees.ui.SignInReason.Feedback; asking = true },
         args = launch.args,
                 )

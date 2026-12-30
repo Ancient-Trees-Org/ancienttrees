@@ -421,14 +421,17 @@ private fun SettingsInner(host: SettingsHost, onBack: () -> Unit, askSignOut: Bo
             message = stringResource(R.string.sign_out_body),
             onDismiss = { confirmingSignOut = false },
             buttons = listOf(
-                SheetButton(stringResource(R.string.sign_out), SheetKind.DESTRUCTIVE) {
+                SheetButton(stringResource(R.string.sign_out), SheetKind.DESTRUCTIVE, tag = "signout-confirm") {
                     confirmingSignOut = false
                     // NOTHING IS AWAITED BEFORE THE DOOR SHUTS (Profile.swift signOutNow).
                     if (!signingOut) {
                         signingOut = true
                         host.profiles.forgetLocally()
+                        // Its own scope: signing out closes this page, and the page's scope would
+                        // end the server's sign-out half way (2026-12-30).
+                        kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main.immediate)
+                            .launch { host.account.signOut(); signingOut = false }
                         host.signedOut()
-                        scope.launch { host.account.signOut(); signingOut = false }
                     }
                 },
                 SheetButton(stringResource(R.string.cancel), SheetKind.SECONDARY, tag = "signout-cancel") { confirmingSignOut = false },

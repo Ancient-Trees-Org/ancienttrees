@@ -117,6 +117,11 @@ class SignInFormWalk {
         rule.tapInSight("signin-email-send", slow)
 
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
+        // THE LINK LEADS (Hidde, 2026-12-30): the way to the mail stands above the field,
+        // and Sign in only shows once there is something to send.
+        rule.onNode(androidx.compose.ui.test.hasText("Tap the magic link in the email", substring = true)).assertExists()
+        assertTrue("Sign in shows with nothing to send", rule.onAllNodes(hasTestTag("signin-code-send")).fetchSemanticsNodes().isEmpty())
+        shot("link-step")
         rule.onNodeWithTag("signin-code-field").performTextInput("11111111")
         rule.waitUntil(slow) { synchronized(asked) { asked.isNotEmpty() } }
         // A REFUSED CODE LEAVES THE FIELD EMPTY (2026-12-17, PostHog: it stayed, and every
@@ -127,9 +132,9 @@ class SignInFormWalk {
         assertTrue("seven digits after a wrong code sent it again", synchronized(asked) { asked.size == 1 })
         rule.onNodeWithTag("signin-code-field").performTextClearance()
 
-        // A second mail says which code to use.
+        // A second mail says which one to use.
         rule.onNode(androidx.compose.ui.test.hasText("Send another", substring = true)).performScrollTo().performClick()
-        rule.waitUntilAtLeastOneExists(androidx.compose.ui.test.hasText("newest email", substring = true), slow)
+        rule.waitUntilAtLeastOneExists(androidx.compose.ui.test.hasText("the newest one", substring = true), slow)
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
         rule.waitForIdle()
         shot("code-second-mail")

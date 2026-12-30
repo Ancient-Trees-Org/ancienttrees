@@ -78,10 +78,28 @@ final class SignInWallWalk: XCTestCase {
         field.typeText("walk@example.org\n")
         let code = app.textFields["signin-code-field"]
         XCTAssertTrue(code.waitForExistence(timeout: 20), "no field for the code in the mail")
-        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5), "the number pad did not come by itself")
+        // THE LINK LEADS (Hidde, 2026-12-30): the button to the mail app above the
+        // field, and no number pad over it until the field is tapped.
+        let mail = app.buttons["signin-open-mail"]
+        XCTAssertTrue(mail.isHittable, "no button to the mail app")
+        XCTAssertLessThan(mail.frame.maxY, code.frame.minY, "the code stands above the way to the mail")
+        XCTAssertFalse(app.keyboards.firstMatch.waitForExistence(timeout: 2), "the number pad came by itself")
         let go = app.buttons["signin-code-send"]
-        XCTAssertTrue(go.isHittable, "Sign in is out of reach under the keyboard")
-        code.typeText("87654321")
+        XCTAssertFalse(go.exists, "Sign in shows with nothing to send")
+        let link = XCTAttachment(screenshot: app.screenshot())
+        link.lifetime = .keepAlways
+        link.name = "link-step"
+        add(link)
+        code.tap()
+        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5), "no number pad for the code")
+        XCTAssertTrue(code.isHittable, "the number pad covers the field")
+        code.typeText("8765")
+        XCTAssertTrue(go.waitForExistence(timeout: 3), "no Sign in for a typed code")
+        let typing = XCTAttachment(screenshot: app.screenshot())
+        typing.lifetime = .keepAlways
+        typing.name = "code-typing"
+        add(typing)
+        code.typeText("4321")
         let wrong = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'That code did not work'")).firstMatch
         XCTAssertTrue(wrong.waitForExistence(timeout: 10), "a wrong code said nothing")
         XCTAssertTrue(wrong.isHittable, "the number pad covers what went wrong")
@@ -89,16 +107,16 @@ final class SignInWallWalk: XCTestCase {
         XCTAssertEqual(code.value as? String, "12345678", "the refused code still stands in the field")
         code.typeText("8765")
         XCTAssertEqual(code.value as? String, "8765", "a new code cannot be typed straight after a wrong one")
-        // A second mail says which code to use.
-        let again = app.buttons["Send another code"]
+        // A second mail says which one to use.
+        let again = app.buttons["Send another email"]
         if !again.isHittable {
             let title = app.staticTexts["Check your email"]
             title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
                 .press(forDuration: 0.05, thenDragTo: title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: -4)))
         }
         again.tap()
-        let newest = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'newest email'")).firstMatch
-        XCTAssertTrue(newest.waitForExistence(timeout: 10), "a second mail does not say which code to use")
+        let newest = app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'the newest one'")).firstMatch
+        XCTAssertTrue(newest.waitForExistence(timeout: 10), "a second mail does not say which one to use")
         let second = XCTAttachment(screenshot: app.screenshot())
         second.lifetime = .keepAlways
         second.name = "code-second-mail"
@@ -169,6 +187,22 @@ final class SignInWallWalk: XCTestCase {
         app.buttons["signin-email"].tap()
         XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 5), "email field did not open")
         XCTAssertEqual(box.value as? String, "1", "the yes went on the email step")
+    }
+
+    // SIGNING OUT STARTS OVER (Hidde, 2026-12-30): he signed out in Settings, signed
+    // in with a new account and stood in Settings again. Nothing of the last
+    // account's place may wait behind the wall. XCUITest still lists what is there.
+    func testSigningOutLeavesNoPageBehindTheWall() {
+        let app = launch(["-signed-in", "-no-cover", "-tab=2", "-settings"])
+        let out = app.buttons["settings-signout"]
+        for _ in 0..<8 where !(out.exists && out.isHittable) { app.swipeUp() }
+        XCTAssertTrue(out.isHittable, "no Sign out in Settings")
+        out.tap()
+        let yes = app.buttons["signout-confirm"]
+        XCTAssertTrue(yes.waitForExistence(timeout: 5), "Sign out asks nothing")
+        yes.tap()
+        XCTAssertTrue(app.descendants(matching: .any)["signin-wall"].waitForExistence(timeout: 10), "no wall after signing out")
+        XCTAssertTrue(out.waitForNonExistence(timeout: 5), "Settings still stands behind the wall")
     }
 
     func testSignedInNeverSeesTheWall() {

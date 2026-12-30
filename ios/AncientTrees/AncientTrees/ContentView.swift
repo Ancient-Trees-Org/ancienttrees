@@ -1123,6 +1123,9 @@ struct ContentView: View {
         // clock would have asked, now that the map is on screen.
         .onChange(of: walled) { was, now in
             if was && !now { askForLocationOnce() }
+            // SIGNING OUT STARTS OVER (Hidde, 2026-12-30): Settings stayed open
+            // behind the wall, and the next account landed in it.
+            if !was && now { mapPath = []; explorePath = []; collectPath = []; feedPath = []; tab = 0 }
         }
         // 2.4 SECONDS, and the number comes from reading rather than from a
         // convention, because neither platform publishes one for this.

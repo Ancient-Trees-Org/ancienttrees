@@ -463,8 +463,8 @@ internal fun CheckYourEmail(account: Account, to: String) {
     val scope = rememberCoroutineScope()
     var code by remember(to) { mutableStateOf("") }
     var checking by remember { mutableStateOf(false) }
-    val focus = remember { FocusRequester() }
-    LaunchedEffect(to) { runCatching { focus.requestFocus() } }
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val mail = remember(to) { mailApp(context, to) }
     val submit = {
         if (!checking) {
             checking = true
@@ -507,6 +507,20 @@ internal fun CheckYourEmail(account: Account, to: String) {
         // Where a link that is not in the inbox usually is (Hidde, 2026-11-20).
         Text(stringResource(R.string.signin_check_spam), fontSize = 15.sp, color = brand.inkSoft, textAlign = TextAlign.Center)
     }
+    // THE LINK LEADS, THE CODE IS THE SPARE (SignIn.swift; Hidde, 2026-12-30): the button
+    // to the mail app first, the field small under it, no keyboard until it is tapped.
+    mail?.let { (label, open) ->
+        Box(Modifier.testTag("signin-open-mail")) {
+            SheetButtonView(SheetButton(stringResource(label), if (code.isEmpty()) SheetKind.PRIMARY else SheetKind.SECONDARY) {
+                Measure.signInStep("open_mail")
+                open()
+            })
+        }
+    }
+    Text(
+        stringResource(R.string.signin_or_code), fontSize = 15.sp, color = brand.inkSoft,
+        textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
+    )
     // The eight digits, centred and large (SignIn.swift: title2, monospaced
     // digits, semibold, a capsule on the muted surface); the eighth digit sends.
     BasicTextField(
@@ -526,7 +540,7 @@ internal fun CheckYourEmail(account: Account, to: String) {
         cursorBrush = SolidColor(brand.moss),
         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword, imeAction = ImeAction.Go, autoCorrectEnabled = false),
         keyboardActions = KeyboardActions(onGo = { submit() }),
-        modifier = Modifier.fillMaxWidth().focusRequester(focus).testTag("signin-code-field"),
+        modifier = Modifier.fillMaxWidth().testTag("signin-code-field"),
         decorationBox = { inner ->
             Box(
                 Modifier.fillMaxWidth().height(56.dp).background(brand.surfaceMuted, RoundedCornerShape(50)).padding(horizontal = 18.dp),
@@ -540,7 +554,8 @@ internal fun CheckYourEmail(account: Account, to: String) {
             }
         },
     )
-    Box(
+    // Only once there is something to send: one loud button at a time.
+    if (code.isNotEmpty()) Box(
         Modifier.fillMaxWidth().height(52.dp).clip(RoundedCornerShape(50)).background(brand.moss.copy(alpha = if (checking) 0.5f else 1f))
             .clickable(enabled = !checking, role = Role.Button) { submit() }.testTag("signin-code-send"),
         contentAlignment = Alignment.Center,
@@ -564,6 +579,24 @@ internal fun CheckYourEmail(account: Account, to: String) {
         modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { account.useDifferentAddress() }
             .testTag("signin-change-address"),
     )
+}
+
+/**
+ * The mail app to open from "Check your email", by the ADDRESS (Hidde, 2026-10-14): a Gmail
+ * address opens Gmail, anything else the phone's mail app. Null when nothing opens mail.
+ */
+private fun mailApp(context: android.content.Context, address: String): Pair<Int, () -> Unit>? {
+    val pm = context.packageManager
+    val a = address.lowercase()
+    if (a.endsWith("@gmail.com") || a.endsWith("@googlemail.com")) {
+        pm.getLaunchIntentForPackage("com.google.android.gm")?.let { i ->
+            return R.string.signin_open_gmail to { runCatching { context.startActivity(i) } }
+        }
+    }
+    val mail = android.content.Intent.makeMainSelectorActivity(android.content.Intent.ACTION_MAIN, android.content.Intent.CATEGORY_APP_EMAIL)
+        .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+    if (mail.resolveActivity(pm) != null) return R.string.signin_open_mail to { runCatching { context.startActivity(mail) } }
+    return null
 }
 
 /** The icon the home screen shows, 56 with radius 14 and a hairline, never a lookalike. */

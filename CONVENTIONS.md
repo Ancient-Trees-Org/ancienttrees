@@ -29,6 +29,17 @@ written down; treat those as weaker and re-check before leaning on them.
 
 ---
 
+## After the sign-in mail: the magic link leads, the code is the spare (2026-12-30, from memory)
+
+Hidde, on his iPhone: the mail leads with the magic link and the code is the backup, "zo moet dat scherm er ook uitzien". Slack, Notion and Medium put the way to the mail app first and the code under it (from memory, not read today).
+
+- **The words.** "Tap the magic link in the email we sent to ...", and "Email me a magic link" on the send button: the mail says magic link too (Hidde: "dont call it the button - but magic link", "people understand that").
+- **The apps.** Open Gmail or Open Mail is the loud button, chosen by the address. The code field stands under "Or type the code from the email", without opening the number pad; Sign in shows once a digit is typed. The website has no mail app to open: words first, field under them.
+- **The code stays.** Since 23 December 227 of 318 phones that asked for a mail typed the code and 27 came back through the link.
+- **After signing out** behind the wall every page closes and the next account starts on the map.
+
+Tests: SignInWallWalk and SignInFormWalk on both platforms.
+
 ## The first tree opens by itself (2026-12-21, looked up; small card 2026-12-28)
 
 After the phone's location question the map goes out to you and the best tree near you, and that tree's card opens by itself, once. iPhone and Android; the website not yet.

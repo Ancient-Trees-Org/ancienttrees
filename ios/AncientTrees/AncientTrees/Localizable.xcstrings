@@ -10162,54 +10162,54 @@
         }
       }
     },
-    "Email me a code": {
+    "Email me a magic link": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schick mir einen Code per E-Mail"
+            "value": "Schick mir einen Magic Link per E-Mail"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envíame un código por correo"
+            "value": "Envíame un enlace mágico por correo"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recevoir un code par e-mail"
+            "value": "Recevoir un lien magique par e-mail"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inviami un codice via email"
+            "value": "Inviami un magic link via email"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "コードをメールで送る"
+            "value": "マジックリンクをメールで送る"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이메일로 코드 받기"
+            "value": "이메일로 매직 링크 받기"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mail me een code"
+            "value": "Mail me een magic link"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar código por email"
+            "value": "Enviar link mágico por email"
           }
         }
       }
@@ -20892,54 +20892,54 @@
         }
       }
     },
-    "Send another code": {
+    "Send another email": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Neuen Code senden"
+            "value": "Neue E-Mail senden"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar otro código"
+            "value": "Enviar otro correo"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoyer un autre code"
+            "value": "Envoyer un autre e-mail"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invia un altro codice"
+            "value": "Invia un'altra email"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "もう一度コードを送る"
+            "value": "もう一度メールを送る"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "코드 다시 보내기"
+            "value": "메일 다시 보내기"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieuwe code sturen"
+            "value": "Nieuwe mail sturen"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar outro código"
+            "value": "Enviar outro email"
           }
         }
       }
@@ -29064,106 +29064,262 @@
         }
       }
     },
-    "We sent a new code to %@. Use the one in the newest email.": {
+    "We sent a new email to %@. Tap the magic link in the newest one.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wir haben einen neuen Code an %@ geschickt. Nimm den aus der neuesten E-Mail."
+            "value": "Wir haben eine neue E-Mail an %@ geschickt. Tippe auf den Magic Link in der neuesten."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hemos enviado un código nuevo a %@. Usa el del correo más reciente."
+            "value": "Hemos enviado un correo nuevo a %@. Toca el enlace mágico del más reciente."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nous avons envoyé un nouveau code à %@. Utilisez celui du dernier e-mail."
+            "value": "Nous avons envoyé un nouvel e-mail à %@. Touchez le lien magique du plus récent."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abbiamo inviato un nuovo codice a %@. Usa quello dell'email più recente."
+            "value": "Abbiamo inviato una nuova email a %@. Tocca il magic link in quella più recente."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@に新しいコードを送りました。最新のメールのコードを使ってください。"
+            "value": "%@に新しいメールを送りました。最新のメールのマジックリンクをタップしてください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@(으)로 새 코드를 보냈어요. 가장 최근 메일의 코드를 사용하세요."
+            "value": "%@(으)로 새 메일을 보냈어요. 가장 최근 메일의 매직 링크를 탭하세요."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "We hebben een nieuwe code gestuurd naar %@. Gebruik de code uit de nieuwste mail."
+            "value": "We hebben een nieuwe mail gestuurd naar %@. Tik op de magic link in de nieuwste."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviámos um novo código para %@. Usa o do email mais recente."
+            "value": "Enviámos um novo email para %@. Toca no link mágico do mais recente."
           }
         }
       }
     },
-    "We sent a sign-in code to %@.": {
+    "Or type the code from the email": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wir haben einen Anmeldecode an %@ geschickt."
+            "value": "Oder gib den Code aus der E-Mail ein"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hemos enviado un código de acceso a %@."
+            "value": "O escribe el código del correo"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nous avons envoyé un code de connexion à %@."
+            "value": "Ou saisissez le code reçu par e-mail"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abbiamo inviato un codice di accesso a %@."
+            "value": "Oppure inserisci il codice dell'email"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@にログインコードを送りました。"
+            "value": "またはメールのコードを入力"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@(으)로 로그인 코드를 보냈어요."
+            "value": "또는 메일에 있는 코드 입력"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "We hebben een inlogcode gestuurd naar %@."
+            "value": "Of typ de code uit de mail"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviámos um código de início de sessão para %@."
+            "value": "Ou escreve o código do email"
+          }
+        }
+      }
+    },
+    "Open Mail": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mail öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Mail"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir Mail"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Mail"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メールを開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mail 열기"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Mail"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir o Mail"
+          }
+        }
+      }
+    },
+    "Open Gmail": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gmail öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Gmail"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir Gmail"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Gmail"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gmailを開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gmail 열기"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Gmail"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir o Gmail"
+          }
+        }
+      }
+    },
+    "Tap the magic link in the email we sent to %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf den Magic Link in der E-Mail, die wir an %@ geschickt haben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca el enlace mágico del correo que hemos enviado a %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez le lien magique dans l'e-mail envoyé à %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocca il magic link nell'email che abbiamo inviato a %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@に送ったメールのマジックリンクをタップしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@(으)로 보낸 메일의 매직 링크를 탭하세요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tik op de magic link in de mail die we naar %@ hebben gestuurd."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca no link mágico do email que enviámos para %@."
           }
         }
       }

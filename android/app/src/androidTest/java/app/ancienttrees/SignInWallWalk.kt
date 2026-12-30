@@ -156,6 +156,52 @@ class SignInWallWalk {
         }
     }
 
+    // SIGNING OUT STARTS OVER (Hidde, 2026-12-30, on his iPhone): he signed out in Settings,
+    // signed in with a new account and stood in Settings again. His own path, both sign-ins
+    // answered here.
+    @Test fun signingOutAndInAgainStartsOnTheMap() {
+        val session = """{"access_token":"walk","refresh_token":"walk","expires_in":3600,"user":{"id":"00000000-0000-4000-8000-000000000001","email":"walk@example.org"}}"""
+        Supa.testAnswer = { path ->
+            when {
+                path.startsWith("/auth/v1/otp") -> Supa.Reply(200, "{}")
+                path.startsWith("/auth/v1/verify") -> Supa.Reply(200, session)
+                path.startsWith("/auth/v1/logout") -> { synchronized(asked) { asked += path }; Supa.Reply(204, "") }
+                else -> Supa.Reply(0, "")
+            }
+        }
+        try {
+            launch("-tab=2", "-settings")
+            throughTheCode()
+            rule.waitUntilAtLeastOneExists(hasTestTag("settings-signout"), slow)
+            rule.tapInSight("settings-signout", slow)
+            rule.waitUntilAtLeastOneExists(hasTestTag("signout-confirm"), slow)
+            rule.onNodeWithTag("signout-confirm").performClick()
+            rule.waitUntil(slow) { synchronized(asked) { asked.any { it.startsWith("/auth/v1/logout") } } }
+            throughTheCode()
+            // Collected has a map of its own, so the tab says where they stand, not the count.
+            rule.waitUntilAtLeastOneExists(hasTestTag("tab-map") and androidx.compose.ui.test.isSelected(), slow)
+            assertFalse("the next account lands in Settings", exists("settings-signout"))
+        } finally {
+            scenario?.close()
+            scenario = null
+            ApplicationProvider.getApplicationContext<android.content.Context>()
+                .getSharedPreferences("auth", android.content.Context.MODE_PRIVATE).edit().remove("session.refresh").commit()
+        }
+    }
+
+    /** Email, Send, the code: through the wall as a person goes. */
+    private fun throughTheCode() {
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
+        rule.onNodeWithTag("signin-email").performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)
+        rule.onNodeWithTag("signin-email-field").performTextInput("walk@example.org")
+        rule.waitForIdle()
+        rule.tapInSight("signin-email-send", slow)
+        rule.waitUntilAtLeastOneExists(hasTestTag("signin-code-field"), slow)
+        rule.onNodeWithTag("signin-code-field").performTextInput("12345678")
+        rule.waitUntil(slow) { !exists("signin-wall") }
+    }
+
     private fun maps(): Int {
         var n = -1
         scenario?.onActivity { n = app.ancienttrees.map.LiveMaps.count }

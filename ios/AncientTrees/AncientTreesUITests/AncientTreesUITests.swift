@@ -631,15 +631,15 @@ final class AncientTreesUITests: XCTestCase {
         // on 2026-08-29 and the test did not move with it.
         XCTAssertTrue(app.staticTexts["Sign in to keep this one"].waitForExistence(timeout: 10),
                       "the sign-in sheet did not present")
-        // "a code" since 2026-12-15: the mail carries the
-        // digits and the next step has their field. Named rather than matched
+        // "a link" since 2026-12-30: the mail leads with its
+        // button and the next step says so. Named rather than matched
         // loosely: a sign-in sheet is full of buttons that sound alike.
         // Since 2026-10-01 the typed route sits behind a third button, "Continue
         // with email" (Hidde: Apple, Google and email as three equal buttons),
         // so the field and its send button appear only after that tap.
         let route = app.buttons["signin-email"]
         if route.waitForExistence(timeout: 5) { route.tap() }
-        XCTAssertTrue(app.buttons["Email me a code"].waitForExistence(timeout: 5),
+        XCTAssertTrue(app.buttons["Email me a magic link"].waitForExistence(timeout: 5),
                       "the email route is missing from the sign-in sheet")
     }
 

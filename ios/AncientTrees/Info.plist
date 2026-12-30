@@ -17,5 +17,11 @@
 			</array>
 		</dict>
 	</array>
+	<!-- Asked only to say "Open Gmail" on the Check your email step (SignIn.swift). -->
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>googlegmail</string>
+		<string>message</string>
+	</array>
 </dict>
 </plist>

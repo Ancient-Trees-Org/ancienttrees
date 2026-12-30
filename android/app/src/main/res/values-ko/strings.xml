@@ -25,7 +25,7 @@
     <string name="signin_sub">계정이 있으면 수집하고 저장한 나무가 그대로 남아요.</string>
     <string name="signin_sub_named">로그인하고 %1$s 저장하기. 계정이 있으면 어느 기기에서나 수집한 나무가 그대로 남아요.</string>
     <string name="signin_placeholder">you@example.com</string>
-    <string name="signin_send">이메일로 코드 받기</string>
+    <string name="signin_send">이메일로 매직 링크 받기</string>
     <string name="signin_apple">Apple로 계속하기</string>
     <string name="signin_google">Google로 계속하기</string>
     <string name="signin_email">이메일로 계속하기</string>

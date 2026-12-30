@@ -103,6 +103,12 @@ class Nav(initialTab: Int) {
     /** Take every page matching [what] off every stack (signing out leaves no profile page open). */
     fun removeAll(what: (Page) -> Boolean) = stacks.forEach { s -> s.removeAll { what(it.page) } }
 
+    /** Nothing open and back on the map: signing out behind the wall (Hidde, 2026-12-30). */
+    fun startOver() {
+        stacks.forEach { it.clear() }
+        tab = 0
+    }
+
     /** The tab and each stack as text, for Android's saved state ([NavSaver]). */
     fun toSaved(): List<String> = listOf(tab.toString()) + stacks.map { s ->
         s.mapNotNull { encodePage(it.page) }.joinToString(PAGE_SEP)

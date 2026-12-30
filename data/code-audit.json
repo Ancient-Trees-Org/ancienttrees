@@ -2598,6 +2598,26 @@
    "found_by": "review",
    "test": "scripts/preflight.py check_one_latin_name_per_common_name",
    "fixed_in": "1382400e8"
+  },
+  {
+   "id": "ESC-2026-12-30-signing-out-in-settings-and-in-again-wit",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/ContentView.swift",
+   "summary": "Signing out in Settings and in again with another account landed in Settings instead of on the map",
+   "first_seen": "2026-12-30",
+   "status": "open",
+   "found_by": "hidde"
+  },
+  {
+   "id": "ESC-2026-12-30-the-sign-in-screen-led-with-the-code-whi",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/SignIn.swift",
+   "summary": "The sign-in screen led with the code while the mail leads with the magic link",
+   "first_seen": "2026-12-30",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }
