@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-30 reader judge: the Torsebro beech kept as a lead, nothing else waiting
+
+- **Nothing changed in the product.** The one open item was the beech at Torsebro bruk (submission 3305), sent from the app two minutes after the oak that went live this afternoon. Six hours on there is still no sightings row for it (867A3751) and the submission carries no photograph. The pin was placed by hand, and the county board's register has only oaks within 400 m. With no photograph and no GPS fix there is nothing for it to go live on, so it is a lead in data/leads/knislinge.json (verdict `lead`) and gets judged when a photograph arrives. No mail went: the reader's congratulation for the oak is already on its way.
+- **Worth watching:** a tree submission from app:collect with no sightings row behind it happened once before (tip 2032, Ise, 2026-12-03). Either the reader removed it, or the photograph got lost on the way up. Two cases are not enough evidence for a BUG row. A third one should get a BUG row.
+- Nothing else waited: no copyright notices, photographs in the queue, reports, note checks, readers' edits, new notes, feedback, mailed photos or readers' words. The 12 open leads in _sightings.json are still our own account's. The backlog was empty at the start and at the end. qa source checks found nothing to fix, preflight 0 problems, i18ncheck clean.
+
 ## 2026-12-30 reader judge: an oak at Torsebro bruk goes live, a beech waits for its photograph
 
 - **What changed in the product:** the Torsebro Bruk Oak (knislinge/knl_002) is live. A reader sent it through the app, with the photograph of the whole oak alone on open grass beside a footpath, bare in December. The county board of Skåne's tree inventory has an oak 622 cm round 22 m from the reader's pin (LstM.45312, measured 2007), so the pin sits on the register's coordinate and is marked approximate, and the girth is the register's. The age is the reader's estimate, 300 to 500 years, in the age field. Knislinge's page now names two oaks, and the new one with its photograph leads the page. Titles in the eight app languages. The congratulation mail goes once the deploy is out (tree_approved.py).

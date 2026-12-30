@@ -1,0 +1,14 @@
+{
+  "leads": [
+    {
+      "name": "A beech a reader sent from Torsebro bruk",
+      "species": "Beech (Fagus sp.)",
+      "latitude": 56.10715,
+      "longitude": 14.12771,
+      "location_precision": "approximate",
+      "source": "reader tip, submission 3305 (2026-12-30), pin placed on the map by hand",
+      "why": "2026-12-30 reader judge: sent from the app two minutes after the Torsebro Bruk Oak (knl_002), about 150 m south of it, with a short description of a tall, straight, big beech and no photograph. Six hours later there is still no sightings row for it (867A3751), so the photograph never reached the server, or the reader removed it. Without a GPS fix or a photograph a reader's tree has nothing to go live on (rules/research.md Verify), and the county board's register holds only oaks within 400 m. When a photograph or a sightings row arrives, judge it under the closed list. Nothing else is missing."
+    }
+  ],
+  "blocked": []
+}

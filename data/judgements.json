@@ -357,8 +357,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "No photograph and no GPS fix: the pin was placed by hand and the sighting 867A3751 never reached the server. County register holds only oaks within 400 m. Kept in data/leads/knislinge.json, judged when the photograph arrives.",
    "hidde": null,
    "agreed": null
   },
