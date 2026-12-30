@@ -27590,9 +27590,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "held",
+   "why": "LOOKED 2026-12-30 (not_special): four mature Corsican pines of ordinary size for Bournemouth, slender straight trunks behind a row of lock-up garages, photographed from a block of flats. Bournemouth's streets and chines carry thousands of pines like these; nothing in the photograph sets these four apart, and the strip has no way in. A group, not one tree with one place to stand.",
+   "seen": "2026-12-30",
+   "hold": "not_special",
+   "judged": "2026-12-30"
   }
  ]
 }

@@ -821,6 +821,78 @@
    "agreed": null
   },
   {
+   "id": "sight:df89485a-2578-4937-abb1-308ad7bdda23",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Acton Park Sweet Chestnut",
+   "city": "Wrexham",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "out/sightings/df89485a-2578-4937-abb1-308ad7bdda23.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 29,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "publish",
+   "reason": "the Acton Park chestnut in winter, whole tree, first photograph on its page; pin moved 29 m to the reader's fix",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:59d12159-fd15-43ab-bb68-b499f113f726",
+   "seen": "2026-12-30",
+   "kind": "photo of a tree we map",
+   "tree": "The Restormel Sessile Oak",
+   "city": "Lostwithiel",
+   "species": "Sessile Oak (Quercus petraea)",
+   "photo": "out/sightings/59d12159-fd15-43ab-bb68-b499f113f726.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 24,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sessile Oak (Quercus petraea)"
+   },
+   "verdict": "publish",
+   "reason": "the Restormel oak from lower down the lane, same ivied trunk forking low; into the gallery beside the reader's earlier lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "The Hidden Corsican Grove of Westbourne",
+   "city": null,
+   "species": "Corsican Pine",
+   "photo": "p_bd4b33911efb53e848c36cea/FBBA6C29-6B7C-4475-9AB0-0A703E4ECDF0.jpg",
+   "reader_note": "A striking group of four mature Corsican pines (Pinus nigra subsp. laricio) growing within a secluded strip of land between residential garage complexes in Westbourne, Bournemouth.\n\nTheir tall, predominantly branch-free trunks support expansive, interconnecting evergreen crowns, creating an impressive woodland skyline above the surrounding buildings.\n\nThe trees occupy an area without pedestrian access or formal landscaping, surrounded by dense undergrowth that provides a potential refuge for urb",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Corsican Pine"
+   },
+   "verdict": "hold",
+   "reason": "not_special: four mature Corsican pines of ordinary Bournemouth size behind lock-up garages, a strip with no way in; a group, not one tree to walk to",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
    "seen": "2026-12-29",
    "kind": "photo of a tree we map",

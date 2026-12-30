@@ -996,6 +996,11 @@
    "status": "handled",
    "what": "a bare test string from the profile screen, part of the same app test; nothing to do"
   },
+  "3324": {
+   "date": "2026-12-30",
+   "status": "handled",
+   "what": "thanks, and a no to the Bournemouth ambassador question: recorded with ambassador.py --declined"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
