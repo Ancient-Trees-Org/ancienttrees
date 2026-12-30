@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-30 session with Hidde: the Android start that stood still, looked into, nothing changed
+
+- **Nothing changed in the product.** One phone on build 21 (Romania) stood still for 3.6 seconds on the opening photograph. Google's test robots report the same line (`HardwareRenderer.setStopped`): the app waits for the phone to draw its first picture. It is a wait, not a crash.
+- **Reproduced only on an emulator drowned in other work** (16 busy loops per core): 3.1 seconds, the same line. With nothing beside it, on one core, build 21's successor opens in about 0.3 seconds and no frame is frozen.
+- **Tried and thrown away:** reading the tree list after the first picture for somebody new, at a lower priority. Under load it froze 3 of 6 starts against 2 of 6 without it. On one weak core there was no freeze either way; the first picture came about 0.1 second sooner, and beside other work the trees came after 10 seconds instead of 4. Our own reading is not the cause; do not build this again without new evidence.
+- Build 16 does not count frozen frames, so nobody can say yet whether 21 is worse. **To do with the 100% check:** `python3 scripts/posthog.py --frozen`, and look at how many real phones freeze on "cover", robots left out.
+
 ## 2026-12-30 reader judge: one photograph sent twice, nothing else waiting
 
 - **What changed in the product:** nothing. The only thing waiting was a photograph of the Bonsai Ginkgo of Na Slupi in Prague (prague/prg_013), sighting 60ee40b2. It is the very same file, byte for byte, as the first of the two wider views from this morning's send (cd3a1276), which is already in the gallery. Rejected as a duplicate. The reader gets no mail for it.
