@@ -292,4 +292,5 @@
     <string name="photo_delete_message">あなたの木から外れます。すでにその木のページに載っている場合は、そのまま残ります。</string>
     <string name="photo_deleted">写真を削除しました</string>
     <string name="signin_wall_line">近くの古い木を見つけて、あなたの木も追加できます。</string>
+    <string name="app_lang">ja</string>
 </resources>

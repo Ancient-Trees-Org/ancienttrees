@@ -294,4 +294,5 @@
     <string name="photo_delete_message">De foto verdwijnt uit je bomen. Staat hij al op de pagina van de boom, dan blijft hij daar staan.</string>
     <string name="photo_deleted">Foto verwijderd</string>
     <string name="signin_wall_line">Vind oude bomen in de buurt en voeg je eigen toe.</string>
+    <string name="app_lang">nl</string>
 </resources>

@@ -297,4 +297,6 @@
     <string name="camera_shutter">Take photo</string>
     <string name="camera_switch">Switch camera</string>
     <string name="signin_wall_line">Find old trees nearby and add your own.</string>
+    <!-- Which of these files the app is reading, for Measure.kt. Never shown. -->
+    <string name="app_lang">en</string>
 </resources>

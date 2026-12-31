@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 session: the apps say which language they are shown in
+
+- **From the next version on, on iPhone and Android, we can count the languages the app is used in.** Hidde asked whether every language is used and nothing could say: only phones with notifications on carry one, 59 so far. Every event now carries `app_lang`, the language the app is shown in and not the phone's own (a Swedish phone reads English and says "en"). iPhone 1.1.1 and Android build 22 do not send it.
+- `python3 scripts/posthog.py --languages` counts phones per language. The privacy page names it.
+
 ## 2026-12-31 session: the numbers on a profile, twice as wide on a computer
 
 - **The window that opens from the counts on a profile** (Leaderboards, most popular contribution, countries, oldest trees, species) is 760 wide on a computer instead of 384, with larger type and pictures, the two leaderboards side by side and six species in a row. Hidde: "een beetje klein, prima voor mobiel". Phones and both apps are unchanged. Looked at on the live page at 1440, 1280 and 375, with one country and with twelve.

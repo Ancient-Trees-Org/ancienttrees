@@ -12,7 +12,7 @@
 // build (CLAUDE.md hard list 5: fewer is better).
 //
 // WHAT WE SEND (privacy page, "What the app records"): an event name, the app
-// version, the major system version, how this copy was built (`debug` or
+// version, the major system version, the language the app is shown in, how this copy was built (`debug` or
 // `play`), an install id that is a random UUID made on this phone, whether an
 // account is signed in, and while one is, its account id. No email, no name, no
 // coordinates, no advertising id. `$process_person_profile: false`, as on the iPhone.
@@ -30,6 +30,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.content.pm.ApplicationInfo
 import android.os.Build
+import app.ancienttrees.R
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -63,6 +64,12 @@ object Measure {
     /** The version code ("42"), as the iPhone sends CFBundleVersion (Measure.swift, 2026-11-18). */
     private var buildNumber = "?"
     private var build = "play"
+    /**
+     * THE LANGUAGE THE APP IS SHOWN IN ("es"), as Measure.swift `language` (Hidde, 2026-12-31).
+     * Read from our own strings (R.string.app_lang) and not from the phone's locale, so a
+     * Catalan phone that reads English says "en". Asked per event: the phone can change it.
+     */
+    private var appLang: () -> String = { "en" }
 
     /** Whether an account was signed in when the event happened, and which one (Measure.swift). */
     @Volatile var signedIn = false
@@ -134,6 +141,7 @@ object Measure {
             if (Build.VERSION.SDK_INT >= 28) it.longVersionCode.toString() else it.versionCode.toString()
         } ?: "?"
         build = if (app.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) "debug" else "play"
+        appLang = { app.getString(R.string.app_lang) }
         enabled = !isEmulator() || "-measure" in args
     }
 
@@ -159,6 +167,7 @@ object Measure {
         version: String,
         buildNumber: String,
         osMajor: String,
+        appLang: String,
         build: String,
         signedIn: Boolean,
         account: String?,
@@ -170,6 +179,7 @@ object Measure {
         p.put("app_version", version)
         p.put("build_number", buildNumber)
         p.put("os", "Android $osMajor")
+        p.put("app_lang", appLang)
         p.put("build", build)
         p.put("signed_in", if (signedIn) "yes" else "no")
         if (signedIn && account != null) p.put("account", account)
@@ -186,8 +196,8 @@ object Measure {
     /** Record one thing somebody did. Never blocks, never retries in the moment, never surfaces an error. */
     fun event(name: String, props: Map<String, String> = emptyMap()) {
         if (!enabled) return
-        val b = body(name, props, installId, version, buildNumber, Build.VERSION.RELEASE.substringBefore('.'), build,
-            signedIn, account, Date())
+        val b = body(name, props, installId, version, buildNumber, Build.VERSION.RELEASE.substringBefore('.'),
+            appLang(), build, signedIn, account, Date())
         val data = b.toString()
         io.launch { if (!post(data)) enqueue(data) }
     }

@@ -20,7 +20,8 @@
 // today. What is left is one HTTP POST of a JSON object, which is what an
 // analytics SDK is underneath.
 //
-// WHAT WE SEND: an event name, the app version and build number, the major OS version, how the
+// WHAT WE SEND: an event name, the app version and build number, the major OS version, the
+// language the app is shown in (Hidde, 2026-12-31), how the
 // copy was built (debug, testflight or appstore, see `build` below), and an
 // install id that is a random UUID made on this phone, and, while somebody is
 // signed in, their account id (`account`). No email, no name, no coordinates,
@@ -145,6 +146,14 @@ public enum Measure {
     /// opens on the map.
     public static var tab = "Map"
 
+    /// THE LANGUAGE THE APP IS SHOWN IN ("es"), never the phone's own wish list:
+    /// a Swedish phone reads English here and says "en" (Hidde, 2026-12-31, on
+    /// whether every language is used: nothing could say). `app_lang`, because
+    /// "push-opened" already carries the notification's own `lang`.
+    static func language(_ shown: [String] = Bundle.main.preferredLocalizations) -> String {
+        String((shown.first ?? "en").prefix(2)).lowercased()
+    }
+
     /// Record one thing somebody did. Never blocks, never retries in the moment,
     /// never surfaces an error: a measurement that costs somebody a spinner has
     /// cost more than it is worth.
@@ -163,6 +172,7 @@ public enum Measure {
         p["app_version"] = version
         p["build_number"] = buildNumber
         p["os"] = "iOS \(ProcessInfo.processInfo.operatingSystemVersion.majorVersion)"
+        p["app_lang"] = language()
         p["build"] = build
         p["signed_in"] = signedIn ? "yes" : "no"
         if signedIn, let account { p["account"] = account }
