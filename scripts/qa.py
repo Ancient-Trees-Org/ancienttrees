@@ -3376,12 +3376,15 @@ def check_no_owner_name():
     that first name with public consent (and its language copies). The
     session that named him did not widen this check, and every deploy failed
     on baarn.html until it was. The surname stays refused there too.
+
+    A third, 2026-12-31: the new press page carries his first name and portrait
+    ("ok top", asked in those words; blueprint v1.32). The surname stays refused.
     """
     out = []
     hits = []
     pattern = re.compile(r"\bHidde\b|\bBurgmans\b", re.I)
     surname = re.compile(r"\bBurgmans\b", re.I)
-    first_name_ok = {"about"}
+    first_name_ok = {"about", "press"}
     try:
         amb = json.loads((ROOT / "data" / "ambassadors.json").read_text(encoding="utf-8"))
         for a in amb.get("ambassadors") or []:
