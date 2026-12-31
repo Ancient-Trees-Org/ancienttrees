@@ -322,7 +322,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
     {tree.paid_entry && (
       <p class="tb-ticket">
         <Fragment set:html={icon("ticket", "fill", "ic tb-ticket-ic")} />
-        <span class="tb-ticket-txt"><b>{U.ticketNeeded}</b><span>{p.access}</span></span>
+        <span class="tb-ticket-txt"><b>{U.ticketNeeded}</b><span class="td-clamp td-clamp-2" data-more={U.readMore}>{p.access}</span></span>
       </p>
     )}
 

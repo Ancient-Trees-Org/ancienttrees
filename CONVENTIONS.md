@@ -3553,6 +3553,8 @@ Hidde: "should the option to add more than one photo also be added to all tree a
 
 **Changed 2026-12-22, both apps** (Hidde: "do it both for android and ios if it is conventional"). The convention is the fold itself: a few lines, "more" on the last one, opened in place. The reference apps fold on lines alone, whatever the length; standing whole up to 150 words is our own choice, because our stories are short. The apps' gesture and look are unchanged. One rule on all three surfaces: data/story-fold.json, held by qa check_the_story_folds_alike(). iOS and Android: StoryFold in ExpandableText. A reader's own tree follows the same rule. The access lines keep their two lines.
 
+**Changed 2026-12-31, the ticket too** (Hidde: the text with the tickets is "soms echt mega lang"). It is the same access text in the blue band, up to 714 characters, and it was the one place that never folded. Two lines and Read more, on the website and both apps.
+
 ---
 
 ## A line of explanation on the "add" sheet? (2026-09-27)

@@ -13,6 +13,28 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Taormina stone pine now stands in the public garden, on its finder's word
+
+- **The Stone Pine over the Taormina Terrace (tao_001) has a new pin, story and access line.** The reader who added it moved its pin 243 m onto Taormina's public garden and rewrote the description: the tree is in that garden, which is open to everyone and costs nothing. The page now names Parco Florence Trevelyan, adds the garden's history (begun by Florence Trevelyan after 1890, with plants she brought in; the town took it over after her death; source: Wikipedia), and its access line and FAQ now say anyone can visit free. Before, the page said we did not know whether the garden was open. The pin stays approximate because it was placed by hand. I rewrote the intro and question text to match. The pin report got the standard thank-you. The suggested edit is closed `changed` and the reader edit is marked taken in.
+- Their edit also changed the girth from 1500 cm to 15 cm. The trunk in their photograph is plainly far more than 15 cm round, so no girth goes on the page (`doubt_info`, noted in verify_notes). No mail went, because hold_reply.py has no text for a doubtful fact. Both apps read a bare "15" as metres, so they must have typed the unit.
+- Nothing else waited: no copyright notices, photographs, waiting leads, note checks, new notes, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-31 reader judge: one more Demo test upload turned away, nothing from readers
+
+- **Nothing changed in the product.** The only photograph in the queue (abc6ab57, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account, filed from the test phone's Amsterdam point 358 km from the tree. I looked at it: it is the same Japanese shrine camphor with a rope round its trunk. Rejected `wrong_subject` through sightings_publish.py. Nothing went up, no lead, no mail. For Hidde: our app tests still upload to the live database.
+- One new note, on the Newstead Cedar (rvh_001), came from the reader who added it and says it fell over and still grows. The page already says that. Nothing hidden, marked read.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, tips, mailed photos or readers' words. The 12 open leads in _sightings.json are still all our own account's and stay leads. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-31 session: a long ticket text folds, on the website and both apps
+
+- **The blue "You need a ticket to see this tree" block now shows two lines and Read more** (Hidde: the text is "soms echt mega lang"). It held up to 714 characters, half of the 458 ticketed trees over 200, and was the one access text that never folded. On a phone General Sherman's went from 274 to 39 pixels. The full text stays in the page. The website has it at the next deploy, iPhone and Android with their next version. qa's `check_the_story_folds_alike` holds all three.
+
+## 2026-12-31 reader judge: the Newstead Cedar at Newstead Abbey
+
+- **What changed on the site:** a new place, Ravenshead in Nottinghamshire, with one tree: **the Newstead Cedar** (ravenshead/rvh_001), a Cedar of Lebanon in the grounds of Newstead Abbey, Lord Byron's old home, that has fallen over and kept on growing. Its long limbs bend down to the ground under one low crown. A reader sent it through the app with the photograph's own GPS, so the pin is confirmed. Both of their photographs are on the page: the whole tree from the path leads, and the view under the crown is in the gallery (same tree, by the snaking limbs over bare earth). No register entry and no age. The story keeps to the abbey's history from Wikipedia and the reader's fact, and their note becomes their own note. Access: the abbey park is open to the public. Titles are in eight languages.
+- **Baarn, tip 3342:** an app tree with a phone GPS fix and nothing else. No name, no words, and no sighting row with that id in the sightings table, so there is no photograph to judge. Verdict `lead`, filed in data/leads/baarn.json until the photograph arrives. No mail.
+- Nothing else was open: no copyright notices, reports, note checks, new notes, edits or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean. The congratulation for the cedar goes once the deploy has it in the live feed (`tree_approved.py`).
+
 ## 2026-12-31 session: Android build 23, the sign-in screen as on the iPhone
 
 - **The Android sign-in screen has the iPhone's balance** (Hidde: "de uitlijning en balans van het loginscherm op ios is beter"). The promise stood too high because the line under it left empty room behind; the tick and the terms were darker than on the iPhone; tall phones now keep the iPhone's air at top and foot. Measured beside the iPhone: every element within 5 points. A test fails when the promise leaves the middle.

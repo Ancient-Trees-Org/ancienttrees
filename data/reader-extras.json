@@ -4783,6 +4783,23 @@
    },
    "tree": "amsterdam/ams_032"
   },
+  "a392b4eb-2a2c-474f-b5b5-06429fabe415": {
+   "extras": {
+    "1": {
+     "date": "2026-12-31",
+     "file": "rvh_001-the-newstead-cedar-a392b4eb-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "long snaking limbs bending down from a short thick trunk onto bare red earth",
+     "in_new": "the whole frame, seen from under the crown",
+     "in_old": "the middle, under the low crown behind the two leaning stems"
+    }
+   },
+   "tree": "ravenshead/rvh_001"
+  },
   "a46be0d0-19b1-4990-b50d-50477dbcb706": {
    "extras": {
     "1": {

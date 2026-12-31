@@ -2987,6 +2987,8 @@ a.tb-species:hover > b { text-decoration: underline; }
 .tb-ticket-txt { min-width: 0; }
 .tb-ticket b { display: block; color: #2E6BA8; }
 .tb-ticket span { display: block; color: var(--ink); }
+.tb-ticket span.td-clamp:not(.open) { display: -webkit-box; }
+.tb-ticket .td-more { min-height: 32px; }
 .fact-go { font-weight: 400; color: var(--ink-light); }
 
 /* Where to go next, as targets rather than as a sentence. Scrolls sideways on

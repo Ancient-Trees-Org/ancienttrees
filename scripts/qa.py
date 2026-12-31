@@ -5430,6 +5430,10 @@ def check_the_story_folds_alike():
                 (andr + "ExpandableText.kt", "const val LINES = %d\n" % n),
                 (andr + "TreeDetail.kt", "StoryFold.limit("),
                 (andr + "OwnTree.kt", "StoryFold.limit("),
+                # The ticket's words fold to two lines, as the access line does (Hidde, 2026-12-31).
+                ("site/src/components/TreeDetail.astro", '<b>{U.ticketNeeded}</b><span class="td-clamp td-clamp-2"'),
+                (ios + "TreeDetail.swift", "ExpandableText(text: translation.shown(tree.access), lines: 2"),
+                (andr + "TreeDetail.kt", "ExpandableText(translated(tree.access), lines = 2"),
             ) if need not in (ROOT / f).read_text()]
 
 

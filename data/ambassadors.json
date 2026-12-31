@@ -5503,6 +5503,26 @@
         "The Bodhi Tree of Wat Phra That Chae Haeng"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_e949319832a1ad58c29d653a",
+      "place_slug": "gronsveld",
+      "place_name": "Gronsveld",
+      "date": "2026-12-31",
+      "trees": [
+        "The Hotsboom"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_d49db74dd1cc77fdfaa26261",
+      "place_slug": "ravenshead",
+      "place_name": "Ravenshead",
+      "date": "2026-12-31",
+      "trees": [
+        "The Newstead Cedar"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
