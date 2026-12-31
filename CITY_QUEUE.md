@@ -223,7 +223,7 @@ so qa.py fails the deploy when the table and the json disagree.
 | 18 | Madrid | 16.97 | 274,553 | 23 | 19 | 2 | - | 60 | measured |
 | 19 | Key West | 23.50 | - | 8 | 4 | 1 | 7 | 10 | measured |
 | 20 | Las Vegas | 23.50 | - | 13 | 6 | 2 | - | 30 | measured |
-| 21 | Melbourne | 15.66 | 267,898 | 30 | 17 | 3 | 380 | 100 | measured |
+| 21 | Melbourne | 15.66 | 267,898 | 31 | 18 | 3 | 381 | 100 | measured |
 | 22 | Edinburgh | 22.19 | 292,981 | 22 | 7 | 1 | - | 30 | measured |
 | 23 | Utrecht | 10.44 | 67,963 | 30 | 7 | 2 | 339 | 30 | measured |
 | 24 | Long Beach | 20.48 | - | - | - | - | - | 30 | predicted (travel demand) |
