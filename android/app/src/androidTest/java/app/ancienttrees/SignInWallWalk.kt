@@ -119,7 +119,8 @@ class SignInWallWalk {
     // under the promise was pulled up and left its room behind, so the top stood 7 too high.
     @Test fun thePromiseStandsInTheMiddleOfItsRoom() {
         launch()
-        rule.waitUntilAtLeastOneExists(hasTestTag("wall-line"), slow)
+        // The wall takes every touch and so folds its texts into itself: read them unmerged.
+        rule.waitUntil(slow) { rule.onAllNodes(hasTestTag("wall-line"), useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() }
         rule.waitForIdle()
         fun box(tag: String) = rule.onNodeWithTag(tag, useUnmergedTree = true).fetchSemanticsNode().boundsInRoot
         val room = box("wall-room")

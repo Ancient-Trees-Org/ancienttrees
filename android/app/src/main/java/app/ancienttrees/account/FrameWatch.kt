@@ -55,6 +55,9 @@ object FrameWatch {
         private var trace: String? = null
 
         fun frame(ms: Long, sinceStart: Long, on: String) {
+            // Android's "no value" for a frame it never timed reads as 292 million years: one phone
+            // on build 21 sent ten such visits (2026-12-31). No frame outlasts the app that drew it.
+            if (ms < 0 || ms > sinceStart) return
             frames++
             if (ms <= FROZEN_MS) return
             frozen++
