@@ -73,6 +73,14 @@ class State(unittest.TestCase):
         ds.changed("test", os.path.join(self.dir.name, "ledger.json"))
         self.assertEqual(ds.problems(), [])
 
+    def test_a_page_with_holes_is_not_up_to_date(self):
+        whole = " ".join(ds.NEEDED)
+        self.assertEqual(ds.holes(whole), [])
+        self.assertEqual(ds.holes(whole.replace("Tree notes", "")), ["Tree notes"])
+        self.assertTrue(ds.holes(whole + " YOUR NUMBERS ARE MISSING"))
+        ds.incomplete(["Tree notes"])
+        self.assertTrue(ds.problems())
+
     def test_an_older_day_is_found(self):
         ds.done(ds.begin(), "1", "2026-01-01")
         self.assertTrue(ds.problems())

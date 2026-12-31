@@ -1464,7 +1464,12 @@ def main():
                 f.write(page)
         except OSError as e:
             print("could not write %s (%s)" % (folder, e))
-    if digest_state.done(token, looked.number(now), day):
+    missing_parts = digest_state.holes(body)
+    if missing_parts:
+        digest_state.incomplete(missing_parts)
+        print("digest page: INCOMPLETE, so it stays hidden (no %s); run python3 scripts/digest_state.py --refresh"
+              % ", ".join(missing_parts))
+    elif digest_state.done(token, looked.number(now), day):
         print("digest page: up to date")
     else:
         print("digest page: something changed during this build, so it stays hidden; "

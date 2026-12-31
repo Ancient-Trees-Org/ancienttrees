@@ -149,6 +149,25 @@ def begin():
     return {"started": time.time(), "prints": prints()}
 
 
+# On every page when the database answers, zeros included. On 2026-12-31 it
+# refused our key for a few minutes: the rebuild lost all of these and was
+# still called up to date (Hidde: "er missen een hoop gegevens").
+NEEDED = ("New accounts", "Saves", "Tree notes", "Photo likes", "New trees added", "iPhone photos",
+          "Android photos", "People who uploaded a tree or photo", "Trees with a UGC photo")
+
+
+def holes(text):
+    """What a built page misses because a source did not answer."""
+    out = [n for n in NEEDED if n not in text]
+    if "YOUR NUMBERS ARE MISSING" in text:
+        out.append("the number tiles")
+    return out
+
+
+def incomplete(missing):
+    hide("incomplete: no %s" % ", ".join(missing))
+
+
 def done(token, page, day):
     """The build finished: fresh, unless something changed while it ran."""
     if (_read(CHANGED).get("at") or 0) >= token["started"] or prints() != token["prints"]:
@@ -207,7 +226,9 @@ def refresh(tries=4):
             print("a refresh is already running")
             return 0
         time.sleep(2)  # answers often come in pairs
-        for _ in range(tries):
+        for n in range(tries):
+            if n and str(_read(STATE).get("why")).startswith("incomplete"):
+                time.sleep(15 * n)  # a source that refused; give it a moment
             code = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "show_digest.py"), "--keep"],
                                   cwd=ROOT).returncode
             if code:
@@ -215,6 +236,8 @@ def refresh(tries=4):
                 return code
             if not problems():
                 return 0
+        if str(_read(STATE).get("why")).startswith("incomplete"):
+            hide("failed")
         return 1
 
 
