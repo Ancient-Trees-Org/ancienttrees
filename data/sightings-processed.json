@@ -15647,6 +15647,18 @@
    "date": "2026-12-31",
    "tree_id": "bkk_007",
    "reason": "duplicate and wrong_subject: the identical QR sign picture as b13cb991, no tree in frame. Does not show bkk_007."
+  },
+  "fe539894-aa83-48aa-867e-22ac61404acc": {
+   "outcome": "published",
+   "date": "2026-12-31",
+   "tree_id": "vie_010",
+   "city_slug": "vienna",
+   "file": "vie_010-the-twin-giants-of-sternwartepark.jpg",
+   "reason": "The pair itself in daylight: the giant sequoia's tall narrow evergreen cone in the middle, the bare ginkgo left of it on one straight trunk, the villa's bay window on the left. The register's own Commons photograph (Wiener Naturdenkmal 817 a) shows the same pair, villa and poplars from the street. P",
+   "lat": 48.2331383333333,
+   "lon": 16.3363216666667,
+   "extras": 0,
+   "pin_checked": "2026-12-31"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -146,6 +146,28 @@
    "agreed": null
   },
   {
+   "id": "sight:fe539894-aa83-48aa-867e-22ac61404acc",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Twin Giants of Sternwartepark",
+   "city": "Vienna",
+   "species": "Mixed species (Ginkgo and Giant Sequoia)",
+   "photo": "out/sightings/fe539894-aa83-48aa-867e-22ac61404acc.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 27,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mixed species (Ginkgo and Giant Sequoia)"
+   },
+   "verdict": "publish",
+   "reason": "the ginkgo and giant sequoia pair in daylight, matching the register's own Commons photograph from the street; first photograph on the page",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",

@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Vienna ginkgo and sequoia get their first photograph; two place errors corrected
+
+- **The Twin Giants of Sternwartepark** (vienna/vie_010) now has a reader's photograph as its lead, the first on the page. It shows the giant sequoia's narrow evergreen cone, the bare ginkgo beside it and the villa's bay window, in winter daylight. The register's own Commons photograph (ND 817) shows the same pair, the same villa and the same poplars, and the photograph's GPS is 27 m from the register pin. `season_seen` is bare. It was published without `--send`, so the "your photo is live" mail was queued by hand in data/photo-live-mailed.json, and the normal flush sends it.
+- **Wrong on the page, now fixed**: the photograph and the register (Türkenschanzstraße 46, plot 1191) put the pair in a fenced private villa garden across the road from the Sternwartepark, not in the park. OSM puts the park's edge south-west of the pin. The access line said "Free, public park". It now says the pair stands in a private garden and is seen from the street over the fence. The recognition line, the address, the story's second paragraph and the German overlay changed with it. For Hidde: the name still says "of Sternwartepark" (German: "im Sternwartepark"). It was not renamed, because a rename changes the URL during recovery mode.
+- **The Bodhi Tree of Wat Phra That Chae Haeng** (nan/nan_001): the reader who added it wrote in their note that it stands outside the temple. Their photograph shows a brick square with the temple's white wall and chedi behind, which fits. "In the temple courtyard" is corrected to "just outside the temple" in the story, recognition line, access, intro, meta, question texts and FAQ. note_checks had no check for this note, so no answer was written under it. The page itself is the answer.
+- The 12 leads that look like they are waiting in _sightings.json are all our own account's (`mine`), from September and October, so they were left alone. Empty this run: copyright notices, reports, note checks, reader edits, feedback, tips. `reader_backlog.py --unjudged` was empty at the start and at the end. Preflight: 0 problems. qa source-only and i18ncheck: clean.
+
 ## 2026-12-31 night shift (Mac): nothing fixed, one iPhone test still red
 
 - This run did nothing useful for the product. It started at 06:32 instead of 03:00, and the release check held the Mac until 07:00, so no simulator work and no button walk was done.
