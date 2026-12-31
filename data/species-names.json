@@ -568,6 +568,27 @@
    }
   },
   {
+   "common": "Antiaris",
+   "latin": "Antiaris toxicaria",
+   "names": {
+    "en": [
+     "Upas tree"
+    ],
+    "de": [
+     "Upasbaum"
+    ],
+    "es": [
+     "Cestrum toxicarium",
+     "Ficus challa",
+     "Ipo saccidora",
+     "Lepurandra saccidora"
+    ],
+    "fr": [
+     "Upas"
+    ]
+   }
+  },
+  {
    "common": "Apple",
    "latin": "Malus domestica",
    "names": {
@@ -1104,6 +1125,15 @@
    "shown": {
     "nl": "Stinkende mango",
     "de": "Stinkende Mango"
+   }
+  },
+  {
+   "common": "Baku",
+   "latin": "Tieghemella heckelii",
+   "names": {
+    "en": [
+     "Cherry Mahogany"
+    ]
    }
   },
   {
@@ -8060,6 +8090,15 @@
    "latin": "Fraxinus holotricha"
   },
   {
+   "common": "Ghaf",
+   "latin": "Prosopis cineraria",
+   "names": {
+    "en": [
+     "jand"
+    ]
+   }
+  },
+  {
    "common": "Ghost Gum",
    "latin": "Corymbia aparrerinja"
   },
@@ -8848,6 +8887,10 @@
    }
   },
   {
+   "common": "Guinea Plum",
+   "latin": "Parinari excelsa"
+  },
+  {
    "common": "Gumbo Limbo",
    "latin": "Bursera simaruba",
    "names": {
@@ -9360,6 +9403,9 @@
      "Pino azul del Himalaya",
      "Pino de Bhutan"
     ],
+    "it": [
+     "Pino dell'Himalaya"
+    ],
     "fr": [
      "Pin de l'Himalaya",
      "Pin pleureur de l'Himalaya"
@@ -9370,6 +9416,7 @@
    },
    "shown": {
     "de": "Tränen-Kiefer",
+    "it": "Pino dell'Himalaya",
     "fr": "Pin de l'Himalaya"
    }
   },
@@ -13830,6 +13877,10 @@
      "mountain holly"
     ]
    }
+  },
+  {
+   "common": "Mubende Witch Tree",
+   "latin": "Pterygota mildbraedii"
   },
   {
    "common": "Muku Tree",
@@ -27361,16 +27412,6 @@
     ],
     "ja": [
      "プリッチャールディア・フォルベジアナ"
-    ]
-   }
-  },
-  {
-   "common": "Ghaf",
-   "latin": "Prosopis cineraria",
-   "mapped": false,
-   "names": {
-    "en": [
-     "jand"
     ]
    }
   },
