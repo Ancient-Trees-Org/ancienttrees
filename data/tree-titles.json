@@ -7708,6 +7708,17 @@
 "ja": "タラート・ノーイの布を巻いたフィカス",
 "ko": "딸랏 노이의 천을 두른 고무나무"
 },
+"bkk_008": {
+"en": "The Fig of the Marine Department Pier",
+"nl": "De vijg bij de pier van het Marine Department",
+"de": "Die Feige am Pier des Marine Department",
+"fr": "Le figuier du ponton du Marine Department",
+"es": "La higuera del muelle del Marine Department",
+"it": "Il fico del pontile del Marine Department",
+"pt": "A figueira do cais do Marine Department",
+"ja": "マリン・デパートメント船着場のイチジク",
+"ko": "마린 디파트먼트 선착장의 무화과나무"
+},
 "bkl_001": {
 "en": "The Limes of Kasteel Nijenrode",
 "nl": "De linden van Kasteel Nijenrode",
@@ -11603,15 +11614,15 @@
 "ko": "Tjörneröd의 너도밤나무"
 },
 "bsv_001": {
-"en": "The Weeping Willow of Via Dante Alighieri",
-"nl": "De treurwilg van de Via Dante Alighieri",
-"de": "Die Trauerweide an der Via Dante Alighieri",
-"fr": "Le saule pleureur de la Via Dante Alighieri",
-"es": "El sauce llorón de Via Dante Alighieri",
-"it": "Il salice piangente di Via Dante Alighieri",
-"pt": "O salgueiro-chorão da Via Dante Alighieri",
-"ja": "ダンテ・アリギエーリ通りのシダレヤナギ",
-"ko": "단테 알리기에리 거리 수양버들"
+"en": "Weeping Willow in Bagnolo San Vito",
+"nl": "Treurwilg in Bagnolo San Vito",
+"de": "Trauerweide in Bagnolo San Vito",
+"fr": "Saule pleureur à Bagnolo San Vito",
+"es": "Sauce llorón en Bagnolo San Vito",
+"it": "Salice piangente a Bagnolo San Vito",
+"pt": "Salgueiro-chorão em Bagnolo San Vito",
+"ja": "バニョーロ・サン・ヴィートのシダレヤナギ",
+"ko": "바뇰로 산 비토의 수양버들"
 },
 "btb_001": {
 "en": "The Horse Chestnut of Batenburg Church",

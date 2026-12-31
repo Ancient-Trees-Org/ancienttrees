@@ -6946,6 +6946,17 @@
    },
    "tree": "runnymede/ank_001"
   },
+  "e8b985a4-719a-497e-b766-4f72495d5efd": {
+   "extras": {
+    "1": {
+     "date": "2026-12-31",
+     "reason": "no_tree",
+     "verdict": "left_out",
+     "what": "a QR sign on a shrine wall about 50 m off, no tree in frame"
+    }
+   },
+   "tree": "bangkok/bkk_008"
+  },
   "e9916415-757b-4d0c-a276-76df57f500a3": {
    "extras": {
     "1": {

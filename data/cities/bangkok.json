@@ -283,6 +283,57 @@
         "tree_small": false,
         "note": "Photographed by a reader and sent through the app (2026-12-29); viewed and approved on 2026-12-29: looking up into a big fig from a lane-side yard, curtains of hanging aerial roots round a trunk wrapped in strips of coloured cloth, a wide green crown, plastic stools and a market umbrella at its foot, a paved lane on the right, daylight, colour. A fingertip blurs the bottom right corner. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "bkk_008",
+      "name": "The Fig of the Marine Department Pier",
+      "species": "Fig (Ficus sp.)",
+      "location": {
+        "address": "Forecourt of the Marine Department, by the Marine Department pier (N4), Talat Noi, Samphanthawong, Bangkok",
+        "latitude": 13.7324027777778,
+        "longitude": 100.511994444444,
+        "neighbourhood": "Talat Noi"
+      },
+      "how_to_recognise": "A wide fig in the paved forecourt by the river pier, its short trunk splitting low into long, twisting limbs, ringed by a stone balustrade with coloured cloth and an altar at its foot.",
+      "access": "In the forecourt of the Marine Department beside its pier (N4 on the Chao Phraya Express Boat), where the reader walked up to it; we have not confirmed the hours the grounds are open.",
+      "location_site": "Talat Noi",
+      "verified_sources": [
+        "A reader's photographs and the photograph's own GPS fix, sent through the Ancient Trees app on 2026-12-31",
+        "https://www.openstreetmap.org/#map=19/13.73240/100.51199 (OpenStreetMap: the fix lies in the Marine Department grounds beside the Marine Department ferry pier, N4, Talat Noi subdistrict, Samphanthawong District)",
+        "https://en.wikipedia.org/wiki/Nang_Ta-khian (Thai folklore: trees where a spirit resides traditionally have lengths of coloured cloth wrapped round their trunk)"
+      ],
+      "story": "Great limbs fan out low in every direction from the short trunk of this fig, beside the Marine Department's pier on the Chao Phraya in Talat Noi. Offerings of coloured cloth hang round its base, the way Thais honour a tree believed to be home to a spirit, and a stone balustrade rings it.",
+      "found_by_reader": {
+        "sighting_id": "e8b985a4-719a-497e-b766-4f72495d5efd",
+        "date": "2026-12-31"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "e8b985a4-719a-497e-b766-4f72495d5efd",
+        "moved_m": 0,
+        "date": "2026-12-31",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent by a reader through the app (e8b985a4-719a-497e-b766-4f72495d5efd), location_kind photo. Photograph viewed: the whole spreading fig from the paved forecourt: a short trunk breaking low into great sinuous limbs that fan out in every direction under a wide green crown, offerings of coloured cloth and dresses round its base, a stone balustrade and sandbags ringing it, an altar with marigolds, a pale colonnaded building and rows of red chairs behind, a woman standing at the left, daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. 159 m from bkk_007 (the cloth-wrapped fig by the So Heng Tai mansion, same reader): a different tree in a different setting (a paved forecourt with a balustrade, not a lane-side yard with hanging root curtains). The reader's own figures: name 'Huge Tree at Marine Department ferry with shire', species 'Fig', age 'None', girth None cm. Species kept as the genus: small leaves and roots fused over the limbs say Ficus, the species is not settled from the photograph. Their second photograph shows a QR sign on a shrine wall about 50 m east: 'ประวัติศาลเจ้าจ่งเซียนกง / The Shrine of Divinity (Zhong Xian Gong)', a history link for the shrine, nothing about the tree; left off the page as no_tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bkk_008-fig-of-the-marine-department-pier.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+        "sighting_id": "e8b985a4-719a-497e-b766-4f72495d5efd",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": true,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-31); viewed and approved on 2026-12-31: the whole spreading fig from the paved forecourt: a short trunk breaking low into great sinuous limbs that fan out in every direction under a wide green crown, offerings of coloured cloth and dresses round its base, a stone balustrade and sandbags ringing it, an altar with marigolds, a pale colonnaded building and rows of red chairs behind, a woman standing at the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }
