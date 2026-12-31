@@ -6566,6 +6566,22 @@
     "species": null
    }
   },
+  "ae394646-ddb2-4559-80c6-e3bff24e5f34": {
+   "seen_at": "2026-12-31T06:18:50",
+   "tree": "nan/nan_001",
+   "values": {
+    "age": null,
+    "girth_cm": 600,
+    "lat": 18.758217,
+    "lng": 100.791085,
+    "months": [
+     12
+    ],
+    "name": "Bodhi Tree in Phu Phiang District",
+    "note": "cc49e06731a940ce",
+    "species": "Bodhi Tree"
+   }
+  },
   "aec926d6-1b2f-4e76-9d35-d3e0093203da": {
    "seen_at": "2026-12-15T09:04:57",
    "tree": "villafranca-del-bierzo/vfb_001",
