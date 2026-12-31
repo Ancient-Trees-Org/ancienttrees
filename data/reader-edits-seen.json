@@ -5629,6 +5629,22 @@
     "species": "Indian Banyan"
    }
   },
+  "97f9f53a-9186-4b3a-a393-cb09be41d8ae": {
+   "seen_at": "2026-12-31T16:19:57",
+   "tree": "cavallermaggiore/cav_001",
+   "values": {
+    "age": "170",
+    "girth_cm": 500,
+    "lat": 44.708137,
+    "lng": 7.685216,
+    "months": [
+     12
+    ],
+    "name": "cipresso calvo",
+    "note": "886f892e529da48c",
+    "species": "Bald Cypress"
+   }
+  },
   "98d3e6ae-ddd2-431f-85a2-a568a79e923c": {
    "seen_at": "2026-12-02T07:51:51",
    "tree": "glenmoore/gle_001",

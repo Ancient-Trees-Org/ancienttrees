@@ -1655,6 +1655,16 @@
    "outcome": "holds",
    "what": "already on the page: the preservation order and T105 to T108 are in the story and verify_notes",
    "closed": "2026-12-31"
+  },
+  "p_187242d1e92f4026098e2561|cav_001": {
+   "tree_id": "cav_001",
+   "city": "cavallermaggiore",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-31T16:18:03.791317+00:00",
+   "flagged": "2026-12-31T16:19:55",
+   "status": "open"
   }
  }
 }
