@@ -326,7 +326,7 @@
         "longitude": -87.7980237,
         "neighbourhood": "Oak Park (day trip from Chicago, not within city limits)"
       },
-      "story": "Local history says the Potawatomi used this bur oak as a landmark, to find their way back to the Des Plaines River after a hunt. The Wednesday Journal, Oak Park's own paper, reported that in 2014 and called it the oldest parkway tree in the village.\n\nA survey that year put its age at about 230 years. In 2011 the same paper had called it three centuries old, when Openlands and the Morton Arboretum gathered its acorns to grow new trees from historic oaks. The last report of it alive is from 2014. Another old bur oak in Oak Park, on Forest Avenue, was removed in October 2025 after disease.",
+      "story": "Local history says the Potawatomi used this bur oak as a landmark, to find their way back to the Des Plaines River after a hunt. The Wednesday Journal, Oak Park's own paper, reported that in 2014 and called it the oldest parkway tree in the village.\n\nA survey that year put its age at about 230 years. In 2011 the same paper had called it three centuries old, when Openlands and the Morton Arboretum gathered its acorns to grow new trees from historic oaks. A visitor photographed it standing in December 2026. Another old bur oak in Oak Park, on Forest Avenue, was removed in October 2025 after disease.",
       "verified_sources": [
         "https://www.oakpark.com/2014/08/12/the-old-growth-oaks-we-hold-so-dear/",
         "https://www.oakpark.com/2011/05/25/propagating-oak-parks-historic-oaks/"
@@ -336,12 +336,20 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/chi_006-the-kenilworth-witness-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1201,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_88433d78ac3ca47bb863d4eb",
+        "sighting_id": "53679ad3-9ec9-4721-a78e-6e2eac9b3f66",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-31: A big bare oak on a grass strip between the sidewalk and the street at a corner of a residential avenue, a school across the road. It is the whole tree in winter, sharp, in daylight. This is the tree's first photograph, and it shows the tree standing in December 2026. Species seen: thick, deeply furrowed grey-brown bark, stout crooked limbs with corky twigs, a few brown leaves still on the lower branches: an oak of the white-oak group, fits bur oak. Fits the description: a single large old oak on the parkway strip between the sidewalk and the street, as the recognition line says, in a village street of old houses.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "how_to_recognise": "You can recognise it by where it stands, on the village parkway strip between sidewalk and street outside 427 N Kenilworth Avenue. Nobody has confirmed it alive since 2014, so go expecting an oak and not a guarantee."
+      "how_to_recognise": "You can recognise it by where it stands, on the village parkway strip between sidewalk and street outside 427 N Kenilworth Avenue."
     },
     {
       "id": "chi_007",
@@ -815,10 +823,18 @@
       "story": "This bitternut hickory is 34.1 metres tall on a trunk only about 61 centimetres thick, 1.92 metres round. The Forest Preserves of Cook County measured it in November 2023 and ranked it third of its species on their land.",
       "how_to_recognise": "You can recognise it by the slender trunk, 1.92 metres round, on a tree 34 metres tall. It stands about 400 metres south-east of the second-ranked cottonwood, the southernmost of the ranked trees in Thatcher Woods.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/chi_020-the-bitternut-hickory-of-thatcher-woods.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1201,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_88433d78ac3ca47bb863d4eb",
+        "sighting_id": "0a85939d-bc58-487c-b702-42c400062889",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-31: A view straight up one tall, slender, straight trunk in bare woodland, crown forking high against an overcast sky. Sharp, in daylight; colourless only because it is a grey winter day in a bare wood. The tree's first photograph. Species seen: tight bark of narrow interlacing ridges forming a net, a slender straight bole rising to a high fork: fits bitternut hickory. Fits the description: a slender trunk on a very tall tree in a forest preserve wood, as the story and recognition line describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "official_register": {
         "name": "Forest Preserves of Cook County Champion Tree Register, record 20",

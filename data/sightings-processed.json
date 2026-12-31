@@ -15735,6 +15735,30 @@
    "outcome": "form_tip",
    "tip": 3345,
    "date": "2026-12-31"
+  },
+  "53679ad3-9ec9-4721-a78e-6e2eac9b3f66": {
+   "outcome": "published",
+   "date": "2026-12-31",
+   "tree_id": "chi_006",
+   "city_slug": "chicago",
+   "file": "chi_006-the-kenilworth-witness-oak.jpg",
+   "reason": "A big bare oak on a grass strip between the sidewalk and the street at a corner of a residential avenue, a school across the road. It is the whole tree in winter, sharp, in daylight. This is the tree's first photograph, and it shows the tree standing in December 2026. Species seen: thick, deeply fur",
+   "lat": 41.8939531,
+   "lon": -87.7980237,
+   "extras": 0,
+   "pin_checked": "2026-12-31"
+  },
+  "0a85939d-bc58-487c-b702-42c400062889": {
+   "outcome": "published",
+   "date": "2026-12-31",
+   "tree_id": "chi_020",
+   "city_slug": "chicago",
+   "file": "chi_020-the-bitternut-hickory-of-thatcher-woods.jpg",
+   "reason": "A view straight up one tall, slender, straight trunk in bare woodland, crown forking high against an overcast sky. Sharp, in daylight; colourless only because it is a grey winter day in a bare wood. The tree's first photograph. Species seen: tight bark of narrow interlacing ridges forming a net, a s",
+   "lat": 41.89596,
+   "lon": -87.829652,
+   "extras": 0,
+   "pin_checked": "2026-12-31"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

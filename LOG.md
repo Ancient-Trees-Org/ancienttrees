@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: first photographs for two Chicago trees, the Kenilworth Witness Oak seen alive again
+
+- **The Kenilworth Witness Oak (chicago/chi_006) has its first photograph, and it shows the oak standing on 2026-12-26.** The page used to say the oak had not been reported alive since 2014. The reader's photograph shows the whole bur oak on the parkway strip at a Kenilworth Avenue corner, with a school across the road. The story now says a visitor photographed it standing in December 2026, and the recognition line no longer says "go expecting an oak and not a guarantee". The pin stays approximate, because the app sent back our own pin rather than a GPS fix.
+- **The Bitternut Hickory of Thatcher Woods (chicago/chi_020) has its first photograph:** a view straight up the tall, slender trunk in bare woodland. Its bark of interlacing ridges fits a bitternut. photo_light calls it POOR (almost colourless), but that is a grey winter day in a bare wood, and a reader's daylight photograph of the tree ships whatever that score says.
+- Neither tree had a photograph to compare with, so no blind look was needed. Both photographs are filed `bare`, December.
+- **The reader has not been mailed yet.** This session has no mail credentials. Both photographs wait in photo-live-mailed.json, and the next run that has the credentials sends the mail through `--flush-mail --send`.
+- Nothing else was waiting: no reports, note checks, reader edits, new notes, feedback or copyright notices, and reader_backlog `--unjudged` is empty at the start and at the end. The 12 old leads with status `lead` are all our own account's (`mine`), and those are never published automatically.
+
 ## 2026-12-31 reader judge: a sixth Wellington tree, the holm oak at Foxdown Hill
 
 - **New on the map: The Holm Oak of Foxdown Hill (wellington-somerset/wsm_006).** It was sent by the reader who sent the town's other five trees, and it is their own entry on Transition Town Wellington's Tree Tales map (no. 58). It is a holm oak with two gnarled trunks in a V, about 5 m round and about 400 years old, both by the reader's estimate. It grows in a private garden with a deck built around its stems. OpenStreetMap puts the public road Foxdown Hill 7 m from it, so it can be seen from public ground and goes live under hard rule 10. The access line says to look from the road and that the garden is not open. All four of their photographs are on the page.
