@@ -145,10 +145,18 @@
       "access": "Free. Public street tree, City of Vancouver right-of-way at the Comox/Chilco corner in the West End.",
       "transport": "About a 10 minute walk from Burrard/Robson downtown, or the #5 or #6 bus along Denman/Davie to the West End.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/van_003-the-comox-street-wingnut.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_f79fc073d170a4bd6414ec61",
+        "sighting_id": "0f32f93a-9a7e-439b-9d6a-4b9f0042ee8c",
+        "note": "Photographed by a reader and sent through the app (2026-12-31); a viewing pass approved it on 2026-12-31: The whole tree in winter: a massive, burly, deeply furrowed trunk on the grass boulevard of a West End street among apartment blocks, forking low into a wide crown of grey limbs. The photograph's GPS lies 6 m from the city register's point for this wingnut, and the page had no photograph. Overcast daylight, sharp, upright. Species seen: deeply furrowed grey-brown bark, short massive trunk forking low into many ascending limbs, bare winter twigs; fits a Caucasian wingnut. Fits the description: a very thick, deeply furrowed street-tree trunk at a West End corner among apartment blocks, as the recognition line and the register's 116.8 cm diameter describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",

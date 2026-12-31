@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Comox Street Wingnut in Vancouver has its first photograph
+
+- **The Comox Street Wingnut (vancouver/van_003) now leads with a reader's photograph. Until today the page had none.** It was sent through the app today and shows the whole tree in winter: a massive, deeply furrowed trunk on the grass strip of a West End street among apartment blocks, forking low into a wide bare crown. The photograph's own GPS lies 6 m from the city register's point. The bark and the habit fit a Caucasian wingnut, and the trunk fits the register's 116.8 cm diameter. photo_light called it POOR because the day was overcast. The photo is still in colour and sharp, so as a reader's photograph in daylight it ships. Filed as December, `bare`. The pin was already confirmed and is unchanged. No other photographs came with it. The photo mail goes through flush_mail.
+- The same reader's note under the tree was read and marked seen. It has nothing to hide and no fact or doubt to act on.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback or tips. The 12 `lead` rows in _sightings.json are still our own account's (`mine`). `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-31 reader judge: the Cavallermaggiore cypress's story gives the visitor's height too
 
 - **The Bald Cypress of Cavallermaggiore (cav_001): the story now gives the visitor's 33 m beside the register's 30 m.** The note from the reader who added it gave the height and named Sobrero as the planter. The planter was already on the page as a visitor's word. `height_m` stays at the register's figure. The note check is closed `fixed`, with no answer under the note because nothing on the page was wrong.

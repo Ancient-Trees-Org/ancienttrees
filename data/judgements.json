@@ -609,6 +609,28 @@
    "agreed": null
   },
   {
+   "id": "sight:0f32f93a-9a7e-439b-9d6a-4b9f0042ee8c",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Comox Street Wingnut",
+   "city": "Vancouver",
+   "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+   "photo": "out/sightings/0f32f93a-9a7e-439b-9d6a-4b9f0042ee8c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Wingnut (Pterocarya fraxinifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Our Comox Street Wingnut in winter: the burly, deeply furrowed trunk on a West End boulevard, GPS 6 m from the register point. The page had no photograph, so it leads. Overcast light, still in colour.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",
