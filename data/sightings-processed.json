@@ -15683,7 +15683,8 @@
    "outcome": "published",
    "date": "2026-12-31",
    "tree_id": "grv_001",
-   "city_slug": "gronsveld"
+   "city_slug": "gronsveld",
+   "pin_checked": "2026-12-31"
   },
   "e6debab1-bd9a-417f-8221-1cf500dbdf38": {
    "outcome": "published",
