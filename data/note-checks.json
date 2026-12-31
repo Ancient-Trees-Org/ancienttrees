@@ -1625,7 +1625,10 @@
    ],
    "updated_at": "2026-12-31T02:28:18.791181+00:00",
    "flagged": "2026-12-31T02:41:24",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "canopy width from the note added to the story as a visitor's figure",
+   "closed": "2026-12-31"
   }
  }
 }

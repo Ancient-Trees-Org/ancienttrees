@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Brighton cork oak's canopy, from its reader's note, on the page
+
+- **The Cork Oak of Brighton Town Hall** (melbourne/mel_031): the reader who added it left a note giving the canopy as about 50 metres wide. No source measures the spread, so the story now gives it as a visitor's figure. The note check is closed `fixed`, with no answer under the note because nothing on the page was wrong. No translation carries this tree. The note was read and marked seen.
+- Empty this run: copyright notices, the sighting queue, reports, reader edits, feedback, tip stubs, mailed photos and readers' words. The twelve `lead` rows in _sightings.json with no hold are still our own account's photographs, left as they are. `reader_backlog.py --unjudged` was empty at the start and at the end. Preflight: 0 problems. qa source-only and i18ncheck: clean.
+
 ## 2026-12-31 reader judge: the Cork Oak of Brighton Town Hall goes live under Melbourne, the withdrawn Amsterdam lead closed
 
 - **New tree: The Cork Oak of Brighton Town Hall** (melbourne/mel_031), in Brighton, Victoria. A reader sent it through the app with two photographs: the whole tree across the town hall lawn, and the trunk under its crown. The National Trust of Australia register lists it at the Brighton Civic Centre, 15 Boxshall Street, for outstanding size: 21 m tall, trunk 2 m across, said to be around 100 years old. The reader's 200 cm is that diameter, so it is not used as a girth; their age of 140 is on the page as theirs. The pin is approximate because the reader placed it by hand. The whole-tree view leads, the trunk view is in the gallery (same send, same trunk), and the titles are in all eight app languages. The reader's congratulation mail goes after the deploy (`tree_approved.py`).
