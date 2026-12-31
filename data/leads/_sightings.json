@@ -27591,11 +27591,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "LOOKED 2026-12-30 (not_special): four mature Corsican pines of ordinary size for Bournemouth, slender straight trunks behind a row of lock-up garages, photographed from a block of flats. Bournemouth's streets and chines carry thousands of pines like these; nothing in the photograph sets these four apart, and the strip has no way in. A group, not one tree with one place to stand.",
+   "status": "published",
+   "why": "Photograph viewed: four tall pines with bare trunks and one joined wide crown behind a row of lock-up garages, clear blue sky, a brick block of flats behind, the edge of a dark conifer at the right, a strip of roof edge in the top left corner, summer daylight, colour, sharp. Live as bournemouth/bmh_003. Hidde, 2026-12-31, overruling not_special: 'dit staat er toch gewoon dus dan kunnen ze er bij tohc?', on the reader's words that the trees are seen from the driveway.",
    "seen": "2026-12-30",
-   "hold": "not_special",
-   "judged": "2026-12-30"
+   "judged": "2026-12-31",
+   "published_as": "bournemouth/bmh_003"
   },
   {
    "sighting_id": "d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef",
@@ -27624,11 +27624,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "held",
-   "why": "LOOKED 2026-12-30 (not_special): a tall conifer, likely the Douglas fir it is sent as, beside a second tall conifer, seen in mist from a block of flats over lock-up garage roofs. It stands on the same strip as the four Corsican pines of lead fbba6c29 (35 m off, same sender, also seen from the flats), a strip the sender's own words say has no way in. Tall, but of ordinary size for a mature Douglas fir in Bournemouth's wooded streets; nothing in the photograph sets this trunk apart from its neighbours, and nobody can walk to it.",
+   "status": "published",
+   "why": "Photograph viewed: a whole tall fir with a straight trunk and layered branches in mist, a second conifer beside it, garage roofs in front, a pale block of flats behind at the left, daylight, colour. Live as bournemouth/bmh_004. Hidde, 2026-12-31, overruling not_special: 'dit staat er toch gewoon dus dan kunnen ze er bij tohc?', on the reader's words that the trees are seen from the driveway.",
    "seen": "2026-12-30",
-   "hold": "not_special",
-   "judged": "2026-12-30"
+   "judged": "2026-12-31",
+   "published_as": "bournemouth/bmh_004"
   },
   {
    "sighting_id": "a4549fc5-a970-410f-8b11-be1b99d8d749",

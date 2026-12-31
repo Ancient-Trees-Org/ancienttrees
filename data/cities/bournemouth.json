@@ -2,19 +2,19 @@
   "city": "Bournemouth",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Bournemouth is a seaside town on the Dorset coast, and Westbourne is its western quarter of Victorian shopping streets. At West Cliff Baptist Church, a Grade II listed red-brick church of 1891 on Poole Road, two evergreens stand together on the Grosvenor Road corner: an Irish yew grown into a broad mass of dark spires, and a tall monkey puzzle beside it. A visitor sent us both. We do not yet know their age or girth.",
-  "meta_description": "An unusually broad Irish yew and a tall monkey puzzle at West Cliff Baptist Church in Westbourne, Bournemouth, sent by a visitor.",
-  "question_meta": "The remarkable trees of Bournemouth that visitors have sent us: a broad Irish yew and a monkey puzzle at West Cliff Baptist Church in Westbourne.",
-  "question_answer": "The two trees we map in Bournemouth stand together at West Cliff Baptist Church in Westbourne, on the corner of Poole Road and Grosvenor Road: a broad Irish yew and a tall monkey puzzle, both seen from the pavement.",
-  "question_context": "Bournemouth is a seaside town on the Dorset coast, part of one council with Christchurch and Poole. So far we map two of its trees, both sent by a visitor in December, and both at the same spot: West Cliff Baptist Church in Westbourne, a red-brick church built in 1891 and listed Grade II, on the corner of Poole Road and Grosvenor Road. The first is an Irish yew. Irish yews are the upright form of the common yew and usually grow as a slim dark column, but this one has become a broad mass of dozens of spires that fills the corner behind the low stone wall. The second, right beside it, is a tall monkey puzzle, the Chilean conifer with spiny scale leaves, its branches in upcurved tiers. Both are seen from the pavement of Grosvenor Road; the grounds belong to the church. We do not yet know when either was planted or how big round they are. If you know, or know other old trees in Bournemouth, tell us and we will add them.",
+  "intro": "Bournemouth is a seaside town on the Dorset coast, and Westbourne is its western quarter of Victorian shopping streets. At West Cliff Baptist Church, a Grade II listed red-brick church of 1891 on Poole Road, two evergreens stand together on the Grosvenor Road corner: an Irish yew grown into a broad mass of dark spires, and a tall monkey puzzle beside it. Close by, off the same road, four Corsican pines and a Douglas fir rise above the garages. A visitor sent us all of them. We do not yet know their age or girth.",
+  "meta_description": "A broad Irish yew and a monkey puzzle at West Cliff Baptist Church, and four Corsican pines and a Douglas fir close by in Westbourne, Bournemouth.",
+  "question_meta": "The remarkable trees of Bournemouth, all sent by a visitor from Westbourne: a broad Irish yew, a monkey puzzle, four Corsican pines and a Douglas fir.",
+  "question_answer": "The trees we map in Bournemouth stand close together in Westbourne: a broad Irish yew and a tall monkey puzzle at West Cliff Baptist Church, on the corner of Poole Road and Grosvenor Road, and four Corsican pines and a Douglas fir just off Poole Road.",
+  "question_context": "Bournemouth is a seaside town on the Dorset coast. So far everything we map here was sent by a visitor in December, and all of it stands in Westbourne. Two of the trees are at West Cliff Baptist Church, a red-brick church built in 1891 and listed Grade II, on the corner of Poole Road and Grosvenor Road. The first is an Irish yew. Irish yews are the upright form of the common yew and usually grow as a slim dark column, but this one has become a broad mass of dozens of spires that fills the corner behind the low stone wall. Beside it is a tall monkey puzzle, the Chilean conifer with spiny scale leaves, its branches in upcurved tiers. Both are seen from the pavement of Grosvenor Road; the grounds belong to the church. Off Poole Road, close by, stand four tall Corsican pines with one joined crown and a Douglas fir beside them, on private residential grounds. We do not yet know when any of them was planted or how big round they are. If you know, or know other old trees in Bournemouth, tell us and we will add them.",
   "faq": [
     {
       "q": "Where are the big trees in Bournemouth?",
-      "a": "The two we map stand together at West Cliff Baptist Church in Westbourne, on the corner of Poole Road and Grosvenor Road: an Irish yew and a monkey puzzle."
+      "a": "The ones we map stand close together in Westbourne: an Irish yew and a monkey puzzle at West Cliff Baptist Church, on the corner of Poole Road and Grosvenor Road, and four Corsican pines and a Douglas fir just off Poole Road."
     },
     {
       "q": "Can I visit them?",
-      "a": "Yes, from the street. Both are seen from the pavement of Grosvenor Road over the church's low wall; the grounds belong to the church."
+      "a": "You can see them, but not walk up to them all. The yew and the monkey puzzle are seen from the pavement of Grosvenor Road over the church's low wall. The pines and the Douglas fir stand on private residential grounds; a visitor tells us they can be seen from the driveway."
     },
     {
       "q": "How old is the Irish yew at West Cliff Baptist Church?",
@@ -150,6 +150,100 @@
         "contributor_user_id": "p_bd4b33911efb53e848c36cea",
         "sighting_id": "d99942ee-2eb6-472d-9daa-634d3ccea1a9",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-29, through the app); viewed and approved on 2026-12-29: the whole monkey puzzle from below a hedge, a straight dark trunk under tiers of upcurved spiny branches with cones at the top, a brick house behind at the right, yellow autumn leaves of another tree at the left, overcast daylight, colour. The same reader's yew photograph shows it standing beside the yew at the church. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "bmh_003",
+      "name": "The Corsican Pines of Westbourne",
+      "species": "Corsican Pine (Pinus nigra subsp. laricio)",
+      "location": {
+        "address": "Off Poole Road, Westbourne, Bournemouth",
+        "latitude": 50.721483598744,
+        "longitude": -1.89889997166388,
+        "neighbourhood": "Westbourne"
+      },
+      "how_to_recognise": "Four pines standing close together behind a row of garages, their trunks bare up to a shared crown well above the roofs.",
+      "access": "On private residential grounds, with no path to the trunks. A visitor tells us they can be seen from the driveway.",
+      "verified_sources": [
+        "A reader's photograph and description, sent through the Ancient Trees app on 2026-12-30"
+      ],
+      "story": "Four tall Corsican pines grow so close together off Poole Road in Westbourne that their crowns have joined into one, high above the garages at their feet. A visitor traced them to a tree preservation order from 2000, which lists the four as T105 to T108. A tall Douglas fir stands beside them.",
+      "found_by_reader": {
+        "sighting_id": "fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0",
+        "date": "2026-12-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0",
+        "date": "2026-12-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31: sent by a reader (fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0, 2026-12-30, through the app). Photograph viewed: four tall pines with bare trunks and one joined wide crown behind a row of lock-up garages, clear blue sky, a brick block of flats behind, the edge of a dark conifer at the right, a strip of roof edge in the top left corner, summer daylight, colour, sharp. Held not_special on 2026-12-30; put live by Hidde, 2026-12-31, overruling not_special: 'dit staat er toch gewoon dus dan kunnen ze er bij tohc?', on the reader's words that the trees are seen from the driveway. The preservation order (TPO No. 523 of 2000, T105 to T108) is the reader's own finding and was not looked up. No register entry within 100 m. The reader gave no age, height or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bmh_003-corsican-pines-of-westbourne.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1320,
+        "height": 1600,
+        "taken_month": 7,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+        "sighting_id": "fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-30, through the app); viewed and approved on 2026-12-31: four tall pines with bare trunks and one joined wide crown behind a row of lock-up garages, clear blue sky, a brick block of flats behind, the edge of a dark conifer at the right, a strip of roof edge in the top left corner, summer daylight, colour, sharp. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "bmh_004",
+      "name": "The Douglas Fir of Westbourne",
+      "species": "Douglas Fir (Pseudotsuga menziesii)",
+      "location": {
+        "address": "Off Poole Road, Westbourne, Bournemouth",
+        "latitude": 50.7215739529975,
+        "longitude": -1.89908421468057,
+        "neighbourhood": "Westbourne"
+      },
+      "how_to_recognise": "The tall conifer beside the four Corsican pines, with a straight trunk and branches in layers most of the way down, behind the garages.",
+      "access": "On private residential grounds, with no path to the trunk. A visitor tells us it can be seen from the road and the driveway.",
+      "verified_sources": [
+        "A reader's photograph and description, sent through the Ancient Trees app on 2026-12-30"
+      ],
+      "story": "This Douglas fir rises on a straight trunk far above the garages and houses off Poole Road in Westbourne, beside four tall Corsican pines. A visitor traced it to a tree preservation order from 2000, where it appears to be tree T109.",
+      "found_by_reader": {
+        "sighting_id": "d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef",
+        "date": "2026-12-30"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef",
+        "date": "2026-12-30",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31: sent by a reader (d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef, 2026-12-30, through the app). Photograph viewed: a whole tall fir with a straight trunk and layered branches in mist, a second conifer beside it, garage roofs in front, a pale block of flats behind at the left, daylight, colour. Held not_special on 2026-12-30; put live by Hidde, 2026-12-31, overruling not_special: 'dit staat er toch gewoon dus dan kunnen ze er bij tohc?', on the reader's words that the trees are seen from the driveway. The preservation order (TPO No. 523 of 2000, T109) is the reader's own finding and was not looked up. No register entry within 100 m. The reader gave no age, height or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bmh_004-douglas-fir-of-westbourne.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 739,
+        "height": 1600,
+        "taken_month": 3,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+        "sighting_id": "d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-30, through the app); viewed and approved on 2026-12-31: a whole tall fir with a straight trunk and layered branches in mist, a second conifer beside it, garage roofs in front, a pale block of flats behind at the left, daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

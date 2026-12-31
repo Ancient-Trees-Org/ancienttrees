@@ -165,7 +165,10 @@
    "verdict": "publish",
    "reason": "the ginkgo and giant sequoia pair in daylight, matching the register's own Commons photograph from the street; first photograph on the page",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-31"
+   ]
   },
   {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
@@ -411,7 +414,11 @@
    "verdict": "hold",
    "reason": "bad_frame: no tree in the photograph, only a blue-to-navy gradient; standard bad_frame mail asks for a photo of the whole tree",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-30",
+    "2026-12-31"
+   ]
   },
   {
    "id": "sight:cd3a1276-427d-4342-9b26-b7039658d5ac",
@@ -1039,8 +1046,12 @@
    },
    "verdict": "hold",
    "reason": "not_special: four mature Corsican pines of ordinary Bournemouth size behind lock-up garages, a strip with no way in; a group, not one tree to walk to",
-   "hidde": null,
-   "agreed": null
+   "hidde": "dit staat er toch gewoon dus dan kunnen ze er bij tohc? Exact age, height and trunk circumference are unknown. Located on private residential grounds but visible from driveway.",
+   "agreed": false,
+   "shown": [
+    "2026-12-30",
+    "2026-12-31"
+   ]
   },
   {
    "id": "lead:d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef",
@@ -1067,8 +1078,12 @@
    },
    "verdict": "hold",
    "reason": "not_special: a mature Douglas fir of ordinary size on the same no-access strip behind lock-up garages as the held Corsican pines (fbba6c29), seen from a private flat; nothing sets it apart",
-   "hidde": null,
-   "agreed": null
+   "hidde": "dit staat er toch gewoon dus dan kunnen ze er bij tohc? Exact age, height and trunk circumference are unknown. Located on private residential grounds but visible from driveway.",
+   "agreed": false,
+   "shown": [
+    "2026-12-30",
+    "2026-12-31"
+   ]
   },
   {
    "id": "lead:a4549fc5-a970-410f-8b11-be1b99d8d749",
@@ -1149,7 +1164,10 @@
    "verdict": "publish",
    "reason": "Photograph viewed: the whole oak, bare crown over temporary fencing, daylight, colour, sharp. Wivenhoe's King George Oak, confirmed by the Ancient Tree Inventory (270789, 3.00 m) and the Stop the Chop campaign; standing under a High Court injunction. Live as wivenhoe/wvn_001 on the photograph's GPS.",
    "hidde": null,
-   "agreed": null
+   "agreed": null,
+   "shown": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
@@ -54091,7 +54109,9 @@
    "agreed": null,
    "shown": [
     "2026-10-21",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
    ]
   },
   {
