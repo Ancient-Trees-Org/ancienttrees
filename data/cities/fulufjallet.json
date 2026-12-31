@@ -36,8 +36,8 @@
       "age_max": 9550,
       "location": {
         "address": "Fulufjället National Park, on the mountain plateau above Njupeskär, Älvdalen Municipality, Dalarna, Sweden",
-        "latitude": 61.63931,
-        "longitude": 12.67633,
+        "latitude": 61.639244,
+        "longitude": 12.676559,
         "neighbourhood": "Fulufjället mountain plateau, reached via the Njupeskär trail"
       },
       "story": "The trunk of this spruce is about five metres tall and only a few centuries old. The roots under it are older: in 2008 Umeå University published carbon dates of 375, 5,660, 9,000 and 9,550 years for wood found at the site. That is why it is often called the oldest tree in the world.\n\nOn this plateau a spruce trunk lasts about six hundred years. When it dies, the same roots send up a new one, so the tree has been replacing itself since not long after the ice left Dalarna.\n\nA storm in February 2023 broke about a metre off the top. That piece is on show at the Naturum Fulufjället visitor centre, where the trail starts.",
@@ -61,6 +61,13 @@
       "official_register": {
         "name": "Sveriges Nationalparker (Naturvårdsverket): Fulufjällets nationalpark, Old Tjikko",
         "url": "https://www.sverigesnationalparker.se/sv/upptack-nationalparkerna/fulufjallets-nationalpark/att-gora-i-parken/sevardheter/old-tjikko"
+      },
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "report_id": 1000262,
+        "date": "2026-12-31",
+        "moved_m": 14,
+        "note": "reader report 1000262, a pin moved by hand 14 m from our approximate one, which had no recorded source; placed by hand, so it stays approximate."
       }
     }
   ]

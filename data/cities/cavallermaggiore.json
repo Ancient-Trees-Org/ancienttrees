@@ -1,0 +1,141 @@
+{
+  "city": "Cavallermaggiore",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Cavallermaggiore is a small farming town on the plain of Cuneo in Piedmont, about 45 kilometres south of Turin. The chemist Ascanio Sobrero, who first made nitroglycerin in 1847, long spent his summers here. Its tallest landmark is a bald cypress 30 metres high on Via del Santuario, listed by Piedmont as a monumental tree for its size and its history, and planted by Sobrero himself, as a visitor tells it.",
+  "meta_description": "The bald cypress of Cavallermaggiore in Piedmont: 30 metres tall, a monumental tree said to be planted by Ascanio Sobrero, who first made nitroglycerin.",
+  "question_meta": "Cavallermaggiore's oldest mapped tree is the bald cypress on Via del Santuario, 30 metres tall and 100 to 200 years old by Piedmont's register.",
+  "question_answer": "Cavallermaggiore's oldest mapped tree is the Bald Cypress (Taxodium distichum) at Via del Santuario 19. Piedmont's register of monumental trees puts it at 100 to 200 years old, 30 metres tall and 490 centimetres round, and a visitor puts it at about 170 years.",
+  "question_context": "Cavallermaggiore lies on the flat farmland of the province of Cuneo, between Savigliano and Racconigi, about 45 kilometres south of Turin. The town was long the summer home of Ascanio Sobrero, the chemist who first made nitroglycerin in 1847, and a visitor tells us he planted the bald cypress that now stands at Via del Santuario 19. Italy's national register of monumental trees and Piedmont's own list both include it: 490 centimetres round, 30 metres tall, with a crown about 14 metres across, and between 100 and 200 years old. Piedmont protects it for its age and size and for its historical and cultural value. The tree is privately owned. It stands among old brick farm buildings, with a small water channel running past its foot, and its trunk divides low into several fluted stems. Bald cypresses come from the swamps of the south-eastern United States. They are conifers that drop their needles each winter, turning rust red first, so the tree is at its most striking in late autumn.",
+  "hero_tree_id": "cav_001",
+  "oldest_tree_id": "cav_001",
+  "faq": [
+    {
+      "q": "How old is the bald cypress of Cavallermaggiore?",
+      "a": "Between 100 and 200 years, by Piedmont's register of monumental trees; a visitor puts it at about 170 years."
+    },
+    {
+      "q": "Who planted it?",
+      "a": "Ascanio Sobrero, the chemist who first made nitroglycerin, as a visitor tells it. Cavallermaggiore was long his summer home."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "It is privately owned, at Via del Santuario 19. At 30 metres it stands above the roofs around it, but we do not know whether the ground is open to walk in."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cav_001",
+      "name": "The Bald Cypress of Cavallermaggiore",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "100 to 200 years by Piedmont's register of monumental trees; about 170 years, by a reader's estimate",
+      "age_min": 100,
+      "age_max": 200,
+      "age_basis": "source",
+      "girth_cm": 490,
+      "height_m": 30,
+      "location": {
+        "address": "Via del Santuario 19, Cavallermaggiore, Cuneo",
+        "latitude": 44.708594,
+        "longitude": 7.685811,
+        "neighbourhood": "Cavallermaggiore"
+      },
+      "story": "Ascanio Sobrero, the chemist who first made nitroglycerin, planted this bald cypress, as a visitor tells it. Cavallermaggiore, a small town south of Turin, was long his summer home. The tree is 30 metres tall and 490 centimetres round, and Piedmont lists it among its monumental trees for its size and its history. Its trunk splits low into several fluted stems. Bald cypresses are conifers that drop their needles each winter, and they turn rust red before they fall.",
+      "how_to_recognise": "A tall, narrow conifer standing far above the low brick farm buildings around it, its trunk splitting low into several fluted stems, with a small brick-lined water channel running past its foot.",
+      "access": "Privately owned, at Via del Santuario 19. At 30 metres it stands above the roofs around it; we do not know whether the ground is open to walk in.",
+      "verified_sources": [
+        "Sent by a reader through the Ancient Trees app on 2026-12-31 (sighting 97f9f53a-9186-4b3a-a393-cb09be41d8ae), with four photographs of the tree.",
+        "MASAF, Elenco degli alberi monumentali d'Italia, sheet 04/C376/CN/01 (Cavallermaggiore, Via del Santuario 19: Cipresso calvo, Taxodium distichum, girth 490 cm, height 30 m, at 44.708594, 7.685811)",
+        "Regione Piemonte, alberi monumentali, 004/C376/CN/01 (Taxodium distichum, age band 100-200 years, girth 490 cm, height 30 m, crown 14 m, privately owned)",
+        "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2023-04/dd-a16-223-2023-all_1-allegato_1_elenco_integrato.pdf (Regione Piemonte, integrated list 2023: Cavallermaggiore, Taxodium distichum, 490; criteria a) age and size, g) historical, cultural and religious value)",
+        "https://www.visitcuneese.it/dettaglio-localita/-/d/cavallermaggiore-terra-di-libri-e-storia (Cavallermaggiore was long the summer home of Ascanio Sobrero, who first made nitroglycerin)",
+        "https://www.wikidata.org/wiki/Q55742296 (Cipresso calvo di Cavallermaggiore)"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), Piemonte, sheet 04/C376/CN/01",
+        "url": null
+      },
+      "found_by_reader": {
+        "sighting_id": "97f9f53a-9186-4b3a-a393-cb09be41d8ae",
+        "date": "2026-12-31"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register",
+        "sighting_id": "97f9f53a-9186-4b3a-a393-cb09be41d8ae",
+        "date": "2026-12-31",
+        "note": "On the national register's coordinate for this tree (MASAF 04/C376/CN/01). The reader placed their pin by hand 69 m away; the register's bald cypress of the same girth is the same tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent through the app (97f9f53a-9186-4b3a-a393-cb09be41d8ae), four photographs, all viewed. Lead: the whole tall, narrow bald cypress in rust-red autumn needles above a frosted lawn, old brick farm buildings and a wall to the left, a white house at the right, a small brick-lined water channel in the foreground, parked cars and two tiny figures far off by a hedge, blue sky, daylight, colour. Further 1: the fluted, multi-stemmed trunk from its foot, an arborist climbing in the crown on a rope, the water channel at the right and a long brick garden wall behind. Further 2: close up of the stems with the climber. Further 3: looking straight up the trunk into the crown, the climber in the fork. Species from the rust-red deciduous needles, the fibrous fluted bark and the habit, as the reader named it. The reader's own figures: name 'cipresso calvo', age '170', girth 500 cm, height 33 m; their note says Ascanio Sobrero planted it. No source found naming the planter (web search 2026-12-31), so the story gives it as a visitor's word; Sobrero's summer home in the town is sourced. MASAF and Piedmont registers: 490 cm, 30 m, Via del Santuario 19, 69 m from the reader's hand-placed pin; Piedmont lists it as privately owned. Public: the photographs show an open courtyard with parked cars and people walking; unsure, so it goes live with an honest access line.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cav_001-bald-cypress-of-cavallermaggiore.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "taken_month_basis": "no date in the file; the rust-red needles of a bald cypress turning before they fall file it in autumn",
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_187242d1e92f4026098e2561",
+        "sighting_id": "97f9f53a-9186-4b3a-a393-cb09be41d8ae",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-31, through the app); viewed and approved on 2026-12-31: the whole tall, narrow bald cypress in rust-red autumn needles above a frosted lawn, old brick farm buildings and a wall to the left, a white house at the right, a small brick-lined water channel in the foreground, parked cars and two tiny figures far off by a hedge, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_187242d1e92f4026098e2561",
+          "sighting_id": "97f9f53a-9186-4b3a-a393-cb09be41d8ae-extra-1",
+          "taken_month": 11,
+          "taken_month_basis": "no date in the file; the rust-red needles of a bald cypress turning before they fall file it in autumn",
+          "season_seen": "turning",
+          "people_shown": true,
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_187242d1e92f4026098e2561",
+          "sighting_id": "97f9f53a-9186-4b3a-a393-cb09be41d8ae-extra-2",
+          "taken_month": 11,
+          "taken_month_basis": "no date in the file; the rust-red needles of a bald cypress turning before they fall file it in autumn",
+          "season_seen": "turning",
+          "people_shown": true,
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_187242d1e92f4026098e2561",
+          "sighting_id": "97f9f53a-9186-4b3a-a393-cb09be41d8ae-extra-3",
+          "taken_month": 11,
+          "taken_month_basis": "no date in the file; the rust-red needles of a bald cypress turning before they fall file it in autumn",
+          "season_seen": "turning",
+          "people_shown": true,
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

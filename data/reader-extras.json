@@ -4394,6 +4394,43 @@
    },
    "tree": "howrah/how_001"
   },
+  "97f9f53a-9186-4b3a-a393-cb09be41d8ae": {
+   "extras": {
+    "1": {
+     "date": "2026-12-31",
+     "file": "cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-31",
+     "file": "cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-31",
+     "file": "cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the trunk splitting low into several fluted stems beside the brick water channel",
+     "in_new": "the whole trunk base, the channel at the right",
+     "in_old": "the trunk at the foot of the crown, the channel running past it in the foreground"
+    },
+    "2": {
+     "feature": "the several fluted stems rising side by side from the low fork",
+     "in_new": "filling the frame, the climber at the upper right",
+     "in_old": "the dark stems at the base of the crown"
+    },
+    "3": {
+     "feature": "the fluted trunk dividing into stems under the rust-red crown",
+     "in_new": "the trunk up the middle, the fork near the climber",
+     "in_old": "the trunk under the crown, the narrow rust-red crown above"
+    }
+   },
+   "tree": "cavallermaggiore/cav_001"
+  },
   "98d3e6ae-ddd2-431f-85a2-a568a79e923c": {
    "extras": {
     "1": {

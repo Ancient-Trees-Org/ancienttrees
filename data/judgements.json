@@ -569,6 +569,46 @@
    "agreed": null
   },
   {
+   "id": "lead:97f9f53a-9186-4b3a-a393-cb09be41d8ae",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "cipresso calvo",
+   "city": null,
+   "species": "Bald Cypress",
+   "photo": "p_187242d1e92f4026098e2561/97F9F53A-9186-4B3A-A393-CB09BE41D8AE.jpg",
+   "reader_note": "albero piantato da Ascanio Sobrero, inventore della nitroglicerina. Esemplare straordinario, 33m di altezza",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 69 m away (piemonte-alberi-monumentali): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 44.70859,
+      "lng": 7.68581,
+      "source": "piemonte-alberi-monumentali",
+      "designation": "",
+      "name": "",
+      "species": "Taxodium distichum (L.) Rich",
+      "girth_cm": 490,
+      "height_m": 30,
+      "distance_m": 68.9
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bald Cypress"
+   },
+   "verdict": "publish",
+   "reason": "Four photographs viewed: a 30 m bald cypress in rust-red autumn needles among old brick farm buildings, the national register's cipresso calvo (490 cm, 30 m) 69 m from the hand-placed pin. Plainly special; access unsure, so live with an honest line. Live as cavallermaggiore/cav_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",
