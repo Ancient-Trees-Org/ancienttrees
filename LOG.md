@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 session: the Corsican pines and the Douglas fir of Westbourne live, on Hidde's word
+
+- **Two new pages in Bournemouth**: "The Corsican Pines of Westbourne" (bmh_003) and "The Douglas Fir of Westbourne" (bmh_004), from the reader who sent the yew and the monkey puzzle. They were held as `not_special`; Hidde overruled that, because the reader says they can be seen from the driveway. The access line says they stand on private grounds. Pins approximate, placed by hand. The preservation order in the stories is the reader's own finding and was not looked up.
+- **The digest hides itself when numbers are missing.** The database refused our key for a few minutes this morning, and the page was rebuilt without accounts, photographs and notes while still called up to date. It now stays hidden and tries again (digest_state.holes, with a test). A note on a tree that left the map shows its name instead of its id.
+
 ## 2026-12-31 session: the country link comes up under a tall photograph too
 
 - **Website, desktop:** on a tree page with a tall photograph, no year and no nearby trees, "Trees in Thailand" and its like stand right below the photograph instead of alone under an empty stretch (the Nan Bodhi tree). The change of 2026-12-28 did this for wide photographs only. Phones are unchanged.
