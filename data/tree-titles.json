@@ -7708,6 +7708,17 @@
 "ja": "タラート・ノーイの布を巻いたフィカス",
 "ko": "딸랏 노이의 천을 두른 고무나무"
 },
+"bkk_008": {
+"en": "The Fig of the Marine Department Pier",
+"nl": "De vijg bij de pier van het Marine Department",
+"de": "Die Feige am Pier des Marine Department",
+"fr": "Le figuier du ponton du Marine Department",
+"es": "La higuera del muelle del Marine Department",
+"it": "Il fico del pontile del Marine Department",
+"pt": "A figueira do cais do Marine Department",
+"ja": "マリン・デパートメント船着場のイチジク",
+"ko": "마린 디파트먼트 선착장의 무화과나무"
+},
 "bkl_001": {
 "en": "The Limes of Kasteel Nijenrode",
 "nl": "De linden van Kasteel Nijenrode",
@@ -11603,15 +11614,15 @@
 "ko": "Tjörneröd의 너도밤나무"
 },
 "bsv_001": {
-"en": "The Weeping Willow of Via Dante Alighieri",
-"nl": "De treurwilg van de Via Dante Alighieri",
-"de": "Die Trauerweide an der Via Dante Alighieri",
-"fr": "Le saule pleureur de la Via Dante Alighieri",
-"es": "El sauce llorón de Via Dante Alighieri",
-"it": "Il salice piangente di Via Dante Alighieri",
-"pt": "O salgueiro-chorão da Via Dante Alighieri",
-"ja": "ダンテ・アリギエーリ通りのシダレヤナギ",
-"ko": "단테 알리기에리 거리 수양버들"
+"en": "Weeping Willow in Bagnolo San Vito",
+"nl": "Treurwilg in Bagnolo San Vito",
+"de": "Trauerweide in Bagnolo San Vito",
+"fr": "Saule pleureur à Bagnolo San Vito",
+"es": "Sauce llorón en Bagnolo San Vito",
+"it": "Salice piangente a Bagnolo San Vito",
+"pt": "Salgueiro-chorão em Bagnolo San Vito",
+"ja": "バニョーロ・サン・ヴィートのシダレヤナギ",
+"ko": "바뇰로 산 비토의 수양버들"
 },
 "btb_001": {
 "en": "The Horse Chestnut of Batenburg Church",
@@ -43413,6 +43424,17 @@
 "ja": "ファーン・ガリーの多幹のイチジク",
 "ko": "펀 걸리의 여러 줄기 무화과나무"
 },
+"mel_031": {
+"en": "The Cork Oak of Brighton Town Hall",
+"nl": "De kurkeik bij het stadhuis van Brighton",
+"de": "Die Korkeiche am Rathaus von Brighton",
+"fr": "Le chêne-liège de l'hôtel de ville de Brighton",
+"es": "El alcornoque del ayuntamiento de Brighton",
+"it": "La sughera del municipio di Brighton",
+"pt": "O sobreiro da câmara municipal de Brighton",
+"ja": "ブライトン・タウンホールのコルクガシ",
+"ko": "브라이턴 타운홀의 코르크참나무"
+},
 "men_001": {
 "en": "Pi Ver del Doctor Camps",
 "nl": "Pi Ver del Doctor Camps",
@@ -47481,6 +47503,17 @@
 "pt": "O teixo de Nether Alderley",
 "ja": "ネザー・オルダリーのイチイ",
 "ko": "네더 올덜리 주목"
+},
+"nan_001": {
+"en": "The Bodhi Tree of Wat Phra That Chae Haeng",
+"nl": "De bodhiboom van Wat Phra That Chae Haeng",
+"de": "Der Bodhi-Baum von Wat Phra That Chae Haeng",
+"fr": "L'arbre de la Bodhi de Wat Phra That Chae Haeng",
+"es": "El árbol Bodhi de Wat Phra That Chae Haeng",
+"it": "L'albero della Bodhi di Wat Phra That Chae Haeng",
+"pt": "A árvore Bodhi de Wat Phra That Chae Haeng",
+"ja": "ワット・プラタート・チェーヘーンの菩提樹",
+"ko": "왓 프라탓 채행의 보리수"
 },
 "nap_001": {
 "en": "The Camphor of the Garden of the Princes",
@@ -77663,6 +77696,17 @@
 "pt": "O teixo do adro de Boningale",
 "ja": "ボニンゲール教会墓地のイチイ",
 "ko": "보닝게일 교회 묘지 주목"
+},
+"wvn_001": {
+"en": "The King George Oak",
+"nl": "De King George-eik",
+"de": "Die King-George-Eiche",
+"fr": "Le chêne King George",
+"es": "El roble King George",
+"it": "La quercia King George",
+"pt": "O carvalho King George",
+"ja": "キング・ジョージ・オーク",
+"ko": "킹 조지 참나무"
 },
 "wwd_001": {
 "en": "The Lumpy Plane of the Heathen Churchyard",

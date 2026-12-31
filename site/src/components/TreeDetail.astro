@@ -180,8 +180,9 @@ const districtOnly = districtShown && parkLink
   ? districtShown.split(/,\s*/).filter((x) => x.toLowerCase() !== parkLink.name.toLowerCase()).join(", ") || null
   : districtShown;
 const noPhoto = !(photo && photo.url);
-// Only the lists follow the story: no year, no nearby trees, a wide picture.
-const listsUp = !tall && !p.seasonHtml && p.nearby.length === 0 && p.more.length > 0;
+// Only the lists follow: no year and no nearby trees. They stand under the
+// story, or under a tall photograph, whose column is the short one there.
+const listsUp = !p.seasonHtml && p.nearby.length === 0 && p.more.length > 0;
 const nearNotesJson = JSON.stringify((p.nearNotes ?? []).slice(0, 12));
 // THE SEASONS ROW (Hidde, 2026-10-31; CONVENTIONS.md "A tree's photographs by
 // season, and the empty season as an ask"). Deciduous trees outside the
@@ -253,6 +254,13 @@ const OWN_WORDS = new Set(["tdy_001"]);
           </div>
         </div>
       </figure>
+    )}
+    {/* The same lists-up as under the story below, for a tall photograph:
+        there this is the short column (the Nan Bodhi tree, 2026-12-31). */}
+    {listsUp && tall && (
+      <nav class="td-more-rows td-lists-up" aria-label={U.discoverMore}>
+        {p.more.map((c) => <a href={c.href}>{c.label}<Fragment set:html={icon("caret-right", "bold")} /></a>)}
+      </nav>
     )}
   </div>
 
@@ -373,7 +381,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
     {/* Nothing else to stand under the story: the lists come up to it on a
         desktop, where the taller column beside it left a hole above them
         (Hidde, 2026-12-28). A phone keeps them at the foot; CSS shows one. */}
-    {listsUp && (
+    {listsUp && !tall && (
       <nav class="td-more-rows td-lists-up" aria-label={U.discoverMore}>
         {p.more.map((c) => <a href={c.href}>{c.label}<Fragment set:html={icon("caret-right", "bold")} /></a>)}
       </nav>

@@ -2537,6 +2537,22 @@
     "species": null
    }
   },
+  "46591488-4259-4ceb-a953-a0f7e5500600": {
+   "seen_at": "2026-12-30T23:08:53",
+   "tree": "wivenhoe/wvn_001",
+   "values": {
+    "age": "170 +",
+    "girth_cm": 300,
+    "lat": 51.85668,
+    "lng": 0.95833,
+    "months": [
+     12
+    ],
+    "name": "King George Oak tree",
+    "note": "24ccc1a9413b2703",
+    "species": "Oak"
+   }
+  },
   "46b14822-4b16-415b-bf87-ad654b40e70c": {
    "seen_at": "2026-12-30T09:15:26",
    "tree": "milan/mil_031",
@@ -3631,6 +3647,23 @@
     "name": "A-bomb Camphor Tree “Ōkusu”",
     "note": "d505be842aafd2cf",
     "species": "Camphor Tree"
+   }
+  },
+  "60feefbc-8458-43ef-9e6f-1d0e164fb394": {
+   "seen_at": "2026-12-31T02:41:27",
+   "tree": "melbourne/mel_031",
+   "values": {
+    "age": "140",
+    "girth_cm": 200,
+    "lat": -37.913595,
+    "lng": 144.998294,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Cork Oak in Brighton",
+    "note": "5d745f1bc78de77e",
+    "species": "Cork Oak"
    }
   },
   "612dba2e-2227-4ca5-87fd-41f581f70f79": {
@@ -6533,6 +6566,22 @@
     "species": null
    }
   },
+  "ae394646-ddb2-4559-80c6-e3bff24e5f34": {
+   "seen_at": "2026-12-31T06:18:50",
+   "tree": "nan/nan_001",
+   "values": {
+    "age": null,
+    "girth_cm": 600,
+    "lat": 18.758217,
+    "lng": 100.791085,
+    "months": [
+     12
+    ],
+    "name": "Bodhi Tree in Phu Phiang District",
+    "note": "cc49e06731a940ce",
+    "species": "Bodhi Tree"
+   }
+  },
   "aec926d6-1b2f-4e76-9d35-d3e0093203da": {
    "seen_at": "2026-12-15T09:04:57",
    "tree": "villafranca-del-bierzo/vfb_001",
@@ -9050,6 +9099,23 @@
     "species": "Sweet Chestnut"
    }
   },
+  "e8b985a4-719a-497e-b766-4f72495d5efd": {
+   "seen_at": "2026-12-31T07:38:37",
+   "tree": "bangkok/bkk_008",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 13.732403,
+    "lng": 100.511994,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Huge Tree at Marine Department ferry with shire",
+    "note": null,
+    "species": "Fig"
+   }
+  },
   "ea7cc404-6641-42fa-b5e6-537ea4903607": {
    "seen_at": "2026-12-13T21:35:40",
    "tree": "castle-donington/cdg_001",
@@ -9881,7 +9947,7 @@
    }
   },
   "f22530ff-c15b-4e83-8afe-2320d295db24": {
-   "seen_at": "2026-11-30T09:56:21",
+   "seen_at": "2026-12-31T07:35:06",
    "tree": "bagnolo-san-vito/bsv_001",
    "values": {
     "age": null,
@@ -9891,7 +9957,7 @@
     "months": [
      5
     ],
-    "name": "Weeping Willow",
+    "name": "Weeping Willow in Bagnolo San Vito",
     "note": null,
     "species": "Weeping Willow"
    }

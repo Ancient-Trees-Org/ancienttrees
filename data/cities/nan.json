@@ -1,0 +1,77 @@
+{
+  "city": "Nan",
+  "country": "Thailand",
+  "intro": "Nan is a quiet provincial town in the far north of Thailand, in a valley near the Lao border. About three kilometres from the town, in Phu Phiang district, the golden chedi of Wat Phra That Chae Haeng stands on a low hill and can be seen from far off. On the brick-paved square just outside the temple grows a Bodhi tree, the Buddha's tree, on a raised white platform, its trunk about six metres round as a visitor measured it.",
+  "meta_description": "The Bodhi tree of Wat Phra That Chae Haeng near Nan, northern Thailand: a sacred fig about six metres round just outside a hilltop temple.",
+  "question_meta": "The old tree to see near Nan is the Bodhi tree of Wat Phra That Chae Haeng, about six metres round by a visitor's measure.",
+  "question_answer": "The tree to see near Nan is the Bodhi tree (Ficus religiosa) just outside Wat Phra That Chae Haeng, a royal temple on a low hill about three kilometres from the town in Phu Phiang district. Its trunk is about six metres round, as a visitor measured it.",
+  "question_context": "Wat Phra That Chae Haeng is a temple near Nan in the far north of Thailand. It stands at Ban Nong Tao in Tambon Muang Tuet, Phu Phiang district, about three kilometres from the town, and its golden chedi rises on a low hill so that it can be seen from far off. It began as an ordinary temple and is now a royal temple of the third class. On the brick-paved square just outside it grows a Bodhi tree, the sacred fig, Ficus religiosa. Buddhists know the species as the tree under which the Buddha is said to have reached enlightenment, and Thai temples plant and keep them as sacred trees. This one stands on a raised white platform inside an iron rail, with a plaque set into the platform on each side. A visitor who sent us its photograph in December 2026 measured the trunk at about six metres round. We do not know its age, who planted it or what its plaques say. If you go, read them and tell us, and we will put what they say on the page. The square is open and free, and a temple's dress code applies.",
+  "hero_tree_id": "nan_001",
+  "oldest_tree_id": "nan_001",
+  "faq": [
+    {
+      "q": "Where is the Bodhi tree of Wat Phra That Chae Haeng?",
+      "a": "On the brick-paved square just outside Wat Phra That Chae Haeng, a hilltop temple about three kilometres from Nan town in Phu Phiang district, northern Thailand."
+    },
+    {
+      "q": "How big is the Bodhi tree at Wat Phra That Chae Haeng?",
+      "a": "Its trunk is about six metres round, as a visitor measured it. We have no official measurement or age for it yet."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands on an open square outside a working temple, so dress and behave as you would for any temple visit."
+    }
+  ],
+  "status": "needs_curation",
+  "trees": [
+    {
+      "id": "nan_001",
+      "name": "The Bodhi Tree of Wat Phra That Chae Haeng",
+      "species": "Bodhi Tree (Ficus religiosa)",
+      "location": {
+        "address": "Wat Phra That Chae Haeng, Ban Nong Tao, Tambon Muang Tuet, Phu Phiang District, Nan",
+        "latitude": 18.7582173384901,
+        "longitude": 100.791085101758,
+        "neighbourhood": "Phu Phiang"
+      },
+      "how_to_recognise": "On the brick-paved square just outside the temple: a broad, thick-trunked Bodhi tree on a raised white platform inside a rust-red iron rail, with a dark plaque set into the platform on either side.",
+      "access": "Free. On the open square just outside Wat Phra That Chae Haeng, a working temple; dress as for a temple visit.",
+      "story": "A Bodhi tree with a trunk about six metres round, as a visitor measured it, grows just outside Wat Phra That Chae Haeng, the royal temple whose golden chedi stands on a low hill about three kilometres from the town of Nan. Bodhi trees are the species under which the Buddha is said to have reached enlightenment, and Thai temples keep them as sacred trees. This one stands on a raised white platform inside a rail on a brick-paved square.",
+      "verified_sources": [
+        "https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B9%81%E0%B8%8A%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%89%E0%B8%87 (Thai Wikipedia, Wat Phra That Chae Haeng: Ban Nong Tao, Moo 3, Tambon Muang Tuet, Phu Phiang district, Nan; about 3 km from the town; the gold chedi on a low hill, seen from far off; a royal temple, third class)",
+        "A reader's photograph, sent to Ancient Trees through the app 2026-12-31 (sighting ae394646)"
+      ],
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "ae394646-ddb2-4559-80c6-e3bff24e5f34",
+        "moved_m": 0,
+        "date": "2026-12-31",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "ae394646-ddb2-4559-80c6-e3bff24e5f34",
+        "date": "2026-12-31"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent by a reader through the app (ae394646-ddb2-4559-80c6-e3bff24e5f34). Photograph viewed: the whole Bodhi tree from the temple's brick courtyard, a broad thick trunk rising from a raised white platform inside an iron rail, two plaques at its foot, a high spreading crown of heart-shaped leaves, a monk walking past on the left, clear daylight, colour. The two plaques set into the platform are too small in this frame to read; nothing taken from them. Not in the Ministry of Culture heritage register (data/registers/thailand-rukkha.json has no entry in Phu Phiang). The reader's own figures: name 'Bodhi Tree in Phu Phiang District', species 'Bodhi Tree', girth 600 cm (in the story as a visitor's measure, not in girth_cm). Their note says it stands outside the temple; the photograph shows it in the temple's courtyard. Published under the closed list for a reader's tree (Hidde, 2026-11-17).\n2026-12-31: the reader who added it wrote that it stands outside the temple; their photograph shows a brick square with the temple's white wall and a small chedi behind. 'Courtyard' corrected to 'just outside' everywhere.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nan_001-bodhi-tree-of-wat-phra-that-chae-haeng.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": true,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_d93970960448b4b419fbff19",
+        "sighting_id": "ae394646-ddb2-4559-80c6-e3bff24e5f34",
+        "note": "Photographed by a reader and sent through the app (2026-12-31); viewed and approved on 2026-12-31: the whole Bodhi tree from the temple's brick courtyard, a broad thick trunk rising from a raised white platform inside an iron rail, two plaques at its foot, a high spreading crown of heart-shaped leaves, a monk walking past on the left, clear daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ]
+}

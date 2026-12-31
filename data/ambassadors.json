@@ -5473,6 +5473,36 @@
         "The Restormel Sessile Oak"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_2321c482caf037b1114cb7c2",
+      "place_slug": "chiang-mai",
+      "place_name": "Chiang Mai",
+      "date": "2026-12-31",
+      "trees": [
+        "Yang Na of the City Pillar, Wat Chedi Luang"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_0edbcfa5571943fb75fec6af",
+      "place_slug": "cardiff",
+      "place_name": "Cardiff",
+      "date": "2026-12-31",
+      "trees": [
+        "Old Man's Wood Beech, Bute Park"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_d93970960448b4b419fbff19",
+      "place_slug": "nan",
+      "place_name": "Nan",
+      "date": "2026-12-31",
+      "trees": [
+        "The Bodhi Tree of Wat Phra That Chae Haeng"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
@@ -6950,19 +6980,22 @@
             "akl_007"
           ],
           "to": "p_4a3e8be0cafb822ba00b39d3"
+        },
+        {
+          "date": "2026-12-31",
+          "trees": [
+            "akl_008",
+            "akl_009",
+            "akl_010",
+            "akl_011",
+            "akl_012",
+            "akl_013",
+            "akl_014"
+          ],
+          "to": "p_4a3e8be0cafb822ba00b39d3"
         }
       ],
-      "owed": {
-        "p_4a3e8be0cafb822ba00b39d3": [
-          "akl_008",
-          "akl_009",
-          "akl_010",
-          "akl_011",
-          "akl_012",
-          "akl_013",
-          "akl_014"
-        ]
-      }
+      "owed": {}
     },
     "melbourne": {
       "trees": [
@@ -6995,7 +7028,8 @@
         "mel_027",
         "mel_028",
         "mel_029",
-        "mel_030"
+        "mel_030",
+        "mel_031"
       ],
       "since": "2026-11-16",
       "mailed": [
@@ -7038,10 +7072,12 @@
       ],
       "owed": {
         "p_208e853a0292b8f518700a87": [
-          "mel_030"
+          "mel_030",
+          "mel_031"
         ],
         "p_b9ead67390290dbda0c4d2e0": [
-          "mel_030"
+          "mel_030",
+          "mel_031"
         ]
       }
     },
@@ -8523,13 +8559,16 @@
             "per_014"
           ],
           "to": "p_3d179648f52a09618fc8b912"
+        },
+        {
+          "date": "2026-12-31",
+          "trees": [
+            "per_015"
+          ],
+          "to": "p_3d179648f52a09618fc8b912"
         }
       ],
-      "owed": {
-        "p_3d179648f52a09618fc8b912": [
-          "per_015"
-        ]
-      }
+      "owed": {}
     },
     "franklin-tennessee": {
       "trees": [

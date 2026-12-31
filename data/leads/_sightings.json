@@ -27424,9 +27424,10 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "blocked",
+   "why": "Closed 2026-12-31 by a session: the sender took this tree back (submission 3310; the account's trees all left the database on 2026-12-30), and its photograph never reached storage (HTTP 400). Nothing to judge and nobody to ask.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-31"
   },
   {
    "sighting_id": "34c84716-9242-4828-91a8-292e2eb4919c",
@@ -27723,9 +27724,118 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-30: looking up the whole oak in winter, a single straight dark trunk rising from behind temporary metal fencing into a wide bare crown of crooked limbs, brick houses and a church tower behind, daylight, colour, sharp. Wivenhoe's King George Oak, which the Ancient Tree Inventory (270789) and the Stop the Chop campaign the reader linked confirm. Live as wivenhoe/wvn_001, pin from the photograph's GPS.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-30",
+   "published_as": "wivenhoe/wvn_001"
+  },
+  {
+   "sighting_id": "60feefbc-8458-43ef-9e6f-1d0e164fb394",
+   "user_id": "p_28361f3cd79495955941cfed",
+   "mine": false,
+   "name": "Cork Oak in Brighton",
+   "unsure_among": null,
+   "species": "Cork Oak",
+   "age": "140",
+   "girth_cm": 200,
+   "girth_hugs": null,
+   "note": "An amazing Cork Oak, next to the Brighton Town Hall, with a 50 metre wide canopy.",
+   "latitude": -37.9135953892789,
+   "longitude": 144.99829413939,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_28361f3cd79495955941cfed/60FEEFBC-8458-43EF-9E6F-1D0E164FB394.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/60feefbc-8458-43ef-9e6f-1d0e164fb394-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: the whole cork oak across the town hall lawn, a dense evergreen dome far wider than it is tall, the dark trunk under it, an ornamental pond in the foreground, overcast daylight, colour. National Trust register entry at the same civic centre (Cork Oak, 21 m, 2 m diameter). Live as melbourne/mel_031 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "melbourne/mel_031"
+  },
+  {
+   "sighting_id": "ae394646-ddb2-4559-80c6-e3bff24e5f34",
+   "user_id": "p_d93970960448b4b419fbff19",
+   "mine": false,
+   "name": "Bodhi Tree in Phu Phiang District",
+   "unsure_among": null,
+   "species": "Bodhi Tree",
+   "age": null,
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "Located outside the Wat Phra That Chae Harng temple. ",
+   "latitude": 18.7582173384901,
+   "longitude": 100.791085101758,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_d93970960448b4b419fbff19/AE394646-DDB2-4559-80C6-E3BFF24E5F34.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: the whole Bodhi tree from the temple's brick courtyard, a broad thick trunk rising from a raised white platform inside an iron rail, two plaques at its foot, a high spreading crown of heart-shaped leaves, a monk walking past on the left, clear daylight, colour. Live as nan/nan_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "nan/nan_001"
+  },
+  {
+   "sighting_id": "e8b985a4-719a-497e-b766-4f72495d5efd",
+   "user_id": "p_2321c482caf037b1114cb7c2",
+   "mine": false,
+   "name": "Huge Tree at Marine Department ferry with shire",
+   "unsure_among": null,
+   "species": "Fig",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 13.7324027777778,
+   "longitude": 100.511994444444,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_2321c482caf037b1114cb7c2/E8B985A4-719A-497E-B766-4F72495D5EFD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/e8b985a4-719a-497e-b766-4f72495d5efd-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 159,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: the whole spreading fig from the paved forecourt: a short trunk breaking low into great sinuous limbs that fan out in every direction under a wide green crown, offerings of coloured cloth and dresses round its base, a stone balustrade and sandbags ringing it, an altar with marigolds, a pale colonnaded building and rows of red chairs behind, a woman standing at the left, daylight, colour. Live as bangkok/bkk_008 under the closed list.",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "bangkok/bkk_008"
   }
  ]
 }

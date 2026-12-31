@@ -18,6 +18,156 @@
    "agreed": null
   },
   {
+   "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Cork Oak in Brighton",
+   "city": null,
+   "species": "Cork Oak",
+   "photo": "p_28361f3cd79495955941cfed/60FEEFBC-8458-43EF-9E6F-1D0E164FB394.jpg",
+   "reader_note": "An amazing Cork Oak, next to the Brighton Town Hall, with a 50 metre wide canopy.",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cork Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big spreading cork oak on the Brighton Civic Centre lawn, whole tree and trunk; National Trust register entry at the same site (21 m, 2 m diameter, outstanding size). Live as melbourne/mel_031.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:ae394646-ddb2-4559-80c6-e3bff24e5f34",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Bodhi Tree in Phu Phiang District",
+   "city": null,
+   "species": "Bodhi Tree",
+   "photo": "p_d93970960448b4b419fbff19/AE394646-DDB2-4559-80C6-E3BFF24E5F34.jpg",
+   "reader_note": "Located outside the Wat Phra That Chae Harng temple. ",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bodhi Tree"
+   },
+   "verdict": "publish",
+   "reason": "Big Bodhi tree on a raised platform in the courtyard of Wat Phra That Chae Haeng, Nan; phone GPS fix at the tree; live as nan/nan_001",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b13cb991-50ca-47da-bdb8-3ce074b59e60",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Cloth-Wrapped Fig of Talat Noi",
+   "city": "Bangkok",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/b13cb991-50ca-47da-bdb8-3ce074b59e60.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 161,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "hold",
+   "reason": "reject, wrong_subject: a QR sign on a shrine wall, no tree in frame; does not show bkk_007. Same picture as the second photo of bkk_008's send.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:34f665f1-0401-45a6-9515-5368863df20c",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Cloth-Wrapped Fig of Talat Noi",
+   "city": "Bangkok",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/34f665f1-0401-45a6-9515-5368863df20c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 161,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "hold",
+   "reason": "reject, duplicate and wrong_subject: the identical QR sign picture as b13cb991, no tree in frame.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:e8b985a4-719a-497e-b766-4f72495d5efd",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Huge Tree at Marine Department ferry with shire",
+   "city": null,
+   "species": "Fig",
+   "photo": "p_2321c482caf037b1114cb7c2/E8B985A4-719A-497E-B766-4F72495D5EFD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig"
+   },
+   "verdict": "publish",
+   "reason": "Live as bangkok/bkk_008: a wide old fig with great limbs fanning low from a short trunk, spirit cloth round its base, in the Marine Department forecourt by the N4 pier; GPS fix from the photo, 159 m from bkk_007 and a different tree. Their second photo (a shrine QR sign) left off as no_tree.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:fe539894-aa83-48aa-867e-22ac61404acc",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Twin Giants of Sternwartepark",
+   "city": "Vienna",
+   "species": "Mixed species (Ginkgo and Giant Sequoia)",
+   "photo": "out/sightings/fe539894-aa83-48aa-867e-22ac61404acc.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 27,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mixed species (Ginkgo and Giant Sequoia)"
+   },
+   "verdict": "publish",
+   "reason": "the ginkgo and giant sequoia pair in daylight, matching the register's own Commons photograph from the street; first photograph on the page",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",
@@ -970,6 +1120,34 @@
    },
    "verdict": "hold",
    "reason": "not_public: a wide low-limbed tree on a private lawn; the phone's GPS lands on the same house plot as the same reader's held oak 7698f3b3, nothing shows it can be seen from the street. That reader was already asked; their answer reopens both.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:46591488-4259-4ceb-a953-a0f7e5500600",
+   "seen": "2026-12-30",
+   "kind": "a tree we do not map",
+   "tree": "King George Oak tree",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_f0928aeb25ec62a35e302db8/46591488-4259-4CEB-A953-A0F7E5500600.jpg",
+   "reader_note": "The tree was accused contributing to subsidence. Town council planned to fell the tree. Local people campaigned to save it. https://stopthechop.co.uk/\n\nhttps://ati.woodlandtrust.org.uk/tree-search/tree?treeid=270789#/",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole oak, bare crown over temporary fencing, daylight, colour, sharp. Wivenhoe's King George Oak, confirmed by the Ancient Tree Inventory (270789, 3.00 m) and the Stop the Chop campaign; standing under a High Court injunction. Live as wivenhoe/wvn_001 on the photograph's GPS.",
    "hidde": null,
    "agreed": null
   },

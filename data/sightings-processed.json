@@ -15499,8 +15499,8 @@
    "pin_checked": "2026-12-30"
   },
   "619afc1b-242f-40c7-8d89-e8ae816c0ddf": {
-   "outcome": "lead",
-   "date": "2026-12-30"
+   "outcome": "blocked",
+   "date": "2026-12-31"
   },
   "34c84716-9242-4828-91a8-292e2eb4919c": {
    "outcome": "published",
@@ -15621,8 +15621,44 @@
    "why": "not_public: the same private garden as 7698f3b3, not shown to be visible from the street"
   },
   "46591488-4259-4ceb-a953-a0f7e5500600": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-30"
+  },
+  "60feefbc-8458-43ef-9e6f-1d0e164fb394": {
+   "outcome": "published",
+   "date": "2026-12-31"
+  },
+  "ae394646-ddb2-4559-80c6-e3bff24e5f34": {
+   "outcome": "published",
+   "date": "2026-12-31"
+  },
+  "e8b985a4-719a-497e-b766-4f72495d5efd": {
+   "outcome": "published",
+   "date": "2026-12-31"
+  },
+  "b13cb991-50ca-47da-bdb8-3ce074b59e60": {
+   "outcome": "rejected",
+   "date": "2026-12-31",
+   "tree_id": "bkk_007",
+   "reason": "wrong_subject: a QR sign on a shrine wall (The Shrine of Divinity, Zhong Xian Gong), no tree in frame; the same picture as 34f665f1 and as the second photograph of lead e8b985a4 (now bangkok/bkk_008), all by the same reader. Does not show bkk_007."
+  },
+  "34f665f1-0401-45a6-9515-5368863df20c": {
+   "outcome": "rejected",
+   "date": "2026-12-31",
+   "tree_id": "bkk_007",
+   "reason": "duplicate and wrong_subject: the identical QR sign picture as b13cb991, no tree in frame. Does not show bkk_007."
+  },
+  "fe539894-aa83-48aa-867e-22ac61404acc": {
+   "outcome": "published",
+   "date": "2026-12-31",
+   "tree_id": "vie_010",
+   "city_slug": "vienna",
+   "file": "vie_010-the-twin-giants-of-sternwartepark.jpg",
+   "reason": "The pair itself in daylight: the giant sequoia's tall narrow evergreen cone in the middle, the bare ginkgo left of it on one straight trunk, the villa's bay window on the left. The register's own Commons photograph (Wiener Naturdenkmal 817 a) shows the same pair, villa and poplars from the street. P",
+   "lat": 48.2331383333333,
+   "lon": 16.3363216666667,
+   "extras": 0,
+   "pin_checked": "2026-12-31"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -461,34 +461,43 @@
         "label": "November, when the ginkgo half turns gold beside its evergreen sequoia neighbour"
       },
       "location": {
-        "address": "Türkenschanzstraße 46, Sternwartepark, 1180 Wien",
+        "address": "Türkenschanzstraße 46, 1180 Wien",
         "latitude": 48.233155,
         "longitude": 16.336681,
         "neighbourhood": "Währing, 18th district"
       },
-      "story": "This ginkgo and this giant sequoia grow so close together that Vienna protected them in 2010 as one natural monument. The sequoia is the taller of the two at 27 metres. Its trunk is 3.75 metres round and leans and curves on the way up. The ginkgo was 24 metres tall and 2.35 metres round when it was surveyed, and was then thought to be about a century old.\n\nThe park takes its name from the university observatory next door. When that opened in 1879 it was the largest enclosed telescope building in the world.",
+      "story": "This ginkgo and this giant sequoia grow so close together that Vienna protected them in 2010 as one natural monument. The sequoia is the taller of the two at 27 metres. Its trunk is 3.75 metres round and leans and curves on the way up. The ginkgo was 24 metres tall and 2.35 metres round when it was surveyed, and was then thought to be about a century old.\n\nThey stand in a villa garden across the road from the Sternwartepark, named after the university observatory there. When that opened in 1879 it was the largest enclosed telescope building in the world.",
       "verified_sources": [
         "https://de.wikipedia.org/wiki/Liste_der_Naturdenkm%C3%A4ler_in_Wien/W%C3%A4hring",
         "https://commons.wikimedia.org/wiki/File:Wiener_Naturdenkmal_817_-_Ginko,_Mammutbaum_(W%C3%A4hring)_b.JPG"
       ],
-      "access": "Free, public park (Sternwartepark)",
+      "access": "In the private garden of Türkenschanzstraße 46, seen from the street over the fence, across the road from the Sternwartepark.",
       "transport": "10 min walk from Nussdorfer Straße U-Bahn station (U6), or tram 40/41 toward Sternwarte",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/vie_010-the-twin-giants-of-sternwartepark.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_d37d42dfe9f973c4ac16c83a",
+        "sighting_id": "fe539894-aa83-48aa-867e-22ac61404acc",
+        "note": "Photographed by a reader and sent through the app (2026-12-30); a viewing pass approved it on 2026-12-31: The pair itself in daylight: the giant sequoia's tall narrow evergreen cone in the middle, the bare ginkgo left of it on one straight trunk, the villa's bay window on the left. The register's own Commons photograph (Wiener Naturdenkmal 817 a) shows the same pair, villa and poplars from the street. Photo GPS 27 m from the register pin. No people, no sign, no text over it. Species seen: giant sequoia: dense conical evergreen crown with the reddish trunk showing through; ginkgo: bare winter crown of upright ascending limbs on one grey trunk. Fits the description: a ginkgo and a much taller giant sequoia side by side, the sequoia clearly the taller, matching the recognition line's pair. Beside the photographs on the page: no photograph on our page; laid beside the register's Commons photograph 817 a: same sequoia cone rising behind the same single-stem ginkgo, same villa bay window left, same tall poplars right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Naturdenkmal Nr. 817, protected since 25 January 2010, covering both the ginkgo and the giant sequoia at this address as a single designation. Ginkgo age ('around 100 years') is as stated at the time of the 2010 survey; no updated measurement has surfaced, so current age is an estimate projected forward.",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise them as a pair: a ginkgo 24 metres tall on a 2.35 metre trunk beside a giant sequoia of 27 metres whose 3.75 metre trunk leans and curves as it climbs. They stand together in the Sternwartepark.",
+      "how_to_recognise": "A pair in the garden of Türkenschanzstraße 46, beside the villa's bay window: a ginkgo 24 metres tall and a taller giant sequoia whose 3.75 metre trunk leans and curves as it climbs.",
       "official_register": {
         "name": "Naturdenkmale (Stadt Wien, MA 22), no. 3257958",
         "url": null
       },
       "girth_cm": 375,
-      "height_m": 27
+      "height_m": 27,
+      "verify_notes": "2026-12-31: register entry ND 817 gives Türkenschanzstraße 46, plot 1191; OSM puts the Sternwartepark south-west of the pin, across the road. The register's Commons photograph is taken from the street over the garden fence, and a reader's photograph of 2026-12-30 shows the pair from inside the garden. Access corrected from 'public park'."
     },
     {
       "id": "vie_011",

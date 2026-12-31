@@ -27,6 +27,484 @@ event on the list is unaffected.
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-30 (previous UTC day)
+
+**Today: 16 tree submissions and a feedback report arrived yesterday (1205 submissions of every kind in all); 62 accounts were opened yesterday (3517 accounts in all).**
+
+**North star: 655 people have uploaded a tree or photo of their own (+78 this week); 157 of them did it on more than one day (+30). 1312 of 7168 trees have a photograph of their own (+165 this week); 1047 only a stock photo, 4809 none.**
+
+**The numbers that matter** (this week against the week before; strangers only)
+
+| Number | Why | This week | Week before |
+|---|---|---:|---:|
+| New website visitors | people | 157 | 49 |
+| ... of which from search | every search engine | 28 | 13 |
+| ... from Google | Google's recovery | 21 | 6 |
+| ... from Bing | Bing | 0 | 1 |
+| Website visitors who came back | people who stay | 42 | 18 |
+| App downloads, iPhone (first-time) | people | 588 | 99 |
+| App downloads, Android (new phones) | people | 302 | 174 |
+| New accounts | people | 980 | 276 |
+| Phones back within 30 days | people who stay | 625 of 1554 | 1371 of 3334 |
+| Trees saved to Want to go | intent | 182 | 86 |
+| Trees collected | goal 1: stood at a tree | 205 | 112 |
+| Readers' contributions | data: trees, photos, corrections | 287 | 168 |
+| Worth-it votes | one tap, not a contribution | 79 | 41 |
+| Shares (app and web) | word of mouth, since 10-30 | 75 | 76 |
+| Visits from a shared link | what sharing brings | 42 | 34 |
+
+Website visitors are Google Analytics' count, so only people who accepted the cookie bar; a visitor who comes back on another browser or device counts as new, and GA cannot leave our own visits out, so read the came-back row as a direction, not a count. The 30-day row is the phones that arrived five weeks ago, so it moves slowly.
+
+**Return per week** (phones by the week they first opened the app; the share seen again in their week 2 and week 4; "uploaders" are the phones that sent a tree or photo in their first three days; strangers only; "..." until every phone of that week has had the whole window)
+
+| Arrived (week of) | Phones | Week 2 | Week 2, uploaders | Week 4 | Week 4, uploaders |
+|---|---:|---:|---:|---:|---:|
+| 16 Nov | 3374 | 14% | 30% of 138 | 9% | 17% of 138 |
+| 23 Nov | 1559 | 14% | 34% of 44 | 8% | 14% of 44 |
+| 30 Nov | 615 | 12% | 42% of 12 | ... | ... |
+| 07 Dec | 862 | 15% | 24% of 29 | ... | ... |
+| 14 Dec | 581 | ... | ... | ... | ... |
+| 21 Dec | 909 | ... | ... | ... | ... |
+
+**Quality**: Web orange, iOS red, Android red, Backup green.
+
+| | Web | iOS | Android |
+|---|---|---|---|
+| Next version | green | red: iOS build failure on main | green |
+| Live | orange: 1 new error type(s), first "SyntaxError: failed to parse" in inline | green | green |
+| Open bugs | green | green | red: 2 open, 1 found by people, 1 older than 7 days, oldest 16 days |
+
+**Plus question** (27 answers, 0 new; 20 asked to be told; 15 wrote an idea, read them with `python3 scripts/plus_answers.py`; up to two each)
+
+| Choice | Picked by |
+|---|---:|
+| Recommended tree walks for a city trip | 13 |
+| Seasonal alerts when trees are at their best | 12 |
+| A richer log of every tree you've collected | 9 |
+| Something else | 8 |
+| Download offline maps | 5 |
+
+**Fixed since 26 Dec: 17.**
+
+| Day | Where | What was wrong | Found by | Test |
+|---|---|---|---|---|
+| 30 Dec | iPhone | Adding a tree: once in the search of our trees there was no way back to adding a new one | a person | yes |
+| 30 Dec | iPhone | Signing out in Settings and in again with another account landed in Settings instead of on the map | a person | yes |
+| 30 Dec | iPhone | The sign-in screen led with the code while the mail leads with the magic link | a person | yes |
+| 29 Dec | Web | Every deploy stopped: Buenos Aires' pepper tree carried a second Latin name, and preflight did not count app-only trees | code review | yes |
+| 29 Dec | Web | Feed photographs that failed to load once stayed a question mark | a person | yes |
+| 29 Dec | iPhone | A notification about two new trees opened Activity, which had no row for either tree; tapped with Activity open it looked like nothing ha... | a person | yes |
+| 29 Dec | iPhone | A tree saved in the app never reached us with its photograph: an age longer than 60 characters made the database refuse the whole tree on... | a person | yes |
+| 29 Dec | iPhone | Searching a place near by on the map showed No trees mapped here yet until the map got there | a person | yes |
+| 28 Dec | iPhone | New from visitors on Discover shows a sign instead of the tree | a person | yes |
+| 28 Dec | Android | Android: pulling down on the Feed or Discover showed nothing: the refresh spinner turned behind the pinned header | a person | yes |
+| 28 Dec | iPhone | Tree page opened from a map pin on iPhone: its three buttons stood 6 points above the screen's edge, over the home indicator, instead of 40 | a person | yes |
+| 28 Dec | iPhone | A photograph on a tree's page opened full screen on the first of the gallery, not on the one tapped or pinched (swiped hero, Seasons tile... | a person | yes |
+
+And 5 more (data/code-audit.json, data/crash-fixes.json).
+
+**Open for you: nothing.** Feedback handled and recorded: 213 (`python3 scripts/feedback.py`). Reader judge: 186 agent minutes yesterday, 587 in the last 7 days.
+
+**Day by day, the last seven days** (strangers only; visitors are Google Analytics', so only people who accepted the cookie bar; Google's newest day is still filling)
+
+*Arriving*
+
+| | 12-24 | 12-25 | 12-26 | 12-27 | 12-28 | 12-29 | 12-30 | **7 days** |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Visitors | 11 | 81 | 41 | 22 | 15 | 16 | 9 | **195** |
+| Google clicks | 6 | 47 | 33 | 22 | 9 | 5 | 2 | **124** |
+| Bing clicks | 8 | 15 | 9 | 11 | 8 | 8 | – | **59** |
+| iPhone downloads | 22 | 396 | 90 | 31 | 25 | 13 | – | **577** |
+| Android first opens | 18 | 135 | 76 | 32 | 14 | 20 | 13 | **308** |
+| New accounts | 64 | 474 | 191 | 85 | 48 | 56 | 62 | **980** |
+
+*Using*
+
+| | 12-24 | 12-25 | 12-26 | 12-27 | 12-28 | 12-29 | 12-30 | **7 days** |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone app phones | 178 | 489 | 297 | 218 | 162 | 166 | 169 | **1340** |
+| Android app phones | 46 | 197 | 142 | 92 | 69 | 72 | 57 | **528** |
+| Trees opened in the app | 396 | 1690 | 1254 | 684 | 473 | 443 | 597 | **5537** |
+| Saves | 16 | 77 | 24 | 31 | 23 | 9 | 2 | **182** |
+| Trees collected | 14 | 18 | 19 | 14 | 20 | 9 | 18 | **112** |
+
+*Giving*
+
+| | 12-24 | 12-25 | 12-26 | 12-27 | 12-28 | 12-29 | 12-30 | **7 days** |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| New trees added | 11 | 24 | 22 | 12 | 9 | 21 | 16 | **115** |
+| Website photos | 0 | 0 | 0 | 0 | 2 | 0 | 0 | **2** |
+| iPhone photos | 21 | 31 | 38 | 20 | 15 | 18 | 28 | **171** |
+| Android photos | 6 | 10 | 8 | 10 | 15 | 15 | 5 | **69** |
+| Tree notes | 8 | 13 | 14 | 11 | 5 | 10 | 6 | **67** |
+| Photo likes | 11 | 29 | 13 | 14 | 7 | 12 | 33 | **119** |
+| New ambassadors | 2 | 3 | 2 | 0 | 0 | 0 | 0 | **7** |
+
+*Telling us*
+
+| | 12-24 | 12-25 | 12-26 | 12-27 | 12-28 | 12-29 | 12-30 | **7 days** |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Feedback | 0 | 0 | 0 | 0 | 1 | 0 | 0 | **1** |
+| Correction on a tree | 1 | 1 | 1 | 2 | 1 | 1 | 2 | **9** |
+| Pin moved | 1 | 6 | 1 | 0 | 3 | 1 | 2 | **14** |
+| Report on a tree | 0 | 0 | 2 | 0 | 1 | 0 | 0 | **3** |
+| Collected far from our pin | 0 | 2 | 0 | 0 | 0 | 0 | 0 | **2** |
+| Worth-it votes | 10 | 13 | 9 | 11 | 9 | 13 | 14 | **79** |
+| App Store reviews | 0 | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
+| Play Store reviews | 1 | 0 | 0 | 0 | 0 | 0 | 0 | **1** |
+
+- – means the source has not reported that day yet (Apple's downloads arrive a day or two late), not zero.
+
+**Trees readers sent, for you to inspect** (3 you have not looked at; ours left out)
+
+| Judged | Reader | Tree | Where | Species | Their girth | Our verdict | Page |
+|---|---|---|---|---|---:|---|---|
+| 2026-12-30 | A | A tree in Amsterdam (2 photos) | - | - | - | hold | - |
+| 2026-12-30 | B | The Hidden Corsican Grove of Westbourne | - | Corsican Pine | - | hold | - |
+| 2026-12-30 | B | Douglas Fir in Bournemouth | - | Douglas Fir | - | hold | - |
+- From 2 readers: reader B 2, reader A 1.
+- Photographs and the readers' own words: `python3 scripts/inspect_readers.py` (a local page, never in this public file). Your answer goes in with `python3 scripts/judgement.py --feedback <id> "..."`.
+
+**Waiting for you** (what the runs left for you since 2026-12-30)
+
+- 12-30: in the digest, `ask_hidde.py`: is this send the Gresford Yew or a younger yew beside it? A yes puts them back in the queue. If it is the Yew, the look up the trunk should probably take the lead from the posed group shot.
+
+**What readers gave us, and it went live**
+
+| Day | Reader | Tree | Where | What | Page |
+|---|---|---|---|---|---|
+| 12-29 | C | The Pepper Tree of Eighth Street | Petaluma | a reader's photograph, published | [live](https://ancienttrees.app/petaluma/pepper-tree-of-eighth-street) |
+| 12-29 | D |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | E |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | F |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | G |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | H |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | H |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | I |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | H |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | J |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | J |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | K |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | L |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | M | Cathedral Precincts Baobab Plane | Canterbury | a reader's photograph, published | [live](https://ancienttrees.app/canterbury/cathedral-precincts-baobab-plane) |
+| 12-29 | N | The Magnolia of Via Corsini | Rome | a reader's photograph, published | [live](https://ancienttrees.app/rome/magnolia-of-via-corsini) |
+| 12-29 | O |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | P |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | Q |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | N | The Twin Planes of the Eleven Fountains | Rome | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/rome/twin-planes-of-the-eleven-fountains) |
+| 12-29 | R | The Southover Grange Mulberry | Lewes | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/lewes/southover-grange-mulberry) |
+| 12-29 | R | The Southover Grange Mulberry | Lewes | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/lewes/southover-grange-mulberry) |
+| 12-29 | S |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | T | The Roadside Banyan of Garden Road | Hong Kong | a reader's photograph, published | [live](https://ancienttrees.app/hong-kong/roadside-banyan-of-garden-road) |
+| 12-29 | N | The Cork Oak of the Orangery | Rome | a reader's photograph, published | [live](https://ancienttrees.app/rome/cork-oak-of-the-orangery) |
+| 12-29 | U | The clipped yews of St Mary's, Painswick | Painswick | a reader's photograph, published | [live](https://ancienttrees.app/painswick/clipped-yews-of-st-marys-painswick) |
+| 12-29 | V |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | W |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | X |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | B |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | B |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | Y |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | Z |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | A1 | The Bunya Pine with Branches to the Ground | Melbourne | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/melbourne/bunya-pine-with-branches-to-the-ground) |
+| 12-30 | A1 | The Whomping Willow Coral Tree | Melbourne | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/melbourne/whomping-willow-coral-tree) |
+| 12-30 | A1 | The Montezuma Cypress of Fern Gully | Melbourne | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/melbourne/montezuma-cypress-of-fern-gully) |
+| 12-30 | A1 | The Leaning Fig over the Boardwalk | Melbourne | a reader's photograph, published | [live](https://ancienttrees.app/melbourne/leaning-fig-over-the-boardwalk) |
+| 12-30 | A1 | The Water Gum that Reaches Out | Melbourne | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/melbourne/water-gum-that-reaches-out) |
+| 12-30 | B1 | The Six-stemmed Plane of St Michael's | Christchurch | a reader's photograph, published | [live](https://ancienttrees.app/christchurch/six-stemmed-plane-of-st-michaels) |
+| 12-30 | C1 | The Camphor of Atsuta Shrine | Nagoya | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/nagoya/camphor-of-atsuta-shrine) |
+| 12-30 | Z | The Party Tree | Matamata | a reader's photograph, published | [live](https://ancienttrees.app/matamata/party-tree) |
+| 12-30 | D1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | E1 | The Bonsai Ginkgo of Na Slupi | Prague | a reader's photograph, published | [live](https://ancienttrees.app/prague/bonsai-ginkgo-of-na-slupi) |
+| 12-30 | F1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | G1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | H1 | The Siamese Kauri | Coromandel Forest Park | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/coromandel-forest-park/siamese-kauri) |
+| 12-30 | E1 | The Oak of Dienzenhofer Gardens | Prague | a reader's photograph, published | [live](https://ancienttrees.app/prague/oak-of-dienzenhofer-gardens) |
+| 12-30 | E1 | The Bonsai Ginkgo of Na Slupi | Prague | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/prague/bonsai-ginkgo-of-na-slupi) |
+| 12-30 | F1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | E1 | The Plane of Kinsky Garden | Prague | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/prague/plane-of-kinsky-garden) |
+| 12-30 | E1 | The Plane of Kinsky Garden | Prague | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/prague/plane-of-kinsky-garden) |
+| 12-30 | I1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | J1 | Old Man's Wood Beech, Bute Park | Cardiff | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/cardiff/old-mans-wood-beech-bute-park) |
+| 12-30 | K1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | K1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | K1 |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | J1 | The Blackfriars Champion Plane | Cardiff | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/cardiff/blackfriars-champion-plane) |
+| 12-30 | L1 | Farndon Yew | Farndon | a reader's photograph, published | [live](https://ancienttrees.app/farndon/farndon-yew) |
+| 12-30 | M | The Churchyard Beech of Rye | Rye | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/rye/churchyard-beech-of-rye) |
+| 12-30 | L1 | The Acton Park Sweet Chestnut | Wrexham | a reader's photograph, published | [live](https://ancienttrees.app/wrexham/acton-park-sweet-chestnut) |
+| 12-30 | I1 | The Restormel Sessile Oak | Lostwithiel | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/lostwithiel/restormel-sessile-oak) |
+| 12-30 | V |  | ? | a reader's photograph, published | not live yet |
+| 12-30 | M1 |  | ? | a reader's photograph, published | not live yet |
+| 12-29 | R | The Southover Grange Mulberry | Lewes | a reader's correction changed the page | - |
+| 12-30 | I | per_015 (The Twin-Trunked Red Gum of Brown's Lake) | Perth | a reader's correction changed the page | - |
+| 12-30 | N1 | The Wentworth Elms of Holyroodhouse | Edinburgh | a reader's correction changed the page | - |
+- From 39 readers: reader A1 5, reader E1 5, reader H 3, reader K1 3, reader N 3, reader R 3, reader B 2, reader F1 2, reader I 2, reader I1 2, reader J 2, reader J1 2, reader L1 2, reader M 2, reader V 2, reader Z 2, reader B1 1, reader C 1, reader C1 1, reader D 1, reader D1 1, reader E 1, reader F 1, reader G 1, reader G1 1, reader H1 1, reader K 1, reader L 1, reader M1 1, reader N1 1, reader O 1, reader P 1, reader Q 1, reader S 1, reader T 1, reader U 1, reader W 1, reader X 1, reader Y 1.
+
+**What was sent in, and what we decided**
+
+| seen | what | where | size for its species | ours | Hidde |
+|---|---|---|---|---|---|
+| 2026-12-30 | a tree we do not map | London | - | hold | - |
+| 2026-12-30 | The Bonsai Ginkgo of Na Slupi | Prague | - | reject | - |
+| 2026-12-30 | A tree in Amsterdam | - | - | lead | - |
+| 2026-12-30 | 619AFC1B-242F-40C7-8D89-E8AE816C0DDF | Amsterdam | - | lead | - |
+| 2026-12-30 | 9849D17A-0F30-47F9-8FDF-86E8ED27DDEB | Amsterdam | - | lead | - |
+| 2026-12-30 | Old Man's Wood Beech, Bute Park | Cardiff | - | strip | - |
+| 2026-12-30 | The Blackfriars Champion Plane | Cardiff | - | strip | - |
+| 2026-12-30 | Farndon Yew | Farndon | - | approve | - |
+| 2026-12-30 | Gresford Yew | Gresford | - | hold | - |
+| 2026-12-30 | Horse Chestnut in Mountain Brook | - | - | hold | - |
+| 2026-12-29 | El Palo Alto | Palo Alto | - | reject | - |
+| 2026-12-29 | D46731C7-AB82-45FD-BE0D-C13E78665CCF | - | - | hold | - |
+| 2026-12-29 | Pedunculate Oak | - | 218% girth | hold | - |
+| 2026-12-29 | The Valley Oak of O'Hair Park | Novato | - | reject | - |
+| 2026-12-29 | The Irish Yew of West Cliff Baptist Ch | Bournemouth | - | hold | - |
+
+0 waiting for a verdict. Disagree with one and the rule changes: `python3 scripts/judgement.py --feedback <id> "..."`, and `--learn` prints every verdict he has overruled.
+
+**Searched yesterday:** lisle illinois, london, suncheon, toronto, utr.
+
+**Where trees are opened in the app** (last 7 days, strangers)
+
+| Opened from | Trees opened | People |
+|---|---:|---:|
+| map/pin | 2452 | 560 |
+| unknown | 1360 | 338 |
+| map | 754 | 339 |
+| profile | 167 | 36 |
+| feed | 93 | 30 |
+| map/tree | 86 | 35 |
+| my-trees | 63 | 23 |
+| discover/more-near-you | 62 | 11 |
+| discover/trending | 34 | 17 |
+| link | 29 | 20 |
+| feed/person | 26 | 9 |
+| mappa | 26 | 9 |
+
+| Discover row | Taps | People |
+|---|---:|---:|
+| more-near-you | 62 | 11 |
+| trending | 34 | 17 |
+| cities | 31 | 26 |
+| records | 24 | 21 |
+| visitors | 13 | 12 |
+| countries | 9 | 9 |
+| species | 4 | 3 |
+| best | 3 | 3 |
+| lists | 1 | 1 |
+
+| Profile numbers page | Whose | Times | People |
+|---|---|---:|---:|
+| opened | mine | 12 | 6 |
+| opened | other | 4 | 2 |
+| oldest-near | mine | 2 | 2 |
+| popular | mine | 2 | 1 |
+| species-mine | other | 1 | 1 |
+| oldest | mine | 1 | 1 |
+| species-mine | mine | 1 | 1 |
+| species-grey | mine | 1 | 1 |
+| find-species | mine | 1 | 1 |
+
+**Search**
+
+Google, the last 10 days it will give us (2-3 days behind; the newest row is still filling, so it reads better than it is):
+
+| Day | Clicks | Impressions | CTR | Position |
+|---|---:|---:|---:|---:|
+| 12-21 | 4 | 33 | 12.1% | 26.0 |
+| 12-22 | 4 | 46 | 8.7% | 24.1 |
+| 12-23 | 3 | 36 | 8.3% | 17.1 |
+| 12-24 | 6 | 54 | 11.1% | 12.0 |
+| 12-25 | 47 | 160 | 29.4% | 9.7 |
+| 12-26 | 33 | 1096 | 3.0% | 7.9 |
+| 12-27 | 22 | 956 | 2.3% | 7.6 |
+| 12-28 | 9 | 76 | 11.8% | 20.6 |
+| 12-29 | 5 | 68 | 7.4% | 26.1 |
+| 12-30 *partial* | 2 | 41 | 4.9% | 9.5 |
+| **window** | **135** | **2566** | **5.3%** | |
+- Top queries (10d): ancient trees app (i86, p1); ancient trees (i145, p5); app ancient trees (i4, p1); ancient trees map (i7, p4); ancient tree (i65, p10)
+**What Bing shows and sends** (last 7 days with data, Bing Webmaster Tools)
+
+| Day | Impressions | Clicks | CTR |
+|---|---:|---:|---:|
+| 12-24 | 155 | 8 | 5.2% |
+| 12-25 | 160 | 15 | 9.4% |
+| 12-26 | 140 | 9 | 6.4% |
+| 12-27 | 191 | 11 | 5.8% |
+| 12-28 | 257 | 8 | 3.1% |
+| 12-29 | 206 | 8 | 3.9% |
+| 12-30 | - | - | 0.0% |
+| **7 days** | **1109** | **59** | **5.3%** |
+- Week before: 1410 impressions, 54 clicks. No Bing demotion in sight.
+- Top Bing queries: oldest tree china (c8/i4, p12); ancient trees app (c7/i33, p4); ancient trees (c5/i60, p5); ancient trees app (c4/i31, p4); platane du square des batignolles (c4/i2, p1); picture of the tree in helsinki city center that was preserved (c3/i2, p4); 太閤シダレザクラ (c3/i2, p5); evelyns mulberry (c3/i1, p3)
+- Bing alone, from Bing Webmaster Tools. DuckDuckGo and Yahoo draw on the same index and publish no numbers. Bing's data lags about two days.
+
+---
+
+**For the night run, not for you.** You can stop reading here.
+
+**Photographs the night run approved** (82; the last column undoes one)
+
+| Day | Tree | Where | Overrule |
+|---|---|---|---|
+| 12-29 | The Mesquite at the La Pona Car Park | Aguascalientes | `photo_apply.py hold ags_001` |
+| 12-29 | The Mesquite with a Pepper Tree in Its Trunk | Aguascalientes | `photo_apply.py hold ags_002` |
+| 12-29 | The Mesquite a Ranger Saved from Fire | Aguascalientes | `photo_apply.py hold ags_003` |
+| 12-29 | The Red Beech of Tutakakahikura | Akaroa | `photo_apply.py hold akr_007` |
+| 12-29 | The Himalayan Cedar of Antony | Antony | `photo_apply.py hold aty_001` |
+| 12-29 | The Six Planes of Asnières | Asnières-sur-Seine | `photo_apply.py hold asn_001` |
+| 12-29 | The Lime of the Grande Pelouse | Boulogne-Billancourt | `photo_apply.py hold blb_001` |
+| 12-29 | The Catalpa of the Rothschild Park | Boulogne-Billancourt | `photo_apply.py hold blb_002` |
+| 12-29 | The Oriental Plane of the Rothschild Park | Boulogne-Billancourt | `photo_apply.py hold blb_003` |
+| 12-29 | The Bamboo-Leaved Oak of the Arboretum | Chatenay-Malabry | `photo_apply.py hold cma_006` |
+| 12-29 | The Cathedral Plane | Christchurch | `photo_apply.py hold chc_014` |
+| 12-29 | The Macrocarpa of the Botanic Gardens | Christchurch | `photo_apply.py hold chc_018` |
+| 12-29 | The Macrocarpa at New Brighton Pier | Christchurch | `photo_apply.py hold chc_021` |
+| 12-29 | Árbol Milenario de Concá | Concá | `photo_apply.py hold con_001` |
+| 12-29 | The Lime of Czarny Potok | Czarny Potok | `photo_apply.py hold czp_001` |
+| 12-29 | Dąb Słowianin (the Slavian Oak) | Dębina | `photo_apply.py hold dbn_001` |
+| 12-29 | Dab Grot (the Grot Oak) | Deblin | `photo_apply.py hold deb_001` |
+| 12-29 | The Phillyrea of Fontenay-aux-Roses | Fontenay-aux-Roses | `photo_apply.py hold fxr_001` |
+| 12-29 | The Bald Cypress of Garches | Garches | `photo_apply.py hold gch_001` |
+| 12-29 | Dąb Bolko (the Bolko Oak) | Hniszów | `photo_apply.py hold hnz_001` |
+| 12-29 | The Maryna Poplar (Topola Maryna) | Karczew | `photo_apply.py hold krz_001` |
+| 12-29 | The Studencka Plane | Krakow | `photo_apply.py hold kra_011` |
+| 12-29 | The Powroznicza Red Oak | Krakow | `photo_apply.py hold kra_018` |
+| 12-29 | The Powroznicza Honey Locust | Krakow | `photo_apply.py hold kra_019` |
+| 12-29 | The Kosciuszki Silver Lime | Krakow | `photo_apply.py hold kra_020` |
+| 12-29 | The Daszynskiego Lime | Krakow | `photo_apply.py hold kra_021` |
+| 12-29 | The Wola Justowska Oak | Krakow | `photo_apply.py hold kra_031` |
+| 12-29 | The Botanical Garden Hungarian Oak | Krakow | `photo_apply.py hold kra_032` |
+| 12-29 | The Botanical Garden Cycad | Krakow | `photo_apply.py hold kra_034` |
+| 12-29 | Cis Bolko (the Bolko Yew) | Książ | `photo_apply.py hold ksz_001` |
+| 12-29 | Ceiba de Hernán Cortés | La Antigua | `photo_apply.py hold lat_001` |
+| 12-29 | The Great Plane of Villeneuve-l'Étang | Marnes-la-Coquette | `photo_apply.py hold mrn_001` |
+| 12-29 | El Árbol de los Chicles | Mexico City | `photo_apply.py hold mex_015` |
+| 12-29 | The Stubborn Mazur (Dąb Uparty Mazur) | Młock | `photo_apply.py hold mlk_001` |
+| 12-29 | The Oak of Avenida Múnich | Monterrey | `photo_apply.py hold mry_001` |
+| 12-29 | The California Nutmeg of Nanterre | Nanterre | `photo_apply.py hold nnt_001` |
+| 12-29 | The Coquitos of Jalatlaco | Oaxaca | `photo_apply.py hold oax_003` |
+| 12-29 | Pata de Elefante | Pachuca | `photo_apply.py hold pch_001` |
+| 12-29 | The Perkun Oak | Pisz Forest | `photo_apply.py hold psz_001` |
+| 12-29 | The Treehouse Oak of Saltram | Plymouth | `photo_apply.py hold ply_001` |
+| 12-29 | The Twisted Chestnut of Saltram | Plymouth | `photo_apply.py hold ply_002` |
+| 12-29 | The Dominik Oak | Poleski National Park | `photo_apply.py hold pnp_001` |
+| 12-29 | The Citadel Defenders' Oak | Poznan | `photo_apply.py hold poz_007` |
+| 12-29 | The Chuikov Oak | Poznan | `photo_apply.py hold poz_008` |
+| 12-29 | Krzysztof the Oak | Poznan | `photo_apply.py hold poz_010` |
+| 12-29 | The Black Poplar of the Île de Puteaux | Puteaux | `photo_apply.py hold pux_001` |
+| 12-29 | Árbol de la Amistad | Querétaro | `photo_apply.py hold qro_001` |
+| 12-29 | The Insurgents' Linden (Lipa Powstańców) | Radomsko | `photo_apply.py hold rad_001` |
+| 12-29 | Lech's Oak | Rogalin | `photo_apply.py hold rog_001` |
+| 12-29 | Rus's Oak | Rogalin | `photo_apply.py hold rog_002` |
+| 12-29 | The Cedar of Marengo | Rueil-Malmaison | `photo_apply.py hold rml_001` |
+| 12-29 | The Straight Oak of Malmaison Forest | Rueil-Malmaison | `photo_apply.py hold rml_002` |
+| 12-29 | The Cedar of the Trocadéro Garden | Saint-Cloud | `photo_apply.py hold scl_001` |
+| 12-29 | The Oak of the Jardin du Piqueur | Saint-Cloud | `photo_apply.py hold scl_002` |
+| 12-29 | The Old Olive of Mission San Javier | San Javier | `photo_apply.py hold sjv_001` |
+| 12-29 | El Hijo del Tule | Santa María del Tule | `photo_apply.py hold tul_002` |
+| 12-29 | The Empress Tree of Sèvres | Sèvres | `photo_apply.py hold svr_001` |
+| 12-29 | The Terap Nasi of the 14th Century Walk | Singapore | `photo_apply.py hold sgp_005` |
+| 12-29 | The Mangrove Apples of Chek Jawa | Singapore | `photo_apply.py hold sgp_007` |
+| 12-29 | The Earpod Tree of Fort Canning | Singapore | `photo_apply.py hold sgp_010` |
+| 12-29 | The Sausage Tree of the Sundial Garden | Singapore | `photo_apply.py hold sgp_011` |
+| 12-29 | The Saga Tree of the Tanglin Entrance | Singapore | `photo_apply.py hold sgp_016` |
+| 12-29 | The West Indian Locust Tree of Corner House | Singapore | `photo_apply.py hold sgp_025` |
+| 12-29 | The Penaga Laut of the Botany Centre | Singapore | `photo_apply.py hold sgp_029` |
+| 12-29 | The Marsh Pulai of Lawn H | Singapore | `photo_apply.py hold sgp_033` |
+| 12-29 | Sosna Rzepicha | Sulechów | `photo_apply.py hold sul_002` |
+| 12-29 | The Planes of the American Cemetery | Suresnes | `photo_apply.py hold sns_001` |
+| 12-29 | The Olive Trees of the Santa Ana Atrium | Tzintzuntzan | `photo_apply.py hold tzi_001` |
+| 12-29 | The Great Spruce of Stadsskogen | Uppsala | `photo_apply.py hold upp_002` |
+| 12-29 | The Poplar of the Defenders | Warsaw | `photo_apply.py hold war_002` |
+| 12-29 | Ciechomski's Pear | Warsaw | `photo_apply.py hold war_005` |
+| 12-29 | The Royal Oaks of Lazienki | Warsaw | `photo_apply.py hold war_006` |
+| 12-29 | The Szustra Oaks | Warsaw | `photo_apply.py hold war_009` |
+| 12-29 | The Oak of Palac Szustra | Warsaw | `photo_apply.py hold war_020` |
+| 12-29 | The Oak of Skwer Ziemi Aniolow | Warsaw | `photo_apply.py hold war_021` |
+| 12-29 | The White Poplar of Park Zaslawa Malickiego | Warsaw | `photo_apply.py hold war_023` |
+| 12-29 | The Silver Maple of Park Zaslawa Malickiego | Warsaw | `photo_apply.py hold war_025` |
+| 12-29 | The Columnar Oaks of Łowicka | Warsaw | `photo_apply.py hold war_040` |
+| 12-29 | The Piotr Wlast Oak | Wroclaw | `photo_apply.py hold wro_003` |
+| 12-29 | The Sołtys Oak | Wroclaw | `photo_apply.py hold wro_007` |
+| 12-29 | The Cathedral Plane | Wroclaw | `photo_apply.py hold wro_011` |
+| 12-29 | The Zarzecze Plane Tree | Zarzecze | `photo_apply.py hold zrz_001` |
+
+**Reader photographs in a strip, live first, not yet looked at** (1)
+
+| Day | Tree | Where | Undo |
+|---|---|---|---|
+| 12-30 | The Bonsai Ginkgo of Na Slupi | Prague | `sightings_publish.py --unstrip aa12b94c-b845-47bf-bb0e-cf59bc9ad30a` |
+
+Machine: 11 chain attempts yesterday, 11 got real work time (~127 min total). Dead-in-seconds attempts cost nothing; few get-throughs means the usage window was full or closed.
+
+**Search work lists**
+
+- Top pages (10d): / (c103/i694); /app (c3/i33); /explore (c2/i53); /it (c2/i14); /oslo (c2/i9)
+- Content leads, biggest first. A lead is a query no page TITLE covers, so some are ranking problems on a page we have rather than a page to write ('vegas trees' against /las-vegas). Check before building:
+    - 'alte bäume in der nähe' (i7, p7)
+    - 'acient tree' (i4, p24)
+    - 'abhorrent tree near me' (i2, p5)
+    - '"remarkable ones"' (i1, p5)
+    - 'aback tree near me' (i1, p5)
+    - 'aberrant applewood near me' (i1, p3)
+    - 'aberrant pine near me' (i1, p4)
+    - 'abrupt alder near me' (i1, p3)
+    - and 8 more
+
+**Is enriching working** (indexed tree pages, last 10 days of Google; rich = register record, a measurement and concrete access)
+
+| Indexed tree pages | Pages | With an impression | Impressions | Per page | Clicks |
+|---|---:|---:|---:|---:|---:|
+| Rich | 323 | 37 | 130 | 0.40 | 1 |
+| Not yet rich | 877 | 104 | 616 | 0.70 | 8 |
+| Returned to Google's index in the last 7 days | 0 | 0 | 0 | 0.00 | 0 |
+
+- Google lags 2 to 3 days, so a page returned this week has had a few days at most. Compare the per-page numbers across weeks, not the totals across rows.
+
+**Depth is allowed on these cities** (10+ impressions in the window; photos, pins and best_time go here and nowhere else):
+
+| City | Clicks | Impressions | CTR | Position | Normal there | Biggest query, and where it really sits |
+|---|---:|---:|---:|---:|---:|---|
+| fortingall | 0 | 95 | 0.0% | 15.5 | 1.2% | fortingall yew (i59, p13) |
+| olympic-national-park | 0 | 81 | 0.0% | 9.1 | 3.0% | duncan cedar (i62, p5) |
+| kantharpura | 0 | 79 | 0.0% | 8.3 | 3.4% | mahakali vad (i25, p9) |
+| howrah | 0 | 69 | 0.0% | 11.0 | 2.2% | the great banyan (i11, p9) |
+| charleston | 0 | 64 | 0.0% | 28.5 | 0.5% | angel oak (i7, p16) |
+| barcelona | 0 | 64 | 0.0% | 6.6 | 4.4% | barcelona tree (i1, p4) |
+| copenhagen | 0 | 58 | 0.0% | 19.3 | 0.9% | where can you find trees (i11, p56) |
+| seville | 1 | 56 | 1.8% | 5.7 | 5.6% | how old (i2, p1) |
+| london | 2 | 51 | 3.9% | 12.5 | 1.7% | oldest tree in city of london (i1, p98) |
+| lisbon | 1 | 49 | 2.0% | 11.9 | 1.8% | arvore das lagrimas (i2, p91) |
+| paris | 1 | 49 | 2.0% | 13.4 | 1.5% | arbres paris (i2, p7) |
+| malaga | 0 | 39 | 0.0% | 20.4 | 0.8% | árboles históricos de málaga (i7, p85) |
+| kyoto | 1 | 33 | 3.0% | 5.7 | 5.5% | kyoto trees (i4, p5) |
+| berlin | 0 | 33 | 0.0% | 11.4 | 2.0% | berlin tree (i2, p10) |
+| palermo | 0 | 29 | 0.0% | 7.1 | 3.9% | giardini reali palermo (i4, p4) |
+| dartmoor | 0 | 25 | 0.0% | 8.8 | 3.1% | wistful oak near me (i1, p6) |
+| tenerife | 0 | 21 | 0.0% | 17.0 | 1.0% | drago milenario (i3, p10) |
+| munich | 0 | 21 | 0.0% | 6.4 | 4.6% | - |
+| amsterdam | 0 | 21 | 0.0% | 2.7 | 12.3% | - |
+| orchha | 0 | 19 | 0.0% | 4.1 | 7.9% | orchha famous tree (i3, p8) |
+| maria-aurora | 0 | 18 | 0.0% | 8.8 | 3.1% | balete tree (i7, p10) |
+| venice | 0 | 17 | 0.0% | 10.9 | 2.2% | are there trees in venice (i2, p6) |
+| edinburgh | 0 | 17 | 0.0% | 7.6 | 3.7% | - |
+| south-korea | 0 | 16 | 0.0% | 7.4 | 3.8% | common trees in korea (i2, p4) |
+| kochi | 1 | 15 | 6.7% | 9.2 | 2.9% | ernakulam tree (i3, p4) |
+| sources | 0 | 15 | 0.0% | 8.7 | 3.2% | significant tree register (i1, p35) |
+| nice | 0 | 14 | 0.0% | 3.6 | 9.1% | nice tree (i1, p6) |
+| madrid | 1 | 13 | 7.7% | 5.8 | 5.3% | trees in madrid (i1, p5) |
+| lumbini | 1 | 12 | 8.3% | 5.7 | 5.7% | bodhi tree lumbini (i2, p2) |
+| east-hampton | 0 | 12 | 0.0% | 7.2 | 3.9% | ancient sourwood (i2, p9) |
+| florence | 0 | 12 | 0.0% | 4.9 | 7.1% | florence tree (i1, p6) |
+| melbourne | 0 | 12 | 0.0% | 8.8 | 3.1% | - |
+| porto | 1 | 11 | 9.1% | 5.3 | 6.5% | - |
+| derby | 0 | 11 | 0.0% | 41.9 | 0.4% | boab prison tree (i3, p65) |
+| rumskulla | 0 | 11 | 0.0% | 6.6 | 4.4% | rumskulla oak (i2, p9) |
+
+- Plus 234 cities on the frozen 09-27 roster (data/depth-roster-frozen.json), biggest: singapore, bath, rome, oahu, tokyo, new-york, brussels, dublin.
+**Sign-in mail sent again** (stuck an hour or more, `scripts/signin_watch.py`): 18 people in 7 days, 6 of them got in afterwards.
+
 ## 2026-12-29 (previous UTC day)
 
 **Today: 21 tree submissions and 3 feedback reports arrived yesterday (1189 submissions of every kind in all); 57 accounts were opened yesterday (3458 accounts in all).**
@@ -5811,374 +6289,4 @@ Machine: 12 chain attempts yesterday, 12 got real work time (~139 min total). De
 
 - Plus 240 cities on the frozen 09-27 roster (data/depth-roster-frozen.json), biggest: singapore, bath, rome, palermo, oahu, tokyo, new-york, brussels.
 **Sign-in mail sent again** (stuck an hour or more, `scripts/signin_watch.py`): 23 people in 7 days, 5 of them got in afterwards.
-
-## 2026-12-16 (previous UTC day)
-
-**Today: 7 tree submissions and 4 feedback reports arrived yesterday (985 submissions of every kind in all); 65 accounts were opened yesterday (2264 accounts in all).**
-
-**North star: 536 people have uploaded a tree or photo of their own (+55 this week); 114 of them did it on more than one day (+19). 1039 of 5553 trees have a photograph of their own (+95 this week); 702 only a stock photo, 3812 none.**
-
-**The numbers that matter** (this week against the week before; strangers only)
-
-| Number | Why | This week | Week before |
-|---|---|---:|---:|
-| New website visitors | people | 112 | 77 |
-| ... of which from search | every search engine | 20 | 17 |
-| ... from Google | Google's recovery | 12 | 12 |
-| ... from Bing | Bing | 1 | 0 |
-| Website visitors who came back | people who stay | 45 | 34 |
-| App downloads, iPhone (first-time) | people | 119 | 409 |
-| App downloads, Android (new phones) | people | 842 | 20 |
-| New accounts | people | 919 | 75 |
-| Phones back within 30 days | people who stay | 1256 of 3598 | 7 of 17 |
-| Trees saved to Want to go | intent | 124 | 70 |
-| Trees collected | goal 1: stood at a tree | 122 | 116 |
-| Readers' contributions | data: trees, photos, corrections | 182 | 162 |
-| Worth-it votes | one tap, not a contribution | 46 | 39 |
-| Shares (app and web) | word of mouth, since 10-30 | 166 | 116 |
-| Visits from a shared link | what sharing brings | 22 | 11 |
-
-Website visitors are Google Analytics' count, so only people who accepted the cookie bar; a visitor who comes back on another browser or device counts as new, and GA cannot leave our own visits out, so read the came-back row as a direction, not a count. The 30-day row is the phones that arrived five weeks ago, so it moves slowly.
-
-**Return per week** (phones by the week they first opened the app; the share seen again in their week 2 and week 4; "uploaders" are the phones that sent a tree or photo in their first three days; strangers only; "..." until every phone of that week has had the whole window)
-
-| Arrived (week of) | Phones | Week 2 | Week 2, uploaders | Week 4 | Week 4, uploaders |
-|---|---:|---:|---:|---:|---:|
-| 02 Nov | 17 | 24% | 100% of 2 | 24% | 50% of 2 |
-| 09 Nov | 3571 | 12% | 35% of 93 | 8% | 25% of 93 |
-| 16 Nov | 3374 | 14% | 30% of 138 | ... | ... |
-| 23 Nov | 1559 | 14% | 34% of 44 | ... | ... |
-| 30 Nov | 616 | ... | ... | ... | ... |
-| 07 Dec | 862 | ... | ... | ... | ... |
-
-**Quality**: Web orange, iOS red, Android red, Backup green.
-
-| | Web | iOS | Android |
-|---|---|---|---|
-| Next version | green | red: iOS build failure on main | red: Android build failure on main |
-| Open bugs | orange: 1 open, 1 found by people | orange: 1 open, 1 found by people | orange: 2 open, 2 found by people |
-
-**Plus question** (23 answers, 0 new; 11 asked to be told; 13 wrote an idea, read them with `python3 scripts/plus_answers.py`; up to two each)
-
-| Choice | Picked by |
-|---|---:|
-| Recommended tree walks for a city trip | 10 |
-| Seasonal alerts when trees are at their best | 9 |
-| A richer log of every tree you've collected | 9 |
-| Something else | 7 |
-| Download offline maps | 4 |
-
-**Fixed since 3 Dec: 18.**
-
-| Day | Where | What was wrong | Found by | Test |
-|---|---|---|---|---|
-| 16 Dec | Android | Android: a used sign-in link tapped again put the sign-in wall over a good session (two phones, build 15) | code review | yes |
-| 16 Dec | Android | Apps: an address that takes no mail was told to try again in a minute; a failed second mail closed Android's code step | code review | yes |
-| 16 Dec | Android | Android: the tree titles per language were lost from the second start on | our test walk | yes |
-| 16 Dec | Web | A reader's photograph of another tree replaced the right one on the Ashcombe Sweet Chestnut, and stopped every deploy | a person | yes |
-| 16 Dec | Android | Android: without signal Profile said No trees yet over eight trees and the block list emptied | our test walk | yes |
-| 16 Dec | Android | Android: the camera picture lay over its close button on a 16:9 phone | our test walk | yes |
-| 16 Dec | Android | Android: tab names and the route button cut off in other languages with large text on a small phone | our test walk | yes |
-| 16 Dec | Android | Android: a save that did not reach the server still said Added to Want to visit | our test walk | yes |
-| 16 Dec | Android | Android: a tap within a quarter second after a sheet starts closing left an invisible window that took every tap and Back until the app w... | our test walk | yes |
-| 16 Dec | Android | Android: Back on a page over a raised Profile sheet did nothing, and a hidden tab could take Back | our test walk | yes |
-| 16 Dec | Android | Android: clock and battery black on dark when the app's appearance differs from the phone's | our test walk | yes |
-| 15 Dec | Web | Help us place this pin on a tree page opened Edit tree's pin dialog, so the report reached us as 'undefined (undefined)', 0 m, no city | a person | yes |
-
-And 6 more (data/code-audit.json, data/crash-fixes.json).
-
-**Open for you** (5; everything else handled and recorded, 170 feedback in all)
-
-| What | Why it waits | Summary |
-|---|---|---|
-| feedback 2431 | your call | Owners' age and the estate's visiting facts put on the Freixo do Meio olive's page; the thanks and praise left for Hidde, suggested reply in drafts |
-| feedback 2439 | your call | Mail reply on the Brook poplar: offers more veteran oaks, asks what its girth means for age, declines ambassador as moving away; girth already on the page; suggested answer in drafts/reply-reader-2439-2026-12-12.md |
-| feedback 2530 | your call | Perth ambassador's reply to the Looking after mail; her Toodyay tree went live minutes after she wrote, so it had not shown yet. Suggested answer in drafts/reply-reader-2530-2026-12-14.md |
-| feedback 2550 | your call | A question whether the dune pine he sent is the kind of tree we want; it is live, suggested answer with the standard definition and an ask for the path in drafts/reply-reader-2550-2026-12-14.md |
-| feedback 2588 | your call | Battle visibility line dropped from the oak's story and context (3 km off, creek level); pin kept, no spot given; photo stays spring by its bare crown; leaderboards filed in PRODUCT_TODO; reply drafted in drafts/reply-reader-2588-2026-12-15.md |
-
-Reader judge: 52 agent minutes yesterday, 322 in the last 7 days.
-
-**Day by day, the last seven days** (strangers only; visitors are Google Analytics', so only people who accepted the cookie bar; Google's newest day is still filling)
-
-*Arriving*
-
-| | 12-10 | 12-11 | 12-12 | 12-13 | 12-14 | 12-15 | 12-16 | **7 days** |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Visitors | 18 | 18 | 20 | 38 | 27 | 18 | 13 | **152** |
-| Google clicks | 6 | 7 | 4 | 6 | 7 | 33 | 3 | **66** |
-| Bing clicks | 7 | 17 | 6 | 7 | 7 | – | – | **44** |
-| iPhone downloads | 18 | 15 | 13 | 11 | 25 | 13 | – | **95** |
-| Android first opens | 3 | 3 | 127 | 451 | 206 | 48 | 45 | **883** |
-| New accounts | 12 | 7 | 130 | 426 | 217 | 62 | 65 | **919** |
-
-*Using*
-
-| | 12-10 | 12-11 | 12-12 | 12-13 | 12-14 | 12-15 | 12-16 | **7 days** |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| iPhone app phones | 171 | 162 | 187 | 188 | 160 | 153 | 144 | **946** |
-| Android app phones | 8 | 7 | 133 | 496 | 273 | 99 | 89 | **933** |
-| Trees opened in the app | 249 | 293 | 768 | 1988 | 1211 | 521 | 532 | **5562** |
-| Saves | 11 | 3 | 11 | 70 | 16 | 9 | 4 | **124** |
-| Trees collected | 3 | 6 | 10 | 14 | 7 | 7 | 5 | **52** |
-
-*Giving*
-
-| | 12-10 | 12-11 | 12-12 | 12-13 | 12-14 | 12-15 | 12-16 | **7 days** |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| New trees added | 6 | 5 | 12 | 24 | 9 | 8 | 7 | **71** |
-| Website photos | 8 | 0 | 0 | 0 | 0 | 0 | 0 | **8** |
-| iPhone photos | 15 | 14 | 8 | 18 | 1 | 16 | 7 | **79** |
-| Android photos | 0 | 0 | 10 | 20 | 12 | 4 | 4 | **50** |
-| Tree notes | 6 | 4 | 6 | 11 | 4 | 5 | 1 | **37** |
-| Photo likes | 10 | 2 | 16 | 22 | 13 | 1 | 9 | **73** |
-| Ambassador asks | 0 | 0 | 0 | 0 | 1 | 0 | 0 | **1** |
-
-*Telling us*
-
-| | 12-10 | 12-11 | 12-12 | 12-13 | 12-14 | 12-15 | 12-16 | **7 days** |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Feedback | 0 | 0 | 1 | 0 | 1 | 0 | 0 | **2** |
-| Correction on a tree | 1 | 0 | 2 | 0 | 0 | 0 | 0 | **3** |
-| Pin moved | 0 | 0 | 0 | 1 | 0 | 1 | 1 | **3** |
-| Report on a tree | 0 | 0 | 1 | 1 | 1 | 3 | 1 | **7** |
-| Could not tell which tree | 0 | 0 | 0 | 2 | 0 | 0 | 0 | **2** |
-| Worth-it votes | 3 | 1 | 6 | 20 | 11 | 2 | 3 | **46** |
-| App Store reviews | 0 | 0 | 1 | 0 | 0 | 0 | 0 | **1** |
-| Play Store reviews | 0 | 0 | 1 | 1 | 2 | 0 | 0 | **4** |
-
-- – means the source has not reported that day yet (Apple's downloads arrive a day or two late), not zero.
-
-**Trees readers sent, for you to inspect:** none waiting. Every tree a stranger sent has your answer.
-
-**Waiting for you** (what the runs left for you since 2026-12-16)
-
-- 12-16: the session on that branch fixes the Collect label's trailing edge on those two screens.
-- 12-16: the daily task "publish-held-trees-daily" can be switched off under Scheduled; new trees go straight into the app, so nothing waits for it.
-- 12-16: the session start said the morning package (ochtendpakket, qa, pers) was missing, and iOS has failed on its schedule three times in a row (the 2.7h-old run is green).
-
-**What readers gave us, and it went live**
-
-| Day | Reader | Tree | Where | What | Page |
-|---|---|---|---|---|---|
-| 12-15 | A |  | ? | a reader's photograph, published | not live yet |
-| 12-15 | B | The Furrowed Giant of Curtain Square | Melbourne | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/melbourne/furrowed-giant-of-curtain-square) |
-| 12-15 | C | The Baobab in the Field at Orchha | Orchha | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/orchha/baobab-in-the-field-at-orchha) |
-| 12-15 | C |  | ? | a reader's photograph, published | not live yet |
-| 12-15 | D |  | ? | a reader's photograph, published | not live yet |
-| 12-15 | E | The Stonewall Fig of Ka Wai Man Road | Hong Kong | a reader's photograph, published | [live](https://ancienttrees.app/hong-kong/stonewall-fig-of-ka-wai-man-road) |
-| 12-15 | E | The Stone Wall Trees of Forbes Street | Hong Kong | a reader's photograph, published | [live](https://ancienttrees.app/hong-kong/stone-wall-trees-of-forbes-street) |
-| 12-15 | F | The Date Palm of the Ninth of April Garden | Lisbon | a reader's photograph, published | [live](https://ancienttrees.app/lisbon/date-palm-of-the-ninth-of-april-garden) |
-| 12-15 | G |  | ? | a reader's photograph, published | not live yet |
-| 12-15 | H |  | ? | a reader's photograph, published | not live yet |
-| 12-15 | I |  | ? | a reader's photograph, published | not live yet |
-| 12-15 | J | The Chartwell Sequoia | Westerham | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/westerham/chartwell-sequoia) |
-| 12-15 | J | The Chartwell Sequoia | Westerham | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/westerham/chartwell-sequoia) |
-| 12-15 | J | The Chartwell Sequoia | Westerham | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/westerham/chartwell-sequoia) |
-| 12-15 | A | The Battle of Franklin Osage Orange | Franklin, Tennessee | a reader's photograph, published | [live](https://ancienttrees.app/franklin-tennessee/battle-of-franklin-osage-orange) |
-| 12-15 | K | The Meoto Kusu | Tokyo | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/tokyo/meoto-kusu) |
-| 12-15 | A | The Wise Old Oak | Franklin, Tennessee | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/franklin-tennessee/wise-old-oak) |
-| 12-15 | A | The Wise Old Oak | Franklin, Tennessee | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/franklin-tennessee/wise-old-oak) |
-| 12-15 | L |  | ? | a reader's photograph, published | not live yet |
-| 12-15 | A | The Wise Old Oak | Franklin, Tennessee | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/franklin-tennessee/wise-old-oak) |
-| 12-16 | A | The Birthing Tree | McMinnville | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/mcminnville/birthing-tree) |
-| 12-16 | M | The Cedar of Via Rossetti | Varese | a reader's photograph, published | [live](https://ancienttrees.app/varese/cedar-of-via-rossetti) |
-| 12-16 | A |  | ? | a reader's photograph, published | not live yet |
-| 12-16 | N | Norfolk Island Pine of the Villetta Ercole | Noto | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/noto/norfolk-island-pine-of-the-villetta-ercole) |
-| 12-16 | O |  | ? | a reader's photograph, published | not live yet |
-| 12-16 | P | The Ashcombe Sweet Chestnut | London | a reader's photograph, published | [live](https://ancienttrees.app/london/ashcombe-sweet-chestnut) |
-| 12-16 | Q |  | ? | a reader's photograph, published | not live yet |
-| 12-16 | R |  | ? | a reader's photograph, published | not live yet |
-| 12-16 | S | The Bald Cypress at the Pool | New York | a reader's photograph, published | [live](https://ancienttrees.app/new-york/bald-cypress-at-the-pool) |
-| 12-16 | S | The Osage Oranges by Central Park West | New York | a reader's photograph, published beside the one it had | [live](https://ancienttrees.app/new-york/osage-oranges-by-central-park-west) |
-| 12-16 | S | The Broken Willow at the Pool | New York | a reader's photograph, published | [live](https://ancienttrees.app/new-york/broken-willow-at-the-pool) |
-| 12-15 | T | undefined (undefined) | - | a reader's correction changed the page | - |
-| 12-16 | U | The Giant Sequoia of Laurenspark | Breda | a reader's correction changed the page | - |
-- From 21 readers: reader A 7, reader J 3, reader S 3, reader C 2, reader E 2, reader B 1, reader D 1, reader F 1, reader G 1, reader H 1, reader I 1, reader K 1, reader L 1, reader M 1, reader N 1, reader O 1, reader P 1, reader Q 1, reader R 1, reader T 1, reader U 1.
-
-**What was sent in, and what we decided**
-
-| seen | what | where | size for its species | ours | Hidde |
-|---|---|---|---|---|---|
-| 2026-12-14 | FE53F8A1-148A-4122-82B6-39E2C363AFD5 | Cranleigh | - | lead | - |
-| 2026-12-14 | The Moreton Bay Fig of the Passeggio A | Syracuse | - | hold | - |
-| 2026-12-13 | The Gros Tilleul de Samoëns | Samoëns | - | reject | - |
-| 2026-12-13 | Indian Laurel Figs of Plaza del Prínci | Santa Cruz de Tenerife | - | hold | - |
-| 2026-12-13 | Storkeegen in Jægerspris Nordskov | - | 268% girth | hold | - |
-| 2026-12-13 | A tree in Kecamatan Sukawati | - | 66% girth | hold | - |
-| 2026-12-13 | The Queens Giant | New York | - | hold | - |
-| 2026-12-13 | The Yews by Summerhouse Lake | London | - | reject | - |
-| 2026-12-13 | The Shamona Creek White Oak | Exton | - | hold | - |
-| 2026-12-12 | The Ginkgo of Piazza Indipendenza | Verona | - | hold | - |
-| 2026-12-12 | Olive | - | - | hold | - |
-| 2026-12-12 | Black Poplar | - | - | hold | - |
-| 2026-12-12 | BFEC0562-DD4E-42C5-B3CE-F2A869162196 | - | - | hold | - |
-| 2026-12-12 | The Hollow Black Poplar of Brook | Brook | - | hold | - |
-| 2026-12-12 | A tree in Hilversum | - | - | hold | - |
-
-0 waiting for a verdict. Disagree with one and the rule changes: `python3 scripts/judgement.py --feedback <id> "..."`, and `--learn` prints every verdict he has overruled.
-
-**Searched yesterday:** bernburg (6 times), australia (3 times), australia victoria (3 times), london (3 times), brighton (2 times), chicago (2 times), badajoz, ballarat, brisba, brisbane, buenos, cal, dropmore, eltham, imperia, melbourne, scarborough, αιγινα.
-
-**Where trees are opened in the app** (last 7 days, strangers)
-
-| Opened from | Trees opened | People |
-|---|---:|---:|
-| map/pin | 3589 | 811 |
-| map | 606 | 255 |
-| unknown | 511 | 80 |
-| my-trees | 189 | 69 |
-| feed | 151 | 48 |
-| profile | 47 | 5 |
-| feed/person | 43 | 4 |
-| discover/trending | 31 | 25 |
-| discover/collection | 26 | 6 |
-| link | 25 | 16 |
-| discover/visitors | 24 | 12 |
-| discover/species | 22 | 6 |
-
-| Discover row | Taps | People |
-|---|---:|---:|
-| cities | 37 | 32 |
-| trending | 32 | 25 |
-| visitors | 24 | 12 |
-| records | 21 | 17 |
-| more-near-you | 14 | 7 |
-| best | 12 | 8 |
-| lists | 8 | 4 |
-| species | 7 | 6 |
-| islands | 3 | 3 |
-| countries | 3 | 3 |
-
-**Search**
-
-Google, the last 10 days it will give us (2-3 days behind; the newest row is still filling, so it reads better than it is):
-
-| Day | Clicks | Impressions | CTR | Position |
-|---|---:|---:|---:|---:|
-| 12-07 | 6 | 63 | 9.5% | 28.8 |
-| 12-08 | 2 | 45 | 4.4% | 20.5 |
-| 12-09 | 12 | 71 | 16.9% | 27.3 |
-| 12-10 | 6 | 71 | 8.5% | 40.3 |
-| 12-11 | 7 | 52 | 13.5% | 38.4 |
-| 12-12 | 4 | 39 | 10.3% | 32.2 |
-| 12-13 | 6 | 32 | 18.8% | 16.6 |
-| 12-14 | 7 | 644 | 1.1% | 7.6 |
-| 12-15 | 33 | 700 | 4.7% | 7.5 |
-| 12-16 *partial* | 3 | 169 | 1.8% | 8.0 |
-| **window** | **86** | **1886** | **4.6%** | |
-- Top queries (10d): ancient trees app (i71, p1); ancient trees (i98, p6); ancient trees map (i2, p2); ancient trees near me (i8, p15); ancienttrees.app (i1, p1)
-**What Bing shows and sends** (last 7 days with data, Bing Webmaster Tools)
-
-| Day | Impressions | Clicks | CTR |
-|---|---:|---:|---:|
-| 12-09 | 279 | 10 | 3.6% |
-| 12-10 | 277 | 7 | 2.5% |
-| 12-11 | 219 | 17 | 7.8% |
-| 12-12 | 173 | 6 | 3.5% |
-| 12-13 | 178 | 7 | 3.9% |
-| 12-14 | 245 | 7 | 2.9% |
-| 12-15 | - | - | 0.0% |
-| **7 days** | **1371** | **54** | **3.9%** |
-- Week before: 1802 impressions, 56 clicks. No Bing demotion in sight.
-- Top Bing queries: oldest tree china (c8/i4, p12); ancient trees app (c7/i33, p4); ancient trees (c5/i60, p5); ancient trees app (c4/i31, p4); platane du square des batignolles (c4/i2, p1); picture of the tree in helsinki city center that was preserved (c3/i2, p4); 太閤シダレザクラ (c3/i2, p5); evelyns mulberry (c3/i1, p3)
-- Bing alone, from Bing Webmaster Tools. DuckDuckGo and Yahoo draw on the same index and publish no numbers. Bing's data lags about two days.
-
----
-
-**For the night run, not for you.** You can stop reading here.
-
-
-**What the machine did, the last 24 hours**
-
-| Started | Minutes | Trees | Commits | Refused | Cities |
-|---|---:|---:|---:|---:|---|
-| 12-16T01:52 | 7.5 | 0 | 6 | 0 | - |
-| 12-16T06:30 | 11.7 | 1 | 8 | 1 | Newlands Corner +1 |
-| 12-16T09:11 | 5.1 | 0 | 5 | 0 | - |
-| 12-16T11:10 | 15.0 | 4 | 7 | 1 | Gjerdrum +1, Holmestrand +1, Orkland +1, Varese +1, +1 more |
-| 12-16T17:31 | 9.9 | 0 | 6 | 0 | Utrecht |
-| 12-16T19:50 | 5.4 | 0 | 9 | 0 | - |
-| 12-16T22:02 | 5.2 | 0 | 5 | 0 | - |
-| **7 runs** | **60** | **5** | **46** | | |
-
-- 5 of 7 produced no trees; 1 to 1 commands refused per run; last build that went live: 2h ago.
-
-**What they made**
-
-- Contributor replies and ambassador invitations sent, log updated
-- Night run log: fourth attempt, nothing to ship
-- Night run log: third attempt, nothing for Linux to ship
-- Night run log: second attempt, nothing for Linux to ship
-- Night run log: rung 2 read, nothing for Linux to fix
-- Record when each page last changed
-- Contributor replies and ambassador invitations sent, log updated
-- reader judge: Breda sequoia pin moved to where a reader put it
-- Readers told their tree or photograph is live, after the deploy
-- reader judge: the reader's own photographs on the Paris heart-leaved alder after their yes
-- reader judge: Teos olive note check closed, already on the page
-- Readers told their tree or photograph is live, after the deploy
-- reader judge: bald cypress and broken willow at Central Park's Pool live, winter photo for the Osage oranges
-- Record when each page last changed
-
-**Reader photographs in a strip, live first, not yet looked at** (1)
-
-| Day | Tree | Where | Undo |
-|---|---|---|---|
-| 12-15 | The Furrowed Giant of Curtain Square | Melbourne | `sightings_publish.py --unstrip cfad9d96-f2c7-4897-97fc-35b7b815d270` |
-
-Machine: 11 chain attempts yesterday, 11 got real work time (~159 min total). Dead-in-seconds attempts cost nothing; few get-throughs means the usage window was full or closed.
-
-**Search work lists**
-
-- Top pages (10d): / (c44/i314); /app (c5/i46); /montreal (c3/i33); /munich (c3/i16); /glasgow (c3/i4)
-- Content leads, biggest first. A lead is a query no page TITLE covers, so some are ranking problems on a page we have rather than a page to write ('vegas trees' against /las-vegas). Check before building:
-    - 'alte bäume in der nähe' (i2, p5)
-    - 'ancestral trees' (i2, p12)
-    - 'ancienttrees' (i2, p2)
-    - 'ancienttrees.app' (i1, p1)
-    - 'on android' (i1, p1)
-    - 'abeto tree app' (i1, p9)
-    - 'acient trees' (i1, p5)
-    - 'alte bäume karte' (i1, p4)
-    - and 1 more
-
-**Is enriching working** (indexed tree pages, last 10 days of Google; rich = register record, a measurement and concrete access)
-
-| Indexed tree pages | Pages | With an impression | Impressions | Per page | Clicks |
-|---|---:|---:|---:|---:|---:|
-| Rich | 322 | 28 | 111 | 0.34 | 2 |
-| Not yet rich | 712 | 35 | 625 | 0.88 | 1 |
-| Returned to Google's index in the last 7 days | 0 | 0 | 0 | 0.00 | 0 |
-
-- Google lags 2 to 3 days, so a page returned this week has had a few days at most. Compare the per-page numbers across weeks, not the totals across rows.
-
-**Depth is allowed on these cities** (10+ impressions in the window; photos, pins and best_time go here and nowhere else):
-
-| City | Clicks | Impressions | CTR | Position | Normal there | Biggest query, and where it really sits |
-|---|---:|---:|---:|---:|---:|---|
-| olympic-national-park | 0 | 217 | 0.0% | 8.4 | 3.3% | duncan cedar (i197, p7) |
-| fortingall | 0 | 181 | 0.0% | 11.3 | 2.0% | fortingall yew (i161, p9) |
-| charleston | 0 | 159 | 0.0% | 8.9 | 3.0% | angel oak (i148, p7) |
-| lisbon | 2 | 87 | 2.3% | 6.7 | 4.3% | treebis lisbup (i21, p7) |
-| barcelona | 1 | 46 | 2.2% | 8.3 | 3.4% | trees in barcelona (i3, p13) |
-| tenerife | 1 | 44 | 2.3% | 45.1 | 0.4% | el drago milenario (i4, p28) |
-| malaga | 0 | 35 | 0.0% | 44.5 | 0.4% | árboles históricos de málaga (i17, p85) |
-| montreal | 3 | 33 | 9.1% | 10.2 | 2.4% | - |
-| paris | 1 | 33 | 3.0% | 6.8 | 4.2% | arbres paris (i1, p4) |
-| berlin | 0 | 32 | 0.0% | 13.1 | 1.6% | berlin tree (i2, p4) |
-| munich | 5 | 29 | 17.2% | 5.0 | 6.9% | edigna (i8, p7) |
-| copenhagen | 0 | 29 | 0.0% | 15.0 | 1.2% | where can you find trees (i4, p17) |
-| london | 0 | 28 | 0.0% | 17.1 | 1.0% | - |
-| seville | 2 | 17 | 11.8% | 3.8 | 8.7% | - |
-| amsterdam | 1 | 17 | 5.9% | 29.4 | 0.4% | lomanstraat (i2, p95) |
-| derby | 0 | 15 | 0.0% | 53.4 | 0.4% | boab tree prison (i2, p66) |
-| edinburgh | 0 | 15 | 0.0% | 6.9 | 4.1% | old tree near me (i1, p11) |
-| kyoto | 1 | 13 | 7.7% | 4.5 | 7.5% | - |
-| fukuoka | 0 | 13 | 0.0% | 6.2 | 4.8% | kushida shrine ginkgo tree (i2, p8) |
-| venice | 1 | 12 | 8.3% | 12.8 | 1.6% | venice tree (i2, p7) |
-| rumskulla | 0 | 11 | 0.0% | 27.3 | 0.5% | rumskulla oak (i3, p21) |
-
-- Plus 240 cities on the frozen 09-27 roster (data/depth-roster-frozen.json), biggest: singapore, bath, rome, palermo, oahu, tokyo, new-york, brussels.
-**Sign-in mail sent again** (stuck an hour or more, `scripts/signin_watch.py`): 21 people in 7 days, 4 of them got in afterwards.
 

@@ -74,6 +74,8 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
 // A tree that gets renamed keeps its old URL resolving.
 // Mirrors RENAMED_TREE_SLUGS, build_site.py:5276.
 const RENAMED_TREE_SLUGS: [string, string, string][] = [
+  // bsv_001 (2026-12-31): the reader who added it renamed it in the app.
+  ["bagnolo-san-vito", "weeping-willow-of-via-dante-alighieri", "bsv_001"],
   // kti_001 (2026-12-27): merged with the Tuahu Kauri on its reader's advice and
   // carries that name, the one the track and the walking guides use.
   ["katikati", "kaimai-kauri-above-katikati", "kti_001"],

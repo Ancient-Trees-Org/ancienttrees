@@ -215,6 +215,11 @@
    "outcome": "declined",
    "why": "calendar invite for the call on 28 Dec, not a photograph"
   },
+  "53977bbf63da0866": {
+   "date": "2026-12-31",
+   "outcome": "declined",
+   "why": "logo in an automatic reply, not a photograph of a tree"
+  },
   "542292d76bc7444e": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -494,6 +499,11 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "near-identical twin of 18B001EE, which is in edi_003's gallery"
+  },
+  "c1b853d2073ff4e5": {
+   "date": "2026-12-31",
+   "outcome": "declined",
+   "why": "logo in an automatic reply, not a photograph of a tree"
   },
   "c8b9b9251c191bdc": {
    "date": "2026-12-29",
