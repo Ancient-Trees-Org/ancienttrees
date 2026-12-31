@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Cork Oak of Brighton Town Hall goes live under Melbourne, the withdrawn Amsterdam lead closed
+
+- **New tree: The Cork Oak of Brighton Town Hall** (melbourne/mel_031), in Brighton, Victoria. A reader sent it through the app with two photographs: the whole tree across the town hall lawn, and the trunk under its crown. The National Trust of Australia register lists it at the Brighton Civic Centre, 15 Boxshall Street, for outstanding size: 21 m tall, trunk 2 m across, said to be around 100 years old. The reader's 200 cm is that diameter, so it is not used as a girth; their age of 140 is on the page as theirs. The pin is approximate because the reader placed it by hand. The whole-tree view leads, the trunk view is in the gallery (same send, same trunk), and the titles are in all eight app languages. The reader's congratulation mail goes after the deploy (`tree_approved.py`).
+- **Lead 619afc1b, "A tree in Amsterdam", is closed** as `blocked` in the leads and in sightings-processed. Its sender took it back (submission 3310), and its photograph never reached storage, which still answers HTTP 400. No run will name it as waiting any more.
+- **New note on the King George Oak of Wivenhoe**: read. Its facts (the subsidence claim, the plan to fell it, the campaign) are already on the page with sources, so nothing changed and nothing was hidden.
+- Empty this run: copyright notices, the sighting queue, reports, note checks, reader edits, feedback, tip stubs and readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end. Preflight: 0 problems. qa source-only and i18ncheck: clean.
+
 ## 2026-12-30 reader judge: nothing to judge
 
 - This run did nothing useful: nothing new came in, and the product is unchanged.

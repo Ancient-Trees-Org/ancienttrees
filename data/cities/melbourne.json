@@ -1643,6 +1643,79 @@
         "sighting_id": "c0a9853c-9b7c-4c40-af0d-0952de76ddbd",
         "note": "Photographed by a reader and sent through the app (2026-12-30); viewed and approved on 2026-12-30: several smooth grey fig stems rising almost upright from one base at path level, the lowest leaning out to the left, the rusted steel boardwalk behind at lower left, tree ferns and palms around, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
+    },
+    {
+      "id": "mel_031",
+      "name": "The Cork Oak of Brighton Town Hall",
+      "species": "Cork Oak (Quercus suber)",
+      "age_estimate": "around 100 years, by the National Trust register; about 140 by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Brighton Civic Centre (Brighton Town Hall), 15 Boxshall Street, Brighton VIC 3186",
+        "latitude": -37.9135953892789,
+        "longitude": 144.99829413939,
+        "neighbourhood": "Brighton"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "60feefbc-8458-43ef-9e6f-1d0e164fb394",
+        "date": "2026-12-31",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "how_to_recognise": "The huge dark evergreen dome on the lawn beside Brighton Town Hall: a short, thick trunk of knobbly grey bark splitting into long limbs that reach far out over a mulched circle.",
+      "access": "Free. On the open lawn of the Brighton Civic Centre; the National Trust register gives access as unrestricted.",
+      "story": "The National Trust lists this cork oak among Victoria's significant trees for its outstanding size: about 21 metres tall, with a trunk some 2 metres across and a dense crown spreading wide over the lawn of the Brighton Civic Centre. Cork oaks are slow-growing evergreen oaks of the western Mediterranean, recognised by their thick, knobbly grey bark. The Trust gives its age as around 100 years; a visitor puts it nearer 140.",
+      "verified_sources": [
+        "https://trusttrees.org.au/tree/VIC/Brighton/Brighton_Civic_Centre_15_Boxshall_Street (National Trust of Australia, Register of Significant Trees: Cork Oak, Quercus suber, specimen, Brighton Civic Centre, 15 Boxshall Street, Brighton VIC 3186; height 21 m, diameter 2 m, measured 2010-01-27; classified 1997-12-11; outstanding size; 'is said to be around 100 years old'; access unrestricted)",
+        "A reader's photographs, sent to Ancient Trees through the app 2026-12-31 (sighting 60feefbc)"
+      ],
+      "official_register": {
+        "name": "National Trust of Australia (Victoria), Register of Significant Trees",
+        "url": "https://trusttrees.org.au/tree/VIC/Brighton/Brighton_Civic_Centre_15_Boxshall_Street"
+      },
+      "height_m": 21,
+      "found_by_reader": {
+        "sighting_id": "60feefbc-8458-43ef-9e6f-1d0e164fb394",
+        "date": "2026-12-31"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent by a reader through the app (60feefbc-8458-43ef-9e6f-1d0e164fb394). Photograph viewed: the whole cork oak across the town hall lawn, a dense evergreen dome far wider than it is tall, the dark trunk under it, an ornamental pond in the foreground, overcast daylight, colour. A further photograph from under the crown (the trunk and its spreading limbs) goes through reader_extras. The reader's own figures: name 'Cork Oak in Brighton', species 'Cork Oak', age '140', 200 cm (matches the register's 2 m diameter, so not used as a girth). The register's age statement is undated; the Victorian Heritage Database entry (place 70905, 403 to a script) is said to give 103 years. The reader's note about the canopy's width is theirs and not in the story. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mel_031-cork-oak-of-brighton-town-hall.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_28361f3cd79495955941cfed",
+        "sighting_id": "60feefbc-8458-43ef-9e6f-1d0e164fb394",
+        "note": "Photographed by a reader and sent through the app (2026-12-31); viewed and approved on 2026-12-31: the whole cork oak across the town hall lawn, a dense evergreen dome far wider than it is tall, the dark trunk under it, an ornamental pond in the foreground, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mel_031-the-cork-oak-of-brighton-town-hall-60feefbc-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_28361f3cd79495955941cfed",
+          "sighting_id": "60feefbc-8458-43ef-9e6f-1d0e164fb394-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

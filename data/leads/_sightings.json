@@ -27424,9 +27424,10 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-30"
+   "status": "blocked",
+   "why": "Closed 2026-12-31 by a session: the sender took this tree back (submission 3310; the account's trees all left the database on 2026-12-30), and its photograph never reached storage (HTTP 400). Nothing to judge and nobody to ask.",
+   "seen": "2026-12-30",
+   "judged": "2026-12-31"
   },
   {
    "sighting_id": "34c84716-9242-4828-91a8-292e2eb4919c",
@@ -27760,9 +27761,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-31"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: the whole cork oak across the town hall lawn, a dense evergreen dome far wider than it is tall, the dark trunk under it, an ornamental pond in the foreground, overcast daylight, colour. National Trust register entry at the same civic centre (Cork Oak, 21 m, 2 m diameter). Live as melbourne/mel_031 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "melbourne/mel_031"
   }
  ]
 }

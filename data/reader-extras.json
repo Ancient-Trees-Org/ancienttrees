@@ -2723,6 +2723,23 @@
    },
    "tree": "bangkok/bkk_007"
   },
+  "60feefbc-8458-43ef-9e6f-1d0e164fb394": {
+   "extras": {
+    "1": {
+     "date": "2026-12-31",
+     "file": "mel_031-the-cork-oak-of-brighton-town-hall-60feefbc-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short thick trunk on its circle of bare mulch, limbs spreading low from it",
+     "in_new": "the trunk in the centre, mulch around its foot, lawn and parked cars beyond",
+     "in_old": "the dark trunk under the middle of the crown, the mulched circle at its foot behind the lawn"
+    }
+   },
+   "tree": "melbourne/mel_031"
+  },
   "612dba2e-2227-4ca5-87fd-41f581f70f79": {
    "extras": {
     "1": {

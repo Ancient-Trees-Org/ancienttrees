@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Cork Oak in Brighton",
+   "city": null,
+   "species": "Cork Oak",
+   "photo": "p_28361f3cd79495955941cfed/60FEEFBC-8458-43EF-9E6F-1D0E164FB394.jpg",
+   "reader_note": "An amazing Cork Oak, next to the Brighton Town Hall, with a 50 metre wide canopy.",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cork Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big spreading cork oak on the Brighton Civic Centre lawn, whole tree and trunk; National Trust register entry at the same site (21 m, 2 m diameter, outstanding size). Live as melbourne/mel_031.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",
