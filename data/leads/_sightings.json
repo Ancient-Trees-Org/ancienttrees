@@ -27902,9 +27902,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-31"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: a big lime at the edge of a wood, its thick trunk dividing above head height into several great limbs under a wide bare crown, a wooden bench at its foot on a woodland path with a man in a dark jacket bending over it, thin ivied trees and undergrowth around, daylight, colour. The Hotsboom, register LRMB nr 1696950 13 m off and Wikipedia; live as gronsveld/grv_001 under the closed list.",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "gronsveld/grv_001"
   }
  ]
 }

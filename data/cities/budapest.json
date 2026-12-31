@@ -184,10 +184,18 @@
       "access": "Free, open access, Taban Botanical Trail (public hillside, open at all times)",
       "transport": "Tram 19 or 41 along the Danube to Varkert Bazar, then a walk uphill into Taban",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bud_004-the-taban-mulberry.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_11ba938518e45421db94eb78",
+        "sighting_id": "18145841-9a3f-4f69-be8c-d7c81a24251b",
+        "note": "Photographed by a reader and sent through the app (2026-12-31); a viewing pass approved it on 2026-12-31: The whole old mulberry on a grassy slope: a short gnarled mossy trunk leaning hard to the right, its main stem held by two brown wooden props, long low limbs sprawling to the left on a wooden trestle, a rail fence in front, the park and a church spire behind. Bare, overcast daylight, colour, sharp. The page has no photograph, so this one leads. Species seen: mulberry: a short, twisted, hollowed trunk with fissured bark, many twiggy crooked bare branches, low sprawling habit typical of an old mulberry. Fits the description: a very old sprawling tree leaning on props on the open Taban hillside below the Castle, with paths and lamps of the park behind, as the page describes it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Age range (200-300 years), Maria Theresa-era silk industry origin, the 1771 planting report and the Ottoman legend (explicitly presented as the less likely account) are corroborated between pestbuda.hu's dedicated feature and the Hungarian Wikipedia entry, which cites the same underlying sources. The tree's poor condition and 2021 conservation intervention are separately confirmed by a 2021 gardening blog post (kreativkertesz.hu) describing active rescue works beginning that April. Exact coordinates are Komuves lepcso's general location (Nominatim-geocoded), not a surveyed point for the specific tree, which sources describe as somewhat displaced from the rebuilt staircase's current route.",
@@ -393,10 +401,18 @@
       "curation_status": "flagged",
       "location_precision": "approximate",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bud_009-the-plane-tree-of-dobrentei-square.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_11ba938518e45421db94eb78",
+        "sighting_id": "e6debab1-bd9a-417f-8221-1cf500dbdf38",
+        "note": "Photographed by a reader and sent through the app (2026-12-31); a viewing pass approved it on 2026-12-31: The whole plane from the square, its broad crown still holding brown leaves, the lower trunk with mottled bark over a ring of cobbles, the Platan Grill umbrellas and covered terrace beneath it and the pale green building pressed against the right side of the crown. Daylight, colour, sharp. The page has no photograph, so this one leads. Species seen: plane: broad lobed leaves in autumn brown, mottled flaking bark on the lower trunk, a tall broad crown. Fits the description: a big old plane over a beer garden whose umbrellas read Platan Grill, its crown lopsided where the building stands right behind it, at a road junction in Taban.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by the plaque on the trunk and the lopsided crown, which cannot spread toward the building behind it. It stands over the Platan beer garden; the other plane here is by the Rudas baths.",
       "official_register": {

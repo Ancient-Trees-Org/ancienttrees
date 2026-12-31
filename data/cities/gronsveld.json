@@ -1,0 +1,88 @@
+{
+  "city": "Gronsveld",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Gronsveld is a village in the south of Limburg, a few kilometres south-east of Maastricht, where the Margraten plateau drops steeply into the Maas valley. At the edge of the Savelsbos, on the slope above the village, stands the Hotsboom, a large-leaved lime that once marked the border between the lordship of Cadier and the county of Gronsveld. Archive papers name a boundary tree of that name on the spot as early as 1444.",
+  "meta_description": "The Hotsboom, an old boundary lime at the edge of the Savelsbos near Gronsveld, south of Maastricht: its history, its age and how to find it.",
+  "hero_tree_id": "grv_001",
+  "oldest_tree_id": "grv_001",
+  "trees": [
+    {
+      "id": "grv_001",
+      "name": "The Hotsboom",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "planted 1800 to 1850 by the national register; 300 to 400 years by other estimates",
+      "age_min": 175,
+      "age_max": 400,
+      "age_basis": "source",
+      "location": {
+        "address": "Savelsbos, Gronsvelderweg, Gronsveld, Eijsden-Margraten",
+        "latitude": 50.8194706294407,
+        "longitude": 5.74632238780811,
+        "neighbourhood": "Savelsbos"
+      },
+      "story": "This lime marked the border between the lordship of Cadier and the county of Gronsveld, and archive papers name a boundary tree called the Hotsboom on this same spot as early as 1444. The tree standing now is a large-leaved lime at the edge of the Savelsbos, where the Margraten plateau drops steeply towards the Maas valley, and the entrances of the Groeve de Hel marl quarry lie about 200 metres away. The national register of monumental trees dates its planting to between 1800 and 1850; other estimates give it 300 to 400 years. It is about 4.5 metres round, as a visitor measured it.",
+      "how_to_recognise": "At the edge of the wood on the path along the Savelsbos: a big lime with a wooden bench at its foot, its thick trunk dividing above head height into several great limbs.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696950&outFields=*&f=json (Landelijk Register Monumentale Bomen v2024, Bomenstichting, nr 1696950: 'Hotsboom Savelsbos', Savelsbos, Gronsvelderweg in Gronsveld, planted 1800-1850, owner Staatsbosbeheer, visitable; served as a boundary tree between the Heerlijkheid Cadier and the Graafschap Gronsveld, a boundary tree of this name on the spot in 1444 by archive records; 13 m from the reader's fix)",
+        "https://nl.wikipedia.org/wiki/Hotsboom (Hotsboom: former boundary tree at the edge of the Savelsbos on the Riesenberg, a summer lime estimated in the 2010s at 300 or 400 years; a boundary tree of this name here in 1444; Groeve de Hel about 200 m to the south-west; Wikidata Q66377342, 7 m from the reader's fix)",
+        "Reader's photograph, sent to Ancient Trees 2026-12-31 through the app (4bad8eec-743e-420b-8beb-79ab31f3e3f0): a big lime at the edge of the Savelsbos with a bench at its foot"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "id": "1696950",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696950&outFields=*&f=json"
+      },
+      "access": "Free. On a footpath at the edge of the Savelsbos, a Staatsbosbeheer wood open to walkers.",
+      "found_by_reader": {
+        "sighting_id": "4bad8eec-743e-420b-8beb-79ab31f3e3f0",
+        "date": "2026-12-31"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4bad8eec-743e-420b-8beb-79ab31f3e3f0",
+        "moved_m": 0,
+        "date": "2026-12-31",
+        "note": "The pin marks where a reader stood to photograph this tree, a few metres in front of it; the register's point lies 13 m off and Wikidata's 7 m."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent by a reader through the app (4bad8eec-743e-420b-8beb-79ab31f3e3f0), name 'Lime in Maastricht' (the app's guess of a place), species 'Lime', girth 450 cm (theirs, kept in the story, not in girth_cm), no note, device GPS fix, taken December 2026. Photograph viewed: a big lime at the edge of a wood, its thick trunk dividing above head height into several great limbs under a wide bare crown, a wooden bench at its foot on a woodland path with a man in a dark jacket bending over it, thin ivied trees and undergrowth around, daylight, colour. Register LRMB nr 1696950 'Hotsboom Savelsbos' lies 13 m from the fix (species blank in the register); Wikipedia (nl) and Wikidata give the species as summer lime (zomerlinde, Tilia platyphyllos), and the bark and habit in the photograph fit a lime. Ages differ: the register's planting band 1800-1850 against the Wikipedia estimate of 300 or 400 years; both on the page. Public: Staatsbosbeheer wood, register says visitable and visible, a path and a bench in the photograph.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/grv_001-hotsboom.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_e949319832a1ad58c29d653a",
+        "sighting_id": "4bad8eec-743e-420b-8beb-79ab31f3e3f0",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-31, through the app); viewed and approved on 2026-12-31: a big lime at the edge of a wood, its thick trunk dividing above head height into several great limbs under a wide bare crown, a wooden bench at its foot on a woodland path with a man in a dark jacket bending over it, thin ivied trees and undergrowth around, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": true,
+        "sign_subject": false,
+        "tree_small": false
+      }
+    }
+  ],
+  "question_meta": "The Hotsboom in Gronsveld, a large-leaved lime and old boundary tree at the edge of the Savelsbos: where it stands and what we know.",
+  "question_answer": "In Gronsveld we map one tree: the Hotsboom, a large-leaved lime about 4.5 metres round at the edge of the Savelsbos, which once marked the border between the lordship of Cadier and the county of Gronsveld.",
+  "question_context": "The Hotsboom stands on the Riesenberg at the edge of the Savelsbos, between Cadier en Keer and Gronsveld, in the municipality of Eijsden-Margraten. Here the Margraten plateau ends and the ground drops several metres steeply towards the Maas valley. The tree marked the border between the lordship of Cadier and the county of Gronsveld, and archive papers show that a boundary tree of the same name already stood on this spot in 1444, so the lime standing now is not the first. The old road from Cadier en Keer to Gronsveld passed it, by the Gruisveldweg, the Hotsboom, the Helweg and the Keerderweg. How old the present tree is depends on whom you ask: the national register of monumental trees, kept by the Bomenstichting, dates its planting to between 1800 and 1850, while an estimate from the 2010s gave it 300 to 400 years. Within about 200 metres lie the marl quarries of the Hotsboomgroeve and Groeve de Hel. The wood belongs to Staatsbosbeheer and is open to walkers, and a bench stands at the foot of the tree.",
+  "faq": [
+    {
+      "q": "Can you visit the Hotsboom?",
+      "a": "Yes. It stands on a footpath at the edge of the Savelsbos, a Staatsbosbeheer wood open to walkers."
+    },
+    {
+      "q": "How old is the Hotsboom?",
+      "a": "The national register of monumental trees dates its planting to between 1800 and 1850; an estimate from the 2010s gave it 300 to 400 years. A boundary tree of the same name stood on the spot in 1444."
+    },
+    {
+      "q": "Why was the Hotsboom a boundary tree?",
+      "a": "It marked the border between the lordship of Cadier and the county of Gronsveld."
+    }
+  ]
+}

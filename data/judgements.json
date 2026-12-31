@@ -236,6 +236,90 @@
    "agreed": null
   },
   {
+   "id": "sight:e6debab1-bd9a-417f-8221-1cf500dbdf38",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane Tree of Dobrentei Square",
+   "city": "Budapest",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/e6debab1-bd9a-417f-8221-1cf500dbdf38.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole plane over the Platan Grill terrace with the green building pressing on its crown, as the page describes; plane leaves and bark. Leads the page, which had no photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:18145841-9a3f-4f69-be8c-d7c81a24251b",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Taban Mulberry",
+   "city": "Budapest",
+   "species": "White Mulberry (Morus alba)",
+   "photo": "out/sightings/18145841-9a3f-4f69-be8c-d7c81a24251b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about White Mulberry (Morus alba)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the old sprawling mulberry leaning on its wooden props on the Taban hillside, as the page describes. Leads the page, which had no photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:4bad8eec-743e-420b-8beb-79ab31f3e3f0",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Lime in Maastricht",
+   "city": null,
+   "species": "Lime",
+   "photo": "p_e949319832a1ad58c29d653a/4BAD8EEC-743E-420B-8BEB-79AB31F3E3F0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 450,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 16 m away (netherlands-lrmb, Hotsboom Savelsbos): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 50.819587,
+      "lng": 5.746179,
+      "source": "netherlands-lrmb",
+      "designation": "",
+      "name": "Hotsboom Savelsbos",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 16.4
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Lime"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big lime at the edge of the Savelsbos with a bench at its foot, device GPS fix 13 m from the national register's Hotsboom Savelsbos (LRMB 1696950), an old boundary tree also on Wikipedia. Live as gronsveld/grv_001, a new place.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",

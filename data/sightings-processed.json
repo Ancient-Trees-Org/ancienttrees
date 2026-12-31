@@ -15680,8 +15680,34 @@
    "hold": "not_special"
   },
   "4bad8eec-743e-420b-8beb-79ab31f3e3f0": {
-   "outcome": "lead",
-   "date": "2026-12-31"
+   "outcome": "published",
+   "date": "2026-12-31",
+   "tree_id": "grv_001",
+   "city_slug": "gronsveld"
+  },
+  "e6debab1-bd9a-417f-8221-1cf500dbdf38": {
+   "outcome": "published",
+   "date": "2026-12-31",
+   "tree_id": "bud_009",
+   "city_slug": "budapest",
+   "file": "bud_009-the-plane-tree-of-dobrentei-square.jpg",
+   "reason": "The whole plane from the square, its broad crown still holding brown leaves, the lower trunk with mottled bark over a ring of cobbles, the Platan Grill umbrellas and covered terrace beneath it and the pale green building pressed against the right side of the crown. Daylight, colour, sharp. The page ",
+   "lat": 47.4909,
+   "lon": 19.0453,
+   "extras": 0,
+   "pin_checked": "2026-12-31"
+  },
+  "18145841-9a3f-4f69-be8c-d7c81a24251b": {
+   "outcome": "published",
+   "date": "2026-12-31",
+   "tree_id": "bud_004",
+   "city_slug": "budapest",
+   "file": "bud_004-the-taban-mulberry.jpg",
+   "reason": "The whole old mulberry on a grassy slope: a short gnarled mossy trunk leaning hard to the right, its main stem held by two brown wooden props, long low limbs sprawling to the left on a wooden trestle, a rail fence in front, the park and a church spire behind. Bare, overcast daylight, colour, sharp. ",
+   "lat": 47.4925,
+   "lon": 19.0379,
+   "extras": 0,
+   "pin_checked": "2026-12-31"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
