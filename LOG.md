@@ -27,7 +27,7 @@ Nothing changed in the product. No reader's tree, photograph, report, edit, feed
 ## 2026-12-31 session: the Corsican pines and the Douglas fir of Westbourne live, on Hidde's word
 
 - **Two new pages in Bournemouth**: "The Corsican Pines of Westbourne" (bmh_003) and "The Douglas Fir of Westbourne" (bmh_004), from the reader who sent the yew and the monkey puzzle. They were held as `not_special`; Hidde overruled that, because the reader says they can be seen from the driveway. The access line says they stand on private grounds. Pins approximate, placed by hand. The preservation order in the stories is the reader's own finding and was not looked up.
-- **The digest hides itself when numbers are missing.** The database refused our key for a few minutes this morning, and the page was rebuilt without accounts, photographs and notes while still called up to date. It now stays hidden and tries again (digest_state.holes, with a test). A note on a tree that left the map shows its name instead of its id.
+- **The digest hides itself when numbers are missing.** A mail run on the Mac started the rebuild with an old, dead database key from the mail settings, so the page lost accounts, photographs and notes while still called up to date. The build now always takes the key from its own file. It now stays hidden and tries again (digest_state.holes, with a test). A note on a tree that left the map shows its name instead of its id.
 
 ## 2026-12-31 session: the country link comes up under a tall photograph too
 

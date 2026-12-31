@@ -81,6 +81,17 @@ class State(unittest.TestCase):
         ds.incomplete(["Tree notes"])
         self.assertTrue(ds.problems())
 
+    def test_a_dead_key_from_the_caller_is_not_used(self):
+        import inbox
+        import show_digest
+        path = os.path.join(self.dir.name, "supabase.env")
+        with open(path, "w") as fh:
+            fh.write("export SUPABASE_SERVICE_KEY=good\n")
+        with mock.patch.object(inbox, "ENV_FILE", path), \
+                mock.patch.dict(os.environ, {"SUPABASE_SERVICE_KEY": "dead"}):
+            show_digest.own_key()
+            self.assertEqual(os.environ["SUPABASE_SERVICE_KEY"], "good")
+
     def test_an_older_day_is_found(self):
         ds.done(ds.begin(), "1", "2026-01-01")
         self.assertTrue(ds.problems())
