@@ -6109,19 +6109,15 @@
    ]
   },
   "p_f79fc073d170a4bd6414ec61": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-31",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "0f32f93a-9a7e-439b-9d6a-4b9f0042ee8c",
      "tree_id": "van_003",
-     "tree_name": "The Comox Street Wingnut",
-     "city": "Vancouver",
-     "city_slug": "vancouver",
-     "display_name": null,
-     "live": "2026-12-31"
+     "mailed": "2026-12-31"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
