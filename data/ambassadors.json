@@ -5473,6 +5473,26 @@
         "The Restormel Sessile Oak"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_2321c482caf037b1114cb7c2",
+      "place_slug": "chiang-mai",
+      "place_name": "Chiang Mai",
+      "date": "2026-12-31",
+      "trees": [
+        "Yang Na of the City Pillar, Wat Chedi Luang"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_0edbcfa5571943fb75fec6af",
+      "place_slug": "cardiff",
+      "place_name": "Cardiff",
+      "date": "2026-12-31",
+      "trees": [
+        "Old Man's Wood Beech, Bute Park"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [

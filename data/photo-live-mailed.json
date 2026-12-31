@@ -5108,27 +5108,8 @@
    "sent": []
   },
   "p_dd9b3b99b728a2210b311565": {
-   "last": "2026-12-24",
-   "pending": [
-    {
-     "sighting_id": "f5d538ff-6459-4272-9175-54aec2929306",
-     "tree_id": "par_061",
-     "tree_name": "The Fused Plane of the Champ de Mars",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-12-24"
-    },
-    {
-     "sighting_id": "4bac4496-9c98-440a-9bb8-26172ea454a9",
-     "tree_id": "par_082",
-     "tree_name": "The Cherry of Square Gabriel-Pierné",
-     "city": "Paris",
-     "city_slug": "paris",
-     "display_name": null,
-     "live": "2026-12-24"
-    }
-   ],
+   "last": "2026-12-31",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "d059be94-d370-4c8f-9232-980bf3b228e4",
@@ -5144,6 +5125,16 @@
      "sighting_id": "1d8cfdf4-7851-40cb-8acf-3c0a7f5da940",
      "tree_id": "par_081",
      "mailed": "2026-12-24"
+    },
+    {
+     "sighting_id": "f5d538ff-6459-4272-9175-54aec2929306",
+     "tree_id": "par_061",
+     "mailed": "2026-12-31"
+    },
+    {
+     "sighting_id": "4bac4496-9c98-440a-9bb8-26172ea454a9",
+     "tree_id": "par_082",
+     "mailed": "2026-12-31"
     }
    ]
   },
@@ -5423,50 +5414,33 @@
    ]
   },
   "p_2321c482caf037b1114cb7c2": {
-   "last": "2026-12-24",
-   "pending": [
-    {
-     "sighting_id": "9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
-     "tree_id": "cnx_001",
-     "tree_name": "Yang Na of the City Pillar, Wat Chedi Luang",
-     "city": "Chiang Mai",
-     "city_slug": "chiang-mai",
-     "display_name": null,
-     "live": "2026-12-24"
-    },
-    {
-     "sighting_id": "6f185399-be6d-40af-b961-fff867b80d32",
-     "tree_id": "cnx_001",
-     "tree_name": "Yang Na of the City Pillar, Wat Chedi Luang",
-     "city": "Chiang Mai",
-     "city_slug": "chiang-mai",
-     "display_name": null,
-     "live": "2026-12-24"
-    },
-    {
-     "sighting_id": "08d26432-66f7-4f3e-8041-1bae4d1d6680",
-     "tree_id": "cnx_002",
-     "tree_name": "The Fig That Holds the Stones",
-     "city": "Chiang Mai",
-     "city_slug": "chiang-mai",
-     "display_name": null,
-     "live": "2026-12-25"
-    },
-    {
-     "sighting_id": "2e39c082-b2b2-42aa-a644-11eeaac5a6e8",
-     "tree_id": "cnx_002",
-     "tree_name": "The Fig That Holds the Stones",
-     "city": "Chiang Mai",
-     "city_slug": "chiang-mai",
-     "display_name": null,
-     "live": "2026-12-25"
-    }
-   ],
+   "last": "2026-12-31",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "bd5b470f-236d-4fdb-9612-21fc6952609c",
      "tree_id": "cnx_001",
      "mailed": "2026-12-24"
+    },
+    {
+     "sighting_id": "9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
+     "tree_id": "cnx_001",
+     "mailed": "2026-12-31"
+    },
+    {
+     "sighting_id": "6f185399-be6d-40af-b961-fff867b80d32",
+     "tree_id": "cnx_001",
+     "mailed": "2026-12-31"
+    },
+    {
+     "sighting_id": "08d26432-66f7-4f3e-8041-1bae4d1d6680",
+     "tree_id": "cnx_002",
+     "mailed": "2026-12-31"
+    },
+    {
+     "sighting_id": "2e39c082-b2b2-42aa-a644-11eeaac5a6e8",
+     "tree_id": "cnx_002",
+     "mailed": "2026-12-31"
     }
    ]
   },
@@ -5482,18 +5456,8 @@
    ]
   },
   "p_db04c8fdd8186832a156a36a": {
-   "last": "2026-12-24",
-   "pending": [
-    {
-     "sighting_id": "99ab4534-480b-4af8-92e3-b4cf64b3e649",
-     "tree_id": "seo_008",
-     "tree_name": "The Jogyesa Pagoda Tree",
-     "city": "Seoul",
-     "city_slug": "seoul",
-     "display_name": null,
-     "live": "2026-12-26"
-    }
-   ],
+   "last": "2026-12-31",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "79b3f5e5-1502-4aad-93bb-5034dc2e266a",
@@ -5504,31 +5468,17 @@
      "sighting_id": "c19e5fa3-fa7f-4e8c-9d63-6d06ab3c2177",
      "tree_id": "seo_006",
      "mailed": "2026-12-24"
+    },
+    {
+     "sighting_id": "99ab4534-480b-4af8-92e3-b4cf64b3e649",
+     "tree_id": "seo_008",
+     "mailed": "2026-12-31"
     }
    ]
   },
   "p_0edbcfa5571943fb75fec6af": {
-   "last": "2026-12-24",
-   "pending": [
-    {
-     "sighting_id": "0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae",
-     "tree_id": "crd_005",
-     "tree_name": "Old Man's Wood Beech, Bute Park",
-     "city": "Cardiff",
-     "city_slug": "cardiff",
-     "display_name": null,
-     "live": "2026-12-24"
-    },
-    {
-     "sighting_id": "5424ff85-cf3c-4692-ba8d-5998169b9b27",
-     "tree_id": "crd_011",
-     "tree_name": "Sunken Lawn Dawn Redwood, Bute Park",
-     "city": "Cardiff",
-     "city_slug": "cardiff",
-     "display_name": null,
-     "live": "2026-12-24"
-    }
-   ],
+   "last": "2026-12-31",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "303fdd1b-2d75-464d-9ed3-1bb4ec98644a",
@@ -5539,6 +5489,16 @@
      "sighting_id": "636ee15f-2940-46fb-902f-332b0213fe96",
      "tree_id": "crd_004",
      "mailed": "2026-12-24"
+    },
+    {
+     "sighting_id": "0e4c002c-7a8c-47fd-a0f2-b272d0b9eeae",
+     "tree_id": "crd_005",
+     "mailed": "2026-12-31"
+    },
+    {
+     "sighting_id": "5424ff85-cf3c-4692-ba8d-5998169b9b27",
+     "tree_id": "crd_011",
+     "mailed": "2026-12-31"
     }
    ]
   },
@@ -6100,19 +6060,15 @@
    ]
   },
   "p_d05c2701963f916cbfb9bb2a": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-31",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "59d12159-fd15-43ab-bb68-b499f113f726",
      "tree_id": "lwt_001",
-     "tree_name": "The Restormel Sessile Oak",
-     "city": "Lostwithiel",
-     "city_slug": "lostwithiel",
-     "display_name": null,
-     "live": "2026-12-30"
+     "mailed": "2026-12-31"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
