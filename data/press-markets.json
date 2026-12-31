@@ -397,11 +397,15 @@
    "web_30d": 1,
    "press_mails": 0,
    "press_replies": 0,
-   "last_sourced": "2026-12-28",
+   "last_sourced": "2026-12-31",
    "history": [
     {
      "date": "2026-12-12",
      "batch": "press-pl-2026-12-12"
+    },
+    {
+     "date": "2026-12-31",
+     "batch": "press-pl-2026-12-31"
     }
    ]
   },
