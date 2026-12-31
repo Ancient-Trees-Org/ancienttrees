@@ -151,7 +151,7 @@ Named person, short bio, why this exists, one verifiable external link (LinkedIn
 |---|---|
 | Title (≤60 chars) | `Press Kit: Ancient Trees` |
 | H1 | `Press` |
-| Body | One sentence on what the app is, the press kit as one download and info@ancienttrees.app → the app picture → about, in his own words from the About page, with three counts → articles by others → photographs from the kit |
+| Body | One sentence on what the app is, the press kit as one download and info@ancienttrees.app → the app picture → articles by others → photographs from the kit → about, in his own words from the About page, with three counts |
 | Schema | WebPage + BreadcrumbList |
 | Internal links | `/app`; the About page links here |
 | Hard rule | **Not one number on this page is typed by hand.** Every figure is counted from the published tree data at build time. |
