@@ -6093,28 +6093,20 @@
    ]
   },
   "p_88433d78ac3ca47bb863d4eb": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-31",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "53679ad3-9ec9-4721-a78e-6e2eac9b3f66",
      "tree_id": "chi_006",
-     "tree_name": "The Kenilworth Witness Oak",
-     "city": "Chicago",
-     "city_slug": "chicago",
-     "display_name": null,
-     "live": "2026-12-31"
+     "mailed": "2026-12-31"
     },
     {
      "sighting_id": "0a85939d-bc58-487c-b702-42c400062889",
      "tree_id": "chi_020",
-     "tree_name": "The Bitternut Hickory of Thatcher Woods",
-     "city": "Chicago",
-     "city_slug": "chicago",
-     "display_name": null,
-     "live": "2026-12-31"
+     "mailed": "2026-12-31"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
