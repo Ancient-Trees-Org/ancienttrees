@@ -1638,7 +1638,10 @@
    ],
    "updated_at": "2026-12-31T08:41:48.479242+00:00",
    "flagged": "2026-12-31T08:51:45",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the preservation order and T109 are in the story and verify_notes",
+   "closed": "2026-12-31"
   },
   "p_bd4b33911efb53e848c36cea|bmh_003": {
    "tree_id": "bmh_003",
@@ -1648,7 +1651,10 @@
    ],
    "updated_at": "2026-12-31T08:41:48.404628+00:00",
    "flagged": "2026-12-31T08:51:45",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the preservation order and T105 to T108 are in the story and verify_notes",
+   "closed": "2026-12-31"
   }
  }
 }

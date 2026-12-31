@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: nothing new waited, two note checks closed
+
+Nothing changed in the product. No reader's tree, photograph, report, edit, feedback, tip or mailed photo was waiting, and there were no copyright notices; `reader_backlog.py --unjudged` was empty at the start and at the end. The two new notes are the Westbourne reader's descriptions of the Corsican pines (bmh_003) and the Douglas fir (bmh_004). Their one fact, the preservation order of 2000 (T105 to T108, T109), is already in both stories, so both checks closed `holds` and the notes are marked read. The 12 leads in data/leads/_sightings.json that still say `lead` all carry `mine` (the owner account's own photographs from Nara, Kagoshima, Kumamoto, Fukuoka and Amersfoort). They are not reader work, and by rule no tree of our own goes up without a press appointment, so they stay as they are. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-31 Android release check: not ready yet, three stages to run again
 
 - **Klaar om te releasen: nee.** 13 of 16 stages passed, the release bundle, the random touches and every flow among them. No fault in the app was found, nothing in it was changed, nothing was uploaded.
