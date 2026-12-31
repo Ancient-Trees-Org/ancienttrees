@@ -1114,6 +1114,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bkk_008-fig-of-the-marine-department-pier.jpg": {
+   "base": "bkk_008-fig-of-the-marine-department-pier",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bnm_001-white-pine-at-the-orono-bog-boardwalk.jpg": {
    "base": "bnm_001-white-pine-at-the-orono-bog-boardwalk",
    "widths": [
@@ -2326,6 +2332,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bmh_003-corsican-pines-of-westbourne.jpg": {
+   "base": "bmh_003-corsican-pines-of-westbourne",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bmh_004-douglas-fir-of-westbourne.jpg": {
+   "base": "bmh_004-douglas-fir-of-westbourne",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bow_001-the-bowthorpe-oak.jpg": {
    "base": "bow_001-the-bowthorpe-oak",
    "widths": [
@@ -2868,6 +2886,18 @@
   },
   "https://ancienttrees.app/photos/bud_001-the-tree-of-science.jpg": {
    "base": "bud_001-the-tree-of-science",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bud_004-the-taban-mulberry.jpg": {
+   "base": "bud_004-the-taban-mulberry",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bud_009-the-plane-tree-of-dobrentei-square.jpg": {
+   "base": "bud_009-the-plane-tree-of-dobrentei-square",
    "widths": [
     500
    ]
@@ -7637,6 +7667,12 @@
   },
   "https://ancienttrees.app/photos/gro_020-the-pollarded-lindens-of-the-pepergasthuis.jpg": {
    "base": "gro_020-the-pollarded-lindens-of-the-pepergasthuis",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/grv_001-hotsboom.jpg": {
+   "base": "grv_001-hotsboom",
    "widths": [
     500
    ]
@@ -12601,6 +12637,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mel_031-cork-oak-of-brighton-town-hall.jpg": {
+   "base": "mel_031-cork-oak-of-brighton-town-hall",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_031-the-cork-oak-of-brighton-town-hall-60feefbc-x1.jpg": {
+   "base": "mel_031-the-cork-oak-of-brighton-town-hall-60feefbc-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/59/Old_Plane_Tree_Melnik_2024-03.jpg": {
    "base": "mnk_001-the-old-plane-of-melnik",
    "widths": [
@@ -13444,6 +13492,12 @@
   },
   "https://ancienttrees.app/photos/nmw_002-the-jirisan-thousand-year-pine-second.jpg": {
    "base": "nmw_002-the-jirisan-thousand-year-pine-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nan_001-bodhi-tree-of-wat-phra-that-chae-haeng.jpg": {
+   "base": "nan_001-bodhi-tree-of-wat-phra-that-chae-haeng",
    "widths": [
     500
    ]
@@ -16396,6 +16450,12 @@
     500,
     1000,
     1280
+   ]
+  },
+  "https://ancienttrees.app/photos/rot_012-the-atlas-cedar-of-heemraadspark.jpg": {
+   "base": "rot_012-the-atlas-cedar-of-heemraadspark",
+   "widths": [
+    500
    ]
   },
   "https://ancienttrees.app/photos/rot_017-the-wilhelmina-chestnut-of-noordereiland.jpg": {
@@ -20211,6 +20271,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/vie_010-the-twin-giants-of-sternwartepark.jpg": {
+   "base": "vie_010-the-twin-giants-of-sternwartepark",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/vie_016-the-pagoda-tree-of-the-stadtpark-969cecfa.jpg": {
    "base": "vie_016-the-pagoda-tree-of-the-stadtpark-969cecfa",
    "widths": [
@@ -21149,6 +21215,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a3/Wi%C5%9Bniowa_pow._strzy%C5%BCowski_zesp%C3%B3%C5%82_dworski_Drzewo_Roku_D%C4%85b_szypu%C5%82kowy_Quercus_robur.jpg": {
    "base": "wis_001-d-b-j-zef",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wvn_001-king-george-oak.jpg": {
+   "base": "wvn_001-king-george-oak",
    "widths": [
     500
    ]
