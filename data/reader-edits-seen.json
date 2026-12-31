@@ -2088,6 +2088,24 @@
     "species": "Copper Beech"
    }
   },
+  "3de582d3-7f25-4b91-b92b-52fbcd319c70": {
+   "seen_at": "2026-12-31T15:51:07",
+   "tree": "penallt/pen_001",
+   "values": {
+    "age": ">400 years old",
+    "girth_cm": null,
+    "lat": 51.792575,
+    "lng": -2.694025,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Penallt Old Church Sweet Chestnut",
+    "note": "01be81c60ff98b01",
+    "species": "Sweet Chestnut"
+   }
+  },
   "3dfeef4f-6a2a-474a-abaa-b0594c741084": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "la-lande-patry/llp_001",

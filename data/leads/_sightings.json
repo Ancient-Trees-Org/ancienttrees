@@ -28046,6 +28046,43 @@
    "seen": "2026-12-31",
    "judged": "2026-12-31",
    "published_as": "penallt/pen_001"
+  },
+  {
+   "sighting_id": "1ad54cd3-bdb6-433a-9bde-f8f2f629917c",
+   "user_id": "p_ba7c1e72d16db243f33ac193",
+   "mine": false,
+   "name": "Penallt Old Church Yew",
+   "unsure_among": null,
+   "species": "European Yew",
+   "age": "800-1000 years approx",
+   "girth_cm": 700,
+   "girth_hugs": null,
+   "note": "Set in the beautiful grounds of Penallt Old Church looking out over the Wye Valley, this almost completely hollow yew occupies a spectacular spot in an ancient landscape. It is still in excellent health, despite records showing it was damaged by a fire in 1939 which threatened both the tree and the church. The church itself is well worth a visit and is always open, with free tea and coffee for visitors - a welcome spot for a bit of lunch and a sit down mid-walk.",
+   "latitude": 51.7932888888889,
+   "longitude": -2.69435277777778,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_ba7c1e72d16db243f33ac193/1AD54CD3-BDB6-433A-9BDE-F8F2F629917C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/1ad54cd3-bdb6-433a-9bde-f8f2f629917c-extra-1.jpg",
+    "out/sightings/1ad54cd3-bdb6-433a-9bde-f8f2f629917c-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": 82,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-31"
   }
  ]
 }
