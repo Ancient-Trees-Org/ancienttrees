@@ -153,7 +153,7 @@ Named person, short bio, why this exists, one verifiable external link (LinkedIn
 | H1 | `Press` |
 | Body | One sentence on what the app is, the press kit as one download and info@ancienttrees.app → the app picture → about, with three counts → articles by others → photographs from the kit |
 | Schema | WebPage + BreadcrumbList |
-| Internal links | `/app` |
+| Internal links | `/about`, which holds the story and links back, and `/app` |
 | Hard rule | **Not one number on this page is typed by hand.** Every figure is counted from the published tree data at build time. |
 | Hard rule | First name, portrait and the project address only, as on the About page: no surname, no personal address. |
 | Hard rule | The app picture shows the app as it is now: `scripts/press_kit.py` replaces it on the page and in the kit, and `release.py` reminds. |

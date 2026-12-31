@@ -3,7 +3,7 @@
 // at Flighty, AllTrails and komoot ("doe benchmark simpel"): what the app is,
 // the press kit and an address first, then the app, about, articles, photos.
 // The kit holds the photographs he always sends a journalist himself.
-// The story is his own, from his article in Crann (October 2026).
+// His story stays on /about, and the two pages link to each other.
 // No number is typed here: they are counted at every build. The app picture
 // is replaced with scripts/press_kit.py; release.py reminds.
 import Base from "../layouts/Base.astro";
@@ -30,9 +30,8 @@ const graph = [
 </header>
 <img class="pr-hero" width="2080" height="1170" src="/assets/press/app-screens.jpg" alt="The map, a tree and a profile in the Ancient Trees app">
 <section class="pr-row"><h2>About</h2><div>
-<p>It started in Palermo. Frustrated at not finding a place to park, I ended up leaving the car on a side street, and when I got out, I was struck by the immense tree I had parked under. It was a giant fig (not that I knew the species at the time). I had felt the same in Lisbon, where work took me for several years. These trees slowly became an addition to my trips, and so I decided to build an app to find them.</p>
-<p>The app is on <a href="/app">iPhone and Android</a>. I'm not a tree expert, just a big fan, and I'm trying to share that passion.</p>
-<p class="pr-sign">Hidde, designer from the Netherlands</p>
+<p>Ancient Trees is made by Hidde, a designer from the Netherlands. <a href="/about">Read how it started</a>.</p>
+<p>The app is on <a href="/app">iPhone and Android</a>.</p>
 <dl><div><dt>Trees on the map</dt><dd>{nf(n.trees)}</dd></div><div><dt>Places</dt><dd>{nf(n.cities)}</dd></div><div><dt>Countries</dt><dd>{n.countries}</dd></div></dl>
 </div></section>
 <section class="pr-row"><h2>In the news</h2><ul class="pr-news">
@@ -66,7 +65,6 @@ const graph = [
 .pr-row:last-child{border:0;padding-bottom:0}
 .pr-row h2{font-size:22px;line-height:1.3;margin:0}
 .pr-row p{font-size:17px;line-height:1.65;color:var(--ink-mid);margin:0 0 16px;max-width:620px}
-.pr-row p.pr-sign{color:var(--ink);font-weight:500}
 .pr-row dl{display:flex;gap:56px;margin:28px 0 0}
 .pr-row dt{font-size:14px;color:var(--ink-mid)}
 .pr-row dl div{display:flex;flex-direction:column-reverse}
