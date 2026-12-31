@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Nan Bodhi tree is 15 metres round
+
+- **What changed on the site:** the Bodhi tree of Wat Phra That Chae Haeng (nan/nan_001) is now about 15 metres round, not six. The reader who added it changed the girth through Edit tree and sent the same number in a Suggest an edit (report 1000259). It is their tree, so their number goes in. Their photograph fits it: a huge buttressed base filling the platform, with a monk beside it for scale. `girth_cm` is 1500, and the story, place texts and FAQ all say about 15 metres, as a visitor measured it. No translation carries Nan. Report closed `changed`, edit taken in with `reader_edits.py --done`. No mail, since the page changing is the answer.
+- Nothing else was open: no copyright notices, queued photographs, note checks, new notes, feedback, tips or reader words. The 12 `lead` rows in _sightings.json are still our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-31 session: the apps say which language they are shown in
 
 - **From the next version on, on iPhone and Android, we can count the languages the app is used in.** Hidde asked whether every language is used and nothing could say: only phones with notifications on carry one, 59 so far. Every event now carries `app_lang`, the language the app is shown in and not the phone's own (a Swedish phone reads English and says "en"). iPhone 1.1.1 and Android build 22 do not send it.
