@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Newstead Cedar at Newstead Abbey
+
+- **What changed on the site:** a new place, Ravenshead in Nottinghamshire, with one tree: **the Newstead Cedar** (ravenshead/rvh_001), a Cedar of Lebanon in the grounds of Newstead Abbey, Lord Byron's old home, that has fallen over and kept on growing. Its long limbs bend down to the ground under one low crown. A reader sent it through the app with the photograph's own GPS, so the pin is confirmed. Both of their photographs are on the page: the whole tree from the path leads, and the view under the crown is in the gallery (same tree, by the snaking limbs over bare earth). No register entry and no age. The story keeps to the abbey's history from Wikipedia and the reader's fact, and their note becomes their own note. Access: the abbey park is open to the public. Titles are in eight languages.
+- **Baarn, tip 3342:** an app tree with a phone GPS fix and nothing else. No name, no words, and no sighting row with that id in the sightings table, so there is no photograph to judge. Verdict `lead`, filed in data/leads/baarn.json until the photograph arrives. No mail.
+- Nothing else was open: no copyright notices, reports, note checks, new notes, edits or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean. The congratulation for the cedar goes once the deploy has it in the live feed (`tree_approved.py`).
+
 ## 2026-12-31 session: Android build 23, the sign-in screen as on the iPhone
 
 - **The Android sign-in screen has the iPhone's balance** (Hidde: "de uitlijning en balans van het loginscherm op ios is beter"). The promise stood too high because the line under it left empty room behind; the tick and the terms were darker than on the iPhone; tall phones now keep the iPhone's air at top and foot. Measured beside the iPhone: every element within 5 points. A test fails when the promise leaves the middle.

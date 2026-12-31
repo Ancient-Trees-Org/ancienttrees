@@ -1,0 +1,93 @@
+{
+  "city": "Ravenshead",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Ravenshead is a village in Nottinghamshire, north of Nottingham on the edge of Sherwood Forest. Within it lies Newstead Abbey, an Augustinian priory founded about 1170 that became the ancestral home of Lord Byron and now belongs to Nottingham City Council, its house and park open to the public. In the grounds, beside a path across the lawn, grows a cedar that has fallen over and kept on growing. A reader sent it to us.",
+  "meta_description": "The Newstead Cedar, a fallen cedar still growing in the grounds of Newstead Abbey, Lord Byron's old home at Ravenshead: where it stands and what we know.",
+  "hero_tree_id": "rvh_001",
+  "oldest_tree_id": "rvh_001",
+  "trees": [
+    {
+      "id": "rvh_001",
+      "name": "The Newstead Cedar",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "location": {
+        "address": "Newstead Abbey grounds, Ravenshead, Nottinghamshire",
+        "latitude": 53.0776157997222,
+        "longitude": -1.1931566,
+        "neighbourhood": "Newstead Abbey"
+      },
+      "story": "This cedar at Newstead Abbey has fallen over and kept on growing, its long limbs bending down to the ground under one low, wide crown. It stands in the abbey's grounds by a path across the lawn. Newstead was an Augustinian priory, founded by Henry II about 1170, and from 1540 the home of the Byrons; the poet Lord Byron inherited it at ten.",
+      "how_to_recognise": "Beside the gravel path across the abbey lawn: a cedar whose leaning trunks and long snaking limbs reach down to the bare earth under one low, flat, layered crown.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Newstead_Abbey (Newstead Abbey, Ravenshead: an Augustinian priory founded by Henry II about 1170, granted to Sir John Byron in 1540, ancestral home of Lord Byron, owned by Nottingham City Council; open to the public, as is the park)",
+        "Reader's photographs, sent to Ancient Trees 2026-12-31 through the app (a392b4eb-2a2c-474f-b5b5-06429fabe415): a fallen, sprawling cedar beside a path in the grounds of Newstead Abbey"
+      ],
+      "access": "In the grounds of Newstead Abbey, whose park is open to the public. Check the abbey's opening times before you go.",
+      "found_by_reader": {
+        "sighting_id": "a392b4eb-2a2c-474f-b5b5-06429fabe415",
+        "date": "2026-12-31"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a392b4eb-2a2c-474f-b5b5-06429fabe415",
+        "moved_m": 0,
+        "date": "2026-12-31",
+        "note": "The pin marks where a reader stood to photograph this tree, a few metres in front of it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent by a reader through the app (a392b4eb-2a2c-474f-b5b5-06429fabe415), name 'Newstead Cedar', species 'Cedar of Lebanon (Cedrus libani)', no age, no girth, a note (it becomes their own note), the photograph's own GPS, taken May. Photograph viewed: a wide old cedar beside a gravel path across a park lawn, several leaning trunks and long snaking limbs reaching down to bare earth under one low, flat, layered crown, a small wooden sign post on the lawn, a walker and a dog far off at the right edge, daylight, colour, sharp. Second photograph viewed: under the crown, a short thick upright trunk with great limbs snaking out low over bare earth to the ground, rhododendron in flower and a lawn behind. The flat, layered crown fits a Cedar of Lebanon; the reader's species kept. No register entry within 100 m. Public: Wikipedia says the abbey and its park are open to the public; a gravel path runs past the tree in the photograph. 'Fallen over and kept on growing' is the reader's fact, matching the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rvh_001-the-newstead-cedar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 901,
+        "source": "contributor",
+        "contributor_user_id": "p_d49db74dd1cc77fdfaa26261",
+        "sighting_id": "a392b4eb-2a2c-474f-b5b5-06429fabe415",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-31, through the app); viewed and approved on 2026-12-31: a wide old cedar beside a gravel path across a park lawn, several leaning trunks and long snaking limbs reaching down to bare earth under one low, flat, layered crown, a small wooden sign post on the lawn, a walker and a dog far off at the right edge, daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 5,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rvh_001-the-newstead-cedar-a392b4eb-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 901,
+          "taken_month": 5,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_d49db74dd1cc77fdfaa26261",
+          "sighting_id": "a392b4eb-2a2c-474f-b5b5-06429fabe415-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Newstead Cedar at Ravenshead, a cedar that fell over and kept growing in the grounds of Newstead Abbey: where it stands and what we know.",
+  "question_answer": "In Ravenshead we map one tree: the Newstead Cedar, a Cedar of Lebanon in the grounds of Newstead Abbey, Lord Byron's ancestral home, which has fallen over and kept on growing.",
+  "question_context": "Newstead Abbey stands in Ravenshead, in Nottinghamshire, north of Nottingham. It was founded about 1170 by King Henry II as a house of Augustinian canons, one of the penances he paid after the murder of Thomas Becket. After the dissolution of the monasteries, Henry VIII granted it to Sir John Byron of Colwick on 26 May 1540, and he began turning it into a country house. Early in the eighteenth century the 4th Lord Byron landscaped the gardens extensively. The 5th Lord Byron, short of money, stripped the abbey and estate of their treasures and even their trees. In 1798 it passed to his great-nephew George Gordon Byron, aged ten, who became the poet, and whose dog Boatswain has a monument in the grounds. Byron sold it in 1818 to Thomas Wildman for 94,500 pounds. Today Nottingham City Council owns the abbey, which holds a museum of Byron's belongings and is open to the public, as is its park. In the grounds, by a gravel path across the lawn, grows a cedar that has fallen over and kept on growing.",
+  "faq": [
+    {
+      "q": "Can you visit the Newstead Cedar?",
+      "a": "Yes. It grows beside a path in the grounds of Newstead Abbey, whose park is open to the public. Check the abbey's opening times before you go."
+    },
+    {
+      "q": "What is special about the Newstead Cedar?",
+      "a": "It has fallen over and kept on growing, its long limbs bending down to the ground under one low, wide crown."
+    },
+    {
+      "q": "Who lived at Newstead Abbey?",
+      "a": "The Byron family, from 1540 until the poet Lord Byron sold it in 1818. Before that it was an Augustinian priory, founded by Henry II about 1170."
+    }
+  ]
+}
