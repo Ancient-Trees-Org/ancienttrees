@@ -2,7 +2,7 @@
   "city": "Taormina",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Taormina is a hill town on the east coast of Sicily, its old centre strung along a ridge high above the Ionian Sea, with Etna to the south. Its gardens step down the slope in terraces of balustrades and cobbled paths. A visitor sent us one of their trees: a stone pine leaning out over a terrace walk near the Scesa Bastione steps.",
+  "intro": "Taormina is a hill town on the east coast of Sicily, its old centre strung along a ridge high above the Ionian Sea, with Etna to the south. Below the main street lies its public garden, begun by Florence Trevelyan after 1890 and open to everyone. A visitor sent us one of its trees: a stone pine leaning out over a terrace walk.",
   "meta_description": "A stone pine on a garden terrace in Taormina, Sicily, sent by a visitor: where it stands and what we know about it.",
   "hero_tree_id": "tao_001",
   "oldest_tree_id": "tao_001",
@@ -12,16 +12,18 @@
       "name": "The Stone Pine over the Taormina Terrace",
       "species": "Stone Pine (Pinus pinea)",
       "location": {
-        "address": "Terraced garden by the Scesa Bastione steps, Taormina",
-        "latitude": 37.8515802823868,
-        "longitude": 15.2869307999852,
-        "neighbourhood": "Villagonia"
+        "address": "Parco Florence Trevelyan, the public garden (Villa Comunale) of Taormina",
+        "latitude": 37.85072,
+        "longitude": 15.289479,
+        "neighbourhood": "Taormina"
       },
-      "story": "A stone pine on a garden terrace in Taormina, the hill town above the Ionian Sea on the east coast of Sicily. It stands near the Scesa Bastione steps, below the old town.",
+      "story": "A stone pine on a garden terrace in Taormina, the hill town above the Ionian Sea on the east coast of Sicily. It stands in the town's public garden, which Florence Trevelyan began after 1890 and filled with plants brought in from beyond Sicily. The town took the garden over after her death, and it now carries her name, Parco Florence Trevelyan.",
       "how_to_recognise": "A single stone pine whose thick trunk leans out over a pebble-mosaic terrace path, beside a balustrade set with terracotta urns, its flat umbrella crown spread over the walk.",
-      "access": "In a terraced garden near the Scesa Bastione steps in Taormina. We do not know whether the garden is open to the public.",
+      "access": "In Parco Florence Trevelyan, Taormina's public garden; open to everyone, free of charge.",
       "verified_sources": [
-        "Sent by a visitor through the Ancient Trees app on 2026-12-20, with a photograph and a pin they placed on the map"
+        "Sent by a visitor through the Ancient Trees app on 2026-12-20, with a photograph and a pin they placed on the map",
+        "Wikipedia, Florence Trevelyan: the garden she laid out in Taormina after 1890, with imported plants, expropriated by the municipality after her death and now the public garden Parco Florence Trevelyan",
+        "The reader who added this tree, Suggest an edit and a moved pin, 2026-12-31: it stands in the public garden, open free of charge"
       ],
       "found_by_reader": {
         "sighting_id": "729869af-aecb-4eb1-8d34-423fb34676c9",
@@ -31,11 +33,11 @@
       "pin_source": {
         "kind": "reader's hand-placed pin",
         "sighting_id": "729869af-aecb-4eb1-8d34-423fb34676c9",
-        "date": "2026-12-20",
-        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+        "date": "2026-12-31",
+        "note": "Moved by the reader who added it (report 1000260), 243 m by hand onto the public garden."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (729869af-aecb-4eb1-8d34-423fb34676c9). Photograph viewed: one big stone pine from the foot of its leaning trunk up into a broad flat umbrella crown, over a pebble-mosaic terrace path with a balustrade and terracotta urns, cacti and palms beside it, the sea far below, blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Pin placed by hand; OpenStreetMap puts it on the Scesa Bastione steps, about 150 m west of the Parco Villa Comunale (Trevelyan garden), which the terrace resembles; not settled, so the access line says we do not know whether the garden is public (Hidde, 2026-12-07: unsure goes live). The reader's own figures: name 'Stone Pine', species 'Stone Pine', girth 1500 cm. That girth (15 m) is far beyond what the photograph shows for this trunk and is left off the page as a likely slip; no age given.",
+      "verify_notes": "2026-12-20 reader judge: sent by a reader through the app (729869af-aecb-4eb1-8d34-423fb34676c9). Photograph viewed: one big stone pine from the foot of its leaning trunk up into a broad flat umbrella crown, over a pebble-mosaic terrace path with a balustrade and terracotta urns, cacti and palms beside it, the sea far below, blue sky, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Pin placed by hand; OpenStreetMap puts it on the Scesa Bastione steps, about 150 m west of the Parco Villa Comunale (Trevelyan garden), which the terrace resembles; not settled, so the access line says we do not know whether the garden is public (Hidde, 2026-12-07: unsure goes live). The reader's own figures: name 'Stone Pine', species 'Stone Pine', girth 1500 cm. That girth (15 m) is far beyond what the photograph shows for this trunk and is left off the page as a likely slip; no age given. 2026-12-31 reader judge: the reader who added it moved the pin 243 m onto the public garden (report 1000260; within 300 m, taken) and corrected the description: the tree stands in the Public Garden, open free of charge (report 1000261). That garden is Parco Florence Trevelyan (Villa Comunale), which the terrace in the photograph already resembled; garden history from Wikipedia. Their edit also changed the girth from 1500 cm to 15 cm; the trunk in their photograph is plainly far thicker than 15 cm, so no girth goes on the page (doubt_info).",
       "photo": {
         "url": "https://ancienttrees.app/photos/tao_001-stone-pine-over-the-taormina-terrace.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -49,20 +51,21 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: one big stone pine from the foot of its leaning trunk up into a broad flat umbrella crown, over a pebble-mosaic terrace path with a balustrade and terracotta urns, cacti and palms beside it, the sea far below, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "location_site": "Parco Florence Trevelyan"
     }
   ],
   "question_meta": "A stone pine on a garden terrace in Taormina, Sicily, sent by a visitor: where it stands and what we know about it.",
-  "question_answer": "The Stone Pine over the Taormina Terrace stands in a terraced garden near the Scesa Bastione steps in Taormina. We do not yet know whether the garden is open to the public.",
-  "question_context": "Taormina sits on a ridge of Monte Tauro, some two hundred metres above the Ionian Sea on the east coast of Sicily, between Messina and Catania. Its old town runs along one main street, and below it the slope is cut into terraces of gardens, walls and stepped lanes that fall towards the bays of Mazzarò and Isola Bella. The Scesa Bastione is one of those stepped lanes. Near it, a visitor photographed a stone pine, Pinus pinea, the umbrella pine of the Mediterranean coast, growing beside a terrace walk paved in a pattern of pebbles, with a balustrade and terracotta urns along its edge and cacti and palms around it. Its trunk leans out over the path and its flat crown spreads above it. We do not yet know its age or girth, who planted it, or whether the garden it stands in is open to everyone. The pin was placed by hand on the map, so it marks the area rather than the trunk. If you know this garden, or find the tree, tell us and we will add what you know.",
+  "question_answer": "The Stone Pine over the Taormina Terrace stands in Parco Florence Trevelyan, Taormina's public garden, which is open to everyone free of charge.",
+  "question_context": "Taormina sits on a ridge of Monte Tauro, some two hundred metres above the Ionian Sea on the east coast of Sicily, between Messina and Catania. Its old town runs along one main street, and below it the slope is cut into terraces of gardens, walls and stepped lanes that fall towards the bays of Mazzarò and Isola Bella. One of those gardens is the town's public garden. Florence Trevelyan, an Englishwoman who settled in Taormina, laid it out after her marriage in 1890 as a private pleasure garden, brought in plants from beyond Sicily and filled it with follies of stone and brick. After her death the town took it over, and it now carries her name. On one of its terraces a visitor photographed a stone pine, Pinus pinea, the umbrella pine of the Mediterranean coast, beside a walk paved in a pattern of pebbles, with a balustrade and terracotta urns along its edge and cacti and palms around it. Its trunk leans out over the path and its flat crown spreads above it. We do not yet know its age or girth. Our pin marks the area rather than the trunk.",
   "faq": [
     {
       "q": "Where is the stone pine in Taormina?",
-      "a": "In a terraced garden near the Scesa Bastione steps, below the old town of Taormina. Our pin marks the area."
+      "a": "In Parco Florence Trevelyan, the public garden of Taormina, on a terrace walk with a balustrade. Our pin marks the area."
     },
     {
       "q": "Can I visit the stone pine in Taormina?",
-      "a": "We do not yet know whether its garden is open to the public. If you go, tell us what you find."
+      "a": "Yes. It stands in Taormina's public garden, which is open to everyone free of charge."
     },
     {
       "q": "How old is the stone pine in Taormina?",

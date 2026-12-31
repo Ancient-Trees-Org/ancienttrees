@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Taormina stone pine now stands in the public garden, on its finder's word
+
+- **The Stone Pine over the Taormina Terrace (tao_001) has a new pin, story and access line.** The reader who added it moved its pin 243 m onto Taormina's public garden and rewrote the description: the tree is in that garden, which is open to everyone and costs nothing. The page now names Parco Florence Trevelyan, adds the garden's history (begun by Florence Trevelyan after 1890, with plants she brought in; the town took it over after her death; source: Wikipedia), and its access line and FAQ now say anyone can visit free. Before, the page said we did not know whether the garden was open. The pin stays approximate because it was placed by hand. I rewrote the intro and question text to match. The pin report got the standard thank-you. The suggested edit is closed `changed` and the reader edit is marked taken in.
+- Their edit also changed the girth from 1500 cm to 15 cm. The trunk in their photograph is plainly far more than 15 cm round, so no girth goes on the page (`doubt_info`, noted in verify_notes). No mail went, because hold_reply.py has no text for a doubtful fact. Both apps read a bare "15" as metres, so they must have typed the unit.
+- Nothing else waited: no copyright notices, photographs, waiting leads, note checks, new notes, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-31 reader judge: one more Demo test upload turned away, nothing from readers
 
 - **Nothing changed in the product.** The only photograph in the queue (abc6ab57, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account, filed from the test phone's Amsterdam point 358 km from the tree. I looked at it: it is the same Japanese shrine camphor with a rope round its trunk. Rejected `wrong_subject` through sightings_publish.py. Nothing went up, no lead, no mail. For Hidde: our app tests still upload to the live database.
