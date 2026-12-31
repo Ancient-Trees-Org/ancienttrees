@@ -437,10 +437,17 @@
       "access": "Free, public canalside park (Heemraadssingel/Heemraadspark), open at any time",
       "transport": "Walkable from central Rotterdam, Nieuwe Westen district, roughly 20-25 minutes; also reachable by tram along the singel",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/rot_012-the-atlas-cedar-of-heemraadspark.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_ca47982613f3d46c8088b0c6",
+        "sighting_id": "896d33e1-09dd-48ab-8d10-a3edfb093de4",
+        "note": "Photographed by a reader and sent through the app (2026-12-31); a viewing pass approved it on 2026-12-31: The whole cedar in daylight and colour, turned upright first (it was saved lying on its side): one short trunk splitting low into wide, flat, tiered limbs of blue-green needle sprays, a broad flat-topped crown, standing alone on a lawn behind a clipped hedge with late-19th-century brick houses of the singel behind. GPS 18 m from our pin. The page has no photograph yet, so it leads. Species seen: blue-green needles in short tufts on flat tiered sprays, broad flat-topped crown on a short stout trunk: a cedar, consistent with Atlas cedar. Fits the description: a big lone conifer standing out among the lawn and broadleaves of the singel, its crown spanning most of the frame, before the brick terraces of the Heemraadssingel.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
