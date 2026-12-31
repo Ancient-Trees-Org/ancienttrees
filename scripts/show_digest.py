@@ -1034,6 +1034,15 @@ def tree_notes_html(last_look):
         place = doc.get("city") or os.path.basename(path)[:-5]
         for t in doc.get("trees") or []:
             names[t.get("id")] = "%s, %s" % (t.get("name") or t.get("id"), place)
+    # A tree taken off the map keeps its name here, never its bare id.
+    try:
+        titles = json.load(open(os.path.join(ROOT, "data", "tree-titles.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        titles = {}
+    for r in rows:
+        tid = r.get("tree_id")
+        if tid not in names and (titles.get(tid) or {}).get("en"):
+            names[tid] = "%s (no longer on the map)" % titles[tid]["en"]
     if not rows:
         return 0, None
     out = []
