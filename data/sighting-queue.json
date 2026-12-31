@@ -1,5 +1,54 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-31",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "fe539894-aa83-48aa-867e-22ac61404acc",
+   "user_id": "p_d37d42dfe9f973c4ac16c83a",
+   "tree_id": "vie_010",
+   "city_slug": "vienna",
+   "city": "Vienna",
+   "tree_name": "The Twin Giants of Sternwartepark",
+   "match": "app",
+   "distance_m": 27,
+   "mine": false,
+   "location_kind": "photo",
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "Mixed species (Ginkgo and Giant Sequoia)",
+   "recognise": "You can recognise them as a pair: a ginkgo 24 metres tall on a 2.35 metre trunk beside a giant sequoia of 27 metres whose 3.75 metre trunk leans and curves as it climbs. They stand together in the Sternwartepark.",
+   "tree_girth_cm": 375,
+   "tree_height_m": 27,
+   "story": "This ginkgo and this giant sequoia grow so close together that Vienna protected them in 2010 as one natural monument. The sequoia is the taller of the two at 27 metres. Its trunk is 3.75 metres round and leans and curves on the way up. The ginkgo was 24 metres tall and 2.35 metres round when it was surveyed, and was then thought to be about a century old.\n\nThe park takes its name from the university observatory next door. When that opened in 1879 it was the largest enclosed telescope building in the world.",
+   "name": "The Twin Giants of Sternwartepark",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-12-30",
+   "photo_path": "p_d37d42dfe9f973c4ac16c83a/FE539894-AA83-48AA-867E-22AC61404ACC.jpg",
+   "long_edge": 1600,
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 48.2331383333333,
+   "longitude": 16.3363216666667,
+   "file": "out/sightings/fe539894-aa83-48aa-867e-22ac61404acc.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 105.2,
+    "contrast": 53.1,
+    "colour": 0.25,
+    "blown": 0.0,
+    "dark": 0.0,
+    "subject": 105.2,
+    "subject_colour": 0.25
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
