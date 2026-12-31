@@ -64,6 +64,11 @@ class Network(unittest.TestCase):
     def test_no_route_is_offline(self):
         self.assertFalse(emulator_lock.has_route("RTNETLINK answers: Network is unreachable\n"))
 
+    def test_a_route_without_names_is_not_online(self):
+        assert emulator_lock.finds_names("PING ancienttrees.app (104.21.3.4) 56(84) bytes of data.\n1 packets transmitted, 0 received")
+        assert not emulator_lock.finds_names("ping: unknown host ancienttrees.app")
+        assert not emulator_lock.finds_names("")
+
     def test_a_route_out_is_online(self):
         self.assertTrue(emulator_lock.has_route("8.8.8.8 via 10.0.2.2 dev eth0 src 10.0.2.15 uid 2000\n"))
 

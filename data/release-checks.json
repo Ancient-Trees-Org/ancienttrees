@@ -4,17 +4,13 @@
   {
    "run": "2026-12-30-2331-android",
    "platform": "android",
-   "commit": "c26fa9b2b",
-   "ready": false,
-   "passed": 13,
+   "commit": "677e9af68",
+   "ready": true,
+   "passed": 16,
    "stages": 16,
-   "failed": [
-    "android-buttons",
-    "android-feed-tiles",
-    "android-other-walks"
-   ],
+   "failed": [],
    "not_run": [],
-   "finished": "2026-12-31T09:40:41"
+   "finished": "2026-12-31T11:40:31"
   },
   {
    "run": "2026-12-29-2300-ios",

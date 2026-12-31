@@ -125,6 +125,16 @@ def test_our_own_time_limit_is_said_and_never_called_a_crash():
     assert w.ended_early("OK (1 test)") == ""
 
 
+def test_a_round_that_said_nothing_is_never_a_pass():
+    """Release check of build 22, 2026-12-31: Android went down, eight rounds stayed silent, READY."""
+    assert w.system_gone("INSTRUMENTATION_ABORTED: System has crashed.\n")
+    assert w.system_gone("onError: commandError=true message=null\n")
+    assert not w.system_gone("OK (1 test)")
+    said = w.ended_early(block("X", "a", 0) + f"\n{w.NO_VERDICT}people everyButtonAnswersSignedOut\n")
+    assert "people everyButtonAnswersSignedOut" in said, said
+    assert w.ended_early("INSTRUMENTATION_ABORTED: System has crashed.\n")
+
+
 def test_a_walk_out_of_time_leaves_its_screen_and_log():
     assert isinstance(w.STUCK_DIR, pathlib.Path)  # once shadowed by the STUCK marker below it
     asked = []

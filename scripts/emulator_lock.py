@@ -76,9 +76,21 @@ def online(serial):
     try:
         r = subprocess.run([ADB, "-s", serial, "shell", "ip", "route", "get", "8.8.8.8"],
                            capture_output=True, text=True, timeout=15)
+        if not has_route(r.stdout + r.stderr):
+            return False
+        # A ROUTE IS NOT A NAME (2026-12-31): started on a hotspot, the emulator kept that
+        # hotspot's name server after the Mac moved to wifi. It had a route and found no
+        # host; seven tests of build 22 failed on it.
+        r = subprocess.run([ADB, "-s", serial, "shell", "ping", "-c", "1", "-W", "3", "ancienttrees.app"],
+                           capture_output=True, text=True, timeout=15)
     except subprocess.TimeoutExpired:
         return False
-    return has_route(r.stdout + r.stderr)
+    return finds_names(r.stdout + r.stderr)
+
+
+def finds_names(ping):
+    """The address behind the name is enough: a network that drops the ping itself is fine."""
+    return ping.lstrip().startswith("PING ")
 
 
 def comes_online(serial, seconds=60, look=online, sleep=time.sleep):

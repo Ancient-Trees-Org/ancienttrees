@@ -208,6 +208,9 @@ def keep_evidence():
         print(f"note: out of time, and nothing could be kept of it: {type(e).__name__}", flush=True)
 
 
+NO_VERDICT = "WALK_WITHOUT_VERDICT: "
+
+
 def ended_early(got):
     """Why the walk has no verdict of its own, in words; "" when it ended by itself.
     Our own time limit is never called a crash of the app."""
@@ -216,6 +219,13 @@ def ended_early(got):
         return f"{out_of_time.group(1)}: the walk ran out of its time and was stopped (no crash)"
     if "Process crashed" in got or "INSTRUMENTATION_RESULT: shortMsg" in got:
         return "the app process ended mid-walk (crash, or something stopped it)"
+    # SILENCE IS NOT A PASS (2026-12-31, build 22): Android itself went down at the 36th of
+    # 44 rounds, the last eight said nothing, and the check called the stage passed.
+    silent = re.findall(r"^" + NO_VERDICT + r"(.*)$", got, re.M)
+    if silent:
+        return "no verdict, so not passed: " + ", ".join(silent)
+    if "INSTRUMENTATION_ABORTED" in got:
+        return "Android itself went down mid-walk"
     return ""
 
 
@@ -340,7 +350,10 @@ def walked(head, which, timeout):
 
 
 def system_gone(got):
-    """`am instrument` found no activity manager to start the walk with: Android is down."""
+    """Android is down: `am instrument` found no activity manager to start the walk with, or
+    the system fell over under the walk and every one after it answers with nothing."""
+    if "INSTRUMENTATION_ABORTED: System has crashed" in got or "commandError=true message=null" in got:
+        return True
     return "startInstrumentation" in got and "null object reference" in got
 
 
@@ -416,6 +429,8 @@ def run_all(session, a):
             # what it had walked (release check of 2026-12-06: three hours, no word).
             print(f"screen {screen} {t}: {'ok' if 'OK (1 test)' in got else 'FAIL'}", flush=True)
             out += got
+            if not results(got):
+                out += f"\n{NO_VERDICT}{screen} {t}\n"
     return Out(out)
 
 
