@@ -19,7 +19,9 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Build 21 in the store, seven days, 12 phones, no crash.** All five app freezes came from three phones in the United States, probably Google's test robots; one phone in Romania had one slow start of 3.6 seconds.
 - **The freeze counter counted nonsense**: one phone in Barcelona sent ten visits frozen for 292 million years, Android's "no value". Fixed in 23, with a test.
 - **Slow photographs** (Hidde's question): our own files come in 0.15 to 0.4 seconds and stay on the phone. 282 of 4,341 page photographs still come from other sites, about a second each; zooming in fetches the original, which on Wikimedia averages 6 MB. Nothing changed.
-- Hidde said yes to sending it with a slow rollout, after this look. The release check of 23 runs first. Build 22 was never sent; 23 takes its place.
+- Hidde said yes to sending it with a slow rollout, after this look. Build 22 was never sent; 23 takes its place.
+- **The release check of 23: yes, 16 of 16, and no failed round in any log** (166 rounds). The signed file is ready; it is not at Google yet, the upload is by hand.
+- **GitHub's own Android walk went red twice on this code, each time the app's main thread standing still until time ran out, on a different test.** It stopped the same way on 30 and 31 December before this change, so it is not build 23. No real phone in the last week reported a freeze that never came back. The cause on that machine is not found.
 
 ## 2026-12-31 reader judge: the Hotsboom near Maastricht, two Budapest trees get their first photograph
 
