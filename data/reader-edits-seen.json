@@ -3649,6 +3649,23 @@
     "species": "Camphor Tree"
    }
   },
+  "60feefbc-8458-43ef-9e6f-1d0e164fb394": {
+   "seen_at": "2026-12-31T02:41:27",
+   "tree": "melbourne/mel_031",
+   "values": {
+    "age": "140",
+    "girth_cm": 200,
+    "lat": -37.913595,
+    "lng": 144.998294,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Cork Oak in Brighton",
+    "note": "5d745f1bc78de77e",
+    "species": "Cork Oak"
+   }
+  },
   "612dba2e-2227-4ca5-87fd-41f581f70f79": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "esrum/esr_001",
