@@ -5493,6 +5493,16 @@
         "Old Man's Wood Beech, Bute Park"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_d93970960448b4b419fbff19",
+      "place_slug": "nan",
+      "place_name": "Nan",
+      "date": "2026-12-31",
+      "trees": [
+        "The Bodhi Tree of Wat Phra That Chae Haeng"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
