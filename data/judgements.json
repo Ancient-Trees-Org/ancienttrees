@@ -513,6 +513,34 @@
    "agreed": null
   },
   {
+   "id": "lead:3de582d3-7f25-4b91-b92b-52fbcd319c70",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Penallt Old Church Sweet Chestnut",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_ba7c1e72d16db243f33ac193/3DE582D3-7F25-4B91-B92B-52FBCD319C70.jpg",
+   "reader_note": "This ancient Sweet Chestnut sits a few yards from the Lych Gate of Penallt Old Church, a beautiful building with fantastic views across the Wye Valley. It has a fantastically gnarled and hollowed out maiden trunk with new growth evident from the base and cente. Although visiting in Winter, the tree is clearly still in good health judging by the leaf litter and chestnut cases on the ground around it.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Three photographs viewed: a huge hollow, burred sweet chestnut trunk with a bare winter crown on the open bank by the lane at the lych gate of Penallt Old Church, a red telephone box beside it. Plainly special and public. Live as penallt/pen_001, approximate pin, the whole view without people leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",

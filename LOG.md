@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the old sweet chestnut at Penallt Old Church is live
+
+- **New on the map: The Sweet Chestnut of Penallt Old Church (penallt/pen_001), a new one-tree place in Monmouthshire above the Wye Valley.** A reader sent it through the app with three photographs: a huge hollow, burred trunk on the open bank by the lane at the church's lych gate, with a red telephone box and a footpath sign beside it. It is more than 400 years old by the reader's estimate. No register lists it, and no web source names this tree. The church facts come from Wikipedia and the Cadw listing (Grade I, late 13th or early 14th century, the porch dated 1539). The pin is approximate, because the app did not record how the point was made. It lies about 30 m from the listed lychgate, which fits what the reader wrote.
+- All three photographs are on the page. The whole view from the lane, with nobody in it, leads; the trunk-blind agent also said yes to it. The reader's first photograph has a walker at its edge and is in the gallery. All three are filed as bare winter shots. Titles are in the eight app languages, and the place's intro, question texts and FAQ are written. The reader's typed note becomes their own note when reader_text_notes.py runs. The congratulation mail goes after the deploy.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, new notes or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-31 reader judge: first photographs for two Chicago trees, the Kenilworth Witness Oak seen alive again
 
 - **The Kenilworth Witness Oak (chicago/chi_006) has its first photograph, and it shows the oak standing on 2026-12-26.** The page used to say the oak had not been reported alive since 2014. The reader's photograph shows the whole bur oak on the parkway strip at a Kenilworth Avenue corner, with a school across the road. The story now says a visitor photographed it standing in December 2026, and the recognition line no longer says "go expecting an oak and not a guarantee". The pin stays approximate, because the app sent back our own pin rather than a GPS fix.

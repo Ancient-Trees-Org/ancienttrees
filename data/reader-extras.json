@@ -1560,6 +1560,33 @@
    },
    "tree": "copenhagen/cop_054"
   },
+  "3de582d3-7f25-4b91-b92b-52fbcd319c70": {
+   "extras": {
+    "1": {
+     "date": "2026-12-31",
+     "file": "pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-31",
+     "file": "pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "two round knot holes side by side on the burred trunk",
+     "in_new": "middle of the frame, low on the trunk",
+     "in_old": "middle of the trunk, below the fork"
+    },
+    "2": {
+     "feature": "the long pale stem leaning out to the left from the foot of the hollow burred trunk",
+     "in_new": "left of the trunk, rising to the top left corner",
+     "in_old": "left edge, rising from the base to the upper left"
+    }
+   },
+   "tree": "penallt/pen_001"
+  },
   "3dfeef4f-6a2a-474a-abaa-b0594c741084": {
    "extras": {
     "1": {
@@ -7367,6 +7394,43 @@
    },
    "tree": "mandrem/mdm_001"
   },
+  "f0f0f0f0-0000-4000-8000-000000003345": {
+   "extras": {
+    "1": {
+     "date": "2026-12-31",
+     "file": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-31",
+     "file": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-31",
+     "file": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the two big stems with scaly grey bark forking from one base",
+     "in_new": "the two trunk bases left and right, the lodge between them",
+     "in_old": "the two pale scaly stems rising left and right"
+    },
+    "2": {
+     "feature": "several long stems with scaly bark spreading in a fan from one base",
+     "in_new": "the stems fanning out over the deck",
+     "in_old": "the long stems leaning out left and rising right"
+    },
+    "3": {
+     "feature": "the tall pale stems with scaly bark and a gnarled fork low down",
+     "in_new": "the stems rising in the middle, the gnarled fork bottom right",
+     "in_old": "the pale scaly stems rising from bottom right"
+    }
+   },
+   "tree": "wellington-somerset/wsm_006"
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "extras": {
     "1": {
@@ -8125,43 +8189,6 @@
     }
    },
    "tree": "balmerino/blm_001"
-  },
-  "f0f0f0f0-0000-4000-8000-000000003345": {
-   "extras": {
-    "1": {
-     "date": "2026-12-31",
-     "file": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x1.jpg",
-     "verdict": "published"
-    },
-    "2": {
-     "date": "2026-12-31",
-     "file": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x2.jpg",
-     "verdict": "published"
-    },
-    "3": {
-     "date": "2026-12-31",
-     "file": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x3.jpg",
-     "verdict": "published"
-    }
-   },
-   "same": {
-    "1": {
-     "feature": "the two big stems with scaly grey bark forking from one base",
-     "in_new": "the two trunk bases left and right, the lodge between them",
-     "in_old": "the two pale scaly stems rising left and right"
-    },
-    "2": {
-     "feature": "several long stems with scaly bark spreading in a fan from one base",
-     "in_new": "the stems fanning out over the deck",
-     "in_old": "the long stems leaning out left and rising right"
-    },
-    "3": {
-     "feature": "the tall pale stems with scaly bark and a gnarled fork low down",
-     "in_new": "the stems rising in the middle, the gnarled fork bottom right",
-     "in_old": "the pale scaly stems rising from bottom right"
-    }
-   },
-   "tree": "wellington-somerset/wsm_006"
   }
  }
 }

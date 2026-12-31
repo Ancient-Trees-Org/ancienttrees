@@ -1,0 +1,122 @@
+{
+  "city": "Penallt",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Penallt is a scattered village on the hills above the River Wye, just south of Monmouth on the Welsh side of the border. Its medieval church stands on its own about a mile north of the village, with wide views over the valley. A few steps from the churchyard's lych gate grows an old sweet chestnut with a hollow, gnarled trunk, more than 400 years old by a visitor's estimate.",
+  "meta_description": "The old sweet chestnut by the lych gate of Penallt Old Church above the Wye Valley in Monmouthshire: where it stands and what we know.",
+  "question_meta": "Penallt's oldest mapped tree is the hollow sweet chestnut by the lych gate of Penallt Old Church, over 400 years old by a visitor's estimate.",
+  "question_answer": "Penallt's oldest mapped tree is the Sweet Chestnut (Castanea sativa) a few steps from the lych gate of Penallt Old Church, above the Wye Valley near Monmouth. Its trunk is hollow and gnarled, and a visitor puts it at more than 400 years old. No written source gives it an age.",
+  "question_context": "Penallt lies on the high ground west of the River Wye, a few kilometres south of Monmouth, in a parish of scattered farms and lanes rather than one village street. Its old church stands on its own about a mile north of the present village. The building dates from the late 13th or early 14th century, the base of its tower is older still, and the porch carries the date 1539; nobody knows to whom it was first dedicated. It has been Grade I listed since 1953. The lychgate and stile at the south side of the churchyard are listed too, and so is a stone mounting block outside, cut from the local conglomerate that Penallt once quarried for millstones. The sweet chestnut grows on the bank by the lane, a few steps from the lych gate, with a red telephone box and a footpath sign beside it. Its trunk is hollow and deeply gnarled, with new stems rising from the base, and in winter its husks and leaves cover the ground. A visitor who photographed it in December 2026 puts it at more than 400 years old. Footpaths run from the church down towards the river.",
+  "hero_tree_id": "pen_001",
+  "oldest_tree_id": "pen_001",
+  "faq": [
+    {
+      "q": "How old is the Penallt chestnut?",
+      "a": "More than 400 years, by the estimate of a visitor who photographed it. No written source gives it an age."
+    },
+    {
+      "q": "Where exactly does it stand?",
+      "a": "On the bank beside the lane, a few steps from the lych gate of Penallt Old Church, next to a red telephone box."
+    },
+    {
+      "q": "Can you visit for free?",
+      "a": "Yes. It stands on open ground by the lane outside the churchyard."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pen_001",
+      "name": "The Sweet Chestnut of Penallt Old Church",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "more than 400 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "By the lych gate of Penallt Old Church, Penallt, Monmouthshire",
+        "latitude": 51.7925753834555,
+        "longitude": -2.69402534076089,
+        "neighbourhood": "Penallt"
+      },
+      "story": "This sweet chestnut stands a few steps from the lych gate of Penallt Old Church, high above the Wye Valley near Monmouth. Its trunk is hollow and deeply gnarled, and new stems grow from its base. It is more than 400 years old, by a visitor's estimate.\n\nThe church dates from the late 13th or early 14th century and is Grade I listed. Its porch carries the date 1539.",
+      "how_to_recognise": "A huge hollow chestnut trunk on the bank beside the lane by the church's lych gate, with a red telephone box and a footpath sign just past it.",
+      "access": "Free. On the bank beside the lane at the lych gate of Penallt Old Church, open ground.",
+      "verified_sources": [
+        "Sent by a reader through the Ancient Trees app on 2026-12-31 (sighting 3de582d3-7f25-4b91-b92b-52fbcd319c70), with three photographs of the tree.",
+        "https://en.wikipedia.org/wiki/Penallt_Old_Church (the church: late 13th or early 14th century, porch dated 1539, Grade I listed 19 November 1953)",
+        "https://britishlistedbuildings.co.uk/300024928-lychgate-and-stile-to-the-churchyard-of-penallt-old-church-st-marys-trellech-united (Cadw, Grade II: the lychgate and stile on the south side of the churchyard, about 51.7928 N)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "3de582d3-7f25-4b91-b92b-52fbcd319c70",
+        "date": "2026-12-31"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "3de582d3-7f25-4b91-b92b-52fbcd319c70",
+        "date": "2026-12-31",
+        "note": "The app did not record how this point was made, so it is treated as a placed pin, not a GPS fix. It lies about 30 m from the listed lychgate, which fits the reader's 'a few yards from the Lych Gate'."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent through the app (3de582d3-7f25-4b91-b92b-52fbcd319c70), three photographs, all viewed. First (now in the gallery): the whole hollow, gnarled chestnut trunk from the bank, bare winter crown above, chestnut leaves on the ground, a stone cottage and a parked van behind, a walker at the left edge, overcast daylight, colour. Further 1: looking up the hollow trunk into the crown, people at both edges. Further 2 (the lead since 2026-12-31, no people, blind look agreed): the whole tree from the lane, a red K6 telephone box, a 'Footpath' fingerpost and a field gate beside it, the valley behind; a paper notice hangs on a stem, unreadable. Species from the bark spiralling up the stems and the chestnut leaves and husks on the ground, as the reader named it. The reader's own figures: name 'Penallt Old Church Sweet Chestnut', age '>400 years old', no girth. No register entry within 100 m and no source naming this tree found (web search 2026-12-31); it ships as a reader's tree under the closed list. Public: the photographs show it on the open bank by the lane.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x2.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_ba7c1e72d16db243f33ac193",
+        "sighting_id": "3de582d3-7f25-4b91-b92b-52fbcd319c70-extra-2",
+        "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-31",
+          "why": "the whole tree from the lane without people, in one reader's send; the old lead has a walker at its edge"
+        },
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/pen_001-sweet-chestnut-of-penallt-old-church.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_ba7c1e72d16db243f33ac193",
+          "sighting_id": "3de582d3-7f25-4b91-b92b-52fbcd319c70",
+          "people_shown": true,
+          "sign_subject": false,
+          "tree_small": false,
+          "season_seen": "bare",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-31, through the app); viewed and approved on 2026-12-31: the whole hollow, gnarled chestnut trunk from the bank, bare winter crown above, chestnut leaves on the ground, a stone cottage and a parked van behind, a walker at the left edge, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_ba7c1e72d16db243f33ac193",
+          "sighting_id": "3de582d3-7f25-4b91-b92b-52fbcd319c70-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare",
+          "people_shown": true
+        }
+      ]
+    }
+  ]
+}
