@@ -15716,6 +15716,12 @@
    "tree_id": "rvh_001",
    "city_slug": "ravenshead",
    "pin_checked": "2026-12-31"
+  },
+  "abc6ab57-4048-43a6-a8a5-ecf9c4fccf51": {
+   "outcome": "rejected",
+   "date": "2026-12-31",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: one more 'Demo' upload from our own UI-test account (mine), sent from the test phone's Amsterdam point 358 km from the Totteridge Yew. Photograph viewed: a great camphor with a shimenawa rope round its trunk behind a wooden fence, a small shrine hut and sake barrels at its foot, a Jap"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: one more Demo test upload turned away, nothing from readers
+
+- **Nothing changed in the product.** The only photograph in the queue (abc6ab57, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account, filed from the test phone's Amsterdam point 358 km from the tree. I looked at it: it is the same Japanese shrine camphor with a rope round its trunk. Rejected `wrong_subject` through sightings_publish.py. Nothing went up, no lead, no mail. For Hidde: our app tests still upload to the live database.
+- One new note, on the Newstead Cedar (rvh_001), came from the reader who added it and says it fell over and still grows. The page already says that. Nothing hidden, marked read.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, tips, mailed photos or readers' words. The 12 open leads in _sightings.json are still all our own account's and stay leads. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-31 session: a long ticket text folds, on the website and both apps
 
 - **The blue "You need a ticket to see this tree" block now shows two lines and Read more** (Hidde: the text is "soms echt mega lang"). It held up to 714 characters, half of the 458 ticketed trees over 200, and was the one access text that never folded. On a phone General Sherman's went from 274 to 39 pixels. The full text stays in the page. The website has it at the next deploy, iPhone and Android with their next version. qa's `check_the_story_folds_alike` holds all three.
