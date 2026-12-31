@@ -1664,7 +1664,10 @@
    ],
    "updated_at": "2026-12-31T16:18:03.791317+00:00",
    "flagged": "2026-12-31T16:19:55",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "planter already on the page as a visitor's word; the visitor's 33 m height now stands beside the register's 30 m in the story",
+   "closed": "2026-12-31"
   }
  }
 }

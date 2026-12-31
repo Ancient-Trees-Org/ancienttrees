@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Cavallermaggiore cypress's story gives the visitor's height too
+
+- **The Bald Cypress of Cavallermaggiore (cav_001): the story now gives the visitor's 33 m beside the register's 30 m.** The note from the reader who added it gave the height and named Sobrero as the planter. The planter was already on the page as a visitor's word. `height_m` stays at the register's figure. The note check is closed `fixed`, with no answer under the note because nothing on the page was wrong.
+- Three new notes read: that cypress note, and the Penallt reader's descriptions of the yew (pen_002) and the sweet chestnut (pen_001). Penallt has no ambassador, so those descriptions stay notes. None was hidden, and all three are marked read.
+- A quiet run otherwise, with nothing new to put live. There were no copyright notices, queued photographs, reports, reader edits, feedback, tips, mailed photos or readers' words. The 12 `lead` rows in _sightings.json are still our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-31 reader judge: the bald cypress of Cavallermaggiore is live, a new place in Piedmont
 
 - **New on the map: The Bald Cypress of Cavallermaggiore (cavallermaggiore/cav_001), a new one-tree place south of Turin.** A reader sent it through the app with four photographs. It is a 30 m bald cypress in rust-red autumn needles among old brick farm buildings, with its trunk splitting low into fluted stems. It is the national register's cipresso calvo (MASAF 04/C376/CN/01, Via del Santuario 19: 490 cm round, 30 m tall, 100 to 200 years by Piedmont's list, protected also for its history). The pin is on the register's coordinate, 69 m from the reader's hand-placed pin, and stays approximate. The reader says Ascanio Sobrero, who first made nitroglycerin, planted it. No source found names the planter, so the story gives that as a visitor's word; that the town was his summer home is sourced (visitcuneese.it). Piedmont lists the tree as privately owned. The photographs show an open courtyard with cars and people, but we cannot tell whether anyone may walk in, so it went live with an honest access line, as the rules say.
