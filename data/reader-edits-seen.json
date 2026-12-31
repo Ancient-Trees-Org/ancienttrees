@@ -8283,6 +8283,22 @@
     "species": null
    }
   },
+  "d6809b1b-f1d9-41e9-b88a-0b31f2c8e6ef": {
+   "seen_at": "2026-12-31T09:02:46",
+   "tree": "bournemouth/bmh_004",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.721574,
+    "lng": -1.899084,
+    "months": [
+     3
+    ],
+    "name": "Douglas Fir in Bournemouth",
+    "note": "6205e4a92089e15d",
+    "species": "Douglas Fir"
+   }
+  },
   "d6b4bd27-55e7-490d-b510-39b208fca0b2": {
    "seen_at": "2026-12-28T23:04:16",
    "tree": "praesto/pst_001",
@@ -10451,6 +10467,22 @@
     "name": "Willow Oak",
     "note": null,
     "species": "Willow Oak"
+   }
+  },
+  "fbba6c29-6b7c-4475-9ab0-0a703e4ecdf0": {
+   "seen_at": "2026-12-31T09:02:46",
+   "tree": "bournemouth/bmh_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.721484,
+    "lng": -1.8989,
+    "months": [
+     7
+    ],
+    "name": "The Hidden Corsican Grove of Westbourne",
+    "note": "1843429805ec16b3",
+    "species": "Corsican Pine"
    }
   },
   "fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6": {

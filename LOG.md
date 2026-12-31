@@ -13,6 +13,22 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 session: a new press page
+
+- **ancienttrees.app/press is new**: what the app is in one sentence, the press kit as one download, info@ancienttrees.app, the app in a picture, four articles and four photographs. The long stories about species and the old screenshots are gone. Looked at first: Flighty, AllTrails, komoot.
+- **It stays up to date**: the counts are made at every build; the app picture is replaced with `scripts/press_kit.py`, and `release.py` and RELEASE_CHECKLIST.md remind.
+- **The kit** holds the photographs Hidde always sends journalists, without the one with his son.
+- **A wrong claim corrected**: the collection on trees from elsewhere said four in ten old trees in European cities are not European. Our own count makes it a quarter. The number and "mostly" are out of its title and introduction; its address is unchanged.
+
+## 2026-12-31 reader judge: the Rotterdam Atlas cedar gets its first photograph
+
+- **The Atlas Cedar of Heemraadspark** (rotterdam/rot_012) now has a reader's photograph as its lead, the first on the page. It shows the whole cedar: one short trunk, wide flat tiered limbs of blue-green needles and a broad flat crown, alone on a lawn behind a clipped hedge with the singel's brick terraces behind. The photograph's GPS is 18 m from our pin. The file had been saved lying on its side with no orientation tag, so it was turned upright first (`photo_checks.py --turn ... 270`), and the published file was checked upright. There was nothing on the page to compare it with, so no blind look ran. It is evergreen, so it has no `season_seen`. It was applied without `--send` by mistake: the Supabase status was then written and the "your photo is live" mail queued through the script's own `mark_status()` and `queue_mail()`, and the normal flush sends it.
+- Empty this run: copyright notices, reports, note checks, readers' edits, new notes, feedback, tips, further photographs and readers' words. The 12 `lead` rows in _sightings.json are still our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-31 reader judge: nothing new waited, two note checks closed
+
+Nothing changed in the product. No reader's tree, photograph, report, edit, feedback, tip or mailed photo was waiting, and there were no copyright notices; `reader_backlog.py --unjudged` was empty at the start and at the end. The two new notes are the Westbourne reader's descriptions of the Corsican pines (bmh_003) and the Douglas fir (bmh_004). Their one fact, the preservation order of 2000 (T105 to T108, T109), is already in both stories, so both checks closed `holds` and the notes are marked read. The 12 leads in data/leads/_sightings.json that still say `lead` all carry `mine` (the owner account's own photographs from Nara, Kagoshima, Kumamoto, Fukuoka and Amersfoort). They are not reader work, and by rule no tree of our own goes up without a press appointment, so they stay as they are. qa source, preflight and i18ncheck are clean.
+
 ## 2026-12-31 Android release check: not ready yet, three stages to run again
 
 - **Klaar om te releasen: nee.** 13 of 16 stages passed, the release bundle, the random touches and every flow among them. No fault in the app was found, nothing in it was changed, nothing was uploaded.
@@ -23,7 +39,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-31 session: the Corsican pines and the Douglas fir of Westbourne live, on Hidde's word
 
 - **Two new pages in Bournemouth**: "The Corsican Pines of Westbourne" (bmh_003) and "The Douglas Fir of Westbourne" (bmh_004), from the reader who sent the yew and the monkey puzzle. They were held as `not_special`; Hidde overruled that, because the reader says they can be seen from the driveway. The access line says they stand on private grounds. Pins approximate, placed by hand. The preservation order in the stories is the reader's own finding and was not looked up.
-- **The digest hides itself when numbers are missing.** The database refused our key for a few minutes this morning, and the page was rebuilt without accounts, photographs and notes while still called up to date. It now stays hidden and tries again (digest_state.holes, with a test). A note on a tree that left the map shows its name instead of its id.
+- **The digest hides itself when numbers are missing.** A mail run on the Mac started the rebuild with an old, dead database key from the mail settings, so the page lost accounts, photographs and notes while still called up to date. The build now always takes the key from its own file. It now stays hidden and tries again (digest_state.holes, with a test). A note on a tree that left the map shows its name instead of its id.
 
 ## 2026-12-31 session: the country link comes up under a tall photograph too
 

@@ -205,6 +205,10 @@ want it to.
 
 ### Every build (Hidde, 2026-11-08)
 
+**The app picture on /press** (Hidde, 2026-12-31): when the map, a tree page or
+the profile looks different from it, on iPhone or Android, remake it and run
+`python3 scripts/press_kit.py <picture>`.
+
 Written after a professional tester's read of our process: the machine walks
 are wide, and still a dead ambassador seat reached his phone on build 40. Two
 habits every app team keeps, both cheap. `release.py` prints them after every

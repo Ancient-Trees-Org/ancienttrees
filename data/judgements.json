@@ -171,6 +171,28 @@
    ]
   },
   {
+   "id": "sight:896d33e1-09dd-48ab-8d10-a3edfb093de4",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Atlas Cedar of Heemraadspark",
+   "city": "Rotterdam",
+   "species": "Atlas Cedar (Cedrus atlantica)",
+   "photo": "out/sightings/896d33e1-09dd-48ab-8d10-a3edfb093de4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 18,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Atlas Cedar (Cedrus atlantica)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Atlas cedar in daylight, turned upright first; GPS 18 m from our pin, first photograph on the page, now its lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",

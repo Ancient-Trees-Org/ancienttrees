@@ -1324,9 +1324,22 @@ def compose(md, star_html, last_look):
     return "\n".join(out)
 
 
+def own_key():
+    """The database key from its own file, never one a caller left behind. A
+    mail run starts this build with the mail settings loaded, and those held a
+    dead key: twice on 2026-12-31 the page lost its numbers after a mail went."""
+    import inbox
+    if os.path.exists(inbox.ENV_FILE):
+        os.environ.pop("SUPABASE_SERVICE_KEY", None)
+        key = inbox.load_key()
+        if key:
+            os.environ["SUPABASE_SERVICE_KEY"] = key
+
+
 def main():
     if "--seen" in sys.argv:
         return mark_seen()
+    own_key()
     os.makedirs(OUT, exist_ok=True)
     import digest_state
     import subprocess

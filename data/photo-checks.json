@@ -304,6 +304,13 @@
    "photo": "vre_002-the-oak-avenue-of-via-lame-mail-x9",
    "why": "Looked at full size (2200 pixels): mist and low sun between the oaks; the walker's coat, the bark and the twigs are drawn clearly, so it is soft by nature and not blurred",
    "date": "2026-12-30"
+  },
+  {
+   "rule": "turn",
+   "photo": "896d33e1-09dd-48ab-8d10-a3edfb093de4",
+   "why": "lawn and hedge along the left edge, sky on the right: the ground belongs at the bottom",
+   "date": "2026-12-31",
+   "clockwise": 270
   }
  ]
 }
