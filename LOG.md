@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 night shift (Mac): nothing fixed, one iPhone test still red
+
+- This run did nothing useful for the product. It started at 06:32 instead of 03:00, and the release check held the Mac until 07:00, so no simulator work and no button walk was done.
+- **Still red: `SignedOutWalk.testNoteAsks`** on the iPhone SE with iOS 18 (ios.yml run 52854863806, 597 passed, 1 failed). Tapping "Write a note" signed out did not open the sign-in sheet. Whether the app or the test's tap is wrong is not known; next step is to reproduce it on an iOS 18 SE simulator.
+- Android's three newest runs are green, the evening list was empty, and the weekly review has no open warning in its newest entry.
+
 ## 2026-12-31 reader judge: a second Talat Noi fig live in Bangkok, a willow renamed by its reader
 
 - **The Fig of the Marine Department Pier** (bangkok/bkk_008): sent from the app by the same reader who gave us the Cloth-Wrapped Fig (bkk_007) two days ago. The photograph shows a wide old fig whose great limbs fan out low from a short trunk, cloth offerings at its base, a stone balustrade round it, in the Marine Department's forecourt by the N4 pier. The pin comes from the photograph's own GPS and is confirmed. It stands 159 m from bkk_007, but the setting is plainly different, so it is a separate tree. Species stays as the genus (Ficus). A woman stands at the edge of the frame (`people_shown`), but it is the only photograph, so it leads. Their second photograph is a QR sign at a shrine about 50 m off. It says nothing about the tree, so it stays off the page (`no_tree`). The intake had also queued that same sign picture twice for bkk_007. Both were rejected (`wrong_subject`, one also a duplicate): they show no tree. The congratulation mail goes through tree_approved.py once the page is live.
