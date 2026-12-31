@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 session: the numbers on a profile, twice as wide on a computer
+
+- **The window that opens from the counts on a profile** (Leaderboards, most popular contribution, countries, oldest trees, species) is 760 wide on a computer instead of 384, with larger type and pictures, the two leaderboards side by side and six species in a row. Hidde: "een beetje klein, prima voor mobiel". Phones and both apps are unchanged. Looked at on the live page at 1440, 1280 and 375, with one country and with twelve.
+
 ## 2026-12-31 reader judge: one photograph, nothing went live
 
 - **Nothing changed on the site.** One photograph was waiting. It was sent for the Turkish hazel of Square Maurice-Gardette in Paris (par_024, which has no photograph yet), but it shows a London plane, taken from an upper window over the square. I filed it as `other_tree` and judged it as a new tree: held `not_special`. It is an ordinary square plane, it is in no register, and the sender meant the hazel. That is a judgement call, so it shows on Hidde's inspect page. No mail goes for this hold.
