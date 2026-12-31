@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 session: a new press page
+
+- **ancienttrees.app/press is new**: what the app is in one sentence, the press kit as one download, info@ancienttrees.app, the app in a picture, four articles and four photographs. The long stories about species and the old screenshots are gone. Looked at first: Flighty, AllTrails, komoot.
+- **It stays up to date**: the counts are made at every build; the app picture is replaced with `scripts/press_kit.py`, and `release.py` and RELEASE_CHECKLIST.md remind.
+- **The kit** holds the photographs Hidde always sends journalists, without the one with his son.
+- **A wrong claim corrected**: the collection on trees from elsewhere said four in ten old trees in European cities are not European. Our own count makes it a quarter. The number and "mostly" are out of its title and introduction; its address is unchanged.
+
 ## 2026-12-31 reader judge: the Rotterdam Atlas cedar gets its first photograph
 
 - **The Atlas Cedar of Heemraadspark** (rotterdam/rot_012) now has a reader's photograph as its lead, the first on the page. It shows the whole cedar: one short trunk, wide flat tiered limbs of blue-green needles and a broad flat crown, alone on a lawn behind a clipped hedge with the singel's brick terraces behind. The photograph's GPS is 18 m from our pin. The file had been saved lying on its side with no orientation tag, so it was turned upright first (`photo_checks.py --turn ... 270`), and the published file was checked upright. There was nothing on the page to compare it with, so no blind look ran. It is evergreen, so it has no `season_seen`. It was applied without `--send` by mistake: the Supabase status was then written and the "your photo is live" mail queued through the script's own `mark_status()` and `queue_mail()`, and the normal flush sends it.

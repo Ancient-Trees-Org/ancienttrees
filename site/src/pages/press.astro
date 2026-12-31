@@ -1,64 +1,93 @@
 ---
-// Contract I — Press page. Approved by Hidde 2026-08-08 ("pers pagina is
-// prima"). No personal name and no contact address, per the v1.4 privacy
-// ruling: the contact route is the same form the privacy page uses.
-// Ported from build_press_page(), build_site.py:4588-4637.
+// Contract I: the press page, blueprint v1.32. Hidde, 2026-12-31, after a look
+// at Flighty, AllTrails and komoot ("doe benchmark simpel"): what the app is,
+// the press kit and an address first, then the app, about, articles, photos.
+// The kit holds the photographs he always sends a journalist himself.
+// The story is his own, from his article in Crann (October 2026).
+// No number is typed here: they are counted at every build. The app picture
+// is replaced with scripts/press_kit.py; release.py reminds.
 import Base from "../layouts/Base.astro";
-import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
-import { submitLink } from "../lib/tree-copy";
 import { pressNumbers, nf } from "../lib/press";
-import { getCollection } from "astro:content";
-import { cityIsRenderable } from "../lib/trees";
-import { collectionHasPage } from "../lib/collection-rank";
-
-// A list is linked while it has a page (the Google cut, 2026-12-24).
-const webCities = new Map((await getCollection("cities")).filter(cityIsRenderable).map((c) => [c.id, c]));
-const listed = new Set((await getCollection("collectionPages"))
-  .filter((c) => c.data.status !== "needs_curation" && collectionHasPage(c, webCities)).map((c) => c.data.slug));
-const hasPage = (slug: string) => listed.has(slug);
 
 const n = pressNumbers();
 const canonical = `${BASE_URL}/press`;
 const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Press", null]];
-
-const description = `${n.nn_pct}% of the ancient trees we map in Europe's cities are not European species. The numbers, the angles, and the caveats.`;
+const description = "Download the Ancient Trees press kit: photos, app screens and logos, with a short introduction to the app and an address for questions.";
 
 const graph = [
   ...SITE_SCHEMA,
   breadcrumbSchema(crumbItems, canonical),
-  {
-    "@type": "WebPage",
-    name: "Press and data",
-    description: `${n.nn_pct} percent of the ancient trees we map in European cities are not European species.`,
-    url: canonical,
-  },
+  { "@type": "WebPage", name: "Press", description, url: canonical },
 ];
 ---
-<Base title="Press and Data: Ancient Trees" description={description} canonical={canonical} headExtra={ldScript(graph)}>
-<main class="content-page">
-  <Breadcrumbs items={crumbItems} />
-  <h1>Press and data</h1>
-  <p class="lede">Four in ten of the ancient trees we map in European cities are not European species: {n.nn} of {n.eu_trees}, across {n.nn_cities} of {n.eu_cities} cities. The most common of the lot is a tree that exists nowhere in the wild.</p>
-  <div class="prose-block">
-    <p>Ancient Trees maps the oldest and most remarkable trees of the world's cities, one tree at a time, with sources recorded per tree. {nf(n.trees)} trees in {n.cities} cities across {n.countries} countries so far, {n.species} distinct species, {n.sourced} of them carrying their sources on the page.</p>
-
-    <h2>Stories from the data</h2>
-    <p><strong>August 2026: Europe's oldest city trees are mostly immigrants.</strong> {n.nn} of the {n.eu_trees} trees we map in European cities are species that are not native to Europe, and the commonest of all, the London plane ({n.plane} trees in {n.plane_cities} cities), exists nowhere in the wild. The individual arrivals carry the story: an ombu in Seville said to have come back with Christopher Columbus's son around 1529, Paris's oldest tree grown from seed posted out of the Appalachians in 1601, a London mulberry left over from a royal silk scheme that failed because silkworms will not eat black mulberry leaves.{hasPage("europes-oldest-trees-are-immigrants") && <Fragment> <a href="/collections/europes-oldest-trees-are-immigrants">The full list</a>.</Fragment>}</p>
-    <p><strong>August 2026: which European city gives a tree lover the best single afternoon?</strong> Measured by how many remarkable trees stand within one walk of each other, not by how many a city has.{hasPage("europes-best-tree-city-trips") && <Fragment> <a href="/collections/europes-best-tree-city-trips">The ranking</a>.</Fragment>}</p>
-    <p><strong>Standing: the oldest tree in every country we map.</strong> One tree per country, each with its sources.{hasPage("the-oldest-tree-in-every-country-we-map") && <Fragment> <a href="/collections/the-oldest-tree-in-every-country-we-map">The list</a>.</Fragment>}</p>
-    <p>A local angle is one email away: for any of the {n.cities} cities we can supply that city's own fact sheet, its oldest tree, its story and what stands within a walk.</p>
-
-    <h2>Press kit</h2>
-    <p>Boilerplate, one paragraph: <em>Ancient Trees (ancienttrees.app) maps the most remarkable old trees of the world's cities: {nf(n.trees)} trees in {n.cities} cities so far, each with its sources, its story, its location and, where trees stand close enough, a walking route past them. Photographs are openly licensed, and a location we are not sure of is marked approximate.</em></p>
-    <p>Assets, free to reuse in coverage: <a href="/assets/logo.svg" download>the logo (SVG)</a>, <a href="/assets/press/ancienttrees-logo.png">the logo (PNG)</a>, <a href="/assets/press/ancienttrees-logo-with-name.png">the logo with the name (PNG)</a> &middot; <a href="/assets/press/press-tree.png">a tree page</a> &middot; <a href="/assets/press/press-story.png">a data story</a>. More screenshots or a custom crop on request.</p>
-    <p>Tree photographs: {n.photos} of the {nf(n.trees)} trees carry a photograph under an open licence, most from Wikimedia Commons and iNaturalist. Each records its licence and required credit on the tree's own page, and the credit must travel with the image: a CC BY photograph published without attribution puts the licence in breach.</p>
-
-    <h2>What this data is, and what it is not</h2>
-    <p>It is a count of the trees we have published, not a census of every old tree in Europe. The map is denser where countries publish open tree registers and thinner where they do not, so coverage reflects data availability as much as it reflects trees. Ages are as sourced, and where sources disagree the tree's page says so rather than picking a winner. Locations are marked either confirmed or approximate, and the approximate ones say so next to the directions button.</p>
-
-    <h2>Getting in touch</h2>
-    <p>For the underlying data as a spreadsheet, a per-city fact sheet, extra screenshots, or anything else: <a href={submitLink("press")}>send a message</a> and say what you need.</p>
-  </div>
+<Base title="Press Kit: Ancient Trees" description={description} canonical={canonical} headExtra={ldScript(graph)}>
+<main class="pr">
+<header class="pr-head">
+<h1>Press</h1>
+<p class="pr-lede">Ancient Trees is an app with a map of remarkable old trees around the world.</p>
+<div class="pr-act"><a class="go-btn" href="/assets/press/ancient-trees-press-kit.zip" download data-ev="press-kit">Download the press kit</a><a class="pr-mail" href="mailto:info@ancienttrees.app">info@ancienttrees.app</a></div>
+</header>
+<img class="pr-hero" width="2080" height="1170" src="/assets/press/app-screens.jpg" alt="The map, a tree and a profile in the Ancient Trees app">
+<section class="pr-row"><h2>About</h2><div>
+<p>It started in Palermo. Frustrated at not finding a place to park, I ended up leaving the car on a side street, and when I got out, I was struck by the immense tree I had parked under. It was a giant fig (not that I knew the species at the time). I had felt the same in Lisbon, where work took me for several years. These trees slowly became an addition to my trips, and so I decided to build an app to find them.</p>
+<p>Ancient Trees lets you find, walk to and collect remarkable old trees wherever you are. It's on <a href="/app">iPhone and Android</a>. I'm not a tree expert, just a big fan, and I'm trying to share that passion.</p>
+<p class="pr-sign">Hidde, designer from the Netherlands</p>
+<dl><div><dt>Trees on the map</dt><dd>{nf(n.trees)}</dd></div><div><dt>Places</dt><dd>{nf(n.cities)}</dd></div><div><dt>Countries</dt><dd>{n.countries}</dd></div></dl>
+</div></section>
+<section class="pr-row"><h2>In the news</h2><ul class="pr-news">
+<li><a href="https://www.theguardian.com/environment/2026/nov/15/ancient-tree-worth-a-detour-digital-app-"><b>The Guardian</b><span>United Kingdom</span></a></li>
+<li><a href="https://www.cp24.com/news/canada/2026/11/29/theres-an-app-for-that-finding-trees-worth-a-detour/"><b>CP24</b><span>Canada</span></a></li>
+<li><a href="https://amp.tgcom24.mediaset.it/tgcom24/video/119290303"><b>TGCom24</b><span>Italy</span></a></li>
+<li><a href="https://wilder.pt/historias/ancient-trees-hidde-lancou-uma-app-sobre-arvores-fascinantes-de-lisboa-porto-e-outras-272-cidades"><b>Wilder</b><span>Portugal</span></a></li>
+</ul></section>
+<section class="pr-row"><h2>Photos</h2><div>
+<div class="pr-photos">
+<figure><img loading="lazy" width="600" height="800" src="/assets/press/hidde-portrait.jpg" alt="Portrait of Hidde"><figcaption>Hidde, founder</figcaption></figure>
+<figure><img loading="lazy" width="600" height="800" src="/assets/press/hidde-japanese-cedar-kyushu.jpg" alt="A tall Japanese cedar with Hidde below it"><figcaption>A Japanese cedar in Kyushu</figcaption></figure>
+<figure><img loading="lazy" width="600" height="800" src="/assets/press/hidde-pohutukawa-lisbon.jpg" alt="Hidde in an old pohutukawa in Lisbon"><figcaption>A pohutukawa in Lisbon</figcaption></figure>
+<figure><img loading="lazy" width="600" height="800" src="/assets/press/tree-at-a-japanese-shrine.jpg" alt="An old camphor tree beside a small Japanese shrine"><figcaption>A camphor tree at a shrine in Itoshima, Japan</figcaption></figure>
+</div>
+<p class="pr-small"><a href="/assets/press/ancient-trees-press-kit.zip" download data-ev="press-kit">Download all photos</a> to use in your article. Please credit Ancient Trees.</p>
+</div></section>
 </main>
 </Base>
+
+<style>
+.pr{max-width:1040px;margin:0 auto;padding:calc(var(--header-h) + 56px) 24px 72px}
+.pr-head{text-align:center;max-width:620px;margin:0 auto 48px}
+.pr h1{font-size:46px;line-height:1.05;margin:0 0 16px}
+.pr .pr-lede{text-wrap:balance;font-size:20px;line-height:1.5;margin:0 0 28px;color:var(--ink-mid)}
+.pr-act{display:flex;gap:24px;justify-content:center;align-items:center;flex-wrap:wrap}
+.pr .go-btn{font-size:16px;margin:0;padding:14px 24px}
+.pr a.pr-mail{color:var(--ink);font-size:16px;text-decoration:underline;text-underline-offset:3px;padding:12px 0}
+.pr-hero{display:block;width:100%;height:auto;border-radius:18px;margin:0 0 24px}
+.pr-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;padding:48px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.pr-row:last-child{border:0;padding-bottom:0}
+.pr-row h2{font-size:22px;line-height:1.3;margin:0}
+.pr-row p{font-size:17px;line-height:1.65;color:var(--ink-mid);margin:0 0 16px;max-width:620px}
+.pr-row p.pr-sign{color:var(--ink);font-weight:500}
+.pr-row dl{display:flex;gap:56px;margin:28px 0 0}
+.pr-row dt{font-size:14px;color:var(--ink-mid)}
+.pr-row dl div{display:flex;flex-direction:column-reverse}
+.pr-row dd{margin:0;font-size:30px;font-weight:600;line-height:1.2;color:var(--ink)}
+.pr-row p.pr-small{font-size:16px;line-height:1.5;margin:0}
+.pr-news{list-style:none;margin:-14px 0;padding:0}
+.pr-news li{margin:0;border-bottom:1px solid rgba(0,0,0,.08)}
+.pr-news li:last-child{border:0}
+.pr-news a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;color:var(--ink);text-decoration:none;font-size:17px}
+.pr-news a:hover b{text-decoration:underline}
+.pr-news span{color:var(--ink-mid);font-size:15px;white-space:nowrap}
+.pr-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 20px}
+.pr-photos figure{margin:0}
+.pr-photos img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.pr-photos figcaption{font-size:14px;line-height:1.4;color:var(--ink-mid);margin-top:8px}
+@media(max-width:760px){
+.pr{padding:calc(var(--header-h) + 32px) 16px 48px}
+.pr h1{font-size:36px}.pr .pr-lede{font-size:18px}
+.pr-head{margin-bottom:32px}.pr-hero{border-radius:12px;margin-bottom:8px}
+.pr-row{grid-template-columns:minmax(0,1fr);gap:16px;padding:32px 0}
+.pr-row dl{gap:32px}.pr-row dd{font-size:26px}
+.pr-photos{grid-template-columns:1fr 1fr}
+}
+</style>
