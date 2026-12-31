@@ -293,4 +293,5 @@
     <string name="camera_shutter">사진 찍기</string>
     <string name="camera_switch">카메라 전환</string>
     <string name="signin_wall_line">주변의 오래된 나무를 찾고, 내가 아는 나무도 추가하세요.</string>
+    <string name="app_lang">ko</string>
 </resources>

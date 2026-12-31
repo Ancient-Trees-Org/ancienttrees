@@ -27836,6 +27836,77 @@
    "seen": "2026-12-31",
    "judged": "2026-12-31",
    "published_as": "bangkok/bkk_008"
+  },
+  {
+   "sighting_id": "f6bf8d3a-1c76-4ad5-8ac6-042487e35dab",
+   "user_id": "p_35ebb4559608a3d8359300e5",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8610416666667,
+   "longitude": 2.37921166666667,
+   "near": "Paris",
+   "location_kind": null,
+   "photo": "p_35ebb4559608a3d8359300e5/F6BF8D3A-1C76-4AD5-8AC6-042487E35DAB.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 91,
+   "sent_for": "par_024",
+   "status": "held",
+   "why": "not_special: an ordinary London plane among many in Square Maurice-Gardette, Paris, photographed from an upper window across the square (photo of 2026-10-28, sent for the Turkish hazel par_024). A plain square tree of usual size, in no register; the sender meant the hazel, not this tree.",
+   "seen": "2026-12-31",
+   "hold": "not_special",
+   "judged": "2026-12-31"
+  },
+  {
+   "sighting_id": "4bad8eec-743e-420b-8beb-79ab31f3e3f0",
+   "user_id": "p_e949319832a1ad58c29d653a",
+   "mine": false,
+   "name": "Lime in Maastricht",
+   "unsure_among": null,
+   "species": "Lime",
+   "age": null,
+   "girth_cm": 450,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.8194706294407,
+   "longitude": 5.74632238780811,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_e949319832a1ad58c29d653a/4BAD8EEC-743E-420B-8BEB-79AB31F3E3F0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 16 m away (netherlands-lrmb, Hotsboom Savelsbos): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 50.819587,
+      "lng": 5.746179,
+      "source": "netherlands-lrmb",
+      "designation": "",
+      "name": "Hotsboom Savelsbos",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 16.4
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: a big lime at the edge of a wood, its thick trunk dividing above head height into several great limbs under a wide bare crown, a wooden bench at its foot on a woodland path with a man in a dark jacket bending over it, thin ivied trees and undergrowth around, daylight, colour. The Hotsboom, register LRMB nr 1696950 13 m off and Wikipedia; live as gronsveld/grv_001 under the closed list.",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "gronsveld/grv_001"
   }
  ]
 }

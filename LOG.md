@@ -13,6 +13,31 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the Hotsboom near Maastricht, two Budapest trees get their first photograph
+
+- **What changed on the site:** a new place, Gronsveld, with one tree: **the Hotsboom** (gronsveld/grv_001), a large-leaved lime at the edge of the Savelsbos that once marked the border between the lordship of Cadier and the county of Gronsveld. Archive papers name a boundary tree of that name on the spot in 1444. A reader sent it as "Lime in Maastricht" with the phone's GPS fix, 13 m from the national register's entry (LRMB 1696950) and 7 m from Wikidata's. Both ages are on the page: the register's planting date of 1800 to 1850, and the 300 to 400 years Wikipedia gives. The 4.5 m girth is the reader's and says so. Their photograph leads. It shows a man at the bench, so it is marked `people_shown`. Titles are in eight languages and the city names have been looked up.
+- **Budapest:** the reader's photographs now lead the Plane Tree of Dobrentei Square (bud_009) and the Taban Mulberry (bud_004), pages that had no photograph. The plane stands over the Platán Grill terrace with the green building pressed against its crown. The mulberry leans on its props on the Tabán slope. Both match our page, and with nothing to compare against there was no blind look. Both pins were our own pins echoed back, so neither moved. The first apply ran without `--send`, so the Supabase status was written afterwards with `mark_status`.
+- The congratulation for the Hotsboom waits for the deploy (`tree_approved.py`: "not in the live feed yet"). Nothing else was open: no copyright notices, reports, note checks, new notes, edits, feedback or tips. The other 12 `lead` rows are our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-31 reader judge: the Nan Bodhi tree is 15 metres round
+
+- **What changed on the site:** the Bodhi tree of Wat Phra That Chae Haeng (nan/nan_001) is now about 15 metres round, not six. The reader who added it changed the girth through Edit tree and sent the same number in a Suggest an edit (report 1000259). It is their tree, so their number goes in. Their photograph fits it: a huge buttressed base filling the platform, with a monk beside it for scale. `girth_cm` is 1500, and the story, place texts and FAQ all say about 15 metres, as a visitor measured it. No translation carries Nan. Report closed `changed`, edit taken in with `reader_edits.py --done`. No mail, since the page changing is the answer.
+- Nothing else was open: no copyright notices, queued photographs, note checks, new notes, feedback, tips or reader words. The 12 `lead` rows in _sightings.json are still our own account's (`mine`) and were left alone. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
+## 2026-12-31 session: the apps say which language they are shown in
+
+- **From the next version on, on iPhone and Android, we can count the languages the app is used in.** Hidde asked whether every language is used and nothing could say: only phones with notifications on carry one, 59 so far. Every event now carries `app_lang`, the language the app is shown in and not the phone's own (a Swedish phone reads English and says "en"). iPhone 1.1.1 and Android build 22 do not send it.
+- `python3 scripts/posthog.py --languages` counts phones per language. The privacy page names it.
+
+## 2026-12-31 session: the numbers on a profile, twice as wide on a computer
+
+- **The window that opens from the counts on a profile** (Leaderboards, most popular contribution, countries, oldest trees, species) is 760 wide on a computer instead of 384, with larger type and pictures, the two leaderboards side by side and six species in a row. Hidde: "een beetje klein, prima voor mobiel". Phones and both apps are unchanged. Looked at on the live page at 1440, 1280 and 375, with one country and with twelve.
+
+## 2026-12-31 reader judge: one photograph, nothing went live
+
+- **Nothing changed on the site.** One photograph was waiting. It was sent for the Turkish hazel of Square Maurice-Gardette in Paris (par_024, which has no photograph yet), but it shows a London plane, taken from an upper window over the square. I filed it as `other_tree` and judged it as a new tree: held `not_special`. It is an ordinary square plane, it is in no register, and the sender meant the hazel. That is a judgement call, so it shows on Hidde's inspect page. No mail goes for this hold.
+- No copyright notices, reports, note checks, reader edits, new notes, feedback or reader words were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-31 session: a new press page
 
 - **ancienttrees.app/press is new**: what the app is in one sentence, the press kit as one download, info@ancienttrees.app, the app in a picture, four articles and four photographs. The long stories about species and the old screenshots are gone. Looked at first: Flighty, AllTrails, komoot.

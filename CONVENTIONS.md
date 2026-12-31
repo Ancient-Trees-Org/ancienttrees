@@ -73,6 +73,8 @@ The oldest list ends the same way (Hidde, 2026-12-23, of two sketches the green 
 
 Badges are kept for later (Hidde, 2026-12-22: "zullen we anders badges voor later bewaren maar al wel de stats live gaan zetten").
 
+On a computer (from 900px) the website's sheet is a 760 card instead of 384, everything a size up, the two leaderboards side by side and six pictures in a row (Hidde, 2026-12-31: the small card was fine on a phone, not there). It is a page of content, not a question; questions keep 384.
+
 Built: Screens/ProfileStatsPage.swift, ui/ProfileStatsPage.kt, components/ProfileStats.astro.
 
 ## The tree page: facts first, three buttons with words (2026-12-16, benchmarked 12-14 to 12-16)

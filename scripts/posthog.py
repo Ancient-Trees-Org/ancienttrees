@@ -20,6 +20,7 @@ debug builds), by reusing the digest's own helpers rather than a copy of them.
     python3 scripts/posthog.py --collected 2        ... last 2 days
     python3 scripts/posthog.py --sync               changes that did not reach the account
     python3 scripts/posthog.py --frozen             Android phones whose screen stood still over 0.7 s
+    python3 scripts/posthog.py --languages          phones per language the app is shown in
     python3 scripts/posthog.py --install 3f2a       everything one install did, 14 days
     python3 scripts/posthog.py --day 2026-10-09     every event that day, per install
     python3 scripts/posthog.py --sql "SELECT event, count() FROM events GROUP BY 1"
@@ -79,6 +80,7 @@ def main():
     g.add_argument("--collected", nargs="?", const=14, type=int, metavar="DAYS")
     g.add_argument("--sync", nargs="?", const=14, type=int, metavar="DAYS")
     g.add_argument("--frozen", nargs="?", const=14, type=int, metavar="DAYS")
+    g.add_argument("--languages", nargs="?", const=30, type=int, metavar="DAYS")
     g.add_argument("--install", metavar="ID_PREFIX")
     g.add_argument("--day", metavar="YYYY-MM-DD")
     g.add_argument("--sql")
@@ -155,6 +157,18 @@ def main():
             GROUP BY 1, 2, 3, 4 ORDER BY phones DESC LIMIT 30""" % cut)
         table(["build", "screen", "system", "phones", "longest ms", "held on"],
               [[r[0], r[1], r[2], r[4], r[5], r[3] or "?"] for r in rows])
+    elif a.languages is not None:
+        # Sent since the versions after iPhone 1.1.1 and Android build 22 (2026-12-31);
+        # an older version sends none and stands under "not sent".
+        rows = q("""
+            SELECT coalesce(nullIf(toString(properties.app_lang), ''), 'not sent') AS l,
+                   uniqIf(distinct_id, startsWith(toString(properties.os), 'iOS')),
+                   uniqIf(distinct_id, startsWith(toString(properties.os), 'Android')),
+                   uniq(distinct_id) AS n
+            FROM events
+            WHERE event = 'app_open' AND timestamp >= now() - INTERVAL %d DAY %s
+            GROUP BY l ORDER BY n DESC LIMIT 100""" % (a.languages, and_ours))
+        table(["language", "iPhone", "Android", "phones"], rows)
     elif a.install:
         pre = a.install.replace("'", "")
         rows = q("""

@@ -294,4 +294,5 @@
     <string name="photo_delete_message">Es verschwindet aus deinen Bäumen. Steht es schon auf der Seite des Baums, bleibt es dort.</string>
     <string name="photo_deleted">Foto gelöscht</string>
     <string name="signin_wall_line">Finde alte Bäume in deiner Nähe und füge eigene hinzu.</string>
+    <string name="app_lang">de</string>
 </resources>

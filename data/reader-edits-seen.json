@@ -2827,6 +2827,22 @@
     "species": "Monterey Cypress"
    }
   },
+  "4bad8eec-743e-420b-8beb-79ab31f3e3f0": {
+   "seen_at": "2026-12-31T12:31:35",
+   "tree": "gronsveld/grv_001",
+   "values": {
+    "age": null,
+    "girth_cm": 450,
+    "lat": 50.819471,
+    "lng": 5.746322,
+    "months": [
+     12
+    ],
+    "name": "Lime in Maastricht",
+    "note": null,
+    "species": "Lime"
+   }
+  },
   "4cec5259-ac92-4a7a-9c4c-9f6ddd1acd1a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lisbon/lis_039",
@@ -6567,11 +6583,11 @@
    }
   },
   "ae394646-ddb2-4559-80c6-e3bff24e5f34": {
-   "seen_at": "2026-12-31T06:18:50",
+   "seen_at": "2026-12-31T11:09:11",
    "tree": "nan/nan_001",
    "values": {
     "age": null,
-    "girth_cm": 600,
+    "girth_cm": 1500,
     "lat": 18.758217,
     "lng": 100.791085,
     "months": [

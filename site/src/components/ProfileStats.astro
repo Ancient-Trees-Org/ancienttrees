@@ -143,4 +143,29 @@ const COUNTS = [
   .ps-tell { display: block; width: 100%; min-height: 48px; padding: 8px 16px; border: 0; border-radius: 999px; background: #fff; font: inherit; font-size: 16px; font-weight: 600; color: var(--moss); cursor: pointer; }
   .ps-tell[hidden] { display: none; }
   .ps-listed svg { width: 16px; height: 16px; }
+  /* On a computer the sheet is a wide card with everything a size up (Hidde,
+     2026-12-31: "een beetje klein, prima voor mobiel"). A phone keeps the app's. */
+  @media (min-width: 900px) {
+    dialog.at-sheet.ps-sheet { width: 760px; max-height: calc(100vh - 80px); padding: 40px; }
+    dialog.at-sheet.ps-sheet .at-sheet-h { margin-bottom: 20px; font-size: 32px; }
+    .ps-sheet .ps-n b { font-size: 24px; }
+    .ps-sheet .ps-w, .ps-sheet .ps-t { font-size: 15px; }
+    .ps-sheet .ps-t b { font-size: 17px; }
+    .ps-sheet h4 { margin-top: 40px; font-size: 22px; }
+    .ps-sheet .ps-board { margin-top: 28px; padding: 24px; gap: 16px; }
+    .ps-sheet .ps-board h4 { margin: 0; font-size: 24px; }
+    .ps-sheet .ps-ranks { display: grid; grid-template-columns: 1fr 1fr; }
+    .ps-sheet .ps-ranks li { min-height: 64px; padding: 8px 20px; }
+    .ps-sheet .ps-ranks li + li { border-top: 0; border-left: 1px solid var(--cream-dark); }
+    .ps-sheet .ps-tell { width: auto; align-self: flex-start; padding: 8px 28px; }
+    .ps-sheet .ps-old-a { gap: 16px; padding: 12px; }
+    .ps-sheet .ps-old-a .ps-pic { width: 80px; height: 80px; }
+    .ps-sheet .ps-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px 12px; }
+    .ps-sheet .ps-grid li { font-size: 14px; }
+    .ps-sheet .ps-grid .ps-flag { width: 64px; height: 64px; }
+    .ps-sheet .ps-grid .ps-pic { width: 88px; height: 88px; }
+    .ps-sheet .ps-tiny { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 20px 8px; }
+    .ps-sheet .ps-tiny li { font-size: 13px; }
+    .ps-sheet .ps-tiny .ps-flag { width: 48px; height: 48px; }
+  }
 </style>

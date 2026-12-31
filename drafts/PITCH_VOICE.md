@@ -328,6 +328,11 @@ belongs in Helpful Details or nowhere.
 - NO: "Bij jou in de buurt. Kom je er eens langs?"
 - YES: "In Assen. Kom je er eens langs?"
 
+**walk to in a row of verbs sounds clumsy; adding belongs in it** (added 2026-12-31)
+
+- NO: "Ancient Trees helps people find, walk to and collect remarkable old trees worth a detour."
+- YES: "Ancient Trees helps people discover, collect and add remarkable old trees."
+
 ## What to do instead, in order
 
 1. **First sentence: the reader or the world, never us and never the market.**
