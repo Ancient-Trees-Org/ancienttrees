@@ -27968,9 +27968,12 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-31"
+   "status": "duplicate",
+   "why": "2026-12-31: the same reader sent the same tree again seven minutes later as tip-3345 with the same photograph; laid side by side, the files are identical.",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "duplicate_of": "wellington-somerset/wsm_006",
+   "duplicate_of_sighting": "tip-3345"
   },
   {
    "sighting_id": "tip-3345",
@@ -27983,8 +27986,8 @@
    "girth_cm": 500,
    "girth_hugs": null,
    "note": "Flip’s Evergreen Oak (Quercus ilex)\n\nThis old evergreen oak (Holm oak), which is on the highest point in Wellington can be seen from quite a distance. It was a part of my childhood and is now sheltering me in adulthood. It provides some protection by keeping that area of the garden and decking cool in hot weather. It towers over the Eco Lodge and provides somewhere for the birds to nest and feed. The squirrels then work hard trying to get to the bird food. It is a majestic tree with enormous, tw",
-   "latitude": null,
-   "longitude": null,
+   "latitude": 50.971715,
+   "longitude": -3.233877,
    "location_kind": null,
    "near": "Wellington, Somerset",
    "taken_month": null,
@@ -27999,9 +28002,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-31"
+   "status": "published",
+   "why": "Photographs viewed 2026-12-31: a big holm oak with two gnarled stems in a V over a timber deck in a garden beside the road at Foxdown Hill; placed by the what3words square they gave. Live as wellington-somerset/wsm_006 under the closed list.",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "wellington-somerset/wsm_006"
   }
  ]
 }

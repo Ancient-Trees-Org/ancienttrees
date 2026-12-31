@@ -282,6 +282,7 @@
   "tdy_001": "their words are the page's own text",
   "wok_001": "reads as a pasted history of the asylum grounds, not their own words about the tree",
   "hsn_001": "reads as pasted from a web search panel, a link label left in it",
-  "pst_001": "reads as a chatbot's summary (headed bullet points), not the visitor's own words"
+  "pst_001": "reads as a chatbot's summary (headed bullet points), not the visitor's own words",
+  "wsm_006": "copied word for word from the tree's entry on Transition Town Wellington's Tree Tales page (no. 58), already published there"
  }
 }

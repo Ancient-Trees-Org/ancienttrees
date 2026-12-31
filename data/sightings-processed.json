@@ -15724,11 +15724,11 @@
    "reason": "wrong_subject: one more 'Demo' upload from our own UI-test account (mine), sent from the test phone's Amsterdam point 358 km from the Totteridge Yew. Photograph viewed: a great camphor with a shimenawa rope round its trunk behind a wooden fence, a small shrine hut and sake barrels at its foot, a Jap"
   },
   "tip-3344": {
-   "outcome": "lead",
+   "outcome": "duplicate",
    "date": "2026-12-31"
   },
   "tip-3345": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-31"
   }
  },

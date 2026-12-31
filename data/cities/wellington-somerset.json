@@ -3,7 +3,7 @@
   "country": "United Kingdom",
   "status": "needs_curation",
   "intro": "Wellington is a small market town in Somerset, below the Blackdown Hills, and the town the Duke of Wellington took his title from. Its finest trees stand along the western side of the town. A massive old oak hangs over the footpath through the Basins, a Lucombe oak keeps its leaves through December in Linden Meadow, and a giant redwood shares a field with another big oak. The local tree group, part of Transition Town Wellington, collects the stories people tell about them.",
-  "meta_description": "Five remarkable trees in Wellington, Somerset: the old oak of the Basins, a Lucombe oak, a hollow oak, a copper beech and a giant redwood, with a map.",
+  "meta_description": "Six remarkable trees in Wellington, Somerset: the Basins oak, a Lucombe oak, a hollow oak, a copper beech, a holm oak and a giant redwood, with a map.",
   "hero_tree_id": "wsm_005",
   "oldest_tree_id": "wsm_005",
   "trees": [
@@ -475,11 +475,97 @@
           "season_seen": "green"
         }
       ]
+    },
+    {
+      "id": "wsm_006",
+      "name": "The Holm Oak of Foxdown Hill",
+      "species": "Holm Oak (Quercus ilex)",
+      "age_estimate": "about 400 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Foxdown Hill, Wellington, Somerset",
+        "latitude": 50.971715,
+        "longitude": -3.233877,
+        "neighbourhood": "Foxdown Hill"
+      },
+      "story": "This holm oak grows near the top of Foxdown Hill on the southern edge of Wellington, and its dark evergreen crown shows from a long way off. Two enormous trunks, twisted and gnarled, rise from its base in a V. It stands in a private garden, where a timber deck has been built around and between its stems. It is about five metres round and some 400 years old, by its owner's estimate.\n\nHolm oak is the evergreen oak of the Mediterranean, and it keeps its leathery leaves all winter.",
+      "how_to_recognise": "A big evergreen oak beside the road at Foxdown Hill: two gnarled grey trunks rising in a V over a timber deck and a wooden garden lodge.",
+      "access": "It grows in a private garden; look from the road at Foxdown Hill, which passes beside it. The garden itself is not open.",
+      "verified_sources": [
+        "https://ttw.org.uk/groups/trees/#flip-evergreen-oak (Transition Town Wellington, Tree Tales no. 58: an old holm oak, Quercus ilex, on high ground in Wellington, seen from a distance, two main trunks forming a V; its what3words square ///airtime.kilowatt.clean gives the pin)",
+        "Sent by a reader through Ancient Trees on 2026-12-31 (tip-3345), with four photographs of the tree."
+      ],
+      "found_by_reader": {
+        "sighting_id": "tip-3345",
+        "date": "2026-12-31"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "sighting_id": "tip-3345",
+        "date": "2026-12-31",
+        "note": "The reader gave the what3words square ///airtime.kilowatt.clean (a 3 m square), the same one Transition Town Wellington's Tree Tales map gives; converted on 2026-12-31 through what3words' own map service, which returned our existing pin for wsm_001 exactly from its square."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-31 reader judge: sent through the website twice by the same reader (tip-3344 at 14:38 named 'Hom Oak', 'In a garden', one photograph; tip-3345 at 14:45 named 'Holm Oak' with a what3words square, the Tree Tales text and four photographs); tip-3344 is the same send and is filed as a duplicate. Girth 500 cm and 'approximately 400 years' are the reader's. The text they typed is their own Tree Tales entry copied from that page, so it is kept off as a note (data/reader-text-notes.json `left`); the facts in it are used as theirs. The account is the one that confirmed on 2026-12-09 it took the photographs of the same Tree Tales author's Wellingtonia (wsm_001); this oak stands in that author's own garden, so the photographs are taken as theirs, not asked again. Access: OpenStreetMap shows the public road Foxdown Hill about 7 m from the square and public footpath WG 17/3 about 60 m off; a tree this size beside the road is seen from public ground (hard rule 10). A round disc is fixed to the right-hand trunk in one photograph; nothing on it can be read. Photographs viewed: looking straight up between the pale, scaly stems into a dense evergreen crown against a clear blue sky, daylight, colour.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wsm_006-holm-oak-of-foxdown-hill.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1000,
+        "height": 750,
+        "source": "contributor",
+        "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+        "sighting_id": "tip-3345",
+        "people_shown": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-31, through the website); viewed and approved on 2026-12-31: looking straight up between the pale, scaly stems into a dense evergreen crown against a clear blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "source": "contributor",
+          "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+          "sighting_id": "tip-3345-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+          "sighting_id": "tip-3345-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1000,
+          "height": 750,
+          "source": "contributor",
+          "contributor_user_id": "p_484cca9fec43bf85daa1364f",
+          "sighting_id": "tip-3345-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-31 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ],
-  "question_meta": "Where to see the old trees of Wellington, Somerset: the oak over the Basins footpath, a Lucombe oak, a hollow oak, a copper beech and a giant redwood.",
-  "question_answer": "The Old Oak of the Basins is the easiest to visit, right beside the public footpath on the west side of Wellington. The Lucombe oak in Linden Meadow, the hollow oak at Burchills Hill, the copper beech over High Path and the giant redwood near Rockwell Green are all within about two kilometres of it.",
-  "question_context": "Wellington's old trees stand on the western side of the town, close enough together to see in one outing. The Old Oak of the Basins has limbs that reach over the public footpath, and its trunk is about eight metres round. A few hundred metres west, in Linden Meadow, stands a Lucombe oak, a cross between Turkey oak and cork oak that was first raised in Exeter in 1762 and still carries its leaves in December. North of there, at Burchills Hill in Westford, an old oak by the lane has a hollow large enough to hold a person. The copper beech of High Path grows in a private garden, but its dark red crown hangs over the path. South of them, in a farm field between Foxdown Hill and Rockwell Green, a giant redwood stands beside a broad oak and shows from many sides. None of the five has a recorded age. Transition Town Wellington's tree group maps these and dozens of other local trees, each with the story of somebody who loves it.",
+  "question_meta": "Where to see old trees in Wellington, Somerset: the Basins oak, a Lucombe oak, a hollow oak, a copper beech, a holm oak and a giant redwood.",
+  "question_answer": "The Old Oak of the Basins is the easiest to visit, right beside the public footpath on the west side of Wellington. The Lucombe oak in Linden Meadow, the hollow oak at Burchills Hill, the copper beech over High Path, the holm oak at Foxdown Hill and the giant redwood near Rockwell Green are all within about two kilometres of it.",
+  "question_context": "Wellington's old trees stand on the western side of the town, close enough together to see in one outing. The Old Oak of the Basins has limbs that reach over the public footpath, and its trunk is about eight metres round. A few hundred metres west, in Linden Meadow, stands a Lucombe oak, a cross between Turkey oak and cork oak that was first raised in Exeter in 1762 and still carries its leaves in December. North of there, at Burchills Hill in Westford, an old oak by the lane has a hollow large enough to hold a person. The copper beech of High Path grows in a private garden, but its dark red crown hangs over the path. South of them, in a farm field between Foxdown Hill and Rockwell Green, a giant redwood stands beside a broad oak and shows from many sides. Close by, a holm oak with two gnarled trunks grows in a garden beside the road at Foxdown Hill. None of the six has a recorded age. Transition Town Wellington's tree group maps these and dozens of other local trees, each with the story of somebody who loves it.",
   "faq": [
     {
       "q": "Where can I see old trees in Wellington, Somerset?",
