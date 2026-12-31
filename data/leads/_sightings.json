@@ -27836,6 +27836,32 @@
    "seen": "2026-12-31",
    "judged": "2026-12-31",
    "published_as": "bangkok/bkk_008"
+  },
+  {
+   "sighting_id": "f6bf8d3a-1c76-4ad5-8ac6-042487e35dab",
+   "user_id": "p_35ebb4559608a3d8359300e5",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.8610416666667,
+   "longitude": 2.37921166666667,
+   "near": "Paris",
+   "location_kind": null,
+   "photo": "p_35ebb4559608a3d8359300e5/F6BF8D3A-1C76-4AD5-8AC6-042487E35DAB.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 91,
+   "sent_for": "par_024",
+   "status": "held",
+   "why": "not_special: an ordinary London plane among many in Square Maurice-Gardette, Paris, photographed from an upper window across the square (photo of 2026-10-28, sent for the Turkish hazel par_024). A plain square tree of usual size, in no register; the sender meant the hazel, not this tree.",
+   "seen": "2026-12-31",
+   "hold": "not_special",
+   "judged": "2026-12-31"
   }
  ]
 }

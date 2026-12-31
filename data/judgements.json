@@ -193,6 +193,49 @@
    "agreed": null
   },
   {
+   "id": "sight:f6bf8d3a-1c76-4ad5-8ac6-042487e35dab",
+   "seen": "2026-12-31",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Hazel of Square Maurice-Gardette",
+   "city": "Paris",
+   "species": "Turkish Hazel (Corylus colurna)",
+   "photo": "out/sightings/f6bf8d3a-1c76-4ad5-8ac6-042487e35dab.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 91,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Turkish Hazel (Corylus colurna)"
+   },
+   "verdict": "hold",
+   "reason": "Sent for the Turkish hazel par_024 but shows a London plane (palmate leaves, mottled bark) from an upper window over Square Maurice-Gardette. Judged as a new tree: not_special, an ordinary square plane of usual size, in no register.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f6bf8d3a-1c76-4ad5-8ac6-042487e35dab",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Paris",
+   "species": null,
+   "photo": "p_35ebb4559608a3d8359300e5/F6BF8D3A-1C76-4AD5-8AC6-042487E35DAB.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_special: an ordinary London plane in Square Maurice-Gardette, Paris, seen from an upper window; usual size for a Paris square tree, in no register. The sender meant the hazel par_024.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",

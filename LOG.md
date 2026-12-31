@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: one photograph, nothing went live
+
+- **Nothing changed on the site.** One photograph was waiting. It was sent for the Turkish hazel of Square Maurice-Gardette in Paris (par_024, which has no photograph yet), but it shows a London plane, taken from an upper window over the square. I filed it as `other_tree` and judged it as a new tree: held `not_special`. It is an ordinary square plane, it is in no register, and the sender meant the hazel. That is a judgement call, so it shows on Hidde's inspect page. No mail goes for this hold.
+- No copyright notices, reports, note checks, reader edits, new notes, feedback or reader words were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-31 session: a new press page
 
 - **ancienttrees.app/press is new**: what the app is in one sentence, the press kit as one download, info@ancienttrees.app, the app in a picture, four articles and four photographs. The long stories about species and the old screenshots are gone. Looked at first: Flighty, AllTrails, komoot.
