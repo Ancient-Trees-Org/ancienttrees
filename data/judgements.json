@@ -541,6 +541,34 @@
    "agreed": null
   },
   {
+   "id": "lead:1ad54cd3-bdb6-433a-9bde-f8f2f629917c",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Penallt Old Church Yew",
+   "city": null,
+   "species": "European Yew",
+   "photo": "p_ba7c1e72d16db243f33ac193/1AD54CD3-BDB6-433A-9BDE-F8F2F629917C.jpg",
+   "reader_note": "Set in the beautiful grounds of Penallt Old Church looking out over the Wye Valley, this almost completely hollow yew occupies a spectacular spot in an ancient landscape. It is still in excellent health, despite records showing it was damaged by a fire in 1939 which threatened both the tree and the church. The church itself is well worth a visit and is always open, with free tea and coffee for visitors - a welcome spot for a bit of lunch and a sit down mid-walk.",
+   "reader_girth_cm": 700,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "Three photographs viewed: an ancient hollow yew with a broad dark crown on a rise among the graves east of Penallt Old Church, the Wye Valley behind, its hollow trunk close up and inside. Ancient Yew Group record 1104 confirms it (698.5 cm girth, the 1939 fire). Live as penallt/pen_002 on the photograph's GPS, the whole view leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",

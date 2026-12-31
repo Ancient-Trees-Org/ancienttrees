@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: the ancient yew of Penallt Old Church is live, Penallt's second tree
+
+- **New on the map: The Penallt Old Church Yew (penallt/pen_002).** It was sent by the same reader as the chestnut, through the app, with three photographs. It is an ancient hollow female yew on a rise among the graves east of the church, 82 m from the chestnut. The Ancient Yew Group (record 1104) confirms it: 698.5 cm round near the ground in 2016. The record also quotes the vicar's 1940 parish guide on the fire of 6 July 1939, which burnt away one of its two inner stems; that guide calls it more than a thousand years old. The story opens with the fire. The age shows both the guide's figure and the reader's 800 to 1,000 years. `girth_cm` 699 comes from the source. The pin is the photograph's own GPS, so it is confirmed.
+- The whole-tree view leads (no people; the yew is evergreen, so no season is filed). The trunk close-up and the inside of the hollow are in the gallery, each said to be the same tree. The yew is now Penallt's hero and oldest tree, and the intro, meta, question texts and FAQ name both trees. Titles are in the eight app languages. The congratulation mail goes after the deploy.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, new notes or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-31 reader judge: the old sweet chestnut at Penallt Old Church is live
 
 - **New on the map: The Sweet Chestnut of Penallt Old Church (penallt/pen_001), a new one-tree place in Monmouthshire above the Wye Valley.** A reader sent it through the app with three photographs: a huge hollow, burred trunk on the open bank by the lane at the church's lych gate, with a red telephone box and a footpath sign beside it. It is more than 400 years old by the reader's estimate. No register lists it, and no web source names this tree. The church facts come from Wikipedia and the Cadw listing (Grade I, late 13th or early 14th century, the porch dated 1539). The pin is approximate, because the app did not record how the point was made. It lies about 30 m from the listed lychgate, which fits what the reader wrote.

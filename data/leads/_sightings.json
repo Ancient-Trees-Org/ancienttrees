@@ -28080,9 +28080,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-31"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: the whole yew from the churchyard grass, a broad dark evergreen crown over a low hollow trunk on a grassy rise, rows of gravestones either side, a stone wall and sheep fields behind and the Wye Valley falling away at the right, daylight, colour, no people. Live as penallt/pen_002 under the closed list.",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "penallt/pen_002"
   }
  ]
 }

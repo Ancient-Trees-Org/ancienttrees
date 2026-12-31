@@ -754,6 +754,31 @@
    },
    "tree": "santa-maria-del-tule/tul_001"
   },
+  "1ad54cd3-bdb6-433a-9bde-f8f2f629917c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-31",
+     "file": "pen_002-the-penallt-old-church-yew-1ad54cd3-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-31",
+     "file": "pen_002-the-penallt-old-church-yew-1ad54cd3-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the low, bulbous hollow trunk with a dark opening into the hollow",
+     "in_new": "filling the middle, under the sprays",
+     "in_old": "the low dark trunk at the bottom centre under the crown"
+    },
+    "2": {
+     "cannot_tell_why": "close_up"
+    }
+   },
+   "tree": "penallt/pen_002"
+  },
   "1b398ea6-d515-4a3c-b12f-153fedd8b045": {
    "extras": {
     "1": {
