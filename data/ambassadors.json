@@ -5533,6 +5533,26 @@
         "The Holm Oak of Foxdown Hill"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_187242d1e92f4026098e2561",
+      "place_slug": "cavallermaggiore",
+      "place_name": "Cavallermaggiore",
+      "date": "2026-12-31",
+      "trees": [
+        "The Bald Cypress of Cavallermaggiore"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_ba7c1e72d16db243f33ac193",
+      "place_slug": "penallt",
+      "place_name": "Penallt",
+      "date": "2026-12-31",
+      "trees": [
+        "The Sweet Chestnut of Penallt Old Church"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
