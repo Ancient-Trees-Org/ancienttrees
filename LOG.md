@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 session: a long ticket text folds, on the website and both apps
+
+- **The blue "You need a ticket to see this tree" block now shows two lines and Read more** (Hidde: the text is "soms echt mega lang"). It held up to 714 characters, half of the 458 ticketed trees over 200, and was the one access text that never folded. On a phone General Sherman's went from 274 to 39 pixels. The full text stays in the page. The website has it at the next deploy, iPhone and Android with their next version. qa's `check_the_story_folds_alike` holds all three.
+
 ## 2026-12-31 reader judge: the Hotsboom near Maastricht, two Budapest trees get their first photograph
 
 - **What changed on the site:** a new place, Gronsveld, with one tree: **the Hotsboom** (gronsveld/grv_001), a large-leaved lime at the edge of the Savelsbos that once marked the border between the lordship of Cadier and the county of Gronsveld. Archive papers name a boundary tree of that name on the spot in 1444. A reader sent it as "Lime in Maastricht" with the phone's GPS fix, 13 m from the national register's entry (LRMB 1696950) and 7 m from Wikidata's. Both ages are on the page: the register's planting date of 1800 to 1850, and the 300 to 400 years Wikipedia gives. The 4.5 m girth is the reader's and says so. Their photograph leads. It shows a man at the bench, so it is marked `people_shown`. Titles are in eight languages and the city names have been looked up.

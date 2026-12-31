@@ -1971,7 +1971,9 @@ struct TreeDetail: View {
                 Text("You need a ticket to see this tree")
                     .font(.footnote.weight(.semibold))
                 if !tree.access.isEmpty {
-                    Text(translation.shown(tree.access)).font(.footnote)
+                    // Two lines and "more", as the access line under Getting there.
+                    ExpandableText(text: translation.shown(tree.access), lines: 2, ground: Self.ticketGround)
+                        .font(.footnote)
                 }
             }
         } icon: {
@@ -1982,13 +1984,16 @@ struct TreeDetail: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 16)
         .padding(.vertical, 12)
-        .background(Self.ticketBlue.opacity(0.10))
+        .background(Self.ticketGround)
         .overlay(alignment: .top) { hairline }
+        .accessibilityElement(children: .contain)
         .accessibilityIdentifier("tree-ticket-note")
     }
 
     /// The blue the pin's own ticket mark wears.
     private static let ticketBlue = Color(red: 0.18, green: 0.42, blue: 0.66)
+    /// The band's tenth of blue as a solid colour, so "more" can cover the line under it.
+    private static let ticketGround = Color(.systemBackground).mix(with: ticketBlue, by: 0.10, in: .device)
 
     /// Whole, always. It used to stop at six lines behind a "read the whole
     /// story" button, which is a paywall made of nothing: the story IS the

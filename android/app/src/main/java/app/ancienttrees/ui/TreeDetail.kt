@@ -81,6 +81,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
@@ -1342,15 +1343,18 @@ internal fun FactValue(text: String, color: Color = Brand.colors.ink) {
 @Composable
 private fun TicketBand(tree: Tree) {
     val brand = Brand.colors
+    // Solid, so "more" can cover the line under it.
+    val ground = TicketBlue.copy(alpha = 0.10f).compositeOver(brand.ground)
     Column {
         Row(
-            Modifier.fillMaxWidth().background(TicketBlue.copy(alpha = 0.10f), RoundedCornerShape(12.dp)).padding(horizontal = 16.dp, vertical = 12.dp),
+            Modifier.fillMaxWidth().background(ground, RoundedCornerShape(12.dp)).padding(horizontal = 16.dp, vertical = 12.dp),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Icon(Sym.ConfirmationNumberFill, null, tint = TicketBlue, modifier = Modifier.padding(top = 1.dp).size(16.dp))
             Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                 Text(stringResource(R.string.ticket_needed), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
-                if (tree.access.isNotEmpty()) Text(translated(tree.access), fontSize = 13.sp, color = brand.ink)
+                // Two lines and "more", as the access line under Getting there.
+                if (tree.access.isNotEmpty()) ExpandableText(translated(tree.access), lines = 2, style = sfStyle(fontSize = 13.sp, color = brand.ink), ground = ground)
             }
         }
     }

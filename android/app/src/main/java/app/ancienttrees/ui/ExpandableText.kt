@@ -24,6 +24,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.TextStyle
@@ -59,7 +60,7 @@ object StoryFold {
 }
 
 @Composable
-fun ExpandableText(text: AnnotatedString, lines: Int, style: TextStyle, modifier: Modifier = Modifier) {
+fun ExpandableText(text: AnnotatedString, lines: Int, style: TextStyle, modifier: Modifier = Modifier, ground: Color = Brand.colors.ground) {
     val brand = Brand.colors
     var expanded by remember(text) { mutableStateOf(false) }
     var cut by remember(text) { mutableStateOf(false) }
@@ -101,12 +102,12 @@ fun ExpandableText(text: AnnotatedString, lines: Int, style: TextStyle, modifier
                     Modifier
                         .width(44.dp)
                         .fillMaxHeight()
-                        .background(Brush.horizontalGradient(listOf(brand.ground.copy(alpha = 0f), brand.ground))),
+                        .background(Brush.horizontalGradient(listOf(ground.copy(alpha = 0f), ground))),
                 )
                 Text(
                     stringResource(R.string.more),
                     style = style.copy(fontWeight = FontWeight.SemiBold, color = brand.moss),
-                    modifier = Modifier.background(brand.ground).padding(start = 2.dp),
+                    modifier = Modifier.background(ground).padding(start = 2.dp),
                 )
             }
         }
@@ -114,5 +115,5 @@ fun ExpandableText(text: AnnotatedString, lines: Int, style: TextStyle, modifier
 }
 
 @Composable
-fun ExpandableText(text: String, lines: Int, style: TextStyle, modifier: Modifier = Modifier) =
-    ExpandableText(AnnotatedString(text), lines, style, modifier)
+fun ExpandableText(text: String, lines: Int, style: TextStyle, modifier: Modifier = Modifier, ground: Color = Brand.colors.ground) =
+    ExpandableText(AnnotatedString(text), lines, style, modifier, ground)

@@ -48,15 +48,17 @@ struct ExpandableText: View {
     let text: AttributedString
     /// nil shows the text whole.
     var lines: Int? = 6
+    /// What the text stands on: "more" fades the line out into it.
+    var ground = Color(.systemBackground)
 
-    init(text: String, lines: Int? = 6) {
-        self.text = AttributedString(text)
-        self.lines = lines
+    init(text: String, lines: Int? = 6, ground: Color = Color(.systemBackground)) {
+        self.init(text: AttributedString(text), lines: lines, ground: ground)
     }
 
-    init(text: AttributedString, lines: Int? = 6) {
+    init(text: AttributedString, lines: Int? = 6, ground: Color = Color(.systemBackground)) {
         self.text = text
         self.lines = lines
+        self.ground = ground
     }
     @State private var expanded = false
     @State private var fullHeight: CGFloat = 0
@@ -90,7 +92,7 @@ struct ExpandableText: View {
             .overlay(alignment: .bottomTrailing) {
                 if isCut {
                     HStack(spacing: 0) {
-                        LinearGradient(colors: [Color(.systemBackground).opacity(0), Color(.systemBackground)],
+                        LinearGradient(colors: [ground.opacity(0), ground],
                                        startPoint: .leading, endPoint: .trailing)
                             .frame(width: 44)
                         // The surrounding font, bolder: the story's size in a
@@ -99,7 +101,7 @@ struct ExpandableText: View {
                             .fontWeight(.semibold)
                             .foregroundStyle(Brand.moss)
                             .padding(.leading, 2)
-                            .background(Color(.systemBackground))
+                            .background(ground)
                     }
                     .fixedSize(horizontal: false, vertical: true)
                     .accessibilityHidden(true)
