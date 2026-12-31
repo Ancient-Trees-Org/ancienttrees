@@ -910,6 +910,24 @@
     "species": null
    }
   },
+  "1ad54cd3-bdb6-433a-9bde-f8f2f629917c": {
+   "seen_at": "2026-12-31T16:09:25",
+   "tree": "penallt/pen_002",
+   "values": {
+    "age": "800-1000 years approx",
+    "girth_cm": 700,
+    "lat": 51.793289,
+    "lng": -2.694353,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Penallt Old Church Yew",
+    "note": "169a10b039cb5c1f",
+    "species": "European Yew"
+   }
+  },
   "1b48c28b-a570-4689-b4b9-5b7613e23c15": {
    "seen_at": "2026-12-18T10:52:48",
    "tree": "redditch/rdd_001",

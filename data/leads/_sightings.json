@@ -28085,6 +28085,53 @@
    "seen": "2026-12-31",
    "judged": "2026-12-31",
    "published_as": "penallt/pen_002"
+  },
+  {
+   "sighting_id": "97f9f53a-9186-4b3a-a393-cb09be41d8ae",
+   "user_id": "p_187242d1e92f4026098e2561",
+   "mine": false,
+   "name": "cipresso calvo",
+   "unsure_among": null,
+   "species": "Bald Cypress",
+   "age": "170",
+   "girth_cm": 500,
+   "girth_hugs": null,
+   "note": "albero piantato da Ascanio Sobrero, inventore della nitroglicerina. Esemplare straordinario, 33m di altezza",
+   "latitude": 44.7081371603908,
+   "longitude": 7.68521617669604,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_187242d1e92f4026098e2561/97F9F53A-9186-4B3A-A393-CB09BE41D8AE.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/97f9f53a-9186-4b3a-a393-cb09be41d8ae-extra-1.jpg",
+    "out/sightings/97f9f53a-9186-4b3a-a393-cb09be41d8ae-extra-2.jpg",
+    "out/sightings/97f9f53a-9186-4b3a-a393-cb09be41d8ae-extra-3.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 69 m away (piemonte-alberi-monumentali): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 44.70859,
+      "lng": 7.68581,
+      "source": "piemonte-alberi-monumentali",
+      "designation": "",
+      "name": "",
+      "species": "Taxodium distichum (L.) Rich",
+      "girth_cm": 490,
+      "height_m": 30,
+      "distance_m": 68.9
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-31"
   }
  ]
 }
