@@ -6970,19 +6970,22 @@
             "akl_007"
           ],
           "to": "p_4a3e8be0cafb822ba00b39d3"
+        },
+        {
+          "date": "2026-12-31",
+          "trees": [
+            "akl_008",
+            "akl_009",
+            "akl_010",
+            "akl_011",
+            "akl_012",
+            "akl_013",
+            "akl_014"
+          ],
+          "to": "p_4a3e8be0cafb822ba00b39d3"
         }
       ],
-      "owed": {
-        "p_4a3e8be0cafb822ba00b39d3": [
-          "akl_008",
-          "akl_009",
-          "akl_010",
-          "akl_011",
-          "akl_012",
-          "akl_013",
-          "akl_014"
-        ]
-      }
+      "owed": {}
     },
     "melbourne": {
       "trees": [
@@ -8543,13 +8546,16 @@
             "per_014"
           ],
           "to": "p_3d179648f52a09618fc8b912"
+        },
+        {
+          "date": "2026-12-31",
+          "trees": [
+            "per_015"
+          ],
+          "to": "p_3d179648f52a09618fc8b912"
         }
       ],
-      "owed": {
-        "p_3d179648f52a09618fc8b912": [
-          "per_015"
-        ]
-      }
+      "owed": {}
     },
     "franklin-tennessee": {
       "trees": [
