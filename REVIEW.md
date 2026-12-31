@@ -7,6 +7,12 @@ corpus, and writes findings here, newest first. It never fixes anything.
 Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 **WARN** (drift or risk; rung 3), **NOTE** (worth knowing, no action forced).
 
+## 2026-12-31 code (full)
+
+- WEB-SPEED-species-list-refetch-per-key site/src/lib/map-filters-js.ts:187 the species picker refetches /api/species.json on every keystroke while it is failing.
+
+Sweep depth: pattern hunts over the whole Android and iPhone code and the web scripts (force unwraps, `!!`, `.first()` on lists that can be empty, `uniqueKeysWithValues`, GlobalScope, unhandled fetches), plus this week's diffs (sign-in wall, saved-tree sheet, measure, expandable text). The `.first()` and dictionary candidates were read and are safe by their callers. Not every large file was read line by line.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
