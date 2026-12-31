@@ -27939,9 +27939,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-31"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-31: a wide old cedar beside a gravel path across a park lawn, several leaning trunks and long snaking limbs reaching down to bare earth under one low, flat, layered crown, a small wooden sign post on the lawn, a walker and a dog far off at the right edge, daylight, colour, sharp. Live as ravenshead/rvh_001 under the closed list.",
+   "seen": "2026-12-31",
+   "judged": "2026-12-31",
+   "published_as": "ravenshead/rvh_001"
   }
  ]
 }

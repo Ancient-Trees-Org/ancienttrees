@@ -320,6 +320,49 @@
    "agreed": null
   },
   {
+   "id": "lead:a392b4eb-2a2c-474f-b5b5-06429fabe415",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Newstead Cedar",
+   "city": null,
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "p_d49db74dd1cc77fdfaa26261/A392B4EB-2A2C-474F-B5B5-06429FABE415.jpg",
+   "reader_note": "Fallen over but still growing ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "publish",
+   "reason": "A wide old cedar in the grounds of Newstead Abbey, fallen over and still growing, its limbs bending to the ground under one low crown; photo GPS, park open to the public. Live as ravenshead/rvh_001 with both photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:3342",
+   "seen": "2026-12-31",
+   "kind": "a tip without a photograph",
+   "tree": "05624366-2B07-4060-B955-7526240DC702",
+   "city": "Baarn",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "lead",
+   "reason": "App tree in Baarn with a phone GPS fix, no name, no words, and no photograph: no sighting row with that id reached the sightings table. Nothing shows what tree it is or that it is special; filed in data/leads/baarn.json until a photograph arrives.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",

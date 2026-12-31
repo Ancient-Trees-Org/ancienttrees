@@ -30,6 +30,12 @@
       "register_id": "monumentaltrees 1096_paleissoestdijk (Soest slug, but palace address is Baarn per brief)",
       "why_not_shipped": "RESOLVED 2026-09-03, published as brn_006 (Juliana's Trumpet Tree). The named-tree candidate this note asked for turned up on bomenbieb.nl ('Juliana's trompetboom'), not on the palace's own site: a catalpa planted around 1870 that a 1973 storm knocked flat and Queen Juliana ordered left lying, still alive and flowering. Second source: vandijktuinen.nl (garden restoration company, independent of bomenbieb) confirms palace garden guides still tell visitors the story of this exact fallen trumpet tree. Access reconfirmed the same day via paleissoestdijk.nl/openingstijden/: standing Friday-Sunday 11:00-19:00 schedule (not a limited summer-only window), EUR 2.50, which clears hard rule 10 as an honest paid/scheduled access case.",
       "source": "https://bomenbieb.nl/bijzondere-bomen/juliana-trompetboom/"
+    },
+    {
+      "candidate": "App tree sent 2026-12-31 at 52.21405, 5.29704 (phone GPS at the tree), submission 3342",
+      "register_id": null,
+      "why_not_shipped": "2026-12-31 reader judge: the app wrote the submissions row (no name, no words, no photograph) but no sighting row with that id reached the sightings table, so there is nothing that shows which tree it is or that it is special. Waits for the photograph; when the sighting arrives the intake files it and it is judged then.",
+      "source": "Ancient Trees submission 3342"
     }
   ],
   "notes_2026_08_09_deepen_pass": [
