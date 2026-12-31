@@ -13,6 +13,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 session: the country link comes up under a tall photograph too
+
+- **Website, desktop:** on a tree page with a tall photograph, no year and no nearby trees, "Trees in Thailand" and its like stand right below the photograph instead of alone under an empty stretch (the Nan Bodhi tree). The change of 2026-12-28 did this for wide photographs only. Phones are unchanged.
+
 ## 2026-12-31 reader judge: the Vienna ginkgo and sequoia get their first photograph; two place errors corrected
 
 - **The Twin Giants of Sternwartepark** (vienna/vie_010) now has a reader's photograph as its lead, the first on the page. It shows the giant sequoia's narrow evergreen cone, the bare ginkgo beside it and the villa's bay window, in winter daylight. The register's own Commons photograph (ND 817) shows the same pair, the same villa and the same poplars, and the photograph's GPS is 27 m from the register pin. `season_seen` is bare. It was published without `--send`, so the "your photo is live" mail was queued by hand in data/photo-live-mailed.json, and the normal flush sends it.
