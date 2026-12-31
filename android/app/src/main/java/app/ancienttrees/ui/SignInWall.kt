@@ -9,7 +9,6 @@ package app.ancienttrees.ui
 // and nothing behind it; the system back leaves the app, as on any first screen.
 // Off without a release: data/app-switches.json "signin_wall": false.
 
-import androidx.compose.foundation.layout.offset
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -21,7 +20,11 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
-import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -74,6 +77,12 @@ fun SignInWall(account: Account) {
     LaunchedEffect(Unit) {
         if (!sheetOffered) { sheetOffered = true; account.offerGoogle(context) }
     }
+    // THE IPHONE'S BALANCE ON A TALL PHONE (Hidde, 2026-12-31: "de uitlijning en balans van het
+    // loginscherm op ios is beter"): there the top 62 and the foot 34 are never drawn on, here only
+    // some 24 each, so the promise stood higher and the terms nearer the edge. A short phone keeps
+    // its own bars, as the iPhone SE does.
+    val tall = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp >= 780
+    val edges = if (tall) 62.dp to 34.dp else 0.dp to 0.dp
     val emailOpen = remember { androidx.compose.runtime.mutableStateOf(false) }
     PlainText { Box(Modifier.fillMaxSize()) {
         Column(
@@ -82,8 +91,8 @@ fun SignInWall(account: Account) {
                 .background(brand.ground)
                 // Nothing behind it takes a touch.
                 .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
-                .statusBarsPadding()
-                .navigationBarsPadding()
+                .windowInsetsPadding(WindowInsets.statusBars.union(WindowInsets(top = edges.first)))
+                .windowInsetsPadding(WindowInsets.navigationBars.union(WindowInsets(bottom = edges.second)))
                 .imePadding()
                 .testTag("signin-wall"),
         ) {
@@ -91,7 +100,7 @@ fun SignInWall(account: Account) {
             // the most that fits (SignInWall.swift ViewThatFits): icon, promise and line, icon and
             // promise, the promise alone, or nothing. The terms fell off a small phone at large text.
             FirstThatFits(
-                Modifier.weight(1f).fillMaxWidth().padding(horizontal = 28.dp),
+                Modifier.weight(1f).fillMaxWidth().padding(horizontal = 28.dp).testTag("wall-room"),
                 { WallTop(icon = true, line = true) }, { WallTop(icon = true, line = false) }, { WallTop(icon = false, line = false) },
             )
             Column(
@@ -131,18 +140,22 @@ fun SignInWall(account: Account) {
 private fun WallTop(icon: Boolean, line: Boolean) {
     val brand = Brand.colors
     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(26.dp)) {
-        if (icon) AppIconTile(size = 64.dp, radius = 15.dp)
-        Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(2.dp),
-            modifier = Modifier.semantics(mergeDescendants = true) { heading() },
-        ) {
-            Text(stringResource(R.string.discover_hero_1), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.ink, textAlign = TextAlign.Center)
-            Text(stringResource(R.string.discover_hero_2), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.moss, textAlign = TextAlign.Center)
+        if (icon) Box(Modifier.testTag("wall-icon")) { AppIconTile(size = 64.dp, radius = 15.dp) }
+        // The promise and its line are one group, 12 apart, as on the iPhone. The line was pulled up
+        // with an offset, which left its 14 under the group, so the whole top stood 7 too high.
+        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(2.dp),
+                modifier = Modifier.semantics(mergeDescendants = true) { heading() },
+            ) {
+                Text(stringResource(R.string.discover_hero_1), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.ink, textAlign = TextAlign.Center)
+                Text(stringResource(R.string.discover_hero_2), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = brand.moss, textAlign = TextAlign.Center)
+            }
+            // What it is for, adding included (SignInWall.swift, 2026-12-22).
+            if (line) Text(stringResource(R.string.signin_wall_line), fontSize = 16.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
+                modifier = Modifier.testTag("wall-line"))
         }
-        // What it is for, adding included (SignInWall.swift, 2026-12-22): 12 under the promise.
-        if (line) Text(stringResource(R.string.signin_wall_line), fontSize = 16.sp, color = brand.inkSoft, textAlign = TextAlign.Center,
-            modifier = Modifier.offset(y = (-14).dp))
     }
 }
 

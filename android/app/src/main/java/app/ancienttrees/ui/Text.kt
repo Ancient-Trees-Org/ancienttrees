@@ -235,6 +235,11 @@ fun Text(
 fun placeholderGrey(): Color =
     if (Brand.colors.ground.red < 0.5f) Color(0x4DEBEBF5) else Color(0x4D3C3C43)
 
+/** UIColor.secondaryLabel: SwiftUI's .secondary (3C3C43 at 60 percent; EBEBF5 at 60 in the dark). */
+@androidx.compose.runtime.Composable
+fun secondaryText(): Color =
+    if (Brand.colors.ground.red < 0.5f) Color(0x99EBEBF5) else Color(0x993C3C43)
+
 /**
  * A headline's line breaking as Apple's: greedy, except that a two-line text
  * never ends on one word (TextKit's push-out: "Are you enjoying / Ancient Trees?",
