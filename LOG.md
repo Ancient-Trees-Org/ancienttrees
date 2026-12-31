@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 reader judge: a Bodhi tree at a temple near Nan, Thailand, live as a new place
+
+- **The Bodhi Tree of Wat Phra That Chae Haeng** (nan/nan_001, new one-tree place Nan, Thailand): a reader sent it from the app with the phone's own GPS fix. The photograph shows a big, thick-trunked sacred fig on a raised white platform in the temple courtyard, in clear daylight. The pin is confirmed, the reader's six-metre girth is in the story as a visitor's measure, and the temple facts come from Thai Wikipedia. It is not in the Ministry of Culture heritage register. The two plaques at its foot are too small to read in this frame, so nothing was taken from them; the place's context asks visitors what they say. A monk walks past in the photograph (`people_shown`), but it is the only photograph, so it leads. Titles in all eight app languages; the city's names were looked up (city_names.py). The congratulation mail goes through tree_approved.py once the page is live.
+- Empty this run: copyright notices, the sighting queue, reports, note checks, reader edits, new notes, feedback. `reader_backlog.py --unjudged` was empty at the start and at the end; the Bodhi tree was waiting as a lead, not dropped. Preflight: 0 problems (after removing null age keys and shortening the meta description). qa source-only and i18ncheck: clean.
+
 ## 2026-12-31 reader judge: the Brighton cork oak's canopy, from its reader's note, on the page
 
 - **The Cork Oak of Brighton Town Hall** (melbourne/mel_031): the reader who added it left a note giving the canopy as about 50 metres wide. No source measures the spread, so the story now gives it as a visitor's figure. The note check is closed `fixed`, with no answer under the note because nothing on the page was wrong. No translation carries this tree. The note was read and marked seen.

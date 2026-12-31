@@ -46,6 +46,34 @@
    "agreed": null
   },
   {
+   "id": "lead:ae394646-ddb2-4559-80c6-e3bff24e5f34",
+   "seen": "2026-12-31",
+   "kind": "a tree we do not map",
+   "tree": "Bodhi Tree in Phu Phiang District",
+   "city": null,
+   "species": "Bodhi Tree",
+   "photo": "p_d93970960448b4b419fbff19/AE394646-DDB2-4559-80C6-E3BFF24E5F34.jpg",
+   "reader_note": "Located outside the Wat Phra That Chae Harng temple. ",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bodhi Tree"
+   },
+   "verdict": "publish",
+   "reason": "Big Bodhi tree on a raised platform in the courtyard of Wat Phra That Chae Haeng, Nan; phone GPS fix at the tree; live as nan/nan_001",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:09f27401-86cf-4a3d-a796-f408968ea12a",
    "seen": "2026-12-30",
    "kind": "photo of a tree we map",
