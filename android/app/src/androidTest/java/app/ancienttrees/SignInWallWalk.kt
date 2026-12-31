@@ -115,6 +115,20 @@ class SignInWallWalk {
         app.ancienttrees.account.MailConsent.pending = null
     }
 
+    // Hidde, 2026-12-31: "de uitlijning en balans van het loginscherm op ios is beter". The line
+    // under the promise was pulled up and left its room behind, so the top stood 7 too high.
+    @Test fun thePromiseStandsInTheMiddleOfItsRoom() {
+        launch()
+        // The wall takes every touch and so folds its texts into itself: read them unmerged.
+        rule.waitUntil(slow) { rule.onAllNodes(hasTestTag("wall-line"), useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() }
+        rule.waitForIdle()
+        fun box(tag: String) = rule.onNodeWithTag(tag, useUnmergedTree = true).fetchSemanticsNode().boundsInRoot
+        val room = box("wall-room")
+        val above = box("wall-icon").top - room.top
+        val under = room.bottom - box("wall-line").bottom
+        assertTrue("$above above the icon, $under under the line", kotlin.math.abs(above - under) <= 3f)
+    }
+
     @Test fun signedInNeverSeesTheWall() {
         launch("-signed-in", "-tab=0")
         rule.waitUntilAtLeastOneExists(hasTestTag("tab-collect"), slow)

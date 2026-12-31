@@ -17,6 +17,14 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 - **The blue "You need a ticket to see this tree" block now shows two lines and Read more** (Hidde: the text is "soms echt mega lang"). It held up to 714 characters, half of the 458 ticketed trees over 200, and was the one access text that never folded. On a phone General Sherman's went from 274 to 39 pixels. The full text stays in the page. The website has it at the next deploy, iPhone and Android with their next version. qa's `check_the_story_folds_alike` holds all three.
 
+## 2026-12-31 session: Android build 23, the sign-in screen as on the iPhone
+
+- **The Android sign-in screen has the iPhone's balance** (Hidde: "de uitlijning en balans van het loginscherm op ios is beter"). The promise stood too high because the line under it left empty room behind; the tick and the terms were darker than on the iPhone; tall phones now keep the iPhone's air at top and foot. Measured beside the iPhone: every element within 5 points. A test fails when the promise leaves the middle.
+- **Build 21 in the store, seven days, 12 phones, no crash.** All five app freezes came from three phones in the United States, probably Google's test robots; one phone in Romania had one slow start of 3.6 seconds.
+- **The freeze counter counted nonsense**: one phone in Barcelona sent ten visits frozen for 292 million years, Android's "no value". Fixed in 23, with a test.
+- **Slow photographs** (Hidde's question): our own files come in 0.15 to 0.4 seconds and stay on the phone. 282 of 4,341 page photographs still come from other sites, about a second each; zooming in fetches the original, which on Wikimedia averages 6 MB. Nothing changed.
+- Hidde said yes to sending it with a slow rollout, after this look. The release check of 23 runs first. Build 22 was never sent; 23 takes its place.
+
 ## 2026-12-31 reader judge: the Hotsboom near Maastricht, two Budapest trees get their first photograph
 
 - **What changed on the site:** a new place, Gronsveld, with one tree: **the Hotsboom** (gronsveld/grv_001), a large-leaved lime at the edge of the Savelsbos that once marked the border between the lordship of Cadier and the county of Gronsveld. Archive papers name a boundary tree of that name on the spot in 1444. A reader sent it as "Lime in Maastricht" with the phone's GPS fix, 13 m from the national register's entry (LRMB 1696950) and 7 m from Wikidata's. Both ages are on the page: the register's planting date of 1800 to 1850, and the 300 to 400 years Wikipedia gives. The 4.5 m girth is the reader's and says so. Their photograph leads. It shows a man at the bench, so it is marked `people_shown`. Titles are in eight languages and the city names have been looked up.

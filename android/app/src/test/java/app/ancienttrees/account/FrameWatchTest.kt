@@ -20,4 +20,11 @@ class FrameWatchTest {
             v.props(),
         )
     }
+
+    // Build 21, a phone in Barcelona, 2026-12-31: ten visits "frozen" for 9223324342463 ms.
+    @Test fun aFrameAndroidNeverTimedIsNoFrozenFrame() {
+        val v = FrameWatch.Visit()
+        v.frame(9_223_324_342_463, 44_000, "Map"); v.frame(-1, 44_000, "Map"); v.frame(16, 45_000, "Map")
+        assertNull(v.props())
+    }
 }

@@ -411,7 +411,7 @@ internal fun Ask(
                 Box(Modifier.size(22.dp), contentAlignment = Alignment.Center) {
                     Icon(
                         if (mailYes) Sym.CheckBox else Sym.CheckBoxBlank, null,
-                        tint = if (mailYes) brand.moss else brand.inkSoft, modifier = Modifier.requiredSize(29.dp),
+                        tint = if (mailYes) brand.moss else brand.inkSoft.copy(alpha = 0.7f), modifier = Modifier.requiredSize(29.dp),
                     )
                 }
                 Text(mailWords, fontSize = 13.sp, lineHeight = 18.sp, color = brand.inkSoft, modifier = Modifier.weight(1f))
@@ -447,7 +447,8 @@ private fun Terms() {
         withLink(LinkAnnotation.Url("https://ancienttrees.app/privacy", links)) { append(stringResource(R.string.signin_privacy_link)) }
         append(stringResource(R.string.signin_terms_3))
     }
-    Text(text, fontSize = 13.sp, color = brand.inkSoft, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+    // 18 between its lines, the iPhone's .footnote (measured 2026-12-31: Inter's own line gave 15.6).
+    Text(text, fontSize = 13.sp, lineHeight = 18.sp, color = secondaryText(), textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
 }
 
 /**
