@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 Android release check: not ready yet, three stages to run again
+
+- **Klaar om te releasen: nee.** 13 of 16 stages passed, the release bundle, the random touches and every flow among them. No fault in the app was found, nothing in it was changed, nothing was uploaded.
+- **Why three failed**: the Mac was on battery with its lid closed and slept from 00:36 to 09:02. Two button screens (My trees signed in, Profile signed out) stood still in that sleep, and afterwards the emulator could no longer look up any server name, so the feed tiles and the test account walks failed. For the two button screens and one notification walk (`PushWalk#several_new_trees_open_the_list_of_them`) that cause is likely, not proven.
+- **Left**: the three stages again on a freshly started emulator (`release_check.py --run <dir> --failed`); the session "Android test status" does it.
+- **For Hidde**: a night check needs the charger and an open lid. On a real phone, look at the three opening photographs, Done and Share after adding a tree, the first tree's card with the largest letters, and "Keep me posted" on the profile (no test presses it).
+
 ## 2026-12-30 reader judge (20:00 UTC): nothing to judge, Amsterdam still waits for its photograph
 
 - **Nothing changed in the product; this run did nothing useful beyond checking.**
