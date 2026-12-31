@@ -9099,6 +9099,23 @@
     "species": "Sweet Chestnut"
    }
   },
+  "e8b985a4-719a-497e-b766-4f72495d5efd": {
+   "seen_at": "2026-12-31T07:38:37",
+   "tree": "bangkok/bkk_008",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 13.732403,
+    "lng": 100.511994,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Huge Tree at Marine Department ferry with shire",
+    "note": null,
+    "species": "Fig"
+   }
+  },
   "ea7cc404-6641-42fa-b5e6-537ea4903607": {
    "seen_at": "2026-12-13T21:35:40",
    "tree": "castle-donington/cdg_001",
