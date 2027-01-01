@@ -5648,6 +5648,16 @@
         "The Jefferson Park Giant Sequoia"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_bd4b33911efb53e848c36cea",
+      "place_slug": "poole",
+      "place_name": "Poole",
+      "date": "2027-01-01",
+      "trees": [
+        "The Leaning Pine of Poole Park"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
