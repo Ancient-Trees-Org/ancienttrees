@@ -2324,6 +2324,22 @@
     "species": "White Fig and Banyan Fig"
    }
   },
+  "3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22": {
+   "seen_at": "2027-01-01T22:56:20",
+   "tree": "pemberton/pem_005",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -34.421354,
+    "lng": 115.862726,
+    "months": [
+     1
+    ],
+    "name": "Karri in Pemberton",
+    "note": "8decf39c8b659171",
+    "species": "Karri"
+   }
+  },
   "3ffa2344-7a0d-4f35-95e6-10ea5f64928e": {
    "seen_at": "2026-12-19T13:59:14",
    "tree": "budapest/bud_015",
