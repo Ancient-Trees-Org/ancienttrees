@@ -1586,12 +1586,30 @@ def run(base, only_walk=False):
         if CLAIMS:
             # The verdict is in. Chrome can take eight minutes to close after
             # this many pages (2027-01-01, three of three on the Mac), so a
-            # share does not wait for it: run_at_once() ends what is left.
+            # share ends its own Chrome instead.
             code = verdict(base, failures)
             sys.stdout.flush()
+            end_own_chrome()
             os._exit(code)
         browser.close()
     return verdict(base, failures)
+
+
+def end_own_chrome():
+    """Kill every process this one started, and what those started. Chrome
+    runs in a process group of its own, so the parent ids are the way."""
+    kids = {}
+    for line in subprocess.run(["ps", "-Ao", "pid=,ppid="], capture_output=True, text=True).stdout.splitlines():
+        pid, parent = map(int, line.split())
+        kids.setdefault(parent, []).append(pid)
+    todo = list(kids.get(os.getpid(), []))
+    while todo:
+        pid = todo.pop()
+        todo += kids.get(pid, [])
+        try:
+            os.kill(pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError):
+            pass
 
 
 def verdict(base, failures):
@@ -1616,14 +1634,8 @@ def run_at_once(base, only_walk, n):
             cmd.append("--walk")
         began = time.time()
         logs = [tempfile.TemporaryFile("w+", encoding="utf-8") for _ in range(n)]
-        copies = [subprocess.Popen(cmd, stdout=f, stderr=subprocess.STDOUT, start_new_session=True) for f in logs]
-        codes = []
-        for c in copies:
-            codes.append(c.wait())
-            try:
-                os.killpg(c.pid, signal.SIGKILL)    # its own Chrome, in its own group
-            except (ProcessLookupError, PermissionError):
-                pass
+        copies = [subprocess.Popen(cmd, stdout=f, stderr=subprocess.STDOUT) for f in logs]
+        codes = [c.wait() for c in copies]
         for i, f in enumerate(logs, 1):
             f.seek(0)
             print("Chrome %d of %d, exit %d\n%s" % (i, n, codes[i - 1], f.read()))
