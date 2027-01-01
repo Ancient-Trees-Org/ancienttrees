@@ -10217,6 +10217,22 @@
     "species": "Holm Oak (Quercus ilex)"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000003384": {
+   "seen_at": "2027-01-01T19:44:36",
+   "tree": "kilmacanogue/kmg_001",
+   "values": {
+    "age": null,
+    "girth_cm": 661,
+    "lat": 53.173477,
+    "lng": -6.139996,
+    "months": [
+     1
+    ],
+    "name": "European Yew in Avoca Handweavers garden, open to the public, Kilmacanoge, Co Wicklow, Ireland",
+    "note": "9da4271adb2c6907",
+    "species": null
+   }
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "seen_at": "2026-12-05T13:33:34",
    "tree": "new-york/nyc_145",
