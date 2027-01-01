@@ -1720,6 +1720,16 @@
    "outcome": "holds",
    "what": "no doubt in it: the adder's own description of a living tree, flagged for the word uprooted; the survey fact recorded in verify_notes",
    "closed": "2027-01-01"
+  },
+  "p_4a3e8be0cafb822ba00b39d3|gsb_001": {
+   "tree_id": "gsb_001",
+   "city": "gisborne",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2027-01-01T23:57:04.253297+00:00",
+   "flagged": "2027-01-01T23:58:49",
+   "status": "open"
   }
  }
 }

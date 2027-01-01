@@ -3785,6 +3785,22 @@
     "species": "Black Mulberry"
    }
   },
+  "5efc1fe0-24c1-46e1-bd82-5444fbfb8711": {
+   "seen_at": "2027-01-01T23:58:51",
+   "tree": "gisborne/gsb_001",
+   "values": {
+    "age": "135",
+    "girth_cm": null,
+    "lat": -38.668397,
+    "lng": 178.027328,
+    "months": [
+     1
+    ],
+    "name": "Gisborne Courthouse Pohutukawa Tree",
+    "note": "a4cfb2c292cae4e5",
+    "species": "Pohutukawa"
+   }
+  },
   "5f7fc7ff-ec73-4d70-8775-0fb3cb670c8a": {
    "seen_at": "2026-12-10T10:25:03",
    "tree": "copenhagen/cop_058",
