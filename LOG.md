@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: two new ambassadors, Tacoma and Kilmacanogue
+
+- **Tacoma and Kilmacanogue have ambassadors**: two readers answered our mail asking to look after their place, and that answer is the yes, so both badges are on (`ambassador.py --grant --send`). This machine had no mail credentials, so the standard "Looking after" welcome did not go; the next knock's `--welcome-missing --send` sends it. The Tacoma reader asked how much time it takes: the welcome says "Whenever you have time", so it needed no draft (feedback 3388, 3389 closed handled).
+- One new note, under the Chestnut of Renaio (barga/bga_001): it is the adding reader's own text, naming the five monumental chestnuts of Renaio, and the page and its leads already carry that. It doubts nothing; marked seen.
+- No photographs, leads, reports, note checks, readers' edits, tips or copyright notices waited. The 12 `mine` leads are our own account's. reader_backlog --unjudged was empty at start and end.
+
 ## 2027-01-01 reader judge: first photograph for the Willow Oak Circle in Washington DC
 
 - **The Willow Oak Circle (washington-dc/wdc_009) has its first photograph**: a reader's October shot of the ring of willow oaks from the path, sharp and in daylight, and it leads. Its pin moved 51 m to the photo's GPS fix and is now confirmed. I ran the publish without `--send`, so the photo-live mail was not queued; I queued it afterwards with the script's own `queue_mail()`, and it goes out with the next after-deploy flush.
