@@ -882,6 +882,14 @@
    "android": "MapTab.kt LaunchedEffect(retap): onUseMyLocation when location is not allowed (SecondTapWalk; in the next build)",
    "status": "one-sided",
    "why": "Only the phones have a tab bar; iPhone and Android do the same"
+  },
+  {
+   "what": "Move the pin: the address field stands under the title bar, so an address can be typed there",
+   "since": "2027-01-01",
+   "web": "no pin map on the website",
+   "ios": "PlacePin.swift: the navigation bar pushes the field down by itself; nothing to change",
+   "android": "PinPicker.kt topCovered, measured from PlacePin's own bar (PinOverSheetWalk; in the build after 23)",
+   "status": "done"
   }
  ]
 }

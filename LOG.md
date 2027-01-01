@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 session: Android, an address can be typed again under Move the pin
+
+- **On Android the address field on "Where is it really?" lay hidden behind the title bar**, so nobody could type an address there. It now stands right under the bar, as on the iPhone; typed coordinates lead to the right spot. It counts wherever that map opens: a tree's page, Edit tree, a draft and a tree of your own. The pin and the map did not move.
+- **In the next Android build, after 23.** Nothing was sent to Google. The iPhone never had the fault.
+- The new test fails on the old version (field at 65, bar down to 231) and passes on the new one; the two older tests of this screen and the unit tests pass too. Looked at on the emulator, one screen size; picking a suggested address was not tried, only typed coordinates.
+
 ## 2027-01-01 reader judge: the Leaning Pine of Poole Park live, a yew from Poland held with a question
 
 - **New on the map: the Leaning Pine of Poole Park** (poole/pol_001, a new one-tree place called Poole). It is a Corsican pine by the boating lake. The wind half uprooted it, it kept growing with a low, almost level trunk, and it now rests on wooden supports. The reader's photograph leads and their two close-ups of the shoots are in the gallery; one was a screenshot, cut free of the phone's navigation bar. The pin is where they placed it by hand, so it is approximate. The app dated the photos January, but pollen cones on every shoot show late spring, so they are filed as May. Their line about children climbing the tree stays out of the story. Titles are in all eight app languages.
