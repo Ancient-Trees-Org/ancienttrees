@@ -56,15 +56,17 @@
       "access": "Free, on the street in front of the building",
       "transport": "Bus to Korinbo, about 5 minutes on foot, just west of Kenrokuen",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Grand_chinquapin_tree_in_front_of_Shiinoki_Cultural_Complex_of_Ishikawa_Prefecture.JPG",
-        "license": "CC BY-SA 4.0",
-        "attribution": "そらみみ, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/kan_001-the-chinquapins-of-dogata-93ddea1a.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "approved_by": "viewing pass",
-        "approved_on": "2026-10-13",
-        "width": 3264,
-        "height": 2448,
-        "taken_month": 1
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "source": "contributor",
+        "contributor_user_id": "p_0b409d64fa8e01dad99e3961",
+        "sighting_id": "93ddea1a-e11e-4a54-b6ce-08c8898b25a1",
+        "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: The Dogata chinquapin seen whole from the lawn in front of the Shiinoki Cultural Complex: the low broad dome of dark evergreen crown on many sprawling limbs held up by wooden props, the brown-brick and stone building with its arched entrance on the left. Sharp, daylight, colour, 1600 px, nobody in frame. A reader's photograph of the tree itself, so it leads over our Commons one, which moves to the gallery. Species seen: dense dark glossy evergreen crown, a broad low dome on many spreading grey limbs, the Castanopsis habit of the page's photograph. Fits the description: broad, low, heavily built chinquapin on props beside the entrance of the old prefectural office (Shiinoki Cultural Complex), exactly as the recognition line puts it. Beside the photographs on the page: Both show one low, very wide dome-shaped evergreen crown, far wider than tall, over a fan of many sprawling limbs propped on wooden poles in a kerbed grass bed, with the brown-brick building of the old prefectural office behind. The reader stood on the lawn further back and to one side; the page's photograph is taken closer from the paved forecourt. Winter light against sunshine is no conflict.. The same trunk by: the fan of many low, sprawling limbs spreading out sideways from a short trunk under a flat-bottomed dome of crown, each limb propped on its own wooden pole. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -73,7 +75,20 @@
       "official_register": {
         "name": "National Natural Monument (Agency for Cultural Affairs), designated 24 August 1943",
         "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/siseki/3-4.html"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Grand_chinquapin_tree_in_front_of_Shiinoki_Cultural_Complex_of_Ishikawa_Prefecture.JPG",
+          "license": "CC BY-SA 4.0",
+          "attribution": "そらみみ, via Wikimedia Commons",
+          "status": "approved",
+          "approved_by": "viewing pass",
+          "approved_on": "2026-10-13",
+          "width": 3264,
+          "height": 2448,
+          "taken_month": 1
+        }
+      ]
     },
     {
       "id": "kan_002",
