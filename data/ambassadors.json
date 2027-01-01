@@ -5588,6 +5588,16 @@
         "The Pair at the Edge of the Wood"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_8c1a02a6d8331863f5031dae",
+      "place_slug": "dubai",
+      "place_name": "Dubai",
+      "date": "2027-01-01",
+      "trees": [
+        "The Lone Ghaf of the Mugatrah Dunes"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
