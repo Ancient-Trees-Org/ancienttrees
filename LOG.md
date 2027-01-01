@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the pin of Ireland's tallest tree moved to where a reader put it
+
+- **The Tallest Tree in Ireland, Powerscourt (enniskerry/enk_001): the pin moved 34 m to where a reader placed it by hand (report 1000263).** Our pin was approximate and only a guess from the register's point, and the 2026-12-30 mail had said it stood on the wrong side of the path. The pin follows the reader, and `location_precision` stays `approximate` because a hand-placed spot is not a GPS fix. The standard pin thank-you went.
+- One new note read and marked seen: the Covaleda yew (cov_002), a short description in Spanish. Nothing to hide, and no doubt or new fact in it.
+- Nothing else waited: no copyright notices, queued photographs, note checks, reader edits, feedback or tips. The 12 `lead` rows in _sightings.json are still our own account's (`mine`). `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2027-01-01 reader judge: a reader's yew near the Laguna Negra is live in Covaleda
 
 - **New tree: The Yew near the Laguna Negra (covaleda/cov_002), with the reader's photograph as its lead.** It was sent through the app today and shows a broad old yew among Scots pines, with ferns and granite on the forest floor, in the pinewood of the Parque Natural Laguna Negra y Circos Glaciares de Urbión in Soria. It is plainly special and on public ground. The reader placed the pin by hand, so it stays `approximate`, and the access line says the pin marks the area. No register entry or article names this yew. The story is two sourced sentences about where it grows. No age was invented. The reader's name for it, "Tejo centenario", is kept in verify_notes only. Filed as August from the photograph's own date, with no season (evergreen). It went under Covaleda, whose Pino Rey is 3 km south; the lake lies across Vinuesa and Covaleda. One sentence about the yew was added to Covaleda's intro. A repeated recognition sentence came out to keep the intro under 100 words. Titles in the eight app languages are applied. The congratulation mail goes out with tree_approved.py after the deploy.
