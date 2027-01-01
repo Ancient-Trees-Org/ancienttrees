@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: Ireland's tallest tree shows a visitor's 2024 height and how to find the trunk
+
+- **The Tallest Tree in Ireland, Powerscourt (enniskerry/enk_001): the story now gives a visitor's 2024 re-measurement, 59.3 m after storm damage, beside the estate's 61.5 m (suggested edit 1000264, closed `changed`).** The sender is not an ambassador, so the edit was read as a correction. No published 2024 figure turned up, so `height_m` stays at the estate's number and the new figure is given as the visitor's. The FAQ answer says the same. "No newer measurement is known" came out of the story because it is no longer true. A search summary mentions an Irish Forestry table giving 60.1 m for 2016, but the journal's PDF returned 401, so it is not used.
+- **The recognition line now tells the trunk apart from its neighbour.** It now reads: a clean trunk with its short dead twigs removed, about 20 m north of the River Walk before its first bend east of the Weir's Lodge gate. This comes from the same reader's new note and the edit. The note was flagged "dead" for its dead twigs. It doubts nothing, so its check is closed `holds` and the note is marked read. No mail or answer goes, because changing the page is the answer.
+- Nothing else waited: no copyright notices, queued photographs, note checks, reader edits, feedback, tips or readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2027-01-01 reader judge: the pin of Ireland's tallest tree moved to where a reader put it
 
 - **The Tallest Tree in Ireland, Powerscourt (enniskerry/enk_001): the pin moved 34 m to where a reader placed it by hand (report 1000263).** Our pin was approximate and only a guess from the register's point, and the 2026-12-30 mail had said it stood on the wrong side of the path. The pin follows the reader, and `location_precision` stays `approximate` because a hand-placed spot is not a GPS fix. The standard pin thank-you went.

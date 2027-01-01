@@ -1668,6 +1668,19 @@
    "outcome": "fixed",
    "what": "planter already on the page as a visitor's word; the visitor's 33 m height now stands beside the register's 30 m in the story",
    "closed": "2026-12-31"
+  },
+  "p_4742ea3ce47e72678734a89c|enk_001": {
+   "tree_id": "enk_001",
+   "city": "enniskerry",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2027-01-01T01:01:38.47+00:00",
+   "flagged": "2027-01-01T01:03:17",
+   "status": "closed",
+   "outcome": "holds",
+   "what": "no doubt in it: dead twigs removed from the trunk, not a dead tree; the clean trunk now tells it apart in the recognition line",
+   "closed": "2027-01-01"
   }
  }
 }
