@@ -1703,7 +1703,10 @@
    ],
    "updated_at": "2027-01-01T17:34:30.934856+00:00",
    "flagged": "2027-01-01T17:36:12",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: planting year 1930, the Prince of Wales and Sweetwaters Ranch are in the story and fields",
+   "closed": "2027-01-01"
   }
  }
 }

@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: a quiet run, one note read
+
+- Nothing changed in the product. One new note under the Prince of Wales Oak at Sweetwaters (ol-pejeta/olp_001) gives its planting in 1930 by Edward, Prince of Wales, at what was Sweetwater Ranch. The page already carries all of it from the board at the tree, so the note check closed `holds` ("already on the page") and the note is marked read.
+- Nothing else waited: no copyright notices, queued photographs, reports, reader edits, feedback, tips, mailed photos or readers' words. The 12 `lead` rows in _sightings.json are still our own account's (`mine`). reader_backlog `--unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2027-01-01 reader judge: the Broad Olive of the Temple of Juno Terrace is found and has its first photograph
 
 - **The Broad Olive of the Temple of Juno Terrace (agrigento/agr_007) has its first photograph, and now we know which trunk it is.** The register's point lay on the temple stones, so until now nobody knew which olive it meant. The reader's daylight photograph shows a very broad olive on splayed bare roots that splits low into several heavy limbs. The photo's own GPS is 6 m from the register point. I laid it beside the Commons photograph of the famous spiral olive (agr_001, about 66 m west), which is a single leaning stem in a dry-stone ring, and this is plainly a different tree. It fits the register's squat, widest olive. Theirs leads. The pin moved 6 m to the photo's fix and is now `confirmed`. The story had said the tree was unpinned and had no picture, and asked for a photograph, so I rewrote it from the same register facts (it has no translations). `taken_month` 1 is from the photograph's own date. No `season_seen`, since an olive is evergreen. The photo-live mail goes after the deploy (`--flush-mail`).
