@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 session: the one iPhone 1.1.1 that ended on screen, looked into
+
+- **Nothing changed in the product.** One phone in Japan (1 January, 14:45 UTC) reported that build 57 had ended while on screen. Most likely somebody swiped it away while it was still starting; not proven.
+- **What speaks against a crash:** our crash reporter sent nothing for build 57, from any phone. The app ended before its first measurement, so in the first moments after opening, and no freeze of two seconds or more was noted. The same phone then opened the app five times in 36 seconds, each time as far as the sign-in wall, signed in with Google and used the map, Discover and two saves without trouble.
+- **Tried on a simulator with the store's own code (iOS 26.5):** five fresh installs opened in Japanese, no crash. Swiped away calmly or about two seconds after opening: no report. Held still just after opening and then swiped away: exactly the report from Japan.
+- Left unanswered in data/crash-fixes.json on purpose: an answer would silence a second phone with the same.
+- **Android build 23 is live** for 20% since 13:29 Dutch time. One real phone so far, no crash.
+
 ## 2027-01-01 reader judge: two readers' trees live, the Jefferson Park sequoia in Tacoma and a new place, Asolo
 
 - **Tacoma, tac_012, The Jefferson Park Giant Sequoia.** A reader's photograph of the whole tree. It stands on the City of Tacoma Heritage Tree register (DBH 147 in, against 83 in for the Wright Park sequoia), which is the story's source. The reader's note reads as copied from a website or a chatbot, so it went under `left` in reader-text-notes.json and does not show as their note. Its "largest outside California" claim traces back only to monumentaltrees.com and forum posts, so it is not on the page. The pin is the reader's, placed by hand, so it is approximate.
