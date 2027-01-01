@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 session: Android build 23 sent to Google, iPhone 1.1.1 is in the store
+
+- **Android build 23 (0.1.1) was sent for Google's review on Hidde's yes, with a rollout to 20%** (239 of 1,194 installs). Once approved it goes out by itself. Release notes in ten language versions.
+- **The rollout of build 21 is stopped**, so that 23 could take its place: Play allows no new release beside one that is still rolling out. Whoever has 21 keeps it, and 23 goes to the same phones first. Build 21 had 17 phones and no crash.
+- **iPhone 1.1.1 (build 57) is live**, in its phased release since 31 December, day 2 today. 35 phones, no crash in our own numbers. Of 16 new people who saw the sign-in wall, 15 passed it. Apple has no numbers on it yet.
+- Google warns that 23 carries no debug symbols for native code. That is other people's code (the map, the translator), delivered without them; our own code is readable. Nothing to do.
+- **Still to do:** see whether Google approved 23, then watch crashes, sign-in and added trees for a few days before 100%. No record was found of 23 having run on a real phone.
+
 ## 2027-01-01 daily digest: settled trees no longer read "open"
 
 - Nothing changed in the product. Hidde's digest page showed four readers' trees as "open" that the judge had already dealt with (three live, one kept as a lead). It now takes the status from data/judgements.json (`tip_verdicts()` in show_digest.py, with a test).
