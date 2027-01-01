@@ -28493,6 +28493,37 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "rome/rom_038"
+  },
+  {
+   "sighting_id": "38e344c5-bf2f-43db-800d-2cce12011d85",
+   "user_id": "p_90bc8bfa60c27da59d5ed435",
+   "mine": false,
+   "name": "Prosopis juliflora",
+   "unsure_among": null,
+   "species": "Prosopis juliflora",
+   "age": "400+ years d",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 26.0320086379537,
+   "longitude": 50.5608741556768,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_90bc8bfa60c27da59d5ed435/38E344C5-BF2F-43DB-800D-2CCE12011D85.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
