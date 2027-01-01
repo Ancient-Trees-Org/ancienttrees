@@ -5608,6 +5608,16 @@
         "The Figs of Plaza de San Francisco"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_90bc8bfa60c27da59d5ed435",
+      "place_slug": "bahrain",
+      "place_name": "Bahrain",
+      "date": "2027-01-01",
+      "trees": [
+        "The Tree of Life"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
