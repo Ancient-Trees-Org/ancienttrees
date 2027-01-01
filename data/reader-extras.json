@@ -4122,6 +4122,33 @@
    },
    "tree": "los-angeles/lax_031"
   },
+  "90019786-202d-4c8c-bb9d-e242930ead03": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "vlv_001-the-catalpa-of-stoneleigh-90019786-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2027-01-01",
+     "file": "vlv_001-the-catalpa-of-stoneleigh-90019786-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the long low limb that leaves the trunk sideways and bends down in knobbed elbows",
+     "in_new": "left half, crossing in front of the trunk, with the stone-pillared shelter's roof at the right edge",
+     "in_old": "right of the trunk at mid height, reaching toward the stone-pillared shelter"
+    },
+    "2": {
+     "feature": "the short burled trunk forking into three upright stems, the low limb leaving to the right",
+     "in_new": "centre, the burls at the fork in sunlight, the low limb out to the right",
+     "in_old": "centre, the fork above the thick trunk, the low limb out to the right"
+    }
+   },
+   "tree": "villanova-pennsylvania/vlv_001"
+  },
   "90aa5d92-64b3-439f-b2b3-a56cc8b41136": {
    "extras": {
     "1": {

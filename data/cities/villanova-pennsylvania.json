@@ -1,0 +1,114 @@
+{
+  "city": "Villanova",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Villanova is a Main Line suburb west of Philadelphia, best known for its university. On County Line Road lies Stoneleigh, a former estate that Natural Lands now runs as a free public garden. Its great tree is a southern catalpa that was already mature in 1914, when a tennis court was laid out beside it. Today the court is Catalpa Court, a garden built around the tree, which stands 25 metres tall and more than five metres round.",
+  "meta_description": "The southern catalpa of Stoneleigh in Villanova, PA: mature before 1914, 204 inches round and 82 feet tall, one of Pennsylvania's largest.",
+  "question_meta": "Stoneleigh's southern catalpa in Villanova was already mature in 1914 and is among the largest of its kind in Pennsylvania.",
+  "question_answer": "Villanova's oldest mapped tree is the southern catalpa at Catalpa Court in Stoneleigh, the free public garden on County Line Road. It was already a mature tree when a tennis court was built beside it in 1914. Natural Lands measured it at 204 inches (about 5.2 metres) round and 82 feet (25 metres) tall.",
+  "question_context": "Stoneleigh was the Bodine family's estate in Villanova, on the Main Line west of Philadelphia. In 1914 Samuel Bodine had a tennis court built there, designed by John Charles Olmsted and Frederick Law Olmsted Jr., and at the edge of the new court stood a southern catalpa that was already a mature tree. The estate is now Stoneleigh: A Natural Garden, run by the land trust Natural Lands, and free to visit. The old court has become Catalpa Court, a garden built around the tree.\n\nNatural Lands gives the catalpa a trunk 204 inches round, a crown 63 feet across and a height of 82 feet, about twice what the species usually reaches, and counts it among the largest southern catalpas in Pennsylvania, third or fourth depending on the year. A storm took a large part of its main trunk decades ago. Southern catalpa comes from the Gulf Coast states and is grown far beyond them for its big heart-shaped leaves, its white summer flowers and the long bean pods that hang on through winter. The garden is open Tuesday to Sunday.",
+  "hero_tree_id": "vlv_001",
+  "oldest_tree_id": "vlv_001",
+  "trees": [
+    {
+      "id": "vlv_001",
+      "name": "The Catalpa of Stoneleigh",
+      "species": "Southern Catalpa (Catalpa bignonioides)",
+      "location": {
+        "address": "Catalpa Court, Stoneleigh: A Natural Garden, 1829 County Line Road, Villanova, Pennsylvania",
+        "latitude": 40.0422855792715,
+        "longitude": -75.339109899989,
+        "neighbourhood": "Stoneleigh"
+      },
+      "girth_cm": 518,
+      "height_m": 25,
+      "story": "When the Olmsted brothers laid out a tennis court on the Bodine family's Stoneleigh estate in 1914, this southern catalpa already stood at its edge as a mature tree. The court has since become Catalpa Court, a garden Natural Lands built around the tree. Natural Lands measured it at 204 inches round (about 5.2 metres) and 82 feet tall (25 metres), with a crown 63 feet across. That makes it one of the largest of its kind in Pennsylvania, and about twice the height the species usually reaches. A storm took a large part of its main trunk decades ago.",
+      "how_to_recognise": "The great catalpa of Catalpa Court: a short, thick, gnarled grey trunk that splits into several crooked limbs, one bending out low and sideways, with long bean pods hanging in the crown through winter and a stone-pillared shelter beside it.",
+      "verified_sources": [
+        "https://www.natlands.org/news/under-heart-shaped-leaves/ (Natural Lands, which owns Stoneleigh, 2020-06-16: an already mature southern catalpa at the edge of the tennis court Samuel Bodine had built in 1914, designed by John Charles Olmsted and Frederick Law Olmsted Jr.; the inspiration and setting for the new Catalpa Court; 204 inches round, 63 ft spread, 82 ft tall, against a usual maximum of about 40 ft; lost a large section of its main trunk in a storm decades ago; fourth largest of its kind in Pennsylvania)",
+        "https://www.natlands.org/news/stoneleighs-stately-trees/ (Natural Lands, 2021-12-09: the same measurements, called the 3rd largest specimen in Pennsylvania)",
+        "https://www.natlands.org/stoneleigh/visit/ (Stoneleigh: free admission, Tuesday to Sunday 10 am to 5 pm)"
+      ],
+      "access": "Free, in Stoneleigh: A Natural Garden, run by Natural Lands. Open Tuesday to Sunday, 10 am to 5 pm; closed Mondays, Thanksgiving and Christmas. The ground under its crown is protected, so keep to the paths.",
+      "found_by_reader": {
+        "sighting_id": "90019786-202d-4c8c-bb9d-e242930ead03",
+        "date": "2027-01-01"
+      },
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 90019786) with three photographs, named 'The Southern Catalpa in Stoneleigh Garden', species 'Southern Catalpa', no age or girth of their own; their note points to the Pennsylvania Forestry Association's figures (204 in, 82 ft, measured some ten years ago) and says the ground under the crown is protected. Photographs viewed: the whole southern catalpa in winter, bare, from the slope below: a short, thick, gnarled trunk splitting into crooked limbs, long bean pods hanging in the crown, a stone-pillared shelter at the right, conifers behind, blue sky, daylight, colour. The two further ones show the same forking trunk closer up (one with a visitor walking past). Natural Lands, the owner of the ground, gives the same 204 in and 82 ft, so girth_cm 518 and height_m 25 are sourced. Its rank differs between its own articles (4th in 2020, 3rd in 2021), so the page says 'among the largest'. No planting year is known; 'already mature in 1914' is Natural Lands' and no age is derived from it. Pin hand-placed by the reader, so approximate; it lies inside Stoneleigh. No register entry within 100 m (corroborate.py).",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "90019786-202d-4c8c-bb9d-e242930ead03",
+        "date": "2027-01-01",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vlv_001-catalpa-of-stoneleigh.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+        "sighting_id": "90019786-202d-4c8c-bb9d-e242930ead03",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the whole southern catalpa in winter, bare, from the slope below: a short, thick, gnarled trunk splitting into crooked limbs, long bean pods hanging in the crown, a stone-pillared shelter at the right, conifers behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/vlv_001-the-catalpa-of-stoneleigh-90019786-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "90019786-202d-4c8c-bb9d-e242930ead03-extra-1",
+          "people_shown": false,
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vlv_001-the-catalpa-of-stoneleigh-90019786-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_3bb2d9b77f839015a3f92de9",
+          "sighting_id": "90019786-202d-4c8c-bb9d-e242930ead03-extra-2",
+          "people_shown": true,
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big is the Stoneleigh catalpa?",
+      "a": "Natural Lands measured it at 204 inches (about 5.2 metres) round and 82 feet (25 metres) tall, with a crown 63 feet across."
+    },
+    {
+      "q": "How old is it?",
+      "a": "No planting date is known. It was already a mature tree in 1914, when a tennis court was built beside it."
+    },
+    {
+      "q": "Can you visit it?",
+      "a": "Yes. Stoneleigh is free and open Tuesday to Sunday, 10 am to 5 pm, closed Mondays, Thanksgiving and Christmas. The tree stands at Catalpa Court."
+    }
+  ]
+}

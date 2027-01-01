@@ -221,6 +221,34 @@
    "agreed": null
   },
   {
+   "id": "lead:90019786-202d-4c8c-bb9d-e242930ead03",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "The Southern Catalpa in Stoneleigh Garden",
+   "city": null,
+   "species": "Southern Catalpa",
+   "photo": "p_3bb2d9b77f839015a3f92de9/90019786-202D-4C8C-BB9D-E242930EAD03.jpg",
+   "reader_note": "A very sturdy looking Southern Catalpa the first I’ve ever seen being uncommon in Pennsylvania. It reigns over the garden’s Catalpa Court. The Pennsylvania Forestry Association on its website has a girth of 204 in. and a height of 82 ft. but measured almost 10 years ago. The ground cover within trees’ drip line is protected in the garden. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Catalpa"
+   },
+   "verdict": "publish",
+   "reason": "Three photographs viewed: a big, gnarled southern catalpa, bare with its pods, at Catalpa Court in Stoneleigh, a free public garden. Natural Lands, the owner, gives 204 in round and 82 ft, already mature in 1914. Live as villanova-pennsylvania/vlv_001, a new place; pin hand-placed, so approximate; all three photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

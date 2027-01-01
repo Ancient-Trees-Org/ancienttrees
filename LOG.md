@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the great catalpa of Stoneleigh is live, Villanova is a new place
+
+- **New tree and place: The Catalpa of Stoneleigh (villanova-pennsylvania/vlv_001).** A reader sent it through the app today (sighting 90019786) with three photographs. It is a big, gnarled southern catalpa, bare, with pods in the crown, at Catalpa Court in Stoneleigh: A Natural Garden, the free public garden Natural Lands runs on County Line Road. Natural Lands owns the ground and gives its measurements: 204 in round (girth_cm 518), 82 ft tall (height_m 25), 63 ft across. It was already mature when the Olmsted brothers laid out a tennis court beside it in 1914, and a storm later took a large part of its main trunk. Natural Lands ranks it 4th in Pennsylvania in 2020 and 3rd in 2021, so the page says "one of the largest". No age was derived. The reader placed the pin by hand, so it stays approximate; it lies inside the garden.
+- All three photographs are on the page. The whole tree leads. Two trunk views are in the gallery, matched on the low sideways limb and the burled fork; one has a visitor walking past (`people_shown`). All are filed as December, `bare`. The place got its intro, question texts, FAQ, alias and its row in data/us-states.json. Titles are in the eight app languages. It went under Villanova, not Media (13 km off, which has an ambassador), because Villanova is the town at the pin. The congratulation mail goes through tree_approved.py after the deploy.
+- One new note read and marked seen: the Lone Ghaf in Dubai (dxb_002). It doubts nothing and needed nothing.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback or readers' words. reader_backlog `--unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2027-01-01 session: Android build 23 sent to Google, iPhone 1.1.1 is in the store
 
 - **Android build 23 (0.1.1) was sent for Google's review on Hidde's yes, with a rollout to 20%** (239 of 1,194 installs). Once approved it goes out by itself. Release notes in ten language versions.
