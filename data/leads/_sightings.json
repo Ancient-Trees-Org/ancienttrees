@@ -28204,6 +28204,43 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "melbourne/mel_032"
+  },
+  {
+   "sighting_id": "ff8047ed-5b08-4a39-ba76-042e2b1738e0",
+   "user_id": "p_8c1a02a6d8331863f5031dae",
+   "mine": false,
+   "name": "A Ghaf Tree Surrounded by the Desert",
+   "unsure_among": null,
+   "species": "Ghaf",
+   "age": "30",
+   "girth_cm": 800,
+   "girth_hugs": null,
+   "note": "The surrounding desert makes it look abandoned, yet this lonely tree may have been standing here for decades, quietly surviving against all odds.",
+   "latitude": 24.792695,
+   "longitude": 55.2786916666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_8c1a02a6d8331863f5031dae/FF8047ED-5B08-4A39-BA76-042E2B1738E0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/ff8047ed-5b08-4a39-ba76-042e2b1738e0-extra-1.jpg",
+    "out/sightings/ff8047ed-5b08-4a39-ba76-042e2b1738e0-extra-2.jpg"
+   ],
+   "extra_months": [
+    1,
+    1
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
