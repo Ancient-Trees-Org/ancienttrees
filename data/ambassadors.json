@@ -5696,6 +5696,26 @@
         "The Chestnut of Renaio"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_6fea4fa3bdfaee22c7def765",
+      "place_slug": "fallbrook",
+      "place_name": "Fallbrook",
+      "date": "2027-01-01",
+      "trees": [
+        "The Moreton Bay Fig of Fallbrook"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_38f879252212107efffdb23f",
+      "place_slug": "montevideo",
+      "place_name": "Montevideo",
+      "date": "2027-01-01",
+      "trees": [
+        "The Cedar of Lebanon in the Prado"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
