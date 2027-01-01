@@ -717,6 +717,28 @@
    "agreed": null
   },
   {
+   "id": "sight:e68b8dc4-753c-4d65-b287-ccb7fa9adcc4",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "Broad Olive of the Temple of Juno Terrace",
+   "city": "Agrigento",
+   "species": "Olive (Olea europaea)",
+   "photo": "out/sightings/e68b8dc4-753c-4d65-b287-ccb7fa9adcc4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive (Olea europaea)"
+   },
+   "verdict": "publish",
+   "reason": "A broad old olive in daylight, photo GPS 6 m from the register point on the Juno terrace; plainly not the spiral olive agr_001 (single leaning stem in a stone ring). Leads the page, which had no photograph; pin confirmed on the photo's fix; story no longer says it is unpinned and unphotographed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

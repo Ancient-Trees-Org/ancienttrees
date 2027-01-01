@@ -15999,6 +15999,18 @@
    "tree_id": "olp_001",
    "city_slug": "ol-pejeta",
    "pin_checked": "2027-01-01"
+  },
+  "e68b8dc4-753c-4d65-b287-ccb7fa9adcc4": {
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "agr_007",
+   "city_slug": "agrigento",
+   "file": "agr_007-broad-olive-of-the-temple-of-juno-terrace.jpg",
+   "reason": "A very broad old olive trunk fills the frame in daylight: a huge swollen base on splayed bare roots, splitting low into several thick limbs under a full crown, on an open terrace with a path at the right. Its position is 6 m from our pin on the Temple of Juno terrace. It is not the spiral olive agr_",
+   "lat": 37.2887466666667,
+   "lon": 13.6004466666667,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

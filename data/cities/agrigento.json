@@ -271,11 +271,11 @@
       "height_m": 6.5,
       "location": {
         "address": "Beside the Temple of Juno (Hera), Valle dei Templi, Agrigento",
-        "latitude": 37.28877,
-        "longitude": 13.60051,
+        "latitude": 37.288747,
+        "longitude": 13.600447,
         "neighbourhood": "Valle dei Templi, east end"
       },
-      "story": "Sicily's register places this olive's point on the stones of the Temple of Juno itself, which tells you the coordinate is off and the trunk has not been pinned. The tree it describes is real enough, an olive 5.5 metres round and 6.5 metres tall, wider than the better-known spiral olive about a hundred metres to the west.\n\nThat neighbour has the name, the photographs and a guidebook estimate of 500 years. This one has a register sheet and nothing else, no age, no picture, no dated sighting. It is still, by the register's numbers, the bigger tree. The register's girth of 5.5 metres beats the spiral olive's 4.2 by more than a metre.\n\nThe Temple of Juno stands at the eastern end of the Valley of the Temples, on the main route, with a paid car park close by. Every visitor who climbs to the temple is walking past the terrace where this olive grows, and the photographs all go to the famous one.\n\nWe would like to fix that. The mapped point carries a note asking for the position to be checked, and so do we. If you stand on the temple terrace and pick out the widest olive, a photograph of it with your location would turn this entry from a register line into a tree you can walk to. An age, if anyone has one, would be welcome too.",
+      "story": "By the register's numbers this olive is bigger than the famous one a hundred metres west, 5.5 metres round against the spiral olive's 4.2, and 6.5 metres tall.\n\nThat neighbour has the name, the photographs and a guidebook estimate of 500 years. This one has a sheet in Sicily's register of monumental trees, and nobody has published an age for it.\n\nIt grows on the terrace beside the Temple of Juno, at the eastern end of the Valley of the Temples, on the main route with a paid car park close by. Every visitor who climbs to the temple walks past it, and most of the photographs still go to its neighbour.",
       "verified_sources": [
         "https://www.openstreetmap.org/node/13001172775",
         "https://www.regione.sicilia.it/system/files/2026-07/elenco_degli_alberi_monumentali_di_sicilia_aggiornato_al_17.07.2026.pdf"
@@ -287,16 +287,30 @@
       "access": "Paid entry to the Valley of the Temples archaeological park; the Temple of Juno at the east end of the park is on the main route.",
       "transport": "By car, a paid car park ('Giunone') sits at this end of the park. Local buses run from Agrigento town to the park.",
       "how_to_recognise": "You can recognise it as the widest olive on the Temple of Juno terrace, 5.5 metres round and 6.5 metres tall, wider than the spiral-trunked olive about 100 metres west.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
-      "verify_notes": "Register sheet 02: olive, girth 550 cm, height 6.5 m. OSM node 13001172775 carries ref:masaf 002 but is tagged fixme=position, and its coordinates equal the register point, which lies on the Temple of Juno itself: the exact trunk is not settled (a different olive, 03 = agr_001, is the named one 100 m west). No dated sighting. The Commons geosearch there returns only temple pictures. Recognise: the biggest olive on the Juno temple terrace, 5.5 m round, more squat than agr_001. Approximate pin, register only.",
+      "verify_notes": "Register sheet 02: olive, girth 550 cm, height 6.5 m. OSM node 13001172775 carries ref:masaf 002 but is tagged fixme=position, and its coordinates equal the register point, which lies on the Temple of Juno itself: the exact trunk is not settled (a different olive, 03 = agr_001, is the named one 100 m west). No dated sighting. The Commons geosearch there returns only temple pictures. Recognise: the biggest olive on the Juno temple terrace, 5.5 m round, more squat than agr_001. Approximate pin, register only. 2027-01-01: a reader's photograph (sighting e68b8dc4) shows a very broad olive on splayed roots that splits low into several limbs, on level ground without a ring wall, its photo GPS 6 m from the register point and about 66 m from agr_001; laid beside the Commons photograph of agr_001 (single leaning stem in a dry-stone ring) it is plainly a different trunk, so the trunk is now settled and the pin confirmed on that fix. Story rewritten the same day: it had said the tree had no picture and was unpinned, and asked for a photograph.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/agr_007-broad-olive-of-the-temple-of-juno-terrace.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "source": "contributor",
+        "contributor_user_id": "p_b54a8f87465628a47fa12cdd",
+        "sighting_id": "e68b8dc4-753c-4d65-b287-ccb7fa9adcc4",
+        "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: A very broad old olive trunk fills the frame in daylight: a huge swollen base on splayed bare roots, splitting low into several thick limbs under a full crown, on an open terrace with a path at the right. Its position is 6 m from our pin on the Temple of Juno terrace. It is not the spiral olive agr_001 66 m west: compared with the Commons photograph of that one (a single leaning stem in a low dry-stone ring, a small pruned crown), this trunk is upright, far bulkier, splits into several limbs and stands on level ground with no ring wall. It fits the register's widest, squat olive of the terrace. The page had no photograph, so this leads. An orange sash is tied round the trunk; a small card on it carries no readable text. Species seen: olive: grey-green narrow leaves, deeply fissured pitted grey trunk, gnarled exposed roots. Fits the description: the broadest olive here, a squat massive trunk with a very wide base, wider than the spiral-trunked olive, on the Juno terrace by GPS.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "paid_entry": true
+      "paid_entry": true,
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "e68b8dc4-753c-4d65-b287-ccb7fa9adcc4",
+        "moved_m": 6,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "agr_008",
