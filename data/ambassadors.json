@@ -5598,6 +5598,16 @@
         "The Lone Ghaf of the Mugatrah Dunes"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_8f65453258e98b1e1ec52a36",
+      "place_slug": "cartagena-spain",
+      "place_name": "Cartagena",
+      "date": "2027-01-01",
+      "trees": [
+        "The Figs of Plaza de San Francisco"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
