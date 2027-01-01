@@ -123,12 +123,33 @@ jobs:
           key: phone-copies-none
           restore-keys: phone-copies-
 
+      # The small copies earlier deploys made (2027-01-01, vendor_photos.py
+      # Kept): only a new or changed photograph is made small. Missing, all
+      # are made again, three to four minutes, as before.
+      - name: The small copies made before
+        uses: actions/cache/restore@v4
+        with:
+          path: out/small-copies
+          key: small-copies-none
+          restore-keys: small-copies-
+
       - name: Small copies of our own photographs
+        id: small
         run: |
           python3 -m pip install --quiet pillow
           python3 scripts/vendor_photos.py --manifest
           python3 scripts/vendor_photos.py --small
           python3 scripts/vendor_photos.py --leftovers
+
+      # Only when enough is new: the repository's caches share 10 GB, and a
+      # copy of this store per deploy would push the others out.
+      - name: Keep the small copies
+        if: steps.small.outputs.save == 'yes'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: out/small-copies
+          key: small-copies-${{ github.run_id }}-${{ github.run_attempt }}
 
       # THE PHOTOGRAPHS LIVE IN SUPABASE (Hidde, 2026-12-09, "Ja, verhuis ze").
       # GitHub Pages allows a 1 GB site and they were 2.35 GB of a 3.2 GB
@@ -238,7 +259,9 @@ jobs:
         # your own map with trees on it (pagecheck.py walk_mine).
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-        run: python3 scripts/pagecheck.py
+        # Three Chromes share the list (2027-01-01): every check still runs,
+        # once, before the upload.
+        run: python3 scripts/pagecheck.py --at-once 3
 
       # The photographs load from the Supabase bucket (step "The photographs
       # to the bucket", images.ts hosted(), qa check_photos_load_from_the_

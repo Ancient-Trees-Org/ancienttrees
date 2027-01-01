@@ -28,6 +28,7 @@ Usage:
 """
 import argparse
 import glob
+import hashlib
 import io
 import json
 import os
@@ -366,7 +367,53 @@ LARGE_QUALITY = 78
 PHONE = 1200
 
 
+# COPIES MADE BEFORE ARE NOT MADE AGAIN (Hidde, 2027-01-01, "Bouw ze alle
+# drie"). Every deploy made all 7,400 copies afresh, three to four minutes,
+# for a handful of new photographs. deploy.yml keeps this folder in the Actions
+# cache. A copy is stored under the hash of the photograph it was made from,
+# so a photograph replaced under its old name can never keep its old copy.
+KEPT = os.path.join(ROOT, "out", "small-copies")
+SAVE_FROM = 300     # the cache is written again once this many are new (7 s of work)
+
+
+class Kept:
+    """fit(), remembered on disk by what went in."""
+
+    def __init__(self, folder=None):
+        self.folder = folder or KEPT
+        self.used, self.new = set(), 0
+        os.makedirs(self.folder, exist_ok=True)
+
+    def fit(self, blob, width, quality=82):
+        name = "%s-%d-%d.jpg" % (hashlib.sha256(blob).hexdigest()[:32], width, quality)
+        path = os.path.join(self.folder, name)
+        if os.path.exists(path):
+            self.used.add(name)
+            with open(path, "rb") as fh:
+                return fh.read()
+        fitted = fit(blob, width, quality)
+        if fitted is None or fitted is blob:
+            return fitted
+        with open(path + ".part", "wb") as fh:
+            fh.write(fitted)
+        os.replace(path + ".part", path)    # never half a picture under its name
+        self.used.add(name)
+        self.new += 1
+        return fitted
+
+    def close(self):
+        """Drop what no photograph uses any more, and tell deploy.yml whether
+        the cache is worth writing again."""
+        for name in set(os.listdir(self.folder)) - self.used:
+            os.remove(os.path.join(self.folder, name))
+        print("small copies: %d from the store, %d new" % (len(self.used) - self.new, self.new))
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+                fh.write("save=%s\n" % ("yes" if self.new >= SAVE_FROM else "no"))
+
+
 def small_copies():
+    kept = Kept()
     try:
         with open(os.path.join(ROOT, "data", "photo-manifest.json"), encoding="utf-8") as fh:
             man = json.load(fh).get("photos", {})
@@ -382,7 +429,7 @@ def small_copies():
             continue
         with open(src, "rb") as fh:
             blob = fh.read()
-        fitted = fit(blob, SMALL)
+        fitted = kept.fit(blob, SMALL)
         if fitted is None or fitted is blob:
             continue
         with open(out, "wb") as fh:
@@ -407,7 +454,7 @@ def small_copies():
                 continue
             with open(src, "rb") as fh:
                 blob = fh.read()
-            fitted = fit(blob, width, LARGE_QUALITY)
+            fitted = kept.fit(blob, width, LARGE_QUALITY)
             # An original no wider than 1.15 times this is served as it is.
             if fitted is None or fitted is blob:
                 continue
@@ -415,6 +462,7 @@ def small_copies():
                 fh.write(fitted)
             sharp += 1
         print("sharp copies: %d at %d made" % (sharp, width))
+    kept.close()
     return 0
 
 

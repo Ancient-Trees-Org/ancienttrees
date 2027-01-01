@@ -7,7 +7,8 @@ name: Reader judge
 # this run judges everything waiting and publishes it. The order of work is
 # BRIEF_READER_JUDGE.md; the rules are CLAUDE.md's.
 #
-# Bursts: the run waits ten minutes before it starts, and the concurrency
+# Bursts: the run waits two minutes before it starts (ten until 2027-01-01,
+# Hidde: a tree live in about a quarter of an hour), and the concurrency
 # group keeps at most one run waiting behind the running one (GitHub drops
 # older pending runs), so a weekend of fifty trees costs a handful of runs,
 # not fifty. Revert: delete this file and drop the trigger in Supabase.
@@ -59,14 +60,14 @@ jobs:
     steps:
       - name: Let a burst gather
         if: github.event_name == 'repository_dispatch'
-        run: sleep 600
+        run: sleep 120
 
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
           # The tip of main NOW, not the commit of when this run was created.
-          # A dispatched run waits in the concurrency queue (and sleeps 600 s)
+          # A dispatched run waits in the concurrency queue (and sleeps first)
           # and checkout would otherwise use that older commit: on 2026-11-24
           # the 03:53 run started at 04:06 from a commit before the 04:05
           # run's work, re-judged the Colchester cedar and tip 1573, and spent

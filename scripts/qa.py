@@ -526,6 +526,11 @@ def check_the_pages_run_before_they_go_live():
             out.append("pagecheck.py's map walk lost a step (%s)" % step)
     if "run_walk(" not in pc.split("def run(", 1)[-1]:
         out.append("pagecheck.py's run() no longer runs the map walk")
+    # Three Chromes share the list in the deploy (2027-01-01): none may drop out.
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_pagecheck_split.py")],
+                       capture_output=True, text=True)
+    if r.returncode:
+        out.append("scripts/test_pagecheck_split.py fails: " + (r.stdout + r.stderr).strip()[-400:])
     return out
 
 

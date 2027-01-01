@@ -26,6 +26,8 @@ Two uses, one page set:
                                                served locally (deploy.yml,
                                                BEFORE the upload: a failure
                                                keeps the old site live)
+  python3 scripts/pagecheck.py --at-once 3     the same checks shared between
+                                               three Chromes (deploy.yml)
   python3 scripts/pagecheck.py --live          https://ancienttrees.app
                                                (pages-live.yml, every hour)
   python3 scripts/pagecheck.py --base URL      any other origin
@@ -38,8 +40,12 @@ Exit 0 when every page ran, 1 when one did not, 2 when no browser could start.
 """
 import argparse
 import functools
+import hashlib
 import os
+import re
+import subprocess
 import sys
+import tempfile
 import threading
 import time
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -1327,10 +1333,36 @@ def walk_open_in_app(browser, base):
         ctx.close()
 
 
+# SEVERAL CHROMES AT ONCE (Hidde, 2027-01-01, "Bouw ze alle drie"). One Chrome
+# did every check in turn and most of it is waiting for a page to settle:
+# eight minutes of each deploy while a reader's tree waited to go live. With
+# --at-once N, N copies of this script walk the same list and each check is
+# done by whichever asks for it first (a file made with O_EXCL says it is
+# taken), so nothing is checked twice and a new check needs no list to be
+# added to. A check that is not behind turn() simply runs in every copy.
+# scripts/test_pagecheck_split.py proves that none is dropped.
+CLAIMS = None
+
+
+def turn(*what):
+    """True when this check is ours to do; always, when there is one Chrome."""
+    if CLAIMS is None:
+        return True
+    name = re.sub(r"[^A-Za-z0-9]+", "_", " ".join(what)) + "-" + hashlib.sha1(
+        "\0".join(what).encode()).hexdigest()[:8]
+    try:
+        os.close(os.open(os.path.join(CLAIMS, name), os.O_CREAT | os.O_EXCL))
+        return True
+    except FileExistsError:
+        return False
+
+
 def run_hand_walks(browser, base, failures):
     """The two walks above, each failure once more before it counts."""
     for path in BUTTON_PAGES:
         for size in BUTTON_WIDTHS:
+            if not turn("buttons", path, size[2]):
+                continue
             dead, n = walk_buttons(browser, base, path, size)
             if dead:
                 again, n = walk_buttons(browser, base, path, size)
@@ -1341,6 +1373,8 @@ def run_hand_walks(browser, base, failures):
             if not dead:
                 print("  ok    buttons %-30s %-7s %d kinds tapped" % (path, size[2], n))
     for path in MAP_MOVE_PAGES:
+        if not turn("map moves", path):
+            continue
         what = walk_map_moves(browser, base, path)
         if what is None:
             print("  skip  map moves %s: no WebGL on this machine" % path)
@@ -1352,81 +1386,90 @@ def run_hand_walks(browser, base, failures):
             print("  FAIL  map moves %-30s %s" % (path, one))
         if not what:
             print("  ok    map moves %s: +, -, wheel, drag" % path)
-    what = walk_stays_signed_in(browser, base)
-    if what:
+    if turn("walk_stays_signed_in"):
         what = walk_stays_signed_in(browser, base)
-    for one in what:
-        failures.append(("/london/totteridge-yew", "stays signed in", "desktop", one))
-        print("  FAIL  stays signed in: %s" % one)
-    if not what:
-        print("  ok    stays signed in: an open tab, two tabs, sign out here only")
-    what = walk_delete_account(browser, base)
-    if what:
+        if what:
+            what = walk_stays_signed_in(browser, base)
+        for one in what:
+            failures.append(("/london/totteridge-yew", "stays signed in", "desktop", one))
+            print("  FAIL  stays signed in: %s" % one)
+        if not what:
+            print("  ok    stays signed in: an open tab, two tabs, sign out here only")
+    if turn("walk_delete_account"):
         what = walk_delete_account(browser, base)
-    for one in what:
-        failures.append(("/account/settings", "delete account", "phone", one))
-        print("  FAIL  delete account: %s" % one)
-    if not what:
-        print("  ok    delete account: gone, still there and no answer each say so")
-    what = walk_open_in_app(browser, base)
-    if what:
+        if what:
+            what = walk_delete_account(browser, base)
+        for one in what:
+            failures.append(("/account/settings", "delete account", "phone", one))
+            print("  FAIL  delete account: %s" % one)
+        if not what:
+            print("  ok    delete account: gone, still there and no answer each say so")
+    if turn("walk_open_in_app"):
         what = walk_open_in_app(browser, base)
-    for one in what:
-        failures.append(("/", "open in the app", "phone", one))
-        print("  FAIL  open in the app: %s" % one)
-    if not what:
-        print("  ok    open in the app: the tapped tree, else the page's own")
-    what = walk_app_mail_link(browser, base)
-    if what:
+        if what:
+            what = walk_open_in_app(browser, base)
+        for one in what:
+            failures.append(("/", "open in the app", "phone", one))
+            print("  FAIL  open in the app: %s" % one)
+        if not what:
+            print("  ok    open in the app: the tapped tree, else the page's own")
+    if turn("walk_app_mail_link"):
         what = walk_app_mail_link(browser, base)
-    for one in what:
-        failures.append(("/auth", "the app's mail link", "phone", one))
-        print("  FAIL  the app's mail link: %s" % one)
-    if not what:
-        print("  ok    the app's mail link goes back to the app, and /auth/google on to Google")
+        if what:
+            what = walk_app_mail_link(browser, base)
+        for one in what:
+            failures.append(("/auth", "the app's mail link", "phone", one))
+            print("  FAIL  the app's mail link: %s" % one)
+        if not what:
+            print("  ok    the app's mail link goes back to the app, and /auth/google on to Google")
     return browser
 
 
 def run_walk(browser, pw, base, failures):
-    what = walk_mine(browser, base)
-    if what:
-        # The app's tests sign in to this same account, each with a fresh
-        # password, so two at once can undo each other's sign-in. Once more
-        # from a new one; a real fault fails twice.
-        print("  again your map /account, after: %s" % what[0])
-        time.sleep(30)
+    if turn("walk_mine"):
         what = walk_mine(browser, base)
-    if what is None:
-        print("  skip  your map walk: no SUPABASE_SERVICE_KEY or no WebGL")
-    elif what:
-        for one in what:
-            failures.append(("/account", "your own map", "desktop", one))
-            print("  FAIL  your map /account %s" % one)
-    else:
-        print("  ok    your map /account, Collected and Want to visit")
-    what = walk_tree_view(browser, base)
-    if what is None:
-        print("  skip  tree view walk: no WebGL on this machine")
-    elif what:
-        again = walk_tree_view(browser, base)
-        for one in again or []:
-            failures.append((TREE_VIEW_WALK[0], "tree page's small map", "desktop", one))
-            print("  FAIL  tree view %-30s %s" % (TREE_VIEW_WALK[0], one))
-        if not again:
+        if what:
+            # The app's tests sign in to this same account, each with a fresh
+            # password, so two at once can undo each other's sign-in. Once more
+            # from a new one; a real fault fails twice.
+            print("  again your map /account, after: %s" % what[0])
+            time.sleep(30)
+            what = walk_mine(browser, base)
+        if what is None:
+            print("  skip  your map walk: no SUPABASE_SERVICE_KEY or no WebGL")
+        elif what:
+            for one in what:
+                failures.append(("/account", "your own map", "desktop", one))
+                print("  FAIL  your map /account %s" % one)
+        else:
+            print("  ok    your map /account, Collected and Want to visit")
+    if turn("walk_tree_view"):
+        what = walk_tree_view(browser, base)
+        if what is None:
+            print("  skip  tree view walk: no WebGL on this machine")
+        elif what:
+            again = walk_tree_view(browser, base)
+            for one in again or []:
+                failures.append((TREE_VIEW_WALK[0], "tree page's small map", "desktop", one))
+                print("  FAIL  tree view %-30s %s" % (TREE_VIEW_WALK[0], one))
+            if not again:
+                print("  ok    tree view %s" % TREE_VIEW_WALK[0])
+        else:
             print("  ok    tree view %s" % TREE_VIEW_WALK[0])
-    else:
-        print("  ok    tree view %s" % TREE_VIEW_WALK[0])
-    what = walk_search_after_fly(browser, base)
-    if what is None:
-        print("  skip  search after a city: no WebGL on this machine")
-    elif what:
-        for one in what:
-            failures.append(("/explore", "header search after a city", "desktop", one))
-            print("  FAIL  search after a city %s" % one)
-    else:
-        print("  ok    search after a city, London then Australia")
+    if turn("walk_search_after_fly"):
+        what = walk_search_after_fly(browser, base)
+        if what is None:
+            print("  skip  search after a city: no WebGL on this machine")
+        elif what:
+            for one in what:
+                failures.append(("/explore", "header search after a city", "desktop", one))
+                print("  FAIL  search after a city %s" % one)
+        else:
+            print("  ok    search after a city, London then Australia")
     for size in ((1280, 800), (375, 812)):
         name = "phone" if size[0] < 800 else "desktop"
+        if not turn("search click", name):
+            continue
         what = walk_search_click_again(browser, base, size)
         if what is None:
             print("  skip  a click opens the search: no WebGL on this machine")
@@ -1436,35 +1479,41 @@ def run_walk(browser, pw, base, failures):
                 print("  FAIL  a click opens the search, %s: %s" % (name, one))
         else:
             print("  ok    a click opens the search, %s" % name)
-    what = walk_translated_card(browser, base)
-    for one in what:
-        failures.append(("/de/explore", "a pin's card on a translated map", "desktop", one))
-        print("  FAIL  a pin's card on a translated map: %s" % one)
-    if not what:
-        print("  ok    a pin's card on a translated map opens a page that exists")
-    what = walk_country_arrival(browser, base)
-    if what:
+    if turn("walk_translated_card"):
+        what = walk_translated_card(browser, base)
         for one in what:
-            failures.append(("/explore#country=Australia", "a searched country", "phone", one))
-            print("  FAIL  country arrival %s" % one)
-    else:
-        print("  ok    country arrival, on Australia from the start")
-    what = walk_feed_photos(browser, base)
-    if what:
-        for one in what:
-            failures.append(("/feed", "a photograph that fails once", "phone", one))
-            print("  FAIL  the Feed's photographs: %s" % one)
-    else:
-        print("  ok    the Feed's photographs, one that fails comes back")
-    what = walk_empty_card(browser, base)
-    if what:
-        for one in what:
-            failures.append(("/explore", "the empty card", "phone", one))
-            print("  FAIL  the empty card: %s" % one)
-    else:
-        print("  ok    the empty card, only over a place with plainly nothing")
+            failures.append(("/de/explore", "a pin's card on a translated map", "desktop", one))
+            print("  FAIL  a pin's card on a translated map: %s" % one)
+        if not what:
+            print("  ok    a pin's card on a translated map opens a page that exists")
+    if turn("walk_country_arrival"):
+        what = walk_country_arrival(browser, base)
+        if what:
+            for one in what:
+                failures.append(("/explore#country=Australia", "a searched country", "phone", one))
+                print("  FAIL  country arrival %s" % one)
+        else:
+            print("  ok    country arrival, on Australia from the start")
+    if turn("walk_feed_photos"):
+        what = walk_feed_photos(browser, base)
+        if what:
+            for one in what:
+                failures.append(("/feed", "a photograph that fails once", "phone", one))
+                print("  FAIL  the Feed's photographs: %s" % one)
+        else:
+            print("  ok    the Feed's photographs, one that fails comes back")
+    if turn("walk_empty_card"):
+        what = walk_empty_card(browser, base)
+        if what:
+            for one in what:
+                failures.append(("/explore", "the empty card", "phone", one))
+                print("  FAIL  the empty card: %s" % one)
+        else:
+            print("  ok    the empty card, only over a place with plainly nothing")
     for size in ((1280, 800), (375, 812)):
         name = "phone" if size[0] < 800 else "desktop"
+        if not turn("tree on its city's map", name):
+            continue
         what = walk_tree_on_city_map(browser, base, size)
         if what:
             what = walk_tree_on_city_map(browser, base, size)
@@ -1475,6 +1524,8 @@ def run_walk(browser, pw, base, failures):
             print("  ok    a tree without a page opens on its city's map, %s" % name)
     for path, label, embedded in MAP_WALK:
         for size in WALK_WIDTHS:
+            if not turn("map walk", path, size[2]):
+                continue
             what = walk(browser, base, path, embedded, size)
             if what is None:
                 print("  skip  map walk %-30s %-7s no WebGL on this machine" % (path, size[2]))
@@ -1494,6 +1545,27 @@ def run_walk(browser, pw, base, failures):
     return browser
 
 
+def run_pages(browser, pw, base, failures):
+    for path, label in PAGES:
+        for size in WIDTHS:
+            if not turn("page", path, size[2]):
+                continue
+            what = check(browser, base, path, size)
+            if what:
+                # A crashed renderer can take the browser down with it.
+                if not browser.is_connected():
+                    browser = launch(pw)
+                again = check(browser, base, path, size)
+                if again:
+                    failures.append((path, label, size[2], again))
+                    print("  FAIL  %-34s %-7s %s" % (path, size[2], again))
+                    if not browser.is_connected():
+                        browser = launch(pw)
+                    continue
+            print("  ok    %-34s %s" % (path, size[2]))
+    return browser
+
+
 def run(base, only_walk=False):
     from playwright.sync_api import sync_playwright
     failures = []
@@ -1503,21 +1575,8 @@ def run(base, only_walk=False):
         except Exception as e:
             print("pagecheck: no browser could start (%s)" % str(e).splitlines()[0][:160])
             return 2
-        for path, label in ([] if only_walk else PAGES):
-            for size in WIDTHS:
-                what = check(browser, base, path, size)
-                if what:
-                    # A crashed renderer can take the browser down with it.
-                    if not browser.is_connected():
-                        browser = launch(pw)
-                    again = check(browser, base, path, size)
-                    if again:
-                        failures.append((path, label, size[2], again))
-                        print("  FAIL  %-34s %-7s %s" % (path, size[2], again))
-                        if not browser.is_connected():
-                            browser = launch(pw)
-                        continue
-                print("  ok    %-34s %s" % (path, size[2]))
+        if not only_walk:
+            browser = run_pages(browser, pw, base, failures)
         browser = run_walk(browser, pw, base, failures)
         browser.close()
     if failures:
@@ -1525,27 +1584,57 @@ def run(base, only_walk=False):
         for path, label, width, what in failures:
             print("  %s (%s, %s): %s" % (path, label, width, what))
         return 1
+    if CLAIMS:  # a share of the list; run_at_once() says how the whole went
+        return 0
     print("\npagecheck: all %d pages ran at both widths, and every map walked the same, on %s"
           % (len(PAGES), base))
     return 0
 
 
+def run_at_once(base, only_walk, n):
+    """n copies of this script, each with its own Chrome, sharing one list.
+    Red when any of them is red or dies."""
+    with tempfile.TemporaryDirectory(prefix="pagecheck-") as claims:
+        cmd = [sys.executable, os.path.abspath(__file__), "--base", base, "--claims", claims]
+        if only_walk:
+            cmd.append("--walk")
+        began = time.time()
+        logs = [tempfile.TemporaryFile("w+", encoding="utf-8") for _ in range(n)]
+        copies = [subprocess.Popen(cmd, stdout=f, stderr=subprocess.STDOUT) for f in logs]
+        codes = [c.wait() for c in copies]
+        for i, f in enumerate(logs, 1):
+            f.seek(0)
+            print("Chrome %d of %d, exit %d\n%s" % (i, n, codes[i - 1], f.read()))
+        done = len(os.listdir(claims))
+    print("pagecheck: %d checks in %d Chromes at once, %.0f s, %s"
+          % (done, n, time.time() - began, "all ran" if not any(codes) else "NOT all good, see above"))
+    return 1 if any(codes) or not done else 0
+
+
 def main():
+    global CLAIMS
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--live", action="store_true", help="check %s" % LIVE)
     ap.add_argument("--base", help="check this origin instead of site/dist")
     ap.add_argument("--dist", default=str(DIST), help="the built site to serve")
     ap.add_argument("--walk", action="store_true", help="only the map walk")
+    ap.add_argument("--at-once", type=int, default=1, metavar="N",
+                    help="share the checks between N Chromes (deploy.yml)")
+    ap.add_argument("--claims", help=argparse.SUPPRESS)
     a = ap.parse_args()
+    CLAIMS = a.claims
+
+    def go(base):
+        return run_at_once(base, a.walk, a.at_once) if a.at_once > 1 else run(base, a.walk)
     if a.live or a.base:
-        return run((a.base or LIVE).rstrip("/"), a.walk)
+        return go((a.base or LIVE).rstrip("/"))
     dist = Path(a.dist)
     if not (dist / "index.html").exists():
         print("pagecheck: no built site at %s (run astro build first)" % dist)
         return 1
     server, base = serve(dist)
     try:
-        return run(base, a.walk)
+        return go(base)
     finally:
         server.shutdown()
 
