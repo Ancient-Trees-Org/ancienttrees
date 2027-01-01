@@ -1,0 +1,81 @@
+{
+  "city": "Gisborne",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Gisborne is the main town of Tairāwhiti, on Poverty Bay on the east coast of New Zealand's North Island. Outside its courthouse on Customhouse Street grows a pohutukawa clipped into one great round dome, planted in 1892 by a visitor's account. Pohutukawa is the New Zealand Christmas tree, crimson with flowers around Christmas, and in the hills inland at Ngātapa the national arboretum, Eastwoodhill, holds thousands more trees.",
+  "meta_description": "The courthouse pohutukawa of Gisborne, New Zealand: a tree clipped into a great round dome on Customhouse Street, where it stands and when it flowers.",
+  "question_meta": "Where can you see a remarkable old tree in Gisborne, New Zealand? The courthouse pohutukawa on Customhouse Street.",
+  "question_answer": "Outside the courthouse on Customhouse Street in Gisborne, where a pohutukawa planted in 1892, by a visitor's account, has been clipped into one great round dome. It stands beside the footpath and can be seen from the street at any hour.",
+  "question_context": "Gisborne lies on Poverty Bay in Tairāwhiti, on the east coast of the North Island, and is the main town of the region. The Gisborne District Court stands at 1 Customhouse Street, near the town centre, and beside the footpath outside it grows a pohutukawa that a visitor sent us. By their account it was planted in 1892 and has long been pruned to keep its round shape, so that today the crown makes one even dome of dark green over a short trunk. Pohutukawa, Metrosideros excelsa, grows wild along the coasts of the northern North Island and is planted in towns across New Zealand. It is known as the New Zealand Christmas tree because it flowers around Christmas, when the crown turns crimson with bristly red blossom; the photograph we were sent, from early January, shows the crown thick with buds. The tree needs no ticket and can be seen from the street at any hour. Inland from Gisborne, in the hills at Ngātapa, Eastwoodhill, the National Arboretum of New Zealand, holds more than 25,000 species of trees, shrubs and climbers. If you know more about the courthouse tree, tell us on its page.",
+  "hero_tree_id": "gsb_001",
+  "oldest_tree_id": "gsb_001",
+  "faq": [
+    {
+      "q": "Where is the courthouse pohutukawa?",
+      "a": "Beside the footpath on Customhouse Street in Gisborne, outside the courthouse at number 1. It can be seen from the street at any hour."
+    },
+    {
+      "q": "When does it flower?",
+      "a": "Pohutukawa flowers crimson around Christmas, which is why it is called the New Zealand Christmas tree."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 135 years: a visitor tells us it was planted in 1892. We have no written record of the planting yet."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gsb_001",
+      "name": "The Courthouse Pohutukawa of Gisborne",
+      "species": "Pohutukawa (Metrosideros excelsa)",
+      "age_estimate": "about 135 years, planted in 1892 by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Customhouse Street, outside the Gisborne courthouse, Gisborne",
+        "latitude": -38.6683966666667,
+        "longitude": 178.027327833333,
+        "neighbourhood": "Gisborne town centre"
+      },
+      "how_to_recognise": "On Customhouse Street: a pohutukawa clipped into one huge, even dome of dark green, its short trunk hidden in the shade beneath, a glass-fronted building behind it on one side and a long white wall on the other.",
+      "access": "Free. Beside the footpath on Customhouse Street, seen from the street at any hour.",
+      "story": "A pohutukawa clipped into one great round dome, outside the courthouse on Customhouse Street in Gisborne. It was planted in 1892 and has long been pruned to keep that shape, as a visitor tells it. Pohutukawa flowers crimson around Christmas, which is why New Zealanders call it their Christmas tree.",
+      "verified_sources": [
+        "https://www.justice.govt.nz/contact-us/find-us/gisborne-district-court/ (Ministry of Justice: Gisborne District Court, 1 Customhouse Street, Gisborne; where the tree stands)",
+        "https://www.doc.govt.nz/nature/native-plants/pohutukawa/ (Department of Conservation: the blazing red flowers of pohutukawa around Christmas time have earned it the title of New Zealand's Christmas tree)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "5efc1fe0-24c1-46e1-bd82-5444fbfb8711",
+        "date": "2027-01-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5efc1fe0-24c1-46e1-bd82-5444fbfb8711",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood across the street to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader (5efc1fe0-24c1-46e1-bd82-5444fbfb8711, through the app, location_kind photo). Photograph viewed: the whole pohutukawa from across Customhouse Street, one huge clipped dome of dark green crown studded with pale buds, its short trunk in shade under the crown, a glass-fronted building behind on the left and a white wall on the right, a parking sign at the kerb, overcast daylight, colour. The reader's own figures: name 'Gisborne Courthouse Pohutukawa Tree', species 'Pohutukawa', age '135', no girth; their note gives the planting year 1892 and says the crown is pruned to keep its round shape. No register entry within 100 m (corroborate.py); no written source found for the planting year, so it stands as theirs. OpenStreetMap puts the camera on Customhouse Street, where the Ministry of Justice lists the courthouse at number 1. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gsb_001-courthouse-pohutukawa-of-gisborne.jpg",
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4a3e8be0cafb822ba00b39d3",
+        "sighting_id": "5efc1fe0-24c1-46e1-bd82-5444fbfb8711",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the whole pohutukawa from across Customhouse Street, one huge clipped dome of dark green crown studded with pale buds, its short trunk in shade under the crown, a glass-fronted building behind on the left and a white wall on the right, a parking sign at the kerb, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}

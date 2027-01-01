@@ -1104,6 +1104,46 @@
    "agreed": null
   },
   {
+   "id": "sight:5efc1fe0-24c1-46e1-bd82-5444fbfb8711",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "The Courthouse Pohutukawa of Gisborne",
+   "photo": "p_4a3e8be0cafb822ba00b39d3/5EFC1FE0-24C1-46E1-BD82-5444FBFB8711.jpg",
+   "reader_note": "Planted in 1892, it’s very tall and has been maintained to keep a beautiful round shape.",
+   "hidde": null,
+   "agreed": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed 2027-01-01: the whole pohutukawa clipped into one huge dome on Customhouse Street, overcast daylight, colour. Lead photograph of gisborne/gsb_001."
+  },
+  {
+   "id": "lead:5efc1fe0-24c1-46e1-bd82-5444fbfb8711",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Gisborne Courthouse Pohutukawa Tree",
+   "city": null,
+   "species": "Pohutukawa",
+   "photo": "p_4a3e8be0cafb822ba00b39d3/5EFC1FE0-24C1-46E1-BD82-5444FBFB8711.jpg",
+   "reader_note": "Planted in 1892, it’s very tall and has been maintained to keep a beautiful round shape.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pohutukawa"
+   },
+   "verdict": "publish",
+   "reason": "Photo GPS fix on Customhouse Street; the whole pohutukawa clipped into one huge dome beside the footpath outside the courthouse, seen from the street. Stands out in its setting; live as gisborne/gsb_001 with the planting year 1892 as the reader's.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
