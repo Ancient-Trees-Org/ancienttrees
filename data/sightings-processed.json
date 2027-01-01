@@ -15997,7 +15997,8 @@
    "outcome": "published",
    "date": "2027-01-01",
    "tree_id": "olp_001",
-   "city_slug": "ol-pejeta"
+   "city_slug": "ol-pejeta",
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
