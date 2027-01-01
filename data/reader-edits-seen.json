@@ -487,6 +487,23 @@
     "species": "English Elm"
    }
   },
+  "0bff303a-bf54-4c6b-b25f-903fe0399975": {
+   "seen_at": "2027-01-01T13:01:50",
+   "tree": "edwinstowe/edw_002",
+   "values": {
+    "age": "90+",
+    "girth_cm": null,
+    "lat": 53.176339,
+    "lng": -1.034885,
+    "months": [
+     11,
+     11
+    ],
+    "name": "European Beech in Edwinstowe",
+    "note": "177726c9e609164e",
+    "species": "European Beech"
+   }
+  },
   "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0": {
    "seen_at": "2026-12-19T12:51:56",
    "tree": "chadds-ford/cdf_002",
