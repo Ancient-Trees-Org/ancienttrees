@@ -311,6 +311,24 @@
     "species": "Caucasian Wingnut"
    }
   },
+  "08225afc-df47-4cb0-aa21-6e54d7011d0b": {
+   "seen_at": "2027-01-01T20:07:07",
+   "tree": "barga/bga_001",
+   "values": {
+    "age": "700",
+    "girth_cm": 1165,
+    "lat": 44.106067,
+    "lng": 10.526345,
+    "months": [
+     1,
+     1,
+     1
+    ],
+    "name": "Sweet Chestnut in Barga",
+    "note": "ce03837c0a2dbfe7",
+    "species": "Sweet Chestnut"
+   }
+  },
   "0941ca76-14bb-43d8-ac20-889dccb1e087": {
    "seen_at": "2026-12-30T05:29:07",
    "tree": "dubai/dxb_001",
