@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: nothing from readers waited; one test send turned away
+
+- Nothing changed in the product this run. The only item in the queue was another "Demo" send from our own UI-test account (sighting a82353c5). It was filed for the Totteridge Yew (london/lon_001) from the test phone's default point in Amsterdam, 358 km from the tree. I looked at the photograph: a great camphor at a Japanese shrine, with a straw rope round the trunk, a wooden fence and sake barrels. It is not the yew. Rejected as `wrong_subject`, like the earlier Demo sends. It is test data, so there is no lead and no mail.
+- Nothing from readers waited: no copyright notices, reports, note checks, reader edits, new notes, feedback, tips, mailed photos or readers' words. The 12 `lead` rows in _sightings.json are still our own account's (`mine`), so they are not judge work. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2027-01-01 reader judge: the Ballarat Blue Gum has its first photograph, a reader's
 
 - **The Blue Gum of the Sensory Garden (ballarat/blx_008) now has a photograph for the first time. A reader sent it through the app on 2026-12-31 (sighting a97f7acb).** It is a sharp daylight shot of the huge trunk dividing into pale limbs, with bark peeling off in strips, among the garden's exotic conifers. That fits the species and the recognition line. It leads because the page had no photograph, so there was nothing to lay it beside. The pin did not move: the app sent back our own pin (0 m, no location kind). There is no `season_seen`, because the tree is evergreen.
