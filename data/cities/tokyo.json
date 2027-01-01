@@ -1435,6 +1435,45 @@
         "sighting_id": "038ab20e-98e0-4335-b154-08263b494999"
       },
       "how_to_recognise": "A smooth grey trunk with a large cluster of burrs at the height where it divides into three."
+    },
+    {
+      "id": "tok_031",
+      "name": "The Pine of the Imperial Troop Review",
+      "species": "Japanese Black Pine (Pinus thunbergii)",
+      "location": {
+        "address": "Yoyogi Park, near Panorama Plaza, Yoyogikamizonocho, Shibuya-ku, Tokyo",
+        "latitude": 35.6703527,
+        "longitude": 139.6987856,
+        "neighbourhood": "Yoyogi Park, Shibuya"
+      },
+      "story": "The emperor is said to have stood beside this black pine while army units lined up before him at the troop reviews, some forty of them between 1917 and 1944. Yoyogi Park was then the Imperial Army's Yoyogi Parade Ground, and the pine was its symbol, where officers often had their photographs taken. It stands near Panorama Plaza, across the path from the stone that marks the site of Empress Shoken's funeral hall.",
+      "how_to_recognise": "A black pine beside the information board named 閲兵式の松 near Panorama Plaza, across the path from a stone memorial.",
+      "verified_sources": [
+        "https://tabi-mag.jp/tk0951/ (Yoyogi Park, the pine of the troop review; also at tokyo-trip.org/spot/visiting/tk0951/)",
+        "https://senseki-kikou.net/?p=1460 (war sites around Yoyogi Park)",
+        "OpenStreetMap node 13955117529: information board '閲兵式の松' (Pine Tree of Imperial Troop Review), ODbL",
+        "A reader's tip, 2027-01-01"
+      ],
+      "found_by_reader": {
+        "tip": "3360",
+        "date": "2027-01-01"
+      },
+      "verify_notes": "2027-01-01 reader judge: a reader's tip (submission 3360), no photograph, the tree named as the pine of the imperial troop review in Yoyogi Park, with a Google Maps place 'Pine Tree of Imperial Troop Review' that resolves to 35.6703527, 139.6987856. OpenStreetMap carries an information board named 閲兵式の松 at 35.6703012, 139.6988670, about 10 m from it, and the memorial 昭憲皇太后大喪儀葬場殿趾碑 (Site of Empress Shoken's Funeral Hall) at 35.6699504, 139.6986313. tabi-mag (search snippets; the page returns 403 to a script): the 閲兵式の松 near Panorama Plaza is the symbolic pine of the ground where army units lined up and were reviewed in the emperor's presence; a black pine the emperor is said to have stood beside, used for commemorative photographs since before the war; the ground became the army's Yoyogi Parade Ground in 1909; the first review was on 31 October 1917 (Emperor Taisho's birthday) and about 40 were held until 1944. senseki-kikou: 'a black pine beside which Emperor Meiji is said to have stood', with the funeral-site stone across the footpath. Conflict: Meiji died in 1912, before the reviews began, so the story says 'the emperor' without a name. A travel blog gives about 12 m tall and about 2.5 m round; not a register, plaque or reader's measurement, so not in the fields. Age unknown; nothing says whether this is the pre-war tree itself or a replacement. Pin approximate until a photograph or GPS fix at the tree.",
+      "access": "Free; in Yoyogi Park, near Panorama Plaza.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader tip",
+        "submission": 3360,
+        "date": "2027-01-01",
+        "note": "The Google Maps place the reader gave with their tip, 10 m from the OpenStreetMap information board for the pine; not checked against a photograph."
+      }
     }
   ],
   "oldest_tree_id": "tok_001"

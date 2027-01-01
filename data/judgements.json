@@ -163,6 +163,21 @@
    "agreed": null
   },
   {
+   "id": "tip:3360",
+   "seen": "2027-01-01",
+   "kind": "a tip without a photograph",
+   "tree": "Pine tree",
+   "city": "Yoyogi park Tokyo",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "Published as tokyo/tok_031: the black pine of the old Yoyogi Parade Ground's troop reviews, confirmed by tabi-mag and senseki-kikou and an OpenStreetMap information board 10 m from the reader's map place; approximate pin, no photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
