@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 daily digest: settled trees no longer read "open"
+
+- Nothing changed in the product. Hidde's digest page showed four readers' trees as "open" that the judge had already dealt with (three live, one kept as a lead). It now takes the status from data/judgements.json (`tip_verdicts()` in show_digest.py, with a test).
+- A photograph judged twice was two rows under "Trees to inspect"; it is one row now.
+
 ## 2027-01-01 reader judge: a lone ghaf in the Mugatrah dunes becomes Dubai's second tree
 
 - **New tree: The Lone Ghaf of the Mugatrah Dunes (dubai/dxb_002).** A reader sent it through the app (sighting ff8047ed) with three photographs and the photograph's own location, so the pin is confirmed. It is a ghaf standing alone on a low mound among the open dunes of Mugatrah, in the south of Dubai emirate. It stands out in its setting, so it goes live. The reader's photograph of the whole tree with nobody in it leads. Their photo of a woman walking up to it is in the gallery (`people_shown`, `people_subject`). The third photo, over a dune crest, is soft all over and stays off as `too_blurry`. The story gives their age of about 30 years as their estimate. It also says the ghaf is the UAE's national tree and survives extreme drought (Wikipedia). Their girth of 800 cm is kept off the page because the two stems in the photographs are far thinner than that; it is in verify_notes. The Dubai intro, meta, question texts and FAQ now cover two trees. Titles are in all eight app languages. The congratulation mail goes through tree_approved.py after the deploy.

@@ -133,6 +133,19 @@ def photo_state(row, processed):
     return said
 
 
+def tip_verdicts(rows):
+    """{submission id: its status in plain words} from the judge's own rows
+    (`tip:3360`, `lead:tip-3344`). A form tree keeps no outcome in the
+    database, so on 2027-01-01 three settled trees still read "open"."""
+    words = {"publish": "on the page", "lead": "kept as a lead", "hold": "held", "reject": "not used"}
+    out = {}
+    for j in rows:
+        m = re.fullmatch(r"(?:lead:)?tip[:-](\d+)", str(j.get("id") or ""))
+        if m and j.get("verdict") in words:
+            out.setdefault(m.group(1), words[j["verdict"]])
+    return out
+
+
 def row_names(labels, key):
     """Each label as a name he can read: a tree's name for our id, and for a
     tree sent in the app, whose submission carries only the sighting's id, the
@@ -209,6 +222,11 @@ def readers_in_full(day):
     except (OSError, ValueError):
         feedback_done = {}
     try:
+        judged = tip_verdicts(json.load(open(os.path.join(ROOT, "data", "judgements.json"),
+                                             encoding="utf-8")).get("judgements", []))
+    except (OSError, ValueError):
+        judged = {}
+    try:
         subs = inbox.get("/rest/v1/submissions?select=id,created_at,kind,city,tree,page,why,"
                          "location_hint,girth_cm,photo,outcome,reply_text,user_id"
                          "&created_at=gte.%s&order=created_at.asc" % since, key) or []
@@ -242,6 +260,8 @@ def readers_in_full(day):
                 status = "badge and mail sent"
             elif status == "open" and str(r["id"]) in feedback_done:
                 status = feedback_done[str(r["id"])]
+            elif status == "open" and r.get("_table") != "tree_reports" and str(r["id"]) in judged:
+                status = judged[str(r["id"])]
             sid = (r.get("tree") or "").lower()
             done = processed.get(sid) if sid else None
             if done:

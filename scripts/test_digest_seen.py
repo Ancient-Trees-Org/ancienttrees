@@ -111,6 +111,10 @@ def main():
                  "once this run is green, build 49 can be archived.",
                  "archiving and uploading 1.1.1. Nothing was uploaded."):
         assert not daily_digest.NOT_FOR_HIDDE.search(line), line
+    # A form tree the judge settled never reads "open" (2027-01-01).
+    said = show_digest.tip_verdicts([{"id": "tip:1", "verdict": "publish"}, {"id": "lead:tip-2", "verdict": "lead"},
+                                     {"id": "tip:1", "verdict": "hold"}, {"id": "sight:3", "verdict": "publish"}])
+    assert said == {"1": "on the page", "2": "kept as a lead"}, said
     print("test_digest_seen ok")
     return 0
 

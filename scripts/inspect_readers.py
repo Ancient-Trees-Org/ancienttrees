@@ -164,7 +164,7 @@ def selection(include_answered=False, live=None, fresh_days=2):
     # put live as `lead:` once the reader said they took it; the page kept
     # showing the hold, and Hidde asked why a held photo was on the Feed).
     settled = settled_sightings(rows)
-    by_tree, out = {}, []
+    by_tree, out, listed = {}, [], set()
     for j in rows:
         sid = str(j.get("id", "")).split(":", 1)[-1].lower()
         if not include_answered and j.get("verdict") != "publish" and sid in settled:
@@ -205,6 +205,11 @@ def selection(include_answered=False, live=None, fresh_days=2):
         # on a closed fact stands without him.
         if not include_answered and obvious_hold(j):
             continue
+        # One photograph judged twice (`sight:` and `lead:`) is one row, also
+        # when the second row carries no tree name (2027-01-01, a Paris plane).
+        if not include_answered and sid in listed:
+            continue
+        listed.add(sid)
         key =((j.get("tree") or sid).lower(), (j.get("city") or "").lower())
         if key in by_tree:
             by_tree[key][2] += 1
