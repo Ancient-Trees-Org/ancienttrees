@@ -795,6 +795,62 @@
    "agreed": null
   },
   {
+   "id": "lead:9bf411e5-ead4-4cb0-adc6-0b72d387705e",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Taxus baccata in Mysłakowice",
+   "city": null,
+   "species": "Taxus baccata (European yew)",
+   "photo": "p_193a679115385e2f6d8fd080/9BF411E5-EAD4-4CB0-ADC6-0B72D387705E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Taxus baccata (European yew)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: a big yew behind a red wooden fence, named as in Myslakowice, but the phone's fix lies about 40 km north at a house in Bystrzyca near Wlen, and a dark band down one edge suggests a photo of a screen or print, so the fix need not be at the tree. No source found for a yew in Myslakowice. Standard reply asks where it stands.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d1629f85-95f4-480e-9107-c23a5b2b8ad7",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "The Leaning Pine of Poole Park",
+   "city": null,
+   "species": "Corsican Pine",
+   "photo": "p_bd4b33911efb53e848c36cea/D1629F85-95F4-480E-9107-C23A5B2B8AD7.jpg",
+   "reader_note": "An iconic Corsican pine (Pinus nigra subsp. laricio) growing beside the boating lake in Poole Park, Dorset. Despite being partially uprooted by wind, the tree survived and continued growing, developing a remarkable near-horizontal trunk and spreading evergreen canopy. Wooden supports have been installed to help preserve its unusual structure.\n\nFor decades, this much-loved tree has served as a natural climbing frame, becoming part of the childhood memories of generations of local families.\n\nIts s",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Corsican Pine"
+   },
+   "verdict": "publish",
+   "reason": "Live as poole/pol_001: the low leaning trunk of a Corsican pine by the Poole Park boating lake, half uprooted and still growing, on wooden supports; stands out in its setting. Reader's photograph leads, two shoot close-ups in the gallery (one cut free of the phone's navigation bar). Pin hand-placed, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

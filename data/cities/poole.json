@@ -1,0 +1,106 @@
+{
+  "city": "Poole",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Poole is a harbour town on the Dorset coast, next to Bournemouth. Poole Park, opened in 1890 by the Prince of Wales, wraps around a large brackish boating lake fed from the harbour. Beside that lake grows a Corsican pine that the wind half uprooted and that kept on growing, its trunk running low and almost level before the crown spreads out, held up on wooden supports.",
+  "meta_description": "The Leaning Pine of Poole Park, a Corsican pine by the boating lake that the wind half uprooted and that kept growing.",
+  "hero_tree_id": "pol_001",
+  "oldest_tree_id": "pol_001",
+  "question_meta": "The tree we map in Poole is the Leaning Pine of Poole Park, a Corsican pine by the boating lake. Where it stands and what is known.",
+  "question_answer": "The tree we map in Poole is the Leaning Pine of Poole Park, a Corsican pine beside the boating lake that the wind half uprooted and that kept growing, its trunk low and almost level on wooden supports.",
+  "question_context": "Poole is a harbour town on the Dorset coast in the south of England, joined to Bournemouth along the shore. Poole Park lies between the town centre and the harbour. It was opened in 1890 by the Prince of Wales, later Edward VII, and covers about 45 hectares, well over half of it water: a large boating lake, shallow and brackish, filled by drainage and by spring tides let in through sluices from the harbour, with smaller ponds beside it. People come to sail, row, feed the swans and walk the lakeside paths. On the lakeside by the boating lake grows a Corsican pine that the wind once half uprooted. It did not die. The trunk settled at a low angle and the tree kept on growing, so that it now runs close to the ground before it turns up into a wide crown over the lawn and the water. Wooden supports have been put in to help hold it. We do not know its age, its girth or when it went over. A visitor sent us its photographs, and its pin is where they placed it on the map.",
+  "faq": [
+    {
+      "q": "Where is the leaning pine in Poole Park?",
+      "a": "On the lakeside by the boating lake in Poole Park, Poole, Dorset."
+    },
+    {
+      "q": "Why does the Poole Park pine lean?",
+      "a": "The wind half uprooted it, and the tree kept growing from its new angle. Wooden supports now help hold the trunk."
+    },
+    {
+      "q": "Can I visit the leaning pine?",
+      "a": "Yes. Poole Park is a free public park, and the pine stands beside the boating lake."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pol_001",
+      "name": "The Leaning Pine of Poole Park",
+      "species": "Corsican Pine (Pinus nigra subsp. laricio)",
+      "location": {
+        "address": "Beside the boating lake, Poole Park, Poole, Dorset",
+        "latitude": 50.7198815431387,
+        "longitude": -1.96940874789152,
+        "neighbourhood": "Poole Park"
+      },
+      "story": "The wind half uprooted this Corsican pine beside the boating lake in Poole Park, and it simply carried on growing. Its trunk now runs close to the ground before the crown spreads out above the lakeside, and wooden supports have been put in to help hold it.",
+      "how_to_recognise": "On the lakeside by the boating lake: a pine whose trunk leans out low and almost level before it turns up into a wide, flat crown, held on wooden supports.",
+      "access": "Free, in a public park beside the boating lake.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-01 with three photographs and a description (sighting d1629f85-95f4-480e-9107-c23a5b2b8ad7)",
+        "https://en.wikipedia.org/wiki/Poole_Park (Poole Park: opened in 1890 by the Prince of Wales; the boating lake; names where the tree stands, not the tree)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "d1629f85-95f4-480e-9107-c23a5b2b8ad7",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d1629f85-95f4-480e-9107-c23a5b2b8ad7",
+        "date": "2027-01-01",
+        "note": "Where the reader put the tree on the map in the app."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting d1629f85-95f4-480e-9107-c23a5b2b8ad7), named 'The Leaning Pine of Poole Park', species 'Corsican Pine', pin placed by hand (location_kind placed). Their description: a Corsican pine beside the boating lake, partly uprooted by wind, kept growing with a near-horizontal trunk, wooden supports installed. Photograph viewed: the low, leaning trunk of a big pine rising at an angle from the ground beside a lake, its long branches and crown spreading overhead, pollen cones on the shoots, the lake and houses on the far shore behind, a woman seated on the lakeside lawn, daylight, colour. No register entry within 100 m, no encyclopaedia article about the tree. The app dated the photographs January, but pollen cones shedding on every shoot and a fresh green lawn show late spring, so the photos are filed as May. Left out of the story on purpose: the reader's line about children climbing it (no invitation to harm the tree).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/pol_001-the-leaning-pine-of-poole-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 738,
+        "height": 1600,
+        "taken_month": 5,
+        "taken_month_basis": "not the photo's date: the app's January is when it was sent; pollen cones shedding and a fresh lawn show late spring",
+        "source": "contributor",
+        "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+        "sighting_id": "d1629f85-95f4-480e-9107-c23a5b2b8ad7",
+        "people_shown": true,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the low, leaning trunk of a big pine rising at an angle from the ground beside a lake, its long branches and crown spreading overhead, pollen cones on the shoots, the lake and houses on the far shore behind, a woman seated on the lakeside lawn, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/pol_001-the-leaning-pine-of-poole-park-d1629f85-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 738,
+          "height": 1600,
+          "taken_month": 5,
+          "taken_month_basis": "not the photo's date: the app's January is when it was sent; pollen cones shedding show late spring",
+          "source": "contributor",
+          "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+          "sighting_id": "d1629f85-95f4-480e-9107-c23a5b2b8ad7-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/pol_001-the-leaning-pine-of-poole-park-d1629f85-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 738,
+          "height": 1500,
+          "taken_month": 5,
+          "taken_month_basis": "not the photo's date: the app's January is when it was sent; pollen cones shedding show late spring",
+          "source": "contributor",
+          "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+          "sighting_id": "d1629f85-95f4-480e-9107-c23a5b2b8ad7-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the Leaning Pine of Poole Park live, a yew from Poland held with a question
+
+- **New on the map: the Leaning Pine of Poole Park** (poole/pol_001, a new one-tree place called Poole). It is a Corsican pine by the boating lake. The wind half uprooted it, it kept growing with a low, almost level trunk, and it now rests on wooden supports. The reader's photograph leads and their two close-ups of the shoots are in the gallery; one was a screenshot, cut free of the phone's navigation bar. The pin is where they placed it by hand, so it is approximate. The app dated the photos January, but pollen cones on every shoot show late spring, so they are filed as May. Their line about children climbing the tree stays out of the story. Titles are in all eight app languages.
+- **Held: "Taxus baccata in Mysłakowice"** as `doubt_location`. It is a big yew behind a red fence, named for Mysłakowice, but the phone's fix lies about 40 km north at a house in Bystrzyca near Wleń. A dark band down one edge suggests the picture may be a photo of a screen, so the fix need not be at the tree. We found no source for a yew in Mysłakowice. The standard mail asks where it stands (goes at the next knock).
+- No reports, note checks, readers' edits, new notes or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2027-01-01 session: the one iPhone 1.1.1 that ended on screen, looked into
 
 - **Nothing changed in the product.** One phone in Japan (1 January, 14:45 UTC) reported that build 57 had ended while on screen. Most likely somebody swiped it away while it was still starting; not proven.

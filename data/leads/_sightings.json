@@ -28659,9 +28659,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "held",
+   "why": "Photograph viewed 2027-01-01: a big multi-stemmed yew behind a red wooden fence with white garden chairs and a bench, winter, daylight, colour. A real doubt about where it stands: it is named as in Myslakowice, but the phone's own fix lies about 40 km north, in Bystrzyca near Wlen, and a plain dark band down the left edge and the soft detail suggest the picture may be a photo of a screen or print, so the fix need not be where the tree is. No register entry, encyclopaedia article or web source found for a yew in Myslakowice. Reply asks where it stands.",
+   "seen": "2027-01-01",
+   "hold": "doubt_location",
+   "judged": "2027-01-01"
   },
   {
    "sighting_id": "d1629f85-95f4-480e-9107-c23a5b2b8ad7",
@@ -28696,9 +28698,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the low, leaning trunk of a big pine rising at an angle from the ground beside a lake, its long branches and crown spreading overhead, pollen cones on the shoots, the lake and houses on the far shore behind, a woman seated on the lakeside lawn, daylight, colour. Live as poole/pol_001 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "poole/pol_001"
   }
  ]
 }

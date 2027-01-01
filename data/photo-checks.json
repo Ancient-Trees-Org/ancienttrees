@@ -311,6 +311,18 @@
    "why": "lawn and hedge along the left edge, sky on the right: the ground belongs at the bottom",
    "date": "2026-12-31",
    "clockwise": 270
+  },
+  {
+   "rule": "bars",
+   "photo": "d1629f85-95f4-480e-9107-c23a5b2b8ad7-extra-2",
+   "why": "their own phone's navigation bar along the bottom",
+   "date": "2027-01-01",
+   "crop": [
+    0,
+    0,
+    738,
+    1500
+   ]
   }
  ]
 }

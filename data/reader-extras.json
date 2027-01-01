@@ -6569,6 +6569,29 @@
    },
    "tree": "exton/ext_001"
   },
+  "d1629f85-95f4-480e-9107-c23a5b2b8ad7": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "pol_001-the-leaning-pine-of-poole-park-d1629f85-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2027-01-01",
+     "file": "pol_001-the-leaning-pine-of-poole-park-d1629f85-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "close_up"
+    },
+    "2": {
+     "cannot_tell_why": "close_up"
+    }
+   },
+   "tree": "poole/pol_001"
+  },
   "d2b837b4-3747-420b-82ca-eb1fe69bd65c": {
    "extras": {
     "1": {
