@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the Prince of Wales Oak at Sweetwaters, a new place in Kenya
+
+- **New tree and new place: The Prince of Wales Oak at Sweetwaters (ol-pejeta/olp_001), Ol Pejeta Conservancy, Kenya.** A reader's photograph shows a many-stemmed oak in a lodge garden with a painted board at its foot. The board says it is a European oak planted in 1930 by Edward, Prince of Wales, in the presence of Lord Delamere, when he came to tea at what was then Sweetwaters Ranch. The board is taken as true: its text is in `verify_notes`, and it is the source in `verified_sources`, with the age "about 96 years, planted in 1930". The photo's own GPS gives a confirmed pin. The reader's photograph leads; it carries `people_shown` for a figure in a doorway behind. The access line says plainly what we do not know: the tree stands in a lodge garden inside a conservancy that charges entry, and we do not know whether visitors who are not staying may walk in. The place has its intro, question texts and three FAQ, titles in eight languages, and names looked up (city_names.py). The congratulation mail goes after the deploy.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, new notes, feedback or readers' words. reader_backlog `--unjudged` was empty at the start and at the end. qa source, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2027-01-01 reader judge: the Patcham Peace Yew has its first photograph
 
 - **The Patcham Peace Yew (brighton/bhm_009) has its first photograph**: a reader's daylight view of the whole lower tree among the churchyard graves. It shows the many fluted stems rising from one low trunk, just as the recognition line says. The page had no photograph, so theirs leads. The pin did not move: the reader's coordinate was our own pin echoed back, so it stays `approximate`. `taken_month` 1 is from the photograph's own date. No `season_seen`, since a yew is evergreen. The photo-live mail goes after the deploy (`--flush-mail`).

@@ -689,6 +689,34 @@
    "agreed": null
   },
   {
+   "id": "lead:020a349f-8870-496e-9ad8-b8ec894c6d25",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_88f3dfca222ddb2674092863/020A349F-8870-496E-9AD8-B8EC894C6D25.jpg",
+   "reader_note": "It was planted in 1930 by Edward Prince of Wales in what was then the Sweetwater Ranch in Kenya, nowadays the Ol Pejeta wildlife conservancy.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as ol-pejeta/olp_001. Photograph viewed: a many-stemmed oak in a lodge garden with a board at its foot saying Edward, Prince of Wales, planted it in 1930 at Sweetwaters Ranch. Photo GPS fix, so the pin is confirmed. Special for its sign-recorded history; the sign is taken as true. Access unsure (lodge garden inside a paid conservancy), so it goes live with an honest access line.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

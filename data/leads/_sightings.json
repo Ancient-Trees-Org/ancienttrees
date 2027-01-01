@@ -28554,9 +28554,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: a many-stemmed oak in a flower bed beside a stone path to a white lodge building, its short thick trunk splitting low into several grey limbs under a crown of lobed leaves, a dark painted board at its foot, a person small in a doorway behind, bright daylight, colour. The board at its foot says Edward, Prince of Wales, planted it in 1930. Live as ol-pejeta/olp_001 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "ol-pejeta/olp_001"
   }
  ]
 }

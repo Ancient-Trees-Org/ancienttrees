@@ -1,0 +1,80 @@
+{
+  "city": "Ol Pejeta",
+  "country": "Kenya",
+  "status": "needs_curation",
+  "intro": "Ol Pejeta is a wildlife conservancy in the Laikipia highlands of central Kenya, near Nanyuki, lying across the equator between Mount Kenya and the Aberdares. Much of it was once ranch land. At Sweetwaters, in a lodge garden, grows a European oak that Edward, Prince of Wales, planted in 1930 when he came to tea at the old Sweetwaters Ranch. A board at its foot tells the story, and a reader sent us its photograph.",
+  "meta_description": "The oak the Prince of Wales planted at Sweetwaters in 1930, now in Ol Pejeta Conservancy, Kenya: its story, and where it stands.",
+  "hero_tree_id": "olp_001",
+  "oldest_tree_id": "olp_001",
+  "question_meta": "An oak planted by Edward, Prince of Wales, in 1930 grows at Sweetwaters in Ol Pejeta Conservancy, Kenya. What is known about it and where to find it.",
+  "question_answer": "At Sweetwaters in Ol Pejeta Conservancy, near Nanyuki in Kenya, a European oak grows in a lodge garden. Edward, Prince of Wales, planted it in 1930, when the land was Sweetwaters Ranch.",
+  "question_context": "Ol Pejeta Conservancy covers a wide stretch of savannah in Laikipia County, central Kenya, between Mount Kenya and the Aberdare range, close to the town of Nanyuki. It lies across the equator, and much of it was ranch land before it became a conservancy. At Sweetwaters, in the garden of a lodge, grows an oak with a short thick trunk that splits low into several stems. A dark painted board at its foot says that this European oak was planted in 1930 by Edward, then Prince of Wales, in the presence of Lord Delamere, when he had been invited to tea by the owner of what was then Sweetwaters Ranch. That makes it about 96 years old. European oaks belong to the cool lands of Europe, and this one grows about 300 metres north of the equator, in the highlands where the air stays mild. The conservancy charges an entry fee at its gates, and we do not know whether visitors who are not staying at the lodge may walk into its garden. A reader sent us the photograph of the tree and its board. If you have been there, tell us on the tree's page what you found.",
+  "faq": [
+    {
+      "q": "Who planted the oak at Sweetwaters in Ol Pejeta?",
+      "a": "Edward, Prince of Wales, in 1930, in the presence of Lord Delamere, when he came to tea at what was then Sweetwaters Ranch."
+    },
+    {
+      "q": "How old is the Prince of Wales oak in Kenya?",
+      "a": "About 96 years. It was planted in 1930."
+    },
+    {
+      "q": "Can I visit the oak at Sweetwaters?",
+      "a": "It stands in a lodge garden inside Ol Pejeta Conservancy, which charges an entry fee. We do not know whether visitors who are not staying may walk into the garden."
+    }
+  ],
+  "trees": [
+    {
+      "id": "olp_001",
+      "name": "The Prince of Wales Oak at Sweetwaters",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 96 years, planted in 1930",
+      "age_min": 96,
+      "age_max": 97,
+      "age_basis": "source",
+      "location": {
+        "address": "Sweetwaters, Ol Pejeta Conservancy, Laikipia County, Kenya",
+        "latitude": 0.0030093,
+        "longitude": 36.9459866997222,
+        "neighbourhood": "Sweetwaters"
+      },
+      "story": "Edward, Prince of Wales, planted this oak in 1930, when he came to tea at what was then Sweetwaters Ranch, with Lord Delamere beside him. The board at its foot tells the story. It is a European oak, a tree of cool northern lands, growing about 300 metres north of the equator in the Laikipia highlands of Kenya. The old ranch is now part of Ol Pejeta Conservancy, and the oak stands in a lodge garden there, its short trunk splitting low into several stems.",
+      "how_to_recognise": "A many-stemmed oak in a flower bed beside the stone path to a white lodge building, a dark wooden board at its foot telling of its planting in 1930.",
+      "verified_sources": [
+        "Board at the tree at Sweetwaters, Ol Pejeta Conservancy, photographed by a reader in December 2026 (sighting 020a349f-8870-496e-9ad8-b8ec894c6d25): a European oak planted in 1930 by Edward, Prince of Wales, in the presence of Lord Delamere, on what was then Sweetwaters Ranch"
+      ],
+      "access": "Inside Ol Pejeta Conservancy, which charges an entry fee at its gates, in the garden of a lodge at Sweetwaters. We do not know whether visitors who are not staying may walk into the garden.",
+      "found_by_reader": {
+        "sighting_id": "020a349f-8870-496e-9ad8-b8ec894c6d25",
+        "date": "2027-01-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "020a349f-8870-496e-9ad8-b8ec894c6d25",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 020a349f-8870-496e-9ad8-b8ec894c6d25), named 'Pedunculate Oak', species 'Pedunculate Oak', age '100 years', photo GPS fix (location_kind photo). Photograph viewed: a many-stemmed oak in a flower bed beside a stone path to a white lodge building, its short thick trunk splitting low into several grey limbs under a crown of lobed leaves, a dark painted board at its foot, a person small in a doorway behind, bright daylight, colour. Board at its foot: 'This European Oak Tree was planted in 1930 By EDWARD The PRINCE of WALES in the presence of LORD DELAMERE when he was invited for Tea by SEAGAR BASTARD who was the owner of Sweetwaters Ranch then.' The sign is taken as true (rules/readers.md). 'European Oak' on the board read as Pedunculate Oak, as the reader named it; the lobed leaves fit.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/olp_001-prince-of-wales-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_88f3dfca222ddb2674092863",
+        "sighting_id": "020a349f-8870-496e-9ad8-b8ec894c6d25",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": true,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: a many-stemmed oak in a flower bed beside a stone path to a white lodge building, its short thick trunk splitting low into several grey limbs under a crown of lobed leaves, a dark painted board at its foot, a person small in a doorway behind, bright daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ]
+}

@@ -15994,8 +15994,10 @@
    "pin_checked": "2027-01-01"
   },
   "020a349f-8870-496e-9ad8-b8ec894c6d25": {
-   "outcome": "lead",
-   "date": "2027-01-01"
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "olp_001",
+   "city_slug": "ol-pejeta"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
