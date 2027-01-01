@@ -28526,6 +28526,37 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "bahrain/bhr_001"
+  },
+  {
+   "sighting_id": "020a349f-8870-496e-9ad8-b8ec894c6d25",
+   "user_id": "p_88f3dfca222ddb2674092863",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "100 years",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "It was planted in 1930 by Edward Prince of Wales in what was then the Sweetwater Ranch in Kenya, nowadays the Ol Pejeta wildlife conservancy.",
+   "latitude": 0.0030093,
+   "longitude": 36.9459866997222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_88f3dfca222ddb2674092863/020A349F-8870-496E-9AD8-B8EC894C6D25.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
