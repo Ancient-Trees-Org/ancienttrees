@@ -8436,6 +8436,24 @@
     "species": "White Oak"
    }
   },
+  "d1629f85-95f4-480e-9107-c23a5b2b8ad7": {
+   "seen_at": "2027-01-01T18:39:27",
+   "tree": "poole/pol_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.719882,
+    "lng": -1.969409,
+    "months": [
+     1,
+     1,
+     1
+    ],
+    "name": "The Leaning Pine of Poole Park",
+    "note": "1a8e06ee65832486",
+    "species": "Corsican Pine"
+   }
+  },
   "d291140e-1665-4036-a4cb-e826d8ff6328": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "saulkrasti/slk_001",

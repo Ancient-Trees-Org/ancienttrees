@@ -1707,6 +1707,16 @@
    "outcome": "holds",
    "what": "already on the page: planting year 1930, the Prince of Wales and Sweetwaters Ranch are in the story and fields",
    "closed": "2027-01-01"
+  },
+  "p_bd4b33911efb53e848c36cea|pol_001": {
+   "tree_id": "pol_001",
+   "city": "poole",
+   "kinds": [
+    "dead"
+   ],
+   "updated_at": "2027-01-01T18:37:27.850527+00:00",
+   "flagged": "2027-01-01T18:39:24",
+   "status": "open"
   }
  }
 }
