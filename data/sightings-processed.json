@@ -15853,12 +15853,24 @@
    "date": "2027-01-01"
   },
   "2174c993-13cc-4287-bf2d-ef911f95dc9e": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2027-01-01"
   },
   "5951acb4-b0db-44ad-a531-cb3c2370d8ec": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2027-01-01"
+  },
+  "0286c36e-3711-4b22-a65b-ef80ca9a45f7": {
+   "outcome": "added",
+   "date": "2027-01-01",
+   "tree_id": "rom_015",
+   "city_slug": "rome",
+   "file": "rom_015-the-cedar-above-the-lake-0286c36e.jpg",
+   "reason": "A view up a big cedar of Lebanon from close below, on the Giardino del Lago bank 10 m from our pin: a thick single trunk with a rounded burr at mid-height and several great limbs rising into a layered crown, daylight, colour. Goes in the gallery behind our lead, which shows the whole tree over the l",
+   "lat": 41.915072789412,
+   "lon": 12.4835414281979,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

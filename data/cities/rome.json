@@ -787,7 +787,22 @@
       "official_register": {
         "name": "Alberi monumentali del Lazio (Regione Lazio, elenco 2025), no. 22/H501/RM/12",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_015-the-cedar-above-the-lake-0286c36e.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "source": "contributor",
+          "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+          "sighting_id": "0286c36e-3711-4b22-a65b-ef80ca9a45f7",
+          "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: A view up a big cedar of Lebanon from close below, on the Giardino del Lago bank 10 m from our pin: a thick single trunk with a rounded burr at mid-height and several great limbs rising into a layered crown, daylight, colour. Goes in the gallery behind our lead, which shows the whole tree over the lake. Species seen: cedar: short dark-green needle tufts on flat horizontal sprays, thick furrowed grey-brown trunk. Fits the description: a large single-trunked cedar with big spreading limbs and a broad layered crown, matching a 22 m cedar with a flat candelabra crown. Beside the photographs on the page: Both a large single-trunked cedar with broad layered crown of spreading limbs. Ours is taken from across the lake basin and its lower trunk is hidden by foliage; the reader's is taken from close below and shows the trunk and where the limbs leave it. Nothing differs; no feature of the trunk is visible in both. The blind look also could not tell. No GPS speaks against it (10 m from our pin)... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "rom_016",
@@ -1729,6 +1744,119 @@
           "sighting_id": "616123f3-8331-4417-b689-f742ff99a086-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-19 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "turning"
+        }
+      ]
+    },
+    {
+      "id": "rom_036",
+      "name": "The Stone Pine of the Giardino del Lago",
+      "species": "Stone Pine (Pinus pinea)",
+      "location": {
+        "address": "Giardino del Lago, Villa Borghese, 00197 Roma",
+        "latitude": 41.9144885153546,
+        "longitude": 12.4821931518737,
+        "neighbourhood": "Villa Borghese, Pinciano"
+      },
+      "story": "The first movement of Ottorino Respighi's Pines of Rome, written in 1924, is about the stone pines of Villa Borghese. This one stands in the Giardino del Lago, the lake garden in the north of the villa, a short walk south-west of the lake and its temple of Aesculapius, and its flat umbrella crown rises above the trees around it.",
+      "how_to_recognise": "South-west of the lake: a tall, slightly leaning pine with a long plated trunk and a wide flat umbrella crown standing clear above an orange tree and the bare branches beside it.",
+      "access": "Free, in the public gardens of Villa Borghese, open at all hours.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Pines_of_Rome (Respighi, 1924; first movement 'I pini di Villa Borghese')"
+      ],
+      "found_by_reader": {
+        "sighting_id": "2174c993-13cc-4287-bf2d-ef911f95dc9e",
+        "date": "2027-01-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "2174c993-13cc-4287-bf2d-ef911f95dc9e",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 2174c993-13cc-4287-bf2d-ef911f95dc9e) as 'Stone Pine in Rome', species 'Stone Pine', no age or girth, location from the phone's own fix (location_kind device). Photograph viewed: looking up a tall stone pine from its foot: a long, straight, plated trunk rising above a citrus tree and a bare deciduous tree to a broad, flat umbrella crown against a blue sky, low winter sun, colour. Same reader and same walk as the photograph added to rom_015 that day. corroborate.py: no register entry or encyclopaedia article about this tree; the nearest register entry is the monumental holm oak (rom_006), not this tree. Live under the closed list: it stands out in its setting. Age unknown, left empty.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rom_036-stone-pine-of-the-giardino-del-lago.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+        "sighting_id": "2174c993-13cc-4287-bf2d-ef911f95dc9e",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: looking up a tall stone pine from its foot: a long, straight, plated trunk rising above a citrus tree and a bare deciduous tree to a broad, flat umbrella crown against a blue sky, low winter sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "rom_037",
+      "name": "The Cork Oak on Viale del Lago",
+      "species": "Cork Oak (Quercus suber)",
+      "location": {
+        "address": "Viale del Lago, Giardino del Lago, Villa Borghese, 00197 Roma",
+        "latitude": 41.9142144832165,
+        "longitude": 12.4834079574878,
+        "neighbourhood": "Villa Borghese, Pinciano"
+      },
+      "story": "Cork oaks are the trees wine corks come from. Their thick, spongy bark is stripped every nine years or so in the cork forests of Portugal and Spain, and grows back. This one stands beside the Viale del Lago in Villa Borghese, a short walk south of the lake garden's cedar and its monumental holm oak.",
+      "how_to_recognise": "Beside the Viale del Lago, near its street sign: a tall, slightly leaning trunk clad in deep, cracked grey cork, swelling where it forks into three limbs under a dark evergreen crown.",
+      "access": "Free, in the public gardens of Villa Borghese, open at all hours.",
+      "verified_sources": [
+        "Street sign 'Viale del Lago' beside the tree, photographed by a reader on 2027-01-01",
+        "https://en.wikipedia.org/wiki/Quercus_suber (cork oak; bark harvested every nine to twelve years, mainly in Portugal and Spain)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "5951acb4-b0db-44ad-a531-cb3c2370d8ec",
+        "date": "2027-01-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "5951acb4-b0db-44ad-a531-cb3c2370d8ec",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 5951acb4-b0db-44ad-a531-cb3c2370d8ec) as 'Cork Oak in Rome', species 'Cork Oak', no age or girth, location from the phone's own fix (location_kind device). Photograph viewed: the whole lower trunk of a cork oak on bare ground beside the Viale del Lago, its thick, deeply cracked cork bark up to a swollen fork where three limbs part under an evergreen crown, a Viale del Lago street sign and far-off walkers behind, low winter sun, colour. Same reader and same walk as the photograph added to rom_015 that day. corroborate.py: no register entry or encyclopaedia article about this tree; the nearest register entry is the monumental holm oak (rom_006), not this tree. Live under the closed list: it stands out in its setting. Age unknown, left empty.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rom_037-cork-oak-on-viale-del-lago.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+        "sighting_id": "5951acb4-b0db-44ad-a531-cb3c2370d8ec",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: the whole lower trunk of a cork oak on bare ground beside the Viale del Lago, its thick, deeply cracked cork bark up to a swollen fork where three limbs part under an evergreen crown, a Viale del Lago street sign and far-off walkers behind, low winter sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_037-the-cork-oak-on-viale-del-lago-5951acb4-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+          "sighting_id": "5951acb4-b0db-44ad-a531-cb3c2370d8ec-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

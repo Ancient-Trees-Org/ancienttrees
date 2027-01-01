@@ -28359,9 +28359,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: looking up a tall stone pine from its foot: a long, straight, plated trunk rising above a citrus tree and a bare deciduous tree to a broad, flat umbrella crown against a blue sky, low winter sun, colour. Live as rome/rom_036 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "rome/rom_036"
   },
   {
    "sighting_id": "5951acb4-b0db-44ad-a531-cb3c2370d8ec",
@@ -28394,9 +28396,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the whole lower trunk of a cork oak on bare ground beside the Viale del Lago, its thick, deeply cracked cork bark up to a swollen fork where three limbs part under an evergreen crown, a Viale del Lago street sign and far-off walkers behind, low winter sun, colour. Live as rome/rom_037 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "rome/rom_037"
   }
  ]
 }

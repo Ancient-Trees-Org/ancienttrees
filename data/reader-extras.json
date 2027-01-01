@@ -2531,6 +2531,23 @@
    },
    "tree": "lincoln-nebraska/lne_001"
   },
+  "5951acb4-b0db-44ad-a531-cb3c2370d8ec": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "rom_037-the-cork-oak-on-viale-del-lago-5951acb4-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the swollen corky fork where the trunk splits into a long limb to the left and two upright limbs",
+     "in_new": "bottom centre, just above the frame's lower edge",
+     "in_old": "a third of the way down, where the trunk meets the crown"
+    }
+   },
+   "tree": "rome/rom_037"
+  },
   "59a9368d-2efb-4034-936b-3dd4f9a3d3fd": {
    "extras": {
     "1": {

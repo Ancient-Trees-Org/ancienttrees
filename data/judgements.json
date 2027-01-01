@@ -277,6 +277,96 @@
    "agreed": null
   },
   {
+   "id": "sight:0286c36e-3711-4b22-a65b-ef80ca9a45f7",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Cedar Above the Lake",
+   "city": "Rome",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/0286c36e-3711-4b22-a65b-ef80ca9a45f7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 10,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "publish",
+   "reason": "Into rom_015's gallery: a view up a big cedar from close below, 10 m from our pin; neither look could match the trunk to our photograph across the lake, nothing speaks against it, so it goes up behind our whole-tree lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2174c993-13cc-4287-bf2d-ef911f95dc9e",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Stone Pine in Rome",
+   "city": null,
+   "species": "Stone Pine",
+   "photo": "p_5c45546e169ec2b7d5dff150/2174C993-13CC-4287-BF2D-EF911F95DC9E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 92 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 41.915211,
+      "lng": 12.482731,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Leccio",
+      "species": "Quercus ilex L.",
+      "girth_cm": 430.0,
+      "height_m": 20.0,
+      "distance_m": 91.9
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stone Pine"
+   },
+   "verdict": "publish",
+   "reason": "Live as rome/rom_036: a tall stone pine whose umbrella crown stands clear above the trees round it in the Giardino del Lago, phone GPS fix, daylight photograph. Stands out in its setting.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:5951acb4-b0db-44ad-a531-cb3c2370d8ec",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Cork Oak in Rome",
+   "city": null,
+   "species": "Cork Oak",
+   "photo": "p_5c45546e169ec2b7d5dff150/5951ACB4-B0DB-44AD-A531-CB3C2370D8EC.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cork Oak"
+   },
+   "verdict": "publish",
+   "reason": "Live as rome/rom_037: a tall cork oak in thick cracked cork bark beside the Viale del Lago, phone GPS fix, the whole lower trunk in daylight plus a view into its crown. An unusual tree for a Roman park.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
