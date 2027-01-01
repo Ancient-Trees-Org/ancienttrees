@@ -28521,9 +28521,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: a lone wide-crowned tree on bare desert sand, its short thick trunk and long low limbs sprawling over the ground, a low metal railing round the foot of the trunk, flat desert to the horizon, daylight against a low sun, colour. The Tree of Life of Bahrain. Live as bahrain/bhr_001 under the closed list; pin on the published coordinate, the reader's hand-placed pin lay 4.6 km off in open desert.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "bahrain/bhr_001"
   }
  ]
 }

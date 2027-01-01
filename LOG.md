@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: Bahrain's Tree of Life goes live, first photographs for the Arcadian Oak and Newton's Apple Tree
+
+- **New place and tree: The Tree of Life, Bahrain (bahrain/bhr_001).** A reader's photograph shows it plainly: the lone tree on its desert hill, with the railing round the trunk. Their pin was placed by hand 4.6 km off in open desert, so the pin sits on the published coordinate (Wikipedia, Wikidata) and stays `approximate`. The story is five sourced facts from Wikipedia: over 400 years old, planting dated to 1582, about ten metres tall, the 50 m roots, pottery found in 2010, 65,000 visitors a year. The species is given as the genus (Mesquite, Prosopis sp.). Wikipedia says P. juliflora, other accounts say ghaf, and juliflora reached Arabia long after 1582. It was left off on 2026-12-30 because of travel advice for our own research. That is not on the closed list for a reader's tree. The place has an intro, question texts, three FAQ, city and country names, and titles in all eight app languages. The congratulation mail goes after the deploy (tree_approved.py).
+- **The Arcadian Oak (charleston/chs_004) has its first photograph**, a reader's view of the whole live oak with the Belgian-block ring the recognition line names. A man stands at the trunk (`people_shown`). The pin did not move: the coordinate was our own.
+- **Newton's Apple Tree (cambridge/cam_001) has its first photograph**, the bare apple in its willow ring before Trinity's Great Gate. The same reader's wider view with the gate went to the gallery (same trunk, same support and ring). Both are filed `bare`.
+- One new note, on the Arcadian Oak (parking and the park), read and marked seen: nothing to act on. No copyright notices, reports, note checks, reader edits or feedback. reader_backlog `--unjudged` was empty at the start and at the end. qa source, preflight (0 problems), i18ncheck and season_seen --check are clean.
+
 ## 2027-01-01 reader judge: a daylight view leads the Cedar of Celimontana, a second cedar on its lawn goes live in Rome
 
 - **The Cedar of Celimontana (rome/rom_008) is now led by a reader's daylight photograph** of the whole tree. Before, the lead was an earlier reader's silhouette against a bright sky, which is now in the gallery with the Commons photo. My look matched the trunk to the Commons photograph: a massive flared base splitting low into several upright stems. The blind look could not tell either way. The GPS is 67 m from our register pin, inside the 100 m the rule allows, so it went up.

@@ -3279,6 +3279,23 @@
    },
    "tree": "horn-bremen/hrn_002"
   },
+  "6aaf631c-f137-4bf2-9d58-220d4ca94b40": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "cam_001-newton-s-apple-tree-6aaf631c-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the single short trunk on its metal support inside the woven willow ring",
+     "in_new": "centre right, in the ring on the lawn below the stone bay",
+     "in_old": "centre, in the ring on the lawn below the stone bay"
+    }
+   },
+   "tree": "cambridge/cam_001"
+  },
   "6bb3d492-ea79-4b08-8f63-a66610632b47": {
    "extras": {
     "1": {

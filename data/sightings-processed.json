@@ -15954,8 +15954,32 @@
    "pin_checked": "2027-01-01"
   },
   "38e344c5-bf2f-43db-800d-2cce12011d85": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2027-01-01"
+  },
+  "729aafbb-ba46-4c5e-a79e-45bb6f148101": {
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "chs_004",
+   "city_slug": "charleston",
+   "file": "chs_004-the-arcadian-oak.jpg",
+   "reason": "The whole live oak in frame, daylight and colour: a massive short trunk splitting low into four great leaning limbs under a wide evergreen crown, a ring of granite Belgian blocks round its base, the park lawn and road with houses behind. A man stands at the trunk for scale. The page has no photograp",
+   "lat": 32.7891,
+   "lon": -79.9831,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
+  },
+  "6aaf631c-f137-4bf2-9d58-220d4ca94b40": {
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "cam_001",
+   "city_slug": "cambridge",
+   "file": "cam_001-newton-s-apple-tree.jpg",
+   "reason": "A small bare apple tree on one short trunk held by a metal support, a woven willow ring round its bed, on the lawn in front of the college's stone range with the Great Gate tower beside it, winter daylight, colour. The page has no photograph yet. Species seen: small fruit tree, twiggy spur-laden bar",
+   "lat": 52.207236,
+   "lon": 0.117671,
+   "extras": 1,
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -1,0 +1,86 @@
+{
+  "city": "Bahrain",
+  "country": "Bahrain",
+  "kind": "island",
+  "status": "needs_curation",
+  "intro": "Bahrain is a low island kingdom in the Gulf, and most of its south is bare desert. On a hill there, a few kilometres from Jebel Dukhan, the country's highest point, stands one tree on its own: the Tree of Life, over 400 years old, green in a place with no water in sight. About 65,000 people a year drive out to see it. A reader sent us their photograph of it.",
+  "meta_description": "The Tree of Life in Bahrain: a lone tree over 400 years old on a desert hill near Jebel Dukhan, how it survives, and how to find it.",
+  "hero_tree_id": "bhr_001",
+  "oldest_tree_id": "bhr_001",
+  "question_meta": "Bahrain's Tree of Life is over 400 years old and stands alone in the desert near Jebel Dukhan. What is known about it and how to get there.",
+  "question_answer": "The Tree of Life stands alone on a low hill in the desert of southern Bahrain, about 6 km from Jebel Dukhan and 40 km from Manama. It is over 400 years old, and a 1990s study put its planting at 1582.",
+  "question_context": "The Tree of Life, Shajarat al-Hayat in Arabic, is the one big tree on a low sand hill in the desert of southern Bahrain, about six kilometres from Jebel Dukhan, the highest point in the country, and some forty kilometres from Manama. It is about ten metres tall, with a short thick trunk and long limbs that sprawl low over the sand, and a railing now keeps visitors off the trunk. A soil and ring analysis in the 1990s put its planting at 1582, which makes it over 400 years old. How it stays green is the question everyone asks: there is no water in sight, and the usual answer is that its roots reach about fifty metres down, deep enough to find groundwater, though others say it takes moisture from the air and sand. In October 2010 archaeologists found pottery about 500 years old around it, so people were here at roughly the time it was planted. Sources disagree on what species it is, so we give it as a mesquite, Prosopis, the genus. About 65,000 people a year come to see it. If you know more, tell us on the tree's page.",
+  "faq": [
+    {
+      "q": "How old is the Tree of Life in Bahrain?",
+      "a": "Over 400 years. A soil and ring analysis in the 1990s put its planting at 1582."
+    },
+    {
+      "q": "How does the Tree of Life survive in the desert?",
+      "a": "Nobody knows for certain. The usual answer is that its roots reach about 50 metres down to groundwater; other explanations say it draws moisture from the air and sand."
+    },
+    {
+      "q": "Where is the Tree of Life?",
+      "a": "On a low hill in the desert of southern Bahrain, about 6 km from Jebel Dukhan and about 40 km from Manama, reached by road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bhr_001",
+      "name": "The Tree of Life",
+      "species": "Mesquite (Prosopis sp.)",
+      "age_estimate": "over 400 years",
+      "age_min": 400,
+      "age_max": null,
+      "age_basis": "source",
+      "height_m": 9.75,
+      "location": {
+        "address": "Shajarat al-Hayat, desert south of Jebel Dukhan, Southern Governorate, Bahrain",
+        "latitude": 25.994072,
+        "longitude": 50.583236,
+        "neighbourhood": "Southern Governorate"
+      },
+      "story": "Nobody is quite sure how this tree stays alive. It stands alone and green on a low hill in the desert of southern Bahrain, with no water in sight, and its roots are said to reach 50 metres down. It is over 400 years old, and a soil and ring study in the 1990s put its planting at 1582. It is about ten metres tall, and in 2010 archaeologists dug up 500-year-old pottery around it. Some 65,000 people a year come to see it.",
+      "how_to_recognise": "The only big tree on a low sand hill in open desert: a wide crown on a short thick trunk, long low limbs sprawling over the sand, and a low metal railing round the foot of the trunk.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Tree_of_Life_(Bahrain) (Tree of Life (Bahrain): over 400 years old, 9.75 m high, on a hill in the desert about 6 km from Jebel Dukhan; planting dated to 1582 by a 1990s soil and ring analysis; roots 50 m deep; about 65,000 visitors a year; 500-year-old pottery found nearby in October 2010; coordinate 25.994072, 50.583236)",
+        "Wikidata Q1542275 (Tree of Life, Bahrain; coordinate 25.9941, 50.58307)"
+      ],
+      "access": "In open desert in southern Bahrain, about 40 km from Manama, reached by road. A low railing keeps visitors off the trunk. We have not found any ticket or opening hours.",
+      "location_site": {
+        "name": "Tree of Life, south of Jebel Dukhan",
+        "radius_m": 50
+      },
+      "found_by_reader": {
+        "sighting_id": "38e344c5-bf2f-43db-800d-2cce12011d85",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "published coordinate",
+        "sighting_id": "38e344c5-bf2f-43db-800d-2cce12011d85",
+        "date": "2027-01-01",
+        "note": "The reader placed a pin by hand about 4.6 km north-west of the tree, in open desert; the photograph plainly shows the Tree of Life, so the pin stands on its published coordinate (Wikipedia, Wikidata)."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 38e344c5-bf2f-43db-800d-2cce12011d85), named 'Prosopis juliflora', age '400+ years', hand-placed pin (location_kind placed) about 4.6 km from the tree. Photograph viewed: a lone wide-crowned tree on bare desert sand, its short thick trunk and long low limbs sprawling over the ground, a low metal railing round the foot of the trunk, flat desert to the horizon, daylight against a low sun, colour. The lone tree on its desert hill with a railing round the trunk is the Tree of Life (Shajarat al-Hayat). Species: Wikipedia says Prosopis juliflora and also calls it an acacia; other accounts call it a ghaf (Prosopis cineraria), and P. juliflora is an American species introduced to Arabia long after 1582, so the page gives the genus. It had been left off on 2026-12-30 (data/leads/_famous-single-trees.json) because of Dutch travel advice for our own research; that is no reason on the closed list for a reader's tree. Pin not confirmed: published coordinate, not a GPS fix.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bhr_001-tree-of-life.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 750,
+        "height": 557,
+        "source": "contributor",
+        "contributor_user_id": "p_90bc8bfa60c27da59d5ed435",
+        "sighting_id": "38e344c5-bf2f-43db-800d-2cce12011d85",
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: a lone wide-crowned tree on bare desert sand, its short thick trunk and long low limbs sprawling over the ground, a low metal railing round the foot of the trunk, flat desert to the horizon, daylight against a low sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      }
+    }
+  ]
+}

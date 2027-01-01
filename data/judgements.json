@@ -595,6 +595,78 @@
    "agreed": null
   },
   {
+   "id": "sight:729aafbb-ba46-4c5e-a79e-45bb6f148101",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Arcadian Oak",
+   "city": "Charleston",
+   "species": "Southern Live Oak (Quercus virginiana)",
+   "photo": "out/sightings/729aafbb-ba46-4c5e-a79e-45bb6f148101.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Live Oak (Quercus virginiana)"
+   },
+   "verdict": "publish",
+   "reason": "The whole live oak with the Belgian-block ring at its base in Arcadian Park; leads the page, which had no photograph. A man stands at the trunk for scale (people_shown).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:6aaf631c-f137-4bf2-9d58-220d4ca94b40",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "Newton's Apple Tree",
+   "city": "Cambridge",
+   "species": "Apple (Malus domestica)",
+   "photo": "out/sightings/6aaf631c-f137-4bf2-9d58-220d4ca94b40.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Apple (Malus domestica)"
+   },
+   "verdict": "publish",
+   "reason": "The small bare apple in its willow ring on the lawn before Trinity's Great Gate; leads the page, which had no photograph, the wider view with the gate in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:38e344c5-bf2f-43db-800d-2cce12011d85",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Prosopis juliflora",
+   "city": null,
+   "species": "Prosopis juliflora",
+   "photo": "p_90bc8bfa60c27da59d5ed435/38E344C5-BF2F-43DB-800D-2CCE12011D85.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Prosopis juliflora"
+   },
+   "verdict": "publish",
+   "reason": "The Tree of Life of Bahrain, unmistakable: lone tree on a desert hill, railing round the trunk. Live as bahrain/bhr_001 on its published coordinate; the reader's hand-placed pin lay 4.6 km off. Species given as the genus, sources disagree.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
