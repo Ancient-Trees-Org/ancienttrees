@@ -1716,7 +1716,10 @@
    ],
    "updated_at": "2027-01-01T18:37:27.850527+00:00",
    "flagged": "2027-01-01T18:39:24",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "no doubt in it: the adder's own description of a living tree, flagged for the word uprooted; the survey fact recorded in verify_notes",
+   "closed": "2027-01-01"
   }
  }
 }

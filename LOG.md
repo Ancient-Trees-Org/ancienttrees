@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: nothing new to judge, the Poole pine's note read
+
+- **Nothing changed in the product.** No photographs, readers' trees, reports, readers' edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
+- **The one note check:** the Poole pine's note is its reader's own description, now their note on the tree. It was flagged "dead" only because it says "uprooted", and it describes a living tree, so it was closed `holds`. Its one new fact, that the tree is named in the 2017 Poole Park arboricultural survey, is recorded in verify_notes. It stays out of the story because we found no copy of the survey.
+- Twelve leads in _sightings.json still read `lead` with no hold. All are from our own account (`mine`), are never published automatically, and their files are not on this machine, so they are not readers' work.
+
 ## 2027-01-01 session: Android, an address can be typed again under Move the pin
 
 - **On Android the address field on "Where is it really?" lay hidden behind the title bar**, so nobody could type an address there. It now stands right under the bar, as on the iPhone; typed coordinates lead to the right spot. It counts wherever that map opens: a tree's page, Edit tree, a draft and a tree of your own. The pin and the map did not move.
