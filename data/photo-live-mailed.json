@@ -5536,50 +5536,33 @@
    ]
   },
   "p_f4256ac164eadc8da4b08338": {
-   "last": "2026-12-25",
-   "pending": [
-    {
-     "sighting_id": "b4d47a1a-6629-48f8-bdf7-93bbbf8c8469",
-     "tree_id": "mad_017",
-     "tree_name": "The Blue Gum North of the Estanque",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-25"
-    },
-    {
-     "sighting_id": "d8300dd7-db95-4375-b48f-1e06a8e93136",
-     "tree_id": "mad_016",
-     "tree_name": "The Tall Cedar of the Avenida del Peru",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-25"
-    },
-    {
-     "sighting_id": "9036f633-05c5-4f1d-86e3-f5544e88e54e",
-     "tree_id": "mad_002",
-     "tree_name": "The Himalayan Cedar of the Crystal Palace",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-25"
-    },
-    {
-     "sighting_id": "ce81a756-bcdd-4d1a-84e2-681988fc7271",
-     "tree_id": "mad_004",
-     "tree_name": "The Bald Cypresses of the Crystal Palace Pond",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-28"
-    }
-   ],
+   "last": "2027-01-01",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "65e3404a-1142-4603-8df8-c3cb8edeaf06",
      "tree_id": "mad_019",
      "mailed": "2026-12-25"
+    },
+    {
+     "sighting_id": "b4d47a1a-6629-48f8-bdf7-93bbbf8c8469",
+     "tree_id": "mad_017",
+     "mailed": "2027-01-01"
+    },
+    {
+     "sighting_id": "d8300dd7-db95-4375-b48f-1e06a8e93136",
+     "tree_id": "mad_016",
+     "mailed": "2027-01-01"
+    },
+    {
+     "sighting_id": "9036f633-05c5-4f1d-86e3-f5544e88e54e",
+     "tree_id": "mad_002",
+     "mailed": "2027-01-01"
+    },
+    {
+     "sighting_id": "ce81a756-bcdd-4d1a-84e2-681988fc7271",
+     "tree_id": "mad_004",
+     "mailed": "2027-01-01"
     }
    ]
   },

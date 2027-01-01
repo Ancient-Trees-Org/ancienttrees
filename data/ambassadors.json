@@ -5553,6 +5553,16 @@
         "The Sweet Chestnut of Penallt Old Church"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_f4256ac164eadc8da4b08338",
+      "place_slug": "madrid",
+      "place_name": "Madrid",
+      "date": "2027-01-01",
+      "trees": [
+        "The Blue Gum North of the Estanque"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
