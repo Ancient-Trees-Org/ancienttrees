@@ -7971,6 +7971,29 @@
    },
    "tree": "toronto/tro_007"
   },
+  "ff8047ed-5b08-4a39-ba76-042e2b1738e0": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "dxb_002-the-lone-ghaf-of-the-mugatrah-dunes-ff8047ed-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2027-01-01",
+     "reason": "too_blurry",
+     "verdict": "left_out",
+     "what": "the tree soft in the background behind a dune crest, nothing sharp at full size"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the two leaning stems rising from one low mound of sand under the round drooping crown",
+     "in_new": "centre, the stems at the foot of the crown on the mound",
+     "in_old": "centre, behind the woman's right arm, the same two stems on the same mound"
+    }
+   },
+   "tree": "dubai/dxb_002"
+  },
   "ff8f7eac-05bb-4474-a1bf-b44629a370cd": {
    "extras": {
     "1": {

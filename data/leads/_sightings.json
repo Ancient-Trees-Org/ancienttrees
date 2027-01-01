@@ -28238,9 +28238,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photographs viewed 2027-01-01: a lone ghaf on a low mound among open dunes, two leaning stems under one round drooping crown; the first with a woman walking towards it, the second the tree alone, the third over a dune crest with the tree soft in the background. Live as dubai/dxb_002 under the closed list. The reader's first send (submission 3361, sighting 6fb92664, no photograph) is the same tree.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "dubai/dxb_002"
   }
  ]
 }

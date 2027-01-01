@@ -2,8 +2,8 @@
   "city": "Dubai",
   "country": "United Arab Emirates",
   "status": "needs_curation",
-  "intro": "Dubai is the largest city of the United Arab Emirates, on the coast of the Persian Gulf. Umm Suqeim is one of its seaside districts, between Jumeirah and Al Sufouh, close to the canals and wind towers of Souk Madinat Jumeirah. In the middle of a building site there stands an old tree with a short, thick, twisted trunk and long branches that hang almost to the sand, left on its own while the ground around it is dug up.",
-  "meta_description": "An old weeping tree left standing in a building site in Umm Suqeim, Dubai, near Souk Madinat Jumeirah: what we know and where to find it.",
+  "intro": "Dubai is the largest city of the United Arab Emirates, on the coast of the Persian Gulf. We map two of its trees, both ghaf, the native desert tree. In Umm Suqeim, a seaside district near the wind towers of Souk Madinat Jumeirah, an old ghaf with a short, twisted trunk stands on its own in a building site. Far to the south, in the open dunes of Mugatrah, a younger ghaf grows alone on a mound of sand.",
+  "meta_description": "Two ghaf trees in Dubai: an old one left in a building site in Umm Suqeim, and a lone ghaf in the Mugatrah dunes. Where to find them.",
   "hero_tree_id": "dxb_001",
   "oldest_tree_id": "dxb_001",
   "trees": [
@@ -55,11 +55,89 @@
         "tree_small": false,
         "note": "Photographed by a reader and sent through the app (2026-12-17); viewed and approved on 2026-12-29: the whole tree from the sand of a building site: a thick, twisted, deeply furrowed trunk on flaring roots, a ribbon tied round it, a broad crown of fine leaves on long hanging branches, site hoardings and plastic barriers behind, low sun, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "dxb_002",
+      "name": "The Lone Ghaf of the Mugatrah Dunes",
+      "species": "Ghaf (Prosopis cineraria)",
+      "age_estimate": "about 30 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Open desert, Mugatrah, Dubai",
+        "latitude": 24.792695,
+        "longitude": 55.2786916666667,
+        "neighbourhood": "Mugatrah"
+      },
+      "how_to_recognise": "A lone ghaf on a low mound of sand among open dunes: two leaning stems under one round crown of fine, drooping grey-green leaves, with no other tree of its size near it.",
+      "access": "In open desert in Mugatrah, in the south of Dubai emirate, reached on foot over the sand. We do not know whether a track passes close.",
+      "story": "This ghaf grows on its own among the open dunes of Mugatrah, in the south of Dubai emirate. The ghaf is the national tree of the United Arab Emirates, a native of the desert that can survive extreme drought. It is about 30 years old, as a visitor estimated it.",
+      "verified_sources": [
+        "Photographs sent to Ancient Trees through the app, 2027-01-01 (sighting ff8047ed-5b08-4a39-ba76-042e2b1738e0), viewed 2027-01-01: a lone ghaf on a low mound of sand among open dunes, two leaning stems under one round drooping crown.",
+        "OpenStreetMap (Nominatim): the photograph's location lies in Mugatrah, Dubai Emirate.",
+        "https://en.wikipedia.org/wiki/Prosopis_cineraria (Wikipedia: the ghaf is the national tree of the United Arab Emirates; it can survive extreme drought)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "ff8047ed-5b08-4a39-ba76-042e2b1738e0",
+        "date": "2027-01-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "ff8047ed-5b08-4a39-ba76-042e2b1738e0",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (ff8047ed-5b08-4a39-ba76-042e2b1738e0), location_kind photo, with two further photographs. First send a minute earlier (submission 3361, sighting 6fb92664) reached us without a photograph; same reader, same fix, folded into this tree. All three photographs viewed. Live under the closed list for a reader's tree: a lone ghaf that stands out on open dunes. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Species: the reader's word 'Ghaf', and the drooping fine-leaved crown fits Prosopis cineraria. The reader's own figures: name 'A Ghaf Tree Surrounded by the Desert', age 30, girth 800 cm. The girth is left off the page: the two stems in the photographs are plainly far thinner than 8 m round, so it is likely the crown's spread or a slip.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dxb_002-the-lone-ghaf-of-the-mugatrah-dunes-ff8047ed-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_8c1a02a6d8331863f5031dae",
+        "sighting_id": "ff8047ed-5b08-4a39-ba76-042e2b1738e0-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree on 2027-01-01 and viewed that day: the whole ghaf alone on a low mound of sand among open dunes, two leaning stems under one round, drooping crown of fine grey-green leaves, overcast daylight, colour. Leads over their photo with a person in it (lead_photo.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2027-01-01",
+          "why": "the same reader's view of the whole tree without a person in it leads over their photo of a woman walking up to it"
+        },
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/dxb_002-lone-ghaf-of-the-mugatrah-dunes.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date",
+          "people_shown": true,
+          "people_subject": true,
+          "sign_subject": false,
+          "tree_small": false,
+          "source": "contributor",
+          "contributor_user_id": "p_8c1a02a6d8331863f5031dae",
+          "sighting_id": "ff8047ed-5b08-4a39-ba76-042e2b1738e0",
+          "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: a young woman in a black jacket walking up the sand towards the tree with her arms spread, the whole ghaf behind her: two leaning stems on a low mound of sand under one round, drooping crown of fine grey-green leaves, open dunes with tufts of grass all round, pylons on the far horizon, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ],
-  "question_meta": "A remarkable tree in Dubai: the old weeping tree in Umm Suqeim, what we know about it and where it stands.",
-  "question_answer": "The tree we map in Dubai is an old tree with a thick, twisted trunk and long hanging branches, standing alone in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah.",
-  "question_context": "Dubai grew from a small creek-side trading town into the largest city of the United Arab Emirates, and much of its coast, from Jumeirah to Al Sufouh, was built up within a few decades. Umm Suqeim is one of the seaside districts along that coast, a grid of low villas and quiet streets between Jumeirah Road and Al Sufouh Road, close to Souk Madinat Jumeirah, a market built in the style of an old Arabian town with wind towers and canals. Old trees are not easy to find in a city this new and this dry. In 2014 Dubai Municipality began numbering the emirate's aged trees, most of them ghaf, the hardy native desert tree, fitting each with a plaque, a barcode and a GPS position so that it could be protected. In a building site in Umm Suqeim 3 one old tree has been left standing while the sand around it is dug up. It is a ghaf, with a short, thick trunk twisted on flaring roots and long branches that hang almost to the ground. We do not yet know its age, and we would like to hear from anyone who does.",
+  "question_meta": "Remarkable trees in Dubai: an old ghaf in Umm Suqeim and a lone ghaf in the Mugatrah dunes, what we know about them and where they stand.",
+  "question_answer": "We map two trees in Dubai, both ghaf: an old one with a thick, twisted trunk in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah, and a lone ghaf of about 30 years on the open dunes of Mugatrah, in the south of the emirate.",
+  "question_context": "Dubai grew from a small creek-side trading town into the largest city of the United Arab Emirates, and much of its coast, from Jumeirah to Al Sufouh, was built up within a few decades. Umm Suqeim is one of the seaside districts along that coast, close to Souk Madinat Jumeirah, a market built in the style of an old Arabian town with wind towers and canals. Old trees are not easy to find in a city this new and this dry. In 2014 Dubai Municipality began numbering the emirate's aged trees, most of them ghaf, the hardy native desert tree, fitting each with a plaque, a barcode and a GPS position so that it could be protected. In a building site in Umm Suqeim 3 one old ghaf has been left standing while the sand around it is dug up, with a short, thick trunk twisted on flaring roots and long branches that hang almost to the ground. We do not yet know its age. Far to the south, beyond the city, a second ghaf grows alone on a mound of sand among the open dunes of Mugatrah, about 30 years old by a visitor's estimate.",
   "faq": [
     {
       "q": "Where is the old tree in Umm Suqeim?",
@@ -72,6 +150,10 @@
     {
       "q": "Can I visit it?",
       "a": "It stands in a building site. We do not know how close you can get while the work goes on."
+    },
+    {
+      "q": "Where is the lone ghaf in the desert?",
+      "a": "On the open dunes of Mugatrah, in the south of Dubai emirate, reached on foot over the sand. We do not know whether a track passes close."
     }
   ]
 }

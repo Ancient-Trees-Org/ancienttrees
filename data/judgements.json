@@ -178,6 +178,49 @@
    "agreed": null
   },
   {
+   "id": "lead:ff8047ed-5b08-4a39-ba76-042e2b1738e0",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "A Ghaf Tree Surrounded by the Desert",
+   "city": null,
+   "species": "Ghaf",
+   "photo": "p_8c1a02a6d8331863f5031dae/FF8047ED-5B08-4A39-BA76-042E2B1738E0.jpg",
+   "reader_note": "The surrounding desert makes it look abandoned, yet this lonely tree may have been standing here for decades, quietly surviving against all odds.",
+   "reader_girth_cm": 800,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ghaf"
+   },
+   "verdict": "publish",
+   "reason": "A lone ghaf on open dunes in Mugatrah, south of Dubai, that stands out in its setting. GPS fix from the photograph. Live as dubai/dxb_002 with the reader's view of the whole tree leading and their photo with a person in the gallery; the third photo is too blurred. Reader's age of 30 on the page; their 800 cm girth left off, far more than the stems shown.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:3361",
+   "seen": "2027-01-01",
+   "kind": "a tip without a photograph",
+   "tree": "6FB92664-D4F0-4C96-8B84-E85B7A96EE80",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "The same reader's first send of the Mugatrah ghaf, a minute before the photographed one, same fix, no photograph: the same tree, live as dubai/dxb_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
