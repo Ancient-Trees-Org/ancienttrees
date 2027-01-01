@@ -998,6 +998,72 @@
    "agreed": null
   },
   {
+   "id": "sight:ddef91de-aed4-47bf-b79b-af2fce0f704c",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Olive Tree of Vouves",
+   "city": "Crete",
+   "species": "Olive (Olea europaea)",
+   "photo": "out/sightings/ddef91de-aed4-47bf-b79b-af2fce0f704c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive (Olea europaea)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Vouves olive from the corner of its stone-walled bed, daylight, colour; same enclosure as our photograph, the full crown hides the trunk so no trunk feature could be matched, by us or the blind look, and nothing about its place speaks against it. In the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0050a02e-29f8-4dba-a3d9-607f23c97ca6",
+   "seen": "2027-01-01",
+   "kind": "photo on a reader's new tree",
+   "tree": "The Cedar of Lebanon in the Prado",
+   "city": "Montevideo",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/0050a02e-29f8-4dba-a3d9-607f23c97ca6.jpg",
+   "reader_note": "Paseo en el Prado, joya de Montevideo",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of montevideo/mvd_001: the whole lone cedar from the path at the lawn's edge, flat tiered branches, one long low limb, evening daylight, colour, no people close by.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:0050a02e-29f8-4dba-a3d9-607f23c97ca6",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Cedar of Lebanon in Montevidéu",
+   "city": null,
+   "species": "Cedar of Lebanon",
+   "photo": "p_38f879252212107efffdb23f/0050A02E-29F8-4DBA-A3D9-607F23C97CA6.jpg",
+   "reader_note": "Paseo en el Prado, joya de Montevideo",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon"
+   },
+   "verdict": "publish",
+   "reason": "A big lone cedar of Lebanon with flat tiered branches on a lawn in Parque Prado, Montevideo; photograph plus a hand-placed pin on a park footpath (approximate). Stands out in its setting. Live as montevideo/mvd_001, a new place.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

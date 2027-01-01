@@ -16064,8 +16064,20 @@
    "date": "2027-01-01"
   },
   "0050a02e-29f8-4dba-a3d9-607f23c97ca6": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2027-01-01"
+  },
+  "ddef91de-aed4-47bf-b79b-af2fce0f704c": {
+   "outcome": "added",
+   "date": "2027-01-01",
+   "tree_id": "crt_001",
+   "city_slug": "crete",
+   "file": "crt_001-the-olive-tree-of-vouves-ddef91de.jpg",
+   "reason": "A daylight photograph of the whole olive from the stone-walled bed's corner, the crown hanging almost to the ground, sent for the Vouves olive from its enclosure. Species seen: narrow grey-green olive leaves in a dense evergreen crown over a gnarled, twisted, fluted base. Fits the description: a low",
+   "lat": 35.4868591,
+   "lon": 23.7868,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

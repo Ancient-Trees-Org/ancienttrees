@@ -78,7 +78,22 @@
         "source_name": "Vouves olive tree",
         "qid": "Q7087240",
         "views": 4592
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/crt_001-the-olive-tree-of-vouves-ddef91de.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 5,
+          "source": "contributor",
+          "contributor_user_id": "p_6fea4fa3bdfaee22c7def765",
+          "sighting_id": "ddef91de-aed4-47bf-b79b-af2fce0f704c",
+          "note": "Photographed by a reader and sent through the app (2025-05-20); a viewing pass approved it on 2027-01-01: A daylight photograph of the whole olive from the stone-walled bed's corner, the crown hanging almost to the ground, sent for the Vouves olive from its enclosure. Species seen: narrow grey-green olive leaves in a dense evergreen crown over a gnarled, twisted, fluted base. Fits the description: a low hollow twisting bole with the grain running in curves inside a stone-walled bed with steps, beside a white village building, as the recognition line says. Beside the photographs on the page: Same enclosure, steps on the right and white house on the left, one very old olive in it; in ours the crown is raised and the corkscrew trunk shows whole, in theirs the full crown comes down and hides all but the twisted strands at the base, so no single fork or hollow can be matched... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "crt_002",

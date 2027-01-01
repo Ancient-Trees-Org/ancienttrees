@@ -1,0 +1,78 @@
+{
+  "city": "Montevideo",
+  "country": "Uruguay",
+  "status": "needs_curation",
+  "intro": "Montevideo is the capital of Uruguay, on the north shore of the Río de la Plata. In the north of the city lies Parque Prado, its largest public park, laid out in 1873 over 106 hectares along the Miguelete Creek. On one of its lawns, beside a curving footpath, a cedar of Lebanon stands on its own, its flat tiered branches spread wide over the grass. A reader sent us its photograph.",
+  "meta_description": "A lone cedar of Lebanon on a lawn in Parque Prado, Montevideo's largest park: where it stands and how to find it.",
+  "hero_tree_id": "mvd_001",
+  "oldest_tree_id": "mvd_001",
+  "question_meta": "The tree we map in Montevideo is a lone cedar of Lebanon in Parque Prado, the city's largest park.",
+  "question_answer": "The tree we map in Montevideo is a cedar of Lebanon standing alone on a lawn beside a footpath in Parque Prado, free to see at any time the park is open.",
+  "question_context": "Montevideo, the capital of Uruguay, has six principal public parks, and the largest is Parque Prado in the north of the city. It was established in 1873 and covers 106 hectares, with the Miguelete Creek running through it and through the neighbourhood of the same name. On one of its open lawns, where a gravel path curves past, stands a cedar of Lebanon, a conifer from the mountains of the eastern Mediterranean that has been planted in parks around the world. This one grows alone, so its branches have had room to spread: they stand out from a straight dark trunk in flat tiers, and one long low limb reaches far out over the grass close to the ground. The trunk is dotted with pale round scars where lower branches were cut back. Palms and other park trees stand at a distance around it. We do not know when it was planted or how big it is. A reader photographed it on a summer evening and sent it to us, and if you know its age or have measured its trunk, you can add it on the tree's page.",
+  "faq": [
+    {
+      "q": "Where is the cedar of Lebanon in Montevideo?",
+      "a": "On a lawn beside the footpath Sendero Peatonal Jaures Lamarque Pons in Parque Prado, in the north of the city. Our pin is approximate."
+    },
+    {
+      "q": "How old is the cedar in Parque Prado?",
+      "a": "We do not know yet. The park was established in 1873; no source we found says when this cedar was planted."
+    },
+    {
+      "q": "Can I visit the cedar in Parque Prado?",
+      "a": "Yes. It stands on an open lawn in a free public park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mvd_001",
+      "name": "The Cedar of Lebanon in the Prado",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Beside the Sendero Peatonal Jaures Lamarque Pons, Parque Prado, Montevideo",
+        "latitude": -34.8601677021697,
+        "longitude": -56.2060921762304,
+        "neighbourhood": "Prado"
+      },
+      "story": "A cedar of Lebanon stands on its own on a lawn in the Prado, the largest of Montevideo's public parks, laid out in 1873 along the Miguelete Creek. Its flat, tiered branches spread wide from a straight trunk, the longest low limb reaching far out over the grass.",
+      "how_to_recognise": "A lone cedar on the lawn where a gravel path curves past it: a straight dark trunk dotted with pale round pruning scars, flat tiered branches, and one long low limb sweeping out to one side close to the ground.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-01 with a photograph and a pin they placed on the map (sighting 0050a02e-29f8-4dba-a3d9-607f23c97ca6)",
+        "https://en.wikipedia.org/wiki/Parque_Prado (Parque Prado: the largest of Montevideo's six principal public parks, established in 1873, 106 hectares, the Miguelete Creek flows through it)"
+      ],
+      "access": "Free, on a lawn beside a footpath in Parque Prado, a public park.",
+      "found_by_reader": {
+        "sighting_id": "0050a02e-29f8-4dba-a3d9-607f23c97ca6",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "0050a02e-29f8-4dba-a3d9-607f23c97ca6",
+        "date": "2027-01-01",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls on a footpath inside Parque Prado (OpenStreetMap), which fits the photograph."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 0050a02e-29f8-4dba-a3d9-607f23c97ca6), named 'Cedar of Lebanon in Montevidéu', species 'Cedar of Lebanon', no age, no girth, a short note naming the Prado (it becomes their own note), a hand-placed pin. Photograph viewed: the whole cedar from the gravel path at the lawn's edge, a straight dark trunk dotted with pale pruning scars, flat tiered branches, one long low limb sweeping out to the right, palms and park lawn behind, evening daylight, colour, no people close by. Tiered flat sprays and a level, not drooping, top fit Cedrus libani, the reader's name for it. No register entry within 100 m, no encyclopaedia article within 300 m (corroborate.py); a web search found no write-up of this tree. The pin reverse-geocodes to the Sendero Peatonal Jaures Lamarque Pons in Parque Prado. Published under the closed list for a reader's tree: a photograph and a pin, and a big lone cedar that stands out on its lawn.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mvd_001-cedar-of-lebanon-in-the-prado.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_38f879252212107efffdb23f",
+        "sighting_id": "0050a02e-29f8-4dba-a3d9-607f23c97ca6",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the whole cedar from the gravel path at the lawn's edge, a straight dark trunk dotted with pale pruning scars, flat tiered branches, one long low limb sweeping out to the right, palms and park lawn behind, evening daylight, colour, no people close by. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

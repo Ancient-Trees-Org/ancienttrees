@@ -28836,9 +28836,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the whole cedar from the gravel path at the lawn's edge, a straight dark trunk dotted with pale pruning scars, flat tiered branches, one long low limb sweeping out to the right, palms and park lawn behind, evening daylight, colour, no people close by. Live as montevideo/mvd_001 under the closed list: a photograph and a hand-placed pin on a footpath in Parque Prado (approximate), a big lone cedar that stands out on its lawn. No written source found; none is needed for a reader's tree.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "montevideo/mvd_001"
   }
  ]
 }

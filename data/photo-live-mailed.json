@@ -6190,6 +6190,21 @@
      "mailed": "2027-01-01"
     }
    ]
+  },
+  "p_6fea4fa3bdfaee22c7def765": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "ddef91de-aed4-47bf-b79b-af2fce0f704c",
+     "tree_id": "crt_001",
+     "tree_name": "The Olive Tree of Vouves",
+     "city": "Crete",
+     "city_slug": "crete",
+     "display_name": null,
+     "live": "2027-01-01"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
