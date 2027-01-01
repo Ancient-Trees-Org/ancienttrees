@@ -22,6 +22,14 @@
 // and tried again, eight times, and left it closed: PushWalk.testAfterANoItSaysHow
 // tapped a button that was gone (red since 2026-12-22 on every slow runner). A
 // stack that grew is an answer too.
+//
+// NEVER TAKEN BACK WHILE SOMETHING IS STILL MOVING (2027-01-01). Settings itself
+// was still sliding in when this asked, and 0.6 s was too short on a busy runner:
+// the request was withdrawn halfway through the page's own push, and the stack
+// kept a page with nothing on it (PushWalk "no switch for saved", the iOS 18 floor,
+// two scheduled runs on 2026-12-31). So it first lets a running transition end,
+// and after asking it looks every tenth of a second and only gives up once
+// nothing moves.
 
 import SwiftUI
 import UIKit
@@ -40,16 +48,36 @@ private struct LaunchSheet: ViewModifier {
     func body(content: Content) -> some View {
         content.task {
             guard ProcessInfo.processInfo.arguments.contains(argument) else { return }
+            await Self.untilStill()
             let pages = Self.pushedPages
             for _ in 0..<8 {
                 isPresented = true
-                try? await Task.sleep(for: .seconds(0.6))
+                for _ in 0..<15 {
+                    try? await Task.sleep(for: .seconds(0.1))
+                    if Self.somethingIsPresented || Self.pushedPages > pages || Task.isCancelled { return }
+                }
+                await Self.untilStill()
                 if Self.somethingIsPresented || Self.pushedPages > pages || Task.isCancelled { return }
                 // Dropped: the binding still says true and nothing is up.
                 // Put it back so the next true is a new request.
                 isPresented = false
                 try? await Task.sleep(for: .seconds(0.3))
             }
+        }
+    }
+
+    /// Waits for a push, pop or sheet on its way to finish, ten seconds at most.
+    @MainActor private static func untilStill() async {
+        func moves(_ vc: UIViewController) -> Bool {
+            vc.transitionCoordinator != nil || vc.children.contains(where: moves)
+                || (vc.presentedViewController.map(moves) ?? false)
+        }
+        for _ in 0..<100 {
+            try? await Task.sleep(for: .seconds(0.1))
+            let busy = UIApplication.shared.connectedScenes
+                .compactMap { ($0 as? UIWindowScene)?.keyWindow?.rootViewController }
+                .contains(where: moves)
+            if !busy || Task.isCancelled { return }
         }
     }
 

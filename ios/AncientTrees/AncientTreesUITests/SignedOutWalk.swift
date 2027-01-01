@@ -41,8 +41,21 @@ final class SignedOutWalk: XCTestCase {
         // tap at its middle landed on the tab bar (2026-12-03, iOS 18 SE:
         // Cadiz's ambassador box under a Highlights shelf of two-line titles
         // sat behind the bar, the tap opened Feed and the walk went red).
+        // TOWARDS IT, WHICHEVER WAY IT LIES, and no further than it is away. A
+        // swipe up flew past "Write a note" on a busy runner, every next one went
+        // further from it, and the tap on a point above the screen sent the page
+        // to its top (2026-12-30, the iOS 18 floor; the page was right).
+        let screen = app.windows.firstMatch.frame
         var scrolls = 0
-        while b.exists && !b.isHittable && scrolls < 4 { app.swipeUp(); scrolls += 1 }
+        while b.exists && !b.isHittable && scrolls < 8 {
+            let before = b.frame.midY
+            let step = max(-0.5, min(0.5, (before - screen.midY) / screen.height))
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5 + step / 2))
+                .press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5 - step / 2)),
+                       withVelocity: .slow, thenHoldForDuration: 0.2)
+            scrolls += 1
+            if b.exists && abs(b.frame.midY - before) < 1 { break }  // it does not scroll: the bar's heart
+        }
         if b.isHittable { b.tap() }
         else { b.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap() }
     }
