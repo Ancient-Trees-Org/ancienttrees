@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: Fallbrook's Moreton Bay fig live
+
+- **New place, Fallbrook (San Diego County, California), with one tree: the Moreton Bay Fig of Fallbrook** (fallbrook/fbk_001), sent through the app with a photograph and a pin the reader placed by hand. The photograph shows the whole spreading fig with a "Historic Tree" sign at the edge of its mound. The Fallbrook Historical Society has written up its history: planted about 1917 on the homestead of James Henry Bush; when the land was sold, the sale required the tree to be kept; as a boy in the 1920s Marion Clemmens played marbles under it; it appears on the town's signs. The story uses those facts. Age: about 110 years, which is the Society's figure and also the reader's. The pin is about 25 m from the Carl's Jr. the Society names, so it fits, but it stays approximate. The reader's photograph leads. Access: seen from the parking lot, and the sign asks people not to go past it.
+- The one further file was the same picture again, left out as a duplicate. Added Fallbrook to us-states.json (California) and city-aliases, and titles in eight languages.
+- No reports, note checks, new notes, edits to readers' own trees, queued photographs, open feedback or copyright notices. reader_backlog --unjudged was empty at start and end.
+
 ## 2027-01-01 reader judge: two new ambassadors, Tacoma and Kilmacanogue
 
 - **Tacoma and Kilmacanogue have ambassadors**: two readers answered our mail asking to look after their place, and that answer is the yes, so both badges are on (`ambassador.py --grant --send`). This machine had no mail credentials, so the standard "Looking after" welcome did not go; the next knock's `--welcome-missing --send` sends it. The Tacoma reader asked how much time it takes: the welcome says "Whenever you have time", so it needed no draft (feedback 3388, 3389 closed handled).

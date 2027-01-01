@@ -28803,9 +28803,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the whole Moreton Bay fig from the edge of its mulched mound, a thick pale grey trunk splitting into great spreading limbs under a broad evergreen crown, roots running over the ground, a white 'Historic Tree' sign in the foreground, apartments on the hill behind and an Albertsons sign and parking lot to the right, low sun through the crown, daylight, colour, no people. Live as fallbrook/fbk_001 under the closed list: the Fallbrook Historical Society documents this fig (planted about 1917 on the Bush homestead), a 'Historic Tree' sign stands at it, and the hand-placed pin is about 25 m from the Carl's Jr. the Society names, so approximate. The further file repeats the same picture.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "fallbrook/fbk_001"
   }
  ]
 }

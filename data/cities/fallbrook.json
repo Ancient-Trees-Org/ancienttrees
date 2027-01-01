@@ -1,0 +1,81 @@
+{
+  "city": "Fallbrook",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Fallbrook is a town of avocado groves and hills in the north of San Diego County, California. Its best-known tree is a Moreton Bay fig planted about 1917 on the homestead of James Henry Bush, one of the farmers who settled here in the 1880s. A century ago any sale of its land came on condition that the fig was protected, and it now stands beside a supermarket parking lot off South Mission Road, pictured on the town's community signs.",
+  "meta_description": "Fallbrook's Moreton Bay fig in San Diego County: planted about 1917 on a pioneer homestead, protected in every sale since, and where to find it.",
+  "hero_tree_id": "fbk_001",
+  "oldest_tree_id": "fbk_001",
+  "question_meta": "The tree we map in Fallbrook is its historic Moreton Bay fig, planted about 1917 on the Bush homestead.",
+  "question_answer": "The tree we map in Fallbrook is its historic Moreton Bay fig, planted about 1917 on the homestead of James Henry Bush and now standing beside the Albertsons parking lot off South Mission Road.",
+  "question_context": "Fallbrook is an unincorporated town in the north of San Diego County, California, known for its avocado groves and rolling hills. In the 1880s the farm of James Henry Bush stretched from what is now Fallbrook Street to Clemmens Lane, and about 1917 a Moreton Bay fig, the great evergreen fig of Australia's east coast, was planted on his homestead. Figs of about the same age grow in Balboa Park, Oceanside and Santa Barbara; the Fallbrook Historical Society thinks this one came to California by ship as a seedling. When the farm was divided, any sale came on condition that the tree was protected. It stood on the boundary of the Mahr and Clemmens properties, and Marion Clemmens, a year old when it was planted, played marbles in its shade with his brothers and the Mahr boys in the mid 1920s. By the 1950s a trailer park and small homes surrounded it; today it stands on a mulched mound beside a supermarket parking lot. Its crown was much larger in the 1970s, and a very large section has since broken off. The tree is pictured on several of Fallbrook's community signs.",
+  "faq": [
+    {
+      "q": "Where is the Moreton Bay fig in Fallbrook?",
+      "a": "On Ammunition Road near South Mission Road, beside the Carl's Jr. and the Albertsons parking lot."
+    },
+    {
+      "q": "How old is Fallbrook's Moreton Bay fig?",
+      "a": "The Fallbrook Historical Society says it was 100 years old in 2017, so it was planted about 1917."
+    },
+    {
+      "q": "Can I visit Fallbrook's Moreton Bay fig?",
+      "a": "Yes, it is free to see from the parking lot beside it. A sign asks people not to go beyond it onto the mound, climb the tree or loiter."
+    }
+  ],
+  "trees": [
+    {
+      "id": "fbk_001",
+      "name": "The Moreton Bay Fig of Fallbrook",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "about 110 years, by the Fallbrook Historical Society (100 in 2017); 110 by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Ammunition Road near South Mission Road, beside the Carl's Jr. and the Albertsons parking lot, Fallbrook, California",
+        "latitude": 33.3715131793505,
+        "longitude": -117.253949283288,
+        "neighbourhood": "Fallbrook"
+      },
+      "story": "This Moreton Bay fig is pictured on several of Fallbrook's community signs. It was planted about 1917 on the homestead of James Henry Bush, whose farm in the 1880s ran from today's Fallbrook Street to Clemmens Lane. When the land was divided, any sale came on condition that the tree was protected. It stood on the boundary of the Mahr and Clemmens families' land, and Marion Clemmens, a year old when it was planted, played marbles in its shade with his brothers and the Mahr boys in the mid 1920s. A trailer park and small homes once stood around it; today it is beside a supermarket parking lot. Its crown was much larger in the 1970s, and a very large section has since broken off.",
+      "how_to_recognise": "A broad fig on a mulched mound beside the Albertsons parking lot, its thick pale grey trunk splitting into great limbs just above the ground, with a white 'Historic Tree' sign at the edge of the mound.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-01 with a photograph and a pin they placed on the map (sighting 6a6ed9b6-1905-452d-b937-abfe91c317b7)",
+        "https://www.fallbrookhistoricalsociety.org/?p=4664 (Fallbrook Historical Society, 'Fallbrook's 100+-year-old Ficus': a Ficus macrophylla 100 years old in 2017, on Ammunition Rd near Albertsons next to Carl's Jr., planted on the original homestead of James Henry Bush, protected as a condition of any sale a century ago, on the boundary of the Mahr and Clemmens properties; Marion Clemmens, one year old when it was planted, played marbles in its shade in the mid 1920s; canopy much larger in the 1970s, a very large section broke off since; the tree is pictured on several community signs in Fallbrook)",
+        "Sign at the edge of the tree's mound reading 'Historic Tree', photographed by a reader 2027-01-01 (who put it up is not legible)"
+      ],
+      "access": "Free to see from the parking lot beside it, at any hour. A sign at the edge of its mound asks people not to go beyond it, climb the tree or loiter.",
+      "found_by_reader": {
+        "sighting_id": "6a6ed9b6-1905-452d-b937-abfe91c317b7",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "6a6ed9b6-1905-452d-b937-abfe91c317b7",
+        "date": "2027-01-01",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It lies about 25 m from the Carl's Jr. the Fallbrook Historical Society names beside the tree (OpenStreetMap), so it fits the source."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 6a6ed9b6-1905-452d-b937-abfe91c317b7), named 'Moreton Bay Fig' (the app's name), species 'Moreton Bay Fig', age '110', no girth, no note, a hand-placed pin. Photograph viewed: the whole Moreton Bay fig from the edge of its mulched mound, a thick pale grey trunk splitting into great spreading limbs under a broad evergreen crown, roots running over the ground, a white 'Historic Tree' sign in the foreground, apartments on the hill behind and an Albertsons sign and parking lot to the right, low sun through the crown, daylight, colour, no people. The one further file is the same picture again (left out as a duplicate). Sign in the photograph: 'Historic Tree / NO TRESPASSING BEYOND THIS SIGN / NO CLIMBING OR LOITERING', with a line of small print under it too small to read. Fallbrook Historical Society article (undated on the page) gives the history used in the story; its 'over 10 years ago' for the broken section is undated, so the story gives no year. No register entry within 100 m, no encyclopaedia article within 300 m (corroborate.py). Pin: Albertsons 1133 S Mission Rd at 33.37174,-117.25588 and Carl's Jr. 1137 S Mission Rd at 33.37140,-117.25370 in OpenStreetMap; the reader's pin is about 25 m from the Carl's Jr.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fbk_001-moreton-bay-fig-of-fallbrook.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_6fea4fa3bdfaee22c7def765",
+        "sighting_id": "6a6ed9b6-1905-452d-b937-abfe91c317b7",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "taken_month": 3,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the whole Moreton Bay fig from the edge of its mulched mound, a thick pale grey trunk splitting into great spreading limbs under a broad evergreen crown, roots running over the ground, a white 'Historic Tree' sign in the foreground, apartments on the hill behind and an Albertsons sign and parking lot to the right, low sun through the crown, daylight, colour, no people. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

@@ -916,6 +916,22 @@
    "agreed": null
   },
   {
+   "id": "sight:6a6ed9b6-1905-452d-b937-abfe91c317b7",
+   "seen": "2027-01-01",
+   "kind": "photo on a reader's new tree",
+   "tree": "The Moreton Bay Fig of Fallbrook",
+   "city": "Fallbrook",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/6a6ed9b6-1905-452d-b937-abfe91c317b7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of fallbrook/fbk_001: the whole fig, its pale trunk splitting into spreading limbs under a broad crown, a 'Historic Tree' sign in front, low sun, daylight, colour, no people.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:08225afc-df47-4cb0-aa21-6e54d7011d0b",
    "seen": "2027-01-01",
    "kind": "photo on a reader's new tree",
@@ -950,6 +966,34 @@
    },
    "verdict": "publish",
    "reason": "The ring of willow oaks from the path, sharp and in daylight; first photograph on the page, leads; pin moved to its GPS fix",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:6a6ed9b6-1905-452d-b937-abfe91c317b7",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Moreton Bay Fig",
+   "city": null,
+   "species": "Moreton Bay Fig",
+   "photo": "p_6fea4fa3bdfaee22c7def765/6A6ED9B6-1905-452D-B937-ABFE91C317B7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole spreading Moreton Bay fig on a mulched mound beside a supermarket parking lot, a 'Historic Tree' sign in front, daylight. The Fallbrook Historical Society documents it (planted about 1917 on the Bush homestead). Live as fallbrook/fbk_001 on the reader's hand-placed pin, approximate, 25 m from the Carl's Jr. the Society names. The further file repeats the same picture.",
    "hidde": null,
    "agreed": null
   },

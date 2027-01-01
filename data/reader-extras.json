@@ -3306,6 +3306,17 @@
    },
    "tree": "willistown/wtn_002"
   },
+  "6a6ed9b6-1905-452d-b937-abfe91c317b7": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same picture as the lead, sent twice"
+    }
+   },
+   "tree": "fallbrook/fbk_001"
+  },
   "6a9217d8-8466-480f-9831-3b3255721cce": {
    "extras": {
     "1": {
