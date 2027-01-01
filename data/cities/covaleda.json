@@ -2,7 +2,7 @@
   "city": "Covaleda",
   "country": "Spain",
   "status": "needs_curation",
-  "intro": "Covaleda lies in the pine country of northern Soria, below the Urbión peaks. In the forest above it a short path, the Sendero de los Abuelos del Bosque, goes from one great Scots pine to the next and ends at the Pino Rey. El Pino Rey is 5.5 metres round and about 17.5 metres tall. You can recognise it by the trunk, 5.5 metres round, the thickest on the path. It stands at the low point of the Sendero de los Abuelos del Bosque and signposts lead to it.",
+  "intro": "Covaleda lies in the pine country of northern Soria, below the Urbión peaks. In the forest above it a short path, the Sendero de los Abuelos del Bosque, goes from one great Scots pine to the next and ends at the Pino Rey. El Pino Rey is 5.5 metres round and about 17.5 metres tall. It stands at the low point of the Sendero de los Abuelos del Bosque and signposts lead to it. A few kilometres north, in the pinewood near the Laguna Negra, grows a broad old yew.",
   "meta_description": "The tree to see in Covaleda is El Pino Rey, a Scots pine 5.5 metres round.",
   "question_meta": "The tree to see in Covaleda is El Pino Rey, a Scots pine 5.5 metres round.",
   "question_answer": "The tree to see in Covaleda is El Pino Rey, a Scots pine 5.5 metres round.",
@@ -56,6 +56,55 @@
         "status": "missing"
       },
       "curation_status": "flagged"
+    },
+    {
+      "id": "cov_002",
+      "name": "The Yew near the Laguna Negra",
+      "species": "European Yew (Taxus baccata)",
+      "location": {
+        "address": "Pinewood near the Laguna Negra, Parque Natural Laguna Negra y Circos Glaciares de Urbión, Soria",
+        "latitude": 41.9977093387362,
+        "longitude": -2.83669133431628,
+        "neighbourhood": "Pinares de Urbión"
+      },
+      "story": "An old yew, broad and dark among the Scots pines, grows a short way from the Laguna Negra, the glacial lake of the Sierra de Urbión in Soria. The lake and the glacial cirques above it form the Parque Natural Laguna Negra y Circos Glaciares de Urbión, 4,617 hectares of protected mountain.",
+      "how_to_recognise": "A broad, dark yew among tall Scots pines, its short thick trunk hidden under a dense crown that reaches nearly to the ground, on open forest floor with ferns and granite stones.",
+      "access": "Free, in the natural park's pinewood near the Laguna Negra. Cars are kept out for much of the year, and visitors walk the last two kilometres up from Paso de la Serrá. Our pin marks the area, not the exact tree.",
+      "verified_sources": [
+        "Sent by a reader through the Ancient Trees app on 2027-01-01 (sighting 4a468c25-d005-475b-9030-fc66debe9470), with a photograph of the tree.",
+        "https://www.turismocastillayleon.com/douro/en/natural-areas/natural-park-laguna-negra-glacial-cirques-urbion (Junta de Castilla y León: the Parque Natural Laguna Negra y Circos Glaciares de Urbión)",
+        "https://spain.info/en/nature/sierra-de-urbion-laguna-negra-natural-park (Turespaña: the Laguna Negra natural park, 4,617 hectares, in Vinuesa and Covaleda; cars restricted, the last two kilometres walked from Paso de la Serrá)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "4a468c25-d005-475b-9030-fc66debe9470",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "4a468c25-d005-475b-9030-fc66debe9470",
+        "date": "2027-01-01",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent through the app (4a468c25-d005-475b-9030-fc66debe9470), one photograph, viewed: a broad old yew filling the middle of the frame, a short dark trunk under a dense, wide evergreen crown, Scots pines either side, ferns and granite stones on the forest floor, a wooded mountainside behind, blue sky, daylight, colour. Species from the dark flat needles and the habit, as the reader named it. The reader's own name 'Tejo centenario' (a hundred-year yew) gives no age we can state; no age, girth or source given. No register entry within 100 m (Castilla y León's notable trees list names no yew here) and no article found (web search 2027-01-01). Pin hand-placed, about 1 km east of the lake in the natural park's pinewood; the Scots pines and granite in the photograph fit it. Public: a natural park's forest.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cov_002-yew-near-the-laguna-negra.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 901,
+        "height": 1600,
+        "taken_month": 8,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_ca42e24ecc3688b5cc8e8091",
+        "sighting_id": "4a468c25-d005-475b-9030-fc66debe9470",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: a broad old yew filling the middle of the frame, a short dark trunk under a dense, wide evergreen crown, Scots pines either side, ferns and granite stones on the forest floor, a wooded mountainside behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }

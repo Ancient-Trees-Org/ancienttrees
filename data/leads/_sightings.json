@@ -28162,9 +28162,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: a broad old yew filling the middle of the frame, a short dark trunk under a dense, wide evergreen crown, Scots pines either side, ferns and granite stones on the forest floor, a wooded mountainside behind, blue sky, daylight, colour. Live as covaleda/cov_002 under the closed list, approximate pin where the reader placed it.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "covaleda/cov_002"
   }
  ]
 }

@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Tejo centenario",
+   "city": null,
+   "species": "European Yew",
+   "photo": "p_ca42e24ecc3688b5cc8e8091/4A468C25-D005-475B-9030-FC66DEBE9470.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad old yew among Scots pines in the Laguna Negra natural park, Soria. Somewhat special (a big, dense old yew in a mountain pinewood), public ground, hand-placed pin kept approximate. Live as covaleda/cov_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
