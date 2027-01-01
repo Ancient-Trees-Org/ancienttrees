@@ -1108,6 +1108,22 @@
     "species": "Giant Sequoia"
    }
   },
+  "2174c993-13cc-4287-bf2d-ef911f95dc9e": {
+   "seen_at": "2027-01-01T13:51:45",
+   "tree": "rome/rom_036",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.914489,
+    "lng": 12.482193,
+    "months": [
+     1
+    ],
+    "name": "Stone Pine in Rome",
+    "note": null,
+    "species": "Stone Pine"
+   }
+  },
   "2186bb95-6054-4154-b6d9-c75cb1fca187": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "la-tene/prf_002",
@@ -3417,6 +3433,23 @@
     "name": "Valley Oak",
     "note": null,
     "species": "Oak"
+   }
+  },
+  "5951acb4-b0db-44ad-a531-cb3c2370d8ec": {
+   "seen_at": "2027-01-01T13:51:45",
+   "tree": "rome/rom_037",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.914214,
+    "lng": 12.483408,
+    "months": [
+     1,
+     1
+    ],
+    "name": "Cork Oak in Rome",
+    "note": null,
+    "species": "Cork Oak"
    }
   },
   "5956a950-5f99-4038-b795-02402410cfab": {
