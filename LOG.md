@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the karri forest of the Beedelup Falls Walk live in Pemberton
+
+- **Pemberton gets a fifth tree: the Karri Forest of the Beedelup Falls Walk** (pemberton/pem_005), sent through the app with a photograph and a pin the reader placed by hand. The photograph shows tall pale karri rising from the far shore of a lake, with dead white trunks standing in the water. It went live as an ensemble: the forest is what people come for, and it is seen from one spot on the walk. OpenStreetMap puts the pin on the Beedelup Falls Walk, so it is approximate and marks the viewing spot. There is no register entry, and the reader gave no age or girth. The story is two plain sentences and the reader's photograph leads. Pemberton's intro and question texts now say five trees. Titles in eight languages. The congratulation mail goes from tell-readers.yml after the deploy.
+- No reports, note checks, new notes, edits to readers' own trees, queued photographs, open feedback or copyright notices. reader_backlog --unjudged was empty at start and end.
+
 ## 2027-01-01 reader judge: a cedar in Montevideo live, a reader's photo on the Vouves olive
 
 - **New place, Montevideo (Uruguay), with one tree: the Cedar of Lebanon in the Prado** (montevideo/mvd_001), sent through the app with a photograph and a pin the reader placed by hand. The photograph shows a big cedar standing alone on a lawn beside a curving path, its branches in flat tiers and one long low limb. The pin falls on a footpath inside Parque Prado, so it is approximate. No register entry and no write-up of the tree turned up; a reader's tree needs neither. The story gives only the park's facts (largest of Montevideo's parks, 1873, Miguelete Creek; Wikipedia) and what the tree looks like. No age is given and none is invented. The reader's photograph leads. Also: city-aliases and titles in eight languages.

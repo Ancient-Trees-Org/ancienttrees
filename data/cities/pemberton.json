@@ -2,10 +2,10 @@
   "city": "Pemberton",
   "country": "Australia",
   "status": "needs_curation",
-  "intro": "Pemberton sits among the karri forests of Western Australia's wet southwest, and we map four of its karris. Two are climbing trees: the Gloucester Tree, a fire lookout pegged in 1947 with steel pegs a prince helped drill, reopened to climbers in 2026 at a lower platform, and the Dave Evans Bicentennial Tree, pegged in 1988 for climbers, never for fires. A visitor found the other two on the back roads west of town: a lone karri on Ritter Road that has swallowed another tree, and two karri stems fused into one base by Anzac Road.",
+  "intro": "Pemberton sits among the karri forests of Western Australia's wet southwest, and we map five of its karris. Two are climbing trees: the Gloucester Tree, a fire lookout pegged in 1947, reopened to climbers in 2026 at a lower platform, and the Dave Evans Bicentennial Tree, pegged in 1988 for climbers. Visitors found the rest west of town: a karri on Ritter Road that has swallowed another tree, two stems fused into one base by Anzac Road, and the forest rising from the water's edge on the Beedelup Falls Walk.",
   "meta_description": "The Gloucester Tree in Pemberton, WA: a former fire lookout karri you can still climb via steel pegs, reopened 2026 after a safety closure.",
-  "question_meta": "Pemberton's four mapped karris: the Gloucester Tree fire lookout, the Dave Evans Bicentennial Tree, and two giants a visitor found west of town.",
-  "question_answer": "Pemberton's oldest mapped tree, the only one of its four with an age on record, is the Gloucester Tree, a Karri (Eucalyptus diversicolor) in Gloucester National Park about 3km from town. Fitted in 1947 with a spiral of steel pegs to serve as a fire lookout, it was once the second tallest such tree in the world, and its climb reopened to the public on 1 July 2026 after a three-year safety closure, now stopping at a lower platform. The other, the Dave Evans Bicentennial Tree about 15km south in Warren National Park, was pegged in 1988 and is closed to climbers until the end of November 2026.",
+  "question_meta": "Pemberton's mapped karris: the Gloucester Tree fire lookout, the Dave Evans Bicentennial Tree, two giants west of town and a forest at Beedelup.",
+  "question_answer": "Pemberton's oldest mapped tree, the only one of its five with an age on record, is the Gloucester Tree, a Karri (Eucalyptus diversicolor) in Gloucester National Park about 3km from town. Fitted in 1947 with a spiral of steel pegs to serve as a fire lookout, it was once the second tallest such tree in the world, and its climb reopened to the public on 1 July 2026 after a three-year safety closure, now stopping at a lower platform. The other, the Dave Evans Bicentennial Tree about 15km south in Warren National Park, was pegged in 1988 and is closed to climbers until the end of November 2026.",
   "question_context": "The tree takes its name from Prince Henry, Duke of Gloucester, who worked an auger into the trunk himself during a visit in the late 1940s. Forester George Reynolds drove the spiral of pegs up the trunk in 1947, one of eight fire-lookout trees raised across the south west between 1937 and 1952, and Jack Watson, a forester and Gallipoli veteran, made the first test climb, taking six hours. At the climbing zone the trunk measured 7.3 metres round on that first ascent. The tree stood 61 metres tall until a trim removed seven metres of rotting crown; the climb closed in November 2023 on safety grounds and reopened in July 2026 at a new platform 37 metres up rather than the old 53. There is no harness and the risk is the climber's own. Its age is given only as a floor, at least 250 years, with no ceiling and no ring count on record. A DPaW day-use entry fee applies for vehicle access to Gloucester National Park; there is no public transport, and Pemberton itself is a short, rural drive away.",
   "hero_tree_id": "pem_001",
   "oldest_tree_id": "pem_001",
@@ -260,6 +260,51 @@
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "pem_005",
+      "name": "The Karri Forest of the Beedelup Falls Walk",
+      "species": "Karri (Eucalyptus diversicolor)",
+      "location": {
+        "address": "Beedelup Falls Walk, Beedelup, west of Pemberton, Western Australia",
+        "latitude": -34.4213535828792,
+        "longitude": 115.862726399956,
+        "neighbourhood": "Beedelup"
+      },
+      "how_to_recognise": "Seen across the water from the Beedelup Falls Walk: a wall of tall, pale karri trunks along the far shore, with a few dead white trunks standing out in the water in front of them.",
+      "access": "Seen across the water from the Beedelup Falls Walk, in the forest west of Pemberton.",
+      "story": "A stand of karri rising straight up from the water's edge along the Beedelup Falls Walk, in the forest west of Pemberton. Karri grows only in the wet south-west corner of Western Australia and is among the tallest hardwoods in the world.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22",
+        "date": "2027-01-01",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls on the Beedelup Falls Walk (OpenStreetMap), where the view across the water stands."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader (3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22, through the app). Photograph viewed: a wall of tall pale-trunked karri rising from the far shore of a lake under blue sky, several dead white trunks standing in the water in front, eucalypt leaves in the top right corner, daylight, colour. Published under the closed list for a reader's tree as an ensemble: the forest across the water is the destination, seen from one place on the walk. The reader's own figures: name 'Karri in Pemberton', species 'Karri', age 'None', girth None cm. No register entry within 100 m (corroborate.py). Reverse geocoding (OpenStreetMap Nominatim) puts the pin on the Beedelup Falls Walk.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/pem_005-karri-forest-of-the-beedelup-falls-walk.jpg",
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date, kept by the app (2027-01-01)",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_1c8ef810e27053c97622a41b",
+        "sighting_id": "3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: a wall of tall pale-trunked karri rising from the far shore of a lake under blue sky, several dead white trunks standing in the water in front, eucalypt leaves in the top right corner, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ]
 }

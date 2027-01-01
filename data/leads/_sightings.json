@@ -28869,9 +28869,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: a wall of tall pale-trunked karri rising from the far shore of a lake under blue sky, several dead white trunks standing in the water in front, eucalypt leaves in the top right corner, daylight, colour. Live as pemberton/pem_005 under the closed list: tall karri forest over water is a spectacle worth the walk.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "pemberton/pem_005"
   }
  ]
 }

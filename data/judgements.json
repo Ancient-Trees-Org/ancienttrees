@@ -1064,6 +1064,46 @@
    "agreed": null
   },
   {
+   "id": "sight:3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "The Karri Forest of the Beedelup Falls Walk",
+   "photo": "p_1c8ef810e27053c97622a41b/3FF2859C-EB1B-4D42-8F2A-B4AD6BFCDA22.jpg",
+   "reader_note": "The magnificent giant ancient Karri forest",
+   "hidde": null,
+   "agreed": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed 2027-01-01: tall pale karri along the far shore of the water on the Beedelup Falls Walk, dead white trunks in the water, daylight, colour. Lead photograph of pemberton/pem_005."
+  },
+  {
+   "id": "lead:3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Karri in Pemberton",
+   "city": "pemberton",
+   "species": "Karri",
+   "photo": "p_1c8ef810e27053c97622a41b/3FF2859C-EB1B-4D42-8F2A-B4AD6BFCDA22.jpg",
+   "reader_note": "The magnificent giant ancient Karri forest",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Karri"
+   },
+   "verdict": "publish",
+   "reason": "Tall karri forest rising from the far shore of the water on the Beedelup Falls Walk, dead white trunks standing in the water: a spectacle worth the walk, the forest the destination from one place on the path. Hand-placed pin on the walk, approximate. Live as pemberton/pem_005.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
