@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 session: a reader's tree live sooner
+
+- **From sent to live took 35 to 55 minutes today; three waits are shorter now** (Hidde: "Bouw ze alle drie"). Nothing a visitor sees changed.
+- **The judge starts two minutes after a tree is sent, not ten** (reader-judge.yml). On a busy day it starts more often, which costs more tokens. Revert: `sleep 600`.
+- **The browser check before every deploy runs in three Chromes that share the list**: 182 seconds in a trial build, where it was 460 to 480. All 61 checks still run, each once (test_pagecheck_split.py, run by qa). On the Mac Chrome hung for minutes on closing after the last check, so each share ends its own Chrome once its verdict is in; a share stuck for 12 minutes prints where and is red.
+- **Small copies of photographs are kept between deploys**: 23 seconds where it was 176. All 7,420 were made again every time. They are stored under the hash of their photograph, so a replaced photograph never keeps its old copy.
+- **Still to do:** read the real time from sent to live once readers have sent trees under the new setup.
+
 ## 2027-01-01 reader judge: nothing new to judge, the Poole pine's note read
 
 - **Nothing changed in the product.** No photographs, readers' trees, reports, readers' edits, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
