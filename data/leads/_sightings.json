@@ -28841,6 +28841,37 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "montevideo/mvd_001"
+  },
+  {
+   "sighting_id": "3ff2859c-eb1b-4d42-8f2a-b4ad6bfcda22",
+   "user_id": "p_1c8ef810e27053c97622a41b",
+   "mine": false,
+   "name": "Karri in Pemberton",
+   "unsure_among": null,
+   "species": "Karri",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "The magnificent giant ancient Karri forest",
+   "latitude": -34.4213535828792,
+   "longitude": 115.862726399956,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_1c8ef810e27053c97622a41b/3FF2859C-EB1B-4D42-8F2A-B4AD6BFCDA22.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
