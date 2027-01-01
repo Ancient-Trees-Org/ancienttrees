@@ -56,6 +56,7 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import app.ancienttrees.feed.Here
 import app.ancienttrees.feed.Tree
@@ -91,6 +92,12 @@ fun PinPicker(
      * phone (2026-12-17), so the screen leaves it out until the keyboard goes.
      */
     onTyping: (Boolean) -> Unit = {},
+    /**
+     * How much of the map's top a bar covers (PlacePin's): only the address field
+     * moves down for it. The map and its crosshair never do, so the pin keeps
+     * marking the spot under it.
+     */
+    topCovered: Dp = 0.dp,
 ) {
     val latest by rememberUpdatedState(onMove)
     val userMoved by rememberUpdatedState(onUserMove)
@@ -148,7 +155,7 @@ fun PinPicker(
                 // An address picked is an answer too: a fix arriving later leaves it.
                 userMoved()
             },
-            modifier = Modifier.align(Alignment.TopCenter).padding(start = 16.dp, end = 16.dp, top = 12.dp),
+            modifier = Modifier.align(Alignment.TopCenter).padding(start = 16.dp, end = 16.dp, top = topCovered + 12.dp),
         )
     }
 }

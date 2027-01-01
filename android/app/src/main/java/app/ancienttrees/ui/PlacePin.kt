@@ -44,6 +44,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -89,6 +90,8 @@ fun PlacePin(
     var failed by remember { mutableStateOf(false) }
     var recentre by remember { mutableIntStateOf(0) }
     var barHeight by remember { mutableFloatStateOf(0f) }
+    // The title bar, status bar included: the address field stands under it, not behind it.
+    var titleHeight by remember { mutableIntStateOf(0) }
     BackHandler(onBack = onDismiss)
 
     // How far they have moved it, so the button can say something true.
@@ -117,6 +120,7 @@ fun PlacePin(
             onMove = { here = it },
             recentre = recentre,
             onTyping = { typing = it },
+            topCovered = with(density) { titleHeight.toDp() },
             modifier = Modifier.fillMaxSize(),
         )
 
@@ -126,7 +130,10 @@ fun PlacePin(
         // still the iPhone's): the full-screen dialog bar, a close X at the start
         // and the title beside it, as every other form (SheetNavBar). The X keeps
         // the word it stands for, Cancel or Done, for a screen reader and the walks.
-        Box(Modifier.fillMaxWidth().background(brand.ground).statusBarsPadding()) {
+        Box(
+            Modifier.fillMaxWidth().onSizeChanged { titleHeight = it.height }.testTag("place-pin-bar")
+                .background(brand.ground).statusBarsPadding(),
+        ) {
             SheetNavBar(
                 full = true,
                 leading = stringResource(if (sent) R.string.pp_done else R.string.pp_cancel) to onDismiss,

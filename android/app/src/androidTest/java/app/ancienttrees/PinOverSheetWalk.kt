@@ -21,8 +21,10 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -101,5 +103,50 @@ class PinOverSheetWalk {
         Thread.sleep(1500)
         rule.onNodeWithTag("place-pin-cancel").performClick()
         rule.runOnIdle { assertTrue("Cancel did not close the pin map", closed) }
+    }
+
+    /**
+     * THE ADDRESS FIELD STANDS UNDER THE TITLE BAR (found 2026-12-29): it was drawn
+     * behind it, so nobody could type an address here. Where it stands is asked and
+     * not only tapped, because a test's tap goes straight through the bar.
+     */
+    @Test
+    fun an_address_can_be_typed_on_the_pin_map() {
+        val tree = app.ancienttrees.feed.Tree(
+            id = "test", name = "A tree in Baarn", species = "Pedunculate Oak (Quercus robur)", age = null, ageShort = null,
+            lat = 52.2116, lng = 5.2868, city = "Baarn", citySlug = "baarn", country = "Netherlands", neighbourhood = "",
+            access = "", paidEntry = false, transport = "", story = "", storyLatin = emptyList(), howToRecognise = "",
+            url = "", precision = app.ancienttrees.feed.Precision.CONFIRMED, photo = null, saves = 0, mini = false,
+        )
+        var placed: Pair<Double, Double>? = null
+        rule.setContent {
+            PlacePinWindow(onDismiss = { }) {
+                app.ancienttrees.ui.PlacePin(tree = tree, account = null, signedIn = true, onNeedsSignIn = { },
+                    onDismiss = { }, onPlaced = { la, lo -> placed = la to lo })
+            }
+        }
+        val bar = rule.onNodeWithTag("place-pin-bar").fetchSemanticsNode().boundsInWindow
+        val field = rule.onNodeWithTag("pin-address").assertIsDisplayed().fetchSemanticsNode().boundsInWindow
+        assertTrue("the address field (top ${field.top}) is behind the title bar (bottom ${bar.bottom})",
+            field.top >= bar.bottom)
+        // For a person to look at: adb pull /sdcard/pin-address.png
+        Thread.sleep(3000)
+        InstrumentationRegistry.getInstrumentation().uiAutomation
+            .executeShellCommand("screencap -p /sdcard/pin-address.png").close()
+        Thread.sleep(1500)
+        rule.onNodeWithTag("pin-address").performClick()
+        rule.onNodeWithTag("pin-address").performTextInput("52.2201, 5.2902")
+        rule.onNodeWithTag("pin-address-coordinates").assertIsDisplayed()
+        InstrumentationRegistry.getInstrumentation().uiAutomation
+            .executeShellCommand("screencap -p /sdcard/pin-address-typing.png").close()
+        Thread.sleep(1500)
+        rule.onNodeWithTag("pin-address-coordinates").performClick()
+        rule.waitUntil(10_000) { rule.onAllNodesWithTag("place-pin-send").fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithTag("place-pin-send").performClick()
+        rule.runOnIdle {
+            val p = placed
+            assertTrue("the typed spot was not the one placed: $p",
+                p != null && Math.abs(p.first - 52.2201) < 0.001 && Math.abs(p.second - 5.2902) < 0.001)
+        }
     }
 }
