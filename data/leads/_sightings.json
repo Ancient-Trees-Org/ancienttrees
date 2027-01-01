@@ -28167,6 +28167,41 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "covaleda/cov_002"
+  },
+  {
+   "sighting_id": "a75c4a20-e6ba-4c16-92ac-05fc41ae574d",
+   "user_id": "p_28361f3cd79495955941cfed",
+   "mine": false,
+   "name": "London Plane in Melbourne",
+   "unsure_among": null,
+   "species": "London Plane",
+   "age": "125",
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "One of the most magnificent and unpruned London Plane Trees in Melbourne.  This tree is located opposite the Commonwealth Government Building in Treasury Gardens.  ",
+   "latitude": -37.8128089236481,
+   "longitude": 144.976956901312,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_28361f3cd79495955941cfed/A75C4A20-E6BA-4C16-92AC-05FC41AE574D.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/a75c4a20-e6ba-4c16-92ac-05fc41ae574d-extra-1.jpg"
+   ],
+   "extra_months": [
+    1
+   ],
+   "nearest_published_m": 860,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
