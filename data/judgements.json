@@ -667,6 +667,28 @@
    "agreed": null
   },
   {
+   "id": "sight:de20a412-6c34-4a6b-b65f-4538d8abf7e8",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Patcham Peace Yew",
+   "city": "Brighton",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/de20a412-6c34-4a6b-b65f-4538d8abf7e8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Multi-stemmed old yew among churchyard graves, fits the recognition line; first photograph on the page, leads",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

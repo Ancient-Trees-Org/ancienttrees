@@ -424,10 +424,17 @@
       "location_precision": "approximate",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/bhm_009-the-patcham-peace-yew.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "source": "contributor",
+        "contributor_user_id": "p_f505ed9c5ae4ca63d4d434b5",
+        "sighting_id": "de20a412-6c34-4a6b-b65f-4538d8abf7e8",
+        "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: The Patcham yew's whole lower tree in daylight: a cluster of fluted red-brown stems rising from one low trunk among the churchyard graves, the dense dark crown above. The page had no photograph, so this one leads. Species seen: flat dark-green needles in two ranks, reddish flaking fluted bark, dense evergreen crown: yew. Fits the description: many stems rising from a low trunk, roughly four metres round at the base, standing among headstones and chest tombs in a churchyard, as the recognition line says. Beside the photographs on the page: no photograph on the page to compare with; the trunk fits the recognition line and the churchyard setting.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     }
   ]
