@@ -610,6 +610,11 @@
    "outcome": "live",
    "tree": "barcelona/bcn_062"
   },
+  "ffaa595abfe375ca": {
+   "date": "2027-01-01",
+   "outcome": "declined",
+   "why": "calendar file from Google Agenda, not a photograph"
+  },
   "url-11272dc353d5aeca": {
    "date": "2026-12-28",
    "outcome": "live",
