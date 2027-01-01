@@ -2027,6 +2027,22 @@
     "species": "Sawtooth Oak"
    }
   },
+  "38e344c5-bf2f-43db-800d-2cce12011d85": {
+   "seen_at": "2027-01-01T16:34:02",
+   "tree": "bahrain/bhr_001",
+   "values": {
+    "age": "400+ years d",
+    "girth_cm": null,
+    "lat": 26.032009,
+    "lng": 50.560874,
+    "months": [
+     1
+    ],
+    "name": "Prosopis juliflora",
+    "note": null,
+    "species": "Prosopis juliflora"
+   }
+  },
   "39f14880-0a73-47f5-89f8-06803d386437": {
    "seen_at": "2026-12-24T13:58:40",
    "tree": "wootton-fitzpaine/wfz_001",
