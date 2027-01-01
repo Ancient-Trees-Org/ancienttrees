@@ -426,17 +426,17 @@
       "access": "Free, open access, Villa Celimontana",
       "transport": "5 min walk from Metro B Colosseo, via Piazza della Navicella",
       "photo": {
-        "url": "https://ancienttrees.app/photos/rom_008-the-cedar-of-celimontana-d5762513.jpg",
+        "url": "https://ancienttrees.app/photos/rom_008-the-cedar-of-celimontana-0712c06a.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
-        "taken_month": 11,
+        "taken_month": 1,
         "source": "contributor",
-        "contributor_user_id": "p_6f0fc411c4867f6898ab03d7",
-        "sighting_id": "d5762513-97f9-4f10-87eb-f80e6a8bdc4d",
-        "note": "Photographed by a reader and sent through the app (2026-11-24); a viewing pass approved it on 2026-11-24: A reader's own photograph of the Celimontana cedar from the lawn path: the whole tree in frame, tiered drooping cedar boughs against the sky, an umbrella pine's branches at top left. Backlit but daylight and colour; unique to us, so it leads over the Commons picture. Species seen: dense dark conifer with flat tiered, drooping branch layers and a thick multi-limbed trunk, the shape of an old Cedrus. Fits the description: a big dark cedar standing alone on the lawn of a villa park, a pine beside it, taken 21 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_e62f1f6f81f7b4087f55bce5",
+        "sighting_id": "0712c06a-5d0b-48a4-84c0-a454b97ac544",
+        "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: A daylight view of the whole cedar filling the frame: the short massive trunk splitting low into several upright stems under flat tiers of blue-green sprays, a twisting pine crown behind it. Better than the silhouette that leads now. Species seen: flat horizontal tiers of short needle sprays, upright conifer habit, furrowed dark trunk: a cedar. Fits the description: a broad, very thick cedar on the Celimontana lawn with a pine leaning and twisting behind it, the pair the recognition line names. Beside the photographs on the page: New: a massive flared trunk that divides at about two metres into several upright stems, one long low limb sweeping left, flat tiers. Commons photo: the same massive flared base dividing low into several upright stems with low limbs sweeping left, pines round it. The reader's earlier photo is a silhouette and shows no trunk detail. Seasons and angle differ, no conflict.. The same trunk by: massive flared trunk dividing low into several upright stems. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "No source gives a planting date or age figure; the municipal registry designates it monumental without a number. Age range here is a conservative placeholder, not a sourced estimate. Pin corrected 2026-07-26: the already-approved photo's own embedded GPS (41.885192, 12.494350) places this named, identified cedar precisely; a second independent Commons photo of the same named tree by a different photographer (Albarubescens, 2019) carries an almost identical GPS reading, and a third (Piroetta, 2021) lands about 26m away, consistent with the same tree. Also cross-checked against the neighbouring Aleppo pine's (rom_009) MASAF registry point, about 20-25m away, matching this story's \"a few meters apart\" framing.",
@@ -450,6 +450,19 @@
         "url": null
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_008-the-cedar-of-celimontana-d5762513.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_6f0fc411c4867f6898ab03d7",
+          "sighting_id": "d5762513-97f9-4f10-87eb-f80e6a8bdc4d",
+          "note": "Photographed by a reader and sent through the app (2026-11-24); a viewing pass approved it on 2026-11-24: A reader's own photograph of the Celimontana cedar from the lawn path: the whole tree in frame, tiered drooping cedar boughs against the sky, an umbrella pine's branches at top left. Backlit but daylight and colour; unique to us, so it leads over the Commons picture. Species seen: dense dark conifer with flat tiered, drooping branch layers and a thick multi-limbed trunk, the shape of an old Cedrus. Fits the description: a big dark cedar standing alone on the lawn of a villa park, a pine beside it, taken 21 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Cedro_del_Libano_-_Villa_Celimontana.jpg",
           "license": "CC BY-SA 4.0",
@@ -1866,6 +1879,52 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "rom_038",
+      "name": "The Cedar on the Lawn of Villa Celimontana",
+      "species": "Cedar (Cedrus sp.)",
+      "location": {
+        "address": "Villa Celimontana, Piazza della Navicella, 00184 Roma",
+        "latitude": 41.8851026881202,
+        "longitude": 12.4935651888809,
+        "neighbourhood": "Celio"
+      },
+      "story": "A tall cedar stands on its own on a lawn of Villa Celimontana, the garden on the Caelian Hill that the Mattei family made from a vineyard from 1572 and planted with trees from far away. The Italian Geographical Society has had the villa since 1926.",
+      "how_to_recognise": "A tall cedar on one straight dark trunk, alone on the lawn beside a stone-edged gravel path, its flat tiers starting a third of the way up; not the nearby Cedar of Celimontana, whose massive trunk splits low into stems.",
+      "access": "Free, open access, Villa Celimontana",
+      "verified_sources": [
+        "https://www.comune.roma.it/web/it/notizia.page?contentId=NWS1195295",
+        "https://liguriaday.it/2025/09/22/villa-celimontana-il-giardino-segreto-dove-roma-si-racconta/"
+      ],
+      "found_by_reader": {
+        "sighting_id": "d351160e-3eee-4790-89f5-ffa96cda3ba1",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d351160e-3eee-4790-89f5-ffa96cda3ba1",
+        "date": "2027-01-01",
+        "note": "The app sent a location without saying whether it was the phone's fix (older build); treated as approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (d351160e-3eee-4790-89f5-ffa96cda3ba1) as a photograph of The Aleppo Pine of Celimontana (rom_009), no name, species, age or girth, location_kind empty. The photograph shows a cedar, not the pine, and not our Cedar of Celimontana (rom_008), whose trunk splits low into several stems; the same reader's photograph of that tree went in its gallery the same run. corroborate.py: no register entry for it; the nearest are rom_008 and rom_009 (MASAF 14 and 13/H501/RM/12) 66 m east, and a 500 cm cedar in the Vivai San Sisto nursery 108 m south-west. Species given as the genus: flat tiers suggest Cedar of Lebanon, not confirmed. The villa facts come from the sources rom_009 uses. Photograph viewed: a tall cedar on one straight dark trunk, its flat tiers of branches starting about a third of the way up, standing alone on a lawn behind a gravel path edged with stones, other conifers and stone pines round it, a brick building behind, evening daylight, colour. Live under the closed list: a big cedar that stands out on its lawn.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/rom_038-cedar-on-the-lawn-of-villa-celimontana.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "source": "contributor",
+        "contributor_user_id": "p_e62f1f6f81f7b4087f55bce5",
+        "sighting_id": "d351160e-3eee-4790-89f5-ffa96cda3ba1",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "width": 1200,
+        "height": 1600,
+        "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: a tall cedar on one straight dark trunk, its flat tiers of branches starting about a third of the way up, standing alone on a lawn behind a gravel path edged with stones, other conifers and stone pines round it, a brick building behind, evening daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
   "hero_tree_id": "rom_001"

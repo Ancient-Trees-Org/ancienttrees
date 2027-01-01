@@ -15933,6 +15933,24 @@
    "lon": 12.4874204296915,
    "extras": 0,
    "pin_checked": "2027-01-01"
+  },
+  "0712c06a-5d0b-48a4-84c0-a454b97ac544": {
+   "outcome": "added",
+   "date": "2027-01-01",
+   "tree_id": "rom_008",
+   "city_slug": "rome",
+   "file": "rom_008-the-cedar-of-celimontana-0712c06a.jpg",
+   "reason": "A daylight view of the whole cedar filling the frame: the short massive trunk splitting low into several upright stems under flat tiers of blue-green sprays, a twisting pine crown behind it. Better than the silhouette that leads now. Species seen: flat horizontal tiers of short needle sprays, uprigh",
+   "lat": 41.8848143994135,
+   "lon": 12.493721486235,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
+  },
+  "d351160e-3eee-4790-89f5-ffa96cda3ba1": {
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "rom_009",
+   "reason": "Sent for the Aleppo Pine, but it shows a cedar: flat tiers of sprays on one straight trunk standing alone on a lawn beside a gravel path, no pine needles or twisting leaning trunk. Also not our cedar, whose trunk splits low into several stems."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

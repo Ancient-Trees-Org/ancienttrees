@@ -298,6 +298,12 @@
    "species": "Quercia da sughero (Quercus suber)",
    "access": "Gratuito, nei giardini pubblici di Villa Borghese, sempre aperti.",
    "story": "Le querce da sughero sono gli alberi da cui vengono i tappi del vino. La loro corteccia spessa e spugnosa viene tolta ogni nove anni circa nelle sugherete del Portogallo e della Spagna, e poi ricresce. Questa cresce lungo viale del Lago a Villa Borghese, a pochi passi a sud del cedro del Giardino del Lago e del suo leccio monumentale."
+  },
+  "rom_038": {
+   "name": "Il cedro sul prato di Villa Celimontana",
+   "species": "Cedro (Cedrus sp.)",
+   "access": "Gratuito, accesso libero, Villa Celimontana",
+   "story": "Un alto cedro sta da solo su un prato di Villa Celimontana, il giardino sul Celio che i Mattei ricavarono da una vigna a partire dal 1572 e piantarono con alberi venuti da lontano. La Società Geografica Italiana ha sede nella villa dal 1926."
   }
  }
 }

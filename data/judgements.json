@@ -530,6 +530,71 @@
    "agreed": null
   },
   {
+   "id": "sight:d351160e-3eee-4790-89f5-ffa96cda3ba1",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Aleppo Pine of Celimontana",
+   "city": "Rome",
+   "species": "Aleppo Pine (Pinus halepensis)",
+   "photo": "out/sightings/d351160e-3eee-4790-89f5-ffa96cda3ba1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 70,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Aleppo Pine (Pinus halepensis)"
+   },
+   "verdict": "publish",
+   "reason": "Sent for the Aleppo Pine but shows another tree, a straight single-trunked cedar on the lawn; judged as a new tree and live as rome/rom_038.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0712c06a-5d0b-48a4-84c0-a454b97ac544",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Cedar of Celimontana",
+   "city": "Rome",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/0712c06a-5d0b-48a4-84c0-a454b97ac544.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 67,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "publish",
+   "reason": "A daylight view of the whole Cedar of Celimontana, its massive trunk splitting low into several stems as in the Commons photograph; added to rom_008 and leads over the earlier silhouette.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d351160e-3eee-4790-89f5-ffa96cda3ba1",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Rome",
+   "species": null,
+   "photo": "p_e62f1f6f81f7b4087f55bce5/D351160E-3EEE-4790-89F5-FFA96CDA3BA1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A tall cedar standing alone on a lawn of Villa Celimontana, no register entry; live as rome/rom_038 with an approximate pin, species as the genus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
