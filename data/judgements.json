@@ -112,6 +112,35 @@
    "agreed": null
   },
   {
+   "id": "lead:a75c4a20-e6ba-4c16-92ac-05fc41ae574d",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "London Plane in Melbourne",
+   "city": null,
+   "species": "London Plane",
+   "photo": "p_28361f3cd79495955941cfed/A75C4A20-E6BA-4C16-92AC-05FC41AE574D.jpg",
+   "reader_note": "One of the most magnificent and unpruned London Plane Trees in Melbourne.  This tree is located opposite the Commonwealth Government Building in Treasury Gardens.  ",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.586,
+    "via": "girth",
+    "note": "59% of the genus reference (512 cm, n=2, max 512)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Both photographs viewed: a broad, unpruned London plane about 3 m round on Treasury Place at the north edge of Treasury Gardens; live as melbourne/mel_032, pin approximate (placed by hand).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

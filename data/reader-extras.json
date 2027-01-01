@@ -5026,6 +5026,23 @@
    },
    "tree": "london/lon_093"
   },
+  "a75c4a20-e6ba-4c16-92ac-05fc41ae574d": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "mel_032-the-london-plane-of-treasury-gardens-a75c4a20-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the trunk splitting low into several pale limbs behind the bluestone wall",
+     "in_new": "centre, behind the white car",
+     "in_old": "centre, behind the white car"
+    }
+   },
+   "tree": "melbourne/mel_032"
+  },
   "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
    "extras": {
     "1": {

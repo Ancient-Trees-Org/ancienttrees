@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: a big London plane in Melbourne's Treasury Gardens goes live
+
+- **New tree: The London Plane of Treasury Gardens (melbourne/mel_032).** A reader sent it through the app (sighting a75c4a20) with two photographs. Both show the same broad, unpruned plane from two angles, with the same white car and bluestone wall, on Treasury Place at the north edge of Treasury Gardens, opposite the Commonwealth Offices. The reader gave it a girth of about 3 m and an age of 125 years, and both appear on the page as their figures. The City of Melbourne's open tree data has no plane of that size recorded at the pin, so nothing sourced replaces them. The pin was placed by hand, so it stays approximate; it sits on Treasury Place, which matches their words and the photographs. The first photograph leads and the second is in the gallery (season: green). The titles are in the eight app languages. Melbourne's question_meta now says "thirty-one more" (it still said twenty-nine). The congratulation mail goes through tree_approved.py.
+- No photographs of our own trees were waiting. No reports, note checks, reader edits, new notes, feedback or copyright notices were open. reader_backlog `--unjudged` was empty at the start and at the end.
+
 ## 2027-01-01 reader judge: the Hongo camphor in Tokyo gets its first photographs; a river view in Bangkok turned away
 
 - **The Camphor Tree of Hongo Yumicho (tokyo/tok_022) has photographs for the first time.** A reader sent three (sighting 2a9016e6). All three show the same trunk, with its shimenawa rope and bamboo fence, on the narrow Hongo street. The whole view from the street leads and the other two go in the gallery. There is a signboard at the tree, but it is too blurred in the photograph to read, so nothing was taken from it. No season is recorded, because camphor is evergreen. The photo-live mail is queued. This reader was last mailed on 2026-12-27, so the one-a-week rule holds it until 2027-01-03. The queue was filled by hand (`queue_mail()`), because the first pass ran without `--send`, which applies the photographs but queues no mail.

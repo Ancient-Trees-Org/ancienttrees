@@ -28199,9 +28199,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: a broad London plane filling the frame, its trunk splitting low into several pale grey limbs behind a bluestone boulder wall, the crown arching out over angled parking bays on Treasury Place, a white car beneath it, summer leaf, daylight, colour. Live as melbourne/mel_032 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "melbourne/mel_032"
   }
  ]
 }
