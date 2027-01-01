@@ -28732,6 +28732,43 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "kilmacanogue/kmg_001"
+  },
+  {
+   "sighting_id": "08225afc-df47-4cb0-aa21-6e54d7011d0b",
+   "user_id": "p_865b939f1d171c451a6635fb",
+   "mine": false,
+   "name": "Sweet Chestnut in Barga",
+   "unsure_among": null,
+   "species": "Sweet Chestnut",
+   "age": "700",
+   "girth_cm": 1165,
+   "girth_hugs": null,
+   "note": "Sono i castagni monumentali di Renaio, sono 5 tutti a breve distanza. Sono \nIl maggiore\nIl castagno di Eva\nIl capanno dei Marchi \nIl minore ",
+   "latitude": 44.1060666666667,
+   "longitude": 10.526345,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_865b939f1d171c451a6635fb/08225AFC-DF47-4CB0-AA21-6E54D7011D0B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/08225afc-df47-4cb0-aa21-6e54d7011d0b-extra-1.jpg",
+    "out/sightings/08225afc-df47-4cb0-aa21-6e54d7011d0b-extra-2.jpg"
+   ],
+   "extra_months": [
+    1,
+    1
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
