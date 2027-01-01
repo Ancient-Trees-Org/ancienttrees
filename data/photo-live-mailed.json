@@ -2895,18 +2895,8 @@
    ]
   },
   "p_b88d0387be93737c1e25f04f": {
-   "last": "2026-11-21",
-   "pending": [
-    {
-     "sighting_id": "6aaf631c-f137-4bf2-9d58-220d4ca94b40",
-     "tree_id": "cam_001",
-     "tree_name": "Newton's Apple Tree",
-     "city": "Cambridge",
-     "city_slug": "cambridge",
-     "display_name": null,
-     "live": "2027-01-01"
-    }
-   ],
+   "last": "2027-01-01",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "ccbebb84-c500-4f3a-a769-10ad14a2f0c3",
@@ -2927,6 +2917,11 @@
      "sighting_id": "218adf66-34a0-4da0-8d01-c2cd2e63788b",
      "tree_id": "ank_001",
      "mailed": "2026-11-21"
+    },
+    {
+     "sighting_id": "6aaf631c-f137-4bf2-9d58-220d4ca94b40",
+     "tree_id": "cam_001",
+     "mailed": "2027-01-01"
     }
    ]
   },
@@ -6175,19 +6170,15 @@
    ]
   },
   "p_252b8a1083c22c164d8bbf92": {
-   "last": null,
-   "pending": [
+   "last": "2027-01-01",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "729aafbb-ba46-4c5e-a79e-45bb6f148101",
      "tree_id": "chs_004",
-     "tree_name": "The Arcadian Oak",
-     "city": "Charleston",
-     "city_slug": "charleston",
-     "display_name": null,
-     "live": "2027-01-01"
+     "mailed": "2027-01-01"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
