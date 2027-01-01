@@ -28631,6 +28631,74 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "asolo/aso_001"
+  },
+  {
+   "sighting_id": "9bf411e5-ead4-4cb0-adc6-0b72d387705e",
+   "user_id": "p_193a679115385e2f6d8fd080",
+   "mine": false,
+   "name": "Taxus baccata in Mysłakowice",
+   "unsure_among": null,
+   "species": "Taxus baccata (European yew)",
+   "age": "825 years ",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.0310879072477,
+   "longitude": 15.7286740755136,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_193a679115385e2f6d8fd080/9BF411E5-EAD4-4CB0-ADC6-0B72D387705E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
+  },
+  {
+   "sighting_id": "d1629f85-95f4-480e-9107-c23a5b2b8ad7",
+   "user_id": "p_bd4b33911efb53e848c36cea",
+   "mine": false,
+   "name": "The Leaning Pine of Poole Park",
+   "unsure_among": null,
+   "species": "Corsican Pine",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "An iconic Corsican pine (Pinus nigra subsp. laricio) growing beside the boating lake in Poole Park, Dorset. Despite being partially uprooted by wind, the tree survived and continued growing, developing a remarkable near-horizontal trunk and spreading evergreen canopy. Wooden supports have been installed to help preserve its unusual structure.\n\nFor decades, this much-loved tree has served as a natural climbing frame, becoming part of the childhood memories of generations of local families.\n\nIts s",
+   "latitude": 50.7198815431387,
+   "longitude": -1.96940874789152,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_bd4b33911efb53e848c36cea/D1629F85-95F4-480E-9107-C23A5B2B8AD7.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/d1629f85-95f4-480e-9107-c23a5b2b8ad7-extra-1.jpg",
+    "out/sightings/d1629f85-95f4-480e-9107-c23a5b2b8ad7-extra-2.jpg"
+   ],
+   "extra_months": [
+    1,
+    1
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
