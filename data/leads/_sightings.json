@@ -28703,6 +28703,33 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "poole/pol_001"
+  },
+  {
+   "sighting_id": "tip-3384",
+   "user_id": "p_4742ea3ce47e72678734a89c",
+   "mine": false,
+   "name": "European Yew in Avoca Handweavers garden, open to the public, Kilmacanoge, Co Wicklow, Ireland",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": 661,
+   "girth_hugs": null,
+   "note": "The Glencormac Yew is one of Ireland's largest and oldest Yew trees. Larger than the other trees in the Yew Walk, it is most likely older than 300 years. Source: \"Heritage Trees of Ireland\" (2013) by Aubrey Fennell.",
+   "latitude": null,
+   "longitude": null,
+   "location_kind": null,
+   "near": "Kilmacanoge, Bray, Co Wicklow",
+   "taken_month": null,
+   "photo": "p_4742ea3ce47e72678734a89c/49d5cad3-d6a0-4aa6-9720-120056ef43d2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": null,
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
