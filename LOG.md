@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 night shift (Mac): a second tap on Map works with location off, and the red iOS 18 tests are repaired
+
+- **In both apps, a second tap on the Map tab did nothing for somebody who has location switched off** (e04ada0a3). It should do what the locate arrow does (Hidde, 2026-11-22), and the arrow does explain that location is off. The button walk found it on the iPhone's country page. Android had the same gap. Each app has a test that failed on the old version and passes on the new one (RefusedWalk, SecondTapWalk.kt). It reaches phones with the next builds.
+- **The two red iPhone tests on iOS 18 were the tests' own fault, not the app's** (f936b0017). `PushWalk`: the hook that opens a page for a test took its request back while the page was still sliding in; repeated on the Mac under load, old version 2 of 2 failed, new version 2 of 2 passed. `SignedOutWalk.testNoteAsks`: the helper swiped past "Write a note" and only looked further down; that one never failed on the Mac, so its cause rests on GitHub's recording.
+- **Not confirmed yet:** the iOS 18 job runs only on its schedule, so the next scheduled ios.yml run has to show it green. GitHub's runs on e04ada0a3 were not finished either. The full signed-in button half was not walked again after the fix, only the country page, and the signed-out half was not walked tonight.
+- Android on main is green. Two push runs of 2026-12-31 (52968849392, 52953977173) ran out of their 1500 seconds without a crash; nothing was changed for that. The evening list was empty and the weekly review has no open warning in its newest entry.
+
 ## 2027-01-01 reader judge: nothing from readers waited; one test send turned away
 
 - Nothing changed in the product this run. The only item in the queue was another "Demo" send from our own UI-test account (sighting a82353c5). It was filed for the Totteridge Yew (london/lon_001) from the test phone's default point in Amsterdam, 358 km from the tree. I looked at the photograph: a great camphor at a Japanese shrine, with a straw rope round the trunk, a wooden fence and sake barrels. It is not the yew. Rejected as `wrong_subject`, like the earlier Demo sends. It is test data, so there is no lead and no mail.
