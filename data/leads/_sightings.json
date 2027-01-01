@@ -28243,6 +28243,43 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "dubai/dxb_002"
+  },
+  {
+   "sighting_id": "90019786-202d-4c8c-bb9d-e242930ead03",
+   "user_id": "p_3bb2d9b77f839015a3f92de9",
+   "mine": false,
+   "name": "The Southern Catalpa in Stoneleigh Garden",
+   "unsure_among": null,
+   "species": "Southern Catalpa",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "A very sturdy looking Southern Catalpa the first I’ve ever seen being uncommon in Pennsylvania. It reigns over the garden’s Catalpa Court. The Pennsylvania Forestry Association on its website has a girth of 204 in. and a height of 82 ft. but measured almost 10 years ago. The ground cover within trees’ drip line is protected in the garden. ",
+   "latitude": 40.0422855792715,
+   "longitude": -75.339109899989,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3bb2d9b77f839015a3f92de9/90019786-202D-4C8C-BB9D-E242930EAD03.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/90019786-202d-4c8c-bb9d-e242930ead03-extra-1.jpg",
+    "out/sightings/90019786-202d-4c8c-bb9d-e242930ead03-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
