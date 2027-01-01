@@ -28559,6 +28559,74 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "ol-pejeta/olp_001"
+  },
+  {
+   "sighting_id": "d0c04bd3-760c-476d-9df5-defc889f3060",
+   "user_id": "p_340629d569ebae7a883bc2a5",
+   "mine": false,
+   "name": "Giant Sequoia in Tacoma",
+   "unsure_among": null,
+   "species": "Giant Sequoia",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "The giant sequoia at Jefferson Park in Tacoma, Washington is a monumental Sequoiadendron giganteum notable for having one of the largest recorded trunk girths/diameters outside its native California range.\n\nTree Details\n\n• Where to find it: Near N 7th St and N Mason Ave inside the park (coordinates: 47.25664, -122.49424, elevation ~370 ft).\n• Size: Listed at about 120 ft tall with a 41 ft 11 in girth (measured at 4 ft 6 in).\n• Record claim: Recorded as the largest diameter (at breast height) gia",
+   "latitude": 47.2569872155708,
+   "longitude": -122.494103637417,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_340629d569ebae7a883bc2a5/D0C04BD3-760C-476D-9DF5-DEFC889F3060.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 654,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
+  },
+  {
+   "sighting_id": "11e061ca-7205-4f19-827e-6a15b49fab88",
+   "user_id": "p_18209a2aedd2d7c8430b6a03",
+   "mine": false,
+   "name": "Sweet Chestnut",
+   "unsure_among": null,
+   "species": "Sweet Chestnut",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "castanea sativa miller",
+   "latitude": 45.7975090470989,
+   "longitude": 11.9183599000112,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_18209a2aedd2d7c8430b6a03/11E061CA-7205-4F19-827E-6A15B49FAB88.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/11e061ca-7205-4f19-827e-6a15b49fab88-extra-1.jpg",
+    "out/sightings/11e061ca-7205-4f19-827e-6a15b49fab88-extra-2.jpg"
+   ],
+   "extra_months": [
+    1,
+    1
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
