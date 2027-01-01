@@ -1052,6 +1052,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/blx_008-the-blue-gum-of-the-sensory-garden.jpg": {
+   "base": "blx_008-the-blue-gum-of-the-sensory-garden",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/365911888/large.jpeg": {
    "base": "blx_012-the-blue-gum-of-scott-parade",
    "widths": [
@@ -1116,6 +1122,12 @@
   },
   "https://ancienttrees.app/photos/bkk_008-fig-of-the-marine-department-pier.jpg": {
    "base": "bkk_008-fig-of-the-marine-department-pier",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bkk_008-the-fig-of-the-marine-department-pier-e8b985a4-x2.jpg": {
+   "base": "bkk_008-the-fig-of-the-marine-department-pier-e8b985a4-x2",
    "widths": [
     500
    ]
@@ -3622,6 +3634,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cav_001-bald-cypress-of-cavallermaggiore.jpg": {
+   "base": "cav_001-bald-cypress-of-cavallermaggiore",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x1.jpg": {
+   "base": "cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x2.jpg": {
+   "base": "cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x3.jpg": {
+   "base": "cav_001-the-bald-cypress-of-cavallermaggiore-97f9f53a-x3",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pino_de_las_Cruces_24J_02.jpg": {
    "base": "czl_002-the-pino-de-las-cruces",
    "widths": [
@@ -4027,6 +4063,18 @@
   },
   "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x7.jpg": {
    "base": "chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x7",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/chi_006-the-kenilworth-witness-oak.jpg": {
+   "base": "chi_006-the-kenilworth-witness-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/chi_020-the-bitternut-hickory-of-thatcher-woods.jpg": {
+   "base": "chi_020-the-bitternut-hickory-of-thatcher-woods",
    "widths": [
     500
    ]
@@ -4879,6 +4927,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cov_002-yew-near-the-laguna-negra.jpg": {
+   "base": "cov_002-yew-near-the-laguna-negra",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crn_001-hollow-oak-of-smithwood-common-road.jpg": {
    "base": "crn_001-hollow-oak-of-smithwood-common-road",
    "widths": [
@@ -5525,6 +5579,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dxb_002-the-lone-ghaf-of-the-mugatrah-dunes-ff8047ed-x1.jpg": {
+   "base": "dxb_002-the-lone-ghaf-of-the-mugatrah-dunes-ff8047ed-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dxb_002-lone-ghaf-of-the-mugatrah-dunes.jpg": {
+   "base": "dxb_002-lone-ghaf-of-the-mugatrah-dunes",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/dub_001-the-hungry-tree.jpg": {
    "base": "dub_001-the-hungry-tree",
    "widths": [
@@ -5810,6 +5876,18 @@
   },
   "https://ancienttrees.app/photos/edw_001-the-major-oak.jpg": {
    "base": "edw_001-the-major-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/edw_002-two-in-one-beech-of-rufford-abbey.jpg": {
+   "base": "edw_002-two-in-one-beech-of-rufford-abbey",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/edw_002-the-two-in-one-beech-of-rufford-abbey-0bff303a-x1.jpg": {
+   "base": "edw_002-the-two-in-one-beech-of-rufford-abbey-0bff303a-x1",
    "widths": [
     500
    ]
@@ -9171,6 +9249,12 @@
   },
   "https://ancienttrees.app/photos/kmk_007-the-tabunoki-of-hasedera.jpg": {
    "base": "kmk_007-the-tabunoki-of-hasedera",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kan_001-the-chinquapins-of-dogata-93ddea1a.jpg": {
+   "base": "kan_001-the-chinquapins-of-dogata-93ddea1a",
    "widths": [
     500
    ]
@@ -12649,6 +12733,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mel_032-london-plane-of-treasury-gardens.jpg": {
+   "base": "mel_032-london-plane-of-treasury-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mel_032-the-london-plane-of-treasury-gardens-a75c4a20-x1.jpg": {
+   "base": "mel_032-the-london-plane-of-treasury-gardens-a75c4a20-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/59/Old_Plane_Tree_Melnik_2024-03.jpg": {
    "base": "mnk_001-the-old-plane-of-melnik",
    "widths": [
@@ -15245,6 +15341,42 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x2.jpg": {
+   "base": "pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pen_001-sweet-chestnut-of-penallt-old-church.jpg": {
+   "base": "pen_001-sweet-chestnut-of-penallt-old-church",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x1.jpg": {
+   "base": "pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pen_002-penallt-old-church-yew.jpg": {
+   "base": "pen_002-penallt-old-church-yew",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pen_002-the-penallt-old-church-yew-1ad54cd3-x1.jpg": {
+   "base": "pen_002-the-penallt-old-church-yew-1ad54cd3-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pen_002-the-penallt-old-church-yew-1ad54cd3-x2.jpg": {
+   "base": "pen_002-the-penallt-old-church-yew-1ad54cd3-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/83/Ancient_yew_tree%2C_St_Melangell%27s_Church%2C_Pennant_Melangell%2C_Wales.jpg": {
    "base": "pml_001-pennant-melangell-yews",
    "widths": [
@@ -16103,6 +16235,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d9/2019_Raudon%C4%97_Castle_Lime_LT.jpg": {
    "base": "rdn_001-raudon-castle-lime",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rvh_001-the-newstead-cedar.jpg": {
+   "base": "rvh_001-the-newstead-cedar",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rvh_001-the-newstead-cedar-a392b4eb-x1.jpg": {
+   "base": "rvh_001-the-newstead-cedar-a392b4eb-x1",
    "widths": [
     500
    ]
@@ -19093,6 +19237,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tok_022-the-camphor-tree-of-hongo-yumicho.jpg": {
+   "base": "tok_022-the-camphor-tree-of-hongo-yumicho",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x1.jpg": {
+   "base": "tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x2.jpg": {
+   "base": "tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/tok_023-ginkgo-of-kuhonbutsu.jpg": {
    "base": "tok_023-ginkgo-of-kuhonbutsu",
    "widths": [
@@ -19917,6 +20079,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/van_003-the-comox-street-wingnut.jpg": {
+   "base": "van_003-the-comox-street-wingnut",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/202797332/large.jpeg": {
    "base": "van_009-the-lees-trail-douglas-fir",
    "widths": [
@@ -20363,6 +20531,24 @@
   },
   "https://ancienttrees.app/photos/vfb_001-giant-chestnut-of-rib-n.jpg": {
    "base": "vfb_001-giant-chestnut-of-rib-n",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vlv_001-catalpa-of-stoneleigh.jpg": {
+   "base": "vlv_001-catalpa-of-stoneleigh",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vlv_001-the-catalpa-of-stoneleigh-90019786-x1.jpg": {
+   "base": "vlv_001-the-catalpa-of-stoneleigh-90019786-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vlv_001-the-catalpa-of-stoneleigh-90019786-x2.jpg": {
+   "base": "vlv_001-the-catalpa-of-stoneleigh-90019786-x2",
    "widths": [
     500
    ]
@@ -21007,6 +21193,30 @@
   },
   "https://ancienttrees.app/photos/wsm_005-old-oak-of-the-basins-x3.jpg": {
    "base": "wsm_005-old-oak-of-the-basins-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_006-holm-oak-of-foxdown-hill.jpg": {
+   "base": "wsm_006-holm-oak-of-foxdown-hill",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x1.jpg": {
+   "base": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x2.jpg": {
+   "base": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x3.jpg": {
+   "base": "wsm_006-the-holm-oak-of-foxdown-hill-tip-3345-x3",
    "widths": [
     500
    ]
