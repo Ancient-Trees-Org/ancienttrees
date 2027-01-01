@@ -205,6 +205,23 @@
    },
    "tree": "hasselt/has_001"
   },
+  "08225afc-df47-4cb0-aa21-6e54d7011d0b": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "another old chestnut in a meadow, its top cut off; kept as a lead"
+    },
+    "2": {
+     "date": "2027-01-01",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "another old chestnut in a wood on a slope; kept as a lead"
+    }
+   },
+   "tree": "barga/bga_001"
+  },
   "091caad4-37b6-4370-903d-7ff20fc686d2": {
    "extras": {
     "1": {

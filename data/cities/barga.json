@@ -1,0 +1,82 @@
+{
+  "city": "Barga",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Barga is a hill town in the Serchio valley, north of Lucca in Tuscany, and its mountain hamlet of Renaio sits high on the slopes above it among old chestnut woods. In the village stands a hollow sweet chestnut split into two great burred stems. A stone carved with a verse at its foot in 2006 says it has given its fruit for 700 years, and a visitor measured it at about 11.65 metres round.",
+  "meta_description": "The old chestnut of Renaio, above Barga in the Serchio valley: a hollow sweet chestnut a carved stone says has given fruit for 700 years.",
+  "hero_tree_id": "bga_001",
+  "oldest_tree_id": "bga_001",
+  "question_meta": "The tree we map in Barga is the old hollow sweet chestnut in the hamlet of Renaio, which a carved stone says is 700 years old.",
+  "question_answer": "The tree we map in Barga is the Chestnut of Renaio, a hollow sweet chestnut beside the road in the mountain hamlet of Renaio, which the stone at its foot says has given fruit for 700 years.",
+  "question_context": "Barga is a walled hill town in the Media Valle del Serchio, the valley of the river Serchio north of Lucca in Tuscany, between the Apuan Alps and the Apennines. Its territory runs up into the mountains, where the hamlet of Renaio stands among the chestnut woods that fed these valleys for centuries: chestnut flour was the bread of the mountain villages. In the village, beside the road, grows a sweet chestnut whose trunk has split and hollowed into two enormous burred stems, the heartwood open between them. At its foot lies a flat stone carved in red capitals with a verse dated 9 July 2006. It says the chestnut has given its fruit for 700 years, that its back shields the village from the icy tramontana, the cold north wind, and that a fountain stands at its foot. A visitor who photographed it measured it at about 11.65 metres round and also gives it 700 years. It stands on public ground and can be visited at any hour. More old chestnuts grow a short way from the village; we hope to map them as visitors send them.",
+  "faq": [
+    {
+      "q": "Where is the Chestnut of Renaio?",
+      "a": "Beside the road in the village of Renaio, a mountain hamlet of Barga in the Province of Lucca, Tuscany."
+    },
+    {
+      "q": "How old is the Chestnut of Renaio?",
+      "a": "The stone carved at its foot in 2006 says it has given fruit for 700 years. No ring count or survey is known to us."
+    },
+    {
+      "q": "Can I visit the Chestnut of Renaio?",
+      "a": "Yes. It stands on public ground beside the village road, open at all hours and free."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bga_001",
+      "name": "The Chestnut of Renaio",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 700 years, by the stone at its foot; 700 by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Beside the road in Renaio, Barga, Province of Lucca",
+        "latitude": 44.1060666666667,
+        "longitude": 10.526345,
+        "neighbourhood": "Renaio"
+      },
+      "story": "The stone at the foot of this chestnut, carved with a verse in 2006, says it has given its fruit for 700 years, that its back shields the village from the icy tramontana, and that a fountain stands at its foot. It grows in Renaio, a mountain hamlet of Barga above the Serchio valley, and its hollow trunk has split into two great burred stems. It is about 11.65 metres round, as a visitor measured it.",
+      "how_to_recognise": "In the village, beside the road: a hollow chestnut split into two huge burred stems, a flat stone carved with a verse in red letters at its foot and a wooden signpost beside it.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-01 with three photographs and a GPS fix (sighting 08225afc-df47-4cb0-aa21-6e54d7011d0b)",
+        "Inscribed stone at the foot of the tree, dated 9 July 2006, photographed by a reader 2027-01-01 (who carved it is not on the stone)"
+      ],
+      "access": "Free. Beside the road in the village of Renaio, open at all hours.",
+      "found_by_reader": {
+        "sighting_id": "08225afc-df47-4cb0-aa21-6e54d7011d0b",
+        "date": "2027-01-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "08225afc-df47-4cb0-aa21-6e54d7011d0b",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 08225afc-df47-4cb0-aa21-6e54d7011d0b), named 'Sweet Chestnut in Barga' (the app's name), species 'Sweet Chestnut', age '700', girth 1165 cm, with the photograph's own GPS. Their note names the monumental chestnuts of Renaio, five a short way apart, four of them by name. Photograph viewed: the hollow trunk of an old sweet chestnut from close by, split into two great burred stems with the heartwood open between them, bare winter branches, an inscribed stone with red letters at its foot, a wooden signpost, parked cars and a yellow building behind, daylight, colour, no people. Stone at its foot, in red capitals, partly worn; read as: 'QUESTO CASTAGNO DI TUTTO ROBUSTO / HA VISTO IL BELLO E IL BRUTTO ... ANNO IL FRUTTO 700 ANNI CI DAN ... / LA SUA SCHIENA DALLA GELIDA TRAMONTANA CI RIPARA / CON GRAZIE A PIEDE CI STA LA FONTANA 9 LU 2006'. The words around '700' are only partly legible; the figure agrees with the reader's own age. The two further photographs show two other old chestnuts (one in a meadow with a cut-off top, one in a beech and chestnut wood), without a location of their own: kept apart, recorded as leads in data/leads/barga.json. No register entry within 100 m; no encyclopaedia article within 300 m (corroborate.py). barganews.com carries a thesis on the Serchio valley's monumental chestnuts with pictures of Renaio, no per-tree figures.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bga_001-chestnut-of-renaio.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_865b939f1d171c451a6635fb",
+        "sighting_id": "08225afc-df47-4cb0-aa21-6e54d7011d0b",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "season_seen": "bare",
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the hollow trunk of an old sweet chestnut from close by, split into two great burred stems with the heartwood open between them, bare winter branches, an inscribed stone with red letters at its foot, a wooden signpost, parked cars and a yellow building behind, daylight, colour, no people. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

@@ -28766,9 +28766,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the hollow trunk of an old sweet chestnut from close by, split into two great burred stems with the heartwood open between them, bare winter branches, an inscribed stone with red letters at its foot, a wooden signpost, parked cars and a yellow building behind, daylight, colour, no people. Live as barga/bga_001: a reader's tree with a photograph and the photo's own GPS, the age from the inscribed stone at its foot. The two further photographs show two other chestnuts without a location, kept apart as leads in data/leads/barga.json.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "barga/bga_001"
   }
  ]
 }

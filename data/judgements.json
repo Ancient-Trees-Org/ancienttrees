@@ -872,6 +872,66 @@
    "agreed": null
   },
   {
+   "id": "sight:tip-3384",
+   "seen": "2027-01-01",
+   "kind": "photo on a reader's new tree",
+   "tree": "The Glencormac Yew",
+   "city": "Kilmacanogue",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/tip-3384.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 661,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of kilmacanogue/kmg_001: the massive fluted trunk from the foot, several stems into a dense dark crown, a bare earth path around it, daylight, colour.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:08225afc-df47-4cb0-aa21-6e54d7011d0b",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Sweet Chestnut in Barga",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_865b939f1d171c451a6635fb/08225AFC-DF47-4CB0-AA21-6E54D7011D0B.jpg",
+   "reader_note": "Sono i castagni monumentali di Renaio, sono 5 tutti a breve distanza. Sono \nIl maggiore\nIl castagno di Eva\nIl capanno dei Marchi \nIl minore ",
+   "reader_girth_cm": 1165,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a hollow sweet chestnut split into two great burred stems beside a village road, an inscribed stone of 2006 at its foot giving it 700 years, daylight. Live as barga/bga_001 on the photo's own GPS, confirmed. The two further photographs show two other old chestnuts without a location: kept apart as leads in data/leads/barga.json.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:08225afc-df47-4cb0-aa21-6e54d7011d0b",
+   "seen": "2027-01-01",
+   "kind": "photo on a reader's new tree",
+   "tree": "The Chestnut of Renaio",
+   "city": "Barga",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "out/sightings/08225afc-df47-4cb0-aa21-6e54d7011d0b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 1165,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of barga/bga_001: the hollow trunk split into two burred stems, the carved stone at its foot, bare branches, daylight, colour, no people.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
@@ -1261,22 +1321,6 @@
    "measure": null,
    "verdict": "publish",
    "reason": "Live as wellington-somerset/wsm_006: a holm oak with two gnarled stems, about 5 m round and about 400 years by the reader's estimate, in a garden beside the public road at Foxdown Hill (7 m off by OpenStreetMap), so seen from public ground. Pinned on the what3words square they gave, the same as Transition Town Wellington's Tree Tales map. All four photographs on the page.",
-   "hidde": null,
-   "agreed": null
-  },
-  {
-   "id": "sight:tip-3384",
-   "seen": "2027-01-01",
-   "kind": "photo on a reader's new tree",
-   "tree": "The Glencormac Yew",
-   "city": "Kilmacanogue",
-   "species": "European Yew (Taxus baccata)",
-   "photo": "out/sightings/tip-3384.jpg",
-   "reader_note": "",
-   "reader_girth_cm": 661,
-   "measure": null,
-   "verdict": "publish",
-   "reason": "Lead photograph of kilmacanogue/kmg_001: the massive fluted trunk from the foot, several stems into a dense dark crown, a bare earth path around it, daylight, colour.",
    "hidde": null,
    "agreed": null
   },

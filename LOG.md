@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the Chestnut of Renaio live in Barga
+
+- **New place, Barga (Tuscany), with one tree: the Chestnut of Renaio** (barga/bga_001), sent through the app with three photographs and the photo's own GPS. It's a hollow sweet chestnut split into two huge burred stems, beside the road in the mountain hamlet of Renaio. A stone carved with a verse at its foot (9 July 2006) says it has given fruit for 700 years. The reader also says 700 and measured it at 11.65 m round; the girth is given in the story as their measurement. Confirmed pin, their photograph leads. I could read the stone only in part; its full text is in verify_notes.
+- The two other photographs show two **other** old chestnuts of Renaio (the reader's note says there are five close together). They have no location of their own, so they stayed off this page (`other_tree`) and are recorded as leads in data/leads/barga.json. A coordinate from a visitor would put them live.
+- Removed "Barqa" from Barga's search names: city_names.py had added it, and that is the Libyan region.
+- The one new note (on the Glencormac yew, from its own sender) gives Fennell's book as its source. That is already on the page, so it is marked read and nothing changed.
+- Titles in eight languages. No reports, note checks, edits to readers' own trees, queued photographs or copyright notices were open. reader_backlog --unjudged was empty at start and end.
+
 ## 2027-01-01 reader judge: the Glencormac yew live in Kilmacanogue
 
 - **New place, Kilmacanogue (Co. Wicklow), with one tree: the Glencormac yew** (kilmacanogue/kmg_001), sent through the website with a photograph of its fluted trunk. It stands at the end of the yew walk in the Avoca Handweavers garden, long thought Ireland's oldest and largest yew: 6.19 m round in 2009 (Tree Register of Ireland, via the Ancient Yew Group), 500 years or more in the national heritage-tree survey. Their photograph leads. The pin is the coordinate they typed off a map, 67 m from the register's point, so it is approximate. Open during the shop's hours. The Heritage Trees row had kept it a lead because nobody had confirmed the garden is open; the reader and Fennell's text both say it is.

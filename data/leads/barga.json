@@ -1,0 +1,19 @@
+{
+  "city": "Barga",
+  "country": "Italy",
+  "city_slug": "barga",
+  "leads": [
+    {
+      "name": "Old sweet chestnut in a meadow near Renaio",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "source": "photographed by a reader with sighting 08225afc-df47-4cb0-aa21-6e54d7011d0b (further photograph 1), 2027-01-01",
+      "why": "A huge burred trunk with its top cut off and new stems above, in a mown meadow with solar-panelled houses behind; one of the chestnuts of Renaio the reader names. No location of its own: needs a coordinate."
+    },
+    {
+      "name": "Old sweet chestnut in the woods near Renaio",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "source": "photographed by a reader with sighting 08225afc-df47-4cb0-aa21-6e54d7011d0b (further photograph 2), 2027-01-01",
+      "why": "A massive mossy trunk with long spreading limbs on a leaf-covered slope in a wood; one of the chestnuts of Renaio the reader names. No location of its own: needs a coordinate."
+    }
+  ]
+}
