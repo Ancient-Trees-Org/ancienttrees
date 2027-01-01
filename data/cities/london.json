@@ -268,8 +268,8 @@
       "age_max": 240,
       "location": {
         "address": "Berkeley Square, Mayfair, London W1J 6EJ",
-        "latitude": 51.5102,
-        "longitude": -0.1449,
+        "latitude": 51.509362,
+        "longitude": -0.145214,
         "neighbourhood": "Mayfair"
       },
       "story": "In 2008 one of the plane trees in Berkeley Square was valued at 750,000 pounds, which briefly made it the most valuable tree in Britain.\n\nThere are more than thirty planes here. Edward Bouverie, an MP who lived at number 13, had them planted in 1789, and they are among the oldest London planes in the city. They were on the first list of 41 Great Trees of London. This is also the square from the song 'A Nightingale Sang in Berkeley Square', though there was almost certainly never a real nightingale.",
@@ -280,18 +280,41 @@
       "access": "Free, public garden",
       "transport": "2 min walk from Green Park or Bond Street tube",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Berkeley_Plane_%281%29.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Hopefully Acceptable Username, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/lon_004-the-berkeley-square-plane-442de7b1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3024,
-        "height": 4032,
-        "taken_month": 6
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_1930a537941dd45cebc49579",
+        "sighting_id": "442de7b1-64b4-4474-b60b-290be56439fd",
+        "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: The whole plane in winter on the lawn of Berkeley Square, from its flared foot to the crown, daylight and colour, benches and Mayfair houses round the square behind. It shows the tree far better than our stock photograph, which is a close-up of the trunk in leaf, so it leads and ours goes to the gallery. Species seen: mottled flaking bark, pendulous seed balls hanging in the bare crown, broad spreading plane habit: a London plane. Fits the description: a big old plane in the railed garden of Berkeley Square, other planes of the same planting round it, taken 96 m from our square pin by the phone's own fix. Beside the photographs on the page: The same single flared trunk with one heavy limb leaving low on the right and rising at a slant, the main stem going on upright, and a large burr standing off the left of the trunk at the height of that limb. Ours is close up in summer leaf, theirs from a few metres off in winter; the lawn, benches and buildings of the square fit both.. The same trunk by: the heavy low limb leaving the trunk on the right and rising diagonally, with a big burr on the left of the trunk at the same height. A blind look agreed, by: a single trunk with one heavy limb leaving low on the right and rising diagonally, and a large burr sticking out on the left side of the trunk at the height where that limb springs.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Two independent sources now back the planting date, Bouverie attribution, 2008 valuation and Great Trees of London designation. This entry describes the square's plane trees collectively (30+ specimens, one individually named and valued); coordinates mark the square itself rather than one specific trunk among many, so location_precision stays approximate honestly.",
-      "location_precision": "approximate",
-      "how_to_recognise": "You can recognise it by there being more than thirty of them, planted together in 1789 as one scheme, which is why this entry marks the square rather than a single trunk. It stands in the railed garden of Mayfair's Berkeley Square."
+      "location_precision": "confirmed",
+      "how_to_recognise": "You can recognise it by there being more than thirty of them, planted together in 1789 as one scheme, which is why this entry marks the square rather than a single trunk. It stands in the railed garden of Mayfair's Berkeley Square.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Berkeley_Plane_%281%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Hopefully Acceptable Username, via Wikimedia Commons",
+          "status": "approved",
+          "width": 3024,
+          "height": 4032,
+          "taken_month": 6
+        }
+      ],
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "442de7b1-64b4-4474-b60b-290be56439fd",
+        "moved_m": 96,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "lon_005",

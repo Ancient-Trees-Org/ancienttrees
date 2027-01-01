@@ -143,8 +143,10 @@
         "https://www.romatoday.it/zone/parioli/pinciano/villa-borghese-platano-monumentale-clonato.html",
         "https://phys.org/news/2021-01-rome-villa-borghese-clone-17th-century.html",
         "https://ilregistrodeglialberi.it/9250-platano-orientale-roma-rm-lazio",
-        "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260"
+        "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260",
+        "Board at the grove by the Ministero della Cultura, Roma Capitale and partners, photographed by a reader 2027-01-01 (sighting cebb3183)"
       ],
+      "verify_notes": "Board at the entrance of the grove, read 2027-01-01 from a reader's photograph (sighting cebb3183): 'I PLATANI ORIENTALI DI VILLA BORGHESE - ROMA'. Dati generali: 'Nome scientifico: Platanus orientalis L. Nome comune: Platano orientale. Eta stimata: 400 anni. Circonferenza a m 1,30: cm 520 (med). Altezza dendrometrica: 18 m (med).' Then 'QUESTI SONO ALBERI MONUMENTALI D'ITALIA. RISPETTALI, NON DANNEGGIARLI' and the fine of 5,000 to 100,000 euro under the law of 14 January 2013 no. 10. The girth and height are marked (med), the grove's average, not this tree's own, so they stay out of girth_cm and height_m; the 400 years agrees with the register's 407 and the story's about 425. The list number on the board is too small to read.",
       "access": "Free, open access, Villa Borghese",
       "transport": "10 min walk from Metro A Spagna, entering via Via Pinciana",
       "photo": {
@@ -168,7 +170,23 @@
       "official_register": {
         "name": "Alberi monumentali del Lazio (Regione Lazio, elenco 2025), no. 23/H501/RM/12",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_002-adonis-cebb3183.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 1,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+          "sighting_id": "cebb3183-b92f-486e-9ad0-3fb6f5e05161",
+          "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: The grove of old oriental planes in the Valle dei Platani in winter sun, the biggest plane on the left and the park's board 'I Platani Orientali di Villa Borghese - Roma' on the right. Daylight and colour, but no single tree is the subject, and our lead is a night shot straight up one trunk that cannot be matched to it, so it goes in the gallery. Species seen: mottled pale-and-brown flaking bark, bare spreading crowns with a few dead brown plane leaves still hanging; the board names them Platanus orientalis. Fits the description: the old planes at the entrance of the Valle dei Platani with the monumental-tree board, the biggest short and thick-trunked on the left; 115 m from our register pin, an older build without a location kind. Beside the photographs on the page: Ours is a night silhouette looking straight up one tall trunk, with stone pines and a lit villa behind; theirs is the grove by day with several big planes. The dark and the upward angle hide the fork points and bark, so no trunk can be matched, and nothing speaks against it: the same valley and the same species... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "rom_003",

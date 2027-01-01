@@ -15889,6 +15889,30 @@
    "date": "2027-01-01",
    "tree_id": "rom_006",
    "reason": "dead: no standing tree in frame. A felled section of holm oak trunk lies on the grass beside the board 'Quercus ilex (L.) (leccio), Esemplare monumentale', the ground where it stood fenced off, 9 m from our pin. The national register of trees records the Leccio del laghetto as fallen in October 2026"
+  },
+  "442de7b1-64b4-4474-b60b-290be56439fd": {
+   "outcome": "added",
+   "date": "2027-01-01",
+   "tree_id": "lon_004",
+   "city_slug": "london",
+   "file": "lon_004-the-berkeley-square-plane-442de7b1.jpg",
+   "reason": "The whole plane in winter on the lawn of Berkeley Square, from its flared foot to the crown, daylight and colour, benches and Mayfair houses round the square behind. It shows the tree far better than our stock photograph, which is a close-up of the trunk in leaf, so it leads and ours goes to the gal",
+   "lat": 51.5093615540289,
+   "lon": -0.145213552945606,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
+  },
+  "cebb3183-b92f-486e-9ad0-3fb6f5e05161": {
+   "outcome": "added",
+   "date": "2027-01-01",
+   "tree_id": "rom_002",
+   "city_slug": "rome",
+   "file": "rom_002-adonis-cebb3183.jpg",
+   "reason": "The grove of old oriental planes in the Valle dei Platani in winter sun, the biggest plane on the left and the park's board 'I Platani Orientali di Villa Borghese - Roma' on the right. Daylight and colour, but no single tree is the subject, and our lead is a night shot straight up one trunk that can",
+   "lat": 41.9161737710628,
+   "lon": 12.4871468637255,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

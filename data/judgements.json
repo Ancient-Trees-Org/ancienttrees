@@ -411,6 +411,50 @@
    "agreed": null
   },
   {
+   "id": "sight:cebb3183-b92f-486e-9ad0-3fb6f5e05161",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "Adonis",
+   "city": "Rome",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/cebb3183-b92f-486e-9ad0-3fb6f5e05161.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 115,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "strip",
+   "reason": "The grove of old planes in the Valle dei Platani by day with the park's monumental-tree board; our lead is a night shot up one trunk, so neither look could match a fork, nothing conflicts. In the gallery behind the lead; the board read into verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:442de7b1-64b4-4474-b60b-290be56439fd",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Berkeley Square Plane",
+   "city": "London",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/442de7b1-64b4-4474-b60b-290be56439fd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 96,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "add",
+   "reason": "The whole plane in winter on the Berkeley Square lawn, the same trunk as our stock close-up (the low diagonal limb on the right, the burr on the left), the blind look agreed. It leads, ours to the gallery; the pin moved to its phone fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

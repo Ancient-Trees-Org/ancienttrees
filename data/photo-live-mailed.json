@@ -2402,6 +2402,15 @@
      "city_slug": "york",
      "display_name": null,
      "live": "2026-12-27"
+    },
+    {
+     "sighting_id": "442de7b1-64b4-4474-b60b-290be56439fd",
+     "tree_id": "lon_004",
+     "tree_name": "The Berkeley Square Plane",
+     "city": "London",
+     "city_slug": "london",
+     "display_name": null,
+     "live": "2027-01-01"
     }
    ],
    "sent": [
@@ -5755,6 +5764,15 @@
      "sighting_id": "a86f4b1e-1a62-4f24-b705-d4eadc05b5b9",
      "tree_id": "rom_021",
      "tree_name": "The Cypress of Piazza di Siena",
+     "city": "Rome",
+     "city_slug": "rome",
+     "display_name": null,
+     "live": "2027-01-01"
+    },
+    {
+     "sighting_id": "cebb3183-b92f-486e-9ad0-3fb6f5e05161",
+     "tree_id": "rom_002",
+     "tree_name": "Adonis",
      "city": "Rome",
      "city_slug": "rome",
      "display_name": null,
