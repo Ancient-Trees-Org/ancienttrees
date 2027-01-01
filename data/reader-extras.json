@@ -1066,6 +1066,33 @@
    },
    "tree": "paris/par_077"
   },
+  "2a9016e6-45f1-4508-94b7-1c51c0147baf": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2027-01-01",
+     "file": "tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the massive flared trunk with the shimenawa rope round it",
+     "in_new": "filling the centre, rope at mid-height above the bamboo fence",
+     "in_old": "lower centre, the rope just above the bamboo fence by the street"
+    },
+    "2": {
+     "feature": "the trunk with the shimenawa rope and the wide low crown",
+     "in_new": "centre, rope above the bamboo fence, white tiled tower at left",
+     "in_old": "lower centre, rope above the bamboo fence, white tiled tower at right"
+    }
+   },
+   "tree": "tokyo/tok_022"
+  },
   "2b13f306-caea-438e-906d-a1ceae4d9891": {
    "extras": {
     "1": {
@@ -7059,6 +7086,18 @@
      "reason": "no_tree",
      "verdict": "left_out",
      "what": "a QR sign on a shrine wall about 50 m off, no tree in frame"
+    },
+    "2": {
+     "date": "2027-01-01",
+     "file": "bkk_008-the-fig-of-the-marine-department-pier-e8b985a4-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "2": {
+     "feature": "the broad low-spreading crown on its short trunk",
+     "in_new": "left of centre, between the Marine Department pavilion and the colonnaded yellow building",
+     "in_old": "filling the top, the colonnaded yellow building with white balconies behind it at right"
     }
    },
    "tree": "bangkok/bkk_008"

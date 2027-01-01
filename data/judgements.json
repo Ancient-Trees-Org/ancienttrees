@@ -68,6 +68,50 @@
    "agreed": null
   },
   {
+   "id": "sight:2a9016e6-45f1-4508-94b7-1c51c0147baf",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Camphor Tree of Hongo Yumicho",
+   "city": "Tokyo",
+   "species": "Camphor Tree (Cinnamomum camphora)",
+   "photo": "out/sightings/2a9016e6-45f1-4508-94b7-1c51c0147baf.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Camphor Tree (Cinnamomum camphora)"
+   },
+   "verdict": "publish",
+   "reason": "The whole camphor from the street, roped trunk and bamboo fence beside a narrow Hongo street as the recognition line says; species and setting match. First photograph of this tree, it leads; two further frames of the same trunk in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:32d030c3-4273-4468-b1c5-7ee5790f91c6",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig of the Marine Department Pier",
+   "city": "Bangkok",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/32d030c3-4273-4468-b1c5-7ee5790f91c6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 296,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "reject",
+   "reason": "wrong_subject: the Marine Department pier building seen from the river deck; only a crown above the roof, no trunk, the fig not in frame. The blind look found no tree to compare either.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

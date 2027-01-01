@@ -15805,6 +15805,24 @@
    "date": "2027-01-01",
    "tree_id": "lon_001",
    "reason": "wrong_subject: our own UI-test account's demo send again (mine, named Demo, GPS at the test phone's default point in Amsterdam, 358 km off). Photograph viewed: a great camphor with a shimenawa rope round the trunk behind a wooden fence, a shrine board with sake barrels at its foot, in Japan; not the"
+  },
+  "2a9016e6-45f1-4508-94b7-1c51c0147baf": {
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "tok_022",
+   "city_slug": "tokyo",
+   "file": "tok_022-the-camphor-tree-of-hongo-yumicho.jpg",
+   "reason": "The whole camphor from the street: a huge single trunk ringed with a shimenawa rope behind a low bamboo fence on a narrow Hongo street, a white tiled tower behind. The page had no photograph; this whole view leads, the two further frames (trunk with rope and fence, and the crown from the other side)",
+   "lat": 35.7064166666667,
+   "lon": 139.757355,
+   "extras": 2,
+   "pin_checked": "2027-01-01"
+  },
+  "32d030c3-4273-4468-b1c5-7ee5790f91c6": {
+   "outcome": "rejected",
+   "date": "2027-01-01",
+   "tree_id": "bkk_008",
+   "reason": "wrong_subject: the photograph shows the Marine Department pier building from the river deck; only a crown shows above the roof, with no trunk, and the fig in the forecourt is not in frame. The blind look also found no tree to compare."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

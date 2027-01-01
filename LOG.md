@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the Hongo camphor in Tokyo gets its first photographs; a river view in Bangkok turned away
+
+- **The Camphor Tree of Hongo Yumicho (tokyo/tok_022) has photographs for the first time.** A reader sent three (sighting 2a9016e6). All three show the same trunk, with its shimenawa rope and bamboo fence, on the narrow Hongo street. The whole view from the street leads and the other two go in the gallery. There is a signboard at the tree, but it is too blurred in the photograph to read, so nothing was taken from it. No season is recorded, because camphor is evergreen. The photo-live mail is queued. This reader was last mailed on 2026-12-27, so the one-a-week rule holds it until 2027-01-03. The queue was filled by hand (`queue_mail()`), because the first pass ran without `--send`, which applies the photographs but queues no mail.
+- **The Fig of the Marine Department Pier (bangkok/bkk_008):** a new photograph (32d030c3) was rejected as `wrong_subject`. It shows the pier building from the river, with only a crown above the roof and no trunk. The blind look found no tree in it to compare either. The same reader's older river view (e8b985a4 x2) shows the fig's crown between the pavilion and the yellow colonnaded building. It went in the gallery, marked `tree_small`. Their edit to that photograph's month was taken in.
+- One new note, under the Old Jarrah in Perth (per_005), gives walking directions and doubts nothing. It stays as their note and is marked read. No reports, no note checks, no feedback and no copyright notices were open. The twelve `lead` rows in _sightings.json without a hold are all our own (`mine`) and were not judged. reader_backlog `--unjudged` was empty at the start and at the end.
+
 ## 2027-01-01 night shift (Mac): a second tap on Map works with location off, and the red iOS 18 tests are repaired
 
 - **In both apps, a second tap on the Map tab did nothing for somebody who has location switched off** (e04ada0a3). It should do what the locate arrow does (Hidde, 2026-11-22), and the arrow does explain that location is off. The button walk found it on the iPhone's country page. Android had the same gap. Each app has a test that failed on the old version and passes on the new one (RefusedWalk, SecondTapWalk.kt). It reaches phones with the next builds.

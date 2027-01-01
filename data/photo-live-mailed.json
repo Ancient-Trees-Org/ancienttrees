@@ -5788,7 +5788,17 @@
   },
   "p_bdfac487c7d7061ea2245601": {
    "last": "2026-12-27",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "2a9016e6-45f1-4508-94b7-1c51c0147baf",
+     "tree_id": "tok_022",
+     "tree_name": "The Camphor Tree of Hongo Yumicho",
+     "city": "Tokyo",
+     "city_slug": "tokyo",
+     "display_name": null,
+     "live": "2027-01-01"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "ae1385f2-81dd-4a8c-a2b8-feb082d4b85b",

@@ -9217,8 +9217,7 @@
    }
   },
   "e8b985a4-719a-497e-b766-4f72495d5efd": {
-   "edit_since": "2027-01-01T05:48:45",
-   "seen_at": "2026-12-31T07:38:37",
+   "seen_at": "2027-01-01T05:52:22",
    "tree": "bangkok/bkk_008",
    "values": {
     "age": null,
@@ -9227,7 +9226,8 @@
     "lng": 100.511994,
     "months": [
      12,
-     12
+     12,
+     1
     ],
     "name": "Huge Tree at Marine Department ferry with shire",
     "note": null,

@@ -333,7 +333,24 @@
         "sign_subject": false,
         "tree_small": false,
         "note": "Photographed by a reader and sent through the app (2026-12-31); viewed and approved on 2026-12-31: the whole spreading fig from the paved forecourt: a short trunk breaking low into great sinuous limbs that fan out in every direction under a wide green crown, offerings of coloured cloth and dresses round its base, a stone balustrade and sandbags ringing it, an altar with marigolds, a pale colonnaded building and rows of red chairs behind, a woman standing at the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bkk_008-the-fig-of-the-marine-department-pier-e8b985a4-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+          "sighting_id": "e8b985a4-719a-497e-b766-4f72495d5efd-extra-2",
+          "tree_small": true,
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

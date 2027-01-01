@@ -966,11 +966,48 @@
       "story": "The biggest tree in Bunkyo Ward stands on a narrow street in Hongo, with houses and offices right up against it. It is a camphor tree, twenty metres tall, with a trunk of about 8.4 to 8.5 metres round. The Bunkyo Tourism Association puts its age at roughly 600 years, as an estimate.\n\nThe neighbourhood was once called Goyumi-cho, after the shogun's archers who lived here, and so the tree is known as the old camphor of Yumicho. Later the land belonged to the Kaisho family, said to descend from the medieval warrior Kusunoki Masashige. His name means camphor. The writer Shiba Ryotaro included the tree in his travel series Kaido wo Yuku in the early 1990s.",
       "how_to_recognise": "You can recognise it by the trunk, about 8.4 metres round and twenty metres tall, easily the largest tree in Bunkyo Ward. It stands directly beside a narrow Hongo street, restaurants opposite, with no park or garden around it.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/tok_022-the-camphor-tree-of-hongo-yumicho.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
-      }
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "source": "contributor",
+        "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+        "sighting_id": "2a9016e6-45f1-4508-94b7-1c51c0147baf",
+        "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: The whole camphor from the street: a huge single trunk ringed with a shimenawa rope behind a low bamboo fence on a narrow Hongo street, a white tiled tower behind. The page had no photograph; this whole view leads, the two further frames (trunk with rope and fence, and the crown from the other side) go in the gallery. Species seen: dense evergreen crown of small glossy leaves, thick ridged grey-brown bark, broad low-branching habit of a camphor. Fits the description: an enormous trunk standing right beside a narrow street with buildings pressed against it and no park or garden around it, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+          "sighting_id": "2a9016e6-45f1-4508-94b7-1c51c0147baf-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tok_022-the-camphor-tree-of-hongo-yumicho-2a9016e6-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+          "sighting_id": "2a9016e6-45f1-4508-94b7-1c51c0147baf-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "tok_023",
