@@ -7848,6 +7848,22 @@
     "species": null
    }
   },
+  "c24efe40-b843-43b4-aff5-c66a51d5739a": {
+   "seen_at": "2027-01-01T15:27:03",
+   "tree": "cartagena-spain/ctv_003",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 37.601876,
+    "lng": -0.984021,
+    "months": [
+     1
+    ],
+    "name": "Un albero a Cartagena",
+    "note": null,
+    "species": null
+   }
+  },
   "c305bd52-a9c9-4698-b4cc-bed3bceebdaf": {
    "seen_at": "2026-12-27T12:34:00",
    "tree": "grantham/gtm_001",
