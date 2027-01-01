@@ -8419,6 +8419,22 @@
     "species": "Eastern White Pine"
    }
   },
+  "d351160e-3eee-4790-89f5-ffa96cda3ba1": {
+   "seen_at": "2027-01-01T16:05:28",
+   "tree": "rome/rom_038",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 41.885103,
+    "lng": 12.493565,
+    "months": [
+     1
+    ],
+    "name": "The Aleppo Pine of Celimontana",
+    "note": null,
+    "species": null
+   }
+  },
   "d406dd32-8c5f-442a-8a0a-1b718b18040b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "copenhagen/cop_055",
