@@ -873,6 +873,15 @@
    "ios": "MapInset.swift: a fixed frame since it was built (the add and edit screen, empty for a moment, then the map)",
    "android": "MapInset.kt: height reserved from the first frame, as the iPhone (in the build after 21)",
    "status": "done"
+  },
+  {
+   "what": "A second tap on the Map tab does what the locate arrow does, also with location refused: then the sheet that says location is off, or the phone's own question",
+   "since": "2027-01-01",
+   "web": "no tab bar on the website, so nothing to tap twice",
+   "ios": "TreeMap.swift RecentreButton: the refused answer waits for the next tick, as the allowed one did (RefusedWalk; in the next build)",
+   "android": "MapTab.kt LaunchedEffect(retap): onUseMyLocation when location is not allowed (SecondTapWalk; in the next build)",
+   "status": "one-sided",
+   "why": "Only the phones have a tab bar; iPhone and Android do the same"
   }
  ]
 }

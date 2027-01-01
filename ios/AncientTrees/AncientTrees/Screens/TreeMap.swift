@@ -2888,8 +2888,10 @@ final class RecentreButton: UIButton {
         guard status == .authorizedWhenInUse || status == .authorizedAlways else {
             // Never silence. A control that answers a tap with nothing is worse
             // than one that is not there, because the person tries it twice and
-            // concludes the app is broken.
-            onRefused?()
+            // concludes the app is broken. Next tick, as below: pressed from the
+            // Map tab this runs inside a view update, where SwiftUI drops the
+            // change, so a second tap on Map answered nothing (2027-01-01).
+            DispatchQueue.main.async { [onRefused] in onRefused?() }
             return
         }
         map.showsUserLocation = true

@@ -336,7 +336,8 @@ fun MapTab(
         if (retap > 0) {
             selected = null
             if (dropped != null) clearDropped()
-            if (granted) recentre++
+            // As the locate arrow does, refused included (MapTab.swift; 2027-01-01).
+            if (granted) recentre++ else onUseMyLocation()
         }
     }
     // Back takes the pin away, as on Google Maps for Android.

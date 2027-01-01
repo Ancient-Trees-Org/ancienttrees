@@ -87,6 +87,23 @@ final class RefusedWalk: XCTestCase {
         }
     }
 
+    /// A second tap on Map does what the locate arrow does (Hidde, 2026-11-22),
+    /// and with location refused that is the sheet that says so. The tab
+    /// answered with nothing while the arrow beside it did (ButtonWalk over a
+    /// country, 2027-01-01).
+    func testASecondTapOnMapAnswersAsTheArrowDoes() throws {
+        for button in ["map-recentre", "tab-map"] {
+            let app = launch(["-tab=0", "-open=country:Netherlands"])
+            // The field's cross is there once the country stands on the map.
+            XCTAssertTrue(app.buttons["map-search-clear"].firstMatch.waitForExistence(timeout: 40),
+                          "the country did not open on the map")
+            app.buttons[button].firstMatch.tapWhenSettled()
+            XCTAssertTrue(app.buttons["permission-open-settings"].firstMatch.waitForExistence(timeout: 10),
+                          "\(button) answered nothing with location refused")
+            app.terminate()
+        }
+    }
+
     /// The one screen that is entirely about where you are standing. It cannot
     /// tell you which tree is in front of you, and it has to say that rather
     /// than show an empty list or a spinner.
