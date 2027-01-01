@@ -414,8 +414,11 @@
    },
    "verdict": "hold",
    "reason": "Sent for the Turkish hazel par_024 but shows a London plane (palmate leaves, mottled bark) from an upper window over Square Maurice-Gardette. Judged as a new tree: not_special, an ordinary square plane of usual size, in no register.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "beide te bekijken units zijn terecht afgekeuert",
+   "agreed": true,
+   "shown": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "lead:f6bf8d3a-1c76-4ad5-8ac6-042487e35dab",
@@ -435,8 +438,11 @@
    "measure": null,
    "verdict": "hold",
    "reason": "not_special: an ordinary London plane in Square Maurice-Gardette, Paris, seen from an upper window; usual size for a Paris square tree, in no register. The sender meant the hazel par_024.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "beide te bekijken units zijn terecht afgekeuert",
+   "agreed": true,
+   "shown": [
+    "2027-01-01"
+   ]
   },
   {
    "id": "sight:e6debab1-bd9a-417f-8221-1cf500dbdf38",
@@ -1076,11 +1082,12 @@
    "measure": null,
    "verdict": "hold",
    "reason": "bad_frame: no tree in the photograph, only a blue-to-navy gradient; standard bad_frame mail asks for a photo of the whole tree",
-   "hidde": null,
-   "agreed": null,
+   "hidde": "beide te bekijken units zijn terecht afgekeuert",
+   "agreed": true,
    "shown": [
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ]
   },
   {
