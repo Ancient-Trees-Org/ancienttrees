@@ -1,0 +1,81 @@
+{
+  "city": "Kilmacanogue",
+  "country": "Ireland",
+  "status": "needs_curation",
+  "intro": "Kilmacanogue is a village in north County Wicklow, under the Great Sugar Loaf and beside the N11 south of Bray. The old Glencormac estate there is now the garden of the Avoca Handweavers shop, and at the end of its yew walk stands the Glencormac yew, long thought to be the oldest and largest yew in Ireland, more than six metres round.",
+  "meta_description": "The Glencormac yew at Avoca, Kilmacanogue, Co. Wicklow: long thought Ireland's oldest and largest yew, over six metres round.",
+  "hero_tree_id": "kmg_001",
+  "oldest_tree_id": "kmg_001",
+  "question_meta": "The tree we map in Kilmacanogue is the Glencormac yew in the Avoca garden, long thought Ireland's oldest and largest yew.",
+  "question_answer": "The tree we map in Kilmacanogue is the Glencormac yew, a European yew at the end of the yew walk in the garden of Avoca Handweavers, long thought to be the oldest and largest yew in Ireland.",
+  "question_context": "Kilmacanogue is a village in north County Wicklow, at the foot of the Great Sugar Loaf, where the N11 runs south from Bray towards Wicklow. The land of the old Glencormac estate is now home to the Avoca Handweavers shop and restaurant, and its garden, with big eucalyptus and sequoias, is open to visitors during the shop's opening hours. At the bottom of the garden runs a yew walk said to be 300 years old, and at its end stands a yew much larger than the rest. Aubrey Fennell, who surveyed Ireland's heritage trees, writes that it has long been thought the oldest and largest yew in Ireland, and that for many years it and the Silken Thomas yew were the only two known to be over six metres round. It measured 5.2 metres in 1860. The Tree Register of Ireland found 6.19 metres in 2009, measured 25 centimetres above the ground, and the national heritage-tree survey of that year placed it in its band of 500 years or more. Nobody can count its rings, so any age is an estimate. A visitor sent us its photograph and where it stands.",
+  "faq": [
+    {
+      "q": "Where is the Glencormac yew?",
+      "a": "At the east end of the yew walk at the bottom of the Avoca Handweavers garden in Kilmacanogue, Co. Wicklow, beside the N11."
+    },
+    {
+      "q": "How old is the Glencormac yew?",
+      "a": "Ireland's heritage-tree survey of 2009 put it at 500 years or more. Yews hide their age, so no exact figure exists."
+    },
+    {
+      "q": "Can I visit the Glencormac yew?",
+      "a": "Yes. The garden belongs to the Avoca shop and restaurant and is open to the public during the shop's opening hours."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kmg_001",
+      "name": "The Glencormac Yew",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "500 years or more, by Ireland's heritage-tree survey (2009)",
+      "age_min": 500,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 619,
+      "location": {
+        "address": "End of the Yew Walk, Avoca Handweavers garden, Kilmacanogue, Co. Wicklow",
+        "latitude": 53.173453,
+        "longitude": -6.140033,
+        "neighbourhood": "Glencormac"
+      },
+      "story": "The Glencormac yew has long been thought to be the oldest and largest yew in Ireland, and for many years it and the Silken Thomas yew were the only two known to be more than 6 metres round. It stands at the end of a yew walk said to be 300 years old, at the bottom of the garden of Avoca Handweavers in Kilmacanogue, beside the N11. It measured 5.2 metres round in 1860, and 6.19 metres, taken low on the trunk, when the Tree Register of Ireland visited in 2009. Ireland's heritage-tree survey puts it at 500 years or more.",
+      "how_to_recognise": "At the east end of the yew walk at the bottom of the Avoca garden: much bigger than the yews along the walk, a short trunk of deep twisted flutes splitting into several stems.",
+      "verified_sources": [
+        "Sent by a reader through the website on 2027-01-01 with a photograph, a description and a coordinate (submission 3384, sighting tip-3384)",
+        "https://www.ancient-yew.org/yew_tree_database/glencormac (Ancient Yew Group database, tree 2726: grounds of Avoca Handweavers, Glencormac, Kilmacanogue; girth 619 cm at 25 cm, visited 2009-08-28, Tree Register of Ireland; access public; ancient)",
+        "Heritage Trees of Ireland, Tree Council of Ireland / Aubrey Fennell (NBDC dataset 27, CC BY 4.0): Glencormac, Co. Wicklow, Taxus baccata, age band 500+ years (2009 survey), at 53.17294, -6.14054",
+        "https://oldmooresalmanac.com/?p=633 (Aubrey Fennell's text: long thought Ireland's oldest and largest yew; with the Silken Thomas yew the only ones known over 6 m girth; at the end of a 300-year-old yew walk at the bottom of the Avoca garden beside the N11; 17 ft / 5.2 m girth in 1860; viewable during advertised opening hours)"
+      ],
+      "access": "Free. In the garden of the Avoca Handweavers shop and restaurant at Kilmacanogue, private ground open to the public during the shop's opening hours.",
+      "found_by_reader": {
+        "sighting_id": "tip-3384",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's typed coordinate",
+        "sighting_id": "tip-3384",
+        "date": "2027-01-01",
+        "note": "A coordinate the reader read off an aerial map and typed in; 67 m from the heritage-tree register's point for Glencormac. Read off a map, so approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the website (submission 3384, sighting tip-3384), named 'European Yew in Avoca Handweavers garden, open to the public', girth given 661 cm, with a coordinate typed from a map (53.173453, -6.140033, 'at east end of a 300-year-old Yew Walk ... beside the N11'). Their note cites Aubrey Fennell's Heritage Trees of Ireland (2013) for 'most likely older than 300 years'. Photograph viewed: the massive fluted trunk of an old yew from the foot, several stems rising out of one base into a dense dark crown, a bare earth path and woodland around it, daylight, colour, no people, no sign. Sharp, 894 px wide. The register row for Glencormac (records 181 and 611, Cupressus macrocarpa and Taxus baccata, bands 100-150 and 500+) stands 67 m from the reader's point; the Ancient Yew Group map link gives 53.168, -6.138, a rough point. Girths: 5.2 m in 1860 (Fennell), 6.19 m at 25 cm in 2009 (Tree Register of Ireland), about 6.7 m 'depending how far above ground it is measured' (Fennell), 6.61 m (the reader, and the same figure on Old Moore's page). Fennell also records 170 rings in a 30 cm stump from the crown and his own guess of no more than 600 years; the pilgrimage-resting-place idea he calls conjecture, so it is left out. garden.ie calls the walk 900 years old; not used. Access: private ground of the Avoca shop and restaurant, open to the public in its opening hours.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kmg_001-the-glencormac-yew.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 894,
+        "height": 1196,
+        "source": "contributor",
+        "contributor_user_id": "p_4742ea3ce47e72678734a89c",
+        "sighting_id": "tip-3384",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the website); viewed and approved on 2027-01-01: the massive fluted trunk of an old yew from the foot, several stems rising out of one base into a dense dark crown, a bare earth path and woodland around it, daylight, colour, no people, no sign. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

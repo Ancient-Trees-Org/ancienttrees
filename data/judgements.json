@@ -851,6 +851,27 @@
    "agreed": null
   },
   {
+   "id": "lead:tip-3384",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "European Yew in Avoca Handweavers garden, open to the public, Kilmacanoge, Co Wicklow, Ireland",
+   "city": "Kilmacanoge, Bray, Co Wicklow",
+   "species": null,
+   "photo": "p_4742ea3ce47e72678734a89c/49d5cad3-d6a0-4aa6-9720-120056ef43d2.jpg",
+   "reader_note": "The Glencormac Yew is one of Ireland's largest and oldest Yew trees. Larger than the other trees in the Yew Walk, it is most likely older than 300 years. Source: \"Heritage Trees of Ireland\" (2013) by Aubrey Fennell.",
+   "reader_girth_cm": 661,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: the massive fluted trunk of an old yew, several stems from one base, daylight. Live as kilmacanogue/kmg_001. Ancient Yew Group (619 cm in 2009, Tree Register of Ireland) and the heritage-tree register (500+ years) confirm it; pin on the reader's typed coordinate, 67 m from the register point, approximate. Open in the Avoca shop's hours.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
@@ -1240,6 +1261,22 @@
    "measure": null,
    "verdict": "publish",
    "reason": "Live as wellington-somerset/wsm_006: a holm oak with two gnarled stems, about 5 m round and about 400 years by the reader's estimate, in a garden beside the public road at Foxdown Hill (7 m off by OpenStreetMap), so seen from public ground. Pinned on the what3words square they gave, the same as Transition Town Wellington's Tree Tales map. All four photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:tip-3384",
+   "seen": "2027-01-01",
+   "kind": "photo on a reader's new tree",
+   "tree": "The Glencormac Yew",
+   "city": "Kilmacanogue",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/tip-3384.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 661,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of kilmacanogue/kmg_001: the massive fluted trunk from the foot, several stems into a dense dark crown, a bare earth path around it, daylight, colour.",
    "hidde": null,
    "agreed": null
   },

@@ -28727,9 +28727,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the massive fluted trunk of an old yew from the foot, several stems rising out of one base into a dense dark crown, a bare earth path and woodland around it, daylight, colour, no people, no sign. Live as kilmacanogue/kmg_001: a reader's tree with a photograph, confirmed by the Ancient Yew Group database and the heritage-tree register; pin on the reader's typed coordinate, approximate.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "kilmacanogue/kmg_001"
   }
  ]
 }

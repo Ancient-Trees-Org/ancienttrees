@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the Glencormac yew live in Kilmacanogue
+
+- **New place, Kilmacanogue (Co. Wicklow), with one tree: the Glencormac yew** (kilmacanogue/kmg_001), sent through the website with a photograph of its fluted trunk. It stands at the end of the yew walk in the Avoca Handweavers garden, long thought Ireland's oldest and largest yew: 6.19 m round in 2009 (Tree Register of Ireland, via the Ancient Yew Group), 500 years or more in the national heritage-tree survey. Their photograph leads. The pin is the coordinate they typed off a map, 67 m from the register's point, so it is approximate. Open during the shop's hours. The Heritage Trees row had kept it a lead because nobody had confirmed the garden is open; the reader and Fennell's text both say it is.
+- Titles in the app's eight languages; the congratulation mail goes after the deploy (tree_approved.py waits for the feed).
+- Nothing else waiting: no queued photographs, reports, note checks, edits to readers' own trees, new notes or feedback. reader_backlog --unjudged empty at start and end.
+
 ## 2027-01-01 session: a reader's tree live sooner
 
 - **From sent to live took 35 to 55 minutes today; three waits are shorter now** (Hidde: "Bouw ze alle drie"). Nothing a visitor sees changed.
