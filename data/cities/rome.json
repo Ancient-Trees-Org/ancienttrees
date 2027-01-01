@@ -318,47 +318,6 @@
       }
     },
     {
-      "id": "rom_006",
-      "name": "The Leccio of the Lake",
-      "species": "Holm Oak (Quercus ilex)",
-      "age_estimate": "176-300 years, disputed",
-      "age_min": 176,
-      "age_max": 300,
-      "location": {
-        "address": "Viale del Lago, Villa Borghese, 00197 Roma",
-        "latitude": 41.915247,
-        "longitude": 12.482639,
-        "neighbourhood": "Villa Borghese, Pinciano"
-      },
-      "story": "In 1784 Marcantonio IV Borghese had six hundred holm oaks cut down here to make an English garden with a lake. This holm oak may be one that was spared.\n\nThat depends on its age. Older estimates, based on the history of the place, say close to 300 years, so it would be one of the few left from the old wood, then known as the Piano dei Licini. The national register calculates 176 years from growth, and in that case it was planted after the garden was made. The trunk is 4.3 metres round.",
-      "verified_sources": [
-        "https://ilregistrodeglialberi.it/9253-leccio-roma-rm-lazio",
-        "https://www.roma2pass.it/servizi/alberi/leccio/",
-        "https://www.sovraintendenzaroma.it/i_luoghi/ville_e_parchi_storici/ville_dei_nobili/villa_borghese/percorso_naturalistico_primavera_a_villa_borghese"
-      ],
-      "access": "Free, open access, Villa Borghese",
-      "transport": "15 min walk from Metro A Spagna, via the Giardino del Lago",
-      "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leccio_secolare%2C_laghetto_di_Villa_Borghese.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Albarubescens, Wikimedia Commons",
-        "status": "approved",
-        "width": 4276,
-        "height": 3061,
-        "taken_month": 7
-      },
-      "curation_status": "flagged",
-      "notes": "Age genuinely disputed: the national registry's measured estimate (176 years) contradicts the traditional account (up to 300 years, tied to the 1784 garden redesign). Presented as a range rather than resolved.",
-      "location_precision": "confirmed",
-      "girth_cm": 430,
-      "how_to_recognise": "A holm oak right at the water's edge on Viale del Lago, 4.3 metres round, its dense evergreen crown reflected in the artificial lake.",
-      "official_register": {
-        "name": "Alberi monumentali del Lazio (Regione Lazio, elenco 2025), no. 21/H501/RM12",
-        "url": null
-      },
-      "height_m": 20
-    },
-    {
       "id": "rom_007",
       "name": "The Cedar of the Garibaldi Mausoleum",
       "species": "Cedar of Lebanon (Cedrus libani)",
@@ -1052,8 +1011,8 @@
       "age_max": 250,
       "location": {
         "address": "Piazza di Siena perimeter, Villa Borghese",
-        "latitude": 41.9137,
-        "longitude": 12.4863,
+        "latitude": 41.913773,
+        "longitude": 12.485956,
         "neighbourhood": "Villa Borghese, Pinciano"
       },
       "story": "Eighteen cypresses were planted around Piazza di Siena when the architect Antonio Asprucci laid out the arena in 1789. According to the conservation group Amici di Villa Borghese, this is the only one left. The city's own history confirms the eighteen cypresses, but doesn't say which tree survived.\n\nRome's international horse show has been held here every year since 1922. The group named this cypress in a letter in 2024, when Villa Borghese was losing many of its old trees, including a much-loved pine on the Pincio that was felled around that time.",
@@ -1064,15 +1023,29 @@
       "access": "Free, public park, walkway around the Piazza di Siena arena",
       "transport": "Roughly 10-15 min walk from Spagna or Flaminio metro (Line A), inside Villa Borghese",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/rom_021-the-cypress-of-piazza-di-siena.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "source": "contributor",
+        "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+        "sighting_id": "a86f4b1e-1a62-4f24-b705-d4eadc05b5b9",
+        "note": "Photographed by a reader and sent through the app (2027-01-01); a viewing pass approved it on 2027-01-01: The whole cypress against a blue sky, taken from below on the arena's edge: a thick single trunk under a broad dense evergreen crown, with the grass terraces of the Piazza di Siena oval, columnar cypresses and stone pines behind. Sharp, daylight, colour. The page has no photograph, so this one leads. Species seen: dense scale-leaved evergreen crown, fibrous grey-brown trunk, a spreading form of Mediterranean cypress. Fits the description: a big old cypress on the oval walk round the Piazza di Siena arena, the terraces of the arena visible behind it, much broader and older than the young columnar cypresses along the oval.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
-      "notes": "The 'sole survivor of the 1789 planting' claim rests on a single advocacy letter (Amici di Villa Borghese, carteinregola.it, 2024), corroborated only for the general historical fact (18 cypresses planted 1789) by Rome's own municipal history page, not for which specific tree survived. Pin is the piazza's centre, not the individual tree, since no source identifies which cypress along the perimeter is the 1789 survivor.",
-      "how_to_recognise": "On the oval perimeter walk of the Piazza di Siena arena, described by the park's conservation group as the last of the eighteen cypresses planted round it in 1789."
+      "location_precision": "confirmed",
+      "notes": "The 'sole survivor of the 1789 planting' claim rests on a single advocacy letter (Amici di Villa Borghese, carteinregola.it, 2024), corroborated only for the general historical fact (18 cypresses planted 1789) by Rome's own municipal history page, not for which specific tree survived. The pin was the piazza's centre until 2027-01-01, when a reader photographed this broad old cypress on the perimeter and the pin moved to their fix (pin_source).",
+      "how_to_recognise": "On the oval perimeter walk of the Piazza di Siena arena, described by the park's conservation group as the last of the eighteen cypresses planted round it in 1789.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a86f4b1e-1a62-4f24-b705-d4eadc05b5b9",
+        "moved_m": 30,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "rom_022",

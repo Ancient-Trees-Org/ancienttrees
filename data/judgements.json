@@ -367,6 +367,50 @@
    "agreed": null
   },
   {
+   "id": "sight:a86f4b1e-1a62-4f24-b705-d4eadc05b5b9",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Cypress of Piazza di Siena",
+   "city": "Rome",
+   "species": "Mediterranean Cypress (Cupressus sempervirens)",
+   "photo": "out/sightings/a86f4b1e-1a62-4f24-b705-d4eadc05b5b9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 30,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mediterranean Cypress (Cupressus sempervirens)"
+   },
+   "verdict": "publish",
+   "reason": "The whole cypress, broad dense crown on one thick trunk, on the edge of the Piazza di Siena oval with the terraces behind. First photograph on the page, so it leads; pin moved 30 m to the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d3e76c17-8950-4343-95f6-e839369fa548",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Leccio of the Lake",
+   "city": "Rome",
+   "species": "Holm Oak (Quercus ilex)",
+   "photo": "out/sightings/d3e76c17-8950-4343-95f6-e839369fa548.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Holm Oak (Quercus ilex)"
+   },
+   "verdict": "hold",
+   "reason": "dead: the photograph at the spot shows a felled holm oak trunk beside the tree's board; the national register records it fallen in October 2026. The tree (rom_006) is retired.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

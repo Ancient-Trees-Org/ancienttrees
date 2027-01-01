@@ -5750,7 +5750,17 @@
   },
   "p_5c45546e169ec2b7d5dff150": {
    "last": "2026-12-26",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "a86f4b1e-1a62-4f24-b705-d4eadc05b5b9",
+     "tree_id": "rom_021",
+     "tree_name": "The Cypress of Piazza di Siena",
+     "city": "Rome",
+     "city_slug": "rome",
+     "display_name": null,
+     "live": "2027-01-01"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "69167036-efca-4abb-9085-e8a8e974a406",

@@ -259,6 +259,49 @@
    "height_m": 15,
    "status": "lead",
    "reason": "[SKIPPED 2026-11-07 by the write pass: burned in a 2025 fire per the register note, vitality unchecked] unchanged: burned in a 2025 fire per the register note, vitality unchecked by anyone, about 14 km south of the centre, no photo or pin. Not re-researched; nothing new found."
+  },
+  {
+   "id": "rom_006",
+   "name": "The Leccio of the Lake",
+   "species": "Holm Oak (Quercus ilex)",
+   "age_estimate": "176-300 years, disputed",
+   "age_min": 176,
+   "age_max": 300,
+   "location": {
+    "address": "Viale del Lago, Villa Borghese, 00197 Roma",
+    "latitude": 41.915247,
+    "longitude": 12.482639,
+    "neighbourhood": "Villa Borghese, Pinciano"
+   },
+   "story": "In 1784 Marcantonio IV Borghese had six hundred holm oaks cut down here to make an English garden with a lake. This holm oak may be one that was spared.\n\nThat depends on its age. Older estimates, based on the history of the place, say close to 300 years, so it would be one of the few left from the old wood, then known as the Piano dei Licini. The national register calculates 176 years from growth, and in that case it was planted after the garden was made. The trunk is 4.3 metres round.",
+   "verified_sources": [
+    "https://ilregistrodeglialberi.it/9253-leccio-roma-rm-lazio",
+    "https://www.roma2pass.it/servizi/alberi/leccio/",
+    "https://www.sovraintendenzaroma.it/i_luoghi/ville_e_parchi_storici/ville_dei_nobili/villa_borghese/percorso_naturalistico_primavera_a_villa_borghese"
+   ],
+   "access": "Free, open access, Villa Borghese",
+   "transport": "15 min walk from Metro A Spagna, via the Giardino del Lago",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leccio_secolare%2C_laghetto_di_Villa_Borghese.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Albarubescens, Wikimedia Commons",
+    "status": "approved",
+    "width": 4276,
+    "height": 3061,
+    "taken_month": 7
+   },
+   "curation_status": "flagged",
+   "notes": "Age genuinely disputed: the national registry's measured estimate (176 years) contradicts the traditional account (up to 300 years, tied to the 1784 garden redesign). Presented as a range rather than resolved.",
+   "location_precision": "confirmed",
+   "girth_cm": 430,
+   "how_to_recognise": "A holm oak right at the water's edge on Viale del Lago, 4.3 metres round, its dense evergreen crown reflected in the artificial lake.",
+   "official_register": {
+    "name": "Alberi monumentali del Lazio (Regione Lazio, elenco 2025), no. 21/H501/RM12",
+    "url": null
+   },
+   "height_m": 20,
+   "removed": "2027-01-01",
+   "removed_reason": "dead: fell in October 2026 (ilregistrodeglialberi.it 9253 records it deceased 04/10/2026); a reader's photograph at the spot on 2027-01-01 shows the felled trunk beside its board (sighting d3e76c17)"
   }
  ],
  "blocked": [

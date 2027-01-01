@@ -15871,6 +15871,24 @@
    "lon": 12.4835414281979,
    "extras": 0,
    "pin_checked": "2027-01-01"
+  },
+  "a86f4b1e-1a62-4f24-b705-d4eadc05b5b9": {
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "rom_021",
+   "city_slug": "rome",
+   "file": "rom_021-the-cypress-of-piazza-di-siena.jpg",
+   "reason": "The whole cypress against a blue sky, taken from below on the arena's edge: a thick single trunk under a broad dense evergreen crown, with the grass terraces of the Piazza di Siena oval, columnar cypresses and stone pines behind. Sharp, daylight, colour. The page has no photograph, so this one leads",
+   "lat": 41.9137730954711,
+   "lon": 12.4859561147297,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
+  },
+  "d3e76c17-8950-4343-95f6-e839369fa548": {
+   "outcome": "rejected",
+   "date": "2027-01-01",
+   "tree_id": "rom_006",
+   "reason": "dead: no standing tree in frame. A felled section of holm oak trunk lies on the grass beside the board 'Quercus ilex (L.) (leccio), Esemplare monumentale', the ground where it stood fenced off, 9 m from our pin. The national register of trees records the Leccio del laghetto as fallen in October 2026"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -237,6 +237,8 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2027-01-01, scripts/retire.py: dead: fell in October 2026 (ilregistrodeglialberi.it 9253 records it deceased 04/10/2026);
+  ["rome", "leccio-of-the-lake"],
   // 2026-12-27, scripts/retire.py: Seoul's ambassador went there, could not find the tree and asked us to take it off
   ["seoul", "jaedong-lacebark-pine"],
   // 2026-12-25, scripts/retire.py: felled 19 August 2026 by the city (L'Arena, Verona Sera: at risk of collapse, a paulownia 
