@@ -28808,6 +28808,37 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "fallbrook/fbk_001"
+  },
+  {
+   "sighting_id": "0050a02e-29f8-4dba-a3d9-607f23c97ca6",
+   "user_id": "p_38f879252212107efffdb23f",
+   "mine": false,
+   "name": "Cedar of Lebanon in Montevidéu",
+   "unsure_among": null,
+   "species": "Cedar of Lebanon",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Paseo en el Prado, joya de Montevideo",
+   "latitude": -34.8601677021697,
+   "longitude": -56.2060921762304,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_38f879252212107efffdb23f/0050A02E-29F8-4DBA-A3D9-607F23C97CA6.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }

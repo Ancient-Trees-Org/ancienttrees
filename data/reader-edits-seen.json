@@ -4260,6 +4260,23 @@
     "species": "Hinoki Cypress"
    }
   },
+  "6a6ed9b6-1905-452d-b937-abfe91c317b7": {
+   "seen_at": "2027-01-01T22:30:48",
+   "tree": "fallbrook/fbk_001",
+   "values": {
+    "age": "110",
+    "girth_cm": null,
+    "lat": 33.371513,
+    "lng": -117.253949,
+    "months": [
+     3,
+     3
+    ],
+    "name": "Moreton Bay Fig",
+    "note": null,
+    "species": "Moreton Bay Fig"
+   }
+  },
   "6a9217d8-8466-480f-9831-3b3255721cce": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "horn-bremen/hrn_002",
