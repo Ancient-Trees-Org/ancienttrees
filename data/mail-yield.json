@@ -1,6 +1,6 @@
 {
  "_note": "Per outreach group: addresses mailed, how many answered (a human reply, out-of-office left out), how many link to us. 'weeks' is keyed by the Monday of the week of our FIRST mail, so a week's answers keep arriving for weeks after. Counts only, no addresses. Built by scripts/outreach_yield.py.",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "mailbox_read": true,
  "total": {
   "archive": {
@@ -58,7 +58,7 @@
    "linked": 0
   },
   "other": {
-   "mailed": 3580,
+   "mailed": 3588,
    "answered": 205,
    "only_auto": 8,
    "linked": 2
@@ -79,7 +79,7 @@
     "linked": 0
    },
    "other": {
-    "mailed": 43,
+    "mailed": 51,
     "answered": 3,
     "only_auto": 0,
     "linked": 0

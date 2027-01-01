@@ -7,12 +7,6 @@ corpus, and writes findings here, newest first. It never fixes anything.
 Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 **WARN** (drift or risk; rung 3), **NOTE** (worth knowing, no action forced).
 
-## 2026-12-31 code (full)
-
-- WEB-SPEED-species-list-refetch-per-key site/src/lib/map-filters-js.ts:187 the species picker refetches /api/species.json on every keystroke while it is failing.
-
-Sweep depth: pattern hunts over the whole Android and iPhone code and the web scripts (force unwraps, `!!`, `.first()` on lists that can be empty, `uniqueKeysWithValues`, GlobalScope, unhandled fetches), plus this week's diffs (sign-in wall, saved-tree sheet, measure, expandable text). The `.first()` and dictionary candidates were read and are safe by their callers. Not every large file was read line by line.
-
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
@@ -25,6 +19,12 @@ Sweep depth: pattern hunts over the whole Android and iPhone code and the web sc
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-31 code (full)
+
+- WEB-SPEED-species-list-refetch-per-key site/src/lib/map-filters-js.ts:187 the species picker refetches /api/species.json on every keystroke while it is failing.
+
+Sweep depth: pattern hunts over the whole Android and iPhone code and the web scripts (force unwraps, `!!`, `.first()` on lists that can be empty, `uniqueKeysWithValues`, GlobalScope, unhandled fetches), plus this week's diffs (sign-in wall, saved-tree sheet, measure, expandable text). The `.first()` and dictionary candidates were read and are safe by their callers. Not every large file was read line by line.
+
 ## 2026-12-30 compliance
 
 Nothing new.
@@ -138,10 +138,6 @@ Saturday, no Monday duties. Last 24 hours: reader-judge and press-machine commit
 - WARN data/cities/denver.json dnv_001 (Shakespeare Elm): still "Wych Elm (Ulmus glabra)" while the story doubts the species. Standing since 2026-12-18; see yesterday's entry.
 - NOTE APP collect-send-waiting.png vs collection-tab-full.png: the sheet says "2 photos added to the Wilhelminalinde" (one tree), but the Collected tab then shows two separate "Pending" tiles, both labelled Amsterdam, with generic placeholder art and no tree name. A visitor can read that as two trees collected, and the tiles do not say which tree is waiting. Possibly test-state only (the sweep's seeded data); a session should check with a real offline send. Other five screens (collect-intro, collect-place, collect-ticked, collect-voted, sheet copy) read consistently; no clipped photos, no false counts.
 
-## 2026-12-17 code (full)
-
-Nothing new in the code. (Pattern sweep of force unwraps, `[0]`, `!!`, GlobalScope and `first()` across iPhone and Android, plus the week's diffs to sign-in, HangWatch/TapWatch, MyTrees/Saves/Supa and signin-js; every hit read and guarded. Not a line-by-line read of the whole app: TreeDetail, TreeMap and the website scripts were covered by grep and the week's diffs only.)
-
 ## 2026-12-18
 
 Friday, no Monday duties. Last 24 hours: reader-judge commits (Kennett Square ginkgo, Denver Shakespeare Elm photo and plaque, Paris terebinth sign photo), seven species intros, a pagegaps fix. Built site: no em dashes or banned words in the changed pages or species files.
@@ -153,15 +149,4 @@ Friday, no Monday duties. Last 24 hours: reader-judge commits (Kennett Square gi
 - NOTE APP collect-describe.png (Amsterdam, new tree): the top half of the screen is an empty white hero above "A tree in Amsterdam", with nothing saying a photo goes there. A person sees a blank block; may be a sweep artefact (photo not loaded), worth a look by a session.
 - NOTE APP collect-compare.png / collect-identify.png: the Wilhelminalinde row says "It is not certain which lime this is" in the find-it line, yet the "This is the one" button invites a confident match; copy says "in our database" (PRODUCT_COPY register). For a session.
 - NOTE health: iOS app red on its schedule 3 runs in a row; already rung 2, not re-diagnosed.
-
-## 2026-12-17
-
-Thursday, no Monday duties. Last 24 hours: reader-judge, night-run log and run-health commits, a smoke_test.py flag change, one "record when each page last changed" script change; no city data, site or app source changed. Built site: no em dashes in any html; banned words appear only inside source URLs (Connemara, Tsitsikamma, Los Angeles), not in prose.
-- WARN site/dist/collections/ancient-oaks-of-europe.html (and europes-most-remarkable-yews.html): "every coordinate verified" is still on the page, while 2018 of 5554 pins are approximate. Hard rule 2 (no faked precision). Standing since 2026-12-15, not fixed.
-- NOTE health: the session-start brief shows iOS app red on its schedule 3 runs in a row and smoke red once; already rung 2, not re-diagnosed here.
-- NOTE APP visitors.png (SE): "New from visitors" was captured as a header, one line of copy and a spinner on an empty page; if the sweep waited for the feed this is an empty state with no words, if not it is only a capture timing. Look only.
-- NOTE APP city.png (SE, Aachen): the sheet says "1 tree" and then, a few lines below, a section titled "The one tree" over the single row; the count is said twice. Look only.
-- NOTE APP collect-compare.png (SE): "Nobody has established which lime it is, so tell us if you know." is a sentence about our own data gap on a sheet whose one button is "This is the one"; the ask and the control do not match (a reader cannot "tell us" here). Look only.
-- NOTE APP collect-describe.png (SE): a tree being added shows a blank white block of about half the screen above "A tree in Amsterdam", with no photograph or placeholder, so the page opens on emptiness. Look only.
-- city-map-full.png and collect-away.png read fine.
 

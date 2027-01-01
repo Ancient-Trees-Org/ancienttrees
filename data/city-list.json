@@ -49,20 +49,20 @@
    "trees": 62
   },
   {
-   "city": "Malaga",
-   "country": "Spain",
-   "slug": "malaga",
-   "status": "published",
-   "demand_views_90d": 117780,
-   "trees": 10
-  },
-  {
    "city": "Palermo",
    "country": "Italy",
    "slug": "palermo",
    "status": "published",
    "demand_views_90d": 124310,
    "trees": 27
+  },
+  {
+   "city": "Malaga",
+   "country": "Spain",
+   "slug": "malaga",
+   "status": "published",
+   "demand_views_90d": 117780,
+   "trees": 10
   },
   {
    "city": "Kyoto",
@@ -148,6 +148,14 @@
    "trees": 30
   },
   {
+   "city": "Oslo",
+   "country": "Norway",
+   "slug": "oslo",
+   "status": "published",
+   "demand_views_90d": 181113,
+   "trees": 13
+  },
+  {
    "city": "Bologna",
    "country": "Italy",
    "slug": "bologna",
@@ -169,14 +177,6 @@
    "status": "published",
    "demand_views_90d": 136877,
    "trees": 11
-  },
-  {
-   "city": "Oslo",
-   "country": "Norway",
-   "slug": "oslo",
-   "status": "published",
-   "demand_views_90d": 181113,
-   "trees": 13
   },
   {
    "city": "New York",
@@ -211,19 +211,19 @@
    "trees": 29
   },
   {
+   "city": "Dublin",
+   "country": "Ireland",
+   "slug": "dublin",
+   "status": "published",
+   "trees": 20
+  },
+  {
    "city": "Reykjavik",
    "country": "Iceland",
    "slug": "reykjavik",
    "status": "published",
    "demand_views_90d": 166789,
    "trees": 6
-  },
-  {
-   "city": "Dublin",
-   "country": "Ireland",
-   "slug": "dublin",
-   "status": "published",
-   "trees": 20
   },
   {
    "city": "Glasgow",
@@ -305,6 +305,13 @@
    "trees": 6
   },
   {
+   "city": "Prague",
+   "country": "Czech Republic",
+   "slug": "prague",
+   "status": "published",
+   "trees": 30
+  },
+  {
    "city": "Sydney",
    "country": "Australia",
    "slug": "sydney",
@@ -313,19 +320,20 @@
    "trees": 23
   },
   {
-   "city": "Prague",
-   "country": "Czech Republic",
-   "slug": "prague",
-   "status": "published",
-   "trees": 30
-  },
-  {
    "city": "Zagreb",
    "country": "Croatia",
    "slug": "zagreb",
    "status": "pending",
    "demand_views_90d": null,
    "trees": 0
+  },
+  {
+   "city": "Pamplona",
+   "country": "Spain",
+   "slug": "pamplona",
+   "status": "published",
+   "trees": 25,
+   "note": "Opened 2026-08-31 from Navarra's SITNA register of declared Natural Monuments (CC BY 4.0). The thinnest register on the site: species, place, declaration year and coordinate, with no height, girth, age or vitality field anywhere, so no tree here carries a measurement it does not have and every page says so."
   },
   {
    "city": "Seattle",
@@ -493,13 +501,6 @@
    "trees": 36
   },
   {
-   "city": "Athens",
-   "country": "Greece",
-   "slug": "athens",
-   "status": "published",
-   "trees": 13
-  },
-  {
    "city": "Eindhoven",
    "country": "Netherlands",
    "slug": "eindhoven",
@@ -513,6 +514,13 @@
    "status": "published",
    "demand_views_90d": 163112,
    "trees": 6
+  },
+  {
+   "city": "Athens",
+   "country": "Greece",
+   "slug": "athens",
+   "status": "published",
+   "trees": 13
   },
   {
    "city": "Gdansk",
@@ -543,7 +551,7 @@
    "slug": "bangkok",
    "status": "published",
    "demand_views_90d": 222206,
-   "trees": 7
+   "trees": 8
   },
   {
    "city": "Bari",
@@ -713,6 +721,21 @@
    "trees": 18
   },
   {
+   "city": "Oahu",
+   "country": "United States",
+   "slug": "oahu",
+   "status": "published",
+   "trees": 32
+  },
+  {
+   "city": "Mexico City",
+   "country": "Mexico",
+   "slug": "mexico-city",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 14
+  },
+  {
    "city": "Naples",
    "country": "Italy",
    "slug": "naples",
@@ -727,21 +750,6 @@
    "status": "published",
    "demand_views_90d": 163983,
    "trees": 27
-  },
-  {
-   "city": "Oahu",
-   "country": "United States",
-   "slug": "oahu",
-   "status": "published",
-   "trees": 32
-  },
-  {
-   "city": "Mexico City",
-   "country": "Mexico",
-   "slug": "mexico-city",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 14
   },
   {
    "city": "Padua",
@@ -808,14 +816,6 @@
    "trees": 10
   },
   {
-   "city": "Pamplona",
-   "country": "Spain",
-   "slug": "pamplona",
-   "status": "published",
-   "trees": 25,
-   "note": "Opened 2026-08-31 from Navarra's SITNA register of declared Natural Monuments (CC BY 4.0). The thinnest register on the site: species, place, declaration year and coordinate, with no height, girth, age or vitality field anywhere, so no tree here carries a measurement it does not have and every page says so."
-  },
-  {
    "city": "Hanoi",
    "country": "Vietnam",
    "slug": "hanoi",
@@ -856,6 +856,13 @@
    "trees": 4
   },
   {
+   "city": "Tilburg",
+   "country": "Netherlands",
+   "slug": "tilburg",
+   "status": "published",
+   "trees": 17
+  },
+  {
    "city": "Granada",
    "country": "Spain",
    "slug": "granada",
@@ -864,11 +871,11 @@
    "trees": 13
   },
   {
-   "city": "Tilburg",
+   "city": "Alkmaar",
    "country": "Netherlands",
-   "slug": "tilburg",
+   "slug": "alkmaar",
    "status": "published",
-   "trees": 17
+   "trees": 11
   },
   {
    "city": "Cadiz",
@@ -877,13 +884,6 @@
    "status": "published",
    "demand_views_90d": 79226,
    "trees": 5
-  },
-  {
-   "city": "Alkmaar",
-   "country": "Netherlands",
-   "slug": "alkmaar",
-   "status": "published",
-   "trees": 11
   },
   {
    "city": "Potsdam",
@@ -942,13 +942,6 @@
    "note": "Opened 2026-09-01, 5 trees: two Moreton Bay figs (Devonport, Hillsborough), a champion Algerian oak (Cornwall Park), and a pair of coronation oaks at Takapuna Primary School (view-only, flagged, school grounds not confirmed open)."
   },
   {
-   "city": "Bamberg",
-   "country": "Germany",
-   "slug": "bamberg",
-   "status": "published",
-   "trees": 11
-  },
-  {
    "city": "Cagliari",
    "country": "Italy",
    "slug": "cagliari",
@@ -971,6 +964,13 @@
    "status": "published",
    "demand_views_90d": 118066,
    "trees": 8
+  },
+  {
+   "city": "Bamberg",
+   "country": "Germany",
+   "slug": "bamberg",
+   "status": "published",
+   "trees": 11
   },
   {
    "city": "Cambridge",
@@ -997,19 +997,19 @@
    "trees": 2
   },
   {
-   "city": "Istanbul",
-   "country": "Turkey",
-   "slug": "istanbul",
-   "status": "published",
-   "trees": 26
-  },
-  {
    "city": "Quebec City",
    "country": "Canada",
    "slug": "quebec-city",
    "status": "published",
    "demand_views_90d": 124358,
    "trees": 6
+  },
+  {
+   "city": "Istanbul",
+   "country": "Turkey",
+   "slug": "istanbul",
+   "status": "published",
+   "trees": 26
   },
   {
    "city": "Delft",
@@ -1203,14 +1203,6 @@
    "trees": 21
   },
   {
-   "city": "Hong Kong",
-   "country": "China",
-   "slug": "hong-kong",
-   "status": "published",
-   "demand_views_90d": 689212,
-   "trees": 29
-  },
-  {
    "city": "Sorrento",
    "country": "Italy",
    "slug": "sorrento",
@@ -1233,6 +1225,14 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 7
+  },
+  {
+   "city": "Hong Kong",
+   "country": "China",
+   "slug": "hong-kong",
+   "status": "published",
+   "demand_views_90d": 689212,
+   "trees": 29
   },
   {
    "city": "Venlo",

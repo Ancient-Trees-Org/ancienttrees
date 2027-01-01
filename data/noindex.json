@@ -8,7 +8,7 @@
   "question_pages": 0,
   "weak_trees": 0,
   "strict_cut": 387,
-  "reader_cut": 268,
+  "reader_cut": 267,
   "release_wait": 0
  },
  "google_only": [
@@ -648,7 +648,6 @@
   "/united-states/texas",
   "/united-states/washington",
   "/untermerzbach/hunneneiche",
-  "/vancouver/comox-street-wingnut",
   "/venice/cypresses-of-san-michele-cemetery",
   "/verona/holm-oak-of-san-bonifacio-station",
   "/verzy/fau-de-saint-basle",
@@ -1305,7 +1304,6 @@
   "/united-states/texas",
   "/united-states/washington",
   "/untermerzbach/hunneneiche",
-  "/vancouver/comox-street-wingnut",
   "/venice/cypresses-of-san-michele-cemetery",
   "/verona/holm-oak-of-san-bonifacio-station",
   "/verzy/fau-de-saint-basle",
@@ -1962,7 +1960,6 @@
   "/united-states/texas": "2026-10-22",
   "/united-states/washington": "2026-10-22",
   "/untermerzbach/hunneneiche": "2026-12-24",
-  "/vancouver/comox-street-wingnut": "2026-10-18",
   "/venice/cypresses-of-san-michele-cemetery": "2026-10-24",
   "/verona/holm-oak-of-san-bonifacio-station": "2026-12-24",
   "/verzy/fau-de-saint-basle": "2026-12-24",

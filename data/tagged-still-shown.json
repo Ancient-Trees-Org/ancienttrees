@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-30",
+ "google_data_through": "2026-12-31",
  "tagged_pages_shown": 168,
- "impressions": 1000,
+ "impressions": 1002,
  "clicks": 28,
  "pages": [
   {
@@ -63,7 +63,7 @@
   },
   {
    "path": "/oslo",
-   "impressions": 18,
+   "impressions": 19,
    "clicks": 2,
    "days": [
     "2026-11-02",
@@ -73,10 +73,11 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-12-27"
+   "last_day": "2026-12-30"
   },
   {
    "path": "/kyoto/reclining-dragon-pine",
@@ -517,6 +518,23 @@
    "last_day": "2026-12-14"
   },
   {
+   "path": "/schenklengsfeld/schenklengsfelder-dorflinde",
+   "impressions": 11,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-11-26",
+    "2026-12-13",
+    "2026-12-28",
+    "2026-12-31"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-31"
+  },
+  {
    "path": "/seoul/munmyo-ginkgo",
    "impressions": 11,
    "clicks": 0,
@@ -556,22 +574,6 @@
    ],
    "first_day": "2026-11-08",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/schenklengsfeld/schenklengsfelder-dorflinde",
-   "impressions": 10,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-22",
-    "2026-11-26",
-    "2026-12-13",
-    "2026-12-28"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-12-28"
   },
   {
    "path": "/lithuania",
