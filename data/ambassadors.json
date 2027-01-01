@@ -5628,6 +5628,26 @@
         "The Prince of Wales Oak at Sweetwaters"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_18209a2aedd2d7c8430b6a03",
+      "place_slug": "asolo",
+      "place_name": "Asolo",
+      "date": "2027-01-01",
+      "trees": [
+        "El Castagner of Asolo"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_340629d569ebae7a883bc2a5",
+      "place_slug": "tacoma",
+      "place_name": "Tacoma",
+      "date": "2027-01-01",
+      "trees": [
+        "The Jefferson Park Giant Sequoia"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
