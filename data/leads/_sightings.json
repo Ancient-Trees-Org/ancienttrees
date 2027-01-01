@@ -28134,6 +28134,37 @@
    "seen": "2026-12-31",
    "judged": "2026-12-31",
    "published_as": "cavallermaggiore/cav_001"
+  },
+  {
+   "sighting_id": "4a468c25-d005-475b-9030-fc66debe9470",
+   "user_id": "p_ca42e24ecc3688b5cc8e8091",
+   "mine": false,
+   "name": "Tejo centenario",
+   "unsure_among": null,
+   "species": "European Yew",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.9977093387362,
+   "longitude": -2.83669133431628,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 8,
+   "photo": "p_ca42e24ecc3688b5cc8e8091/4A468C25-D005-475B-9030-FC66DEBE9470.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
