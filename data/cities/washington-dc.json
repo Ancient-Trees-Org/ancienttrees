@@ -356,8 +356,8 @@
       "age_max": 105,
       "location": {
         "address": "South of the Vietnam Women's Memorial, Constitution Gardens, National Mall, Washington, DC (cross the grass south of the memorial to the next pathway; the circle of trees is immediately there)",
-        "latitude": 38.8898,
-        "longitude": -77.0469,
+        "latitude": 38.890225,
+        "longitude": -77.047133,
         "neighbourhood": "National Mall / Constitution Gardens"
       },
       "story": "People tend to walk into this ring of willow oaks by accident. The Park Service and the National Park Trust both say so, and both give two explanations for the ring.\n\nOne is that the trees were planted in the 1920s around a picnic clearing, so they would be about a hundred years old. The other is that they date from the 1970s, when Constitution Gardens was rebuilt for the Bicentennial of 1976, so they would be about fifty. They were here when the Vietnam Veterans Memorial was dedicated close by in 1982.\n\nWillow oaks are planted by the thousand along the avenues and lawns of the National Mall. These were set in a circle on purpose.",
@@ -368,14 +368,29 @@
       "access": "Free, fully public. Stands in the open on NPS parkland (Constitution Gardens / West Potomac Park) just south of the Vietnam Women's Memorial, no restriction.",
       "transport": "About 10 min walk from Foggy Bottom-GWU Metro (Blue/Orange/Silver) or a similar walk from the Lincoln Memorial end of the Mall.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/wdc_009-the-willow-oak-circle.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 10,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_c379d3fd19319b2bbf5e6a2d",
+        "sighting_id": "b0e24299-aa38-4728-981f-4115771bc597",
+        "note": "Photographed by a reader and sent through the app (2026-10-23); a viewing pass approved it on 2027-01-01: The ring of willow oaks seen from the paved path: a curve of tall straight trunks with narrow-leaved crowns on a mown lawn in October sun. Sharp, daylight and colour, the group fills the frame. The page had no photograph, so it leads. Species seen: oak habit with long narrow willow-like leaves, dark furrowed bark, tall straight trunks. Fits the description: a ring of similar willow oaks spaced evenly on open grass beside a path, the ensemble the page describes.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
-      "how_to_recognise": "You can recognise it by the tight ring of willow oaks you end up standing inside without having meant to. It stands south of the Vietnam Women's Memorial in Constitution Gardens, across the grass on the next path."
+      "location_precision": "confirmed",
+      "how_to_recognise": "You can recognise it by the tight ring of willow oaks you end up standing inside without having meant to. It stands south of the Vietnam Women's Memorial in Constitution Gardens, across the grass on the next path.",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b0e24299-aa38-4728-981f-4115771bc597",
+        "moved_m": 51,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "wdc_010",

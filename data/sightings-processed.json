@@ -16046,6 +16046,18 @@
   "08225afc-df47-4cb0-aa21-6e54d7011d0b": {
    "outcome": "published",
    "date": "2027-01-01"
+  },
+  "b0e24299-aa38-4728-981f-4115771bc597": {
+   "outcome": "published",
+   "date": "2027-01-01",
+   "tree_id": "wdc_009",
+   "city_slug": "washington-dc",
+   "file": "wdc_009-the-willow-oak-circle.jpg",
+   "reason": "The ring of willow oaks seen from the paved path: a curve of tall straight trunks with narrow-leaved crowns on a mown lawn in October sun. Sharp, daylight and colour, the group fills the frame. The page had no photograph, so it leads. Species seen: oak habit with long narrow willow-like leaves, dark",
+   "lat": 38.890225,
+   "lon": -77.0471333333333,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

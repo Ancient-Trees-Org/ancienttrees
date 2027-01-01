@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: first photograph for the Willow Oak Circle in Washington DC
+
+- **The Willow Oak Circle (washington-dc/wdc_009) has its first photograph**: a reader's October shot of the ring of willow oaks from the path, sharp and in daylight, and it leads. Its pin moved 51 m to the photo's GPS fix and is now confirmed. I ran the publish without `--send`, so the photo-live mail was not queued; I queued it afterwards with the script's own `queue_mail()`, and it goes out with the next after-deploy flush.
+- The same reader reported a hand-moved pin for this tree, about 20 m from the photo's fix. The photo's GPS fix stays (rule: a photograph's GPS beats a hand-moved pin). Closed with the standard pin thank-you (report 1000266).
+- No note checks, readers' edits, new notes, feedback, tips or copyright notices were open. The 12 `lead` rows in _sightings.json without a hold are all our own account's photographs (`mine`), which never auto-publish, so this run left them alone. reader_backlog --unjudged was empty at start and end.
+
 ## 2027-01-01 reader judge: the Chestnut of Renaio live in Barga
 
 - **New place, Barga (Tuscany), with one tree: the Chestnut of Renaio** (barga/bga_001), sent through the app with three photographs and the photo's own GPS. It's a hollow sweet chestnut split into two huge burred stems, beside the road in the mountain hamlet of Renaio. A stone carved with a verse at its foot (9 July 2006) says it has given fruit for 700 years. The reader also says 700 and measured it at 11.65 m round; the girth is given in the story as their measurement. Confirmed pin, their photograph leads. I could read the stone only in part; its full text is in verify_notes.

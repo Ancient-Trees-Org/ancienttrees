@@ -932,6 +932,28 @@
    "agreed": null
   },
   {
+   "id": "sight:b0e24299-aa38-4728-981f-4115771bc597",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Willow Oak Circle",
+   "city": "Washington DC",
+   "species": "Willow Oak (Quercus phellos)",
+   "photo": "out/sightings/b0e24299-aa38-4728-981f-4115771bc597.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 51,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Willow Oak (Quercus phellos)"
+   },
+   "verdict": "publish",
+   "reason": "The ring of willow oaks from the path, sharp and in daylight; first photograph on the page, leads; pin moved to its GPS fix",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",
