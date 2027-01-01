@@ -6408,6 +6408,23 @@
     "species": "Métaséquoia"
    }
   },
+  "a75c4a20-e6ba-4c16-92ac-05fc41ae574d": {
+   "seen_at": "2027-01-01T06:31:16",
+   "tree": "melbourne/mel_032",
+   "values": {
+    "age": "125",
+    "girth_cm": 300,
+    "lat": -37.812809,
+    "lng": 144.976957,
+    "months": [
+     1,
+     1
+    ],
+    "name": "London Plane in Melbourne",
+    "note": "ae1bd23f411bc2d6",
+    "species": "London Plane"
+   }
+  },
   "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "bowthorpe/bow_001",
