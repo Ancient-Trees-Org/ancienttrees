@@ -5658,6 +5658,16 @@
         "The Leaning Pine of Poole Park"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_4742ea3ce47e72678734a89c",
+      "place_slug": "kilmacanogue",
+      "place_name": "Kilmacanogue",
+      "date": "2027-01-01",
+      "trees": [
+        "The Glencormac Yew"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
