@@ -337,6 +337,21 @@
    },
    "tree": "hatley/hat_001"
   },
+  "0bff303a-bf54-4c6b-b25f-903fe0399975": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "edw_002-the-two-in-one-beech-of-rufford-abbey-0bff303a-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "edwinstowe/edw_002"
+  },
   "0c0bcd97-24e6-4985-91ef-54cfa84ff2c0": {
    "extras": {
     "1": {

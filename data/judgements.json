@@ -249,6 +249,34 @@
    "agreed": null
   },
   {
+   "id": "lead:0bff303a-bf54-4c6b-b25f-903fe0399975",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "European Beech in Edwinstowe",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_d49db74dd1cc77fdfaa26261/0BFF303A-BF54-4C6B-B25F-903FE0399975.jpg",
+   "reader_note": "2 Trees in one",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "a fern-leaved beech about 90 years old, grafted onto another tree's roots, glowing in autumn colour alone on a lawn at Rufford Abbey behind a picket fence; the county council's sign at it gives age and story; GPS from the photo; live as edwinstowe/edw_002",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

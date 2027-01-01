@@ -28314,9 +28314,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the whole beech in autumn colour, its round feathery crown glowing orange in low sun over a short, dark, knobbly trunk, inside a ring of wooden picket fencing on a mown lawn, blue sky, daylight, colour. Second photograph: the Nottinghamshire County Council sign, read and used. Live as edwinstowe/edw_002 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "edwinstowe/edw_002"
   }
  ]
 }

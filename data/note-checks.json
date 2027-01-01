@@ -1690,7 +1690,10 @@
    ],
    "updated_at": "2027-01-01T12:52:03.293879+00:00",
    "flagged": "2027-01-01T12:54:05",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the 204 in girth, 82 ft height and the protected ground under the crown come from Natural Lands and are in the fields, story and access",
+   "closed": "2027-01-01"
   }
  }
 }

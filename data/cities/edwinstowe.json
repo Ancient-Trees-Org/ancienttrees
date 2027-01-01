@@ -2,7 +2,7 @@
   "city": "Edwinstowe",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Edwinstowe is a village in Nottinghamshire on the edge of Sherwood Forest, and a short walk from its high street brings you to the Major Oak, the forest's most famous tree. The RSPB, which runs the forest, announced in June 2026 that the oak had died, and it has been left standing as a monument, its great crown still held up on poles and cables. A visitor who lives nearby sent us its photograph.",
+  "intro": "Edwinstowe is a village in Nottinghamshire on the edge of Sherwood Forest, and a short walk from its high street brings you to the Major Oak, the forest's most famous tree. The RSPB, which runs the forest, announced in June 2026 that the oak had died, and it has been left standing as a monument, its great crown still held up on poles and cables. Three kilometres south, in Rufford Abbey Country Park, stands a fern-leaved beech that is two trees in one. A visitor who lives nearby sent us both.",
   "meta_description": "The Major Oak in Sherwood Forest near Edwinstowe: an oak of 800 to 1,200 years, dead since June 2026 and left standing on its props.",
   "hero_tree_id": "edw_001",
   "oldest_tree_id": "edw_001",
@@ -55,6 +55,74 @@
         "season_seen": "bare",
         "note": "Photographed by a reader and sent through the app (2026-12-13); held for their word that they took it, given by mail on 2026-12-14; viewed and approved: the whole Major Oak from the grass, its huge squat trunk under a wide crown of bare twisting limbs held up by green props and cables, birch woodland behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "edw_002",
+      "name": "The Two-in-One Beech of Rufford Abbey",
+      "species": "Fern-leaved Beech (Fagus sylvatica f. asplenifolia)",
+      "age_estimate": "about 90 years",
+      "age_basis": "source",
+      "location": {
+        "address": "Rufford Abbey Country Park, near Ollerton, Nottinghamshire",
+        "latitude": 53.1763387,
+        "longitude": -1.03488489972222,
+        "neighbourhood": "Rufford Abbey"
+      },
+      "story": "This fern-leaved beech is two trees in one. When it was small, a beech sapling was grafted onto the established roots of another tree to make it grow larger and faster, and the join can still be seen on the trunk. It is one of many ornamental trees planted at Rufford Abbey for the formal gardens laid out there, and is thought to be about 90 years old. Its trunk has gone hollow, so after an inspection Nottinghamshire County Council put a fence round it to keep people clear of falling branches.",
+      "how_to_recognise": "On a lawn at Rufford Abbey: a broad, round-crowned beech with fine, feathery foliage above a short, dark, knobbly trunk, inside a ring of wooden picket fencing with a green council sign.",
+      "access": "In Rufford Abbey Country Park, free to walk in. The tree is fenced off and seen from the lawn around the fence.",
+      "verified_sources": [
+        "Sign at the tree by Nottinghamshire County Council, photographed by a reader in November 2026 (sighting 0bff303a): a veteran cut-leaved European beech, two trees in one, a beech sapling grafted onto the roots of another tree; trunk hollow, fenced after a tree inspection; one of many ornamental trees planted at Rufford Abbey as part of its formal garden layouts; thought to be around 90 years old."
+      ],
+      "found_by_reader": {
+        "sighting_id": "0bff303a-bf54-4c6b-b25f-903fe0399975",
+        "date": "2027-01-01"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0bff303a-bf54-4c6b-b25f-903fe0399975",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The photograph's own location; the pin marks where a reader stood to photograph this tree, a few metres outside its fence."
+      },
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 0bff303a-bf54-4c6b-b25f-903fe0399975) as 'European Beech in Edwinstowe', species 'European Beech', age '90+', with two photographs; location from the photograph itself (location_kind photo). Photograph viewed: the whole beech in autumn colour, its round feathery crown glowing orange in low sun over a short, dark, knobbly trunk, inside a ring of wooden picket fencing on a mown lawn, blue sky, daylight, colour. The second photograph is the sign. Nottinghamshire County Council sign at the fence: 'What's Happening Here? Following a tree inspection we have installed a fence around this veteran tree, a Cut Leaved European Beech, in order to keep visitors safe from the danger of falling branches. The trunk has become hollow. This fern-like tree is actually two trees in one! When it was a lot smaller, a beech sapling was grafted onto the established roots of another tree. This was to help it to grow larger and more vigorously. If you look carefully you may be able to see the join. This is one of many ornamental trees planted at Rufford Abbey, as part of its many different formal garden layouts. The tree is thought to be around 90 years old.' The sign names its maker, so age and story are plain fact. No register entry within 100 m (corroborate.py). Rufford Abbey lies about 3 km south of Edwinstowe; filed under Edwinstowe, where the reader named it and where we already map the Major Oak.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/edw_002-two-in-one-beech-of-rufford-abbey.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_d49db74dd1cc77fdfaa26261",
+        "sighting_id": "0bff303a-bf54-4c6b-b25f-903fe0399975",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the whole beech in autumn colour, its round feathery crown glowing orange in low sun over a short, dark, knobbly trunk, inside a ring of wooden picket fencing on a mown lawn, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/edw_002-the-two-in-one-beech-of-rufford-abbey-0bff303a-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_d49db74dd1cc77fdfaa26261",
+          "sighting_id": "0bff303a-bf54-4c6b-b25f-903fe0399975-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
     }
   ],
   "question_meta": "The oldest tree near Edwinstowe is the Major Oak in Sherwood Forest, thought to be 800 to 1,200 years old and dead since June 2026.",
