@@ -6349,6 +6349,22 @@
       "place_name": "Chicago",
       "date": "2026-12-26",
       "note": "catch-up 2026-11-22: badge given without the mail"
+    },
+    {
+      "row": null,
+      "user_id": "p_340629d569ebae7a883bc2a5",
+      "place_slug": "tacoma",
+      "place_name": "Tacoma",
+      "date": "2027-01-01",
+      "note": "catch-up 2026-11-22: badge given without the mail"
+    },
+    {
+      "row": null,
+      "user_id": "p_4742ea3ce47e72678734a89c",
+      "place_slug": "kilmacanogue",
+      "place_name": "Kilmacanogue",
+      "date": "2027-01-01",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
@@ -8965,6 +8981,31 @@
           "chi_066"
         ]
       }
+    },
+    "tacoma": {
+      "trees": [
+        "tac_001",
+        "tac_002",
+        "tac_003",
+        "tac_004",
+        "tac_005",
+        "tac_006",
+        "tac_007",
+        "tac_008",
+        "tac_009",
+        "tac_010",
+        "tac_011",
+        "tac_012"
+      ],
+      "since": "2027-01-01",
+      "mailed": []
+    },
+    "kilmacanogue": {
+      "trees": [
+        "kmg_001"
+      ],
+      "since": "2027-01-01",
+      "mailed": []
     }
   },
   "keep_ask": [
