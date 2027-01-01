@@ -28401,6 +28401,68 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "rome/rom_037"
+  },
+  {
+   "sighting_id": "9fa94bfc-15d5-4dc0-a71b-c130aa5f9b81",
+   "user_id": "p_8f65453258e98b1e1ec52a36",
+   "mine": false,
+   "name": "Moreton Bay Fig a Cartagena",
+   "unsure_among": null,
+   "species": "Moreton Bay Fig",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 37.6018713,
+   "longitude": -0.9840379,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_8f65453258e98b1e1ec52a36/9FA94BFC-15D5-4DC0-A71B-C130AA5F9B81.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 1015,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
+  },
+  {
+   "sighting_id": "c24efe40-b843-43b4-aff5-c66a51d5739a",
+   "user_id": "p_8f65453258e98b1e1ec52a36",
+   "mine": false,
+   "name": "Un albero a Cartagena",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 37.6018757,
+   "longitude": -0.9840207,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_8f65453258e98b1e1ec52a36/C24EFE40-B843-43B4-AFF5-C66A51D5739A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 1016,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
