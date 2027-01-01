@@ -25,7 +25,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **The judge starts two minutes after a tree is sent, not ten** (reader-judge.yml). On a busy day it starts more often, which costs more tokens. Revert: `sleep 600`.
 - **The browser check before every deploy runs in three Chromes that share the list**: 182 seconds in a trial build, where it was 460 to 480. All 61 checks still run, each once (test_pagecheck_split.py, run by qa). On the Mac Chrome hung for minutes on closing after the last check, so each share ends its own Chrome once its verdict is in; a share stuck for 12 minutes prints where and is red.
 - **Small copies of photographs are kept between deploys**: 23 seconds where it was 176. All 7,420 were made again every time. They are stored under the hash of their photograph, so a replaced photograph never keeps its old copy.
-- **Still to do:** read the real time from sent to live once readers have sent trees under the new setup.
+- **Measured on the first tree sent afterwards** (the Glencormac yew, 19:33 UTC): live 20 minutes later. Its site update took 10 minutes, with nothing ahead of it in the queue.
 
 ## 2027-01-01 reader judge: nothing new to judge, the Poole pine's note read
 
