@@ -683,6 +683,24 @@
     "species": "European Yew"
    }
   },
+  "11e061ca-7205-4f19-827e-6a15b49fab88": {
+   "seen_at": "2027-01-01T18:16:52",
+   "tree": "asolo/aso_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.797509,
+    "lng": 11.91836,
+    "months": [
+     1,
+     1,
+     1
+    ],
+    "name": "Sweet Chestnut",
+    "note": "ad2bac43c064ea29",
+    "species": "Sweet Chestnut"
+   }
+  },
   "1215c9ad-3b03-438c-a3c4-74f631633f9a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "cannock-chase/cnk_004",
@@ -8367,6 +8385,22 @@
     "name": "A tree in Avcılar",
     "note": "146a732205b87bc7",
     "species": null
+   }
+  },
+  "d0c04bd3-760c-476d-9df5-defc889f3060": {
+   "seen_at": "2027-01-01T18:16:52",
+   "tree": "tacoma/tac_012",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.256987,
+    "lng": -122.494104,
+    "months": [
+     1
+    ],
+    "name": "Giant Sequoia in Tacoma",
+    "note": "67abfcefe1bdb60c",
+    "species": "Giant Sequoia"
    }
   },
   "d0dd5049-dceb-42d0-8a34-ab29b3a968af": {

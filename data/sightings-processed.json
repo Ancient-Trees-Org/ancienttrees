@@ -16016,13 +16016,15 @@
    "outcome": "published",
    "date": "2027-01-01",
    "tree_id": "tac_012",
-   "city_slug": "tacoma"
+   "city_slug": "tacoma",
+   "pin_checked": "2027-01-01"
   },
   "11e061ca-7205-4f19-827e-6a15b49fab88": {
    "outcome": "published",
    "date": "2027-01-01",
    "tree_id": "aso_001",
-   "city_slug": "asolo"
+   "city_slug": "asolo",
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
