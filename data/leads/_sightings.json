@@ -28319,6 +28319,84 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "edwinstowe/edw_002"
+  },
+  {
+   "sighting_id": "2174c993-13cc-4287-bf2d-ef911f95dc9e",
+   "user_id": "p_5c45546e169ec2b7d5dff150",
+   "mine": false,
+   "name": "Stone Pine in Rome",
+   "unsure_among": null,
+   "species": "Stone Pine",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.9144885153546,
+   "longitude": 12.4821931518737,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_5c45546e169ec2b7d5dff150/2174C993-13CC-4287-BF2D-EF911F95DC9E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 92,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 92 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 41.915211,
+      "lng": 12.482731,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Leccio",
+      "species": "Quercus ilex L.",
+      "girth_cm": 430.0,
+      "height_m": 20.0,
+      "distance_m": 91.9
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
+  },
+  {
+   "sighting_id": "5951acb4-b0db-44ad-a531-cb3c2370d8ec",
+   "user_id": "p_5c45546e169ec2b7d5dff150",
+   "mine": false,
+   "name": "Cork Oak in Rome",
+   "unsure_among": null,
+   "species": "Cork Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 41.9142144832165,
+   "longitude": 12.4834079574878,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_5c45546e169ec2b7d5dff150/5951ACB4-B0DB-44AD-A531-CB3C2370D8EC.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/5951acb4-b0db-44ad-a531-cb3c2370d8ec-extra-1.jpg"
+   ],
+   "extra_months": [
+    1
+   ],
+   "nearest_published_m": 91,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
