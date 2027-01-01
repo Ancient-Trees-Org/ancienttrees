@@ -28771,6 +28771,41 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "barga/bga_001"
+  },
+  {
+   "sighting_id": "6a6ed9b6-1905-452d-b937-abfe91c317b7",
+   "user_id": "p_6fea4fa3bdfaee22c7def765",
+   "mine": false,
+   "name": "Moreton Bay Fig",
+   "unsure_among": null,
+   "species": "Moreton Bay Fig",
+   "age": "110",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 33.3715131793505,
+   "longitude": -117.253949283288,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 3,
+   "photo": "p_6fea4fa3bdfaee22c7def765/6A6ED9B6-1905-452D-B937-ABFE91C317B7.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/6a6ed9b6-1905-452d-b937-abfe91c317b7-extra-1.jpg"
+   ],
+   "extra_months": [
+    3
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }
