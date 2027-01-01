@@ -5365,6 +5365,24 @@
     "species": "Earpod Tree"
    }
   },
+  "90019786-202d-4c8c-bb9d-e242930ead03": {
+   "seen_at": "2027-01-01T12:54:08",
+   "tree": "villanova-pennsylvania/vlv_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 40.042286,
+    "lng": -75.33911,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "The Southern Catalpa in Stoneleigh Garden",
+    "note": "3888630b06f0ba0d",
+    "species": "Southern Catalpa"
+   }
+  },
   "9135a485-9170-4fef-9cae-c1e3a92eef6d": {
    "seen_at": "2026-12-25T08:11:21",
    "tree": "adelaide/ads_014",

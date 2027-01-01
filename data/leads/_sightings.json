@@ -28282,6 +28282,41 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "villanova-pennsylvania/vlv_001"
+  },
+  {
+   "sighting_id": "0bff303a-bf54-4c6b-b25f-903fe0399975",
+   "user_id": "p_d49db74dd1cc77fdfaa26261",
+   "mine": false,
+   "name": "European Beech in Edwinstowe",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": "90+",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "2 Trees in one",
+   "latitude": 53.1763387,
+   "longitude": -1.03488489972222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 11,
+   "photo": "p_d49db74dd1cc77fdfaa26261/0BFF303A-BF54-4C6B-B25F-903FE0399975.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/0bff303a-bf54-4c6b-b25f-903fe0399975-extra-1.jpg"
+   ],
+   "extra_months": [
+    11
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-01"
   }
  ]
 }

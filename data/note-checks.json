@@ -1681,6 +1681,16 @@
    "outcome": "holds",
    "what": "no doubt in it: dead twigs removed from the trunk, not a dead tree; the clean trunk now tells it apart in the recognition line",
    "closed": "2027-01-01"
+  },
+  "p_3bb2d9b77f839015a3f92de9|vlv_001": {
+   "tree_id": "vlv_001",
+   "city": "villanova-pennsylvania",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2027-01-01T12:52:03.293879+00:00",
+   "flagged": "2027-01-01T12:54:05",
+   "status": "open"
   }
  }
 }
