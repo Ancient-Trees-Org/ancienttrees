@@ -1,6 +1,22 @@
 {
  "_note": "Per sighting id, the tree a reader's own sighting became and the values we last took in from it (scripts/reader_edits.py, Hidde 2026-11-30). The app feed carries them as `seen`; a difference is an edit waiting for the reader judge. The note is a hash only.",
  "seen": {
+  "0050a02e-29f8-4dba-a3d9-607f23c97ca6": {
+   "seen_at": "2027-01-01T22:39:13",
+   "tree": "montevideo/mvd_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -34.860168,
+    "lng": -56.206092,
+    "months": [
+     1
+    ],
+    "name": "Cedar of Lebanon in Montevidéu",
+    "note": "55c1811cd021dc73",
+    "species": "Cedar of Lebanon"
+   }
+  },
   "00b36e53-2bb4-4e42-99f4-17f55656a391": {
    "seen_at": "2026-12-02T07:51:51",
    "tree": "tauranga/tgr_001",
