@@ -5573,6 +5573,21 @@
         "The Yew near the Laguna Negra"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_a08f4af5b4315b49066afc94",
+      "place_slug": "copenhagen",
+      "place_name": "Copenhagen",
+      "date": "2027-01-01",
+      "trees": [
+        "The Twin-Stemmed Tulip Tree of Øregårdsparken",
+        "The Lone Plane of Vestre Kirkegård",
+        "The Broad Oak of Vestre Kirkegård",
+        "The Black Walnut of Vestre Kirkegård",
+        "The Tall Oak of Vestre Kirkegård",
+        "The Pair at the Edge of the Wood"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -6334,13 +6349,16 @@
             "cop_064"
           ],
           "to": "mail:Hans Erik Lund"
+        },
+        {
+          "date": "2027-01-01",
+          "trees": [
+            "cop_065"
+          ],
+          "to": "mail:Hans Erik Lund"
         }
       ],
-      "owed": {
-        "mail:Hans Erik Lund": [
-          "cop_065"
-        ]
-      }
+      "owed": {}
     },
     "florence": {
       "trees": [
@@ -6797,13 +6815,16 @@
             "par_081"
           ],
           "to": "p_cdc28055a82c5ea92ef49afc"
+        },
+        {
+          "date": "2027-01-01",
+          "trees": [
+            "par_082"
+          ],
+          "to": "p_cdc28055a82c5ea92ef49afc"
         }
       ],
-      "owed": {
-        "p_cdc28055a82c5ea92ef49afc": [
-          "par_082"
-        ]
-      }
+      "owed": {}
     },
     "new-orleans": {
       "trees": [
@@ -7267,13 +7288,16 @@
             "ads_013"
           ],
           "to": "p_4c6d780bd118980f5c6e58c6"
+        },
+        {
+          "date": "2027-01-01",
+          "trees": [
+            "ads_014"
+          ],
+          "to": "p_4c6d780bd118980f5c6e58c6"
         }
       ],
-      "owed": {
-        "p_4c6d780bd118980f5c6e58c6": [
-          "ads_014"
-        ]
-      }
+      "owed": {}
     },
     "willistown": {
       "trees": [
@@ -7479,13 +7503,16 @@
           "trees": [
             "bne_023"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "trees": [
+            "bne_024"
+          ],
+          "to": "p_48cd024c76fcb12fe2d458cc"
         }
       ],
-      "owed": {
-        "p_48cd024c76fcb12fe2d458cc": [
-          "bne_024"
-        ]
-      }
+      "owed": {}
     },
     "inistioge": {
       "trees": [
