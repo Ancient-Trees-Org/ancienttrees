@@ -39,10 +39,12 @@ google-chrome), else Playwright's own Chromium if one is installed.
 Exit 0 when every page ran, 1 when one did not, 2 when no browser could start.
 """
 import argparse
+import faulthandler
 import functools
 import hashlib
 import os
 import re
+import signal
 import subprocess
 import sys
 import tempfile
@@ -1342,6 +1344,9 @@ def walk_open_in_app(browser, base):
 # added to. A check that is not behind turn() simply runs in every copy.
 # scripts/test_pagecheck_split.py proves that none is dropped.
 CLAIMS = None
+# One Chrome did it all in under eight minutes, so a share that takes twelve is
+# stuck: it then prints the line it is stuck on and the check is red.
+STUCK_S = 12 * 60
 
 
 def turn(*what):
@@ -1578,7 +1583,18 @@ def run(base, only_walk=False):
         if not only_walk:
             browser = run_pages(browser, pw, base, failures)
         browser = run_walk(browser, pw, base, failures)
+        if CLAIMS:
+            # The verdict is in. Chrome can take eight minutes to close after
+            # this many pages (2027-01-01, three of three on the Mac), so a
+            # share does not wait for it: run_at_once() ends what is left.
+            code = verdict(base, failures)
+            sys.stdout.flush()
+            os._exit(code)
         browser.close()
+    return verdict(base, failures)
+
+
+def verdict(base, failures):
     if failures:
         print("\npagecheck: %d failure(s) on %s:" % (len(failures), base))
         for path, label, width, what in failures:
@@ -1595,13 +1611,19 @@ def run_at_once(base, only_walk, n):
     """n copies of this script, each with its own Chrome, sharing one list.
     Red when any of them is red or dies."""
     with tempfile.TemporaryDirectory(prefix="pagecheck-") as claims:
-        cmd = [sys.executable, os.path.abspath(__file__), "--base", base, "--claims", claims]
+        cmd = [sys.executable, "-u", os.path.abspath(__file__), "--base", base, "--claims", claims]
         if only_walk:
             cmd.append("--walk")
         began = time.time()
         logs = [tempfile.TemporaryFile("w+", encoding="utf-8") for _ in range(n)]
-        copies = [subprocess.Popen(cmd, stdout=f, stderr=subprocess.STDOUT) for f in logs]
-        codes = [c.wait() for c in copies]
+        copies = [subprocess.Popen(cmd, stdout=f, stderr=subprocess.STDOUT, start_new_session=True) for f in logs]
+        codes = []
+        for c in copies:
+            codes.append(c.wait())
+            try:
+                os.killpg(c.pid, signal.SIGKILL)    # its own Chrome, in its own group
+            except (ProcessLookupError, PermissionError):
+                pass
         for i, f in enumerate(logs, 1):
             f.seek(0)
             print("Chrome %d of %d, exit %d\n%s" % (i, n, codes[i - 1], f.read()))
@@ -1623,6 +1645,8 @@ def main():
     ap.add_argument("--claims", help=argparse.SUPPRESS)
     a = ap.parse_args()
     CLAIMS = a.claims
+    if CLAIMS:
+        faulthandler.dump_traceback_later(STUCK_S, exit=True)
 
     def go(base):
         return run_at_once(base, a.walk, a.at_once) if a.at_once > 1 else run(base, a.walk)
