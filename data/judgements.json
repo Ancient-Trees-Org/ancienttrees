@@ -46,6 +46,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a97f7acb-0067-4516-9bba-d83a0353f377",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "The Blue Gum of the Sensory Garden",
+   "city": "Ballarat",
+   "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+   "photo": "out/sightings/a97f7acb-0067-4516-9bba-d83a0353f377.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tasmanian Blue Gum (Eucalyptus globulus)"
+   },
+   "verdict": "publish",
+   "reason": "Sharp daylight photograph of the great multi-limbed gum with bark peeling in strips among exotic conifers, as the recognition line says; species fits; leads the page, which had no photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: the Ballarat Blue Gum has its first photograph, a reader's
+
+- **The Blue Gum of the Sensory Garden (ballarat/blx_008) now has a photograph for the first time. A reader sent it through the app on 2026-12-31 (sighting a97f7acb).** It is a sharp daylight shot of the huge trunk dividing into pale limbs, with bark peeling off in strips, among the garden's exotic conifers. That fits the species and the recognition line. It leads because the page had no photograph, so there was nothing to lay it beside. The pin did not move: the app sent back our own pin (0 m, no location kind). There is no `season_seen`, because the tree is evergreen.
+- The first publish call ran without `--send`, which left out two steps: writing the status back to Supabase and queueing the photo-live mail. Both were done afterwards with the script's own `mark_status()` and `queue_mail()`. The mail goes after the deploy, as usual.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits, new notes, feedback, tips, mailed photos or readers' words. The 12 `lead` rows in _sightings.json are still our own account's (`mine`). `reader_backlog.py --unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2027-01-01 reader judge: Ireland's tallest tree shows a visitor's 2024 height and how to find the trunk
 
 - **The Tallest Tree in Ireland, Powerscourt (enniskerry/enk_001): the story now gives a visitor's 2024 re-measurement, 59.3 m after storm damage, beside the estate's 61.5 m (suggested edit 1000264, closed `changed`).** The sender is not an ambassador, so the edit was read as a correction. No published 2024 figure turned up, so `height_m` stays at the estate's number and the new figure is given as the visitor's. The FAQ answer says the same. "No newer measurement is known" came out of the story because it is no longer true. A search summary mentions an Irish Forestry table giving 60.1 m for 2016, but the journal's PDF returned 401, so it is not used.

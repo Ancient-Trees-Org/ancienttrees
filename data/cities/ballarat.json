@@ -366,10 +366,17 @@
       "curation_status": "flagged",
       "verify_notes": "Trust 1982: about 120 years. Girth is given as 7.3, 9.4 and 14.7 m in 1982, 2003 and 2011, clearly at different heights, so none is used. 'Baron von Mueller is believed to have planted the seedling' (Trust). Alive on iNaturalist 2025-06-28. Aerial image of October 2022 looked at on 2026-12-29.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/blx_008-the-blue-gum-of-the-sensory-garden.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 720,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_c29c617c4c8fd12cb81e6f3b",
+        "sighting_id": "a97f7acb-0067-4516-9bba-d83a0353f377",
+        "note": "Photographed by a reader and sent through the app (2026-12-31); a viewing pass approved it on 2027-01-01: A sharp daylight photograph of a massive gum trunk splitting into several pale, smooth limbs, with bark peeling off in long strips, conifers and garden beds behind. The page has no photograph yet, so this one leads. Species seen: smooth pale blue-grey limbs with long ribbons of shed bark over a rough grey base, narrow sickle eucalypt leaves: a eucalyptus, fits Tasmanian Blue Gum. Fits the description: a very large multi-limbed gum standing among exotic conifers and shrubs in a garden, bark hanging off in strips, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {

@@ -1,54 +1,5 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2027-01-01",
- "queue": [
-  {
-   "sighting_id": "a97f7acb-0067-4516-9bba-d83a0353f377",
-   "user_id": "p_c29c617c4c8fd12cb81e6f3b",
-   "tree_id": "blx_008",
-   "city_slug": "ballarat",
-   "city": "Ballarat",
-   "tree_name": "The Blue Gum of the Sensory Garden",
-   "match": "app",
-   "distance_m": 0,
-   "mine": false,
-   "location_kind": null,
-   "current_photo": "none",
-   "current_source": null,
-   "tree_species": "Tasmanian Blue Gum (Eucalyptus globulus)",
-   "recognise": "You can recognise it as the great gum among the foreign trees, with bark hanging off in strips. It stands on the west side of the gardens, by the Sensory Garden.",
-   "tree_girth_cm": null,
-   "tree_height_m": 33,
-   "story": "This gum stands almost alone among oaks, elms and conifers from the other side of the world. It is believed to have come as a seedling from Ferdinand von Mueller, the botanist who sent young trees to public gardens all over Victoria. It is 33 metres tall and thirty metres wide.",
-   "name": "The Blue Gum of the Sensory Garden",
-   "species": null,
-   "girth_cm": null,
-   "girth_hugs": null,
-   "note": "",
-   "taken_at": "2026-12-31",
-   "photo_path": "p_c29c617c4c8fd12cb81e6f3b/A97F7ACB-0067-4516-9BBA-D83A0353F377.jpg",
-   "long_edge": 1600,
-   "age": null,
-   "sign_path": null,
-   "sign_file": null,
-   "extra_files": [],
-   "extra_months": null,
-   "latitude": -37.548899,
-   "longitude": 143.820698,
-   "file": "out/sightings/a97f7acb-0067-4516-9bba-d83a0353f377.jpg",
-   "light": {
-    "verdict": "WEAK: usable, but the light is working against it",
-    "brightness": 110.4,
-    "contrast": 30.7,
-    "colour": 0.14,
-    "blown": 0.01,
-    "dark": 0.0,
-    "subject": 109.2,
-    "subject_colour": 0.14
-   },
-   "vouched": null,
-   "rank": 0,
-   "worth": "closes a gap: this tree has no photograph at all"
-  }
- ]
+ "queue": []
 }

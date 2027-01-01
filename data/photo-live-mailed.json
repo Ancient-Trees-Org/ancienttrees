@@ -5216,7 +5216,17 @@
   },
   "p_c29c617c4c8fd12cb81e6f3b": {
    "last": "2026-12-20",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "a97f7acb-0067-4516-9bba-d83a0353f377",
+     "tree_id": "blx_008",
+     "tree_name": "The Blue Gum of the Sensory Garden",
+     "city": "Ballarat",
+     "city_slug": "ballarat",
+     "display_name": null,
+     "live": "2027-01-01"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "1cc034c2-de52-4530-b2fe-da80877e39f9",
