@@ -2,7 +2,7 @@
   "city": "Cartagena",
   "country": "Spain",
   "status": "needs_curation",
-  "intro": "Cartagena is a naval port on the south coast of Spain, founded by the Carthaginians more than two thousand years ago. It also has a tree named after it. The Cartagena cypress is a North African conifer, and the dry hills east of the city are the only place on the European mainland where it grows wild. A tall planted one stands in the city itself. West of town, the hamlet of Galifa has a great carob.",
+  "intro": "Cartagena is a naval port on the south coast of Spain, founded by the Carthaginians more than two thousand years ago. It also has a tree named after it. The Cartagena cypress is a North African conifer, and the dry hills east of the city are the only place on the European mainland where it grows wild. A tall planted one stands in the city itself, and two great figs shade the old town's Plaza de San Francisco. West of town, the hamlet of Galifa has a great carob.",
   "meta_description": "The Cartagena Cypress of the Nursery in Cartagena, Spain: 1.75 metres round, with its place on the map and how to find it.",
   "question_meta": "The Cartagena Cypress of the Nursery in Cartagena, Spain: 1.75 metres round, with its place on the map and how to find it.",
   "question_answer": "The tree to see first in Cartagena is the Cartagena Cypress of the Nursery, 1.75 metres round.",
@@ -95,6 +95,77 @@
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
       },
       "verify_notes": "Annex I row 298, \"Sabina del Vivero\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "ctv_003",
+      "name": "The Figs of Plaza de San Francisco",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "under 100 years",
+      "age_basis": "derived",
+      "age_min": null,
+      "age_max": 99,
+      "location": {
+        "address": "Plaza de San Francisco, Casco Antiguo, 30201 Cartagena",
+        "latitude": 37.6018757,
+        "longitude": -0.9840207,
+        "neighbourhood": "Casco Antiguo"
+      },
+      "story": "When the statue of the actor Isidoro Máiquez was unveiled in the Plaza de San Francisco in 1927, these figs were not there yet: photographs of that day show the square without them. In less than a century they have grown into the largest trees of the square.\n\nThe square itself dates from 1844, laid out where the Franciscan convent stood. One pine older than the figs still stands at the corner towards Calle Campos, lost among their branches.",
+      "how_to_recognise": "Two huge figs under one shared dome of glossy leaves in the middle of the square, their fluted grey trunks either side of the bronze statue of Isidoro Máiquez.",
+      "access": "Free, in a public square in the old town, open at all hours.",
+      "verified_sources": [
+        "https://www.turismoregiondemurcia.es/en/interesting_place/san-francisco-square-7964/ (Región de Murcia tourism: the square built in 1844 on the site of the Convent of San Francisco; statue of Isidoro Máiquez 1927; its large ficus trees did not yet exist at the inauguration; one pine remains on the corner towards Campos street)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "c24efe40-b843-43b4-aff5-c66a51d5739a",
+        "date": "2027-01-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c24efe40-b843-43b4-aff5-c66a51d5739a",
+        "moved_m": 0,
+        "date": "2027-01-01",
+        "note": "The pin marks where a reader stood to photograph these trees; the photograph was checked to show them."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by one reader through the app as two sightings on one visit (c24efe40-b843-43b4-aff5-c66a51d5739a 'Un albero a Cartagena', no species; 9fa94bfc-15d5-4dc0-a71b-c130aa5f9b81 'Moreton Bay Fig a Cartagena'), no age or girth, both located by the phone's own fix (location_kind device), 2 m apart. OpenStreetMap reverse lookup puts the fix in the Plaza de San Francisco. corroborate.py: no register entry or encyclopaedia article within reach; not in Annex I of Murcia's Ley 14/2016. Species: broad, glossy oval leaves with rusty-brown undersides, buttressed fluted trunks and aerial roots, as the reader named it. Age: the regional tourism page says the figs did not yet exist at the 1927 inauguration of the Máiquez statue, hence under 100 years (derived). Photographs viewed: lead two great evergreen figs side by side under one wide dome of glossy leaves, their fluted, buttressed trunks either side of a bronze statue on a stone plinth, the square's paving and old-town houses behind, low winter sun, colour. Second: the same figs from the other side of the square: one wide crown over a cluster of grey, ribbed trunks and aerial roots, rusty-brown leaf undersides, house fronts behind, a Christmas poinsettia display and two small figures at the right edge, daylight, colour. Live under the closed list: spectacle in its setting.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ctv_003-figs-of-plaza-de-san-francisco.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "source": "contributor",
+        "contributor_user_id": "p_8f65453258e98b1e1ec52a36",
+        "sighting_id": "c24efe40-b843-43b4-aff5-c66a51d5739a",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: two great evergreen figs side by side under one wide dome of glossy leaves, their fluted, buttressed trunks either side of a bronze statue on a stone plinth, the square's paving and old-town houses behind, low winter sun, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ctv_003-figs-of-plaza-de-san-francisco-9fa94bfc.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date",
+          "source": "contributor",
+          "contributor_user_id": "p_8f65453258e98b1e1ec52a36",
+          "sighting_id": "9fa94bfc-15d5-4dc0-a71b-c130aa5f9b81",
+          "people_shown": false,
+          "sign_subject": false,
+          "tree_small": false,
+          "note": "Photographed by a reader and sent through the app (2027-01-01); viewed and approved on 2027-01-01: the same figs from the other side of the square: one wide crown over a cluster of grey, ribbed trunks and aerial roots, rusty-brown leaf undersides, house fronts behind, a Christmas poinsettia display and two small figures at the right edge, daylight, colour. Same reader, same visit as the lead; the two figs and their trunk cluster match. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        }
+      ]
     }
   ]
 }

@@ -28429,9 +28429,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the same figs from the other side of the square: one wide crown over a cluster of grey, ribbed trunks and aerial roots, rusty-brown leaf undersides, house fronts behind, a Christmas poinsettia display and two small figures at the right edge, daylight, colour. Live as cartagena-spain/ctv_003 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "cartagena-spain/ctv_003"
   },
   {
    "sighting_id": "c24efe40-b843-43b4-aff5-c66a51d5739a",
@@ -28460,9 +28462,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: two great evergreen figs side by side under one wide dome of glossy leaves, their fluted, buttressed trunks either side of a bronze statue on a stone plinth, the square's paving and old-town houses behind, low winter sun, colour. Live as cartagena-spain/ctv_003 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "cartagena-spain/ctv_003"
   }
  ]
 }

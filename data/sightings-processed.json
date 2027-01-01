@@ -15915,12 +15915,24 @@
    "pin_checked": "2027-01-01"
   },
   "9fa94bfc-15d5-4dc0-a71b-c130aa5f9b81": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2027-01-01"
   },
   "c24efe40-b843-43b4-aff5-c66a51d5739a": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2027-01-01"
+  },
+  "cb44424c-69a4-4c7f-b321-cca505babe73": {
+   "outcome": "added",
+   "date": "2027-01-01",
+   "tree_id": "rom_002",
+   "city_slug": "rome",
+   "file": "rom_002-adonis-cb44424c.jpg",
+   "reason": "The park board of the Valle dei Platani in the foreground, a big old oriental plane behind it in winter sun. The board fills the lower half, so it goes in the gallery behind the lead. The same reader's grove photograph of the valley is already in the gallery. Species seen: bare spreading crown, pale",
+   "lat": 41.916309762981,
+   "lon": 12.4874204296915,
+   "extras": 0,
+   "pin_checked": "2027-01-01"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

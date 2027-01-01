@@ -455,6 +455,81 @@
    "agreed": null
   },
   {
+   "id": "sight:cb44424c-69a4-4c7f-b321-cca505babe73",
+   "seen": "2027-01-01",
+   "kind": "photo of a tree we map",
+   "tree": "Adonis",
+   "city": "Rome",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/cb44424c-69a4-4c7f-b321-cca505babe73.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 111,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "The Valle dei Platani board in front of a big old plane: in Adonis's gallery behind the lead (sign in frame, trunk cannot be matched to the night lead, nothing against it); board text copied into verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:9fa94bfc-15d5-4dc0-a71b-c130aa5f9b81",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Moreton Bay Fig a Cartagena",
+   "city": null,
+   "species": "Moreton Bay Fig",
+   "photo": "p_8f65453258e98b1e1ec52a36/9FA94BFC-15D5-4DC0-A71B-C130AA5F9B81.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig"
+   },
+   "verdict": "publish",
+   "reason": "The same figs from the other side of the square, same reader, same visit: in the gallery of cartagena-spain/ctv_003.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c24efe40-b843-43b4-aff5-c66a51d5739a",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Un albero a Cartagena",
+   "city": null,
+   "species": null,
+   "photo": "p_8f65453258e98b1e1ec52a36/C24EFE40-B843-43B4-AFF5-C66A51D5739A.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Two great figs either side of the Maiquez statue in Plaza de San Francisco, Cartagena, phone GPS fix, daylight: spectacle in its setting. Live as cartagena-spain/ctv_003, this photo leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

@@ -5777,6 +5777,15 @@
      "city_slug": "rome",
      "display_name": null,
      "live": "2027-01-01"
+    },
+    {
+     "sighting_id": "cb44424c-69a4-4c7f-b321-cca505babe73",
+     "tree_id": "rom_002",
+     "tree_name": "Adonis",
+     "city": "Rome",
+     "city_slug": "rome",
+     "display_name": null,
+     "live": "2027-01-01"
     }
    ],
    "sent": [
