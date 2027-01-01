@@ -3,7 +3,7 @@
   "country": "United States",
   "status": "needs_curation",
   "intro": "Tacoma's oldest mapped tree is the Mountaineer Tree, a Douglas fir on Point Defiance's Big Tree Trail that the city's register says has been growing since the 1500s and stands over 200 feet. In Wright Park eight heritage trees from far away share one lawn: a red oak planted for Theodore Roosevelt's 1903 visit, a giant sequoia from 1939, a European and an American chestnut 25 metres apart, and a rock elm. An American elm stands at UW Tacoma, and a visitor added a bigleaf maple in west Tacoma.",
-  "meta_description": "Eleven Tacoma trees: the 1500s Mountaineer fir, Roosevelt's 1903 oak and two chestnuts in Wright Park, an elm at UW Tacoma, a bigleaf maple.",
+  "meta_description": "Twelve Tacoma trees: the 1500s Mountaineer fir, Roosevelt's 1903 oak, two Wright Park chestnuts and the giant sequoia of Jefferson Park.",
   "question_meta": "The Mountaineer Tree, a Douglas fir growing since the 1500s, is Tacoma's oldest mapped tree. Free, on Point Defiance's Big Tree Trail.",
   "question_answer": "The oldest tree mapped in Tacoma is the Mountaineer Tree, a Douglas fir on the Big Tree Trail in Point Defiance Park that the city's Heritage Tree register says has been growing since the 1500s, roughly 400 to 500 years. For a walk past several old trees at once, go to Wright Park, where eight heritage trees stand within a few minutes of each other.",
   "question_context": "Tacoma's trees on this page sit in four places, all free to visit. The oldest is the Mountaineer Tree in Point Defiance Park, a Douglas fir more than 200 feet tall with a trunk about 7.3 metres round, named in 1949 by the Tacoma branch of The Mountaineers. It stands on the Big Tree Trail, dedicated in 1955. A local arborist has reported a bigger, unnamed fir elsewhere in the park.\n\nWright Park, in the Stadium District, holds the other eight within a short walk. The Roosevelt oak dates from 1903 and the giant sequoia from 1939; the tulip tree and the rock elm went in somewhere between the late 1800s and the early 1900s; the sugar maple, the pedunculate oak and the two chestnuts have no recorded planting date. The park labels more than 400 trees with Metro Parks signs; use them, since every pin there is approximate, from the city register's map.\n\nThe tenth is an American elm on the Tacoma Avenue South frontage of UW Tacoma, which the register suggests could be 150 years old or more. The eleventh, a bigleaf maple a visitor sent us, stands on a street verge in west Tacoma.",
@@ -480,6 +480,51 @@
         "taken_month": 9,
         "taken_month_basis": "the photograph's own date",
         "season_seen": "green"
+      }
+    },
+    {
+      "id": "tac_012",
+      "name": "The Jefferson Park Giant Sequoia",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "location": {
+        "address": "Jefferson Park, 801 N Mason Ave, Tacoma, Washington",
+        "latitude": 47.2569872155708,
+        "longitude": -122.494103637417,
+        "neighbourhood": "North End"
+      },
+      "story": "Tacoma's Heritage Tree register gives this giant sequoia in Jefferson Park a trunk 147 inches across at chest height, about 3.7 metres, nearly twice the 83 inches of the Wright Park sequoia on the same list. Its base flares out over the lawn in great ribbed buttresses under a crown that still comes down almost to the ground.",
+      "how_to_recognise": "On the park lawn: a giant sequoia whose red-brown trunk flares enormously at the foot, on a circle of bark mulch, under a dense cone of foliage that hangs down nearly to the grass.",
+      "access": "Free, in a public city park.",
+      "verified_sources": [
+        "https://cityoftacoma.org/heritagetree (City of Tacoma Heritage Tree register, Urban Forestry: giant sequoia, Jefferson Park, DBH 147 in; giant sequoia, Wright Park, DBH 83 in)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "d0c04bd3-760c-476d-9df5-defc889f3060",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d0c04bd3-760c-476d-9df5-defc889f3060",
+        "date": "2027-01-01",
+        "note": "Where the reader put the tree on the map in the app."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting d0c04bd3-760c-476d-9df5-defc889f3060), named 'Giant Sequoia in Tacoma', species 'Giant Sequoia', age 'None', pin placed by hand (location_kind placed). Photograph viewed: the whole giant sequoia on a park lawn, its huge flared red-brown trunk on a bed of bark mulch under a dense conical crown that fills the frame, the corner of a parked car at the left edge, overcast daylight, colour. Published under the closed list for a reader's tree. The reader's note reads as text copied from a website (a record claim and a 41 ft 11 in girth); the record claim traces only to monumentaltrees.com and forum posts, so it is not on the page. The note's own coordinate (47.25664, -122.49424) lies about 40 m from the reader's placed pin; the pin is kept and stays approximate.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tac_012-jefferson-park-giant-sequoia.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1080,
+        "height": 1303,
+        "source": "contributor",
+        "contributor_user_id": "p_340629d569ebae7a883bc2a5",
+        "sighting_id": "d0c04bd3-760c-476d-9df5-defc889f3060",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the whole giant sequoia on a park lawn, its huge flared red-brown trunk on a bed of bark mulch under a dense conical crown that fills the frame, the corner of a parked car at the left edge, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

@@ -739,6 +739,62 @@
    "agreed": null
   },
   {
+   "id": "lead:d0c04bd3-760c-476d-9df5-defc889f3060",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Giant Sequoia in Tacoma",
+   "city": null,
+   "species": "Giant Sequoia",
+   "photo": "p_340629d569ebae7a883bc2a5/D0C04BD3-760C-476D-9DF5-DEFC889F3060.jpg",
+   "reader_note": "The giant sequoia at Jefferson Park in Tacoma, Washington is a monumental Sequoiadendron giganteum notable for having one of the largest recorded trunk girths/diameters outside its native California range.\n\nTree Details\n\n• Where to find it: Near N 7th St and N Mason Ave inside the park (coordinates: 47.25664, -122.49424, elevation ~370 ft).\n• Size: Listed at about 120 ft tall with a 41 ft 11 in girth (measured at 4 ft 6 in).\n• Record claim: Recorded as the largest diameter (at breast height) gia",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole giant sequoia in Jefferson Park, flared trunk under a dense crown; on the City of Tacoma Heritage Tree register (DBH 147 in). Live as tacoma/tac_012.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:11e061ca-7205-4f19-827e-6a15b49fab88",
+   "seen": "2027-01-01",
+   "kind": "a tree we do not map",
+   "tree": "Sweet Chestnut",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_18209a2aedd2d7c8430b6a03/11E061CA-7205-4F19-827E-6A15B49FAB88.jpg",
+   "reader_note": "castanea sativa miller",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: an ancient hollow sweet chestnut trunk beside Via Foresto Vecchio with the Citta di Asolo monumental-tree sign; about 300 years by two sources. Live as asolo/aso_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:60feefbc-8458-43ef-9e6f-1d0e164fb394",
    "seen": "2026-12-31",
    "kind": "a tree we do not map",

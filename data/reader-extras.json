@@ -480,6 +480,31 @@
    },
    "tree": "valdemarpils/vld_001"
   },
+  "11e061ca-7205-4f19-827e-6a15b49fab88": {
+   "extras": {
+    "1": {
+     "date": "2027-01-01",
+     "file": "aso_001-el-castagner-of-asolo-11e061ca-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2027-01-01",
+     "file": "aso_001-el-castagner-of-asolo-11e061ca-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    },
+    "2": {
+     "feature": "the hollow trunk split into fluted columns with a mossy limb at its top",
+     "in_new": "the whole trunk, from a step further down the road",
+     "in_old": "the whole trunk in extra 1, the same brown sign at its right"
+    }
+   },
+   "tree": "asolo/aso_001"
+  },
   "1215c9ad-3b03-438c-a3c4-74f631633f9a": {
    "extras": {
     "1": {

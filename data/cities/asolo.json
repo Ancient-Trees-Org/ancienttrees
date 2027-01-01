@@ -1,0 +1,115 @@
+{
+  "city": "Asolo",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Asolo is a small hill town in the province of Treviso, in the Veneto, on the slopes below Monte Grappa, with a medieval fortress above its walled centre. On Via Foresto Vecchio, the road running down from the town, grows a sweet chestnut of about 300 years that locals call El Castagner. Its trunk has split into hollow, twisting columns, and the town has signed it as a monumental tree.",
+  "meta_description": "El Castagner, a sweet chestnut of about 300 years on Via Foresto Vecchio in Asolo, Veneto: what is known and where to find it.",
+  "hero_tree_id": "aso_001",
+  "oldest_tree_id": "aso_001",
+  "question_meta": "The oldest tree we map in Asolo is El Castagner, a sweet chestnut of about 300 years on Via Foresto Vecchio. Where it stands and what is known.",
+  "question_answer": "The oldest tree we map in Asolo is El Castagner, a sweet chestnut of about 300 years on Via Foresto Vecchio, the road down from the town. The town has signed it as a monumental tree.",
+  "question_context": "Asolo is a hill town in the province of Treviso, in the Veneto region of north-east Italy. It sits on the slopes below Monte Grappa, with a medieval fortress, the Rocca, above its walled centre, and the hills around it are old chestnut country. On Via Foresto Vecchio, the road that runs down from the town, grows a sweet chestnut that locals know as El Castagner. A local newspaper's survey of old trees in the Veneto gives it 300 years, and a geocache page beside it says more than 300. The trunk is what people stop for: it has split and hollowed into fluted, twisting columns, the way very old chestnuts do, and younger stems rise out of the old stool into the crown. A brown sign of the Città di Asolo stands beside it, naming it Castanea sativa and marking it as one of the monumental trees of Italy. The tree grows on a bank right next to the road, so it can be seen from the roadside at any time. We do not know its girth. A reader sent us its photographs in January, with the crown bare.",
+  "faq": [
+    {
+      "q": "How old is the chestnut in Asolo?",
+      "a": "About 300 years, according to a local newspaper's survey of old trees in the Veneto."
+    },
+    {
+      "q": "Where is El Castagner?",
+      "a": "On Via Foresto Vecchio, the road running down from Asolo, on a bank beside the road with a brown town sign at its side."
+    },
+    {
+      "q": "Can I visit the Asolo chestnut?",
+      "a": "Yes. It stands beside a public road and can be seen from the roadside, free, at any time."
+    }
+  ],
+  "trees": [
+    {
+      "id": "aso_001",
+      "name": "El Castagner of Asolo",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 300 years",
+      "age_basis": "source",
+      "location": {
+        "address": "Via Foresto Vecchio, Asolo, Treviso",
+        "latitude": 45.7975090470989,
+        "longitude": 11.9183599000112,
+        "neighbourhood": "Foresto Vecchio"
+      },
+      "story": "Locals call this sweet chestnut El Castagner, and it has stood for about 300 years on Via Foresto Vecchio, the road down from Asolo. The old trunk has split and hollowed into fluted, twisting columns, and younger stems now rise from it into the crown. The town of Asolo has put a sign beside it marking it as one of the monumental trees of Italy.",
+      "how_to_recognise": "On a leaf-covered bank right beside the road: a huge hollow chestnut trunk split into twisted, fluted columns, younger straight stems rising from it, and a brown 'Città di Asolo' sign reading 'Castanea sativa Miller' at its side.",
+      "access": "Free, beside a public road; seen from the roadside.",
+      "verified_sources": [
+        "Sign at the tree by the Città di Asolo, photographed by a reader in January 2027 (sighting 11e061ca-7205-4f19-827e-6a15b49fab88): 'Città di Asolo / Alberi Monumentali d'Italia / Castanea sativa Miller'",
+        "https://archivio.blitzquotidiano.it/viaggi-e-turismo/turismo-alberi-secolari-viaggio-natura-veneto-404830 (Blitz Quotidiano: going down Via Foresto Vecchio in Asolo, a 300-year-old chestnut)",
+        "https://www.geocaching.com/geocache/GCA11PF (geocache page: the monumental chestnut near Asolo, 'El Castagner', more than 300 years old)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "11e061ca-7205-4f19-827e-6a15b49fab88",
+        "date": "2027-01-01"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "11e061ca-7205-4f19-827e-6a15b49fab88",
+        "date": "2027-01-01",
+        "note": "Where the reader put the tree on the map in the app."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-01 reader judge: sent by a reader through the app (sighting 11e061ca-7205-4f19-827e-6a15b49fab88), named 'Sweet Chestnut', species 'Sweet Chestnut', age 'None', pin placed by hand (location_kind placed). Photograph viewed: the gnarled, hollow, fluted trunk of an ancient sweet chestnut on a leaf-covered bank beside an asphalt road, several younger stems rising from the old stool into a bare winter crown, a brown sign at its side, daylight, colour. Published under the closed list for a reader's tree. Sign beside it: 'Città di Asolo / ami ALBERI MONUMENTALI D'ITALIA / CASTANEA sativa MILLER'. No entry in data/registers/italy-masaf.json within 100 m. Pin placed by hand by the reader; approximate. The reader's first photograph shows the sign; their second and third show the whole trunk, and the second leads (lead_photo.py --swap close_up, one send).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/aso_001-el-castagner-of-asolo-11e061ca-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_18209a2aedd2d7c8430b6a03",
+        "sighting_id": "11e061ca-7205-4f19-827e-6a15b49fab88-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2027-01-01",
+          "why": "the whole trunk leads over the sign, one reader's send"
+        },
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/aso_001-el-castagner-sign.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_18209a2aedd2d7c8430b6a03",
+          "sighting_id": "11e061ca-7205-4f19-827e-6a15b49fab88",
+          "people_shown": false,
+          "sign_subject": true,
+          "tree_small": false,
+          "note": "Photographed by a reader and sent to Ancient Trees (2027-01-01, through the app); viewed and approved on 2027-01-01: the brown Città di Asolo sign 'Alberi Monumentali d'Italia, Castanea sativa Miller' before a wire fence, the foot of the old chestnut trunk and fallen chestnut leaves behind, daylight, colour. Not an open licence: ask before reuse elsewhere.",
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/aso_001-el-castagner-of-asolo-11e061ca-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_18209a2aedd2d7c8430b6a03",
+          "sighting_id": "11e061ca-7205-4f19-827e-6a15b49fab88-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2027-01-01 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ]
+}

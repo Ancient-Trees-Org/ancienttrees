@@ -3068,6 +3068,17 @@
 "ja": "アニエールの六本のプラタナス",
 "ko": "아니에르의 여섯 플라타너스"
 },
+"aso_001": {
+"en": "El Castagner of Asolo",
+"nl": "El Castagner van Asolo",
+"de": "El Castagner in Asolo",
+"fr": "El Castagner d'Asolo",
+"es": "El Castagner de Asolo",
+"it": "El Castagner di Asolo",
+"pt": "El Castagner de Asolo",
+"ja": "アーゾロのエル・カスタニェール",
+"ko": "아솔로의 엘 카스타녜르"
+},
 "asp_001": {
 "en": "Gornelle Beech",
 "nl": "De beuk van Gornelle",
@@ -68446,6 +68457,17 @@
 "pt": "O ácer-de-folha-grande de West Tacoma",
 "ja": "ウェスト・タコマのオオバカエデ",
 "ko": "웨스트 터코마의 큰잎단풍나무"
+},
+"tac_012": {
+"en": "The Jefferson Park Giant Sequoia",
+"nl": "De mammoetboom van Jefferson Park",
+"de": "Der Riesenmammutbaum im Jefferson Park",
+"fr": "Le séquoia géant de Jefferson Park",
+"es": "La secuoya gigante de Jefferson Park",
+"it": "La sequoia gigante di Jefferson Park",
+"pt": "A sequoia-gigante de Jefferson Park",
+"ja": "ジェファーソン・パークのジャイアントセコイア",
+"ko": "제퍼슨 파크의 자이언트 세쿼이아"
 },
 "tak_001": {
 "en": "Takeo no Okusu (The Great Camphor of Takeo)",

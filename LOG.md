@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-01 reader judge: two readers' trees live, the Jefferson Park sequoia in Tacoma and a new place, Asolo
+
+- **Tacoma, tac_012, The Jefferson Park Giant Sequoia.** A reader's photograph of the whole tree. It stands on the City of Tacoma Heritage Tree register (DBH 147 in, against 83 in for the Wright Park sequoia), which is the story's source. The reader's note reads as copied from a website or a chatbot, so it went under `left` in reader-text-notes.json and does not show as their note. Its "largest outside California" claim traces back only to monumentaltrees.com and forum posts, so it is not on the page. The pin is the reader's, placed by hand, so it is approximate.
+- **Asolo (new place), aso_001, El Castagner of Asolo.** A hollow, fluted sweet chestnut on Via Foresto Vecchio, about 300 years old by Blitz Quotidiano and a geocache page. The Città di Asolo's "Alberi Monumentali d'Italia" sign beside it is read into verify_notes. The pin is placed by hand (approximate). All three photographs are up: the whole trunk leads (`lead_photo.py --swap ... close_up`, one send), and the sign photo and a second trunk view are in the gallery. Both trunk views are filed `bare`. The town has no entry within 100 m in the MASAF register file. Intro, question texts and FAQ were written, and city_names was run for Asolo.
+- Titles for both trees are in the app's eight languages. Tacoma's meta description now says twelve trees.
+- Feedback 3380, a mail reply: the reader who moved the Berkeley Square Plane pin on site (lon_004 is already on their GPS fix) asks what else near N1 they could help with. Closed `needs_hidde`; the row names five nearby trees with approximate pins. No draft was written.
+- For the next run: my first `reader_extras --sheet` recorded Asolo's extra 1 as `already_live` under a file I then replaced. I reset that ledger row by hand before `--same`/`--apply`.
+- Nothing else was open: no copyright notices, queued photographs, reports, note checks, reader edits or new notes. reader_backlog `--unjudged` was empty at the start and at the end. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2027-01-01 reader judge: a quiet run, one note read
 
 - Nothing changed in the product. One new note under the Prince of Wales Oak at Sweetwaters (ol-pejeta/olp_001) gives its planting in 1930 by Edward, Prince of Wales, at what was Sweetwater Ranch. The page already carries all of it from the board at the tree, so the note check closed `holds` ("already on the page") and the note is marked read.

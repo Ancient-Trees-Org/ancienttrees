@@ -28587,9 +28587,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the whole giant sequoia on a park lawn, its huge flared red-brown trunk on a bed of bark mulch under a dense conical crown that fills the frame, the corner of a parked car at the left edge, overcast daylight, colour. Live as tacoma/tac_012 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "tacoma/tac_012"
   },
   {
    "sighting_id": "11e061ca-7205-4f19-827e-6a15b49fab88",
@@ -28624,9 +28626,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-01"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-01: the gnarled, hollow, fluted trunk of an ancient sweet chestnut on a leaf-covered bank beside an asphalt road, several younger stems rising from the old stool into a bare winter crown, a brown sign at its side, daylight, colour. Live as asolo/aso_001 under the closed list.",
+   "seen": "2027-01-01",
+   "judged": "2027-01-01",
+   "published_as": "asolo/aso_001"
   }
  ]
 }
