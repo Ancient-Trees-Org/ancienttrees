@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: a prairie bur oak near Grinnell, Iowa, is live, a new place
+
+- **New tree and place: The Bur Oak of Jacob Krumm Nature Preserve (grinnell/gnl_001), Iowa.** A reader sent it through the app with three photographs. It is a big, open-grown bur oak standing in the prairie grass, its lowest limbs spreading almost level just above the ground. OpenStreetMap puts the photograph's own GPS inside the Jacob Krumm Nature Preserve, a 450-acre Jasper County Conservation park open 5:00 to 22:30, so it is public. The pin is confirmed. The girth (about 3 m) and "older than settlement" are the reader's and are given as theirs. No register entry or article is near it. The reader's note becomes their own note. The intro, question texts, three FAQ and titles in eight languages are written, and Grinnell is added to us-states.json and the city aliases.
+- **All three photographs are on the page.** The whole tree leads. The two further photographs show the same low limb and burr, so they are in the gallery (reader_extras `--same`). All three are filed as `bare`. tree_approved.py mails the reader after the deploy.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback or copyright notices. reader_backlog --unjudged was empty at the start and the end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: the 500-year-old Lambonnière oak is live at Pervenchères, a new place
 
 - **New tree and place: The Lambonnière Oak (pervencheres/pvh_001), Orne, France.** A reader sent it through the app. It is a pedunculate oak over 500 years old and about 7.5 m round. The village roadman found it in a meadow in 1992. From 1993 the Association Faune et Flore de l'Orne raised public money for the site, which it now owns with more than 300 supporters. In 2015 it was voted the most beautiful tree in Lower Normandy. Guide Tourisme France and Sentiers en France confirm all of this. The reader placed the pin by hand about 1.4 km east, in the village. The tree is pinned on OpenStreetMap's named node at La Lambonnière, marked approximate. The intro, question texts, three FAQ and titles in eight languages are written.

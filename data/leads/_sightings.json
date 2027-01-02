@@ -29198,9 +29198,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-02"
+   "status": "published",
+   "why": "Photographs viewed 2027-01-02: a big bare bur oak standing in tall dry prairie grass at the edge of a stand of younger trees, a thick furrowed trunk forking at about three metres into several heavy limbs, the lowest limbs reaching out almost level a couple of metres off the ground, open prairie and a wooded ridge behind; overcast winter daylight, colour, sharp, no people, no text. Inside the Jacob Krumm Nature Preserve (Jasper County Conservation), open to the public. Live as grinnell/gnl_001 under the closed list.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "grinnell/gnl_001"
   }
  ]
 }

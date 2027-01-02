@@ -7322,6 +7322,33 @@
    },
    "tree": "varese/var_001"
   },
+  "ecbf6f8f-3309-4552-a555-d20f154fe553": {
+   "extras": {
+    "1": {
+     "date": "2027-01-02",
+     "file": "gnl_001-the-bur-oak-of-jacob-krumm-nature-preserve-ecbf6f8f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2027-01-02",
+     "file": "gnl_001-the-bur-oak-of-jacob-krumm-nature-preserve-ecbf6f8f-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the long low limb leaving the trunk to the left at about a third of its height, with a big burr just above it",
+     "in_new": "middle left, the limb sweeping left behind a thin sapling",
+     "in_old": "middle left, the same limb sweeping left"
+    },
+    "2": {
+     "feature": "the long low limb leaving the trunk to the left, with the big burr just above it",
+     "in_new": "centre left, the limb and the burr seen from close up looking up",
+     "in_old": "middle left, the same limb and burr"
+    }
+   },
+   "tree": "grinnell/gnl_001"
+  },
   "ed5bd210-4a52-4fe2-90a8-f121559ef711": {
    "extras": {
     "1": {

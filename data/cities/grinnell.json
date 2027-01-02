@@ -1,0 +1,116 @@
+{
+  "city": "Grinnell",
+  "country": "United States",
+  "state": "Iowa",
+  "status": "needs_curation",
+  "intro": "Grinnell is a college town in the farm country of central Iowa, between Des Moines and Iowa City. A few miles southwest of it, the Jacob Krumm Nature Preserve keeps 450 acres of prairie, woods and a lake, open to walkers every day. A visitor sent us one of its trees: a big, wide-limbed bur oak standing in the prairie grass, about three metres round by their measure.",
+  "meta_description": "A wide-limbed bur oak in the prairie of the Jacob Krumm Nature Preserve near Grinnell, Iowa: what it looks like and how to find it.",
+  "hero_tree_id": "gnl_001",
+  "oldest_tree_id": "gnl_001",
+  "trees": [
+    {
+      "id": "gnl_001",
+      "name": "The Bur Oak of Jacob Krumm Nature Preserve",
+      "species": "Bur Oak (Quercus macrocarpa)",
+      "age_estimate": "older than European settlement here, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Jacob Krumm Nature Preserve, Jacob Avenue, Rock Creek Township, Jasper County, Iowa",
+        "latitude": 41.71082,
+        "longitude": -92.777305,
+        "neighbourhood": "Jacob Krumm Nature Preserve"
+      },
+      "story": "A bur oak standing out in the prairie grass of the Jacob Krumm Nature Preserve, a 450-acre county preserve of prairie, woods and a lake a few miles southwest of Grinnell. Its trunk forks into a crown of heavy, crooked limbs, the lowest reaching out almost level not far above the grass. It is about three metres round, as a visitor measured it, and older than the farms around it by their estimate.",
+      "how_to_recognise": "In the tall prairie grass at the edge of a stand of thinner trees: a lone, thick-trunked oak whose trunk forks into several heavy limbs, the lowest of them reaching out almost level a couple of metres above the ground.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-02 with three photographs (sighting ecbf6f8f-3309-4552-a555-d20f154fe553)",
+        "https://jasperia.org/conservation/parks/jacob_krumm_nature_preserve/ (Jasper County Conservation: Jacob Krumm Nature Preserve, a 450-acre park and nature preserve, open 5:00 a.m. to 10:30 p.m., prairie round the lake; looked up 2027-01-02)",
+        "https://www.openstreetmap.org/way/922154094 (OpenStreetMap: Jacob Krumm Nature Preserve, nature reserve operated by Jasper County Conservation; the tree's coordinate falls inside it; looked up 2027-01-02)"
+      ],
+      "access": "Free. In the Jacob Krumm Nature Preserve, a Jasper County park open 5:00 a.m. to 10:30 p.m. with 5.3 miles of grass trails; we do not know which trail passes nearest the tree.",
+      "found_by_reader": {
+        "sighting_id": "ecbf6f8f-3309-4552-a555-d20f154fe553",
+        "date": "2027-01-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "ecbf6f8f-3309-4552-a555-d20f154fe553",
+        "moved_m": 0,
+        "date": "2027-01-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-02 reader judge: sent by a reader through the app (sighting ecbf6f8f-3309-4552-a555-d20f154fe553), named 'Burr oak in Grinnell', species 'Burr oak', age 'Presettlement', girth 300 cm, location from the photograph's own GPS (location_kind photo). Three photographs viewed: the lead, a big bare bur oak standing in tall dry prairie grass at the edge of a stand of younger trees, a thick furrowed trunk forking at about three metres into several heavy limbs, the lowest limbs reaching out almost level a couple of metres off the ground, open prairie and a wooded ridge behind; overcast winter daylight, colour, sharp, no people, no text. A second from a step to the side with a thin sapling across the frame, and a third looking up the trunk at the burrs and the low limbs: the same tree. The species is the reader's and fits the rugged bark and the open-grown shape; a bare winter crown cannot settle it further. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). OpenStreetMap places the coordinate inside the Jacob Krumm Nature Preserve (Jasper County Conservation); nearest road East 156th Street North. Their note (their own words, becomes their note) says the low limb shows it grew up in open prairie and the ground was never ploughed; not retold in the story. The girth and age are theirs and stated as theirs. Published under the closed list for a reader's tree (Hidde, 2026-11-17): a big open-grown oak that stands out in the prairie.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gnl_001-bur-oak-of-jacob-krumm-nature-preserve.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 901,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9a41dd373c6dd090642a7db2",
+        "sighting_id": "ecbf6f8f-3309-4552-a555-d20f154fe553",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "season_seen": "bare",
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-02, through the app); viewed and approved on 2027-01-02: a big bare bur oak standing in tall dry prairie grass at the edge of a stand of younger trees, a thick furrowed trunk forking at about three metres into several heavy limbs, the lowest limbs reaching out almost level a couple of metres off the ground, open prairie and a wooded ridge behind; overcast winter daylight, colour, sharp, no people, no text. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gnl_001-the-bur-oak-of-jacob-krumm-nature-preserve-ecbf6f8f-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 901,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_9a41dd373c6dd090642a7db2",
+          "sighting_id": "ecbf6f8f-3309-4552-a555-d20f154fe553-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2027-01-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/gnl_001-the-bur-oak-of-jacob-krumm-nature-preserve-ecbf6f8f-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 901,
+          "height": 1600,
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_9a41dd373c6dd090642a7db2",
+          "sighting_id": "ecbf6f8f-3309-4552-a555-d20f154fe553-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2027-01-02 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ],
+  "question_meta": "Where is the old bur oak near Grinnell, Iowa? A wide-limbed prairie oak in the Jacob Krumm Nature Preserve, and how to find it.",
+  "question_answer": "The bur oak stands in the prairie grass of the Jacob Krumm Nature Preserve, a Jasper County park a few miles southwest of Grinnell, Iowa. It is free to visit, and the park is open from 5:00 a.m. to 10:30 p.m.",
+  "question_context": "Grinnell is a college town in central Iowa, in the rolling farm country between Des Moines and Iowa City. A few miles to its southwest, just north of Interstate 80, Jasper County Conservation runs the Jacob Krumm Nature Preserve: 450 acres of prairie, woodland and ponds round a lake, with two grass trails that loop together for 5.3 miles and a parking area with a shelter at each end. A visitor sent us one of its trees in winter, a bur oak standing in the tall dry prairie grass at the edge of a stand of thinner trees. Its thick, furrowed trunk forks into several heavy, crooked limbs, and the lowest of them reach out almost level not far above the grass. The visitor measured it at about three metres round and believes it is older than the farms around it. Bur oaks are the oaks of the Midwestern prairie edge, with thick corky bark and acorns in fringed cups. The park is open from 5:00 a.m. to 10:30 p.m.; we do not know which trail passes nearest the tree, so the pin on the map is the best guide.",
+  "faq": [
+    {
+      "q": "Where is the bur oak near Grinnell?",
+      "a": "In the prairie of the Jacob Krumm Nature Preserve, a Jasper County park a few miles southwest of Grinnell, Iowa, just north of Interstate 80."
+    },
+    {
+      "q": "How big is the bur oak?",
+      "a": "About three metres round, as the visitor who sent it measured it. Its lowest limbs spread almost level a couple of metres above the ground."
+    },
+    {
+      "q": "When is the Jacob Krumm Nature Preserve open?",
+      "a": "Every day from 5:00 a.m. to 10:30 p.m., and it is free to visit."
+    }
+  ]
+}
