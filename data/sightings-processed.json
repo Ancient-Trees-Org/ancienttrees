@@ -16217,6 +16217,10 @@
    "date": "2027-01-02",
    "tree_id": "isr_001",
    "reason": "duplicate of b4d5cb87, the same Google Street View frame sent twice (not_theirs)."
+  },
+  "1e2c573e-cbb6-4732-a946-8516a2fe06a2": {
+   "outcome": "lead",
+   "date": "2027-01-02"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

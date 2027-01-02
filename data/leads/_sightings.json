@@ -28966,6 +28966,49 @@
    "seen": "2027-01-02",
    "judged": "2027-01-02",
    "published_as": "isola-rizza/isr_001"
+  },
+  {
+   "sighting_id": "1e2c573e-cbb6-4732-a946-8516a2fe06a2",
+   "user_id": "p_ce6e1f2b5c8bc4fcf4762bd0",
+   "mine": false,
+   "name": "Black Poplar",
+   "unsure_among": null,
+   "species": "Black Poplar",
+   "age": "80",
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "Pioppo di notevoli dimensioni con grossi rami che partono a pochi centimetri da terra.",
+   "latitude": 45.3228494660196,
+   "longitude": 11.096068664192,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_ce6e1f2b5c8bc4fcf4762bd0/1E2C573E-CBB6-4732-A946-8516A2FE06A2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 15 m away (italy-masaf, Pioppo nero): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 45.322867,
+      "lng": 11.095881,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Pioppo nero",
+      "species": "Populus nigra L.",
+      "girth_cm": 675.0,
+      "height_m": 22.0,
+      "distance_m": 14.8
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-02"
   }
  ]
 }
