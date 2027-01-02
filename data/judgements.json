@@ -149,6 +149,28 @@
    "agreed": null
   },
   {
+   "id": "sight:101372d7-0385-4548-b355-d8f9666f0ac5",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Forked Stone Pine of Castlemaine",
+   "city": "Castlemaine",
+   "species": "Stone Pine (Pinus pinea)",
+   "photo": "out/sightings/101372d7-0385-4548-b355-d8f9666f0ac5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 31,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Stone Pine (Pinus pinea)"
+   },
+   "verdict": "publish",
+   "reason": "In the gallery behind the lead: the same two-stemmed stone pine by bark, build and crown, 31 m from our pin; shrubs hide the fork, so neither look could match the trunk and it does not lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
