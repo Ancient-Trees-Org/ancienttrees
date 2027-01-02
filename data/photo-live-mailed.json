@@ -4910,23 +4910,18 @@
    ]
   },
   "p_036f40ba23c5d0af5403ea6f": {
-   "last": "2026-12-13",
-   "pending": [
-    {
-     "sighting_id": "3d29ef35-336a-475b-9930-01a64f595c5e",
-     "tree_id": "hwt_001",
-     "tree_name": "The Valley Oak of Highworth",
-     "city": "Highworth",
-     "city_slug": "highworth",
-     "display_name": null,
-     "live": "2027-01-02"
-    }
-   ],
+   "last": "2027-01-02",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "7d994eb5-e883-42de-94a8-9ac593051827",
      "tree_id": "hwt_001",
      "mailed": "2026-12-13"
+    },
+    {
+     "sighting_id": "3d29ef35-336a-475b-9930-01a64f595c5e",
+     "tree_id": "hwt_001",
+     "mailed": "2027-01-02"
     }
    ]
   },
