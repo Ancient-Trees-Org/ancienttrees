@@ -16287,6 +16287,24 @@
    "lon": -1.7221333,
    "taken_at": "2027-01-02",
    "pin_checked": "2027-01-02"
+  },
+  "5f715895-8a0b-43c7-bd35-e61d0460e8f4": {
+   "outcome": "added",
+   "date": "2027-01-02",
+   "tree_id": "fer_004",
+   "city_slug": "ferrara",
+   "file": "fer_004-the-ginkgo-of-the-biblioteca-ariostea-5f715895.jpg",
+   "reason": "The Ariostea ginkgo in winter, bare, seen through the courtyard railings with its own golden fan-shaped leaves on the gravel; the tree itself is sharp, but two out-of-focus bars cover much of the frame, so our summer photograph, which shows the whole tree plainly, keeps the lead and this goes in the",
+   "lat": 44.8321533333333,
+   "lon": 11.6218666666667,
+   "extras": 0,
+   "pin_checked": "2027-01-02"
+  },
+  "e31dc4dc-6ba9-48e9-b6f8-f9f3d949fe16": {
+   "outcome": "rejected",
+   "date": "2027-01-02",
+   "tree_id": "fer_004",
+   "reason": "duplicate: the same file, byte for byte, as sighting 5f715895 sent the same moment by the same reader"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

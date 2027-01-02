@@ -561,6 +561,50 @@
    "agreed": null
   },
   {
+   "id": "sight:5f715895-8a0b-43c7-bd35-e61d0460e8f4",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of the Biblioteca Ariostea",
+   "city": "Ferrara",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/5f715895-8a0b-43c7-bd35-e61d0460e8f4.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "Same ginkgo as the page's photo (the low split into long straight stems, the right one leaning out); bare, through the courtyard railings, so it goes in the gallery behind our summer lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e31dc4dc-6ba9-48e9-b6f8-f9f3d949fe16",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Ginkgo of the Biblioteca Ariostea",
+   "city": "Ferrara",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/e31dc4dc-6ba9-48e9-b6f8-f9f3d949fe16.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "reject",
+   "reason": "Duplicate: the same file, byte for byte, as 5f715895, sent by the same reader at the same moment.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

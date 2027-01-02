@@ -202,7 +202,24 @@
       "official_register": {
         "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 01/D548/FE/08",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fer_004-the-ginkgo-of-the-biblioteca-ariostea-5f715895.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "season_seen": "bare",
+          "tree_small": true,
+          "source": "contributor",
+          "contributor_user_id": "p_6d2fb1bf76d8feda077f2d5c",
+          "sighting_id": "5f715895-8a0b-43c7-bd35-e61d0460e8f4",
+          "note": "Photographed by a reader and sent through the app (2027-01-02); a viewing pass approved it on 2027-01-02: The Ariostea ginkgo in winter, bare, seen through the courtyard railings with its own golden fan-shaped leaves on the gravel; the tree itself is sharp, but two out-of-focus bars cover much of the frame, so our summer photograph, which shows the whole tree plainly, keeps the lead and this goes in the gallery. Species seen: bare multi-stemmed crown of long straight grey-brown stems, fan-shaped golden ginkgo leaves fallen on the ground. Fits the description: a wide multi-stemmed tree filling a walled courtyard garden, brick library wings around it. Beside the photographs on the page: Both show one massive short bole splitting low into four or five long straight upright stems, the right-hand stem leaning out to the right, a pale brick wing with rows of windows behind; summer leaf on the page, bare with leaf litter here. No conflict in trunk, habit or height.. The same trunk by: the short bole splitting low into several long straight stems, the rightmost leaning out to the right. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "fer_005",
