@@ -5239,6 +5239,24 @@
      "city_slug": "castlemaine",
      "display_name": null,
      "live": "2027-01-02"
+    },
+    {
+     "sighting_id": "a2e9849b-b28f-43c9-8822-e95711e68118",
+     "tree_id": "dyl_002",
+     "tree_name": "The Spreading Horse Chestnut of Wombat Hill",
+     "city": "Daylesford",
+     "city_slug": "daylesford",
+     "display_name": null,
+     "live": "2027-01-02"
+    },
+    {
+     "sighting_id": "5e6429d2-a369-4999-ba3f-bc0dd9d6d62d",
+     "tree_id": "dyl_001",
+     "tree_name": "The Blue Atlas Cedar of Wombat Hill",
+     "city": "Daylesford",
+     "city_slug": "daylesford",
+     "display_name": null,
+     "live": "2027-01-02"
     }
    ],
    "sent": [

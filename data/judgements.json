@@ -193,6 +193,50 @@
    "agreed": null
   },
   {
+   "id": "sight:a2e9849b-b28f-43c9-8822-e95711e68118",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Spreading Horse Chestnut of Wombat Hill",
+   "city": "Daylesford",
+   "species": "Horse Chestnut (Aesculus hippocastanum)",
+   "photo": "out/sightings/a2e9849b-b28f-43c9-8822-e95711e68118.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 23,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut (Aesculus hippocastanum)"
+   },
+   "verdict": "publish",
+   "reason": "whole tree in summer leaf, nobody in it, same fluted trunk and limb ring as the page's photo; now leads, the posed photo moved to the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5e6429d2-a369-4999-ba3f-bc0dd9d6d62d",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Blue Atlas Cedar of Wombat Hill",
+   "city": "Daylesford",
+   "species": "Blue Atlas Cedar (Cedrus atlantica f. glauca)",
+   "photo": "out/sightings/5e6429d2-a369-4999-ba3f-bc0dd9d6d62d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Blue Atlas Cedar (Cedrus atlantica f. glauca)"
+   },
+   "verdict": "publish",
+   "reason": "the cedar close up with its skirt to the grass; trunk hidden so it cannot be matched, position at our pin, nothing against it: in the gallery behind our lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

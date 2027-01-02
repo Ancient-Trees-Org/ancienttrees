@@ -69,7 +69,22 @@
           "sighting_id": "a06abc0c-dbc4-4f30-8bae-e18560333102-extra-1",
           "taken_month": 12,
           "taken_month_basis": "the photograph's own date",
-          "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: a blue Atlas cedar seen whole from its foot, a thick furrowed trunk dividing into wide level limbs under a tall blue-grey crown, on a lawn with shrubs behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+          "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: a blue Atlas cedar seen whole from its foot, a thick furrowed trunk dividing into wide level limbs under a tall blue-grey crown, on a lawn with shrubs behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "sign_subject": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/dyl_001-the-blue-atlas-cedar-of-wombat-hill-5e6429d2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 720,
+          "height": 1600,
+          "taken_month": 1,
+          "source": "contributor",
+          "contributor_user_id": "p_c29c617c4c8fd12cb81e6f3b",
+          "sighting_id": "5e6429d2-a369-4999-ba3f-bc0dd9d6d62d",
+          "note": "Photographed by a reader and sent through the app (2027-01-02); a viewing pass approved it on 2027-01-02: A sharp daylight photograph of a big blue Atlas cedar on the lawn, lower branches sweeping to the grass; the skirt hides the trunk, so it goes in the gallery behind our lead. Species seen: short blue-grey needles in tufts on level sprays, the layered habit of a blue Atlas cedar. Fits the description: a large blue-grey cedar on an open lawn with wide limbs sweeping out and down from low on the tree. Beside the photographs on the page: Same species and the same open lawn; the new photograph comes close from a side where the lower branches hang to the grass and hide the trunk, so the clean bole and level limbs of our lead cannot be laid beside it. No feature of the trunk shows in both. Nothing speaks against it: its position is at our pin... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "people_shown": false
         }
       ]
     },
@@ -108,20 +123,37 @@
         "date": "2026-12-13"
       },
       "photo": {
-        "url": "https://ancienttrees.app/photos/dyl_002-spreading-horse-chestnut-of-wombat-hill.jpg",
+        "url": "https://ancienttrees.app/photos/dyl_002-the-spreading-horse-chestnut-of-wombat-hill-a2e9849b.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
         "width": 1200,
         "height": 1600,
+        "taken_month": 1,
+        "season_seen": "green",
         "source": "contributor",
-        "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
-        "sighting_id": "bb7d0c8c-f2ac-4015-930a-f10e0ce137bd",
-        "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: a horse chestnut with a short thick fluted trunk and a very wide crown, one long limb running out almost level at the right with a small label on it, a visitor standing beside, a path and an old gun on a plinth at the foot, daylight, colour, leaves in full green. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        "contributor_user_id": "p_c29c617c4c8fd12cb81e6f3b",
+        "sighting_id": "a2e9849b-b28f-43c9-8822-e95711e68118",
+        "note": "Photographed by a reader and sent through the app (2027-01-02); a viewing pass approved it on 2027-01-02: A sharp daylight photograph of the whole horse chestnut in summer leaf, the tree filling the frame, nobody in it; it shows the tree better than our lead, which has somebody posing beside the trunk. Species seen: palmate compound leaves of five to seven leaflets and hanging conker husks, dark scaly bark. Fits the description: short thick fluted trunk beside a curving path, crown far wider than tall with long limbs running out nearly level, an old gun on a plinth at the foot. Beside the photographs on the page: Both show one broad horse chestnut whose short, thick, fluted trunk divides at about two metres into a ring of many long spreading limbs, with a crown much wider than tall; the same old gun on its plinth stands at the foot, beside a path curving round a bed of lilies. Taken from the other side of the trunk, 23 m from our pin.. The same trunk by: the short fluted trunk dividing at about two metres into a ring of many spreading limbs. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "verify_notes": "2026-12-13 run: sent by a reader through the app (sighting bb7d0c8c-f2ac-4015-930a-f10e0ce137bd) with a photo GPS fix in the Wombat Hill Botanic Gardens. Photograph viewed: a horse chestnut with a short thick fluted trunk and a very wide crown, one long limb running out almost level at the right with a small label on it, a visitor standing beside, a path and an old gun on a plinth at the foot, daylight, colour, leaves in full green. Corroboration: the gardens are on the Victorian Heritage Register (H2202), set aside 1854. Age is the reader's. The reader's girth of 100 cm is not used (plainly a default)."
+      "verify_notes": "2026-12-13 run: sent by a reader through the app (sighting bb7d0c8c-f2ac-4015-930a-f10e0ce137bd) with a photo GPS fix in the Wombat Hill Botanic Gardens. Photograph viewed: a horse chestnut with a short thick fluted trunk and a very wide crown, one long limb running out almost level at the right with a small label on it, a visitor standing beside, a path and an old gun on a plinth at the foot, daylight, colour, leaves in full green. Corroboration: the gardens are on the Victorian Heritage Register (H2202), set aside 1854. Age is the reader's. The reader's girth of 100 cm is not used (plainly a default).",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/dyl_002-spreading-horse-chestnut-of-wombat-hill.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+          "sighting_id": "bb7d0c8c-f2ac-4015-930a-f10e0ce137bd",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved on 2026-12-13: a horse chestnut with a short thick fluted trunk and a very wide crown, one long limb running out almost level at the right with a small label on it, a visitor standing beside, a path and an old gun on a plinth at the foot, daylight, colour, leaves in full green. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "people_shown": true
+        }
+      ]
     }
   ],
   "question_meta": "Two old trees in Daylesford's Wombat Hill Botanic Gardens, a National Trust-listed blue Atlas cedar and a spreading horse chestnut: where they stand.",
