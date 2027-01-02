@@ -1125,6 +1125,22 @@
     "species": "Camphor Tree"
    }
   },
+  "1e2c573e-cbb6-4732-a946-8516a2fe06a2": {
+   "seen_at": "2027-01-02T10:35:22",
+   "tree": "oppeano/opp_001",
+   "values": {
+    "age": "80",
+    "girth_cm": 600,
+    "lat": 45.322849,
+    "lng": 11.096069,
+    "months": [
+     1
+    ],
+    "name": "Black Poplar",
+    "note": "7bbccf6f2630e697",
+    "species": "Black Poplar"
+   }
+  },
   "1fdc06a1-0c7c-41df-a550-d078b3470a54": {
    "seen_at": "2026-12-19T23:53:46",
    "tree": "chadds-ford/cdf_005",
