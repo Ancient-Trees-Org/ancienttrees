@@ -16305,6 +16305,10 @@
    "date": "2027-01-02",
    "tree_id": "fer_004",
    "reason": "duplicate: the same file, byte for byte, as sighting 5f715895 sent the same moment by the same reader"
+  },
+  "4fbcc891-48cb-4317-aeee-f79a3b81d2df": {
+   "outcome": "lead",
+   "date": "2027-01-02"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

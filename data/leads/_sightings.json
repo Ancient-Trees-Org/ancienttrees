@@ -29062,6 +29062,37 @@
    "seen": "2027-01-02",
    "judged": "2027-01-02",
    "published_as": "highworth/hwt_002"
+  },
+  {
+   "sighting_id": "4fbcc891-48cb-4317-aeee-f79a3b81d2df",
+   "user_id": "p_3a57dc889b5caf8e17dd5e82",
+   "mine": false,
+   "name": "Monterey Cypress in Saint-Denis-d'Oléron",
+   "unsure_among": null,
+   "species": "Monterey Cypress",
+   "age": "100",
+   "girth_cm": 120,
+   "girth_hugs": null,
+   "note": "There are not that many old trees at the tip of Ile d’Oleron. It is interesting to see how the wind and the salt have shaped it.",
+   "latitude": 46.0415166666667,
+   "longitude": -1.38797,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_3a57dc889b5caf8e17dd5e82/4FBCC891-48CB-4317-AEEE-F79A3B81D2DF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-02"
   }
  ]
 }
