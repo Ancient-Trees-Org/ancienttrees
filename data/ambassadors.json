@@ -5736,6 +5736,16 @@
         "The Hackberry of Isola Rizza"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_3a57dc889b5caf8e17dd5e82",
+      "place_slug": "saint-denis-d-oleron",
+      "place_name": "Saint-Denis-d'Oléron",
+      "date": "2027-01-02",
+      "trees": [
+        "The Monterey Cypress of Saint-Denis-d'Oléron"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
