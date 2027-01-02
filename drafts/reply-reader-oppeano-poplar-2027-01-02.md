@@ -7,18 +7,21 @@ For Hidde. Waits for your yes; nothing is sent.
 - The same account sent a Street View frame of their hackberry this morning too (kept off; their own photo leads that page).
 - Later the same day they sent, for our Camphor Tree of Isola Bella (stresa/stx_002), a phone screenshot of ilregistrodeglialberi.it's page with its photograph (held `not_theirs`, no mail: a photo for a tree we map has no submissions row). If you want the mail to cover it too, one sentence can say pictures from websites or Google can't go on the pages.
 - They were mailed today (hackberry congratulation): the one-week rest per address means this needs `recent_ok`, or waits until 2027-01-09.
-- Link left out on purpose: the page is not deployed yet and press_links.py cannot check it. Add https://ancienttrees.app/... from `python3 scripts/press_links.py --link opp_001` once it is live.
+- The page is live and the link opens (2027-01-02).
+- Hidde, 2027-01-02: "mss gewoon netjes terug sturen dat we dat niet live kunnen zetten?" The text below also covers the website picture; it waits for his yes.
 - English, word for word:
-  "Thanks for the black poplar of Vallese! It is on the map now.
-  The photo you sent carries Google's mark, so we can't put it on the page. If you're ever passing by, a photo of your own would be great, with the camera button in the app.
+  "Thanks for the black poplar of Vallese! It is on the map now:
+  https://ancienttrees.app/oppeano/black-poplar-of-vallese
+  The photo comes from Google though, and because of copyright we sadly can't use pictures from Google or other websites. If you're ever passing by, a photo of your own would be great!
   Thanks again,
   Ancient Trees"
 
 ---
 
-Grazie per il pioppo nero di Vallese! Ora è sulla mappa.
+Grazie per il pioppo nero di Vallese! Ora è sulla mappa:
+https://ancienttrees.app/oppeano/black-poplar-of-vallese
 
-La foto che ci hai mandato porta il marchio di Google, quindi non possiamo metterla sulla pagina. Se un giorno passi di lì, una foto tua sarebbe bellissima, con il pulsante della fotocamera nell'app.
+La foto però viene da Google, e per via del copyright purtroppo non possiamo usare immagini di Google o di altri siti. Se un giorno passi di lì, una foto tua sarebbe bellissima!
 
 Grazie ancora,
 Ancient Trees
