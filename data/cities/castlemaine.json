@@ -258,20 +258,32 @@
       "verify_notes": "2026-12-13 reader judge: sent by a reader through the app (sighting 03121f36-bad6-4b94-a8d8-ee78ca0103c0), photograph's own location. Photograph viewed: the whole river red gum from its swollen, burred base up into the crown, great grey limbs spreading left and right, mulched bed and native grasses round it, a road and houses behind, blue sky with cloud, daylight, colour. Two further pictures: the interpretive sign at the tree, and the tree from the other side with the road and power poles behind. Interpretive sign at the tree, photographed by the reader 2026-12: 'It is listed as a tree of State significance on the National Trust's Register of Significant Trees of Victoria for its \"outstanding size, curious fusion of branches, as an outstanding example of the species and as an important landmark\". ... Already an ancient giant when the first white settlers arrived in the 1840s, the Big Tree has played an important part in the cultural and social life of the Guildford community. This wonderful tree survives as an important symbol and a link between our community and its traditional owners, the Dja Dja Wurrung Aboriginal people. ... Due to its great age, numerous hollows have formed within the tree providing habitat for many creatures ... magpies, rosellas, lorikeets, parrots, kookaburras, wood ducks, boobook owls, honey eaters, numerous species of insects, native bees and possums. ... In 1990, two roads that crossed directly beneath the tree canopy, causing soil compaction were re-routed, and in 1991, extensive branch pruning was avoided by relocating existing powerlines.' Sources named on the sign: Frank Passalaqua, Tony Holland, Ian Huxley, National Trust (Victoria), Vic Roads, Shire of Newstead Heritage Study. The reader's own figures: name 'The Big Tree in Guildford', species 'River Red Gum', age 'Over 500 years', girth 300 cm (in the story as theirs, not in girth_cm). Age and height from the National Trust's 2023 Tree of the Year article. Published under the closed list for a reader's tree.",
       "story": "In 1990 the village of Guildford moved two roads to save the roots of this river red gum, and a year later it shifted the power lines rather than prune the tree hard. The National Trust estimates it at more than 530 years old and 32 metres tall, and Victorians voted it their Tree of the Year in 2023. Its limbs bend, cross and grow back into one another.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/cmn_003-big-tree-of-guildford.jpg",
+        "url": "https://ancienttrees.app/photos/cmn_003-the-big-tree-of-guildford-11018a6a.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
+        "width": 900,
         "height": 1600,
         "source": "contributor",
-        "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
-        "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0",
-        "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved by the reader judge on 2026-12-13. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        "contributor_user_id": "p_c29c617c4c8fd12cb81e6f3b",
+        "sighting_id": "11018a6a-119a-4b77-aac9-940dbc9810bc",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2027-01-02: The whole Big Tree of Guildford seen from across the road in daylight and colour: flared reddish base behind the rope fence and bollards, the long low limb to the left, the short horizontal limb to the right and the tall straight leader. Same trunk as the page's photographs; a good wider view beside the close ones. Species seen: pale smooth grey-white eucalypt bark peeling in patches, reddish burred base, narrow grey-green gum foliage in open clumps. Fits the description: a huge pale-grey gum on a mulched bed by the road, burred base swelling out of tussock grasses, limbs crossing above, the interpretive sign on its posts to the right. Beside the photographs on the page: One massive flared trunk with a huge low limb sweeping out to the left, a shorter grey limb held out horizontally to the right above the base, a clump of epicormic shoots on the trunk and a straight central leader; page 1 and 3 show the same limbs close up. Page 2 is the interpretive sign, which also stands beside the tree in the new photograph.. The same trunk by: the long low limb sweeping left and the short horizontal grey limb to the right just above the flared base. A blind look agreed, by: one massive flared trunk with a huge low limb sweeping far out to the left, a shorter grey limb held out horizontally to the right just below it, and a tall straight central leader above.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cmn_003-big-tree-of-guildford.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_5ad3b6676edab0c30c98329c",
+          "sighting_id": "03121f36-bad6-4b94-a8d8-ee78ca0103c0",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent through the app (2026-12-13); viewed and approved by the reader judge on 2026-12-13. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        },
         {
           "url": "https://ancienttrees.app/photos/cmn_003-the-big-tree-of-guildford-03121f36-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",

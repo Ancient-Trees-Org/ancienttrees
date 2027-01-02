@@ -5230,6 +5230,15 @@
      "city_slug": "learmonth",
      "display_name": null,
      "live": "2027-01-02"
+    },
+    {
+     "sighting_id": "11018a6a-119a-4b77-aac9-940dbc9810bc",
+     "tree_id": "cmn_003",
+     "tree_name": "The Big Tree of Guildford",
+     "city": "Castlemaine",
+     "city_slug": "castlemaine",
+     "display_name": null,
+     "live": "2027-01-02"
     }
    ],
    "sent": [

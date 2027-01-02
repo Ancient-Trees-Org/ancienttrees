@@ -171,6 +171,28 @@
    "agreed": null
   },
   {
+   "id": "sight:11018a6a-119a-4b77-aac9-940dbc9810bc",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Big Tree of Guildford",
+   "city": "Castlemaine",
+   "species": "River Red Gum (Eucalyptus camaldulensis)",
+   "photo": "out/sightings/11018a6a-119a-4b77-aac9-940dbc9810bc.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about River Red Gum (Eucalyptus camaldulensis)"
+   },
+   "verdict": "publish",
+   "reason": "whole tree from across the road, same trunk as the page's photos (blind look agrees), now leads",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
