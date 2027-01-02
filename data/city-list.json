@@ -42,13 +42,6 @@
    "trees": 65
   },
   {
-   "city": "London",
-   "country": "United Kingdom",
-   "slug": "london",
-   "status": "published",
-   "trees": 62
-  },
-  {
    "city": "Palermo",
    "country": "Italy",
    "slug": "palermo",
@@ -73,6 +66,13 @@
    "trees": 23,
    "promoted": "Promoted from 51 to the top of the 'next' block by Hidde on 2026-08-10, on Search Console evidence rather than on the demand proxy: /kyoto is the site's best-performing page by clicks (3 clicks on 34 impressions in the 10-day window, ahead of Lisbon's 2 on 48 and the homepage's 2 on 19). Demand ranking had it at 51 on 142,353 Wikipedia views; measured clicks beat the proxy whenever we have them.",
    "caveat": "What improving Kyoto can and cannot be. Its 10 trees span 35.5 km and NOT ONE has another within 2 km, the worst spread of any city on the site (CLAUDE.md's cluster doctrine names it as the counter-example to Cadiz). So Kyoto will never be an afternoon's walk, and adding trees to the existing ten would not change that. The work that pays is a genuine walkable cluster inside one district, Higashiyama or Arashiyama, which means researching a district rather than a city and accepting that the current ten stay a scattered list beside it. Photos are nearly done already: 8 of 10, missing only the Heian Cedar of Katanami and the Emperor's Gift Cherry of Kamigamo."
+  },
+  {
+   "city": "London",
+   "country": "United Kingdom",
+   "slug": "london",
+   "status": "published",
+   "trees": 62
   },
   {
    "city": "Berlin",
@@ -125,19 +125,19 @@
    "trees": 23
   },
   {
-   "city": "Melbourne",
-   "country": "Australia",
-   "slug": "melbourne",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 31
-  },
-  {
    "city": "Edinburgh",
    "country": "United Kingdom",
    "slug": "edinburgh",
    "status": "published",
    "trees": 22
+  },
+  {
+   "city": "Melbourne",
+   "country": "Australia",
+   "slug": "melbourne",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 32
   },
   {
    "city": "Utrecht",
@@ -179,13 +179,6 @@
    "trees": 11
   },
   {
-   "city": "New York",
-   "country": "United States",
-   "slug": "new-york",
-   "status": "published",
-   "trees": 103
-  },
-  {
    "city": "Fukuoka",
    "country": "Japan",
    "slug": "fukuoka",
@@ -193,6 +186,13 @@
    "note": "Hidde, 2026-08-02: he is travelling there, so this one is worth doing properly and soon. Search order per Step 1: name the shrine and temple precincts first (Kushida-jinja and its ginkgo, Sumiyoshi-jinja, Shofuku-ji, Tochoji, Ohori Park, Maizuru Park and the castle ruins, Rakusuien, Atago-jinja), then the national Natural Monument register, then the generic sweep. Note the CURATION.md entry closing Fukuoka is about the REGISTER LAYER only (no openly licensed prefectural dataset), which says nothing about whether the city has remarkable trees to curate.",
    "demand_views_90d": 77485,
    "trees": 20
+  },
+  {
+   "city": "New York",
+   "country": "United States",
+   "slug": "new-york",
+   "status": "published",
+   "trees": 103
   },
   {
    "city": "Palma de Mallorca",
@@ -203,12 +203,20 @@
    "trees": 6
   },
   {
+   "city": "Glasgow",
+   "country": "United Kingdom",
+   "slug": "glasgow",
+   "status": "published",
+   "demand_views_90d": 253705,
+   "trees": 11
+  },
+  {
    "city": "Tokyo",
    "country": "Japan",
    "slug": "tokyo",
    "status": "published",
    "demand_views_90d": 394702,
-   "trees": 29
+   "trees": 30
   },
   {
    "city": "Dublin",
@@ -224,14 +232,6 @@
    "status": "published",
    "demand_views_90d": 166789,
    "trees": 6
-  },
-  {
-   "city": "Glasgow",
-   "country": "United Kingdom",
-   "slug": "glasgow",
-   "status": "published",
-   "demand_views_90d": 253705,
-   "trees": 11
   },
   {
    "city": "Montreal",
@@ -265,19 +265,11 @@
    "trees": 34
   },
   {
-   "city": "Nijmegen",
-   "country": "Netherlands",
-   "slug": "nijmegen",
-   "status": "published",
-   "demand_views_90d": 42338,
-   "trees": 20
-  },
-  {
    "city": "Rome",
    "country": "Italy",
    "slug": "rome",
    "status": "published",
-   "trees": 35
+   "trees": 37
   },
   {
    "city": "Trieste",
@@ -312,14 +304,6 @@
    "trees": 30
   },
   {
-   "city": "Sydney",
-   "country": "Australia",
-   "slug": "sydney",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 23
-  },
-  {
    "city": "Zagreb",
    "country": "Croatia",
    "slug": "zagreb",
@@ -328,12 +312,12 @@
    "trees": 0
   },
   {
-   "city": "Pamplona",
-   "country": "Spain",
-   "slug": "pamplona",
+   "city": "Sydney",
+   "country": "Australia",
+   "slug": "sydney",
    "status": "published",
-   "trees": 25,
-   "note": "Opened 2026-08-31 from Navarra's SITNA register of declared Natural Monuments (CC BY 4.0). The thinnest register on the site: species, place, declaration year and coordinate, with no height, girth, age or vitality field anywhere, so no tree here carries a measurement it does not have and every page says so."
+   "demand_views_90d": null,
+   "trees": 23
   },
   {
    "city": "Seattle",
@@ -342,6 +326,14 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 30
+  },
+  {
+   "city": "Pamplona",
+   "country": "Spain",
+   "slug": "pamplona",
+   "status": "published",
+   "trees": 25,
+   "note": "Opened 2026-08-31 from Navarra's SITNA register of declared Natural Monuments (CC BY 4.0). The thinnest register on the site: species, place, declaration year and coordinate, with no height, girth, age or vitality field anywhere, so no tree here carries a measurement it does not have and every page says so."
   },
   {
    "city": "Funchal",
@@ -702,7 +694,7 @@
    "slug": "dubai",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 1
+   "trees": 2
   },
   {
    "city": "Maastricht",
@@ -742,14 +734,6 @@
    "status": "published",
    "demand_views_90d": 198913,
    "trees": 35
-  },
-  {
-   "city": "Bristol",
-   "country": "United Kingdom",
-   "slug": "bristol",
-   "status": "published",
-   "demand_views_90d": 163983,
-   "trees": 27
   },
   {
    "city": "Padua",
@@ -824,6 +808,14 @@
    "trees": 3
   },
   {
+   "city": "Nijmegen",
+   "country": "Netherlands",
+   "slug": "nijmegen",
+   "status": "published",
+   "demand_views_90d": 42338,
+   "trees": 20
+  },
+  {
    "city": "Cairo",
    "country": "Egypt",
    "slug": "cairo",
@@ -863,19 +855,19 @@
    "trees": 17
   },
   {
+   "city": "Alkmaar",
+   "country": "Netherlands",
+   "slug": "alkmaar",
+   "status": "published",
+   "trees": 11
+  },
+  {
    "city": "Granada",
    "country": "Spain",
    "slug": "granada",
    "status": "published",
    "demand_views_90d": 86361,
    "trees": 13
-  },
-  {
-   "city": "Alkmaar",
-   "country": "Netherlands",
-   "slug": "alkmaar",
-   "status": "published",
-   "trees": 11
   },
   {
    "city": "Cadiz",
@@ -1005,19 +997,19 @@
    "trees": 6
   },
   {
-   "city": "Istanbul",
-   "country": "Turkey",
-   "slug": "istanbul",
-   "status": "published",
-   "trees": 26
-  },
-  {
    "city": "Delft",
    "country": "Netherlands",
    "slug": "delft",
    "status": "published",
    "demand_views_90d": 31293,
    "trees": 12
+  },
+  {
+   "city": "Istanbul",
+   "country": "Turkey",
+   "slug": "istanbul",
+   "status": "published",
+   "trees": 26
   },
   {
    "city": "Cork",
@@ -1091,20 +1083,28 @@
    "note": "Opened 2026-08-31 from the Hitozato Kyoboku giant-tree database (Environment Ministry 2007 survey, per-tree coordinates) and Imada Hideki's 150 Giant and Notable Trees of Hokkaido (2018). A young city: no shrine here predates 1869, so the old trees are either Maruyama primeval forest remnants or settler imports."
   },
   {
-   "city": "Mumbai",
-   "country": "India",
-   "slug": "mumbai",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 3
-  },
-  {
    "city": "Breda",
    "country": "Netherlands",
    "slug": "breda",
    "status": "published",
    "demand_views_90d": 36579,
    "trees": 11
+  },
+  {
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "slug": "bristol",
+   "status": "published",
+   "demand_views_90d": 163983,
+   "trees": 27
+  },
+  {
+   "city": "Mumbai",
+   "country": "India",
+   "slug": "mumbai",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 3
   },
   {
    "city": "Antwerp",

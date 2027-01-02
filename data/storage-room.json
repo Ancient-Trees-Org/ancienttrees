@@ -1,33 +1,33 @@
 {
   "buckets": {
     "avatars": {
-      "bytes": 11240800,
-      "files": 150
+      "bytes": 11345299,
+      "files": 151
     },
     "feed": {
-      "bytes": 536105989,
-      "files": 3158
+      "bytes": 550709531,
+      "files": 3252
     },
     "photos": {
-      "bytes": 3562489755,
-      "files": 14587
+      "bytes": 3609044159,
+      "files": 14780
     },
     "shared-sightings": {
-      "bytes": 1521163038,
-      "files": 1764
+      "bytes": 1549180427,
+      "files": 1800
     },
     "shared-thumbs": {
-      "bytes": 150255500,
-      "files": 1763
+      "bytes": 153190802,
+      "files": 1799
     },
     "sightings": {
-      "bytes": 2649809344,
-      "files": 3121
+      "bytes": 2692138858,
+      "files": 3177
     },
     "sightings-large": {
-      "bytes": 75000821,
-      "files": 24
+      "bytes": 114183197,
+      "files": 38
     }
   },
-  "day": "2027-01-01"
+  "day": "2027-01-02"
 }

@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-31",
- "tagged_pages_shown": 168,
- "impressions": 1002,
+ "google_data_through": "2027-01-01",
+ "tagged_pages_shown": 167,
+ "impressions": 980,
  "clicks": 28,
  "pages": [
   {
@@ -361,24 +361,6 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-19"
-  },
-  {
-   "path": "/cambridge/newtons-apple-tree",
-   "impressions": 23,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-04",
-    "2026-11-06",
-    "2026-11-08",
-    "2026-11-14",
-    "2026-11-15",
-    "2026-11-16"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-16"
   },
   {
    "path": "/collections/trees-older-than-400-years",
@@ -840,6 +822,19 @@
    "last_day": "2026-11-08"
   },
   {
+   "path": "/copenhagen/beech-of-holmens-kirkegard",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-15",
+    "2026-12-27",
+    "2026-12-31"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-31"
+  },
+  {
    "path": "/dresden",
    "impressions": 5,
    "clicks": 0,
@@ -1011,18 +1006,6 @@
     "2026-12-27"
    ],
    "first_day": "2026-11-03",
-   "last_day": "2026-12-27"
-  },
-  {
-   "path": "/copenhagen/beech-of-holmens-kirkegard",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-12-15",
-    "2026-12-27"
-   ],
-   "first_day": "2026-11-02",
    "last_day": "2026-12-27"
   },
   {
