@@ -28933,6 +28933,37 @@
    "seen": "2027-01-02",
    "hold": "not_special",
    "judged": "2027-01-02"
+  },
+  {
+   "sighting_id": "e6866e58-93c9-47ee-841b-ead091bc0c3c",
+   "user_id": "p_ce6e1f2b5c8bc4fcf4762bd0",
+   "mine": false,
+   "name": "Mediterranean Hackberry",
+   "unsure_among": null,
+   "species": "Mediterranean Hackberry",
+   "age": "100",
+   "girth_cm": 420,
+   "girth_hugs": null,
+   "note": "Imponente \"Bagolaro\" posto a lato della chiesa parrocchiale dei Santi Pietro e Paolo apostoli.",
+   "latitude": 45.2961215851847,
+   "longitude": 11.1961085420582,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_ce6e1f2b5c8bc4fcf4762bd0/E6866E58-93C9-47EE-841B-EAD091BC0C3C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-02"
   }
  ]
 }
