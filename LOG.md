@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: nothing changed on the site; a website's picture kept off the Camphor Tree of Isola Bella
+
+- **An app photograph sent for the Camphor Tree of Isola Bella (stresa/stx_002) stays off the page.** It is a phone screenshot of ilregistrodeglialberi.it's page for the tree, with the browser bar, the site's close button and its caption round the picture, so the photograph is that site's (`not_theirs`). The trunk fits our camphor, but the tree stays without a photograph. Its coordinate was our own pin echoed back. No mail went: a photograph for a tree we already map has no submissions row.
+- This is the third picture today from the account that sent the Street View frames for the Hackberry of Isola Rizza and the Black Poplar of Vallese. **For Hidde:** the waiting draft to them (drafts/reply-reader-oppeano-poplar-2027-01-02.md) now says so, with one sentence you could add. Its mail text is unchanged.
+- Two new notes from the same reader, under their hackberry and their poplar, say where each stands and what it looks like. Neither doubts anything or falls under a reason to hide. Both are marked read.
+- Nothing else was waiting: no reports, note checks, readers' edits, feedback, tips, mailed photos, readers' words or copyright notices. The 12 open `mine` leads are our own account's and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: the Black Poplar of Vallese live, a new place near Verona; its picture was Street View
 
 - **New place, Oppeano (Province of Verona), with one tree: the Black Poplar of Vallese** (oppeano/opp_001). A reader sent it through the app today. It is on Italy's national list of monumental trees (MASAF 01/G080/VR/05: 675 cm round, 22 m tall), 15 m from the reader's pin, and OpenStreetMap maps a "Pioppo Monumentale" on the same spot. The pin is on the register's point and is approximate. The story gives the register's figures, plus the reader's own girth (about six metres) and age (about 80 years) as theirs. Titles are in eight languages, and the Japanese place name was added through city_names.py.

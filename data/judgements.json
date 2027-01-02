@@ -387,6 +387,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4f4b9a3f-beef-4c95-8376-627b3820844e",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Camphor Tree of Isola Bella",
+   "city": "Stresa",
+   "species": "Camphor Tree (Cinnamomum camphora)",
+   "photo": "out/sightings/4f4b9a3f-beef-4c95-8376-627b3820844e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Camphor Tree (Cinnamomum camphora)"
+   },
+   "verdict": "hold",
+   "reason": "not_theirs: a phone screenshot of ilregistrodeglialberi.it's page for the camphor, the browser bar and the site's caption round it; the picture is that site's. Kept off; the tree stays without a photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

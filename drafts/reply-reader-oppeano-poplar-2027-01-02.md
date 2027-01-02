@@ -5,6 +5,7 @@ For Hidde. Waits for your yes; nothing is sent.
 - audience: app user
 - Why a draft and not the standard mail: the tree is live on the MASAF register (01/G080/VR/05) and OpenStreetMap, without their picture, which carries "(c) Google" watermarks (a Street View frame). Neither hold_reply text fits: `doubt_photo_live` says we cannot tell who took it and that we will add it on a yes (we would not), and `not_theirs` says a photo of their own "puts it on the map" (it is already on it). tree_approved.py sends no congratulation for a tree without their own photo, so without this mail they hear nothing.
 - The same account sent a Street View frame of their hackberry this morning too (kept off; their own photo leads that page).
+- Later the same day they sent, for our Camphor Tree of Isola Bella (stresa/stx_002), a phone screenshot of ilregistrodeglialberi.it's page with its photograph (held `not_theirs`, no mail: a photo for a tree we map has no submissions row). If you want the mail to cover it too, one sentence can say pictures from websites or Google can't go on the pages.
 - They were mailed today (hackberry congratulation): the one-week rest per address means this needs `recent_ok`, or waits until 2027-01-09.
 - Link left out on purpose: the page is not deployed yet and press_links.py cannot check it. Add https://ancienttrees.app/... from `python3 scripts/press_links.py --link opp_001` once it is live.
 - English, word for word:
