@@ -431,6 +431,28 @@
    "agreed": null
   },
   {
+   "id": "sight:e4ddc47c-6afb-4021-b865-a5943c39e818",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Sunken Lane Yew of Weston-under-Penyard",
+   "city": "Weston-under-Penyard",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/e4ddc47c-6afb-4021-b865-a5943c39e818.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Same yew as the page's photo (both looks: the second stem right of the main trunk with its hooked limb); the whole tree, sharp, daylight, nobody in it, so it now leads and the photo with a child at the roots moves to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

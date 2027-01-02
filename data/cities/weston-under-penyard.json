@@ -41,20 +41,35 @@
       "curation_status": "flagged",
       "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (11ce69bd-8647-48fa-bf8f-edb83dcb4014), location_kind None. Photograph viewed: looking up at a huge yew on a bank of red earth, its roots pouring down the slope in a mass of ribbed coils, several thick stems rising into a wide spreading crown, a child standing among the roots at the left, daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m. The reader's own figures: name 'Ancient Yew Tree near Penyard Woods, Weston-under-Penyard, Herefordshire', species 'European Yew', age '700-1000 years old', girth 625 cm.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/wup_001-sunken-lane-yew-of-weston-under-penyard.jpg",
+        "url": "https://ancienttrees.app/photos/wup_001-the-sunken-lane-yew-of-weston-under-penyard-e4ddc47c.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1204,
+        "width": 1200,
         "height": 1600,
+        "taken_month": 12,
         "source": "contributor",
-        "contributor_user_id": "p_ba7c1e72d16db243f33ac193",
-        "sighting_id": "11ce69bd-8647-48fa-bf8f-edb83dcb4014",
-        "taken_month": 1,
-        "taken_month_basis": "the photograph's own date",
-        "people_shown": true,
-        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: looking up at a huge yew on a bank of red earth, its roots pouring down the slope in a mass of ribbed coils, several thick stems rising into a wide spreading crown, a child standing among the roots at the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+        "contributor_user_id": "p_373e5fd038454aac3df00232",
+        "sighting_id": "e4ddc47c-6afb-4021-b865-a5943c39e818",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2027-01-02: The same yew as on the page: the whole tree fills the frame, sharp, in daylight and colour, nobody in it, so it leads over our photograph with a person at the roots, which moves to the gallery. Species seen: flat dark needles in sprays, reddish flaking fluted bark, several stems: a yew. Fits the description: a broad many-stemmed yew whose bare roots pour in thick coils down a red earth bank beside a sunken track. Beside the photographs on the page: Same old yew on the eroded red bank: main ivy-wrapped trunk, the long low limb reaching left, the narrower second stem to the right with a limb hooking outward, and the same fluted root buttresses; the page's view is from a little further back and to the left.. The same trunk by: the narrower second stem right of the main ivy-wrapped trunk, with a limb hooking outward about two thirds up. A blind look agreed, by: a separate, narrower second stem stands to the right of the main ivy-wrapped trunk, with a limb that hooks out to the right about two thirds of the way up, both rising from one mass of exposed flared roots on an eroded bank.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wup_001-sunken-lane-yew-of-weston-under-penyard.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_ba7c1e72d16db243f33ac193",
+          "sighting_id": "11ce69bd-8647-48fa-bf8f-edb83dcb4014",
+          "taken_month": 1,
+          "taken_month_basis": "the photograph's own date",
+          "people_shown": true,
+          "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: looking up at a huge yew on a bank of red earth, its roots pouring down the slope in a mass of ribbed coils, several thick stems rising into a wide spreading crown, a child standing among the roots at the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        }
+      ]
     }
   ],
   "question_meta": "The sunken lane yew at Weston-under-Penyard near Ross-on-Wye: where it stands, how old it may be, and how to reach it.",
