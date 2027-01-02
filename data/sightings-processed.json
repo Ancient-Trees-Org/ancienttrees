@@ -16205,6 +16205,18 @@
   "e6866e58-93c9-47ee-841b-ead091bc0c3c": {
    "outcome": "published",
    "date": "2027-01-02"
+  },
+  "b4d5cb87-15bc-4e58-8c96-420cd21beff9": {
+   "outcome": "held",
+   "date": "2027-01-02",
+   "tree_id": "isr_001",
+   "reason": "not_theirs: a Google Street View frame, '(c) 2026 Google' repeated across sky, crown, cars and kerb; a plain Street View picture is not the reader's own photograph."
+  },
+  "6db119fa-4878-4d44-944a-81720f61b190": {
+   "outcome": "rejected",
+   "date": "2027-01-02",
+   "tree_id": "isr_001",
+   "reason": "duplicate of b4d5cb87, the same Google Street View frame sent twice (not_theirs)."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

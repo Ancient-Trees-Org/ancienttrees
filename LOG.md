@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: nothing changed on the site; a Street View picture kept off the Hackberry of Isola Rizza
+
+- **Two app photographs sent for the Hackberry of Isola Rizza (isr_001) stay off the page.** They are the same file twice. The picture carries "(c) 2026 Google" watermarks across the sky, the crown, the cars and the kerb: it is a Google Street View frame, not a photograph the reader took. The first is held `not_theirs` and the second rejected as a duplicate of it. Neither was in the strip. No mail went: a photograph sent for a tree we already map has no submissions row, and hold_reply.py said so. The reader's own photograph still leads the page.
+- One new note, on the Provost's Plane (dub_005), is a short word of praise with nothing to check or hide. It is marked read.
+- Nothing else was waiting: no reports, note checks, readers' edits, feedback, tips or copyright notices. The 12 open `mine` leads are our own account's and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: the Hackberry of Isola Rizza live, a new place near Verona
 
 - **New place, Isola Rizza (Province of Verona), with one tree: the Hackberry of Isola Rizza** (isola-rizza/isr_001). A reader sent it through the app. It is a Mediterranean hackberry (bagolaro) beside the parish church of Santi Pietro e Paolo. The photograph shows a broad mossy trunk that splits at head height into six or more smooth grey stems under a yellowing crown. It is sharp, in daylight and colour, with nobody in it and no text over it, and it leads the page. The reader measured 420 cm round, which is large for the species, and gives about 100 years. Both figures are stated on the page as theirs (girth in the story, not in `girth_cm`). OpenStreetMap already maps a "Bagolaro monumentale" 7 m from their pin, and the church is about 40 m away. The tree is not on the MASAF national list. The pin was placed by hand, so it is approximate. `season_seen` is turning; the file has no date, so it is filed as November from the autumn colour. Titles are in eight languages and the Japanese name was added through city_names.py. The congratulation mail goes through tell-readers after the deploy.

@@ -303,6 +303,50 @@
    "agreed": null
   },
   {
+   "id": "sight:b4d5cb87-15bc-4e58-8c96-420cd21beff9",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Hackberry of Isola Rizza",
+   "city": "Isola Rizza",
+   "species": "Mediterranean Hackberry (Celtis australis)",
+   "photo": "out/sightings/b4d5cb87-15bc-4e58-8c96-420cd21beff9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mediterranean Hackberry (Celtis australis)"
+   },
+   "verdict": "hold",
+   "reason": "not_theirs: a Google Street View frame, watermark repeated across the image; our reader photograph stays the lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:6db119fa-4878-4d44-944a-81720f61b190",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Hackberry of Isola Rizza",
+   "city": "Isola Rizza",
+   "species": "Mediterranean Hackberry (Celtis australis)",
+   "photo": "out/sightings/6db119fa-4878-4d44-944a-81720f61b190.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mediterranean Hackberry (Celtis australis)"
+   },
+   "verdict": "hold",
+   "reason": "not_theirs: the same Google Street View frame sent a second time, rejected as a duplicate",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
