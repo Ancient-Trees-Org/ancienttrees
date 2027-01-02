@@ -5726,6 +5726,16 @@
         "The Karri Forest of the Beedelup Falls Walk"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_ce6e1f2b5c8bc4fcf4762bd0",
+      "place_slug": "isola-rizza",
+      "place_name": "Isola Rizza",
+      "date": "2027-01-02",
+      "trees": [
+        "The Hackberry of Isola Rizza"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
