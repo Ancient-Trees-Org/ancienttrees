@@ -29130,6 +29130,37 @@
    "seen": "2027-01-02",
    "judged": "2027-01-02",
    "published_as": "copenhagen/cop_066"
+  },
+  {
+   "sighting_id": "7629d8ab-4dee-4d7b-8a9c-75bf7d4b139b",
+   "user_id": "p_c9765344949caacaeb63dbf7",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "circa 500 ans",
+   "girth_cm": 750,
+   "girth_hugs": null,
+   "note": "Chêne pédonculé de plus de cinq siècles, planté au Moyen Âge, d'une circonférence d'environ 7,50 m\nAujourd'hui totalement creux, il fait l'objet d'un suivi particulier consistant à mesurer sa croissance\nIl a été labellisé « arbre remarquable de France » en 2002 par l'association ARBRES\n\nL'histoire de la protection par l'AFFO. Le cantonnier du village découvre l'arbre par hasard dans un pré en 1992\nL'Association Faune et Flore de l'Orne (AFFO), qui venait de publier Les vieux arbres de l'Orne, dé",
+   "latitude": 48.4362724889567,
+   "longitude": 0.42157065344621,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_c9765344949caacaeb63dbf7/7629D8AB-4DEE-4D7B-8A9C-75BF7D4B139B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-02"
   }
  ]
 }
