@@ -284,7 +284,9 @@
   "p_865b939f1d171c451a6635fb|bga_001": "2027-01-01",
   "p_38f879252212107efffdb23f|mvd_001": "2027-01-02",
   "p_1c8ef810e27053c97622a41b|pem_005": "2027-01-02",
-  "p_4a3e8be0cafb822ba00b39d3|gsb_001": "2027-01-02"
+  "p_4a3e8be0cafb822ba00b39d3|gsb_001": "2027-01-02",
+  "p_ce6e1f2b5c8bc4fcf4762bd0|opp_001": "2027-01-02",
+  "p_ce6e1f2b5c8bc4fcf4762bd0|isr_001": "2027-01-02"
  },
  "left": {
   "tgr_005": "follows the New Zealand Tree Register's description of the tree (BPR/1368) nearly word for word",
