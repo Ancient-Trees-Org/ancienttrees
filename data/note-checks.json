@@ -1746,6 +1746,16 @@
    "outcome": "holds",
    "what": "already on the page: the low limbs and the open-grown shape are in the story and recognition line, their age estimate is in the fields; no doubt in it",
    "closed": "2027-01-02"
+  },
+  "p_ea8f73a2e755927ac33f90a1|wok_002": {
+   "tree_id": "wok_002",
+   "city": "woking",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2027-01-02T16:43:37.736014+00:00",
+   "flagged": "2027-01-02T16:45:38",
+   "status": "open"
   }
  }
 }

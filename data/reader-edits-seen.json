@@ -2527,6 +2527,22 @@
     "species": null
    }
   },
+  "427c1fa3-a296-4664-a823-a2f09b3af340": {
+   "seen_at": "2027-01-02T16:45:40",
+   "tree": "woking/wok_002",
+   "values": {
+    "age": "1000",
+    "girth_cm": 600,
+    "lat": 51.305606,
+    "lng": -0.630047,
+    "months": [
+     12
+    ],
+    "name": "Pedunculate Oak in Woking",
+    "note": "6aa8979f78803e6c",
+    "species": "Pedunculate Oak"
+   }
+  },
   "42bf3f13-eeda-46c9-a088-6009b81f758c": {
    "seen_at": "2026-12-06T09:45:22",
    "tree": "cimadolmo/cmd_001",
