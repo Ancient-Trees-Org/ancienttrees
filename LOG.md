@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: the Blue Cedar of Coghills Creek has its first photograph
+
+- **The Blue Cedar of Coghills Creek (learmonth/lrm_004) now has a photograph.** A reader sent it through the app, and the page had none before. It shows the whole cedar in daylight beside the weatherboard Coghills Creek Community Hall, with the hall's name board in the frame. That fits the story and the recognition line ("the only big tree beside the hall"). There was nothing on the page to compare it with, so no blind look was needed, and it leads the page. A visitor stands at the left, so it carries `people_shown`: the first photograph without a person takes the lead from it. The pin was not moved. The coordinate was our own pin sent back (0 m, no `location_kind`). No season is set, because it is an evergreen. The photo mail goes through the usual route.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback, tips, mail-quote yeses or copyright notices. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: nothing changed on the site
 
 - Nothing changed in the product this run. No new tree or photograph was waiting.

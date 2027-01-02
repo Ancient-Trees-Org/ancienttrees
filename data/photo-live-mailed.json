@@ -5221,7 +5221,17 @@
   },
   "p_c29c617c4c8fd12cb81e6f3b": {
    "last": "2027-01-01",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "79ff4f63-016b-43f4-9c84-5e57dd7471c1",
+     "tree_id": "lrm_004",
+     "tree_name": "The Blue Cedar of Coghills Creek",
+     "city": "Learmonth",
+     "city_slug": "learmonth",
+     "display_name": null,
+     "live": "2027-01-02"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "1cc034c2-de52-4530-b2fe-da80877e39f9",

@@ -180,10 +180,18 @@
       "curation_status": "flagged",
       "verify_notes": "Marked private in the dataset; the city's report says unrestricted, public hall. Height 25 m, spread 18 m, health good, structure excellent, estimated age 120 in the report (about 2017 to 2020). Aerial image of December 2024 looked at on 2026-12-29.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lrm_004-the-blue-cedar-of-coghills-creek.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 720,
+        "height": 1600,
+        "taken_month": 1,
+        "people_shown": true,
+        "source": "contributor",
+        "contributor_user_id": "p_c29c617c4c8fd12cb81e6f3b",
+        "sighting_id": "79ff4f63-016b-43f4-9c84-5e57dd7471c1",
+        "note": "Photographed by a reader and sent through the app (2027-01-02); a viewing pass approved it on 2027-01-02: The whole tree in daylight and colour beside the weatherboard Coghills Creek Community Hall, its board in frame; the page had no photograph, so this leads. A visitor stands at the left, noticeable at card size. Species seen: tall conifer with tiered, flat sprays of short needles, a broad single trunk, the habit of a cedar; the needles read blue-green in the sun. Fits the description: a big lone cedar standing over a small public weatherboard hall in open grassland, the hall's name board reading '...S CREEK COMMUNITY HALL'; the only big tree beside the hall.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     }
   ]

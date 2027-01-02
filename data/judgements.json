@@ -18,6 +18,28 @@
    "agreed": null
   },
   {
+   "id": "sight:79ff4f63-016b-43f4-9c84-5e57dd7471c1",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Blue Cedar of Coghills Creek",
+   "city": "Learmonth",
+   "species": "Atlas Cedar (Cedrus atlantica 'Glauca')",
+   "photo": "out/sightings/79ff4f63-016b-43f4-9c84-5e57dd7471c1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Atlas Cedar (Cedrus atlantica 'Glauca')"
+   },
+   "verdict": "publish",
+   "reason": "The whole cedar beside the Coghills Creek Community Hall in daylight; leads the page, which had no photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
