@@ -60,6 +60,12 @@ def test_an_in_app_browsers_missing_bridge_is_not_ours():
     assert not web_errors.is_foreign("ReferenceError: Can't find variable: atCollection")
 
 
+def test_an_embedded_browsers_lost_object_is_not_ours():
+    """2027-01-01: one link scanner's browser lit the Web light orange."""
+    assert web_errors.is_foreign("Object Not Found Matching Id:2, MethodName:update, ParamCount:4")
+    assert not web_errors.is_foreign("NotFoundError: Object not found")
+
+
 def test_one_report_stays_orange():
     t = web_errors.group([row("Error: Na", "/", 3)], now=NOW)[0]
     assert t["new"] and not t["spreading"], t

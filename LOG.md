@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 digest: a link scanner's error no longer colours the web light
+
+- Nothing changed in the product. The web light was orange on one report from the home page, "Object Not Found Matching Id:2, MethodName:update", the message an embedded Chrome such as a mail link scanner gives when its own bridge loses an object. None of our code has that text. scripts/web_errors.py now leaves it out, with a test.
+- The Mac's main folder held a second copy of the night shift's log commit, which blocked the digest from taking in main. The copy is gone; every unsaved edit stayed.
+
 ## 2027-01-02 night shift (Mac): nothing red, the button test did not run
 
 - Nothing changed in the product. The run started at 06:06 instead of 03:00, commands were slow, and the 06:45 stop passed before any simulator work. **The iPhone button test did not run.**

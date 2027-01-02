@@ -89,7 +89,10 @@ FOREIGN = re.compile(
     # An in-app browser on the iPhone calling a bridge it did not inject
     # (2026-12-28: one report, line 1 of the page; the name is in none of our
     # scripts, and another site reports the same one from an in-app browser).
-    r"|^(Uncaught )?ReferenceError: (Can't find variable: __alhWeb|__alhWeb is not defined)$",
+    r"|^(Uncaught )?ReferenceError: (Can't find variable: __alhWeb|__alhWeb is not defined)$"
+    # An embedded Chrome (CefSharp, as mail link scanners use) whose own bridge
+    # lost an object (2027-01-01: one report on /). Ids and counts differ.
+    r"|^(Uncaught )?Object Not Found Matching Id:\d+, MethodName:\w+, ParamCount:\d+$",
     re.I)
 
 
