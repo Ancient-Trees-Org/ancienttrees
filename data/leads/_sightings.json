@@ -28907,6 +28907,32 @@
    "seen": "2027-01-01",
    "judged": "2027-01-01",
    "published_as": "gisborne/gsb_001"
+  },
+  {
+   "sighting_id": "2540b0de-a0ab-41e9-9645-e9e9054990f9",
+   "user_id": "p_0b409d64fa8e01dad99e3961",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 36.562251312156,
+   "longitude": 136.662887466113,
+   "near": "Kanazawa",
+   "location_kind": null,
+   "photo": "p_0b409d64fa8e01dad99e3961/2540B0DE-A0AB-41E9-9645-E9E9054990F9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 6,
+   "sent_for": "kan_003",
+   "status": "held",
+   "why": "not_special: judged from the photograph 2027-01-02. A mature upright garden pine in Kenrokuen with one central snow-rope pole, standing on a snowy moss lawn in a row of pines of the same size; the red-barked pine in the foreground is bigger. Nothing sets it apart in its own setting, where the garden ropes more than 800 trees each winter. Sent for the Karasaki Pine (kan_003), which it is not: that tree is low and wide over Kasumigaike. Sharp, daylight, snow falling, nobody noticeable in frame.",
+   "seen": "2027-01-02",
+   "hold": "not_special",
+   "judged": "2027-01-02"
   }
  ]
 }

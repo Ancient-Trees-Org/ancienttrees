@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: nothing changed on the site; a Kenrokuen pine held
+
+- Nothing changed in the product this run.
+- A reader sent a winter photograph through the app for **the Karasaki Pine (kanazawa/kan_003)**, which still has no photograph. It shows a different pine. The photo is of a tall, upright pine with one central snow-rope pole, standing on a snowy moss lawn in a row of pines. There is no pond in the frame. The page describes a tree that runs out low and wide over Kasumigaike. Our pin is approximate (the pond) and the photo has no `location_kind`, so distance settled nothing. The verdict is `other_tree`. Judged as a new tree, it is held `not_special`: it is a garden pine no bigger than its neighbours, and the garden ropes more than 800 trees each winter. This is a judgement call, so it shows on his inspect page. The rules send no mail for this.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback, tips, mail-quote yeses or copyright notices. The 12 open `mine` leads are our own account's and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: the Raised-Root Pine in Kenrokuen has a reader's winter photograph leading
 
 - **The Raised-Root Pine (kanazawa/kan_004) now leads with a reader's photograph.** They sent it through the app today. It shows the whole black pine on its moss mound, with the bare roots standing above the ground, the trunk splitting above them, the prop poles round it and fresh snow on the lawn. It is sharp, in daylight and colour, and upright. Its GPS is 19 m from our pin. I matched it to our Commons close-up by the raised roots under the fork. The blind look answered `cannot_tell`: in a wide view the roots are too small to match one by one. It saw no second tree, and no GPS speaks against it, so the photograph went up under the 2026-12-20 rule. The Commons close-up moved to the gallery. `season_seen` snow, month 1. Pin unchanged (ours is confirmed). The photo mail is queued for after the deploy.

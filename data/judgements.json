@@ -84,6 +84,49 @@
    "agreed": null
   },
   {
+   "id": "sight:2540b0de-a0ab-41e9-9645-e9e9054990f9",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Karasaki Pine",
+   "city": "Kanazawa",
+   "species": "Japanese Black Pine (Pinus thunbergii)",
+   "photo": "out/sightings/2540b0de-a0ab-41e9-9645-e9e9054990f9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Black Pine (Pinus thunbergii)"
+   },
+   "verdict": "hold",
+   "reason": "other_tree: not the Karasaki Pine; an upright pine with one rope pole on a moss lawn, not low and wide over Kasumigaike. Now a lead of its own.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2540b0de-a0ab-41e9-9645-e9e9054990f9",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Kanazawa",
+   "species": null,
+   "photo": "p_0b409d64fa8e01dad99e3961/2540B0DE-A0AB-41E9-9645-E9E9054990F9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_special: a mature garden pine in Kenrokuen in a row of pines of the same size, one of the 800-odd roped each winter; nothing sets it apart in its setting.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
