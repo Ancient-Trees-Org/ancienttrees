@@ -1,0 +1,80 @@
+{
+  "city": "Saint-Denis-d'Oléron",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Saint-Denis-d'Oléron is the village at the northern tip of the Île d'Oléron, the big island off the Atlantic coast of Charente-Maritime, joined to the mainland by a bridge. Beside a gravel path north of the hamlet of Les Moricières grows a Monterey cypress whose trunk splits near the ground into leaning, twisting limbs. A visitor measured it at about 1.2 metres round and puts it at about 100 years old.",
+  "meta_description": "A Monterey cypress by a gravel path at Saint-Denis-d'Oléron, the northern tip of the Île d'Oléron: where it stands and how to find it.",
+  "hero_tree_id": "ole_001",
+  "oldest_tree_id": "ole_001",
+  "question_meta": "The tree we map in Saint-Denis-d'Oléron is a Monterey cypress beside a gravel path north of Les Moricières.",
+  "question_answer": "The tree we map in Saint-Denis-d'Oléron is the Monterey Cypress of Saint-Denis-d'Oléron, beside a gravel path north of the hamlet of Les Moricières, about 1.2 metres round as a visitor measured it.",
+  "question_context": "Saint-Denis-d'Oléron is the northernmost commune of the Île d'Oléron, the largest island on France's Atlantic coast after Corsica, in the department of Charente-Maritime. The island is reached by a road bridge from the mainland near Marennes, and its northern tip ends at the Pointe de Chassiron and its lighthouse. The land here is low, sandy and open to the ocean. The Monterey cypress is a tree of a few headlands in California, planted since the nineteenth century along the coasts of western Europe because it stands up to wind and salt better than most trees. The one we map grows beside a gravel path north of the hamlet of Les Moricières. Its trunk divides close to the ground into several leaning, twisting limbs, one of which runs out almost level above its bare roots, under a dense dark crown. A visitor who photographed it measured it at about 1.2 metres round and gives it about 100 years. It is on no register we know of. It stands beside the path and is free to visit. We hope visitors will send more of the island's old trees.",
+  "faq": [
+    {
+      "q": "Where is the Monterey Cypress of Saint-Denis-d'Oléron?",
+      "a": "Beside a gravel path north of the hamlet of Les Moricières, in Saint-Denis-d'Oléron at the northern tip of the Île d'Oléron, Charente-Maritime."
+    },
+    {
+      "q": "How big is the Monterey Cypress of Saint-Denis-d'Oléron?",
+      "a": "About 1.2 metres round, as a visitor measured it. No survey of its height or age is known to us; the same visitor puts it at about 100 years."
+    },
+    {
+      "q": "Can I visit the Monterey Cypress of Saint-Denis-d'Oléron?",
+      "a": "Yes. It stands beside a gravel path, free to visit."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ole_001",
+      "name": "The Monterey Cypress of Saint-Denis-d'Oléron",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "age_estimate": "about 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Beside a gravel path north of Les Moricières, Saint-Denis-d'Oléron, Charente-Maritime",
+        "latitude": 46.0415166666667,
+        "longitude": -1.38797,
+        "neighbourhood": "Les Moricières"
+      },
+      "story": "A Monterey cypress, the Californian coastal tree planted along Atlantic shores for standing up to wind and salt, beside a gravel path near Saint-Denis-d'Oléron, at the northern tip of the Île d'Oléron. It is about 1.2 metres round, as a visitor measured it, and about 100 years old by their estimate.",
+      "how_to_recognise": "Beside the gravel path: a low cypress whose trunk splits near the ground into leaning, twisting limbs, one long pale limb running out almost level over its bare roots.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-02 with a photograph (sighting 4fbcc891-48cb-4317-aeee-f79a3b81d2df)"
+      ],
+      "access": "Beside a gravel path at the northern tip of the island, near Saint-Denis-d'Oléron, where the reader stood; free.",
+      "found_by_reader": {
+        "sighting_id": "4fbcc891-48cb-4317-aeee-f79a3b81d2df",
+        "date": "2027-01-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4fbcc891-48cb-4317-aeee-f79a3b81d2df",
+        "moved_m": 0,
+        "date": "2027-01-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-02 reader judge: sent by a reader through the app (sighting 4fbcc891-48cb-4317-aeee-f79a3b81d2df), named 'Monterey Cypress in Saint-Denis-d'Oléron', species 'Monterey Cypress', age '100', girth 120 cm, location from the photograph's own GPS. Photograph viewed: a Monterey cypress beside a gravel path, its trunk splitting low into leaning, twisting limbs, one long pale limb running out almost level to the right over bare, spreading roots, a dense dark crown with round cones against a blue sky, scrub behind; daylight, colour, sharp, no people, no text. Species fits (scale-leaved sprays, round cones). No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Nearest road in OpenStreetMap: Impasse des Beaupins, Les Moricières, about 180 m south. The girth and age are the reader's and stated as theirs. Published under the closed list for a reader's tree (Hidde, 2026-11-17): a wind-shaped old cypress that stands out on the island's tip.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ole_001-monterey-cypress-of-saint-denis-d-oleron.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_3a57dc889b5caf8e17dd5e82",
+        "sighting_id": "4fbcc891-48cb-4317-aeee-f79a3b81d2df",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-02, through the app); viewed and approved on 2027-01-02: a Monterey cypress beside a gravel path, its trunk splitting low into leaning, twisting limbs, one long pale limb running out almost level to the right over bare, spreading roots, a dense dark crown with round cones against a blue sky, scrub behind; daylight, colour, sharp, no people, no text. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

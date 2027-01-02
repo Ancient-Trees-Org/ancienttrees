@@ -468,8 +468,8 @@
    ],
    "register": null,
    "measure": null,
-   "verdict": "lead",
-   "reason": "Our own account's test photograph (mine, named Demo), sent for the Totteridge Yew from an Amsterdam coordinate; it shows a camphor with a shimenawa rope at a Shinto shrine, so another tree. Own-account photographs are never published or credited: it stays a lead.",
+   "verdict": "hold",
+   "reason": "Sent from our own account with a coordinate in Amsterdam. Photograph viewed beside nagoya/ngy_002: the same Atsuta Shrine camphor (moss-covered root mound under the shimenawa, fence, shrine shelter). Duplicate of nagoya/ngy_002; our own photos are never published.",
    "hidde": null,
    "agreed": null
   },
@@ -601,6 +601,34 @@
    },
    "verdict": "reject",
    "reason": "Duplicate: the same file, byte for byte, as 5f715895, sent by the same reader at the same moment.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:4fbcc891-48cb-4317-aeee-f79a3b81d2df",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "Monterey Cypress in Saint-Denis-d'Oléron",
+   "city": null,
+   "species": "Monterey Cypress",
+   "photo": "p_3a57dc889b5caf8e17dd5e82/4FBCC891-48CB-4317-AEEE-F79A3B81D2DF.jpg",
+   "reader_note": "There are not that many old trees at the tip of Ile d’Oleron. It is interesting to see how the wind and the salt have shaped it.",
+   "reader_girth_cm": 120,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Monterey Cypress"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a wind-shaped Monterey cypress beside a gravel path at the northern tip of the Ile d'Oleron, trunk splitting low into leaning twisting limbs over bare roots; daylight, sharp, no people. Photo GPS fix. Stands out in its setting, so live as saint-denis-d-oleron/ole_001 under the closed list.",
    "hidde": null,
    "agreed": null
   },

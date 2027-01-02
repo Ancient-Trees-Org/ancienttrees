@@ -29033,9 +29033,11 @@
    "extra_files": [],
    "nearest_published_m": 358114,
    "sent_for": "lon_001",
-   "status": "lead",
-   "why": "sent as a photograph of lon_001, but it shows a different tree (wrong_tree: a broad evergreen camphor-like tree with a shimenawa rope round the trunk, a wooden fence and a shrine shelter with sake barrels, a Shinto shrine precinct; the Totteridge Yew is a hollow p), so it matches no tree we map: judge it as a new tree.",
-   "seen": "2027-01-02"
+   "status": "duplicate",
+   "why": "Photograph viewed 2027-01-02 beside the lead photograph of nagoya/ngy_002: the same camphor at Atsuta Shrine, by the rounded moss-covered root mound at the trunk's foot under the shimenawa rope with shide, the trunk splitting above it into many twisting limbs, the wooden fence in front and the shrine shelter on the left. Sent from our own account (mine) with a coordinate in Amsterdam, so it is never published or credited; the tree is already on the map.",
+   "seen": "2027-01-02",
+   "duplicate_of": "nagoya/ngy_002",
+   "judged": "2027-01-02"
   },
   {
    "sighting_id": "d9403b9c-c63f-4d93-a5c6-396f9f02248e",
@@ -29090,9 +29092,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-02"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-02: a Monterey cypress beside a gravel path, its trunk splitting low into leaning, twisting limbs, one long pale limb running out almost level to the right over bare, spreading roots, a dense dark crown with round cones against a blue sky, scrub behind; daylight, colour, sharp, no people, no text. Live as saint-denis-d-oleron/ole_001 under the closed list (Hidde, 2026-11-17), pinned on the photograph's own GPS.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "saint-denis-d-oleron/ole_001"
   }
  ]
 }

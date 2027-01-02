@@ -16253,10 +16253,11 @@
    "pin_checked": "2027-01-02"
   },
   "d92928e3-3c11-42b5-96b9-ddb2b7006b61": {
-   "outcome": "other_tree",
+   "outcome": "duplicate",
    "date": "2027-01-02",
    "tree_id": "lon_001",
-   "reason": "wrong_tree: a broad evergreen camphor-like tree with a shimenawa rope round the trunk, a wooden fence and a shrine shelter with sake barrels, a Shinto shrine precinct; the Totteridge Yew is a hollow propped yew in an English churchyard. Sent from our own account (mine), named Demo, coordinate in Ams"
+   "reason": "wrong_tree: a broad evergreen camphor-like tree with a shimenawa rope round the trunk, a wooden fence and a shrine shelter with sake barrels, a Shinto shrine precinct; the Totteridge Yew is a hollow propped yew in an English churchyard. Sent from our own account (mine), named Demo, coordinate in Ams",
+   "duplicate_of": "nagoya/ngy_002"
   },
   "0fefd8a1-d18d-495d-9e0a-7657b26f8ce1": {
    "outcome": "rejected",
@@ -16307,8 +16308,12 @@
    "reason": "duplicate: the same file, byte for byte, as sighting 5f715895 sent the same moment by the same reader"
   },
   "4fbcc891-48cb-4317-aeee-f79a3b81d2df": {
-   "outcome": "lead",
-   "date": "2027-01-02"
+   "outcome": "published",
+   "date": "2027-01-02",
+   "tree_id": "ole_001",
+   "reason": "new tree: a wind-shaped Monterey cypress beside a gravel path on the Île d'Oléron",
+   "city_slug": "saint-denis-d-oleron",
+   "file": "ole_001-monterey-cypress-of-saint-denis-d-oleron.jpg"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
