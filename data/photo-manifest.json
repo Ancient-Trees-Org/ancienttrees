@@ -49,6 +49,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/agr_007-broad-olive-of-the-temple-of-juno-terrace.jpg": {
+   "base": "agr_007-broad-olive-of-the-temple-of-juno-terrace",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/agm_001-the-whistler-cork-oak-sobreiro-assobiador-5ab7282f.jpg": {
    "base": "agm_001-the-whistler-cork-oak-sobreiro-assobiador-5ab7282f",
    "widths": [
@@ -641,6 +647,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/aso_001-el-castagner-of-asolo-11e061ca-x1.jpg": {
+   "base": "aso_001-el-castagner-of-asolo-11e061ca-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/aso_001-el-castagner-sign.jpg": {
+   "base": "aso_001-el-castagner-sign",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/aso_001-el-castagner-of-asolo-11e061ca-x2.jpg": {
+   "base": "aso_001-el-castagner-of-asolo-11e061ca-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tasso-del-Conte-Pucci-%28Assisi%29.jpg": {
    "base": "asi_001-the-yew-of-count-pucci",
    "widths": [
@@ -1040,6 +1064,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bhr_001-tree-of-life.jpg": {
+   "base": "bhr_001-tree-of-life",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tongliang_Great_Banyan_20260923.jpg": {
    "base": "phu_001-the-great-banyan-of-tongliang",
    "widths": [
@@ -1380,6 +1410,12 @@
   },
   "https://ancienttrees.app/photos/bdl_001-magnolia-of-bardolino-s-lakeside-park.jpg": {
    "base": "bdl_001-magnolia-of-bardolino-s-lakeside-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bga_001-chestnut-of-renaio.jpg": {
+   "base": "bga_001-chestnut-of-renaio",
    "widths": [
     500
    ]
@@ -2554,6 +2590,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bhm_009-the-patcham-peace-yew.jpg": {
+   "base": "bhm_009-the-patcham-peace-yew",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/473476603/large.jpg": {
    "base": "bne_004-the-banyan-tree-of-city-botanic-gardens",
    "widths": [
@@ -3184,6 +3226,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cam_001-newton-s-apple-tree.jpg": {
+   "base": "cam_001-newton-s-apple-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cam_001-newton-s-apple-tree-6aaf631c-x1.jpg": {
+   "base": "cam_001-newton-s-apple-tree-6aaf631c-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cam_011-the-great-oriental-plane-of-emmanuel-college-b43d0c0b-x3.jpg": {
    "base": "cam_011-the-great-oriental-plane-of-emmanuel-college-b43d0c0b-x3",
    "widths": [
@@ -3436,6 +3490,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ctv_003-figs-of-plaza-de-san-francisco.jpg": {
+   "base": "ctv_003-figs-of-plaza-de-san-francisco",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ctv_003-figs-of-plaza-de-san-francisco-9fa94bfc.jpg": {
+   "base": "ctv_003-figs-of-plaza-de-san-francisco-9fa94bfc",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cgo_001-great-beech-of-casargo.jpg": {
    "base": "cgo_001-great-beech-of-casargo",
    "widths": [
@@ -3526,6 +3592,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cmn_001-the-royal-oak-of-castlemaine-d4bcf8bc.jpg": {
+   "base": "cmn_001-the-royal-oak-of-castlemaine-d4bcf8bc",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-4dff68aa-x2.jpg": {
    "base": "cmn_002-the-forked-stone-pine-of-castlemaine-4dff68aa-x2",
    "widths": [
@@ -3546,6 +3618,18 @@
   },
   "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-7ac50a32.jpg": {
    "base": "cmn_002-the-forked-stone-pine-of-castlemaine-7ac50a32",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cmn_002-the-forked-stone-pine-of-castlemaine-101372d7.jpg": {
+   "base": "cmn_002-the-forked-stone-pine-of-castlemaine-101372d7",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cmn_003-the-big-tree-of-guildford-11018a6a.jpg": {
+   "base": "cmn_003-the-big-tree-of-guildford-11018a6a",
    "widths": [
     500
    ]
@@ -3864,6 +3948,12 @@
   },
   "https://ancienttrees.app/photos/chs_001-the-angel-oak-78b88780-x2.jpg": {
    "base": "chs_001-the-angel-oak-78b88780-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/chs_004-the-arcadian-oak.jpg": {
+   "base": "chs_004-the-arcadian-oak",
    "widths": [
     500
    ]
@@ -4951,6 +5041,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/crt_001-the-olive-tree-of-vouves-ddef91de.jpg": {
+   "base": "crt_001-the-olive-tree-of-vouves-ddef91de",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crt_002-the-olive-tree-of-azoria-kavousi-e5c72d4f.jpg": {
    "base": "crt_002-the-olive-tree-of-azoria-kavousi-e5c72d4f",
    "widths": [
@@ -5157,6 +5253,18 @@
   },
   "https://ancienttrees.app/photos/dyl_001-blue-atlas-cedar-of-wombat-hill-x1.jpg": {
    "base": "dyl_001-blue-atlas-cedar-of-wombat-hill-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dyl_001-the-blue-atlas-cedar-of-wombat-hill-5e6429d2.jpg": {
+   "base": "dyl_001-the-blue-atlas-cedar-of-wombat-hill-5e6429d2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dyl_002-the-spreading-horse-chestnut-of-wombat-hill-a2e9849b.jpg": {
+   "base": "dyl_002-the-spreading-horse-chestnut-of-wombat-hill-a2e9849b",
    "widths": [
     500
    ]
@@ -6212,6 +6320,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tor%C3%B8deika-lite-Birgit-Broso.jpg": {
    "base": "fdr_002-the-tor-d-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/fbk_001-moreton-bay-fig-of-fallbrook.jpg": {
+   "base": "fbk_001-moreton-bay-fig-of-fallbrook",
    "widths": [
     500
    ]
@@ -7307,6 +7421,12 @@
   },
   "https://ancienttrees.app/photos/gir_008-the-plane-by-the-mercat-del-lle-fcda4265.jpg": {
    "base": "gir_008-the-plane-by-the-mercat-del-lle-fcda4265",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gsb_001-courthouse-pohutukawa-of-gisborne.jpg": {
+   "base": "gsb_001-courthouse-pohutukawa-of-gisborne",
    "widths": [
     500
    ]
@@ -8853,6 +8973,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/isr_001-hackberry-of-isola-rizza.jpg": {
+   "base": "isr_001-hackberry-of-isola-rizza",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/isp_001-plane-of-cinar-street.jpg": {
    "base": "isp_001-plane-of-cinar-street",
    "widths": [
@@ -9265,6 +9391,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/kan_004-the-raised-root-pine-f8d1d71e.jpg": {
+   "base": "kan_004-the-raised-root-pine-f8d1d71e",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4e/Kenroku-en_pine_with_raised_roots_close_up.jpg": {
    "base": "kan_004-the-raised-root-pine",
    "widths": [
@@ -9519,6 +9651,12 @@
   },
   "https://ancienttrees.app/photos/kya_001-hollow-strangler-fig-of-khao-yai.jpg": {
    "base": "kya_001-hollow-strangler-fig-of-khao-yai",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kmg_001-the-glencormac-yew.jpg": {
+   "base": "kmg_001-the-glencormac-yew",
    "widths": [
     500
    ]
@@ -10311,6 +10449,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/lrm_003-the-shire-secretary-s-cedar.jpg": {
+   "base": "lrm_003-the-shire-secretary-s-cedar",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lrm_004-the-blue-cedar-of-coghills-creek.jpg": {
+   "base": "lrm_004-the-blue-cedar-of-coghills-creek",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/a3/2021_Millennial_Carrasca_of_Lecina_ES.jpg": {
    "base": "lec_001-carrasca-milenaria-de-lecina",
    "widths": [
@@ -10945,6 +11095,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Cheapside_Plane_%281%29.jpg": {
    "base": "lon_003-the-cheapside-plane",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/lon_004-the-berkeley-square-plane-442de7b1.jpg": {
+   "base": "lon_004-the-berkeley-square-plane-442de7b1",
    "widths": [
     500
    ]
@@ -13106,6 +13262,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mvd_001-cedar-of-lebanon-in-the-prado.jpg": {
+   "base": "mvd_001-cedar-of-lebanon-in-the-prado",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/576435705/medium.jpg": {
    "base": "mtl_013-the-mcgill-katsura",
    "widths": [
@@ -14410,6 +14572,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/olp_001-prince-of-wales-oak.jpg": {
+   "base": "olp_001-prince-of-wales-oak",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/74/Duncan_Memorial_Western_Redcedar.jpg": {
    "base": "oly_002-the-duncan-cedar",
    "widths": [
@@ -15341,6 +15509,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/pem_005-karri-forest-of-the-beedelup-falls-walk.jpg": {
+   "base": "pem_005-karri-forest-of-the-beedelup-falls-walk",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x2.jpg": {
    "base": "pen_001-the-sweet-chestnut-of-penallt-old-church-3de582d3-x2",
    "widths": [
@@ -15735,6 +15909,24 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/504480568/large.jpeg": {
    "base": "pnp_001-the-dominik-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pol_001-the-leaning-pine-of-poole-park.jpg": {
+   "base": "pol_001-the-leaning-pine-of-poole-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pol_001-the-leaning-pine-of-poole-park-d1629f85-x1.jpg": {
+   "base": "pol_001-the-leaning-pine-of-poole-park-d1629f85-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pol_001-the-leaning-pine-of-poole-park-d1629f85-x2.jpg": {
+   "base": "pol_001-the-leaning-pine-of-poole-park-d1629f85-x2",
    "widths": [
     500
    ]
@@ -16408,6 +16600,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rom_002-adonis-cebb3183.jpg": {
+   "base": "rom_002-adonis-cebb3183",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_002-adonis-cb44424c.jpg": {
+   "base": "rom_002-adonis-cb44424c",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/rom_003-the-twin-planes-of-the-eleven-fountains-9afe30a5.jpg": {
    "base": "rom_003-the-twin-planes-of-the-eleven-fountains-9afe30a5",
    "widths": [
@@ -16428,6 +16632,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cedro_del_Libano%2C_Parco_di_Villa_Doria_Pamphilj.jpg": {
    "base": "rom_005-the-cedar-of-the-belvedere",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_008-the-cedar-of-celimontana-0712c06a.jpg": {
+   "base": "rom_008-the-cedar-of-celimontana-0712c06a",
    "widths": [
     500
    ]
@@ -16474,6 +16684,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/rom_015-the-cedar-above-the-lake-0286c36e.jpg": {
+   "base": "rom_015-the-cedar-above-the-lake-0286c36e",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/rom_017-the-magnolia-of-via-corsini.jpg": {
    "base": "rom_017-the-magnolia-of-via-corsini",
    "widths": [
@@ -16494,6 +16710,12 @@
   },
   "https://ancienttrees.app/photos/rom_019-the-podocarp-of-piazza-vittorio.jpg": {
    "base": "rom_019-the-podocarp-of-piazza-vittorio",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_021-the-cypress-of-piazza-di-siena.jpg": {
+   "base": "rom_021-the-cypress-of-piazza-di-siena",
    "widths": [
     500
    ]
@@ -16566,6 +16788,30 @@
   },
   "https://ancienttrees.app/photos/rom_035-the-plane-on-via-matteo-bandello-616123f3-x1.jpg": {
    "base": "rom_035-the-plane-on-via-matteo-bandello-616123f3-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_036-stone-pine-of-the-giardino-del-lago.jpg": {
+   "base": "rom_036-stone-pine-of-the-giardino-del-lago",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_037-cork-oak-on-viale-del-lago.jpg": {
+   "base": "rom_037-cork-oak-on-viale-del-lago",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_037-the-cork-oak-on-viale-del-lago-5951acb4-x1.jpg": {
+   "base": "rom_037-the-cork-oak-on-viale-del-lago-5951acb4-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_038-cedar-on-the-lawn-of-villa-celimontana.jpg": {
+   "base": "rom_038-cedar-on-the-lawn-of-villa-celimontana",
    "widths": [
     500
    ]
@@ -18542,6 +18788,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tac_012-jefferson-park-giant-sequoia.jpg": {
+   "base": "tac_012-jefferson-park-giant-sequoia",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/35/%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg": {
    "base": "tcg_001-the-zemin-camphor-of-houli",
    "widths": [
@@ -19221,6 +19473,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hakusan-jinja_zelkova_tree_2023-08-17.jpg": {
    "base": "tok_018-the-great-zelkova-of-nerima-hakusan-shrine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tok_018-the-great-zelkova-of-nerima-hakusan-shrine-df0bb821.jpg": {
+   "base": "tok_018-the-great-zelkova-of-nerima-hakusan-shrine-df0bb821",
    "widths": [
     500
    ]
@@ -20965,6 +21223,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/435602016/large.jpeg": {
    "base": "wdc_004-the-national-mall-jefferson-elm",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/wdc_009-the-willow-oak-circle.jpg": {
+   "base": "wdc_009-the-willow-oak-circle",
    "widths": [
     500
    ]
