@@ -29097,6 +29097,37 @@
    "seen": "2027-01-02",
    "judged": "2027-01-02",
    "published_as": "saint-denis-d-oleron/ole_001"
+  },
+  {
+   "sighting_id": "f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8",
+   "user_id": "p_3a57dc889b5caf8e17dd5e82",
+   "mine": false,
+   "name": "Christianshavns Vold",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "150",
+   "girth_cm": 250,
+   "girth_hugs": null,
+   "note": "By 1870s the Christianshavn’ vold was not anymore part of the fortification of Copenhagen. The tree was probably planted back then.",
+   "latitude": 55.6702466666667,
+   "longitude": 12.5939116666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_3a57dc889b5caf8e17dd5e82/F41ED964-9D2E-486C-B5F2-C4B8FE2FC7D8.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 825,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-02"
   }
  ]
 }
