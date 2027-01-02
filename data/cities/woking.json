@@ -2,11 +2,11 @@
   "city": "Woking",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Woking is a town in west Surrey. South of its village of Knaphill, on the north bank of the Basingstoke Canal, lies Brookwood Country Park, 46 acres of woodland and grass, and in its woods stands a giant sequoia whose red trunk and blue-green spire rise above the trees around it. Knaphill was also home to Brookwood Hospital, the county asylum opened in 1867.",
-  "meta_description": "The giant sequoia in Brookwood Country Park, Knaphill, Woking: a red-trunked spire above the woods, where it stands and how to find it.",
-  "question_meta": "The giant sequoia in Brookwood Country Park, Knaphill, Woking: a red-trunked spire above the woods, where it stands and how to find it.",
-  "question_answer": "The oldest tree we map in Woking is the giant sequoia in Brookwood Country Park at Knaphill, about 150 years old by a visitor's estimate.",
-  "question_context": "Brookwood Country Park is an 18.6 hectare (46 acre) public park south of Knaphill, on the north bank of the Basingstoke Canal, in the borough of Woking in west Surrey. In its woodland stands a giant sequoia, the Californian conifer that British estates and institutions planted widely in the second half of the nineteenth century, often under the name Wellingtonia. Its straight red trunk, deeply furrowed, carries a narrow blue-green crown above the oaks and birches around it, so it is easiest to pick out in winter when its neighbours are bare. A visitor puts it at about 150 years old; we have no measured girth or height for it yet. Knaphill was also home to Brookwood Hospital, which opened as the second Surrey county asylum on 17 June 1867 and closed in 1994, after which most of its buildings were demolished. The park is free to enter at any season.",
+  "intro": "Woking is a town in west Surrey. South of its village of Knaphill, on the north bank of the Basingstoke Canal, lies Brookwood Country Park, 46 acres of woodland and grass, and in its woods stands a giant sequoia whose red trunk and blue-green spire rise above the trees around it. A short walk west along the canal, a big pedunculate oak stands on the towpath beside the Brookwood locks.",
+  "meta_description": "Two trees of Woking by the Basingstoke Canal: the giant sequoia of Brookwood Country Park and a big old oak beside the Brookwood locks.",
+  "question_meta": "Two trees of Woking by the Basingstoke Canal: the giant sequoia of Brookwood Country Park and a big old oak beside the Brookwood locks.",
+  "question_answer": "The oldest tree we map in Woking is the pedunculate oak beside the Brookwood locks on the Basingstoke Canal towpath, about 1,000 years old by a visitor's estimate.",
+  "question_context": "Brookwood Country Park is an 18.6 hectare (46 acre) public park south of Knaphill, on the north bank of the Basingstoke Canal, in the borough of Woking in west Surrey. In its woodland stands a giant sequoia, the Californian conifer that British estates and institutions planted widely in the second half of the nineteenth century, often under the name Wellingtonia. Its straight red trunk, deeply furrowed, carries a narrow blue-green crown above the oaks and birches around it, so it is easiest to pick out in winter when its neighbours are bare. A visitor puts it at about 150 years old; we have no measured girth or height for it yet. Knaphill was also home to Brookwood Hospital, which opened as the second Surrey county asylum on 17 June 1867 and closed in 1994, after which most of its buildings were demolished. About 1.7 kilometres west, on the canal towpath at Brookwood, a big pedunculate oak stands beside one of the locks, about six metres round as a visitor measured it. The park and the towpath are free to walk.",
   "faq": [
     {
       "q": "How old is the Brookwood Country Park sequoia?",
@@ -19,10 +19,14 @@
     {
       "q": "Can I visit it?",
       "a": "Yes. Brookwood Country Park is a free public park, open in daylight."
+    },
+    {
+      "q": "Is there an old oak on the canal at Brookwood?",
+      "a": "Yes. A big pedunculate oak stands on the Basingstoke Canal towpath right beside the Brookwood locks, about six metres round as a visitor measured it."
     }
   ],
   "hero_tree_id": "wok_001",
-  "oldest_tree_id": "wok_001",
+  "oldest_tree_id": "wok_002",
   "trees": [
     {
       "id": "wok_001",
@@ -73,6 +77,61 @@
         "taken_month": 12,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-17, through the app); viewed and approved on 2026-12-17: looking up a tall giant sequoia among bare woodland: the straight red, deeply furrowed trunk from its foot in the undergrowth to the conical blue-green crown above the oaks and birches, overcast daylight with blue sky, colour. Long edge 1600 px, no overlay. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "wok_002",
+      "name": "The Brookwood Lock Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 1,000 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Basingstoke Canal towpath, Brookwood Locks, Brookwood, Woking, Surrey",
+        "latitude": 51.3056055555556,
+        "longitude": -0.630047222222222,
+        "neighbourhood": "Brookwood"
+      },
+      "story": "A big pedunculate oak right beside a lock on the Basingstoke Canal towpath at Brookwood, west of Woking. Its trunk is about six metres round, as a visitor measured it with outstretched arms, and forks at head height into long grey limbs. The canal beside it was completed in 1794, and by the same visitor's estimate the oak is far older than that.",
+      "how_to_recognise": "On the towpath right by the lock gates: a thick, dark, furrowed oak trunk that forks at head height into several long grey limbs, with an ivy-wrapped trunk standing close behind it.",
+      "access": "Free. On the Basingstoke Canal towpath, a public path open at all hours.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-02 (sighting 427c1fa3-a296-4664-a823-a2f09b3af340)",
+        "https://www.openstreetmap.org/way/689749212 (OpenStreetMap: Basingstoke Canal towpath, Brookwood, Woking; lock gates within a few metres of the coordinate; looked up 2027-01-02)",
+        "https://en.wikipedia.org/wiki/Basingstoke_Canal (the Basingstoke Canal, completed in 1794; looked up 2027-01-02)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "427c1fa3-a296-4664-a823-a2f09b3af340",
+        "date": "2027-01-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "427c1fa3-a296-4664-a823-a2f09b3af340",
+        "moved_m": 0,
+        "date": "2027-01-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-02 reader judge: sent by a reader through the app (sighting 427c1fa3-a296-4664-a823-a2f09b3af340), named 'Pedunculate Oak in Woking', species 'Pedunculate Oak', age '1000', girth 600 cm (measured with outstretched arms), location from the photograph's own GPS (location_kind photo). Photograph viewed: a big bare oak on a canal towpath beside a lock's balance beam: a thick dark furrowed trunk forking at about head height into several long grey limbs, an ivy-wrapped trunk close behind it on the right, a post fence and the canal side to the right; low winter sun, blue sky, colour, sharp, no people, no text. Long edge 1600 px. The species is the reader's and fits the furrowed bark and crooked open-grown limbs; a bare winter crown cannot separate it from sessile oak. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). OpenStreetMap places the coordinate on the Basingstoke Canal towpath at Brookwood with a lock gate a few metres away, matching the lock beam in the photograph. The same reader sent the Brookwood Country Park sequoia (wok_001), 1.7 km away. Their note says the oak was already old when the canal was built; their age of 1,000 years is kept as theirs (rules/research.md: a reader's age reaches the page), though a six-metre oak is more often put at a few hundred years. Girth and age stated as theirs; girth_cm left empty (a reader's girth stays in the story). Published under the closed list for a reader's tree: a big old oak on a public towpath.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wok_002-brookwood-lock-oak.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ea8f73a2e755927ac33f90a1",
+        "sighting_id": "427c1fa3-a296-4664-a823-a2f09b3af340",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "season_seen": "bare",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-02, through the app); viewed and approved on 2027-01-02: a big bare oak on a canal towpath beside a lock's balance beam: a thick dark furrowed trunk forking at about head height into several long grey limbs, an ivy-wrapped trunk close behind it on the right, a post fence and the canal side to the right; low winter sun, blue sky, colour, sharp, no people, no text. Long edge 1600 px. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

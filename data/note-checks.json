@@ -1742,7 +1742,10 @@
    ],
    "updated_at": "2027-01-02T16:34:43.156815+00:00",
    "flagged": "2027-01-02T16:36:57",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the low limbs and the open-grown shape are in the story and recognition line, their age estimate is in the fields; no doubt in it",
+   "closed": "2027-01-02"
   }
  }
 }

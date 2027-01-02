@@ -29231,9 +29231,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-02"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-02: a big bare oak on a canal towpath beside a lock's balance beam: a thick dark furrowed trunk forking at about head height into several long grey limbs, an ivy-wrapped trunk close behind it on the right, a post fence and the canal side to the right; low winter sun, blue sky, colour, sharp, no people, no text. Long edge 1600 px. On the Basingstoke Canal towpath at Brookwood. Live as woking/wok_002 under the closed list.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "woking/wok_002"
   }
  ]
 }

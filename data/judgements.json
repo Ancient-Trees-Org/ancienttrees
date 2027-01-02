@@ -719,6 +719,35 @@
    "agreed": null
   },
   {
+   "id": "lead:427c1fa3-a296-4664-a823-a2f09b3af340",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in Woking",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_ea8f73a2e755927ac33f90a1/427C1FA3-A296-4664-A823-A2F09B3AF340.jpg",
+   "reader_note": "It's age.  Would have been a good age when the canal was built alongside. girth approximated with out stretched arms.  Will try to remember a tape next time I pass.",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.531,
+    "via": "girth",
+    "note": "153% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "A big open-grown oak, about six metres round by the reader's arms, on the public Basingstoke Canal towpath beside the Brookwood locks; photo GPS at the tree. Live as woking/wok_002, the reader's 1,000 years kept as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
