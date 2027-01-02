@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 night shift (Mac): nothing red, the button test did not run
+
+- Nothing changed in the product. The run started at 06:06 instead of 03:00, commands were slow, and the 06:45 stop passed before any simulator work. **The iPhone button test did not run.**
+- The newest finished iPhone and Android test runs on main are green. The evening list was empty and the weekly list of 2026-12-28 has no open warning.
+- Updating the main folder overlapped with another update of it, and unsaved edits in 73 files were left in a stash. They are back in the folder and the stash (581b64755) is kept. Two night parts can still run main_folder.py at the same time; that is not fixed.
+
 ## 2027-01-02 reader judge: nothing changed on the site; a Street View picture kept off the Hackberry of Isola Rizza
 
 - **Two app photographs sent for the Hackberry of Isola Rizza (isr_001) stay off the page.** They are the same file twice. The picture carries "(c) 2026 Google" watermarks across the sky, the crown, the cars and the kerb: it is a Google Street View frame, not a photograph the reader took. The first is held `not_theirs` and the second rejected as a duplicate of it. Neither was in the strip. No mail went: a photograph sent for a tree we already map has no submissions row, and hold_reply.py said so. The reader's own photograph still leads the page.
