@@ -2727,23 +2727,18 @@
    ]
   },
   "p_373e5fd038454aac3df00232": {
-   "last": "2026-11-21",
-   "pending": [
-    {
-     "sighting_id": "5e51b3b7-159e-4358-ab0c-c10833943d99",
-     "tree_id": "wup_001",
-     "tree_name": "The Sunken Lane Yew of Weston-under-Penyard",
-     "city": "Weston-under-Penyard",
-     "city_slug": "weston-under-penyard",
-     "display_name": null,
-     "live": "2027-01-02"
-    }
-   ],
+   "last": "2027-01-02",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "9f0baaf2-c507-40f9-ab10-b3ca7c33e821",
      "tree_id": "lon_041",
      "mailed": "2026-11-21"
+    },
+    {
+     "sighting_id": "5e51b3b7-159e-4358-ab0c-c10833943d99",
+     "tree_id": "wup_001",
+     "mailed": "2027-01-02"
     }
    ]
   },
