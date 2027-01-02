@@ -453,6 +453,27 @@
    "agreed": null
   },
   {
+   "id": "lead:d92928e3-3c11-42b5-96b9-ddb2b7006b61",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": null,
+   "photo": "p_509872fdf0d610368f037fd5/D92928E3-3C11-42B5-96B9-DDB2B7006B61.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "lead",
+   "reason": "Our own account's test photograph (mine, named Demo), sent for the Totteridge Yew from an Amsterdam coordinate; it shows a camphor with a shimenawa rope at a Shinto shrine, so another tree. Own-account photographs are never published or credited: it stays a lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

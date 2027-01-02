@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: nothing from readers; one of our own test photographs filed as a lead
+
+- **Nothing changed on the site.** No reader had sent anything new.
+- The one queued photograph (d92928e3) came from our own account (`mine`). It was named "Demo", sent for the Totteridge Yew (london/lon_001), with a coordinate in Amsterdam. It shows a camphor with a shimenawa rope at a Shinto shrine, not the yew, so the verdict was `other_tree`. It is now the 13th `mine` lead. Our own photographs are never published or credited, so it stays a lead.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback, tips, mailed photos, readers' words or copyright notices. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: a new lead photograph for the Sunken Lane Yew of Weston-under-Penyard
 
 - **The Sunken Lane Yew (weston-under-penyard/wup_001) has a new lead photograph.** A second reader sent it through the app (taken 2026-12-27). It shows the whole yew, sharp and in daylight, with its roots pouring down the red bank, and nobody in it. It is the same tree: the narrower second stem right of the main trunk, with its hooked limb, is in both photographs, and the blind look agreed. The page's earlier photograph has a child standing among the roots (`people_shown`), so the new one leads (`add`) and that one moves to the gallery. No `season_seen` because a yew is evergreen. The pin stays put, because the reader's coordinate was our own pin echoed back. tell-readers.yml mails the reader after the deploy.

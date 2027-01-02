@@ -29012,6 +29012,30 @@
    "judged": "2027-01-02",
    "published_as": "oppeano/opp_001",
    "photo_unused": "not_theirs"
+  },
+  {
+   "sighting_id": "d92928e3-3c11-42b5-96b9-ddb2b7006b61",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "mine": true,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "near": "London",
+   "location_kind": null,
+   "photo": "p_509872fdf0d610368f037fd5/D92928E3-3C11-42B5-96B9-DDB2B7006B61.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 358114,
+   "sent_for": "lon_001",
+   "status": "lead",
+   "why": "sent as a photograph of lon_001, but it shows a different tree (wrong_tree: a broad evergreen camphor-like tree with a shimenawa rope round the trunk, a wooden fence and a shrine shelter with sake barrels, a Shinto shrine precinct; the Totteridge Yew is a hollow p), so it matches no tree we map: judge it as a new tree.",
+   "seen": "2027-01-02"
   }
  ]
 }
