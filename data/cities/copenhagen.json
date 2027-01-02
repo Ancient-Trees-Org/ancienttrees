@@ -3410,6 +3410,59 @@
           "people_shown": false
         }
       ]
+    },
+    {
+      "id": "cop_066",
+      "name": "The Oak on Christianshavns Vold",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 150 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Christianshavns Vold, by Christianshavns Voldgade, Christianshavn, Copenhagen",
+        "latitude": 55.6702466666667,
+        "longitude": 12.5939116666667,
+        "neighbourhood": "Christianshavn"
+      },
+      "story": "A pedunculate oak on Christianshavns Vold, the old earth rampart that still runs along the south-eastern edge of Christianshavn, its trunk splitting at about head height into several thick limbs. It is about 2.5 metres round, as a visitor measured it, and about 150 years old by their estimate.",
+      "how_to_recognise": "On the grass beside the rampart path, next to a fenced ball court and a playground: a short, burred oak trunk that splits at about head height into several thick limbs.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-02 with a photograph (sighting f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8)"
+      ],
+      "access": "Free. On the public path along Christianshavns Vold, beside a ball court and a playground.",
+      "found_by_reader": {
+        "sighting_id": "f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8",
+        "date": "2027-01-02"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8",
+        "moved_m": 0,
+        "date": "2027-01-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-02 reader judge: sent by a reader through the app (sighting f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8), named 'Christianshavns Vold', species 'Pedunculate Oak', age '150', girth 250 cm, location from the photograph's own GPS. Photograph viewed: a big bare oak on the grass beside a curving path on the rampart, its short massive trunk swelling with burrs and splitting at about head height into several thick limbs, a fenced ball court and a playground behind, a tall white hotel tower in the distance, a golden retriever sitting at its foot; clear evening daylight, colour, sharp, no people, no text. The species is the reader's: a bare winter crown does not settle oak against ash, and the page asks readers to correct it. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Nearest road in OpenStreetMap: Christianshavns Voldgade, about 70 m north. The girth and age are the reader's and stated as theirs. Published under the closed list for a reader's tree (Hidde, 2026-11-17): a big, burred old tree that stands out on the rampart.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_066-oak-on-christianshavns-vold.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_3a57dc889b5caf8e17dd5e82",
+        "sighting_id": "f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "season_seen": "bare",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-02, through the app); viewed and approved on 2027-01-02: a big bare oak on the grass beside a curving path on the rampart, its short massive trunk swelling with burrs and splitting at about head height into several thick limbs, a fenced ball court and a playground behind, a tall white hotel tower in the distance, a golden retriever sitting at its foot; clear evening daylight, colour, sharp, no people, no text. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

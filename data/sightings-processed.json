@@ -16317,8 +16317,12 @@
    "pin_checked": "2027-01-02"
   },
   "f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8": {
-   "outcome": "lead",
-   "date": "2027-01-02"
+   "outcome": "published",
+   "date": "2027-01-02",
+   "tree_id": "cop_066",
+   "reason": "new tree: a big burred oak on the Christianshavn rampart",
+   "city_slug": "copenhagen",
+   "file": "cop_066-oak-on-christianshavns-vold.jpg"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

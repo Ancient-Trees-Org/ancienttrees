@@ -633,6 +633,35 @@
    "agreed": null
   },
   {
+   "id": "lead:f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "Christianshavns Vold",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_3a57dc889b5caf8e17dd5e82/F41ED964-9D2E-486C-B5F2-C4B8FE2FC7D8.jpg",
+   "reader_note": "By 1870s the Christianshavn’ vold was not anymore part of the fortification of Copenhagen. The tree was probably planted back then.",
+   "reader_girth_cm": 250,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.638,
+    "via": "girth",
+    "note": "64% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big bare oak with a burred trunk splitting into several thick limbs on the public Christianshavns Vold rampart path, daylight, sharp; photo GPS fix. Stands out on the rampart, 2.5 m round by the reader's measure. Live as copenhagen/cop_066.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

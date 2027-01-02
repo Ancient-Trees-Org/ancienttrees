@@ -29125,9 +29125,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-02"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-02: a big bare oak on the grass beside a curving path on the rampart, its short massive trunk swelling with burrs and splitting at about head height into several thick limbs, a fenced ball court and a playground behind, a tall white hotel tower in the distance, a golden retriever sitting at its foot; clear evening daylight, colour, sharp, no people, no text. Live as copenhagen/cop_066 under the closed list (Hidde, 2026-11-17), pinned on the photograph's own GPS.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "copenhagen/cop_066"
   }
  ]
 }
