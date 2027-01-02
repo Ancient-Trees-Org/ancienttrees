@@ -2023,27 +2023,8 @@
    ]
   },
   "p_43296b4149990a775a24a4a6": {
-   "last": "2026-12-26",
-   "pending": [
-    {
-     "sighting_id": "1c631021-6ffc-4ba3-8a92-63175355e6ce",
-     "tree_id": "aus_009",
-     "tree_name": "The Mother Pecan",
-     "city": "Austin",
-     "city_slug": "austin",
-     "display_name": null,
-     "live": "2026-12-26"
-    },
-    {
-     "sighting_id": "6dd5f468-2fe6-4538-9e6f-6e80e8fbd960",
-     "tree_id": "aus_007",
-     "tree_name": "The Durand Oak of Sir Swante Palm Park",
-     "city": "Austin",
-     "city_slug": "austin",
-     "display_name": null,
-     "live": "2026-12-26"
-    }
-   ],
+   "last": "2027-01-02",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "ee80ee46-48b1-4e89-bc8d-23c892d50b1d",
@@ -2099,6 +2080,16 @@
      "sighting_id": "bace5828-88dd-4c98-b558-8cf70790816c",
      "tree_id": "aus_004",
      "mailed": "2026-12-26"
+    },
+    {
+     "sighting_id": "1c631021-6ffc-4ba3-8a92-63175355e6ce",
+     "tree_id": "aus_009",
+     "mailed": "2027-01-02"
+    },
+    {
+     "sighting_id": "6dd5f468-2fe6-4538-9e6f-6e80e8fbd960",
+     "tree_id": "aus_007",
+     "mailed": "2027-01-02"
     }
    ]
   },
@@ -5763,41 +5754,28 @@
    ]
   },
   "p_5c45546e169ec2b7d5dff150": {
-   "last": "2026-12-26",
-   "pending": [
-    {
-     "sighting_id": "a86f4b1e-1a62-4f24-b705-d4eadc05b5b9",
-     "tree_id": "rom_021",
-     "tree_name": "The Cypress of Piazza di Siena",
-     "city": "Rome",
-     "city_slug": "rome",
-     "display_name": null,
-     "live": "2027-01-01"
-    },
-    {
-     "sighting_id": "cebb3183-b92f-486e-9ad0-3fb6f5e05161",
-     "tree_id": "rom_002",
-     "tree_name": "Adonis",
-     "city": "Rome",
-     "city_slug": "rome",
-     "display_name": null,
-     "live": "2027-01-01"
-    },
-    {
-     "sighting_id": "cb44424c-69a4-4c7f-b321-cca505babe73",
-     "tree_id": "rom_002",
-     "tree_name": "Adonis",
-     "city": "Rome",
-     "city_slug": "rome",
-     "display_name": null,
-     "live": "2027-01-01"
-    }
-   ],
+   "last": "2027-01-02",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "69167036-efca-4abb-9085-e8a8e974a406",
      "tree_id": "kra_017",
      "mailed": "2026-12-26"
+    },
+    {
+     "sighting_id": "a86f4b1e-1a62-4f24-b705-d4eadc05b5b9",
+     "tree_id": "rom_021",
+     "mailed": "2027-01-02"
+    },
+    {
+     "sighting_id": "cebb3183-b92f-486e-9ad0-3fb6f5e05161",
+     "tree_id": "rom_002",
+     "mailed": "2027-01-02"
+    },
+    {
+     "sighting_id": "cb44424c-69a4-4c7f-b321-cca505babe73",
+     "tree_id": "rom_002",
+     "mailed": "2027-01-02"
     }
    ]
   },
@@ -6192,19 +6170,15 @@
    ]
   },
   "p_6fea4fa3bdfaee22c7def765": {
-   "last": null,
-   "pending": [
+   "last": "2027-01-02",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "ddef91de-aed4-47bf-b79b-af2fce0f704c",
      "tree_id": "crt_001",
-     "tree_name": "The Olive Tree of Vouves",
-     "city": "Crete",
-     "city_slug": "crete",
-     "display_name": null,
-     "live": "2027-01-01"
+     "mailed": "2027-01-02"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

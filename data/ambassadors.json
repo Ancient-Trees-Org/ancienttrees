@@ -6701,13 +6701,16 @@
             "sto_019"
           ],
           "to": "mail:Daniel Daggfeldt"
+        },
+        {
+          "date": "2027-01-02",
+          "trees": [
+            "sto_020"
+          ],
+          "to": "mail:Daniel Daggfeldt"
         }
       ],
-      "owed": {
-        "mail:Daniel Daggfeldt": [
-          "sto_020"
-        ]
-      }
+      "owed": {}
     },
     "brighton": {
       "trees": [
@@ -8913,18 +8916,22 @@
         "cpt_008"
       ],
       "since": "2026-12-25",
-      "mailed": [],
-      "owed": {
-        "p_845315f9bf7e4da0fb9568e9": [
-          "cpt_002",
-          "cpt_003",
-          "cpt_004",
-          "cpt_005",
-          "cpt_006",
-          "cpt_007",
-          "cpt_008"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2027-01-02",
+          "trees": [
+            "cpt_002",
+            "cpt_003",
+            "cpt_004",
+            "cpt_005",
+            "cpt_006",
+            "cpt_007",
+            "cpt_008"
+          ],
+          "to": "p_845315f9bf7e4da0fb9568e9"
+        }
+      ],
+      "owed": {}
     },
     "boulder": {
       "trees": [
