@@ -10593,6 +10593,22 @@
     "species": "Giant Sequoia"
    }
   },
+  "f41ed964-9d2e-486c-b5f2-c4b8fe2fc7d8": {
+   "seen_at": "2027-01-02T15:40:50",
+   "tree": "copenhagen/cop_066",
+   "values": {
+    "age": "150",
+    "girth_cm": 250,
+    "lat": 55.670247,
+    "lng": 12.593912,
+    "months": [
+     12
+    ],
+    "name": "Christianshavns Vold",
+    "note": "37856271b7ca2852",
+    "species": "Pedunculate Oak"
+   }
+  },
   "f466425f-5733-43bf-ad8b-9a44fe96682b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "livorno/lio_001",
