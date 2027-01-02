@@ -344,10 +344,10 @@ def sync_sent(answered):
 
     Run it with --list --sync. It is additive and never rewrites a row.
     """
-    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                        "data", "outreach-sent.json")
+    log_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "data", "outreach-sent.json")
     try:
-        with open(path, encoding="utf-8") as fh:
+        with open(log_path, encoding="utf-8") as fh:
             doc = json.load(fh)
     except (OSError, ValueError):
         print("(outreach-sent.json unreadable, nothing synced)")
@@ -355,19 +355,19 @@ def sync_sent(answered):
     rows = doc.setdefault("sent", [])
     seen = {((r.get("to") or "").lower(), (r.get("date") or "")[:10])
             for r in rows if isinstance(r, dict)}
-    added = 0
+    new = []
     for to, (when, subj) in sorted(answered.items(), key=lambda kv: kv[1][0]):
         key = (to, when.strftime("%Y-%m-%d"))
         if key in seen:
             continue
-        rows.append({"date": when.strftime("%Y-%m-%d"), "to": to,
-                     "outlet": "reply", "subject": subj,
-                     "batch": "sent by hand from Gmail, recorded by outreach_inbox --sync"})
+        new.append({"date": when.strftime("%Y-%m-%d"), "to": to,
+                    "outlet": "reply", "subject": subj,
+                    "batch": "sent by hand from Gmail, recorded by outreach_inbox --sync"})
         seen.add(key)
-        added += 1
-    if added:
-        with open(path, "w", encoding="utf-8") as fh:
-            json.dump(doc, fh, ensure_ascii=False, indent=1)
+    added = len(new)
+    if new:
+        import send_log
+        rows = send_log.update(lambda d: d.setdefault("sent", []).extend(new), log_path)["sent"]
     print(f"--sync: {added} hand-sent repl{'y' if added == 1 else 'ies'} written "
           f"into data/outreach-sent.json ({len(rows)} rows now)")
 

@@ -416,7 +416,7 @@ def main():
     open_ = {k: v for k, v in drafts.items() if v.get("to") or v.get("subjects")}
     since = min([v["made"] for v in open_.values()] or [datetime.date.today().isoformat()])
 
-    added, box = 0, None
+    new, box = [], None
     if "--no-mail" not in sys.argv:
         want_to = {a for v in open_.values() for a in v.get("to", [])}
         want_subj = {s for v in open_.values() for s in v.get("subjects", [])}
@@ -435,12 +435,12 @@ def main():
             signal.alarm(0)
         for a, subj, when in box or []:
             if not is_copy(rows, a, subj, when):
-                rows.append({"date": when, "to": a, "outlet": "sent by hand", "subject": subj,
-                             "batch": HAND})
-                added += 1
-        if added:
-            with open(SENT, "w", encoding="utf-8") as fh:
-                json.dump(log, fh, ensure_ascii=False, indent=1)
+                new.append({"date": when, "to": a, "outlet": "sent by hand", "subject": subj,
+                            "batch": HAND})
+                rows.append(new[-1])
+        if new:
+            import send_log
+            send_log.update(lambda doc: doc.setdefault("sent", []).extend(new), SENT)
 
     for rel in [k for k in drafts if os.path.basename(k) in NOT_DRAFTS]:
         del drafts[rel]
@@ -512,7 +512,7 @@ def main():
     if quiet:
         return 0
     print("Sent folder %s; %d hand-sent mail(s) added to the send log." % (
-        "read" if box is not None else "NOT read", added))
+        "read" if box is not None else "NOT read", len(new)))
     for status in ("open", "partly", "unknown", "sent"):
         names = sorted(k for k, v in drafts.items() if v.get("status") == status)
         if status == "sent" and "--all" not in sys.argv:

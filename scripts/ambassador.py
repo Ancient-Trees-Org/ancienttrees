@@ -100,6 +100,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import people  # noqa: E402  account ids as codes in public files (2026-10-19)
 
 import mailer
+import send_log
 from email.message import EmailMessage
 import glob
 
@@ -637,15 +638,11 @@ def invite_scan(send):
         invited.append({"user_id": people.ref(uid), "place_slug": slug, "place_name": place,
                         "date": today, "trees": names, "note": INVITE_ASKED_NOTE})
         try:
-            with open(sent_log_path, encoding="utf-8") as fh:
-                log = json.load(fh)
-            log.setdefault("sent", []).append({"date": today, "to": addr, "outlet": "ambassador invitation",
-                                               "subject": subject, "batch": "ambassador-invite"})
-            with open(sent_log_path, "w", encoding="utf-8") as fh:
-                json.dump(log, fh, indent=2, ensure_ascii=False)
-                fh.write("\n")
-        except Exception:
-            pass
+            send_log.add({"date": today, "to": addr, "outlet": "ambassador invitation",
+                          "subject": subject, "batch": "ambassador-invite"},
+                         sent_log_path)
+        except Exception as ex:  # noqa: BLE001
+            print(f"send log: this mail's row was NOT written ({ex.__class__.__name__})")
         n += 1
         print(f"invite {uid[:8]} / {slug}: sent ({', '.join(names)[:60]})")
         # No badge here since 2026-12-01 (INVITE_BODY): it waits for their yes.
@@ -939,17 +936,12 @@ def keep_ask(send):
         e["asked"] = today.isoformat()
         sent += 1
         try:
-            log_path = os.path.join(ROOT, "data", "outreach-sent.json")
-            with open(log_path, encoding="utf-8") as fh:
-                log = json.load(fh)
-            log.setdefault("sent", []).append({"date": today.isoformat(), "to": addr,
-                                               "outlet": "ambassador keep-ask", "subject": subject,
-                                               "batch": "ambassador-keep-ask"})
-            with open(log_path, "w", encoding="utf-8") as fh:
-                json.dump(log, fh, indent=2, ensure_ascii=False)
-                fh.write("\n")
-        except Exception:
-            pass
+            send_log.add({"date": today.isoformat(), "to": addr,
+                          "outlet": "ambassador keep-ask", "subject": subject,
+                          "batch": "ambassador-keep-ask"},
+                         os.path.join(ROOT, "data", "outreach-sent.json"))
+        except Exception as ex:  # noqa: BLE001
+            print(f"send log: this mail's row was NOT written ({ex.__class__.__name__})")
         print(f"keep-ask {e['user_id']} / {e['place_slug']}: sent")
     with open(FILE, "w", encoding="utf-8") as fh:
         json.dump(doc, fh, indent=2, ensure_ascii=False)
@@ -1323,15 +1315,11 @@ def heads_up(send):
         rec["owed"].pop(person, None)
         rec.setdefault("mailed", []).append({"date": today, "trees": live, "to": person})
         try:
-            with open(sent_log_path, encoding="utf-8") as fh:
-                log = json.load(fh)
-            log.setdefault("sent", []).append({"date": today, "to": addr, "outlet": "ambassador heads-up",
-                                               "subject": subject, "batch": "ambassador-heads-up"})
-            with open(sent_log_path, "w", encoding="utf-8") as fh:
-                json.dump(log, fh, indent=2, ensure_ascii=False)
-                fh.write("\n")
-        except Exception:
-            pass
+            send_log.add({"date": today, "to": addr, "outlet": "ambassador heads-up",
+                          "subject": subject, "batch": "ambassador-heads-up"},
+                         sent_log_path)
+        except Exception as ex:  # noqa: BLE001
+            print(f"send log: this mail's row was NOT written ({ex.__class__.__name__})")
         n += 1
         print(f"heads-up {slug} / {who}: sent ({', '.join(names)[:70]})")
     with open(FILE, "w", encoding="utf-8") as fh:

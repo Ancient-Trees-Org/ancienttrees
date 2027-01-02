@@ -34,6 +34,7 @@ from email.message import EmailMessage
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mailer  # noqa: E402
 import people  # noqa: E402
+import send_log  # noqa: E402
 import signin_watch  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -119,10 +120,7 @@ def main():
     creds = {k: os.environ.get(f"OUTREACH_{k}") for k in ("SMTP_HOST", "SMTP_PORT", "SMTP_USER", "SMTP_PASS", "FROM")}
     if not all(creds.values()) or "burgmans.hidde" in creds["FROM"].lower():
         sys.exit("signin_last_call: no Ancient Trees mail credentials")
-    try:
-        with open(mailer.SENT_LOG, encoding="utf-8") as fh:
-            log = json.load(fh)
-    except FileNotFoundError:
+    if not os.path.exists(mailer.SENT_LOG):
         sys.exit("signin_last_call: no send log; private_store.py pull first")
     today = now.date().isoformat()
     n = 0
@@ -148,13 +146,10 @@ def main():
                 print("FAILED", code, type(e).__name__)
                 continue
             state["sent"][code] = now.isoformat(timespec="minutes")
-            log.setdefault("sent", []).append({"date": today, "to": u["email"], "outlet": "sign-in last call",
-                                               "subject": SUBJECT, "batch": BATCH, "route": route})
+            send_log.add({"date": today, "to": u["email"], "outlet": "sign-in last call",
+                          "subject": SUBJECT, "batch": BATCH, "route": route}, mailer.SENT_LOG)
             n += 1
             print("SENT", code, route)
-    with open(mailer.SENT_LOG, "w", encoding="utf-8") as fh:
-        json.dump(log, fh, indent=2, ensure_ascii=False)
-        fh.write("\n")
     with open(STATE, "w", encoding="utf-8") as fh:
         json.dump(state, fh, indent=1, ensure_ascii=False)
         fh.write("\n")

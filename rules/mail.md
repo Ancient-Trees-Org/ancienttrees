@@ -11,7 +11,7 @@ What holds today, for every mail we send or read. Which mail to write and to who
 
 ## Before any mail
 
-- **One week's rest per address, across every route.** Check data/outreach-sent.json first. scripts/mailer.py refuses an address mailed in the last 7 days unless it is a reply in their thread or carries a `recent_ok` reason; every sending script logs there.
+- **One week's rest per address, across every route.** Check data/outreach-sent.json first. scripts/mailer.py refuses an address mailed in the last 7 days unless it is a reply in their thread or carries a `recent_ok` reason; every sending script logs there, through scripts/send_log.py only.
 - **Never tell somebody what they already know** (rules/building.md).
 - **Every link of ours opens, or the mail does not go.** Take a tree's address from `scripts/press_links.py --link <tree id>`; `--waiting` checks the waiting lists. qa `check_a_mail_link_opens()`.
 - No App Store link in any mail to a reader (mailcheck `check_app_link()`).

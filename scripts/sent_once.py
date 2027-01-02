@@ -72,14 +72,8 @@ def check(addr, subject, ref=None, rows=None):
 
 def record(row, push=True):
     """Append `row` to the send log here and push the log to the private store now."""
-    try:
-        doc = json.load(open(SENT_PATH, encoding="utf-8"))
-    except (OSError, ValueError):
-        doc = {"sent": []}
-    doc.setdefault("sent", []).append(row)
-    with open(SENT_PATH, "w", encoding="utf-8") as fh:
-        json.dump(doc, fh, indent=1, ensure_ascii=False)
-        fh.write("\n")
+    import send_log
+    send_log.add(row, SENT_PATH)
     if push:
         try:
             import private_store

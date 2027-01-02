@@ -26,6 +26,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import send_log  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SENT_LOG = os.path.join(ROOT, "data", "outreach-sent.json")
 LEDGER = os.path.join(ROOT, "data", "outreach-opt-outs.json")
@@ -129,10 +132,12 @@ def check(address, subject, body, message_id, date, sent_log=SENT_LOG, ledger=LE
         # No send log means no private pull: refuse rather than write a stub
         # that a push would merge over the real list.
         raise SystemExit("opt_out: data/outreach-sent.json missing; run private_store.py pull first")
-    dnc = log.setdefault("do_not_contact", [])
-    if address not in {a.lower().strip() for a in dnc}:
-        dnc.append(address)
-        _save(sent_log, log)
+
+    def put_on(doc):
+        dnc = doc.setdefault("do_not_contact", [])
+        if address not in {a.lower().strip() for a in dnc}:
+            dnc.append(address)
+    send_log.update(put_on, sent_log)
     led["rows"].append({"message_id": message_id, "address": address, "phrase": phrase,
                         "mail_date": date, "added": datetime.date.today().isoformat()})
     _save(ledger, led)
@@ -152,15 +157,19 @@ def undo(address, sent_log=SENT_LOG, ledger=LEDGER):
     log = _load(sent_log, None)
     if log is None:
         raise SystemExit("opt_out: data/outreach-sent.json missing; run private_store.py pull first")
-    before = len(log.get("do_not_contact", []))
-    log["do_not_contact"] = [a for a in log.get("do_not_contact", []) if a.lower().strip() != address]
-    _save(sent_log, log)
+    off = []
+
+    def take_off(doc):
+        on = doc.get("do_not_contact", [])
+        doc["do_not_contact"] = [a for a in on if a.lower().strip() != address]
+        off.append(len(on) - len(doc["do_not_contact"]))
+    send_log.update(take_off, sent_log)
     led = _load(ledger, {"rows": []})
     for r in led["rows"]:
         if r.get("address") == address:
             r["undone"] = datetime.date.today().isoformat()
     _save(ledger, led)
-    return before - len(log["do_not_contact"])
+    return off[0]
 
 
 def main():

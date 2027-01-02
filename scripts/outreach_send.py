@@ -61,6 +61,7 @@ import smtplib
 
 import mail_brake
 import mailer
+import send_log
 import sys
 from email.message import EmailMessage
 from email.utils import formataddr, parseaddr
@@ -474,8 +475,9 @@ def main():
             record["resend_reason"] = m["resend_reason"].strip()
         if m.get("in_reply_to"):
             record["in_reply_to"] = " ".join(m["in_reply_to"].split())
-        sent_log["sent"].append(record)
-        json.dump(sent_log, open(SENT_PATH, "w"), ensure_ascii=False, indent=1)
+        # On the log as it is NOW, never the copy read at the start (2027-01-02:
+        # a second session's send took this row out); the copy is renewed too.
+        sent_log = send_log.add(record, SENT_PATH)
         results.append(f"SENT  {label}: {to}")
     if server:
         server.quit()

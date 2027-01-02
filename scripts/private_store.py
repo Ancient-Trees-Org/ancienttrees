@@ -47,6 +47,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import send_log  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
 ENV_FILE = os.path.expanduser("~/.ancienttrees-supabase.env")
@@ -257,7 +260,40 @@ def merged(path, mine, theirs):
     return mine
 
 
+# TWO AT ONCE (2027-01-02, two sessions mailing in the main folder in the same
+# second). `_alone` lets one pull or push run at a time in this folder: a slow
+# pull would otherwise put back the files from before somebody else's push.
+# `_writing` is the send log's own lock (scripts/send_log.py), held only while
+# files are read again and written, never while Supabase is asked: a mail that
+# just went is logged at once.
+def _alone():
+    return send_log.folder_lock(ROOT)
+
+
+def _writing():
+    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+    return send_log.folder_lock(os.path.join(ROOT, "data"))
+
+
+def _write(path, text):
+    """The JSON in data/ goes in place whole, because the senders read it
+    without a lock. Drafts are written over: sent_drafts.py dates a draft by
+    the moment its file was made."""
+    dest = os.path.join(ROOT, path)
+    if path.startswith("data/"):
+        send_log.put(dest, text)
+    else:
+        with open(dest, "w", encoding="utf-8") as fh:
+            fh.write(text)
+
+
 def pull():
+    with _alone():
+        _pull()
+
+
+def _pull():
+    before = {p: _hash(c) for p, c in local().items()}
     r = remote()
     if not r:
         sys.exit("private_store: the table is empty or unreachable; refusing to continue (no send may run)")
@@ -266,19 +302,20 @@ def pull():
     # push overwrote it, and the one-mail-a-day guard no longer knew that
     # reader had been mailed). A file changed on disk since the last pull is
     # merged with the remote, the way push merges, and the next push sends it.
-    snap = _snapshot() or {}
+    # In a folder that never pulled, "changed" is: since this pull began.
+    snap = _snapshot() or before
     kept = 0
-    for path, content in r.items():
-        dest = os.path.join(ROOT, path)
-        if snap and os.path.exists(dest):
-            with open(dest, encoding="utf-8") as fh:
-                here = fh.read()
-            if here != content and snap.get(path) is not None and _hash(here) != snap.get(path):
-                content = merged(path, here, content)
-                kept += 1
-        os.makedirs(os.path.dirname(dest), exist_ok=True)
-        with open(dest, "w", encoding="utf-8") as fh:
-            fh.write(content)
+    with _writing():
+        for path, content in r.items():
+            dest = os.path.join(ROOT, path)
+            if os.path.exists(dest):
+                with open(dest, encoding="utf-8") as fh:
+                    here = fh.read()
+                if here != content and snap.get(path) is not None and _hash(here) != snap.get(path):
+                    content = merged(path, here, content)
+                    kept += 1
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            _write(path, content)
     if kept:
         print(f"private_store: kept {kept} local change(s) not pushed yet, merged; push them")
     _save_snapshot({p: _hash(c) for p, c in r.items()})
@@ -288,6 +325,11 @@ def pull():
 def push(only=None):
     """Push what changed here. `only` limits it to those paths: a send pushes
     the send log right after the mail (scripts/sent_once.py, 2026-12-06)."""
+    with _alone():
+        _push(only)
+
+
+def _push(only):
     mine, snap = local(), _snapshot()
     if only is not None:
         mine = {p: c for p, c in mine.items() if p in set(only)}
@@ -313,8 +355,12 @@ def push(only=None):
         if body != theirs.get(path):
             rows.append({"path": path, "content": body})
             if body != content:
-                with open(os.path.join(ROOT, path), "w", encoding="utf-8") as fh:
-                    fh.write(body)
+                # Written while Supabase answered: that stays, and because the
+                # snapshot holds `body`, the next push sends it.
+                with _writing():
+                    with open(os.path.join(ROOT, path), encoding="utf-8") as fh:
+                        now = fh.read()
+                    _write(path, body if now == content else merged(path, now, body))
                 on_disk[path] = body
     for i in range(0, len(rows), 50):
         req("/rest/v1/private_files?on_conflict=path", "POST",
@@ -333,6 +379,11 @@ def replace(paths):
     only way something REMOVED stays removed, since push() unions lists
     (2026-12-22: opt_out.py --undo came back with every push). Call it right
     after sync(), so nothing newer is overwritten."""
+    with _alone():
+        _replace(paths)
+
+
+def _replace(paths):
     here = {p: open(os.path.join(ROOT, p), encoding="utf-8").read() for p in paths}
     req("/rest/v1/private_files?on_conflict=path", "POST",
         [{"path": p, "content": c} for p, c in here.items()],

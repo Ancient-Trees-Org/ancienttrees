@@ -1241,11 +1241,13 @@ def check_a_mail_link_opens():
     Google cut had removed four days earlier. Runs scripts/test_press_links.py
     (no network), which sends a batch through outreach_send.py with a dead link
     in it, and scripts/test_private_store.py: the repaired lists stay repaired
-    when another folder pushes its older copy. Removing this check needs Hidde."""
+    when another folder pushes its older copy. And scripts/test_send_log.py:
+    a mail's row stays in the send log when two sessions send in the same second
+    (2027-01-02). Removing this check needs Hidde."""
     import subprocess
     root = Path(__file__).resolve().parent.parent
     out = []
-    for t in ("test_press_links.py", "test_private_store.py"):
+    for t in ("test_press_links.py", "test_private_store.py", "test_send_log.py"):
         r = subprocess.run([sys.executable, str(root / "scripts" / t)],
                            capture_output=True, text=True, cwd=root, timeout=120)
         if r.returncode:

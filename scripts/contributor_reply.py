@@ -41,6 +41,7 @@ import re
 import smtplib
 
 import mailer
+import send_log
 import tree_reports
 import subprocess
 import sys
@@ -632,11 +633,8 @@ def main():
         else:
             supa(tree_reports.path(r), key, "PATCH",
                  {"replied_at": now})
-        sent_log["sent"].append({"date": today, "to": addr,
-                                 "outlet": "contributor",
-                                 "subject": subject,
-                                 "batch": "contributor-reply"})
-        json.dump(sent_log, open(SENT_PATH, "w"), ensure_ascii=False, indent=1)
+        send_log.add({"date": today, "to": addr, "outlet": "contributor",
+                      "subject": subject, "batch": "contributor-reply"}, SENT_PATH)
         print("SENT %r to %s" % (subject, low))
     if server:
         server.quit()

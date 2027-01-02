@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 a mail that went no longer drops out of the send log
+
+- **Two sessions mailing at the same moment can no longer wipe each other's line.** Nothing changed on the site or in the app, and nobody was mailed twice.
+- **What happened at 12:09:** two sessions in the main folder each ran `outreach_send.py`, and their mails left half a second apart (12:09:56.7 and 12:09:57.2). Each run kept its own copy of the send log from its start and wrote it back whole, so the second took the first one's line out. The digest build beside it had no part in it. The batch status and the OUTREACH.md row were not lost: that session only wrote them if the line was there.
+- **The fix:** every script that writes the log now goes through `scripts/send_log.py`: one writer at a time, on the file as it is at that moment, replaced whole. Used by outreach_send, sent_once, contributor_reply, ambassador (three mails), signin_last_call, opt_out, sent_drafts and outreach_inbox. A log that cannot be read is never replaced by a new one, and an ambassador mail whose line cannot be written now says so.
+- **Two more gaps of the same kind, closed in `private_store.py`:** a line written while a push or pull was waiting for Supabase could be overwritten. Pulls and pushes in one folder now wait for each other, and what was written meanwhile stays.
+- Test: `scripts/test_send_log.py`, which replays 12:09 through the real sender. It failed on the old code and runs in qa with every push. It also refuses a script that writes the log by itself.
+- **Not covered:** two machines pushing the log to Supabase in the same second (GitHub and this Mac). Each folder has its own lock.
+
 ## 2027-01-02 reader judge: nothing changed on the site; a website's picture kept off the Camphor Tree of Isola Bella
 
 - **An app photograph sent for the Camphor Tree of Isola Bella (stresa/stx_002) stays off the page.** It is a phone screenshot of ilregistrodeglialberi.it's page for the tree, with the browser bar, the site's close button and its caption round the picture, so the photograph is that site's (`not_theirs`). The trunk fits our camphor, but the tree stays without a photograph. Its coordinate was our own pin echoed back. No mail went: a photograph for a tree we already map has no submissions row.
