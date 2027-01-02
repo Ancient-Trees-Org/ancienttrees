@@ -474,6 +474,50 @@
    "agreed": null
   },
   {
+   "id": "sight:0fefd8a1-d18d-495d-9e0a-7657b26f8ce1",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Sunken Lane Yew of Weston-under-Penyard",
+   "city": "Weston-under-Penyard",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/0fefd8a1-d18d-495d-9e0a-7657b26f8ce1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "reject",
+   "reason": "duplicate: the same frame as the page's lead photograph from the same reader's visit",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5e51b3b7-159e-4358-ab0c-c10833943d99",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Sunken Lane Yew of Weston-under-Penyard",
+   "city": "Weston-under-Penyard",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/5e51b3b7-159e-4358-ab0c-c10833943d99.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "another view of the same yew from the same visit, in the gallery behind the lead",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

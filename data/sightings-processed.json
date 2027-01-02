@@ -16257,6 +16257,24 @@
    "date": "2027-01-02",
    "tree_id": "lon_001",
    "reason": "wrong_tree: a broad evergreen camphor-like tree with a shimenawa rope round the trunk, a wooden fence and a shrine shelter with sake barrels, a Shinto shrine precinct; the Totteridge Yew is a hollow propped yew in an English churchyard. Sent from our own account (mine), named Demo, coordinate in Ams"
+  },
+  "0fefd8a1-d18d-495d-9e0a-7657b26f8ce1": {
+   "outcome": "rejected",
+   "date": "2027-01-02",
+   "tree_id": "wup_001",
+   "reason": "duplicate: the same frame as the page's lead photograph (sighting e4ddc47c, the same reader, the same day); every root, ivy strand and the round burr low on the trunk line up, and the blind look saw the same. Nothing new to add."
+  },
+  "5e51b3b7-159e-4358-ab0c-c10833943d99": {
+   "outcome": "added",
+   "date": "2027-01-02",
+   "tree_id": "wup_001",
+   "city_slug": "weston-under-penyard",
+   "file": "wup_001-the-sunken-lane-yew-of-weston-under-penyard-5e51b3b7.jpg",
+   "reason": "Another view of the same yew from the same reader's visit (taken 2026-12-27, the same send as the lead), seen from further right along the bank: both stem groups rise from one mass of exposed roots on the red bank, the slimmer right-hand stem with its limb reaching out to the right, and a hollow und",
+   "lat": 51.9053821813545,
+   "lon": -2.53893939631442,
+   "extras": 0,
+   "pin_checked": "2027-01-02"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

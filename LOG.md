@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: a second view in the Sunken Lane Yew's gallery
+
+- **The Sunken Lane Yew of Weston-under-Penyard (weston-under-penyard/wup_001) has a new photograph in its gallery.** It comes from the reader whose photograph now leads the page, sent on the same day. It shows the yew from further to the right along the bank: both stems on one root plate spilling down the red earth. It is sharp, in daylight, with nobody in it. I matched it by the slimmer right-hand stem and its limb reaching out to the right. The blind look could not match it, and no GPS speaks against it, because the coordinate was our own pin echoed back. So it goes in the gallery (`strip`), and the lead, which shows the whole tree better, stays. No `season_seen`, because a yew is evergreen. The photo-live mail goes in the weekly bundle.
+- A third photograph from the same reader (0fefd8a1) was the same frame as the page's lead, seconds apart, so it was rejected as a duplicate. The blind look saw the same.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback, tips, mailed photos, readers' words or copyright notices. d92928e3 in the inbox is our own test lead from the previous run, and it stays a lead. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems), i18ncheck and season_seen --check were clean.
+
 ## 2027-01-02 reader judge: nothing from readers; one of our own test photographs filed as a lead
 
 - **Nothing changed on the site.** No reader had sent anything new.
