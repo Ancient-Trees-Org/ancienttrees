@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: nothing changed on the site
+
+- Nothing changed in the product this run. No new tree or photograph was waiting.
+- One note check was closed as `holds`: a note under the Courthouse Pohutukawa of Gisborne (gsb_001) gives its planting year and clipped crown. The reader who added the tree wrote it, and both facts are already on the page. Two more new notes are praise (the Beedelup karri forest and the Prado cedar in Montevideo), with no doubt or fact in them. All three are marked read.
+- Nothing else waited: no queued photographs, reports, readers' edits, tips, feedback, mail-quote yeses or copyright notices. The 12 open `mine` leads are our own account's and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-01 reader judge: the courthouse pohutukawa live in Gisborne
 
 - **New place, Gisborne (New Zealand), with one tree: the Courthouse Pohutukawa of Gisborne** (gisborne/gsb_001). It was sent through the app with a photograph carrying its own GPS fix. The photograph shows the whole tree from across Customhouse Street, clipped into one huge even dome of dark green and full of buds. It stands by the footpath and can be seen from the street. The pin is where the reader stood, a few metres off, and is confirmed. The Ministry of Justice lists the courthouse at 1 Customhouse Street, which matches the pin. There is no register entry, and I found no written source for the planting year 1892, so the page gives it as the reader's. The "Christmas tree" line comes from the Department of Conservation. The story is three sentences and the reader's photograph leads. Also: titles in eight languages and the place's names in other languages (city_names.py). The congratulation mail goes from tell-readers.yml after the deploy.

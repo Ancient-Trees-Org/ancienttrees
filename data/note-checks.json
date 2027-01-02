@@ -1729,7 +1729,10 @@
    ],
    "updated_at": "2027-01-01T23:57:04.253297+00:00",
    "flagged": "2027-01-01T23:58:49",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: planting year and the clipped round crown are in the age field and story, from the same reader who added the tree",
+   "closed": "2027-01-01"
   }
  }
 }
