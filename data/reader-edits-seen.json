@@ -8831,6 +8831,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "d9403b9c-c63f-4d93-a5c6-396f9f02248e": {
+   "seen_at": "2027-01-02T14:01:57",
+   "tree": "highworth/hwt_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.621784,
+    "lng": -1.722133,
+    "months": [
+     1
+    ],
+    "name": "The Valley Oak of Highworth",
+    "note": null,
+    "species": null
+   }
+  },
   "d97cc4c1-c95a-4ff8-b540-a3c20a542182": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "weeaproinah/wee_001",
