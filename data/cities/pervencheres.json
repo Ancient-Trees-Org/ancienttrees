@@ -1,0 +1,71 @@
+{
+  "city": "Pervenchères",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Pervenchères is a village in the Perche, in the south-east of the Orne in Normandy, about half an hour from Alençon. Outside it, at the hamlet of La Lambonnière, stands a pedunculate oak more than 500 years old and about 7.5 metres round. A local nature society bought the meadow around it in the 1990s with money from the public, and its supporters still own it and measure the tree every year.",
+  "meta_description": "The Lambonnière oak at Pervenchères in the Perche: a pedunculate oak over 500 years old and 7.5 m round, where it stands and how to walk there.",
+  "hero_tree_id": "pvh_001",
+  "oldest_tree_id": "pvh_001",
+  "trees": [
+    {
+      "id": "pvh_001",
+      "name": "The Lambonnière Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "more than 500 years",
+      "age_min": 500,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "La Lambonnière, Chemin de la Lambonnière, 61360 Pervenchères, Orne",
+        "latitude": 48.436488,
+        "longitude": 0.4019134,
+        "neighbourhood": "La Lambonnière"
+      },
+      "story": "In 1992 the village roadman came across this oak by chance in a meadow, and a year later the Association Faune et Flore de l'Orne raised money from the public to buy the ground around it. Today the association and more than 300 friends of old trees own the site together, and they measure the oak every year. It is a pedunculate oak more than 500 years old, about 7.5 metres round, standing where two old roads between the Perche, Normandy and Maine once crossed. In 2015 it was voted the most beautiful tree in Lower Normandy.",
+      "how_to_recognise": "A huge lone oak in a meadow at La Lambonnière, its short, massive trunk ringed by a low wooden rail, under a wide crown of long spreading limbs.",
+      "access": "Free. A path of about 30 minutes on foot or by bike leads from the Étang de Pervenchères, with benches along it; by car, take the D27 from Pervenchères towards Vidai, then walk.",
+      "girth_cm": 750,
+      "verified_sources": [
+        "https://www.guide-tourisme-france.com/VISITER/chene-lambonniere--pervencheres-38005.htm (Guide Tourisme France: Chêne de la Lambonnière, Chemin de la Lambonnière, Pervenchères; pedunculate oak over five centuries old, about 7.50 m round, at the crossing of two old roads between the Perche, Normandy and Maine; found by the village roadman, AFFO public fundraising from 1993 with the paper Le Perche, site owned by AFFO and over 300 friends of old trees, measured every year; voted most beautiful tree of Basse-Normandie in 2015 in the Faune Sauvage contest; reached on foot from the Étang de Pervenchères or by the D27 towards Vidai)",
+        "https://www.sentiers-en-france.eu/sentiers-orne-61/mortagne-au-perche/sentier-le-chene-de-la-lambonniere-pervencheres (Sentiers en France: the Lambonnière oak, a centuries-old remarkable oak at La Lambonnière, Pervenchères, on a 9 km walk from the Place des Pervenches past the Étang)",
+        "https://www.openstreetmap.org/ (OpenStreetMap: tree node 'Chêne de la Lambonnière', La Voyère, Pervenchères, 48.436488, 0.4019134; looked up 2027-01-02)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "7629d8ab-4dee-4d7b-8a9c-75bf7d4b139b",
+        "date": "2027-01-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "OpenStreetMap tree node",
+        "sighting_id": "7629d8ab-4dee-4d7b-8a9c-75bf7d4b139b",
+        "date": "2027-01-02",
+        "note": "The reader placed a pin by hand about 1.4 km east, at Pervenchères; the pin is on OpenStreetMap's node for this named tree at La Lambonnière, a mapped point rather than a fix taken at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-02 reader judge: sent by a reader through the app (sighting 7629d8ab-4dee-4d7b-8a9c-75bf7d4b139b), named 'Pedunculate Oak', age 'circa 500 ans', girth 750 cm, hand-placed pin 48.43627, 0.42157 (location_kind placed). Their note (in French, cut off mid-word, reads as copied from a web text) says: over five centuries old, planted in the Middle Ages, about 7.50 m round, today wholly hollow and its growth monitored, labelled 'arbre remarquable de France' by the association A.R.B.R.E.S. in 2002, found in a meadow by the village roadman in 1992, protected by the AFFO. The hollow trunk and the 2002 label are not yet confirmed by a source we opened, so they stay off the page. Photograph viewed: a screenshot of a web page, a summer photo of the whole oak in a meadow inside a low wooden rail, rounded card corners and the caption 'Le chêne de la Lombonnière' in a website's type under it: left off the page until the reader says they took it (doubt_photo_live). Guide Tourisme France confirms the tree, its age, girth, history and access; OpenStreetMap has the named tree node at La Lambonnière, 1.4 km west of the reader's pin, used for the pin (approximate). The site is owned by the AFFO and its supporters and reached by public paths.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ],
+  "question_meta": "Where is the Lambonnière oak at Pervenchères, how old is it and how do you walk to it? The 500-year-old oak of the Perche.",
+  "question_answer": "The Lambonnière Oak stands in a meadow at La Lambonnière, just west of Pervenchères in the Orne. A path of about 30 minutes leads to it from the Étang de Pervenchères, and it is free to see.",
+  "question_context": "Pervenchères is a small village in the Perche, the hilly country of the south-east Orne, about half an hour by road from Alençon. At the hamlet of La Lambonnière, a little west of the village, a pedunculate oak more than 500 years old stands alone in a meadow, about 7.5 metres round. It grows where two old roads once crossed, linking the Perche with Normandy and Maine. The village roadman came across it by chance in 1992. The town council did not buy the land, so the Association Faune et Flore de l'Orne, worried the tree would not survive, started a public fundraising in 1993 with the local paper Le Perche. Today the association and more than 300 friends of old trees own the site together, keep it, and measure the oak every year. In 2015 it was voted the most beautiful tree in Lower Normandy, out of some 300 put forward. To reach it, walk about 30 minutes from the Étang de Pervenchères along a path with benches, or drive the D27 towards Vidai and walk the last part. A 9 km waymarked loop from the village square passes it too.",
+  "faq": [
+    {
+      "q": "How old is the Lambonnière oak?",
+      "a": "More than 500 years, according to the site's own account. It is about 7.5 metres round."
+    },
+    {
+      "q": "How do I get to the Lambonnière oak?",
+      "a": "Walk about 30 minutes from the Étang de Pervenchères along a path with benches, or take the D27 from Pervenchères towards Vidai and walk from there. A 9 km loop from the village square passes it."
+    },
+    {
+      "q": "Who owns the Lambonnière oak?",
+      "a": "The Association Faune et Flore de l'Orne and more than 300 supporters own the site together, after a public fundraising that began in 1993."
+    }
+  ]
+}

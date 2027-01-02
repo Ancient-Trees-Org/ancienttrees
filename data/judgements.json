@@ -662,6 +662,35 @@
    "agreed": null
   },
   {
+   "id": "lead:7629d8ab-4dee-4d7b-8a9c-75bf7d4b139b",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_c9765344949caacaeb63dbf7/7629D8AB-4DEE-4D7B-8A9C-75BF7D4B139B.jpg",
+   "reader_note": "Chêne pédonculé de plus de cinq siècles, planté au Moyen Âge, d'une circonférence d'environ 7,50 m\nAujourd'hui totalement creux, il fait l'objet d'un suivi particulier consistant à mesurer sa croissance\nIl a été labellisé « arbre remarquable de France » en 2002 par l'association ARBRES\n\nL'histoire de la protection par l'AFFO. Le cantonnier du village découvre l'arbre par hasard dans un pré en 1992\nL'Association Faune et Flore de l'Orne (AFFO), qui venait de publier Les vieux arbres de l'Orne, dé",
+   "reader_girth_cm": 750,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.913,
+    "via": "girth",
+    "note": "191% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "The Chene de la Lambonniere at Pervencheres, a pedunculate oak over 500 years old and 7.5 m round, confirmed by Guide Tourisme France and Sentiers en France; live as pervencheres/pvh_001 on OpenStreetMap's tree node 1.4 km west of the reader's hand-placed pin (approximate). The photograph is a screenshot of a web page with its caption, so it is left off until the reader says they took it (doubt_photo_live mail queued).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

@@ -29158,9 +29158,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-02"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-02: a screenshot of a web page, the whole oak in summer leaf in a meadow inside a low wooden rail, rounded card corners and a website caption under it, so left off until the reader says they took it (doubt_photo_live). The tree is the Chêne de la Lambonnière, confirmed by Guide Tourisme France and Sentiers en France, pinned on OpenStreetMap's tree node 1.4 km west of the reader's hand-placed pin. Live as pervencheres/pvh_001 under the closed list.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "pervencheres/pvh_001",
+   "photo_unused": "waits_for_their_yes"
   }
  ]
 }
