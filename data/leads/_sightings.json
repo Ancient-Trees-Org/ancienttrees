@@ -28961,9 +28961,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-02"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-02: the broad lower trunk of a Mediterranean hackberry, green with moss, splitting at about head height into six or more smooth grey stems under a yellowing autumn crown, a low hedge round its foot, an open gravel square, a wall and a villa-like building behind, blue sky, daylight, colour, no people, no text. Live as isola-rizza/isr_001: a reader's tree with a photograph and a hand-placed pin beside the parish church, 7 m from an OpenStreetMap 'Bagolaro monumentale'; the reader's 420 cm girth is large for the species.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "isola-rizza/isr_001"
   }
  ]
 }

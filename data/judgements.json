@@ -259,6 +259,50 @@
    "agreed": null
   },
   {
+   "id": "lead:e6866e58-93c9-47ee-841b-ead091bc0c3c",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "Mediterranean Hackberry",
+   "city": null,
+   "species": "Mediterranean Hackberry",
+   "photo": "p_ce6e1f2b5c8bc4fcf4762bd0/E6866E58-93C9-47EE-841B-EAD091BC0C3C.jpg",
+   "reader_note": "Imponente \"Bagolaro\" posto a lato della chiesa parrocchiale dei Santi Pietro e Paolo apostoli.",
+   "reader_girth_cm": 420,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mediterranean Hackberry"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big multi-stemmed Mediterranean hackberry beside the parish church of Isola Rizza, sharp, daylight, autumn colour. The reader measured 420 cm, large for the species, and OpenStreetMap already maps a 'Bagolaro monumentale' 7 m from their pin. Live as isola-rizza/isr_001, approximate pin (placed by hand), their photograph leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e6866e58-93c9-47ee-841b-ead091bc0c3c",
+   "seen": "2027-01-02",
+   "kind": "photo on a reader's new tree",
+   "tree": "The Hackberry of Isola Rizza",
+   "city": "Isola Rizza",
+   "species": "Mediterranean Hackberry (Celtis australis)",
+   "photo": "out/sightings/e6866e58-93c9-47ee-841b-ead091bc0c3c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 420,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Lead photograph of isola-rizza/isr_001: the broad mossy trunk splitting at head height into smooth grey stems under a yellowing crown, a hedge at its foot, the gravel square and a building behind, daylight, colour, no people.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

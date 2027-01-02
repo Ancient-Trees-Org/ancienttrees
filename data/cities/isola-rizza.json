@@ -1,0 +1,81 @@
+{
+  "city": "Isola Rizza",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Isola Rizza is a small town in the lowland plain south-east of Verona, in the Veneto. Beside its parish church of Santi Pietro e Paolo grows a big Mediterranean hackberry, a bagolaro in Italian, whose short mossy trunk splits low into a fan of smooth grey stems. A visitor measured it at about 4.2 metres round and puts it at about 100 years old. It stands on open ground by the church and can be visited at any hour.",
+  "meta_description": "The big hackberry beside the parish church of Isola Rizza, south-east of Verona: about 4.2 metres round, where it stands and how to find it.",
+  "hero_tree_id": "isr_001",
+  "oldest_tree_id": "isr_001",
+  "question_meta": "The tree we map in Isola Rizza is the big Mediterranean hackberry beside the parish church of Santi Pietro e Paolo.",
+  "question_answer": "The tree we map in Isola Rizza is the Hackberry of Isola Rizza, a Mediterranean hackberry beside the parish church of Santi Pietro e Paolo, about 4.2 metres round as a visitor measured it.",
+  "question_context": "Isola Rizza is a comune of the Province of Verona, in the flat farmland of the Veneto plain about 20 kilometres south-east of the city. Its parish church is dedicated to the apostles Peter and Paul, and beside it, at the edge of an open gravel square on Via San Marco, grows a Mediterranean hackberry. Italians call the species bagolaro. It is a tree of the Mediterranean and the south of Europe, with smooth grey bark much like a beech's, leaves that turn yellow in autumn and small dark fruits that birds eat. This one has a short, thick trunk streaked with moss that divides at about head height into six or more grey stems, which carry a broad crown over the square. A visitor who photographed it measured it at about 4.2 metres round and gives it about 100 years. It is not on Italy's national list of monumental trees, but local mappers already call it the monumental bagolaro. It stands on public ground beside the church and is free to visit at any hour. We hope visitors will send more of the area's old trees.",
+  "faq": [
+    {
+      "q": "Where is the Hackberry of Isola Rizza?",
+      "a": "Beside the parish church of Santi Pietro e Paolo on Via San Marco, in Isola Rizza, Province of Verona."
+    },
+    {
+      "q": "How big is the Hackberry of Isola Rizza?",
+      "a": "About 4.2 metres round, as a visitor measured it. No survey of its height or age is known to us; the same visitor puts it at about 100 years."
+    },
+    {
+      "q": "Can I visit the Hackberry of Isola Rizza?",
+      "a": "Yes. It stands on open ground beside the church, free and open at all hours."
+    }
+  ],
+  "trees": [
+    {
+      "id": "isr_001",
+      "name": "The Hackberry of Isola Rizza",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "age_estimate": "about 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Beside the Chiesa dei Santi Pietro e Paolo, Via San Marco, Isola Rizza, Province of Verona",
+        "latitude": 45.2961215851847,
+        "longitude": 11.1961085420582,
+        "neighbourhood": "Isola Rizza"
+      },
+      "story": "This hackberry beside the parish church of Santi Pietro e Paolo in Isola Rizza, in the plain south-east of Verona, is about 4.2 metres round, as a visitor measured it, and about 100 years old by their estimate. Its short, mossy trunk splits low into a fan of smooth grey stems.",
+      "how_to_recognise": "Beside the parish church, at the edge of the gravel square: a broad, moss-streaked trunk in a low hedge, splitting at head height into six or more smooth grey stems.",
+      "verified_sources": [
+        "Sent by a reader through the app on 2027-01-02 with a photograph (sighting e6866e58-93c9-47ee-841b-ead091bc0c3c)",
+        "OpenStreetMap node 12861482070, 'Bagolaro monumentale' (natural=tree), 7 m from the reader's pin; the Chiesa di San Pietro e Paolo (way 314340295) about 40 m north-west"
+      ],
+      "access": "Free. Beside the parish church on Via San Marco, on open ground at all hours.",
+      "found_by_reader": {
+        "sighting_id": "e6866e58-93c9-47ee-841b-ead091bc0c3c",
+        "date": "2027-01-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "e6866e58-93c9-47ee-841b-ead091bc0c3c",
+        "date": "2027-01-02",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-02 reader judge: sent by a reader through the app (sighting e6866e58-93c9-47ee-841b-ead091bc0c3c), named 'Mediterranean Hackberry', species 'Mediterranean Hackberry', age '100', girth 420 cm, pin placed by hand. Their note (Italian) calls it an imposing bagolaro beside the parish church of Santi Pietro e Paolo apostoli. Photograph viewed: the broad lower trunk of a Mediterranean hackberry, green with moss, splitting at about head height into six or more smooth grey stems under a yellowing autumn crown, a low hedge round its foot, an open gravel square, a wall and a villa-like building behind, blue sky, daylight, colour, no people, no text. The church stands about 40 m north-west of the pin (OpenStreetMap), and OpenStreetMap maps a 'Bagolaro monumentale' 7 m from it. Not on the national list of monumental trees (MASAF, data/registers/italy-masaf.json, no Isola Rizza entry); no register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). The girth and age are the reader's and stated as theirs. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/isr_001-hackberry-of-isola-rizza.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ce6e1f2b5c8bc4fcf4762bd0",
+        "sighting_id": "e6866e58-93c9-47ee-841b-ead091bc0c3c",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "season_seen": "turning",
+        "taken_month": 11,
+        "taken_month_basis": "no date in the file; autumn colour in the photograph",
+        "note": "Photographed by a reader and sent to Ancient Trees (2027-01-02, through the app); viewed and approved on 2027-01-02: the broad lower trunk of a Mediterranean hackberry, green with moss, splitting at about head height into six or more smooth grey stems under a yellowing autumn crown, a low hedge round its foot, an open gravel square, a wall and a villa-like building behind, blue sky, daylight, colour, no people, no text. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}
