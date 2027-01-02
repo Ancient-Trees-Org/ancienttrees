@@ -29164,6 +29164,43 @@
    "judged": "2027-01-02",
    "published_as": "pervencheres/pvh_001",
    "photo_unused": "waits_for_their_yes"
+  },
+  {
+   "sighting_id": "ecbf6f8f-3309-4552-a555-d20f154fe553",
+   "user_id": "p_9a41dd373c6dd090642a7db2",
+   "mine": false,
+   "name": "Burr oak in Grinnell",
+   "unsure_among": null,
+   "species": "Burr oak",
+   "age": "Presettlement",
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "Prairie savanna,lower branch only 6 feet from ground tells me it started growing in open prairie. This area was not plowed.",
+   "latitude": 41.71082,
+   "longitude": -92.777305,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 1,
+   "photo": "p_9a41dd373c6dd090642a7db2/ECBF6F8F-3309-4552-A555-D20F154FE553.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/ecbf6f8f-3309-4552-a555-d20f154fe553-extra-1.jpg",
+    "out/sightings/ecbf6f8f-3309-4552-a555-d20f154fe553-extra-2.jpg"
+   ],
+   "extra_months": [
+    1,
+    1
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-02"
   }
  ]
 }
