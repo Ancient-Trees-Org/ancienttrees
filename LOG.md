@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: the Royal Oak of Castlemaine has a reader's summer photograph in its gallery
+
+- **The Royal Oak of Castlemaine (castlemaine/cmn_001) has a second reader's photograph.** A reader sent it through the app today. It shows the oak in full summer leaf from under the crown: the short, thick trunk splits low into massive limbs, one running out long and low to the left, and the stone block stands at its foot. It is sharp, in daylight and colour, and upright. I matched it to the page's lead by that low fork and the long left limb. The blind look answered `cannot_tell`: the angles were too different for it. It saw no second tree, and its GPS is 0 m from our pin, so the photograph went up under the 2026-12-20 rule. A woman stands beside the trunk looking up (`people_shown`), so it went in the gallery behind the lead, which shows nobody. `season_seen` green. Pin unchanged. The photo mail goes through the usual route after the deploy.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback, tips, mail-quote yeses or copyright notices. The 12 open `mine` leads are our own account's and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems), i18ncheck and season_seen --check were clean.
+
 ## 2027-01-02 reader judge: nothing changed on the site; a Kenrokuen pine held
 
 - Nothing changed in the product this run.

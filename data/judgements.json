@@ -127,6 +127,28 @@
    "agreed": null
   },
   {
+   "id": "sight:d4bcf8bc-73b8-4292-8996-95e64dce7001",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Royal Oak of Castlemaine",
+   "city": "Castlemaine",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/d4bcf8bc-73b8-4292-8996-95e64dce7001.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "The Royal Oak in summer leaf from below, the same low fork and long left limb as the page's lead; a person stands beside it, so it went in the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

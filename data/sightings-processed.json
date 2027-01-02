@@ -16129,6 +16129,18 @@
    "tree_id": "kan_003",
    "reason": "a tall upright pine with a straight trunk and one central snow-rope pole, on a mossy lawn among a row of similar pines, no pond in frame; the Karasaki Pine is low and wide over Kasumigaike with its branches running out over the water",
    "hold": "not_special"
+  },
+  "d4bcf8bc-73b8-4292-8996-95e64dce7001": {
+   "outcome": "added",
+   "date": "2027-01-02",
+   "tree_id": "cmn_001",
+   "city_slug": "castlemaine",
+   "file": "cmn_001-the-royal-oak-of-castlemaine-d4bcf8bc.jpg",
+   "reason": "The Royal Oak itself in full summer leaf, seen from below with the trunk and the low limbs; a woman stands beside it looking up, so it goes in the gallery behind the lead without people. Species seen: lobed oak leaves, deeply ridged grey-brown bark, broad spreading crown. Fits the description: a sho",
+   "lat": -37.0502445,
+   "lon": 144.217086666667,
+   "extras": 0,
+   "pin_checked": "2027-01-02"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
