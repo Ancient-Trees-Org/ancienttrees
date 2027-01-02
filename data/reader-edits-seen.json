@@ -9436,6 +9436,23 @@
     "species": "Ginkgo"
    }
   },
+  "e6866e58-93c9-47ee-841b-ead091bc0c3c": {
+   "seen_at": "2027-01-02T09:37:37",
+   "tree": "isola-rizza/isr_001",
+   "values": {
+    "age": "100",
+    "girth_cm": 420,
+    "lat": 45.296122,
+    "lng": 11.196109,
+    "months": [
+     1,
+     11
+    ],
+    "name": "Mediterranean Hackberry",
+    "note": "530673e0aed6af1a",
+    "species": "Mediterranean Hackberry"
+   }
+  },
   "e6963b72-7820-4989-bd78-f36b52607eba": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "savannah/sav_004",
