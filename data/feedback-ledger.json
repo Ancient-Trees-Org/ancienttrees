@@ -1002,9 +1002,9 @@
    "what": "thanks, and a no to the Bournemouth ambassador question: recorded with ambassador.py --declined"
   },
   "3380": {
-   "date": "2027-01-01",
-   "status": "needs_hidde",
-   "what": "Mail reply: the reader moved the Berkeley Square Plane pin on site (lon_004 now on their GPS fix, 96 m, live today); says the Bexley Charter Oak is too far and asks what else near N1 they could help with. Nearby trees with approximate pins: Amwell Street Fig (lon_012), St Mary Magdalene Plane (lon_041), Quaker Garden Planes (lon_022), Finsbury Circus Pagoda Tree (lon_021), Fountain Court Mulberries (lon_019). No draft; his to answer."
+   "date": "2027-01-02",
+   "status": "handled",
+   "what": "answered by mail on 2027-01-02 (send log); was: Mail reply: the reader moved the Berkeley Square Plane pin on site (lon_004 now on their GPS fix, 96 m, live today); says the Bexley Charter Oak is too far and asks what else near N1 they could help with. Nearby trees with approximate pins: Amwell Street Fig (lon_012), St Mary Magdalene Plane (lon_041), Quaker Garden Planes (lon_022), Finsbury Circus Pagoda Tree (lon_021), Fountain Court Mulberries (lon_019). Answered 2027-01-02 on Hidde's yes: the two trees nearest N1 with a rough pin, lon_041 and lon_012."
   },
   "3388": {
    "date": "2027-01-01",
