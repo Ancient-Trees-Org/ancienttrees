@@ -29006,9 +29006,12 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2027-01-02"
+   "status": "published",
+   "why": "Photograph viewed 2027-01-02: a big black poplar in summer leaf on a road verge beside fields, its limbs leaving the trunk near the ground, a parked car on the left. '(c) Google' watermarks run over the car window and the crown: a Google Street View frame, not the reader's own photograph, so it stays off the page (not_theirs). The tree is live as oppeano/opp_001 on the MASAF national register entry 01/G080/VR/05 (Pioppo nero, 675 cm, 22 m) 15 m from the reader's pin, with OpenStreetMap's 'Pioppo Monumentale' on the same spot.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "oppeano/opp_001",
+   "photo_unused": "not_theirs"
   }
  ]
 }

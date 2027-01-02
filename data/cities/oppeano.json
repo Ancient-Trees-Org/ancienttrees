@@ -1,0 +1,77 @@
+{
+  "city": "Oppeano",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Oppeano is a comune in the flat farmland of the Veneto plain, about 20 kilometres south-east of Verona. In its hamlet of Vallese, beside Via Spinetti at the edge of the fields, stands a black poplar on Italy's national list of monumental trees. The list measures it at 6.75 metres round and 22 metres tall, and its big limbs leave the trunk almost at the ground. It can be seen from the road.",
+  "meta_description": "The monumental black poplar of Vallese, Oppeano, south-east of Verona: 6.75 metres round on Italy's national list, where it stands and how to find it.",
+  "hero_tree_id": "opp_001",
+  "oldest_tree_id": "opp_001",
+  "question_meta": "The tree we map in Oppeano is the monumental black poplar beside Via Spinetti in Vallese.",
+  "question_answer": "The tree we map in Oppeano is the Black Poplar of Vallese, beside Via Spinetti, on Italy's national list of monumental trees at 6.75 metres round and 22 metres tall.",
+  "question_context": "Oppeano is a comune of the Province of Verona, in the flat farmland of the Veneto plain about 20 kilometres south-east of the city, and Vallese is one of its hamlets. On Via Spinetti, where the houses give way to fields, stands a black poplar that Italy's Ministry of Agriculture lists among the monumental trees of the country. The national list measures its trunk at 6.75 metres round and the tree at 22 metres tall. The black poplar is a tree of river plains across Europe, fast growing, with deeply furrowed grey bark and leaves that tremble in the wind.This one divides almost at the ground: its big limbs leave the trunk only a few centimetres up and lean out in several directions. A visitor who sent it to us puts it at about 80 years old. It stands at the edge of the fields beside the road and can be seen from it. OpenStreetMap marks it as the Pioppo Monumentale. Nearby Isola Rizza has a big hackberry beside its parish church, sent by a visitor the same day.",
+  "trees": [
+    {
+      "id": "opp_001",
+      "name": "The Black Poplar of Vallese",
+      "species": "Black Poplar (Populus nigra)",
+      "age_estimate": "about 80 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Via Spinetti, Vallese, Oppeano, Province of Verona",
+        "latitude": 45.322867,
+        "longitude": 11.095881,
+        "neighbourhood": "Vallese"
+      },
+      "story": "This black poplar on Via Spinetti in Vallese is on Italy's national list of monumental trees, which measures it at 6.75 metres round and 22 metres tall. Its big limbs leave the trunk only a few centimetres above the ground. A visitor measured it at about six metres round and puts it at about 80 years old.",
+      "how_to_recognise": "Beside Via Spinetti at the edge of the fields: a broad, deeply furrowed trunk that breaks almost at ground level into several great leaning limbs.",
+      "verified_sources": [
+        "Elenco degli alberi monumentali d'Italia (MASAF), sheet 01/G080/VR/05: Pioppo nero, Populus nigra, Oppeano, Via Spinetti, 675 cm round, 22 m tall (data/registers/italy-masaf.json)",
+        "OpenStreetMap node 12917890014, 'Pioppo Monumentale' (natural=tree), Via Spinetti, Vallese, Oppeano, within a metre of the register's point",
+        "Sent by a reader through the app on 2027-01-02 (sighting 1e2c573e-cbb6-4732-a946-8516a2fe06a2)"
+      ],
+      "official_register": {
+        "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 01/G080/VR/05",
+        "url": null
+      },
+      "girth_cm": 675,
+      "height_m": 22.0,
+      "access": "Stands beside Via Spinetti at the edge of the fields in Vallese and can be seen from the road.",
+      "found_by_reader": {
+        "sighting_id": "1e2c573e-cbb6-4732-a946-8516a2fe06a2",
+        "date": "2027-01-02"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "register": "italy-masaf 01/G080/VR/05",
+        "sighting_id": "1e2c573e-cbb6-4732-a946-8516a2fe06a2",
+        "date": "2027-01-02",
+        "note": "The national register's point, with OpenStreetMap's 'Pioppo Monumentale' within a metre and the reader's hand-placed pin 15 m away; nobody has stood at the tree with a phone's fix yet."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2027-01-02 reader judge: sent by a reader through the app (sighting 1e2c573e-cbb6-4732-a946-8516a2fe06a2), named 'Black Poplar', species 'Black Poplar', age '80', girth 600 cm, pin placed by hand. Their note (Italian) describes a poplar of notable size with big branches starting a few centimetres from the ground. The picture they sent carries '(c) Google' watermarks over the car window and the crown: a Google Street View frame, not their own photograph, so it is not on the page (photo_unused not_theirs). The same account sent a Street View frame for the Hackberry of Isola Rizza earlier the same day. The frame, used only to check the facts, shows a big multi-limbed poplar in summer leaf on the verge of a country road beside fields. MASAF national register, sheet 01/G080/VR/05 (Oppeano, Via Spinetti): Pioppo nero, Populus nigra, 675 cm, 22 m, 15 m from the reader's pin; OpenStreetMap node 12917890014 'Pioppo Monumentale' on the same spot. Pin on the register's coordinate, approximate. Register girth and height in the fields; the reader's 600 cm and age are in the story as theirs, beside the register's 675 cm.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is the Black Poplar of Vallese?",
+      "a": "Beside Via Spinetti in Vallese, a hamlet of Oppeano, in the Province of Verona."
+    },
+    {
+      "q": "How big is the Black Poplar of Vallese?",
+      "a": "Italy's national list of monumental trees measures it at 6.75 metres round and 22 metres tall."
+    },
+    {
+      "q": "Can I visit the Black Poplar of Vallese?",
+      "a": "It stands at the edge of the fields beside Via Spinetti and can be seen from the road."
+    }
+  ]
+}

@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: the Black Poplar of Vallese live, a new place near Verona; its picture was Street View
+
+- **New place, Oppeano (Province of Verona), with one tree: the Black Poplar of Vallese** (oppeano/opp_001). A reader sent it through the app today. It is on Italy's national list of monumental trees (MASAF 01/G080/VR/05: 675 cm round, 22 m tall), 15 m from the reader's pin, and OpenStreetMap maps a "Pioppo Monumentale" on the same spot. The pin is on the register's point and is approximate. The story gives the register's figures, plus the reader's own girth (about six metres) and age (about 80 years) as theirs. Titles are in eight languages, and the Japanese place name was added through city_names.py.
+- **The picture they sent is not on the page.** At full size it carries "(c) Google" watermarks over a car window and the crown: it is a Google Street View frame (`photo_unused` not_theirs). This is the same account that sent a Street View frame for the Hackberry of Isola Rizza this morning. So the page has no photograph yet.
+- **For Hidde: a mail to this reader waits for your yes** in drafts/reply-reader-oppeano-poplar-2027-01-02.md, in Italian with the English beside it. No automatic mail fits. tree_approved.py sends nothing for a tree without the reader's own photo. `doubt_photo_live` would promise to add the picture on a yes, and `not_theirs` would say a photo of their own puts the tree on the map, which it already is. They were mailed today, so the one-week rest applies (`recent_ok` or 2027-01-09). Add the link once the page is deployed.
+- Nothing else was waiting: no queued photographs, reports, note checks, readers' edits, new notes, feedback or copyright notices. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems), i18ncheck, season_seen --check and mailcheck were clean.
+
 ## 2027-01-02 digest: a link scanner's error no longer colours the web light
 
 - Nothing changed in the product. The web light was orange on one report from the home page, "Object Not Found Matching Id:2, MethodName:update", the message an embedded Chrome such as a mail link scanner gives when its own bridge loses an object. None of our code has that text. scripts/web_errors.py now leaves it out, with a test.

@@ -1,0 +1,23 @@
+For Hidde. Waits for your yes; nothing is sent.
+
+- To: the app reader who sent the black poplar of Vallese (oppeano/opp_001, sighting 1e2c573e) today. Address through `python3 scripts/account_for_address.py` / the sighting's account, never in this repo.
+- thread-read: 2027-01-02, no mail thread; our only mail to them is today's automatic congratulation for their Hackberry of Isola Rizza (isr_001).
+- audience: app user
+- Why a draft and not the standard mail: the tree is live on the MASAF register (01/G080/VR/05) and OpenStreetMap, without their picture, which carries "(c) Google" watermarks (a Street View frame). Neither hold_reply text fits: `doubt_photo_live` says we cannot tell who took it and that we will add it on a yes (we would not), and `not_theirs` says a photo of their own "puts it on the map" (it is already on it). tree_approved.py sends no congratulation for a tree without their own photo, so without this mail they hear nothing.
+- The same account sent a Street View frame of their hackberry this morning too (kept off; their own photo leads that page).
+- They were mailed today (hackberry congratulation): the one-week rest per address means this needs `recent_ok`, or waits until 2027-01-09.
+- Link left out on purpose: the page is not deployed yet and press_links.py cannot check it. Add https://ancienttrees.app/... from `python3 scripts/press_links.py --link opp_001` once it is live.
+- English, word for word:
+  "Thanks for the black poplar of Vallese! It is on the map now.
+  The photo you sent carries Google's mark, so we can't put it on the page. If you're ever passing by, a photo of your own would be great, with the camera button in the app.
+  Thanks again,
+  Ancient Trees"
+
+---
+
+Grazie per il pioppo nero di Vallese! Ora è sulla mappa.
+
+La foto che ci hai mandato porta il marchio di Google, quindi non possiamo metterla sulla pagina. Se un giorno passi di lì, una foto tua sarebbe bellissima, con il pulsante della fotocamera nell'app.
+
+Grazie ancora,
+Ancient Trees

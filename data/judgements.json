@@ -347,6 +347,46 @@
    "agreed": null
   },
   {
+   "id": "lead:1e2c573e-cbb6-4732-a946-8516a2fe06a2",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "Black Poplar",
+   "city": null,
+   "species": "Black Poplar",
+   "photo": "p_ce6e1f2b5c8bc4fcf4762bd0/1E2C573E-CBB6-4732-A946-8516A2FE06A2.jpg",
+   "reader_note": "Pioppo di notevoli dimensioni con grossi rami che partono a pochi centimetri da terra.",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 15 m away (italy-masaf, Pioppo nero): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 45.322867,
+      "lng": 11.095881,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Pioppo nero",
+      "species": "Populus nigra L.",
+      "girth_cm": 675.0,
+      "height_m": 22.0,
+      "distance_m": 14.8
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Poplar"
+   },
+   "verdict": "publish",
+   "reason": "Live as oppeano/opp_001 on the MASAF national register entry 01/G080/VR/05 (black poplar, 675 cm, 22 m), 15 m from the reader's pin, with OpenStreetMap's Pioppo Monumentale on the same spot. The picture sent is a Google Street View frame ((c) Google watermarks over the car and the crown), so it stays off the page (not_theirs).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
