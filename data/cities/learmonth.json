@@ -139,10 +139,18 @@
       "curation_status": "flagged",
       "verify_notes": "Planter and decade 'believed' (register). Height 30 m, spread 24 m, health excellent. Aerial image of December 2024 looked at on 2026-12-29.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/lrm_003-the-shire-secretary-s-cedar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 721,
+        "height": 1600,
+        "taken_month": 1,
+        "people_shown": true,
+        "source": "contributor",
+        "contributor_user_id": "p_c29c617c4c8fd12cb81e6f3b",
+        "sighting_id": "4975767c-3040-40f0-b878-f03926f508b8",
+        "note": "Photographed by a reader and sent through the app (2027-01-02); a viewing pass approved it on 2027-01-02: A tall cedar beside the High Street footpath and a picket fence, the whole tree from trunk to crown in daylight and colour; sent from the app for this tree, at our register pin. The page has no photograph, so this one leads. A person stands on the verge at the foot of the tree. Species seen: layered conifer crown with soft drooping sprays and nodding branch tips, one straight dark trunk: a deodar cedar. Fits the description: a very tall cedar, far above the fence and the person beside it, with drooping branch tips, standing at the street edge of a property on the main road.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     },
     {

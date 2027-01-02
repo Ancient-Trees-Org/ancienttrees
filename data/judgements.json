@@ -40,6 +40,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4975767c-3040-40f0-b878-f03926f508b8",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Shire Secretary's Cedar",
+   "city": "Learmonth",
+   "species": "Himalayan Cedar (Cedrus deodara)",
+   "photo": "out/sightings/4975767c-3040-40f0-b878-f03926f508b8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Himalayan Cedar (Cedrus deodara)"
+   },
+   "verdict": "publish",
+   "reason": "Whole deodar beside the High Street footpath in daylight, sent for this tree at its register pin; first photograph on the page, leads with people_shown.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",
