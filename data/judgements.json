@@ -409,6 +409,28 @@
    "agreed": null
   },
   {
+   "id": "sight:3d29ef35-336a-475b-9930-01a64f595c5e",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Valley Oak of Highworth",
+   "city": "Highworth",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/3d29ef35-336a-475b-9930-01a64f595c5e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Same trunk as the page's photographs (a torn limb stub low on the right of the trunk, confirmed by the blind look); a winter dusk silhouette, so it goes in the gallery behind the daylight lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

@@ -7177,6 +7177,17 @@
    },
    "tree": "arezzo/arz_001"
   },
+  "e6866e58-93c9-47ee-841b-ead091bc0c3c": {
+   "extras": {
+    "1": {
+     "date": "2027-01-02",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a rough-barked conifer trunk beside a wall and stone post, not the hackberry's smooth grey stems"
+    }
+   },
+   "tree": "isola-rizza/isr_001"
+  },
   "e6cdb912-6896-4dbb-b9c2-47113b0aa590": {
    "extras": {
     "1": {

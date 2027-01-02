@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: a second reader photograph on the Valley Oak of Highworth
+
+- **The Valley Oak of Highworth (highworth/hwt_001) has a new photograph in its gallery.** A reader sent it through the app. It shows the oak at winter dusk as a silhouette against a blue sky. It is the same tree as the page's photographs: the same torn limb stub sits low on the right of the trunk. The blind look agreed. The page's daylight photograph shows the trunk better, so it still leads, and the new one goes behind it (`strip`, `season_seen` bare, taken January 2026). The photo-live mail goes through the usual weekly bundle.
+- **One further photograph from the Hackberry of Isola Rizza's send (isr_001) stays off the page** as `other_tree`. It shows a rough-barked conifer trunk beside a wall and a stone post, not the hackberry's smooth grey stems. It shows only the trunk with netting at its foot, so nothing in it says the tree is worth a walk of its own. It was not made a tree.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback, tips, mailed photos, readers' words or copyright notices. The 12 open `mine` leads are our own account's and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems), i18ncheck and season_seen --check were clean.
+
 ## 2027-01-02 a mail that went no longer drops out of the send log
 
 - **Two sessions mailing at the same moment can no longer wipe each other's line.** Nothing changed on the site or in the app, and nobody was mailed twice.
