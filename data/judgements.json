@@ -518,6 +518,49 @@
    "agreed": null
   },
   {
+   "id": "sight:d9403b9c-c63f-4d93-a5c6-396f9f02248e",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Valley Oak of Highworth",
+   "city": "Highworth",
+   "species": "Oak (Quercus sp.)",
+   "photo": "out/sightings/d9403b9c-c63f-4d93-a5c6-396f9f02248e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 681,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak (Quercus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Not the Valley Oak: a stouter, low-forking oak with a hollow, beside a ploughed field, 681 m from its pin; the blind look found no shared feature. Live as its own tree, highworth/hwt_002, with this photograph leading.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d9403b9c-c63f-4d93-a5c6-396f9f02248e",
+   "seen": "2027-01-02",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Highworth",
+   "species": null,
+   "photo": "p_036f40ba23c5d0af5403ea6f/D9403B9C-C63F-4D93-A5C6-396F9F02248E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A big old open-grown oak with a short flared hollow trunk at a field edge west of Highworth, photographed in snow: live as highworth/hwt_002, approximate pin on the app's coordinate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

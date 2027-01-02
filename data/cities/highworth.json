@@ -2,21 +2,21 @@
   "city": "Highworth",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Highworth is a small hilltop market town in Wiltshire, a few kilometres north-east of Swindon, looking out over the upper Thames valley. We map one tree here, sent to us by a visitor: a broad old oak standing alone in a meadow at the western edge of the town, its wide crown of crooked limbs easy to pick out across the grass. The visitor puts it at around 500 years old.",
-  "meta_description": "The Valley Oak at Highworth, near Swindon: a broad old oak alone in a meadow that a visitor photographed at sunrise, where it stands and what we know.",
-  "question_meta": "Highworth's one mapped tree is a broad old oak alone in a meadow, sent to us by a visitor who puts it at around 500 years.",
-  "question_answer": "The only tree we map in Highworth is the Valley Oak, a broad oak standing alone in a meadow at the western edge of the town. The visitor who sent it puts it at around 500 years old; no register or record we know of gives its age.",
+  "intro": "Highworth is a small hilltop market town in Wiltshire, a few kilometres north-east of Swindon, looking out over the upper Thames valley. We map two trees here, both sent to us by a visitor: the Valley Oak, a broad old oak standing alone in a meadow at the western edge of the town, and a second big oak with a hollow in its thick trunk at a field edge about 700 metres to the south.",
+  "meta_description": "Two old oaks at Highworth, near Swindon: the Valley Oak alone in a meadow and a hollow-trunked oak at a field edge, where they stand and what we know.",
+  "question_meta": "Highworth's two mapped trees are old oaks at the western edge of town: the Valley Oak in a meadow and a hollow-trunked oak at a field edge.",
+  "question_answer": "We map two trees in Highworth, both oaks at the western edge of the town. The Valley Oak stands alone in a meadow; the visitor who sent it puts it at around 500 years. About 700 metres to the south, a second oak with a short, hollow trunk stands at the edge of a field. No register or record we know of gives either one's age.",
   "question_context": "A visitor photographed this oak at sunrise on a frosty November morning and sent it to us through the app, and that photograph is most of what we know about it. It shows a broad tree standing entirely on its own in a rough meadow, a short stout trunk dividing low into several great limbs that spread into a wide, rounded crown of twisting branches. With its leaves down for winter the shape stands out black against the sky, and a mown path runs through the frosted grass towards it. The visitor calls it the Valley Oak, measures its trunk at about 350 centimetres round and puts its age at around 500 years. Those figures are theirs: we have found no register entry, no planting date and no written record of this tree. Open-grown oaks like this one are among the longest-lived trees in the English countryside. If you know its girth, its history or what people in Highworth call it, tell us on its page and we will add what you know as yours.",
   "hero_tree_id": "hwt_001",
   "oldest_tree_id": "hwt_001",
   "faq": [
     {
       "q": "How old is the Valley Oak at Highworth?",
-      "a": "The visitor who sent it puts it at around 500 years. No register or source we know of gives its age; if you know more, tell us on its page."
+      "a": "The visitor who sent the Valley Oak puts it at around 500 years. No register or source we know of gives its age, or the age of the field-edge oak to the south; if you know more, tell us on their pages."
     },
     {
-      "q": "Where does it stand?",
-      "a": "In a meadow at the western edge of Highworth, a few kilometres north-east of Swindon. The pin on our map stands beside it."
+      "q": "Where do they stand?",
+      "a": "Both at the western edge of Highworth, a few kilometres north-east of Swindon: the Valley Oak in a meadow, and the second oak at a field edge about 700 metres south of it, near public footpath HH16."
     },
     {
       "q": "Can you walk up to it?",
@@ -102,6 +102,50 @@
           "note": "Photographed by a reader and sent through the app (2026-01-30); a viewing pass approved it on 2027-01-02: The Valley Oak at dusk in winter, bare, as a silhouette against a blue sky, alone in the rough meadow with scrub at its right. The same trunk as the page's photographs; the page's daylight lead shows the trunk better, so this goes in the gallery behind it. Species seen: broad open-grown oak habit, short stout trunk splitting low into heavy twisting limbs under a wide dome of crooked twigs, bare in winter. Fits the description: a broad tree alone at the edge of a rough meadow, a hedge and scrub at its side, a short stout trunk splitting low into several great crooked limbs. Beside the photographs on the page: One short thick trunk dividing low into several heavy limbs, wide rounded bare crown, scrub on its right, in rough grassland: matches the page's close daylight view and the frosty sunrise view. A torn limb stub on the right of the trunk sits in the same place and angle.. The same trunk by: a jagged broken limb stub jutting up and to the right off the right side of the trunk, low down, with sky between stub and trunk. A blind look agreed, by: a jagged broken limb stub juts up and to the right off the right side of the trunk, low down, with a gap of sky between the stub and the trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
+    },
+    {
+      "id": "hwt_002",
+      "name": "The Field-Edge Oak of Highworth",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "Field edge west of Highworth, off Swindon Road, Sevenhampton, Swindon",
+        "latitude": 51.6217842,
+        "longitude": -1.7221333,
+        "neighbourhood": "Highworth"
+      },
+      "story": "A broad old oak at the edge of a field on the western side of Highworth, the hilltop market town north-east of Swindon, about 700 metres south of the Valley Oak. Its trunk is short and very thick, with a hollow opening in one side, and it splits low into two great limbs that reach far out over the field margin.",
+      "how_to_recognise": "An oak on its own at the edge of a ploughed field, a hedge at its side: a short, flared trunk with a dark hollow on the field side at head height, dividing low into two huge limbs that sprawl out sideways.",
+      "verified_sources": [],
+      "access": "At a field edge west of Highworth, among the paths and public footpath HH16 that cross the fields south of the Valley Oak. We do not know whether a path passes right beside it; keep to the field margin.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d9403b9c-c63f-4d93-a5c6-396f9f02248e",
+        "date": "2027-01-02",
+        "note": "The coordinate the reader's app sent with the photograph, without saying where it came from (no location_kind), so approximate, treated like a pin placed by hand, until a fix at the tree confirms it."
+      },
+      "found_by_reader": {
+        "sighting_id": "d9403b9c-c63f-4d93-a5c6-396f9f02248e",
+        "date": "2027-01-02"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hwt_002-field-edge-oak-of-highworth.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "taken_month_basis": "snow on the ground, sent on 2027-01-02",
+        "season_seen": "snow",
+        "people_shown": true,
+        "source": "contributor",
+        "contributor_user_id": "p_036f40ba23c5d0af5403ea6f",
+        "sighting_id": "d9403b9c-c63f-4d93-a5c6-396f9f02248e",
+        "note": "Photographed by a reader and sent through the app (2027-01-02), for the Valley Oak (hwt_001) but of another trunk; viewed and approved on 2027-01-02: a big old oak bare in winter, snow on the ground, at the edge of a ploughed field with a hedge on its right: a short, very broad, flared trunk with a large hollow and burr on its left side at head height, splitting at about two metres into two massive limbs that sprawl far out under a wide crown of crooked branches; a boy stands at its foot for scale. Daylight, colour, sharp. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "verify_notes": "2027-01-02 reader judge: sent through the app (sighting d9403b9c-c63f-4d93-a5c6-396f9f02248e) as a photograph of the Valley Oak (hwt_001) by the reader who added that tree; no name, species, age, girth or note. Photograph viewed: a big old oak bare in winter, snow on the ground, at the edge of a ploughed field with a hedge on its right: a short, very broad, flared trunk with a large hollow and burr on its left side at head height, splitting at about two metres into two massive limbs that sprawl far out under a wide crown of crooked branches; a boy stands at its foot for scale. Daylight, colour, sharp. Laid beside the Valley Oak's three photographs: that tree has a taller, narrower trunk dividing higher into several upright stems, with a torn stub on its right, in a rough meadow with a path; this one is far stouter and forks low into two sprawling limbs beside a ploughed field. The blind look found no shared feature. Its coordinate is 681 m south of the Valley Oak's pin. So a tree of its own (verdict other_tree, Hidde 2026-12-23). No register entry within 100 m and no article within 300 m (corroborate.py). Nearest road Swindon Road, Sevenhampton (OpenStreetMap Nominatim); public footpath HH16 and other paths within 150 m (OpenStreetMap). Species left as the genus: bare winter oak crown, a few brown oak leaves, fissured bark. Published under the closed list for a reader's tree: a big, visibly old open-grown oak."
     }
   ]
 }

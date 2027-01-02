@@ -29036,6 +29036,32 @@
    "status": "lead",
    "why": "sent as a photograph of lon_001, but it shows a different tree (wrong_tree: a broad evergreen camphor-like tree with a shimenawa rope round the trunk, a wooden fence and a shrine shelter with sake barrels, a Shinto shrine precinct; the Totteridge Yew is a hollow p), so it matches no tree we map: judge it as a new tree.",
    "seen": "2027-01-02"
+  },
+  {
+   "sighting_id": "d9403b9c-c63f-4d93-a5c6-396f9f02248e",
+   "user_id": "p_036f40ba23c5d0af5403ea6f",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.6217842,
+   "longitude": -1.7221333,
+   "near": "Highworth",
+   "location_kind": null,
+   "photo": "p_036f40ba23c5d0af5403ea6f/D9403B9C-C63F-4D93-A5C6-396F9F02248E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 681,
+   "sent_for": "hwt_001",
+   "status": "published",
+   "why": "Photograph viewed 2027-01-02: a big old oak bare in winter, snow on the ground, at the edge of a ploughed field with a hedge on its right: a short, very broad, flared trunk with a large hollow and burr on its left side at head height, splitting at about two metres into two massive limbs that sprawl far out under a wide crown of crooked branches; a boy stands at its foot for scale. Daylight, colour, sharp. Not the Valley Oak (a different trunk and habit, 681 m from its pin), so live as highworth/hwt_002 under the closed list.",
+   "seen": "2027-01-02",
+   "judged": "2027-01-02",
+   "published_as": "highworth/hwt_002"
   }
  ]
 }
