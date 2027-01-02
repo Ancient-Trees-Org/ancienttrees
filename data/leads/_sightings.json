@@ -29203,6 +29203,37 @@
    "seen": "2027-01-02",
    "judged": "2027-01-02",
    "published_as": "grinnell/gnl_001"
+  },
+  {
+   "sighting_id": "427c1fa3-a296-4664-a823-a2f09b3af340",
+   "user_id": "p_ea8f73a2e755927ac33f90a1",
+   "mine": false,
+   "name": "Pedunculate Oak in Woking",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "1000",
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "It's age.  Would have been a good age when the canal was built alongside. girth approximated with out stretched arms.  Will try to remember a tape next time I pass.",
+   "latitude": 51.3056055555556,
+   "longitude": -0.630047222222222,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_ea8f73a2e755927ac33f90a1/427C1FA3-A296-4664-A823-A2F09B3AF340.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 1665,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2027-01-02"
   }
  ]
 }

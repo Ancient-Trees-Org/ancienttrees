@@ -9631,6 +9631,24 @@
     "species": null
    }
   },
+  "ecbf6f8f-3309-4552-a555-d20f154fe553": {
+   "seen_at": "2027-01-02T16:37:00",
+   "tree": "grinnell/gnl_001",
+   "values": {
+    "age": "Presettlement",
+    "girth_cm": 300,
+    "lat": 41.71082,
+    "lng": -92.777305,
+    "months": [
+     1,
+     1,
+     1
+    ],
+    "name": "Burr oak in Grinnell",
+    "note": "c6750633a398925c",
+    "species": "Burr oak"
+   }
+  },
   "ed0a19ed-93e1-42e9-8a50-fcaa0420bda1": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "wantisden/wnt_001",
