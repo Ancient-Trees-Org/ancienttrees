@@ -1755,7 +1755,10 @@
    ],
    "updated_at": "2027-01-02T16:43:37.736014+00:00",
    "flagged": "2027-01-02T16:45:38",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the arm-span girth and the age against the 1794 canal came from the same reader when they added the tree",
+   "closed": "2027-01-02"
   }
  }
 }

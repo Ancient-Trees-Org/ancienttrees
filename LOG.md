@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: a note on the Brookwood Lock Oak read, nothing else waiting
+
+- **Nothing changed in the product this run.** The reader who added the Brookwood Lock Oak (woking/wok_002) left a note on it. It gives the arm-span girth and says the tree is older than the canal, which the page already says. The note check is closed `holds` and the notes are marked read.
+- Nothing else was waiting: no copyright notices, queue photographs, reports, readers' edits, feedback, tips or mailed photos. The 12 `lead` rows in _sightings.json with no hold are all `mine` (the owner's own photographs), so they are not reader work. reader_backlog --unjudged was empty at the start and the end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: a big oak beside the Brookwood locks is live in Woking
 
 - **New tree: The Brookwood Lock Oak (woking/wok_002).** A reader sent it through the app; the same reader sent the Brookwood Country Park sequoia. It is a big open-grown oak on the Basingstoke Canal towpath, right next to a lock's balance beam. The photograph's own GPS and OpenStreetMap put it on the public towpath with lock gates a few metres away, so the pin is confirmed. The reader measured it at about 6 m round with outstretched arms and estimates 1,000 years. Both figures are given as theirs, as the rule says a reader's age must be; verify_notes records that six-metre oaks are more often a few hundred years old. The story names the canal's completion in 1794 (Wikipedia). It is now Woking's oldest tree by that estimate, so the intro, meta, question texts and a fourth FAQ mention it. Titles are in eight languages. There was one photograph and no extras; it is filed as `bare`, December. tree_approved.py mails the reader after the deploy.
