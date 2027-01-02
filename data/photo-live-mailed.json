@@ -6055,6 +6055,15 @@
      "city_slug": "kanazawa",
      "display_name": null,
      "live": "2027-01-01"
+    },
+    {
+     "sighting_id": "f8d1d71e-2766-4f46-a36a-20f70d828954",
+     "tree_id": "kan_004",
+     "tree_name": "The Raised-Root Pine",
+     "city": "Kanazawa",
+     "city_slug": "kanazawa",
+     "display_name": null,
+     "live": "2027-01-02"
     }
    ],
    "sent": [

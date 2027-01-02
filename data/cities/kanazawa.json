@@ -205,19 +205,35 @@
       "access": "Paid entry to Kenrokuen: 320 yen for adults, 100 yen for ages 6 to 17. Open every day, 7:00 to 18:00 from 1 March to 15 October and 8:00 to 17:00 from 16 October to the end of February; last entry 30 minutes before closing.",
       "transport": "Bus to Kenrokuen-shita, then into the garden",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Kenroku-en_pine_with_raised_roots_close_up.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "SOHAFun, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/kan_004-the-raised-root-pine-f8d1d71e.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4032,
-        "height": 3024,
-        "taken_month": 4
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "season_seen": "snow",
+        "source": "contributor",
+        "contributor_user_id": "p_0b409d64fa8e01dad99e3961",
+        "sighting_id": "f8d1d71e-2766-4f46-a36a-20f70d828954",
+        "note": "Photographed by a reader and sent through the app (2027-01-02); a viewing pass approved it on 2027-01-02: The Raised-Root Pine in winter: the whole tree on its moss mound, the bare roots standing above the ground and the trunk splitting above them, prop poles round it, snow on the lawn. Sharp, daylight, colour, upright; a person far off at the left edge is only a speck. Species seen: pine: long needles in tufts, dark furrowed bark, broad layered crown held up on wooden props. Fits the description: many roots standing bare above the ground before they meet in the trunk, which splits above them; the tree on a raised mound in the garden with its prop poles. Beside the photographs on the page: Trunk: the same cage of bare roots standing on a moss mound, gathering into a massive trunk that forks into several leaders. Habit: the same broad, low-limbed pine with long horizontal limbs resting on wooden props. Height and setting: the same open moss lawn with props; ours in spring with cherry blossom behind, theirs in winter with snow, from further back.. The same trunk by: the raised roots standing clear of the moss mound beneath the forking trunk. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
       "notes": "Girth 3.9 m and height 10 m from the Environment Agency's Koshinetsu and Hokuriku giant-tree volume. The age is derived from the tradition that Maeda Nariyasu (1822 to 1866) planted it himself, which is why the story states the basis and the band is wide; there is no measured age. The garden, not the tree, is the Special Place of Scenic Beauty, designated 1985-03-20.",
       "paid_entry": true,
-      "how_to_recognise": "You can recognise it by the forty-odd roots standing bare above the ground before the trunk gathers and splits into three. It stands where the Tatsumi canal bends, inside Kenrokuen."
+      "how_to_recognise": "You can recognise it by the forty-odd roots standing bare above the ground before the trunk gathers and splits into three. It stands where the Tatsumi canal bends, inside Kenrokuen.",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Kenroku-en_pine_with_raised_roots_close_up.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "SOHAFun, via Wikimedia Commons",
+          "status": "approved",
+          "width": 4032,
+          "height": 3024,
+          "taken_month": 4
+        }
+      ]
     },
     {
       "id": "kan_005",

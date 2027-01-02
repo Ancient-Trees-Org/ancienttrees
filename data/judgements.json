@@ -62,6 +62,28 @@
    "agreed": null
   },
   {
+   "id": "sight:f8d1d71e-2766-4f46-a36a-20f70d828954",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Raised-Root Pine",
+   "city": "Kanazawa",
+   "species": "Japanese Black Pine (Pinus thunbergii)",
+   "photo": "out/sightings/f8d1d71e-2766-4f46-a36a-20f70d828954.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 19,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Black Pine (Pinus thunbergii)"
+   },
+   "verdict": "publish",
+   "reason": "Added to The Raised-Root Pine and now leads: the whole tree in winter, the raised roots on the moss mound and its prop poles, sharp daylight, GPS 19 m from our pin. The blind look could not match the roots at that distance and saw no other tree, so it went up (no real doubt, no GPS against it); the Commons close-up moved to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

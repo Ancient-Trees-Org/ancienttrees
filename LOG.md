@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: the Raised-Root Pine in Kenrokuen has a reader's winter photograph leading
+
+- **The Raised-Root Pine (kanazawa/kan_004) now leads with a reader's photograph.** They sent it through the app today. It shows the whole black pine on its moss mound, with the bare roots standing above the ground, the trunk splitting above them, the prop poles round it and fresh snow on the lawn. It is sharp, in daylight and colour, and upright. Its GPS is 19 m from our pin. I matched it to our Commons close-up by the raised roots under the fork. The blind look answered `cannot_tell`: in a wide view the roots are too small to match one by one. It saw no second tree, and no GPS speaks against it, so the photograph went up under the 2026-12-20 rule. The Commons close-up moved to the gallery. `season_seen` snow, month 1. Pin unchanged (ours is confirmed). The photo mail is queued for after the deploy.
+- Nothing else was waiting: no reports, note checks, readers' edits, new notes, feedback, tips, mail-quote yeses or copyright notices. The 12 open `mine` leads are our own account's and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems) and i18ncheck were clean.
+
 ## 2027-01-02 reader judge: the Shire Secretary's Cedar has its first photograph
 
 - **The Shire Secretary's Cedar (learmonth/lrm_003) now has a photograph.** A reader sent it through the app, and the page had none before. It shows the whole deodar in daylight, from the trunk to the top, standing over the High Street footpath beside a picket fence. The drooping branch tips and the height fit the recognition line. There was nothing on the page to compare it with, so no blind look was needed, and it leads the page. A person stands on the verge at its foot, so it carries `people_shown`: the first photograph without a person takes the lead from it. The pin was not moved. The coordinate was our own register pin sent back (0 m, no `location_kind`). No season is set, because it is an evergreen. The photo mail goes through the usual route after the deploy.
