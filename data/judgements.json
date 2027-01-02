@@ -237,6 +237,28 @@
    "agreed": null
   },
   {
+   "id": "sight:df0bb821-3bc8-40a1-b702-a7028e192f37",
+   "seen": "2027-01-02",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Zelkova of Nerima Hakusan Shrine",
+   "city": "Tokyo",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "photo": "out/sightings/df0bb821-3bc8-40a1-b702-a7028e192f37.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 56,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Saw-leaf Zelkova (Zelkova serrata)"
+   },
+   "verdict": "publish",
+   "reason": "Same propped pale trunk below the stone stairway as our Commons photo; in the gallery behind our lead because two people walk up the stairs in it; pin moved 56 m from the register point to the photo's fix",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:4a468c25-d005-475b-9030-fc66debe9470",
    "seen": "2027-01-01",
    "kind": "a tree we do not map",

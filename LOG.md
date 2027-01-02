@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2027-01-02 reader judge: the Great Zelkova of Nerima Hakusan Shrine has a reader's winter photograph in its gallery
+
+- **The Great Zelkova of Nerima Hakusan Shrine (tokyo/tok_018) has a reader's photograph in its gallery, and its pin is now exact.** A reader sent it through the app today: a close winter view of the huge, hollowed, propped trunk with its shimenawa rope and bamboo wrap, at the foot of the stone stairs up to the shrine. I matched it to our Commons lead by the massive pale trunk propped on its right, left of the foot of the stairs. The blind look said `cannot_tell` because our photograph was taken from across the forecourt. Nothing speaks against the match, so the verdict was `add`. Two people walk up the stairs in it, so it is flagged `people_shown` and sits behind our lead. `season_seen` is bare. The pin moved 56 m, from the national register's approximate point to the photograph's fix, and is now confirmed. The reader's photo mail goes in their weekly bundle, because their last mail was six days ago.
+- The one new note, under the Boundary Beech of Solàn (imr_001), gives directions and praise. It doubts nothing and gives no fact, so it was marked read.
+- Nothing else was waiting: no reports, note checks, readers' edits, feedback, tips or copyright notices. The 12 open leads marked `mine` come from our own account and stay leads. reader_backlog --unjudged was empty at start and end. qa --source-only, preflight (0 problems), i18ncheck and season_seen --check were clean.
+
 ## 2027-01-02 reader judge: the Spreading Horse Chestnut of Wombat Hill leads with a reader's summer photograph
 
 - **The Spreading Horse Chestnut of Wombat Hill (daylesford/dyl_002) is now led by a reader's photograph.** A reader sent it through the app today. It is sharp, taken in daylight in summer leaf, with the whole crown in the frame and nobody in it. I matched it to the page's photograph by the short fluted trunk splitting at about two metres into a ring of spreading limbs, with the old gun on its plinth at the foot. The blind look said `cannot_tell`: the two were taken from opposite sides. Its GPS is 23 m from our pin and nothing speaks against it, so the verdict was `add`. The earlier lead, where a visitor poses beside the trunk, moved to the gallery and is now flagged `people_shown`. `season_seen` is green.

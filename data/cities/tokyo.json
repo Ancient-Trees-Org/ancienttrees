@@ -792,8 +792,8 @@
       "height_m": 19,
       "location": {
         "address": "Nerima Hakusan Jinja, 4-2 Nerima, Nerima-ku, Tokyo",
-        "latitude": 35.740719,
-        "longitude": 139.650406,
+        "latitude": 35.740222,
+        "longitude": 139.650483,
         "neighbourhood": "Nerima"
       },
       "verified_sources": [
@@ -803,7 +803,7 @@
       ],
       "access": "Free, shrine grounds open daily",
       "transport": "about 4 min walk from Toshimaen Station (Toei Oedo/Seibu Toshima lines)",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "This shrine had six great zelkovas at the start of the Meiji era, and this is the last one. The other protected tree, at the top of the stone steps, was split by a typhoon in 2016 and had to be felled.\n\nBy the shrine's tradition both were planted in 1083 by the warlord Minamoto no Yoshiie, who stopped here on his way north to fight in Mutsu. The age of roughly 900 years comes from that story, and it could be anywhere between 700 and 950. It is the largest zelkova in Tokyo, nineteen metres tall and eight metres round. Lightning and decay have damaged it, and tree surgeons have worked on it repeatedly since the early 1990s.",
       "how_to_recognise": "You can recognise it by its position below the stone stairway: the designated tree above the steps was felled in 2016, and this is the survivor, nineteen metres tall and eight metres round.",
@@ -815,6 +815,30 @@
         "width": 4032,
         "height": 3024,
         "taken_month": 8
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tok_018-the-great-zelkova-of-nerima-hakusan-shrine-df0bb821.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 1,
+          "season_seen": "bare",
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+          "sighting_id": "df0bb821-3bc8-40a1-b702-a7028e192f37",
+          "note": "Photographed by a reader and sent through the app (2027-01-02); a viewing pass approved it on 2027-01-02: The great zelkova of Hakusan Shrine in winter, close: a huge pale hollowed trunk on rusty props, a shimenawa and bamboo wrap round its base, at the foot of the stone stairway up to the shrine. Our Commons photograph shows the same broad pale trunk from across the forecourt in summer. Two people walking up the stairs, so it goes in the gallery behind our lead. Species seen: bare winter crown of many ascending limbs from a short massive trunk, pale grey flaking bark: a zelkova's vase habit. Fits the description: a very large, damaged and propped old trunk below the stone stairway, as the recognition line says; decay and surgery visible. Beside the photographs on the page: New: close winter view of a massive pale grey trunk with deep hollows, props on its right, at the left foot of the stone stairway. Old: summer view from the forecourt, one broad tree whose pale thick trunk stands just left of the same stairway foot with a prop to its right. Same habit (short massive trunk, broad vase crown), same position. The blind look could not tell from our far-off frame; nothing in either photograph speaks against it, and the GPS is 56 m from our pin.. The same trunk by: the massive pale grey trunk, propped on its right side. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ],
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "df0bb821-3bc8-40a1-b702-a7028e192f37",
+        "moved_m": 56,
+        "date": "2027-01-02",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {
